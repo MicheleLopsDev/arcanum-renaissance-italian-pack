@@ -26,7 +26,7 @@ Altri crediti:
 
 ## Installazione
 
-1. Scarica `arcanum-it-1.0.1.zip` dalla pagina [Releases](../../releases) e confronta lo SHA-256 con quello pubblicato.
+1. Scarica `arcanum-it-1.0.2.zip` dalla pagina [Releases](../../releases) e confronta lo SHA-256 con quello pubblicato.
 2. Copia lo ZIP, senza estrarlo, in `modern-ui/language-packs/` dentro la cartella del gioco.
 3. Nel launcher apri **Languages**, trova lo ZIP con le frecce, scegli **Import** e seleziona l'italiano.
 

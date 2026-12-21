@@ -899,12 +899,12 @@ South (S)	Sud (S)
 Space	Spazio
 Spawns a mighty halfling for aid if you won ancient game.	Evoca un possente halfling in aiuto se hai vinto al gioco antico.
 Spawns a random enemy '@p53@' animal on target.	Evoca un animale nemico casuale '@p53@' sul bersaglio.
-Special rules (Educator, Day Mage…) still come from the chosen background, even when its numeric effects are replaced.	Le regole speciali (Educatore, Mago diurno…) provengono comunque dal background scelto, anche quando i suoi effetti numerici vengono sostituiti.
+Special rules (Educator, Day Mage…) still come from the chosen background, even when its numeric effects are replaced.	Le regole speciali (Educatore, Mago diurno…) provengono comunque dall'antefatto scelto, anche quando i suoi effetti numerici vengono sostituiti.
 Star a quest, try Favourites, then pin the wolf quest to track it on the HUD.	Segna una missione con la stella, prova Preferiti, poi fissa la missione dei lupi per seguirla sull'HUD.
 Start generation…	Avvia generazione…
 Start tutorial	Inizia tutorial
 Starting in %d s	Avvio tra %d s
-Starting money (empty = background)	Denaro iniziale (vuoto = background)
+Starting money (empty = background)	Denaro iniziale (vuoto = antefatto)
 Stick dead zone	Zona morta levette
 Stop tracking quest	Non seguire più la missione
 Stopped waiting	Ha smesso di attendere
@@ -1190,3 +1190,51 @@ Save loaded. Level cap reset to uncapped and XP gain to 100%. Change them in Opt
 Sellable	Vendibile
 When available	Se disponibili
 “!” means the merchant is short on gold.	“!” indica che il mercante è a corto di oro.
+AP	PA
+Action in progress	Azione in corso
+After approach	Dopo l'avvicinamento
+Combat log	Registro di combattimento
+Could not display this image.	Impossibile mostrare questa immagine.
+Could not open the file picker.	Impossibile aprire la finestra di selezione file.
+Could not prepare the portrait.	Impossibile preparare il ritratto.
+Critical failure chance	Probabilità di fallimento critico
+Critical failure severity	Gravità dei fallimenti critici
+Critical hit chance	Probabilità di colpo critico
+Critical hit severity	Gravità dei colpi critici
+Electrical resistance	Resistenza all'elettricità
+End turn	Termina turno
+Enemy turn	Turno nemico
+Experience gain	Esperienza ottenuta
+Fatigue	Fatica
+Fire resistance	Resistenza al fuoco
+General reaction	Reazione generale
+Import failed. Check that the data/portrait folder is writable.	Importazione non riuscita. Verifica che la cartella data/portrait sia scrivibile.
+Magic resistance	Resistenza alla magia
+Maintained spells	Incantesimi mantenuti
+Maximum fatigue	Fatica massima
+Maximum health	Salute massima
+Move	Muovi
+Move down	Muovi in basso
+Move left	Muovi a sinistra
+Move right	Muovi a destra
+Move up	Muovi in alto
+Negative reactions	Reazioni negative
+No path / blocked	Nessun percorso / bloccato
+Out of range	Fuori portata
+Physical resistance	Resistenza ai danni
+Poison resistance	Resistenza al veleno
+Positive reactions	Reazioni positive
+Round	Round
+Show / hide HUD	Mostra / nascondi HUD
+The catalogue already contains 999 custom portraits.	Il catalogo contiene già 999 ritratti personalizzati.
+The catalogue changed or has gaps in its numbering. Check userport.mes and restart the game.	Il catalogo è cambiato o ha una numerazione incompleta. Controlla userport.mes e riavvia il gioco.
+Unreadable or oversized image. PNG, JPEG or BMP; up to 8,192 pixels per side, 24 megapixels and 64 MB.	Immagine illeggibile o troppo grande. PNG, JPEG o BMP; massimo 8.192 pixel per lato, 24 megapixel e 64 MB.
+attribute not supported for a background	Attributo non ammesso per un antefatto.
+expected +, -, *, /, min or max	Operatore atteso: +, -, *, /, min o max.
+invalid multiplier or divisor (0..10; divisor cannot be zero)	Fattore da 0 a 10; il divisore non può essere zero.
+invalid number (-10000 to 10000)	Numero non valido (da -10000 a 10000).
+percentage must be between -99 and 1000	La percentuale deve essere tra -99 e 1000.
+text too long	Testo troppo lungo.
+too many effects	Troppi effetti.
+unexpected text after number	Testo inatteso dopo il numero.
+unknown attribute	Attributo sconosciuto.
