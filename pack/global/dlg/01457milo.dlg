@@ -1,0 +1,140 @@
+{1}{[Questo gnomo pesantemente profumato sembrerebbe ridicolo, se non fosse per le cicatrici sul volto e il pugnale spropositato che gli pende dalla cintura.] E che cosa credi esattamente di fare qui?}{[Questo gnomo pesantemente profumato sembrerebbe ridicolo, se non fosse per le cicatrici sul volto e il pugnale spropositato che gli pende dalla cintura.] E che cosa credi esattamente di fare qui?}{}{}{}{}
+{2}{Muggs mi ha detto di venire da Damian. Ho appena fatto un lavoro per lui.}{}{5}{re41, qu1084 4}{11}{lf0 0}
+{3}{Mi perdoni, signore, ma sono qui per vedere Damian.}{}{5}{re-40, ch-15, qu1084 4}{11}{re+10, lf0 0}
+{4}{Muggs mi ha detto di venire da Damian. Ho appena fatto un lavoro per lui.}{}{5}{ch15, re-40, qu1084 4}{91}{re+15, lf0 0}
+{5}{Nessuno mi parla in questo modo, soprattutto un halfling!}{}{5}{re-40, ra-6}{111}{re-10, lf0 0}
+{6}{Stavo andando dentro.}{}{5}{qb1084 2}{91}{lf0 0}
+{7}{Boh. Io vado dentro?}{}{-4}{qb1084 2}{91}{lf0 0}
+{8}{Cooosa? Eh?}{}{-4}{ qu1084 4}{11}{lf0 0}
+{9}{Sono qui per vedere Damian. Per favore, tolgetevi di mezzo.}{}{5}{re-40, ch-15, qu1084 4}{81}{re+10, lf0 0}
+{10}{E:}{}{1}{}{0}{lf0 1}
+{11}{Ebbene, signore, sono Milo, per così dire l'uomo di fiducia del signor Maug. Nessuno entra qui senza il mio permesso.}{Ebbene, signora, sono Milo, per così dire l'uomo di fiducia del signor Maug. Nessuno entra qui senza il mio permesso.}{}{}{}{}
+{12}{Ma Muggs mi ha detto di...}{}{5}{}{21}{}
+{13}{Uhm. Sì?}{}{-4}{}{121}{}
+{14}{Sei femmina o maschio?}{}{5}{}{130}{re-10}
+{15}{Tu ragazza?}{}{-4}{}{130}{re-10}
+{16}{Se non ti dispiace che te lo chieda, cosa ci fa uno gnomo nel Boil?}{}{5}{re41}{285}{}
+{21}{[Posa la mano sul pugnale in un gesto che vorrebbe essere minaccioso, sebbene risulti difficile prenderlo sul serio.] Non me ne importa nulla di quel che ti ha detto quel bruto di Muggs. Sono io a decidere chi entra, come ti ho già detto. Non contrariarmi, divento piuttosto sgradevole quando mi adiro.}{[Posa la mano sul pugnale in un gesto che vorrebbe essere minaccioso, sebbene risulti difficile prenderlo sul serio.] Non me ne importa nulla di quel che ti ha detto quel bruto di Muggs. Sono io a decidere chi entra, come ti ho già detto. Non contrariarmi, divento piuttosto sgradevole quando mi adiro.}{}{}{}{}
+{22}{Mi è stato detto di venire a trovare il signor Maug. Basta con queste sciocchezze!}{}{5}{}{140}{re-10}
+{23}{D'accordo, qual è il prezzo per entrare?}{}{5}{}{31}{}
+{29}{Divento mentalmente instabile ed eccessivamente violento quando mi arrabbio.}{}{5}{}{140}{re-15}
+{30}{Allora me ne vado per la mia strada.}{}{5}{}{0}{lf1 1}
+{31}{Oh, non tentarmi! Magari avessi più tempo per certe frivolezze. Ebbene, abbiamo sempre bisogno di un buon braccio forte... o almeno, io di certo ne ho bisogno [sorride tra sé]. Ti interessa un po' del vecchio lavoro sporco?}{Oh, non tentarmi! Magari avessi più tempo per certe frivolezze. Ebbene, abbiamo sempre bisogno di un buon braccio forte... o almeno, io di certo ne ho bisogno [sorride tra sé]. Ti interessa un po' del vecchio lavoro sporco?}{}{}{}{}
+{32}{Che tipo di "lavoro sporco"?}{}{5}{}{41}{}
+{33}{Non sono un tipo da quel genere di cose, hai un altro lavoro?}{}{5}{}{150}{}
+{40}{No, devo proprio andare.}{}{5}{}{0}{lf2 1}
+{41}{Sai, il solito regolamento di conti tra bande rivali e cose del genere. Un losco figuro di carnagione scura, che guarda caso appartiene a quella spregevole banda dei Pollock, ha messo gli occhi sulla mia ragazza. Vorrei che venisse rimosso da questo mondo.}{Sai, il solito regolamento di conti tra bande rivali e cose del genere. Un losco figuro di carnagione scura, che guarda caso appartiene a quella spregevole banda dei Pollock, ha messo gli occhi sulla mia ragazza. Vorrei che venisse rimosso da questo mondo.}{}{}{}{qu1087 1}
+{42}{La tua ragazza? Tu hai una ragazza? Fatico alquanto a crederci.}{}{5}{}{160}{}
+{43}{Qual è la paga per un incarico di questo tipo?}{}{5}{}{51}{}
+{44}{Tu dare soldi a me?}{}{-4}{}{51}{}
+{49}{E:}{}{-4}{}{0}{lf2 1}
+{50}{Non sono interessato a fare il sicario. Buona giornata.}{}{5}{}{0}{lf2 1}
+{51}{Diciamo 500 pezzi d'oro, che ne dici?}{Diciamo 500 pezzi d'oro, che ne dici?}{}{}{}{}
+{52}{D'accordo. Dove posso trovare questo tipo?}{}{5}{}{61}{qu1087 2}
+{53}{Quella somma è un po' scarsa per un "lavoro sporco".}{}{5}{}{170}{}
+{54}{500 essere buono.}{}{-4}{}{61}{qu1087 2}
+{55}{500 no buono.}{}{-4}{}{170}{}
+{61}{Facendo parte della banda Pollock, vive laggiù nel terribile Boil meridionale. Si fa chiamare Treat, un brutto ceffo orchesco. Sostiene di avere solo parziali origini orchesche, ma a guardarlo giureresti che sia un orco puro sangue.}{Facendo parte della banda Pollock, vive laggiù nel terribile Boil meridionale. Si fa chiamare Treat, un brutto ceffo orchesco. Sostiene di avere solo parziali origini orchesche, ma a guardarlo giureresti che sia un orco puro sangue.}{}{}{}{}
+{62}{Consideralo defunto.}{}{5}{gf2184 0}{72}{re+5}
+{63}{Come? Ho già ucciso quel maledetto mutaforma!}{}{5}{gf2184 1}{181}{}
+{70}{Io ammazzo tizio serpente. Già fatto.}{}{-4}{gf2184 1}{181}{}
+{71}{Io ammazzo lui adesso.}{}{-4}{gf2184 0}{72}{re+5}
+{72}{Oooh! Splendido!}{Oooh! Splendido!}{}{}{}{}
+{73}{Buongiorno.}{}{5}{}{0}{}
+{81}{Oh, cielo! Che caratterino. Davvero precoce. Ho un debole per voi tipi duri. Permettimi di presentarmi: sono Milo, per così dire l'uomo di fiducia del signor Maug. Nessuno entra qui senza il mio permesso. È chiaro?}{Oh, cielo! Che caratterino. Davvero precoce. Ho un debole per voi tipi duri. Permettimi di presentarmi: sono Milo, per così dire l'uomo di fiducia del signor Maug. Nessuno entra qui senza il mio permesso. È chiaro?}{}{}{}{}
+{82}{Ma Muggs mi ha detto di...}{}{5}{}{21}{}
+{84}{Sei femmina o maschio?}{}{5}{}{130}{re-10}
+{91}{Eh, no, non credo proprio che accadrà. Solo il Clan Maug è ammesso tra queste mura, e per di più solo membri selezionati. Fai dietrofront con le tue gambine e tornatene da dove vieni.}{Eh, no, non credo proprio che accadrà. Solo il Clan Maug è ammesso tra queste mura, e per di più solo membri selezionati. Fai dietrofront con le tue gambine e tornatene da dove vieni.}{}{}{}{}
+{92}{Entrerò qui dentro che ti piaccia o no.}{}{5}{}{101}{re-10}
+{93}{Capisco. Me ne andrò, allora.}{}{5}{}{0}{lf0 1}
+{94}{No. Io entra.}{}{-4}{}{101}{re-10}
+{95}{E:}{}{-4}{}{0}{lf0 1}
+{101}{Non amerei nulla di più che tagliarti la gola da un orecchio all'altro, ma odio il disastro che provoca. Vattene, testa di legno.}{Non amerei nulla di più che tagliarti la gola da un orecchio all'altro, ma odio il disastro che provoca. Vattene, testa di legno.}{}{}{}{}
+{102}{Va bene, me ne vado.}{}{5}{}{0}{lf3 1}
+{103}{Non preoccuparti del disastro. Pulirò il tuo sangue con la tua faccia.}{}{5}{}{0}{fl 180 ,co}
+{111}{Come osi paragonarmi a uno di quegli sciocchi smidollati e smielati! Non amerei nulla di più che tagliarti la gola da un orecchio all'altro, ma odio il disastro che provoca. Vattene, testa di legno.}{Come osi paragonarmi a uno di quegli sciocchi smidollati e smielati! Non amerei nulla di più che tagliarti la gola da un orecchio all'altro, ma odio il disastro che provoca. Vattene, testa di legno.}{}{}{}{}
+{112}{Va bene, me ne vado.}{}{5}{}{0}{lf3 1}
+{113}{Non preoccuparti del disastro. Pulirò il tuo sangue con la tua faccia.}{}{5}{}{0}{fl 180 ,co}
+{121}{Oh, che splendida delizia! Un bruto zotico con l'intelligenza di un orco! Ho un lavoretto per te prima di lasciarti entrare.}{Oh, che splendida delizia! Un bruto zotico con l'intelligenza di un orco! Ho un lavoretto per te prima di lasciarti entrare.}{}{}{}{}
+{122}{Che è quello?}{}{-4}{}{41}{}
+{130}{Sono decisamente infastidito dal tuo debole tentativo di umorismo. Ti suggerrisco di trattarmi con il dovuto rispetto o sarò costretto a schiaffeggiarti.}{Sono decisamente infastidito dal tuo debole tentativo di umorismo. Ti suggerrisco di trattarmi con il dovuto rispetto o sarò costretto a schiaffeggiarti.}{}{}{}{}
+{131}{Chiedo scusa. Ora, se potessi passare, ho affari all'interno.}{}{5}{}{21}{}
+{132}{Io scusa. Io vado dentro?}{}{-4}{}{21}{}
+{133}{Mi ricordi una ragazza che avevo una volta. L'ho sempre odiata.}{1}{5}{}{0}{fl 180 ,co}
+{134}{Sei una vergogna per le donne di tutto il mondo.}{0}{5}{}{0}{fl 180 ,co}
+{140}{Se continui a insistere, sarai estremamente infelice.}{Se continui a insistere, sarai estremamente infelice.}{}{}{}{}
+{141}{Niente mi renderebbe più felice, in questo momento, che ucciderti.}{}{5}{}{0}{fl 180 ,co}
+{142}{Chiedo scusa per il mio scatto. Cosa devo fare per entrare?}{}{5}{}{31}{}
+{149}{Non posso sopportare questa conversazione un minuto di più. Buona giornata.}{}{5}{}{0}{lf1 1}
+{150}{Preferiresti forse qualcosa nel ramo delle pulizie? Siamo una banda, imbecille. Manteniamo il nostro potere solo attraverso la paura e l'intimidazione. Se hai lo stomaco troppo debole per questo genere di lavoro, faresti meglio ad andartene.}{Preferiresti forse qualcosa nel ramo delle pulizie? Siamo una banda, imbecille. Manteniamo il nostro potere solo attraverso la paura e l'intimidazione. Se hai lo stomaco troppo debole per questo genere di lavoro, faresti meglio ad andartene.}{}{}{}{}
+{151}{D'accordo, di che lavoro si tratta, dunque?}{}{5}{}{41}{}
+{152}{Preferirei uccidere te piuttosto che chiunque altro mi venga in mente.}{}{5}{}{0}{fl 180 ,co}
+{159}{Immagino che sarò in cammino, allora. Buona giornata.}{}{5}{}{0}{lf2 1}
+{160}{Che divertente. Sei semplicemente così spassoso. Vuoi il lavoro o no?}{Che divertente. Sei semplicemente così spassoso. Vuoi il lavoro o no?}{}{}{}{}
+{161}{Dipende. Qual è la paga per quel tipo di lavoro?}{}{5}{}{51}{}
+{169}{No, affatto. Buona giornata.}{}{5}{}{0}{lf2 1}
+{170}{Questo è ciò che vale, ed è l'unico modo per entrare al Bentley. Che cosa decidi, dunque?}{Questo è ciò che vale, ed è l'unico modo per entrare al Bentley. Che cosa decidi, dunque?}{}{}{}{}
+{171}{Va bene, lo farò. Dove posso trovare questo tizio?}{}{5}{}{61}{qu1087 2}
+{172}{Va bene. Dove stare questo tizio?}{}{-4}{}{61}{qu1087 2}
+{173}{C'è un altro modo per entrare: passando sul tuo cadavere.}{}{5}{}{0}{fl 180 ,co}
+{174}{Io ammazza te adesso, va bene?}{}{-4}{}{0}{fl 180 ,co}
+{178}{E:}{}{-4}{}{0}{}
+{179}{Immagino che me ne andrò, allora.}{}{5}{}{0}{}
+{180}{Ooh! Si combatte! Adoro uccidere!}{Ooh! Si combatte! Adoro uccidere!}{}{}{}{}
+{181}{Oooh! Splendido! Ecco le tue 500 monete d'oro. Ti do il benvenuto nel maestoso Bentley, dimora del Clan Maug!}{Oooh! Splendido! Ecco le tue 500 monete d'oro. Ti do il benvenuto nel maestoso Bentley, dimora del Clan Maug!}{}{}{}{qu1087 4, gf2185 1}
+{182}{Grazie. Buona giornata.}{}{5}{}{0}{$$500}
+{183}{E:}{}{-4}{}{0}{$$500}
+{190}{Hai deciso di onorarci ancora una volta della tua presenza, che delizia! Che cosa vuoi stavolta?}{Hai deciso di onorarci ancora una volta della tua presenza, che delizia! Che cosa vuoi stavolta?}{}{}{}{}
+{191}{Ho deciso di accettare il tuo lavoro. Quale sarebbe la paga?}{}{5}{qu1087 1}{51}{}
+{192}{Hai parlato di un incarico che include un po' di "lavoro sporco"?}{}{5}{lf2 1, qu1087 0}{41}{}
+{193}{Che cosa devo fare per poter entrare e parlare con Damian Maug?}{}{5}{lf1 1}{31}{}
+{194}{Vado dentro.}{}{5}{qb1084 2}{91}{}
+{195}{Io voglio soldi lavoro. Quanto paga essere?}{}{-4}{qu1087 1}{51}{}
+{196}{Cosa io dovere fare per lavoro?}{}{-4}{lf2 1, qu1087 0}{41}{}
+{197}{Io parlo con Dumium Moog?}{}{-4}{lf1 1}{31}{}
+{198}{Io vado dentro.}{}{-4}{qb1084 2}{91}{}
+{210}{Torna il prode combattente! Dimmi, sei qui per portarmi la testa di Treat sul proverbiale piatto d'argento, mmm?}{Torna il prode combattente! Dimmi, sei qui per portarmi la testa di Treat sul proverbiale piatto d'argento, mmm?}{}{}{}{}
+{211}{È morto.}{}{5}{gf2184 1, lf5 0}{181}{}
+{212}{Hai convenientemente dimenticato di menzionare che poteva cambiare forma!}{}{5}{gf2184 1, lf4 0}{235}{lf4 1}
+{213}{No, non è ancora morto.}{}{5}{gf2184 0}{225}{}
+{214}{Non è morto, si è trasformato in un serpente, bastardo!}{}{5}{gf2186 1, gf2184 0}{265}{lf4 1}
+{215}{Lui morto.}{}{-4}{gf2184 1, lf5 0}{181}{}
+{216}{Lui cambiato! Uh... coso tipo serpente.}{}{-4}{gf2184 1, lf4 0}{235}{lf4 1}
+{217}{Uh... no?}{}{-4}{gf2184 0}{225}{}
+{218}{Lui non morto, lui serpente!}{}{-4}{gf2186 1, gf2184 0}{265}{lf4 1}
+{219}{È morto.}{}{5}{gf2184 1, lf5 1}{245}{}
+{220}{Lui morto.}{}{-4}{gf2184 1, lf5 1}{245}{}
+{225}{[Finge di trattenere uno sbadiglio.] Perché devi annoiarmi? Sparisci dalla mia vista, pezzente.}{[Finge di trattenere uno sbadiglio.] Perché devi annoiarmi? Sparisci dalla mia vista, pezzente.}{}{}{}{}
+{226}{Buongiorno.}{}{5}{}{0}{}
+{227}{E:}{}{-4}{}{0}{}
+{228}{È difficile fingere noia quando si è sprovvisti di testa!}{}{5}{}{0}{fl 180 ,co}
+{235}{Tsk! Tsk! Quanta enfasi! Perché mai pensi che non abbia fatto il lavoro da solo? Quegli esseri... serpentiformi mutaforma sono terribilmente difficili da gestire. E pure orrendi. Immagino di poter aggiungere altre 50 monete per il disturbo extra, se proprio insisti a farne una tragedia!}{Tsk! Tsk! Quanta enfasi! Perché mai pensi che non abbia fatto il lavoro da solo? Quegli esseri... serpentiformi mutaforma sono terribilmente difficili da gestire. E pure orrendi. Immagino di poter aggiungere altre 50 monete per il disturbo extra, se proprio insisti a farne una tragedia!}{}{}{}{}
+{236}{Affare fatto.}{}{5}{}{245}{}
+{237}{Otei.}{}{-4}{}{245}{}
+{238}{Starai scherzando! Una miseria simile è un insulto!}{}{5}{}{255}{re-5}
+{239}{Quello non abbastanza.}{}{-4}{}{255}{re-5}
+{245}{Oooh! Splendido! Ecco le tue 550 monete d'oro. Ti do il benvenuto nel maestoso Bentley, dimora del Clan Maug!}{Oooh! Splendido! Ecco le tue 550 monete d'oro. Ti do il benvenuto nel maestoso Bentley, dimora del Clan Maug!}{}{}{}{qu1087 4, gf2185 1}
+{246}{Grazie. Buona giornata.}{}{5}{}{0}{$$550}
+{247}{E:}{}{-4}{}{0}{$$550}
+{255}{È tutto ciò che sono disposto a offrire. Posso anche non pagarti affatto, se preferisci.}{È tutto ciò che sono disposto a offrire. Posso anche non pagarti affatto, se preferisci.}{}{}{}{}
+{256}{Va bene, accetto.}{}{5}{}{245}{}
+{257}{Otei.}{}{-4}{}{245}{}
+{258}{Credo che estrarrò la mia paga dal tuo corpo ossuto, sciocco!}{}{5}{}{0}{fl 180 ,co}
+{259}{Io ammazzo te. Va bene?}{}{-4}{}{0}{fl 180 ,co}
+{265}{Tsk! Tsk! Quanta enfasi! Perché mai pensi che non abbia fatto il lavoro da solo? Quegli esseri... serpentiformi mutaforma sono terribilmente difficili da gestire. E pure orrendi. Immagino di poter aggiungere altre 50 monete per il disturbo extra, se proprio insisti a farne una tragedia!}{Tsk! Tsk! Quanta enfasi! Perché mai pensi che non abbia fatto il lavoro da solo? Quegli esseri... serpentiformi mutaforma sono terribilmente difficili da gestire. E pure orrendi. Immagino di poter aggiungere altre 50 monete per il disturbo extra, se proprio insisti a farne una tragedia!}{}{}{}{}
+{266}{Mi sembra accettabile.}{}{5}{}{275}{lf5 1}
+{267}{Otei.}{}{-4}{}{275}{lf5 1}
+{268}{Provo grande risentimento per il fatto che tu sia ancora vivo.}{}{5}{}{0}{fl 180 ,co}
+{269}{Io ammazzo te. Va bene?}{}{-4}{}{0}{fl 180 ,co}
+{275}{Vattene via, allora. Cominci ad annoiarmi.}{Vattene via, allora. Cominci ad annoiarmi.}{}{}{}{}
+{276}{E:}{}{1}{}{0}{}
+{277}{È difficile fingere noia quando si è sprovvisti di testa!}{}{5}{}{0}{fl 180 ,co}
+{285}{Con questo immagino tu intenda perché non siedo nel grembo del lusso come tutti i miei fratelli "dell'alta società"? È molto semplice, in realtà. Guadagno in un mese più di quanto chiunque di loro faccia in un anno. Adescare i bassi istinti è sempre stato un affare assai redditizio.}{Con questo immagino tu intenda perché non siedo nel grembo del lusso come tutti i miei fratelli "dell'alta società"? È molto semplice, in realtà. Guadagno in un mese più di quanto chiunque di loro faccia in un anno. Adescare i bassi istinti è sempre stato un affare assai redditizio.}{}{}{}{}
+{286}{Capisco. Quindi non è vero che non ti è permesso frequentare la buona società?}{}{5}{}{130}{re-10}
+{287}{Interessante. Bene, se ti fai da parte, entrerò.}{}{5}{}{295}{}
+{295}{[Posa la mano sul pugnale in un gesto che vorrebbe essere minaccioso, sebbene risulti difficile prenderlo sul serio.] Sono io a decidere chi entra, come ti ho già detto. Non contrariarmi, divento piuttosto sgradevole quando mi adiro.}{[Posa la mano sul pugnale in un gesto che vorrebbe essere minaccioso, sebbene risulti difficile prenderlo sul serio.] Sono io a decidere chi entra, come ti ho già detto. Non contrariarmi, divento piuttosto sgradevole quando mi adiro.}{}{}{}{}
+{296}{Mi è stato detto di venire a trovare il signor Maug. Basta con queste sciocchezze!}{}{5}{}{140}{re-10}
+{297}{D'accordo, qual è il prezzo per entrare?}{}{5}{}{31}{}
+{303}{Divento mentalmente instabile ed eccessivamente violento quando mi arrabbio.}{}{5}{}{140}{re-15}
+{304}{Allora me ne vado per la mia strada.}{}{5}{}{0}{lf1 1}
+{305}{Prego, entra pure.}{Prego, entra pure.}{}{}{}{}

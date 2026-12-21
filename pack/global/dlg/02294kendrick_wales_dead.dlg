@@ -1,0 +1,33 @@
+{1}{A-aiutami, ti prego...}{A-aiutami, ti prego...}{}{}{}{gf2523 1}
+{2}{Signore! Cosa è successo qui?}{}{5}{me 0}{5}{}
+{3}{Kendrick! Cosa è successo qui?}{}{5}{me 1}{5}{}
+{4}{}{}{}{}{}{}
+{5}{Sono stato attaccato... sono stato ferito... fa male, oh dio, fa male...}{Sono stato attaccato... sono stato ferito... fa male, oh dio, fa male...}{}{}{}{}
+{6}{Signore! Chi siete? Come posso aiutarvi?}{}{5}{me 0}{9}{}
+{7}{Kendrick... chi è stato? Chi ti ha attaccato?}{}{5}{me 1}{15}{}
+{8}{}{}{}{}{}{}
+{9}{Io sono Kendrick... Kendrick Wales. F-forse hai s-sentito parlare del l-libro che ho scritto... "La Maledizione di T'sen-Ang"...?}{Io sono Kendrick... Kendrick Wales. F-forse hai s-sentito parlare del l-libro che ho scritto... "La Maledizione di T'sen-Ang"...?}{}{}{}{}
+{10}{Sì, ho letto il libro. Ecco perché sono qui...}{}{5}{}{12}{}
+{11}{}{}{}{}{}{}
+{12}{C-cosa vuoi dire?}{C-cosa vuoi dire?}{}{}{}{}
+{13}{Forse questo non è il momento migliore, ma sto cercando Elmer Burbottom...}{}{5}{}{18}{}
+{14}{}{}{}{}{}{}
+{15}{Non l-so, penso forse fosse un e-elfo... un Elfo S-scuro. La Maledizione, amico mio, è la Maledizione... perché ho pensato di poterla scampare...? [Ti guarda, il suo volto pallido e scavato. Stamorendo.] Cosa ci fai TU qui...?}{Non l-so, penso forse fosse un e-elfo... un Elfo S-scuro. La Maledizione, amico mio, è la Maledizione... perché ho pensato di poterla scampare...? [Ti guarda, il suo volto pallido e scavato. Stamorendo.] Cosa ci fai TU qui...?}{}{}{}{}
+{16}{Forse questo non è il momento migliore, ma sto cercando Elmer Burbottom...}{}{5}{}{18}{}
+{17}{}{}{}{}{}{}
+{18}{Elmer Burbottom? [Sputa sangue.] Perché lo stai cercando?}{Elmer Burbottom? [Sputa sangue.] Perché lo stai cercando?}{}{}{}{}
+{19}{Sembra che sia coinvolto in qualcosa che sto investigando... [Glielo racconti.]}{}{5}{}{21}{}
+{20}{}{}{}{}{}{}
+{21}{[Kendrick ti porge la mano.] Senti, amico... non ho molto tempo... l-l'arma usata contro di me... credo fosse magica... posso sentire la vita che mi abbandona anche o-ora. [Chiude gli occhi, stringendo i denti per il dolore.] Io sono Elmer Burbottom...}{[Kendrick ti porge la mano.] Senti, amica... non ho molto tempo... l'arma usata contro di me... credo fosse magica... posso sentire la vita che mi abbandona anche ora. [Chiude gli occhi, stringendo i denti per il dolore.] Io sono Elmer Burbottom...}{}{}{}{}
+{22}{Voi siete? Non capisco...}{}{5}{}{24}{}
+{23}{}{}{}{}{}{}
+{24}{K-Kendrick Wales è solo il mio pseudonimo... n-non credo che nessuno comprerebbe un l-libro di q-qualcuno di nome Elmer B-burbottom... [Ride, contraendosi.] Sembra così banale, o-ora...}{K-Kendrick Wales è solo il mio pseudonimo... n-non credo che nessuno comprerebbe un l-libro di q-qualcuno di nome Elmer B-burbottom... [Ride, contraendosi.] Sembra così banale, o-ora...}{}{}{}{}
+{25}{E così hai pagato Wesley il maggiordomo per l'informazione?}{}{5}{}{27}{}
+{26}{}{}{}{}{}{}
+{27}{S-sì. E ora sembra che anche la morte di Victor Misk ricada sulla mia testa. Sembra che nessuno di noi possa sfuggire alla M-maledizione... [Ti guarda con paura negli occhi.] Forse nemmeno tu...}{S-sì. E ora sembra che anche la morte di Victor Misk ricada sulla mia testa. Sembra che nessuno di noi possa sfuggire alla M-maledizione... [Ti guarda con paura negli occhi.] Forse nemmeno tu...}{}{}{}{ru 2194}
+{28}{Kendrick, risparmia le forze... vado a cercare aiuto...}{}{5}{}{30}{}
+{29}{}{}{}{}{}{}
+{30}{Mi dispiace, amico mio. N-non credo ci sia nulla da f-fare... per quel che vale, m-mi dispiace. Di' alla vedova Misk che mi dispiace... [Il suo corpo ha delle convulsioni.]}{Mi dispiace, amico mio. N-non credo ci sia nulla da f-fare... per quel che vale, m-mi dispiace. Di' alla vedova Misk che mi dispiace... [Il suo corpo ha delle convulsioni.]}{}{}{}{}
+{31}{Kendrick! Tieniti forte!}{}{5}{}{-2}{}
+{32}{}{}{}{}{}{}
+{33}{[Muore.]}{[Muore.]}{}{}{}{}

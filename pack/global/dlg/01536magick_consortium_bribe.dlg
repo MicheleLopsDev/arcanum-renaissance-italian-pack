@@ -1,0 +1,20 @@
+{1}{Saluti, signore. Ha un po' di tempo per una breve conversazione?}{Saluti, signora. Ha un po' di tempo per una breve conversazione?}{}{}{}{}
+{2}{Naturalmente...}{}{5}{}{5}{}
+{3}{No... devo andare immediatamente nelle stanze dei consiglieri...}{}{5}{}{9}{}
+{5}{[Sorride, offrendo la mano. È leggermente umida.] Sembra che Tarant abbia scelto bene il suo rappresentante. Un buon negoziatore deve conoscere TUTTI i problemi. Io rappresento il Consorzio della Magia qui a Caladon...}{[Sorride, offrendo la mano. È leggermente umida.] Sembra che Tarant abbia scelto bene il suo rappresentante. Un buon negoziatore deve conoscere TUTTI i problemi. Io rappresento il Consorzio della Magia qui a Caladon...}{}{}{}{}
+{6}{Come posso esserle utile?}{}{5}{}{-12}{}
+{9}{È un vero peccato, signore. Sono sicuro che sarebbe molto interessato a ciò che ho da dire...}{È un vero peccato, signora. Sono sicuro che sarebbe molto interessata a ciò che ho da dire...}{}{}{}{}
+{10}{Beh, forse solo per pochi istanti...}{}{5}{}{5}{}
+{11}{Te l'ho detto... non ho tempo per cose del genere...}{}{5}{}{13}{}
+{13}{Naturalmente, naturalmente. Tornate qui prima di entrare nelle stanze dei consiglieri se cambiate idea...}{Naturalmente, naturalmente. Tornate qui prima di entrare nelle stanze dei consiglieri se cambiate idea...}{}{}{}{}
+{16}{[Ti studia un momento, facendo una constatazione. Avverti un leggero formicolio sulla pelle.] Mi dispiace... sembra che non abbiate alcuna affinità con la magia, né siate amico delle sue vie. Credo che non abbiamo più nulla di cui parlare, signore.}{[Ti studia un momento, facendo una constatazione. Avverti un leggero formicolio sulla pelle.] Mi dispiace... sembra che non abbiate alcuna affinità con la magia, né siate amico delle sue vie. Credo che non abbiamo più nulla di cui parlare, signora.}{}{}{}{}
+{17}{E:}{}{5}{}{0}{lf2 1}
+{19}{[Ti studia un momento, facendo una constatazione. Avverti un leggero formicolio sulla pelle.] Sì... vedo che siete davvero un amico della magia. Visto che Tarant è una città così influente nel Regno Unito, potete comprendere perché gli utilizzatori di magia possano essere preoccupati per l'esito dei negoziati...}{[Ti studia un momento, facendo una constatazione. Avverti un leggero formicolio sulla pelle.] Sì... vedo che siete davvero un amico della magia. Visto che Tarant è una città così influente nel Regno Unito, potete comprendere perché gli utilizzatori di magia possano essere preoccupati per l'esito dei negoziati...}{}{}{}{}
+{20}{Certamente. Come posso aiutare?}{}{5}{}{22}{}
+{22}{Ebbene, dovete solo assicurarvi che agli utilizzatori di magia vengano concesse particolari considerazioni e agevolazioni entro le mura cittadine. Se ciò è delineato nell'accordo, saremmo ben felici di pagarvi una... parcella da consulente... di, oh, diciamo 500 monete d'oro...}{Ebbene, dovete solo assicurarvi che agli utilizzatori di magia vengano concesse particolari considerazioni e agevolazioni entro le mura cittadine. Se ciò è delineato nell'accordo, saremmo ben felici di pagarvi una... parcella da consulente... di, oh, diciamo 500 monete d'oro...}{}{}{}{gf2231 1}
+{23}{Un'offerta interessante. Ci farò un pensieriero...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Se avrete successo, sarò qui quando i procedimenti saranno conclusi...}{Se avrete successo, sarò qui quando i procedimenti saranno conclusi...}{}{}{}{}
+{27}{Ben fatto, signore! Il Consorzio della Magia vi ringrazia. [Ti porge una grassa borsa d'oro.] 500, come concordato? Buona giornata, signore...}{Ben fatto, signora! Il Consorzio della Magia vi ringrazia. [Ti porge una grassa borsa d'oro.] 500, come concordato? Buona giornata, signora...}{}{}{}{$$500}
+{28}{Grazie, e buona giornata...}{}{5}{}{0}{lf3 1}
+{30}{Siete veramente un amico della magia, signore...}{Siete veramente un amico della magia, signora...}{}{}{}{}
+{32}{[L'uomo sembra ignorarti.]}{[L'uomo sembra ignorarti.]}{}{}{}{}

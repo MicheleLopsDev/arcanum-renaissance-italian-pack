@@ -1,0 +1,140 @@
+{1}{[Questa figura oscura e minacciosa si gira lentamente per guardarvi. I suoi lineamenti bestiali in qualche modo accentuano la sua statura nobile, anziché sminuirla come ci si aspetterebbe.] Dunque. Hanno finalmente mandato qualcuno a uccidermi, eh?}{[Questa figura oscura e minacciosa si gira lentamente per guardarvi. I suoi lineamenti bestiali in qualche modo accentuano la sua statura nobile, anziché sminuirla come ci si aspetterebbe.] Dunque. Hanno finalmente mandato qualcuno a uccidermi, eh?}{}{}{}{ }
+{2}{Sono qui per convincervi ad arrendervi.}{}{5}{qa1145 1}{15}{ }
+{3}{Sono qui per portarvi un messaggio da parte del signor Babcock.}{}{5}{qa1146 1}{275}{ }
+{4}{Io qui parlo tu dare capo.}{}{-4}{qa1145 1}{165}{ }
+{5}{No, sono qui per unirmi alla vostra causa.}{}{5}{}{225}{ }
+{15}{Arrendersi? Consegnare il mio destino nelle mani di quegli oppressori ottusi? Improbabile. Anche se dovessi sopravvivere all'esperienza, cosa di cui dubito, non servirebbe a cambiare la condizione dei miei fratelli. Dobbiamo farci sentire.}{Arrendersi? Consegnare il mio destino nelle mani di quegli oppressori ottusi? Improbabile. Anche se dovessi sopravvivere all'esperienza, cosa di cui dubito, non servirebbe a cambiare la condizione dei miei fratelli. Dobbiamo farci sentire.}{}{}{}{ }
+{16}{Ci sono dei giornalisti la fuori, potete parlare con loro.}{}{5}{}{25}{ }
+{17}{Wheeler non oserebbe uccidervi davanti alla folla là fuori.}{}{5}{}{35}{ }
+{25}{Naturalmente, che idea magnifica! Quelli sciacalli stamperanno qualsiasi cosa pur di vendere un giornale, persino i deliri di un mezzorco folle. Dopo che Wheeler ha massacrato l'ultimo gruppo di manifestanti, c'è stata un'ondata di sostegno per noi, sebbene piccola. Ma qualsiasi forma di sostegno era inaudita prima di quell'incidente.}{Naturalmente, che idea magnifica! Quelli sciacalli stamperanno qualsiasi cosa pur di vendere un giornale, persino i deliri di un mezzorco folle. Dopo che Wheeler ha massacrato l'ultimo gruppo di manifestanti, c'è stata un'ondata di sostegno per noi, sebbene piccola. Ma qualsiasi forma di sostegno era inaudita prima di quell'incidente.}{}{}{}{ }
+{26}{Sono certo che la stampa si schiererebbe a sostegno della tua causa.}{}{5}{}{55}{ }
+{27}{Potreste fare fare la figura dello sciocco a Wheeler davanti alla stampa.}{}{5}{}{65}{ }
+{35}{Wheeler! Certo che lo farebbe. E i giornali si congratulerebbero con lui per aver eliminato una minaccia per la società. Adorano costruire cattivi ed eroi, indipendentemente da quale sia la verità.}{Wheeler! Certo che lo farebbe. E i giornali si congratulerebbero con lui per aver eliminato una minaccia per la società. Adorano costruire cattivi ed eroi, indipendentemente da quale sia la verità.}{}{}{}{ }
+{36}{No, è stato Wheeler a suggerire di parlare con la stampa.}{}{5}{}{45}{ }
+{37}{Fatelo passare per un povero sciocco agli occhi della stampa, allora.}{}{5}{}{65}{ }
+{45}{Sei davvero così ingenuo? Questa è tutta una messinscena per attirarmi allo scoperto e, stampa o non stampa, Wheeler ha intenzione di uccidermi. [Avanza verso di te con aria minacciosa.] L'unica domanda che mi pongo è se tu sia entrato qui consapevolmente per tendermi una trappola.}{Sei davvero così ingenuo? Questa è tutta una messinscena per attirarmi allo scoperto e, stampa o non stampa, Wheeler ha intenzione di uccidermi. [Avanza verso di te con aria minacciosa.] L'unica domanda che mi pongo è se tu sia entrato qui consapevolmente per tendermi una trappola.}{}{}{}{ }
+{46}{Lo giuro, non ne avevo idea. Stavo solo cercando di aiutare.}{}{5}{}{95}{ }
+{47}{Oh, ero entrato con l'intenzione di uccidervi. Stavo solo giocando con voi.}{}{5}{}{0}{fl 405 ,co}
+{55}{Non sostengono alcuna causa! Non hanno alcun punto di vista, se non quello che venderà giornali quel giorno. Preferirebbero riferire di me crivellato di colpi per strada piuttosto che stampare ciò che ho da dire. Anzi, credo che mi preferirebbero morto per strada, è più drammatico.}{Non sostengono alcuna causa! Non hanno alcun punto di vista, se non quello che venderà giornali quel giorno. Preferirebbero riferire di me crivellato di colpi per strada piuttosto che stampare ciò che ho da dire. Anzi, credo che mi preferirebbero morto per strada, è più drammatico.}{}{}{}{ }
+{56}{Non ci credo. La gente preferirebbe udire la verità.}{}{5}{}{45}{ }
+{57}{E se invece potessi far fare a Wheeler la figura dello sciocco?}{}{5}{}{65}{ }
+{58}{Un Wheeler morto sarebbe più drammatico. Questo attirerebbe l'attenzione della gente.}{}{5}{}{105}{ }
+{65}{E non sarebbe un'impresa ardua. È un buffone, nella migliore delle ipotesi. Questa idea comincia a incuriosirmi, devo ammetterlo.}{E non sarebbe un'impresa ardua. È un buffone, nella migliore delle ipotesi. Questa idea comincia a incuriosirmi, devo ammetterlo.}{}{}{}{ }
+{66}{Il contrasto tra le vostre opinioni e quelle di Wheeler influenzerebbe la gente.}{}{5}{}{75}{ }
+{75}{[Un largo sorriso gli fiorisce sul volto.] Non so se sia vero, le convinzioni della gente sono difficili da smuovere. La verità c'entra ben poco. No, ciò che mi interessa è far fare a Wheeler la figura dello sciocco. Se riuscissi a indurre la gente a mettere in dubbio le sue capacità di Capitano della Guardia, inizierebbero anche a mettere in dubbio i suoi sostenitori nel consiglio...}{[Un largo sorriso gli fiorisce sul volto.] Non so se sia vero, le convinzioni della gente sono difficili da smuovere. La verità c'entra ben poco. No, ciò che mi interessa è far fare a Wheeler la figura dello sciocco. Se riuscissi a indurre la gente a mettere in dubbio le sue capacità di Capitano della Guardia, inizierebbero anche a mettere in dubbio i suoi sostenitori nel consiglio...}{}{}{}{ }
+{76}{Esattamente.}{}{5}{}{85}{ }
+{85}{Credo che mi abbiate convinto, signore. Lo farò.}{Credo che mi abbiate convinta, signora. Lo farò.}{}{}{}{gf2441 1 }
+{86}{Lasciate che vada a dire a Wheeler che uscirete pacificamente.}{}{5}{}{0}{ }
+{95}{Allora filate via. Dite a Wheeler che non intendo uscire, dovrà venire qui a prendermi. E morirà nel tentativo.}{Allora filate via. Dite a Wheeler che non intendo uscire, dovrà venire qui a prendermi. E morirà nel tentativo.}{}{}{}{gf2442 1}
+{96}{Ho un'idea migliore, uccidiamoli tutti!}{}{5}{}{105}{ }
+{104}{Capisco. Consegnerò il vostro messaggio. Buona giornata.}{}{5}{}{0}{ }
+{105}{Cosa? Siete pazzo?}{Cosa? Siete pazzo?}{}{}{}{ }
+{106}{Sapete che vi uccideranno se ne avranno l'occasione.}{}{5}{}{115}{ }
+{107}{Questi stolti tronfi non ascolteranno mai la ragione. Dico che devono morire!}{}{5}{}{145}{ }
+{108}{Stavo solo scherzando.}{}{5}{lf2 1}{245}{ }
+{115}{Vorreste forse spingermi a testa bassa incontro a morte certa? A cosa servirebbe?}{Vorreste forse spingermi a testa bassa incontro a morte certa? A cosa servirebbe?}{}{}{}{ }
+{116}{Morire come un animale in gabbia otterrebbe ancora meno.}{}{5}{}{125}{ }
+{117}{Non so. Ma sarebbe divertente.}{}{5}{}{145}{ }
+{125}{Non andartene docile in quella buona notte e tutto il resto, eh? Immagino sia meglio poter scegliere il modo in cui morire anziché vederselo imporre. Ma che ne sarà delle vite innocenti che andranno perdute?}{Non andartene docile in quella buona notte e tutto il resto, eh? Immagino sia meglio poter scegliere il modo in cui morire anziché vederselo imporre. Ma che ne sarà delle vite innocenti che andranno perdute?}{}{}{}{ }
+{126}{Innocenti?! Hanno forse fatto qualcosa per fermare Wheeler?}{}{5}{}{215}{ }
+{134}{Suppongo abbiate ragione. Dimenticate che l'abbia detto.}{}{5}{}{155}{ }
+{135}{[Un odio feroce comincia a divampare nei suoi occhi.] Venti dei miei uomini. Uccisi. Nessuna ritorsione, nessun rimorso... avete ragione, signore. Tarant muore stanotte!}{[Un odio feroce comincia a divampare nei suoi occhi.] Venti dei miei uomini. Uccisi. Nessuna ritorsione, nessun rimorso... avete ragione, signora. Tarant muore stanotte!}{}{}{}{gf2758 1, rp1043, gf2627 0, fp }
+{136}{Faremo pagare quei bastardi!}{}{5}{}{0}{gf2443 1, fl 450}
+{137}{Noi ammazzare gente!}{}{-4}{}{0}{gf2443 1, fl 450}
+{145}{Siete un pazzo furioso! Andatevene, non ho bisogno di gente come voi qui intorno che tenta di scatenare una sommossa. Addio.}{Siete un pazzo furioso! Andatevene, non ho bisogno di gente come voi qui intorno che tenta di scatenare una sommossa. Addio.}{}{}{}{lf1 1 }
+{146}{Nessuno mi parla in questo modo! Muori, sciocco!}{}{5}{}{0}{fl 405 ,co}
+{154}{Addio, allora.}{}{5}{}{0}{ }
+{155}{È dimenticato. Vi prego, lasciatemi in pace, devo pianificare la mia prossima mossa.}{È dimenticato. Vi prego, lasciatemi in pace, devo pianificare la mia prossima mossa.}{}{}{}{ }
+{156}{Allora me ne vado.}{}{5}{}{0}{lf2 1 }
+{165}{Perché hanno mandato un imbecille qui dentro a parlarmi?}{Perché hanno mandato un imbecille qui dentro a parlarmi?}{}{}{}{ }
+{166}{Io non essere imbecille. Io parlare bene. Tu arrendere adesso?}{}{-4}{}{175}{ }
+{167}{Io no piace tu chiamare me così. Io fare male adesso.}{}{-4}{}{0}{fl 405 ,co}
+{175}{Wheeler deve considerarmi uno sciocco tanto quanto voi, se vi ha mandato qui a convincermi ad arrendermi.}{Wheeler deve considerarmi uno sciocco tanto quanto voi, se vi ha mandato qui a convincermi ad arrendermi.}{}{}{}{ }
+{176}{Eh? Io convinciuto te?}{}{-4}{}{185}{ }
+{185}{No, non lo siete. Il vostro amico Wheeler vi ha mandato qui a morire, ve ne rendete conto, vero?}{No, non lo siete. Il vostro amico Wheeler vi ha mandato qui a morire, ve ne rendete conto, vero?}{}{}{}{ }
+{186}{Io no piace guaritore.}{}{-4}{}{195}{ }
+{187}{Meno male. Io uccidere prima te.}{}{-4}{}{0}{fl 405 ,co}
+{194}{Va bene. Io andare.}{}{-4}{}{0}{ }
+{195}{Neanch'io, amico, neanch'io. Lo ucciderei, se ne avessi l'occasione, a dire il vero. Ha ucciso venti dei miei, senza pietà, non molto tempo fa.}{Neanch'io, amico, neanch'io. Lo ucciderei, se ne avessi l'occasione, a dire il vero. Ha ucciso venti dei miei, senza pietà, non molto tempo fa.}{}{}{}{ }
+{196}{Noi andare ad ammazzarlo adesso?}{}{-4}{}{205}{ }
+{197}{Io va via.}{}{-4}{}{0}{ }
+{205}{Non vorrei altro, ma ci sono vite innocenti a cui pensare.}{Non vorrei altro, ma ci sono vite innocenti a cui pensare.}{}{}{}{ }
+{206}{Innocenza? Loro aiutare quando weebler uccidere tu amici?}{}{-4}{}{215}{ }
+{215}{No, no, non l'hanno fatto. [Digrigna i denti.] Sono rimasti a guardare.}{No, no, non l'hanno fatto. [Digrigna i denti.] Sono rimasti a guardare.}{}{}{}{ }
+{216}{Credo sia giunto il momento che sentano il vostro dolore.}{}{5}{}{135}{ }
+{217}{Loro mandare bel fiore perché dispiaciuti?}{}{-4}{}{135}{ }
+{225}{Cosa? Dovrei credere che volete schierarvi con gli orchi?}{Cosa? Dovrei credere che volete schierarvi con gli orchi?}{}{}{}{ }
+{226}{Dopotutto, sono mezzorco.}{}{5}{ra7}{235}{ }
+{227}{La vostra condizione mi tocca nel profondo.}{}{5}{ra-7}{255}{ }
+{234}{No, ho fatto un errore. Me ne andro.}{}{5}{}{0}{ }
+{235}{Lo so, ma la maggior parte dei mezzorchi cerca di stare il più lontano possibile dagli orchi puri. Si vergognano delle proprie origini. Mi scalda il cuore vedere qualcuno disposto a farsi guardare dall'alto in basso insieme al resto di noi.}{Lo so, ma la maggior parte dei mezzorchi cerca di stare il più lontano possibile dagli orchi puri. Si vergognano delle proprie origini. Mi scalda il cuore vedere qualcuno disposto a farsi guardare dall'alto in basso insieme al resto di noi.}{}{}{}{ }
+{236}{Non sono qui per farmi guardare dall'alto in basso, sono qui per uccidere i nostri nemici!}{}{5}{}{105}{lf2 1 }
+{237}{Qual è il vostro piano?}{}{5}{}{265}{ }
+{245}{Per cosa siete qui allora?}{Per cosa siete qui allora?}{}{}{}{ }
+{246}{Sono qui per convincervi ad arrendervi.}{}{5}{qa1145 1}{15}{ }
+{247}{Sono qui per portarvi un messaggio da parte del signor Babcock.}{}{5}{qa1146 1, qb1146 6}{275}{ }
+{254}{}{}{}{}{}{ }
+{255}{Vi parla?! Che cosa dice? Che stiamo combattendo una battaglia senza speranza? Che non verremo mai trattati con rispetto? Nessuno si unisce agli orchi volontariamente: perché siete davvero qui?}{Vi parla?! Che cosa dice? Che stiamo combattendo una battaglia senza speranza? Che non verremo mai trattati con rispetto? Nessuno si unisce agli orchi volontariamente: perché siete davvero qui?}{}{}{}{ }
+{256}{Sono qui per convincervi ad arrendervi.}{}{5}{qa1145 1}{15}{ }
+{257}{Sono qui per portarvi un messaggio da parte del signor Babcock.}{}{5}{qa1146 1, qb1146 6}{275}{ }
+{264}{Sono qui per aiutarvi a radere al suolo Tarant!}{}{5}{}{105}{lf2 1 }
+{265}{Tristemente, non ce n'è molto. Speravo di trattare in silenzio con il proprietario, magari costruire una sorta di intesa tra di noi, ma aveva ascoltato troppo il veleno sputato dai predicatori d'odio ed è fuggito quando mi ha visto. Sfortunatamente, Wheeler era nei paraggi e si è presentato con le sue guardie, trasformando tutto in un altro "incidente".}{Tristemente, non ce n'è molto. Speravo di trattare in silenzio con il proprietario, magari costruire una sorta di intesa tra di noi, ma aveva ascoltato troppo il veleno sputato dai predicatori d'odio ed è fuggito quando mi ha visto. Sfortunatamente, Wheeler era nei paraggi e si è presentato con le sue guardie, trasformando tutto in un altro "incidente".}{}{}{}{ }
+{266}{Sembra che sia giunto il momento di una rivolta armata.}{}{5}{}{105}{lf2 1 }
+{267}{La resa potrebbe essere la vostra unica opzione.}{}{5}{qa1145 1}{15}{ }
+{268}{Il signor Babcock ha un'idea che vorrebbe prendeste in considerazione.}{}{5}{qa1146 1, qb1146 6}{275}{ }
+{275}{Babcock? Che cosa vuole? Crede ancora che possiamo ottenere dei diritti attraverso il sistema?}{Babcock? Che cosa vuole? Crede ancora che possiamo ottenere dei diritti attraverso il sistema?}{}{}{}{ }
+{276}{Sì. Ha ideato un modo per farvi ottenere il diritto di sindacalizzazione.}{}{5}{}{285}{ }
+{285}{Perché dovrei ascoltarlo? O voi, del resto?}{Perché dovrei ascoltarlo? O voi, del resto?}{}{}{}{ }
+{286}{Potete continuare a nascondervi nelle fabbriche, suppongo...}{}{5}{}{295}{ }
+{287}{È un brav'uomo che vuole soltanto aiutarti.}{}{5}{}{365}{ }
+{295}{Touche! Il vostro ingegno vi serve bene e avete davvero ragione. Che cosa sta vendendo Babcock, stavolta?}{Touche! Il vostro ingegno vi serve bene e avete davvero ragione. Che cosa sta vendendo Babcock, stavolta?}{}{}{}{ }
+{296}{Vuole portare il tuo caso in tribunale.}{}{5}{lf10 0}{305}{ }
+{297}{Qualcosa che vi metta legalmente al di fuori della portata di Wheeler.}{}{5}{}{325}{ }
+{298}{Vuole portare il tuo caso in tribunale.}{}{5}{lf10 1}{375}{ }
+{305}{Non credo proprio. Le leggi sono tutte contro di noi e, quando si dimostra che non lo sono, i tribunali trovano sempre il modo di approvare nuove leggi per continuare a opprimerci.}{Non credo proprio. Le leggi sono tutte contro di noi e, quando si dimostra che non lo sono, i tribunali trovano sempre il modo di approvare nuove leggi per continuare a opprimerci.}{}{}{}{ }
+{306}{Il signor Babcock è una persona colta. Dovreste fidarvi di lui.}{}{5}{}{315}{ }
+{307}{Bisogna ingannare il tribunale affinché emetta una sentenza a vostro favore.}{}{5}{}{385}{lf10 1 }
+{315}{Ne ho abbastanza delle vostrevaneggiamenti. A dire il vero, ne avevo già abbastanza l'ultima volta che ho parlato con Babcock. Vi prego, lasciatemi in pace.}{Ne ho abbastanza delle vostrevaneggiamenti. A dire il vero, ne avevo già abbastanza l'ultima volta che ho parlato con Babcock. Vi prego, lasciatemi in pace.}{}{}{}{qu1146 6 }
+{316}{Va bene, me ne vado.}{}{5}{}{0}{ }
+{325}{Mmmm. Va bene, hai la mia attenzione. Sarebbe immensamente gratificante usare la legge contro Wheeler per una volta, invece del contrario.}{Mmmm. Va bene, hai la mia attenzione. Sarebbe immensamente gratificante usare la legge contro Wheeler per una volta, invece del contrario.}{}{}{}{ }
+{326}{Vuole far riconoscere i tuoi diritti di persona per metà umana.}{}{5}{}{335}{ }
+{335}{Capisco. Se viene fatto con sufficiente abilità, potrebbe funzionare... e poi cosa?}{Capisco. Se viene fatto con sufficiente abilità, potrebbe funzionare... e poi cosa?}{}{}{}{ }
+{336}{Una volta che avrà dimostrato che avete diritti, potrete creare un sindacato...}{}{5}{}{345}{ }
+{345}{Per una volta il vecchio Babcock potrebbe aver colto nel segno.}{Per una volta il vecchio Babcock potrebbe aver colto nel segno.}{}{}{}{ }
+{346}{Ha detto che Wheeler ti ucciderà di certo se ne avrà l'occasione.}{}{5}{}{355}{ }
+{355}{Di' a Babs di non preoccuparsi, ce ne andremo sgusciando via qui sotto la copertura della notte. Mi ricongiungerò con lui più tardi per tramare l'umiliazione di Wheeler, tra le altre cose. Vi ringrazio per avermi recapitato questo messaggio.}{Di' a Babs di non preoccuparsi, ce ne andremo sgusciando via qui sotto la copertura della notte. Mi ricongiungerò con lui più tardi per tramare l'umiliazione di Wheeler, tra le altre cose. Vi ringrazio per avermi recapitato questo messaggio.}{}{}{}{fp }
+{356}{Non c'è di che.}{}{5}{}{0}{gf2433 1, np1270 1 }
+{365}{È un buonista dalla volontà debole che ci ha scelti come sua ultima causa. Non è un uomo che incute rispetto, e sono stanco dei suoi piani inutili.}{È un buonista dalla volontà debole che ci ha scelti come sua ultima causa. Non è un uomo che incute rispetto, e sono stanco dei suoi piani inutili.}{}{}{}{ }
+{366}{In quanto membro del consiglio, gode del rispetto dei tribunali.}{}{5}{}{375}{ }
+{367}{I suoi piani sono un po' migliori dei tuoi, al momento.}{}{5}{}{295}{lf10 1 }
+{375}{Non potete essere serio! I tribunali sono tutti contro di noi e creano nuove leggi ogni giorno per continuare a opprimerci! Ne ho abbastanza dei vostri vaneggiamenti. A dire il vero, ne avevo già abbastanza l'ultima volta che ho parlato con Babcock. Vi prego, lasciatemi in pace.}{Non potete essere serio! I tribunali sono tutti contro di noi e creano nuove leggi ogni giorno per continuare a opprimerci! Ne ho abbastanza dei vostri vaneggiamenti. A dire il vero, ne avevo già abbastanza l'ultima volta che ho parlato con Babcock. Vi prego, lasciatemi in pace.}{}{}{}{qu1146 6 }
+{376}{Va bene, me ne vado.}{}{5}{}{0}{ }
+{385}{Ah! Se si potesse far accadere una cosa simile, ci avrebbero davvero consegnato un'arma efficacissima.}{Ah! Se si potesse far accadere una cosa simile, ci avrebbero davvero consegnato un'arma efficacissima.}{}{}{}{ }
+{386}{Vi metterebbe anche legalmente al di fuori della portata di Wheeler.}{}{5}{}{325}{ }
+{387}{Quindi, ovviamente, è giunto il momento di mettere il vostro destino nelle mani del tribunale.}{}{5}{}{395}{ }
+{395}{Ho detto "se si potesse fare in modo che accada". Non credo che accadrà mai. E finché non crederò che esista un tribunale degno della mia fiducia, non permetterò mai di essere condotto davanti a uno di essi. Ne ho abbastanza della nostra discussione. Mi sembra ovvio che la vostra intenzione sia di portarmi davanti alla corte, e non se ne parla affatto. Addio.}{Ho detto "se si potesse fare in modo che accada". Non credo che accadrà mai. E finché non crederò che esista un tribunale degno della mia fiducia, non permetterò mai di essere condotto davanti a uno di essi. Ne ho abbastanza della nostra discussione. Mi sembra ovvio che la vostra intenzione sia di portarmi davanti alla corte, e non se ne parla affatto. Addio.}{}{}{}{qu1146 6 }
+{396}{Va bene, me ne vado.}{}{5}{}{0}{ }
+{405}{Bravo, signore! Hai almeno la decenza di affrontarmi a viso aperto e non spararmi alle spalle. Ciò non mi impedirà comunque di toglierti la vita.}{Brava, signora! Hai almeno la decenza di affrontarmi a viso aperto e non spararmi alle spalle. Ciò non mi impedirà comunque di toglierti la vita.}{}{}{}{ }
+{410}{Sì, che c'è adesso?}{Sì, che c'è adesso?}{}{}{}{ }
+{411}{Dobbiamo uccidere i totalitari per liberarci!}{}{5}{}{105}{ }
+{414}{Niente, devo andare.}{}{5}{}{0}{ }
+{415}{Non ho bisogno di ascoltarvi mentre cercate di far uccidere me o i miei amici in una corsa suicida verso la gloria. Addio.}{Non ho bisogno di ascoltarvi mentre cercate di far uccidere me o i miei amici in una corsa suicida verso la gloria. Addio.}{}{}{}{ }
+{420}{Hai detto a Wheeler che ho deciso di arrendermi?}{Hai detto a Wheeler che ho deciso di arrendermi?}{}{}{}{ }
+{421}{Non ancora.}{}{5}{}{0}{ }
+{425}{Stiamo ancora aspettando il momento opportuno per svignarcela da qui inosservati. Grazie per il vostro aiuto.}{Stiamo ancora aspettando il momento opportuno per svignarcela da qui inosservati. Grazie per il vostro aiuto.}{}{}{}{ }
+{430}{Ve l'ho già detto, non mi arrenderò!}{Ve l'ho già detto, non mi arrenderò!}{}{}{}{ }
+{431}{Ho un'idea migliore. Una ribellione armata!}{}{5}{}{105}{ }
+{434}{D'accordo, allora me ne vado.}{}{5}{}{0}{ }
+{435}{[Questa figura oscura e minacciosa si gira lentamente per guardarvi. I suoi lineamenti bestiali in qualche modo accentuano la sua statura nobile, anziché sminuirla come ci si aspetterebbe.] Che cosa ci fate qui?}{[Questa figura oscura e minacciosa si gira lentamente per guardarvi. I suoi lineamenti bestiali in qualche modo accentuano la sua statura nobile, anziché sminuirla come ci si aspetterebbe.] Che cosa ci fate qui?}{}{}{}{ }
+{436}{Non lo so?}{}{5}{}{0}{fl 445 ,co}
+{437}{Sono qui per uccidervi.}{}{5}{}{0}{fl 405 ,co}
+{438}{Io, uhm, sono qui per errore.}{}{5}{}{0}{fl 445 ,co}
+{445}{Cane bugiardo! So che Wheeler vi ha mandato qui per uccidermi!}{Troia bugiarda! So che Wheeler vi ha mandato qui per uccidermi!}{}{}{}{ }
+{450}{Morte ai porci borghesi!}{Morte ai porci borghesi!}{}{}{}{ }
+{460}{Vi ho detto che non voglio avere nulla a che fare con Babcock, né con voi, del resto. Addio.}{Vi ho detto che non voglio avere nulla a che fare con Babcock, né con voi, del resto. Addio.}{}{}{}{ }
+{470}{[Un odio feroce comincia a divampare nei suoi occhi mentre urla:] Avete sentito, ragazzi?! Tarant muore stanotte!}{[Un odio feroce comincia a divampare nei suoi occhi mentre urla:] Avete sentito, ragazzi?! Tarant muore stanotte!}{}{}{}{gf2758 1, rp1043, gf2627 0, fp }
+{471}{Concordo! Che le strade scorrano di sangue!}{}{5}{}{0}{gf2443 1, fl 450}
+{472}{Uccidi! Uccidi! Uccidi! Uccidi! Uccidi! Uccidi! Uccidi! Uccidi! Uccidi! Uccidi! Uccidi!}{}{-4}{}{0}{gf2443 1, fl 450}
+{480}{Sì? Di che si tratta?}{Sì? Di che si tratta?}{}{}{}{ }
+{481}{Wheeler e le sue guardie sono morti!!}{}{5}{}{470}{ }
+{482}{Io ammazzato tizio Wheeler!}{}{-4}{}{470}{ }

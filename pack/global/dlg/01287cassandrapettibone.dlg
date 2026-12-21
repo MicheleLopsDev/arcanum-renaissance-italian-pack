@@ -1,0 +1,231 @@
+{1}{[Questa bella ed elegantemente vestita donna lancia un'occhiata circospetta attorno prima di rivolgersi a voi con un sussurro.] Scusate la mia sfacciataggine, signore, ma non ho potuto fare a meno di sentire la vostra recente richiesta di lavoro al connestabile.}{[Questa bella ed elegantemente vestita donna lancia un'occhiata circospetta attorno prima di rivolgersi a voi con un sussurro.] Scusate la mia sfacciataggine, signorina, ma non ho potuto fare a meno di sentire la vostra recente richiesta di lavoro al connestabile.}{}{}{}{ }
+{2}{Esatto, sto cercando un impiego remunerativo.}{}{5}{gf2118 0}{280}{ }
+{3}{Sì sì. Io cerco lavoro.}{}{-4}{gf2118 0}{30}{ }
+{4}{Lasciami in pace, svitata.}{}{5}{}{283}{re -10 }
+{5}{Tu stupida brutta donna.}{}{-4}{}{283}{re -10 }
+{6}{Esatto, sto cercando un impiego remunerativo.}{}{5}{gf2118 1}{310}{ }
+{7}{Sì sì. Io cerco lavoro.}{}{-4}{gf2118 1}{330}{ }
+{15}{[Questa bella ed elegantemente vestita donna lancia un'occhiata circospetta attorno prima di rivolgersi a voi con un sussurro.] Mi scusi, signore, di solito non mi mischio con quelli del vostro... [arriccia il naso in un involontario disgusto]... tipo, ma non ho potuto fare a meno di sentire la vostra recente richiesta di lavoro al connestabile.}{[Questa bella ed elegantemente vestita donna lancia un'occhiata circospetta attorno prima di rivolgersi a voi con un sussurro.] Mi scusi, signorina, di solito non mi mischio con quelli del vostro... [arriccia il naso in un involontario disgusto]... tipo, ma non ho potuto fare a meno di sentire la vostra recente richiesta di lavoro al connestabile.}{}{}{}{ }
+{16}{Esatto, sto cercando un impiego remunerativo.}{}{5}{gf2118 0}{280}{ }
+{17}{Gradirei che cambiasse tono con me, donna.}{}{5}{ch12, gf2118 0}{27}{ }
+{18}{È un brutto atteggiamento per una brutta donna.}{}{5}{ch-11}{283}{re -10 }
+{19}{Sì sì. Io cerco lavoro.}{}{-4}{gf2118 0}{30}{ }
+{20}{Tu stupida brutta donna.}{}{-4}{}{283}{re -10 }
+{21}{Esatto, sto cercando un impiego remunerativo.}{}{5}{gf2118 1}{310}{ }
+{22}{Sì sì. Io cerco lavoro.}{}{-4}{gf2118 1}{330}{ }
+{23}{Gradirei che cambiasse tono con me, donna.}{}{5}{ch12, gf2118 1}{320}{ }
+{25}{Ma io... io... brutto, maleducato zoticone! Buona giornata a voi, signore!}{Ma io... io... brutta, maleducata sgualdrina! Buona giornata a voi, signora!}{}{}{}{lf2 1 }
+{26}{Non possiamo parlare qui. Per favore, incontrateci a casa mia più tardi, e vi metterò al corrente delle mie necessità. Vivo qui dietro l'angolo, in Lungsten Road. Buona giornata.}{Non possiamo parlare qui. Per favore, incontrateci a casa mia più tardi, e vi metterò al corrente delle mie necessità. Vivo qui dietro l'angolo, in Lungsten Road. Buona giornata.}{}{}{}{lf1 1, gf2119 0 }
+{27}{[Arrossisce.] Oh, vi prego di perdonarmi, buon signore. Non avevo compreso... uhm... il vostro rango, vi ho scambiato per uno delle classi inferiori.}{[Arrossisce.] Oh, vi prego di perdonarmi, buona signora. Non avevo compreso... uhm... il vostro rango, vi ho scambiata per una delle classi inferiori.}{}{}{}{ }
+{28}{Non preoccupatevi. Mi stavate offrendo un lavoro?}{}{5}{}{280}{ }
+{29}{Stammi a sentire, grottesca megera. Non voglio saperne delle tue sciocchezze.}{}{5}{}{283}{re -10 }
+{30}{Oh, cielo. Non mi ero resa conto che foste un imbecille. Beh, forse potreste comunque aiutare. Incontrateci a casa mia più tardi. Vivo all'angolo tra Lungsten Road e Pickwick Alley.}{Oh, cielo. Non mi ero resa conto che foste un imbecille. Beh, forse potreste comunque aiutare. Incontrateci a casa mia più tardi. Vivo all'angolo tra Lungsten Road e Pickwick Alley.}{}{}{}{ }
+{31}{Io aiuta! Io aiuta!}{}{-4}{}{280}{ }
+{32}{Io no imbecille. Tu imbecille.}{}{-4}{}{283}{re-10 }
+{33}{Non ho parole per lei, ripugnante lumacone!}{Non ho parole per lei, volgare sgualdrina!}{}{}{}{ }
+{34}{Bene, è qui. Ho bisogno di sapere se sa usare discrezione. Ho una faccenda molto importante da far sbrigare, ma nessuno deve saperne nulla.}{Bene, è qui. Ho bisogno di sapere se sa usare discrezione. Ho una faccenda molto importante da far sbrigare, ma nessuno deve saperne nulla.}{}{}{}{ }
+{35}{La mia discrezione dipende da cosa mi state chiedendo, signorina...?}{}{5}{}{40}{ }
+{36}{Io no schifoso. Io bravo.}{}{-4}{}{46}{ }
+{37}{Non fanno per me tutti questi intrighi di cappa e spada. Buona giornata.}{}{5}{}{0}{lf3 1 }
+{38}{Io deve andare.}{}{-4}{}{0}{lf3 1 }
+{40}{Mi perdoni, dove sono finite le mie buone maniere? Sono la signora Cassandra Pettibone, moglie di Basil Pettibone, membro dell'assemblea inferiore del conglomerato gnomico in seno al Consiglio Industriale. Le do il benvenuto nella mia umile dimora.}{Mi perdoni, dove sono finite le mie buone maniere? Sono la signora Cassandra Pettibone, moglie di Basil Pettibone, membro dell'assemblea inferiore del conglomerato gnomico in seno al Consiglio Industriale. Le do il benvenuto nella mia umile dimora.}{}{}{}{ }
+{41}{Piacere di conoscervi. Ora, riguardo a questo lavoro...}{}{5}{}{60}{ }
+{42}{Quindi, siete orgogliosa di essere la trofeo-moglie di un piccoletto gnomo?}{}{5}{ra -5, ra -6}{55}{re -10 }
+{43}{Io vuole lavoro.}{}{-4}{}{60}{ }
+{44}{Non faccio affari con i capitalisti gnomi, né con le loro mogli.}{}{5}{ra 7}{50}{re-10 }
+{45}{AHAHAHA. Tu sposata con piccolo gnomo buffo!}{}{-4}{ra -5, ra -6}{55}{ }
+{46}{No, voglio dire... ascolta, idiota, sai mantenere un segreto?}{No, voglio dire... ascolta, sciocca ragazza, sai mantenere un segreto?}{}{}{}{ }
+{47}{Io tiene segreti bene. Chi sei tu?}{}{-4}{}{40}{ }
+{48}{Io no tonto. Tu tonta. E brutta.}{}{-4}{}{0}{fl 25}
+{50}{[Funge il naso all'insù con quanto più disprezzo riesca a raccogliere.] Avrei dovuto aspettarmelo dalla vostra specie, lavoratore. Siete probabilmente un agitatore sindacale, non è vero? Per favore, lasciate la mia casa prima che sia costretta a chiamare la polizia.}{[Funge il naso all'insù con quanto più disprezzo riesca a raccogliere.] Avrei dovuto aspettarmelo dalla vostra specie, lavoratore. Siete probabilmente un agitatore sindacale, non è vero? Per favore, lasciate la mia casa prima che sia costretta a chiamare la polizia.}{}{}{}{ }
+{51}{Va bene, me ne vado, snob.}{}{5}{}{-29}{ }
+{52}{Non credo sia ancora il momento di andarmene.}{}{5}{}{-18}{ }
+{54}{Polizia! Polizia!}{Polizia! Polizia!}{}{}{}{ }
+{55}{[Vi guarda, orripilata e senza parole.] Non posso credere che abbiate osato insultarmi in questo modo! Vi ringrazierei se voleste andarvene, voi... voi bohémien! Se non siete fuori di qui in cinque secondi chiamerò il connestabile!}{[Vi guarda, orripilata e senza parole.] Non posso credere che abbiate osato insultarmi in questo modo! Vi ringrazierei se voleste andarvene, voi... voi sgualdrina dai costumi facili! Se non siete fuori di qui in cinque secondi chiamerò il connestabile!}{}{}{}{lf2 1 }
+{56}{Va bene, me ne vado, snob.}{}{5}{}{-29}{ }
+{57}{Non credo sia ancora il momento di andarmene.}{}{5}{}{-18}{ }
+{60}{Devo proprio dirle che sono in uno stato terribile da quando quella signora Willoughsby ha portato a casa il suo pugnale funerario elfico! Si crede l'ultima parola in fatto di moda!}{Devo proprio dirle che sono in uno stato terribile da quando quella signora Willoughsby ha portato a casa il suo pugnale funerario elfico! Si crede l'ultima parola in fatto di moda!}{}{}{}{ }
+{61}{Volete che ve lo rubi?}{}{5}{}{66}{ }
+{62}{La borsa! Come oso... osare ostentarsi in quel modo!}{}{5}{}{95}{re +5 }
+{63}{Capisco. Cosa vorrebbe che facessi al riguardo?}{}{5}{}{75}{ }
+{64}{Eh?}{}{-4}{}{75}{ }
+{65}{Non ho alcun interesse per i battibecchi tra donne ricche.}{}{5}{}{55}{re-10 }
+{66}{Oh no, questo non andrebbe bene. Devo metterla in ombra! Ho bisogno del più unico manufatto elfico di tutta la società tarantiana. Allora quelle bisbetiche dell'associazione femminile mi rispetteranno. Sono invidiose del mio bell'aspetto, sapete.}{Oh no, questo non andrebbe bene. Devo metterla in ombra! Ho bisogno del più unico manufatto elfico di tutta la società tarantiana. Allora quelle bisbetiche dell'associazione femminile mi rispetteranno. Sono invidiose del mio bell'aspetto, sapete.}{}{}{}{ }
+{67}{Comprensibilmente, siete davvero affascinante.}{}{5}{ch13}{85}{re+10 }
+{68}{Ha qualcosa di specifico in mente?}{}{5}{}{75}{ }
+{69}{Non solo siete presuntuosa, siete mentalmente instabile.}{}{5}{}{55}{re-10 }
+{75}{Ecco, guardi qui. [Le porge un giornale.] Ha sentito parlare delle catacombe funerarie elfiche che hanno riportato alla luce nelle Pianure di Morbihan? Guardi l'incisione di questa pietra tombale! È semplicemente favolosa! Devo averla.}{Ecco, guardi qui. [Le porge un giornale.] Ha sentito parlare delle catacombe funerarie elfiche che hanno riportato alla luce nelle Pianure di Morbihan? Guardi l'incisione di questa pietra tombale! È semplicemente favolosa! Devo averla.}{}{}{}{qu1062 1, in -5220 }
+{76}{Beh, siete fortunata. Casualità vuole che ce l'abbia proprio qui.}{}{5}{in5626}{145}{ }
+{77}{La cosa sembra un po' pericolosa, quanto siete disposta a pagare?}{}{5}{}{105}{ }
+{78}{Io preso cosa!}{}{-4}{in5626}{145}{ }
+{79}{Dovrò pensarci su.}{}{5}{}{100}{ }
+{80}{Anche se non avete morale, il furto è al di sotto della mia dignità, signora!}{}{5}{}{55}{al+25, re-10 }
+{81}{Che soldi tu dai a me?}{}{-4}{}{105}{ }
+{82}{Io no ladro!}{}{-4}{}{55}{al+25, re-10 }
+{83}{Trovo oltraggiosa questa profanazione del mio popolo da parte delle prostitute dei ricchi!}{}{5}{ra3}{55}{re-20 }
+{84}{Avrò anche solo per metà sangue elfico, ma prendo sul serio i miei antenati, sgualdrina!}{}{5}{ra4}{55}{re-20 }
+{85}{[Si volta dall'altra parte, arrossendo.] Siete troppo gentile. [Si ricompone rapidamente.] Avete sentito delle catacombe funerarie elfiche che hanno scoperto nelle Pianure di Morbihan? [Vi porge un giornale.] Guardate l'incisione di questa pietra funeraria! È semplicemente favolosa! Devo averla.}{Uhm, grazie, signorina. Credo. [Si schiarisce la voce e cambia rapidamente discorso.] Avete sentito delle catacombe funerarie elfiche che hanno scoperto nelle Pianure di Morbihan? [Vi porge un giornale.] Guardate l'incisione di questa pietra funeraria! È semplicemente favolosa! Devo averla.}{}{}{}{qu1062 1, in -5220 }
+{86}{Beh, siete fortunata. Casualità vuole che ce l'abbia proprio qui.}{}{5}{in5626}{145}{ }
+{87}{La cosa sembra un po' pericolosa, quanto siete disposta a pagare?}{}{5}{}{105}{ }
+{88}{Dovrò pensarci su.}{}{5}{}{100}{ }
+{89}{Anche se non avete morale, il furto è al di sotto della mia dignità, signora!}{}{5}{}{55}{al+25, re-10 }
+{95}{Non è spaventoso? Che arroganza! Capisce dunque quanto sia importante per me rimetterla al suo posto.}{Non è spaventoso? Che arroganza! Capisce dunque quanto sia importante per me rimetterla al suo posto.}{}{}{}{ }
+{96}{Ha qualcosa di specifico in mente?}{}{5}{}{75}{ }
+{97}{Non solo siete brutta, siete mentalmente instabile.}{}{5}{}{55}{re-10 }
+{100}{Bene, tornate pure se decidete di accettare la mia offerta, buon signore.}{Bene, tornate pure se decidete di accettare la mia offerta, signora.}{}{}{}{lf3 1 }
+{101}{E:}{}{1}{}{0}{ }
+{105}{Sarei disposta a offrirle 250 monete per il disturbo.}{Sarei disposta a offrirle 250 monete per il disturbo.}{}{}{}{ }
+{106}{D'accordo.}{}{5}{ha -11}{135}{ }
+{108}{Lo farei per non meno di 300.}{}{5}{ha12, ha -12}{135}{lf4 1 }
+{109}{Lo farei per non meno di 350.}{}{5}{ha13, ha-13}{135}{lf5 1 }
+{110}{Lo farei per non meno di 400.}{}{5}{ha14}{135}{lf6 1 }
+{111}{Va bene.}{}{-4}{ha-11}{135}{ }
+{113}{Io vuole 300.}{}{-4}{ha12, ha-12}{135}{lf4 1 }
+{114}{Io vuole 350.}{}{-4}{ha13, ha-13}{135}{lf5 1 }
+{115}{Io vuole 400.}{}{-4}{ha14}{135}{lf6 1 }
+{116}{Non basta per rischiare la vita. 300 è il mio prezzo.}{}{5}{ha -11}{120}{ }
+{117}{Come osi insultarmi con un'offerta così misera, sgualdrina!}{}{5}{}{55}{re -10 }
+{118}{Io vuole più soldi. 300.}{}{-4}{ha -11}{120}{ }
+{120}{Mi spiace, non posso permettermi un compenso così esorbitante. 250 monete d'oro è tutto ciò che ho.}{Mi spiace, non posso permettermi un compenso così esorbitante. 250 monete d'oro è tutto ciò che ho.}{}{}{}{ }
+{121}{Sciocchezza, posso vedere che siete molto benestante dalla vostra dimora.}{}{5}{ps4}{140}{ }
+{122}{Suppongo che 250 basteranno.}{}{5}{}{135}{ }
+{123}{Non metterò a repentaglio la mia vita e la mia libertà per 250 monete.}{}{5}{ps-3}{130}{ }
+{124}{Va bene. Io prendo 250.}{}{-4}{}{135}{ }
+{125}{Più soldi o io non fare.}{}{-4}{}{130}{ }
+{130}{Mi spiace che la pensi così. La prego di tornare se dovesse decidere di accettare la mia offerta, buon signore.}{Mi spiace che la pensi così. La prego di tornare se dovesse decidere di accettare la mia offerta, signora.}{}{}{}{lf3 1 }
+{131}{E:}{}{1}{}{0}{ }
+{132}{Siete un negoziatore formidabile, signore. Accetto i vostri termini. Lasciate che segni sulla vostra mappa la posizione delle tombe elfiche. Per favore, tornate presto col mio tesoro, non vedo l'ora di vedere la faccia della signora Willoughsby diventare verde dall'invidia!}{Siete una negoziatrice formidabile, signora. Accetto i vostri termini. Lasciate che segni sulla vostra mappa la posizione delle tombe elfiche. Per favore, tornate presto col mio tesoro, non vedo l'ora di vedere la faccia della signora Willoughsby diventare verde dall'invidia!}{}{}{}{qu1062 2, mm30 }
+{133}{E:}{}{1}{}{0}{ }
+{135}{Eccellente! Lasci che segni sulla sua mappa la posizione delle tombe elfiche. La prego di tornare in fretta con il mio tesoro, non vedo l'ora di vedere la faccia della signora Willoughsby diventare verde d'invidia!}{Eccellente! Lasci che segni sulla sua mappa la posizione delle tombe elfiche. La prego di tornare in fretta con il mio tesoro, non vedo l'ora di vedere la faccia della signora Willoughsby diventare verde d'invidia!}{}{}{}{qu1062 2, mm30 }
+{136}{E:}{}{1}{}{0}{ }
+{140}{Grazie per averlo notato! È così difficile con una casa tanto... confortevole come questa mostrare efficacemente la nostra ricchezza. La terra è così scarsa in questa parte di Tarant, sapete... e quella signora Willoughsby, che parla sempre del suo maniero, io... [nota che la state guardando] uhm, dove eravamo? Oh sì! Penso di poter arrivare a pagarvi 300, ma è la mia offerta finale.}{Grazie per averlo notato! È così difficile con una casa tanto... confortevole come questa mostrare efficacemente la nostra ricchezza. La terra è così scarsa in questa parte di Tarant, sapete... e quella signora Willoughsby, che parla sempre del suo maniero, io... [nota che la state guardando] uhm, dove eravamo? Oh sì! Penso di poter arrivare a pagarvi 300, ma è la mia offerta finale.}{}{}{}{ }
+{141}{Accetto la sua offerta.}{}{5}{}{135}{lf4 1 }
+{142}{Non metterò a repentaglio la mia vita e la mia libertà per 300 monete.}{}{5}{}{130}{ }
+{145}{Oooh! Sono così eccitata! Per favore, fatemelo avere!}{Oooh! Sono così eccitata! Per favore, fatemelo avere!}{}{}{}{ }
+{146}{Certamente. 250 monete, per favore.}{}{5}{ha-11}{160}{ }
+{148}{Certamente. 300 monete, per favore.}{}{5}{ha12, ha-12}{163}{ }
+{149}{Certamente. 350 monete, per favore.}{}{5}{ha13, ha-13}{166}{ }
+{150}{Certamente. 400 monete, per favore.}{}{5}{ha14, ha-14}{169}{ }
+{151}{Io vuole 250 monete.}{}{-4}{ha-11}{160}{ }
+{153}{Io vuole 300 monete.}{}{-4}{ha12, ha-12}{163}{ }
+{154}{Io vuole 350 monete.}{}{-4}{ha13, ha-13}{166}{ }
+{155}{Io vuole 400 monete.}{}{-4}{ha14, ha-14}{169}{ }
+{156}{Penso che la terrò con me. Forse la signora Willoughsby la vorrà.}{}{5}{ps15}{210}{re -5 }
+{157}{Io tiene.}{}{-4}{}{220}{re-10 }
+{158}{Penso che la terrò con me. Forse la signora Willoughsby la vorrà.}{}{5}{ps-14}{220}{re-10 }
+{160}{Naturalmente, eccovi qui.}{Naturalmente, eccovi qui.}{}{}{}{$$250, qu1062 4 }
+{161}{Piacere di fare affari, signora. Buona giornata.}{}{5}{}{0}{in5626 }
+{162}{Grazie per soldi. Addio.}{}{-4}{}{0}{in5626 }
+{163}{Naturalmente, eccovi qui.}{Naturalmente, eccovi qui.}{}{}{}{$$300, qu1062 4 }
+{164}{Piacere di fare affari, signora. Buona giornata.}{}{5}{}{0}{in5626 }
+{165}{Grazie per soldi. Addio.}{}{-4}{}{0}{in5626 }
+{166}{Naturalmente, eccovi qui.}{Naturalmente, eccovi qui.}{}{}{}{$$350, qu1062 4 }
+{167}{Piacere di fare affari, signora. Buona giornata.}{}{5}{}{0}{in5626 }
+{168}{Grazie per soldi. Addio.}{}{-4}{}{0}{in5626 }
+{169}{Naturalmente, eccovi qui.}{Naturalmente, eccovi qui.}{}{}{}{$$400, qu1062 4 }
+{170}{Piacere di fare affari, signora. Buona giornata.}{}{5}{}{0}{in5626 }
+{171}{Grazie per soldi. Addio.}{}{-4}{}{0}{in5626 }
+{172}{Mi spiace, non posso permettermi un compenso così esorbitante. 250 monete d'oro è tutto ciò che ho.}{Mi spiace, non posso permettermi un compenso così esorbitante. 250 monete d'oro è tutto ciò che ho.}{}{}{}{ }
+{173}{Sciocchezza, posso vedere che siete molto benestante dalla vostra dimora.}{}{5}{ps13}{180}{ }
+{174}{Suppongo che 250 basteranno.}{}{5}{}{160}{ }
+{175}{Va bene. Io prendo 250.}{}{-4}{}{160}{ }
+{176}{No. Io tengo.}{}{-4}{}{185}{lf7 1 }
+{180}{Grazie per averlo notato! È così difficile con una casa tanto... confortevole come questa mostrare efficacemente la nostra ricchezza. La terra è così scarsa in questa parte di Tarant, sapete... e quella signora Willoughsby, che parla sempre del suo maniero, io... [nota che la state guardando] uhm, dove eravamo? Oh sì! Penso di poter arrivare a pagarvi 300, ma è la mia offerta finale.}{Grazie per averlo notato! È così difficile con una casa tanto... confortevole come questa mostrare efficacemente la nostra ricchezza. La terra è così scarsa in questa parte di Tarant, sapete... e quella signora Willoughsby, che parla sempre del suo maniero, io... [nota che la state guardando] uhm, dove eravamo? Oh sì! Penso di poter arrivare a pagarvi 300, ma è la mia offerta finale.}{}{}{}{ }
+{181}{Accetto la sua offerta.}{}{5}{}{163}{ }
+{182}{Mi spiace, non è abbastanza.}{}{5}{}{185}{lf7 1 }
+{185}{Mi spiace che la pensi così. La prego di tornare se dovesse decidere di accettare la mia offerta, buon signore.}{Mi spiace che la pensi così. La prego di tornare se dovesse decidere di accettare la mia offerta, signora.}{}{}{}{ }
+{186}{E:}{}{1}{}{0}{ }
+{190}{Ditemi, per favore, lo avete recuperato?}{Ditemi, per favore, lo avete recuperato?}{}{}{}{ }
+{191}{Sì, l'ho fatto. Eccolo qui. [Glielo mostrate.]}{}{5}{in5626}{195}{ }
+{192}{Sì.}{}{-4}{in5626}{195}{ }
+{193}{Non ho ancora avuto l'occasione di dissotterrarla, per così dire.}{}{5}{ni5626}{235}{ }
+{194}{No.}{}{-4}{ni5626}{235}{ }
+{195}{Oooh! Sono così eccitata! Per favore, fatemelo avere!}{Oooh! Sono così eccitata! Per favore, fatemelo avere!}{}{}{}{ }
+{196}{Avevamo pattuito un compenso di 250 monete, credo.}{}{5}{lf4 0, lf5 0, lf6 0}{160}{ }
+{197}{Avevamo pattuito un compenso di 300 monete, credo.}{}{5}{lf4 1}{163}{ }
+{198}{Avevamo pattuito un compenso di 350 monete, credo.}{}{5}{lf5 1}{166}{ }
+{199}{Avevamo pattuito un compenso di 400 monete, credo.}{}{5}{lf6 1}{169}{ }
+{200}{Dammi 250 moneti.}{}{-4}{lf4 0, lf5 0, lf6 0}{160}{ }
+{201}{Dammi 300 moneti.}{}{-4}{lf4 1}{163}{ }
+{202}{Dammi 350 moneti.}{}{-4}{lf5 1}{166}{ }
+{203}{Dammi 400 moneti.}{}{-4}{lf6 1}{169}{ }
+{204}{Non saprei. Penso che la signora Willoughsby potrebbe volerla comprare.}{}{5}{ps15}{210}{re-5 }
+{205}{Non saprei. Penso che la signora Willoughsby potrebbe volerla comprare.}{}{5}{ps-14}{220}{re-15 }
+{206}{No. Io tengo.}{}{-4}{}{220}{re-10 }
+{210}{Non vorreste farlo! [Batte i piedi per la frustrazione.] Devo averlo! Vi darò 450 monete!}{Non vorreste farlo! [Batte i piedi per la frustrazione.] Devo averlo! Vi darò 450 monete!}{}{}{}{ }
+{211}{D'accordo.}{}{5}{}{215}{ }
+{212}{Per essere una donna ricca, è sorprendentemente avara. E stupida.}{}{5}{}{220}{ }
+{215}{Siete un negoziatore formidabile, signore. Accetto i vostri termini.}{Siete una negoziatrice formidabile, signora. Accetto i vostri termini.}{}{}{}{qu1062 4, $$450 }
+{216}{Piacere di fare affari, signora. Buona giornata.}{}{5}{}{0}{in5626 }
+{217}{Grazie per soldi. Addio.}{}{-4}{}{0}{in5626 }
+{220}{Non tollererò la sua insolenza. Il prezzo è sceso a 200 monete! Me la dia o chiamerò la polizia e la denuncerò!}{Non tollererò la sua insolenza. Il prezzo è sceso a 200 monete! Me la dia o chiamerò la polizia e la denuncerò!}{}{}{}{ }
+{221}{Puntate a un accordo difficile, signora. Accetto i vostri termini.}{}{5}{}{227}{in5626 }
+{222}{Va bene.}{}{-4}{}{227}{in5626 }
+{223}{Siete pazza, e non riceverete nulla da me!}{}{5}{}{55}{ }
+{224}{Tu stupida donna. Io tengo pietra.}{}{-4}{}{55}{ }
+{227}{Non siete così ottuso come sembrate. Ecco il vostro denaro, ora uscite da casa mia.}{Non siete così ottuso come sembrate. Ecco il vostro denaro, ora uscite da casa mia.}{}{}{}{$$200, qu1062 4 }
+{228}{È stato un piacere. Buona giornata.}{}{5}{}{0}{ }
+{229}{E:}{}{-4}{}{0}{ }
+{235}{Per favore, tornate presto col mio tesoro, non vedo l'ora di vedere la faccia della signora Willoughsby diventare verde dall'invidia!}{Per favore, tornate presto col mio tesoro, non vedo l'ora di vedere la faccia della signora Willoughsby diventare verde dall'invidia!}{}{}{}{ }
+{236}{E:}{}{1}{}{0}{ }
+{240}{Ha cambiato idea, signore?}{Ha cambiato idea, signora?}{}{}{}{ }
+{241}{Sì, parlatemi di questo lavoro che avete per me.}{}{5}{lf3 1, qu1062 0}{75}{ }
+{242}{Uhm. Sì?}{}{-4}{lf3 1, qu1062 0}{75}{ }
+{243}{Sì, ho deciso di recuperare la vostra pietra funeraria.}{}{5}{qu1062 1}{105}{ }
+{244}{Uhm. Sì?}{}{-4}{qu1062 1}{105}{ }
+{245}{Accetto le 300 monete per la pietra.}{}{5}{lf7 1, in5626}{163}{ }
+{246}{Io prende 300.}{}{-4}{lf7 1, in5626}{163}{ }
+{247}{N:}{}{1}{}{0}{ }
+{248}{G:}{G:}{}{}{}{ }
+{249}{Buongiorno, signorina. Sa per caso se qualcuno offra lavoro?}{}{5}{re41}{266}{ }
+{250}{Non gradisco le sue osservazioni caustiche, donna!}{}{5}{re-40}{262}{re-10 }
+{251}{Ehilà. Tu avere lavoro?}{}{-4}{re41}{266}{ }
+{252}{Non credo ci sia alcun motivo per tanta scortesia, signora.}{}{5}{ch8, re-40}{257}{re50 }
+{253}{Gradirei che cambiasse tono con me, signora.}{}{5}{ch-7, sk2 4, re-40}{340}{re45 }
+{254}{Le chiedo perdono, signora. Non intendevo offendere.}{}{5}{re-40}{295}{re41 }
+{255}{Tu cattiva con me. Io dispiaciuto.}{}{-4}{re-40}{295}{re41 }
+{256}{E:}{}{1}{}{0}{ }
+{257}{[Arrossisce.] Oh, vi prego di perdonarmi, buon signore. Non avevo compreso... uhm... il vostro rango, vi ho scambiato per uno delle classi inferiori.}{[Arrossisce.] Oh, vi prego di perdonarmi, buona signora. Non avevo compreso... uhm... il vostro rango, vi ho scambiata per una delle classi inferiori.}{}{}{}{ }
+{258}{Va benissimo. Conoscete qualcuno che offre lavoro?}{}{5}{}{266}{ }
+{259}{È facile per le persone di scarsa intelligenza confondersi.}{}{5}{}{262}{re-10 }
+{262}{[Vi guarda, orripilata e senza parole.] Non posso credere che abbiate osato insultarmi in questo modo! Vi pregherei di lasciarmi in pace, voi... voi bohémien! Prima che debba chiamare il connestabile!}{[Vi guarda, orripilata e senza parole.] Non posso credere che abbiate osato insultarmi in questo modo! Vi pregherei di lasciarmi in pace, voi... voi sgualdrina dai costumi facili! Prima che debba chiamare il connestabile!}{}{}{}{lf2 1 }
+{263}{E:}{}{1}{}{0}{ }
+{266}{[Questa bella ed elegantemente vestita donna lancia un'occhiata circospetta attorno prima di rivolgersi a voi con un sussurro.] C'è qualcosa in cui un individuo pieno d'ingegno potrebbe aiutarmi...}{[Questa bella ed elegantemente vestita donna lancia un'occhiata circospetta attorno prima di rivolgersi a voi con un sussurro.] C'è qualcosa in cui un individuo pieno d'ingegno potrebbe aiutarmi...}{}{}{}{ }
+{267}{Cosa sarebbe?}{}{5}{gf2118 0}{280}{ }
+{268}{Che ?}{}{-4}{gf2118 0}{280}{ }
+{269}{Cosa sarebbe?}{}{5}{gf2118 1}{310}{ }
+{270}{Che ?}{}{-4}{gf2118 1}{310}{ }
+{273}{Non ho alcun interesse per simili loschi maneggi. Buona giornata.}{}{5}{}{0}{ }
+{274}{Io non ingegnoso.}{}{-4}{}{0}{ }
+{275}{Grazie per avermi aiutato a rimettere al suo posto quella terribile signora Willoughsby.}{Grazie per avermi aiutato a rimettere al suo posto quella terribile signora Willoughsby.}{}{}{}{ }
+{280}{Non possiamo parlare qui. Per favore, incontrateci a casa mia più tardi, e vi metterò al corrente delle mie necessità. Risiedo al numero 3 di Lungsten Road. Buona giornata.}{Non possiamo parlare qui. Per favore, incontrateci a casa mia più tardi, e vi metterò al corrente delle mie necessità. Risiedo al numero 3 di Lungsten Road. Buona giornata.}{}{}{}{lf1 1, ru2152 }
+{281}{Certamente. Buona giornata.}{}{5}{}{-15}{ }
+{282}{E:}{}{-4}{}{-15}{ }
+{283}{Ma io... io... brutto, maleducato zoticone! Buona giornata a voi, signore!}{Ma io... io... brutta, maleducata sgualdrina! Buona giornata a voi, signora!}{}{}{}{lf2 1 }
+{284}{È un piacere. Buona giornata.}{}{5}{}{-15}{ }
+{285}{E:}{}{-4}{}{-15}{ }
+{290}{Le avevo detto di incontrarmi a casa mia, non è sicuro parlare qui.}{Le avevo detto di incontrarmi a casa mia, non è sicuro parlare qui.}{}{}{}{ }
+{295}{Suppongo che quelli della sua... risma abbiano bisogno della comprensione e della pietà di persone rispettabili come me. Cosa desidera da me?}{Suppongo che quelli della sua... risma abbiano bisogno della comprensione e della pietà di persone rispettabili come me. Cosa desidera da me?}{}{}{}{ }
+{296}{Ho bisogno di lavoro.}{}{5}{}{305}{ }
+{297}{Io vuole lavoro con soldi.}{}{-4}{}{305}{ }
+{298}{Voglio sentirti urlare dal dolore mentre ti riempio di botte.}{}{5}{}{262}{re-10 }
+{299}{Io vuole che tu no essere stupida e brutta.}{}{-4}{}{262}{re-10 }
+{305}{[Questa bella ed elegantemente vestita donna lancia un'occhiata circospetta attorno prima di rivolgersi a voi con un sussurro.] C'è qualcosa in cui qualcuno della vostra bassa estrazione potrebbe aiutarmi...}{[Questa bella ed elegantemente vestita donna lancia un'occhiata circospetta attorno prima di rivolgersi a voi con un sussurro.] C'è qualcosa in cui qualcuno della vostra bassa estrazione potrebbe aiutarmi...}{}{}{}{ }
+{306}{Cosa sarebbe?}{}{5}{}{280}{ }
+{307}{Che ?}{}{-4}{}{280}{ }
+{308}{Non ho alcun interesse ad avere a che fare con la sua stupidità. Buona giornata.}{}{5}{}{262}{re -10 }
+{309}{E:}{}{-4}{}{0}{ }
+{310}{Ho bisogno di sapere se sa usare discrezione. Ho una faccenda molto importante da far sbrigare, ma nessuno deve saperne nulla.}{Ho bisogno di sapere se sa usare discrezione. Ho una faccenda molto importante da far sbrigare, ma nessuno deve saperne nulla.}{}{}{}{ }
+{311}{La mia discrezione dipende da cosa mi state chiedendo, signorina...?}{}{5}{}{40}{ }
+{312}{Io no schifoso. Io bravo.}{}{-4}{}{46}{ }
+{313}{Non fanno per me tutti questi intrighi di cappa e spada. Buona giornata.}{}{5}{}{0}{lf3 1 }
+{314}{Io deve andare.}{}{-4}{}{0}{lf3 1 }
+{320}{[Arrossisce.] Oh, vi prego di perdonarmi, buon signore. Non avevo compreso... uhm... il vostro rango, vi ho scambiato per uno delle classi inferiori.}{[Arrossisce.] Oh, vi prego di perdonarmi, buona signora. Non avevo compreso... uhm... il vostro rango, vi ho scambiata per una delle classi inferiori.}{}{}{}{ }
+{321}{Non preoccupatevi. Mi stavate offrendo un lavoro?}{}{5}{}{310}{ }
+{322}{Stammi a sentire, grottesca megera. Non voglio saperne delle tue sciocchezze.}{}{5}{}{283}{re -10 }
+{330}{Oh, cielo. Non mi ero resa conto che foste un imbecille. Beh, forse potreste comunque aiutare.}{Oh, cielo. Non mi ero resa conto che foste un imbecille. Beh, forse potreste comunque aiutare.}{}{}{}{ }
+{331}{Io aiuta! Io aiuta!}{}{-4}{}{310}{ }
+{332}{Io no imbecille. Tu imbecille.}{}{-4}{}{283}{re-10 }
+{340}{[Vi guarda, forse un po' nervosamente.] Naturalmente, le mie scuse. Dimentico me stessa... le buone maniere sono ciò che ci separa dalle bestie dei campi, non è vero?}{[Vi guarda, forse un po' nervosamente.] Naturalmente, le mie scuse. Dimentico me stessa... le buone maniere sono ciò che ci separa dalle bestie dei campi, non è vero?}{}{}{}{ }
+{341}{Va benissimo. Conoscete qualcuno che offre lavoro?}{}{5}{}{266}{ }
+{342}{Nel tuo caso, è l'unica cosa che vi separa, donnaccia!}{}{5}{}{262}{re-10 }

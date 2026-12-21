@@ -1,0 +1,95 @@
+{10}{Riuscito}
+{11}{Fallito}
+{50}{Attivo}
+{51}{Disattivo}
+{60}{Aperto}
+{61}{Chiuso}
+{65}{Morente}
+{75}{Nessuno}
+{76}{Scegli connessione}
+{77}{Scegli partita}
+{78}{Preferenze giocatore}
+{79}{Preferenze server}
+{80}{Connessione}
+{81}{Avvio del server}
+{100}{Unisciti a partita LAN}
+{101}{Unisciti a partita Internet}
+{102}{Ospita partita}
+{103}{Configurazione giocatore}
+{104}{Opzioni server}
+{105}{Annulla}
+{120}{Partecipa}
+{121}{Annulla}
+{170}{Nome server}
+{171}{Ping}
+{172}{N. giocatori}
+{173}{Scenario}
+{174}{Stato}
+{180}{Nome server}
+{181}{N. giocatori}
+{182}{Scenario}
+{183}{Stato}
+{185}{Nome giocatore}
+{186}{Ping}
+{190}{Avvia}
+{191}{Annulla}
+{195}{Annulla}
+{200}{Connessione in corso...}
+{201}{Impossibile connettersi}
+{202}{Server pieno}
+{203}{Sei stato bandito da questo server}
+{240}{Latenza elevata}
+{241}{Connessione al server persa}
+{300}{In attesa dello stato di gioco...}
+{301}{In attesa delle informazioni sullo scenario...}
+{302}{In attesa delle informazioni sugli oggetti...}
+{303}{In attesa dell'inizio della partita...}
+{350}{Ping: %d}
+{351}{Perdita pacchetti: %d}
+{360}{Differenza tempo di gioco: %d}
+{361}{Differenza Rnd: %d}
+{500}{Cambia nome}
+{501}{Uccisione giocatori}
+{502}{Giocatori max}
+{503}{Fatto}
+{600}{Nome}
+{601}{Fatto}
+{900}{Impossibile trovare il modulo %s.dat. I client che si uniscono al server potrebbero riscontrare anomalie se i dati differiscono.}
+{901}{Impossibile caricare il modulo specificato '%s'. Impossibile continuare.}
+{902}{Nessuna mappa iniziale trovata per questo modulo.}
+{903}{Nessun dato del PG trovato. Il tuo personaggio deve avere un errore. Creazione di un personaggio predefinito.}
+{1000}{Stato: %s}
+{1001}{Pronto}
+{1002}{In attesa}
+{1003}{Caricamento}
+{1090}{Disconnetti}
+{1091}{Bandisci}
+{1100}{Il giocatore %s(%d) ha lasciato la partita.}
+{1101}{Il giocatore %s(%d) è stato espulso dalla partita.}
+{1102}{Il giocatore %s(%d) è stato bandito: non saranno consentite connessioni da questo host.}
+{1103}{Il server si è disconnesso inaspettatamente; la partita potrebbe non essere disponibile.}
+{1104}{Un giocatore si è unito alla partita.}
+{1105}{Il giocatore si è connesso, ripresa della partita.}
+{1106}{Attendere, un giocatore si sta unendo alla partita.}
+{1200}{%s: %s}
+{1210}{Non puoi parlare mentre sei morto.}
+{1211}{Non puoi parlare mentre sei privo di sensi.}
+{1900}{s}
+{1901}{n}
+{1902}{Vuoi salvare il tuo personaggio?}
+{1903}{Vuoi esportare il tuo personaggio in Multigiocatore?}
+{1904}{Il personaggio %s esiste già. Vuoi sovrascrivere il file?}
+{2000}{%s si è unito al gruppo.}
+{2001}{%s ti ha aggiunto al proprio gruppo.}
+{2002}{%s ha lasciato il gruppo.}
+{2003}{Hai lasciato il gruppo: %s}
+{2005}{Accesso al gruppo fallito: %s.}
+{2006}{Accesso al gruppo fallito: %s non può unirsi a se stesso.}
+{2007}{Accesso al gruppo fallito: %s è già in un gruppo.}
+{2010}{Rimozione dal gruppo fallita: %s.}
+{2011}{Rimozione dal gruppo fallita: %s non è in un gruppo.}
+{2012}{Rimozione dal gruppo fallita: %s non è nel tuo gruppo.}
+{3000}{In attesa di risposta dai server WON.}
+{3001}{In attesa del messaggio del giorno.}
+{3002}{Ricerca di aggiornamenti di Arcanum in corso.}
+{3003}{È disponibile una versione più recente di Arcanum (e potrebbe essere necessaria per giocare su Internet), vuoi aggiornare?}

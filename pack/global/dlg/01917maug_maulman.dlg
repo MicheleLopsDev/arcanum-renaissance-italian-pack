@@ -1,0 +1,37 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve. Chi siete? Che cosa fate qui?}{}{5}{lf1 0, GF2381 0}{26}{}
+{3}{Perché non uccidete questa creatura odiosa, Maug?}{}{5}{lf1 1, GF2381 0}{32}{}
+{4}{Ho ucciso il vostro padrone.}{}{5}{GF2381 1}{}{fl 53}
+{15}{Ehm... ciao. Che tu nome? Perché tu qui?}{}{-4}{lf1 0, GF2381 0}{26}{}
+{16}{Perché Maug non uccide cattivo elfo?}{}{-4}{lf1 1, GF2381 0}{32}{}
+{17}{Io uccido tuo padrone.}{}{-4}{GF2381 1}{}{fl 53}
+{25}{E:}{}{1}{}{0}{}
+{26}{Io sono Maug. Schiavo qui.}{Io sono Maug. Schiavo qui.}{}{}{}{lf1 1}
+{27}{Schiavo? È per questo che non avete distrutto questa creatura insolente?}{}{5}{}{32}{}
+{28}{È per questo che permettete a questa creatura insolente di trattarvi male?}{}{5}{}{32}{}
+{29}{Schiavo? È per questo che tu non uccidi questo elfo?}{}{-4}{}{32}{}
+{30}{È per questo che lasci che l'elfo sia cattivo?}{}{-4}{}{32}{}
+{31}{E:}{}{1}{}{0}{}
+{32}{[sembra estremamente frustrato] Voglio uccidere. Voglio uccidere molto! Odio elfi... tutti questi qui... Molto cattivi con noi! Non può combattere. Grande magia. Grande magia fa non combattere. Non può combattere con elfi... fa molto male. Molto male!}{[sembra estremamente frustrato] Voglio uccidere. Voglio uccidere molto! Odio elfi... tutti questi qui... Molto cattivi con noi! Non può combattere. Grande magia. Grande magia fa non combattere. Non può combattere con elfi... fa molto male. Molto male!}{}{}{}{}
+{33}{Un grande incantesimo? Qualcuno vi tiene bloccati per via della magia? Chi?}{}{5}{}{36}{}
+{34}{Grande magia? Ti tiene co la magia? Chi fa questo?}{}{-4}{}{36}{}
+{35}{E:}{}{1}{}{0}{}
+{36}{T'val N'or. Mago oscuro. Molto forte. Io odio molto! Voglio lui morto! Voglio schiacciare ossa in mani... rende Maug felice! Ma Maug non è felice... non può fare niente!}{T'val N'or. Mago oscuro. Molto forte. Io odio molto! Voglio lui morto! Voglio schiacciare ossa in mani... rende Maug felice! Ma Maug non è felice... non può fare niente!}{}{}{}{}
+{37}{Non c'è modo di spezzare questo incantesimo?}{}{5}{}{40}{}
+{38}{Non può fermare magia?}{}{-4}{}{40}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{[annusa con disgusto] Sì. Può fermare magia... Deve uccidere T'val N'or. ...Deve fare cosa Maug vuole, ma non può fare. Rende Maug più arrabbiato...}{[annusa con disgusto] Sì. Può fermare magia... Deve uccidere T'val N'or. ...Deve fare cosa Maug vuole, ma non può fare. Rende Maug più arrabbiato...}{}{}{}{}
+{41}{Dovete ucciderlo voi? ...o può ucciderlo chiunque?}{}{5}{}{44}{}
+{42}{Ferma solo se Maug uccide? O ferma se qualcun altro uccide cattivo mago?}{}{-4}{}{44}{}
+{43}{E:}{}{1}{}{0}{}
+{44}{Non serve che sia io... Deve solo morire, poi l'incantesimo si rompe, Maug combatte ancora. [la realizzazione si dipinge sul suo volto] Tu uccidi T'val N'or per Maug?}{Non serve che sia io... Deve solo morire, poi l'incantesimo si rompe, Maug combatte ancora. [la realizzazione si dipinge sul suo volto] Tu uccidi T'val N'or per Maug?}{}{}{}{}
+{45}{Forse... Che cosa fareste se lo facessi?}{}{5}{}{48}{}
+{46}{Forse io posso... Che tu fai allora?}{}{-4}{}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Maug uccide tutti i cattivi elfi qui. Schiaccia ogni osso uno alla volta. Maug si diverte! A Maug piace farli a pezzi! Lug, Thrall... anche loro vogliono ucciderli. [fa un gesto verso l'elfo provocatore] Questo muore per primo... Tu fai morire T'val N'or?}{Maug uccide tutti i cattivi elfi qui. Schiaccia ogni osso uno alla volta. Maug si diverte! A Maug piace farli a pezzi! Lug, Thrall... anche loro vogliono ucciderli. [fa un gesto verso l'elfo provocatore] Questo muore per primo... Tu fai morire T'val N'or?}{}{}{}{QU1140 1}
+{49}{Vedrò cosa posso fare...}{}{5}{}{0}{QU1140 2}
+{50}{Io provo...}{}{-4}{}{0}{QU1140 2}
+{51}{F:}{}{1}{}{0}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Tu grande guerriero! Rendi Maug felice. Anche Thrall e Lugg felici. Grazie tanto. Noi assicuriamo tutti cattivi elfi morti ora. Ciao-ciao.}{Tu grande donna guerriera! Rendi Maug felice. Anche Thrall e Lugg felici. Grazie tanto. Noi assicuriamo tutti cattivi elfi morti ora. Ciao-ciao.}{}{}{}{gf 2717 1}
+{54}{}{}{}{}{}{}

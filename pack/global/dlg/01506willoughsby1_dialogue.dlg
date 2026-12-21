@@ -1,0 +1,21 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Potrei chiedervi chi siete, signore?}{}{5}{re 41, me 0}{38}{}
+{3}{Mi scusi, buon gnomo? È questo il modo di trattare uno sconosciuto?}{}{5}{re -40, me 0}{17}{}
+{4}{Avrei una gran voglia di spaccarti il cranio, gnomo. Ti consiglio di chiedere scusa.}{}{5}{re -40}{29}{}
+{5}{Ciao! Io non molto intelligente. Tu chi?}{}{-4}{me 0}{38}{}
+{17}{Umpf! Sono tollerante quanto chiunque altro, ma non sono un maledetto santo... la sua stessa presenza mi ripugna! Un uomo nella mia posizione non è tenuto a sopportare tutto ciò! Via di qui...!}{Umpf! Sono tollerante quanto chiunque altro, ma non sono un maledetto santo... la sua stessa presenza mi ripugna! Un uomo nella mia posizione non è tenuto a sopportare tutto ciò! Via di qui...!}{}{}{}{}
+{18}{Avevo l'impressione che gli gnomi di Tarant fossero benevoli...}{}{5}{}{22}{re +10}
+{19}{Né il denaro né i titoli ti salveranno dalle botte...}{}{5}{}{29}{re -10}
+{22}{[Sembra un po' imbarazzato.] La prego, perdoni la mia lingua lunga, signore. Ho avuto molto per la testa ultimamente, ma non è una scusa per la maleducazione. Forse potremmo parlare un momento?}{[Sembra un po' imbarazzato.] La prego, perdoni la mia lingua lunga, signora. Ho avuto molto per la testa ultimamente, ma non è una scusa per la maleducazione. Forse potremmo parlare un momento?}{}{}{}{}
+{23}{Sì, mi farebbe piacere. Posso chiederle chi è, signore?}{}{5}{}{38}{}
+{29}{[Lo gnomo ti guarda con disdegno.] Signore, le consiglio di andarsene per la sua strada. Se persiste nell'importunarmi, potrei essere costretto a chiamare il mio servitore per farla allontanare. [Lancia un'occhiata al suo compagno mezzogre.]}{[Lo gnomo ti guarda con disdegno.] Signora, le consiglio di andarsene per la sua strada. Se persiste nell'importunarmi, potrei essere costretto a chiamare il mio servitore per farla allontanare. [Lancia un'occhiata al suo compagno mezzogre.]}{}{}{}{}
+{30}{Non credo sia necessario. Vi prego di accettare le mie scuse...}{}{5}{}{22}{re +10}
+{31}{Vi seppellirò entrambi, feccia gnomesca...}{}{5}{}{}{co, fl 34}
+{33}{Lorham, occupati di questa spazzatura...}{Lorham, occupati di questa spazzatura...}{}{}{}{}
+{38}{Salve. Sono Edward Willoughsby, uomo d'affari e presidente del Consiglio Industriale di Tarant. In cosa posso esserle utile?}{Salve. Sono Edward Willoughsby, uomo d'affari e presidente del Consiglio Industriale di Tarant. In cosa posso esserle utile?}{}{}{}{}
+{39}{Salve, signor Willoughsby. Potrei farle qualche domanda...?}{}{5}{}{45}{}
+{40}{Ciao Willuby! Domande!}{}{-4}{}{45}{}
+{45}{Sarei più che lieto di parlare con lei, giovanotto. Sono sempre ansioso di ascoltare i pensieri e le opinioni dei miei elettori. Purtroppo, proprio ora ho un impegno urgente. Vuole passare nei miei uffici al Municipio tra un'ora circa, così potremo parlare più a lungo...?}{Sarei più che lieto di parlare con lei, signorina. Sono sempre ansioso di ascoltare i pensieri e le opinioni dei miei elettori. Purtroppo, proprio ora ho un impegno urgente. Vuole passare nei miei uffici al Municipio tra un'ora circa, così potremo parlare più a lungo...?}{}{}{}{}
+{46}{Potrei proprio farlo. Buona giornata...}{}{5}{}{-5}{}
+{47}{Uhm... forse io viene a vedere te. Ciao-ciao!}{}{-4}{}{-5}{}
+{50}{Mi spiace, ma devo davvero andare... mi raggiunga nei miei uffici al Municipio tra un'ora circa...}{Mi spiace, ma devo davvero andare... mi raggiunga nei miei uffici al Municipio tra un'ora circa...}{}{}{}{}

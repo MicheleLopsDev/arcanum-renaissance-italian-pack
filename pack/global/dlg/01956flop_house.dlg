@@ -1,0 +1,88 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve. Posso chiedervi qualcosa?}{}{5}{lf1 0, re 41}{25}{}
+{3}{Accogliete sempre così i potenziali "ospiti"?!}{}{5}{lf1 0, re -40}{19}{}
+{4}{Salve. Posso chiedervi qualcosa?}{}{5}{lf1 1, re 41}{25}{}
+{5}{Ehm... posso farvi una domanda?}{}{5}{lf1 1, re -40}{25}{}
+{14}{Tu chi sei?}{}{-4}{lf1 0, re 41}{25}{}
+{15}{Chi sei tu, cattivone?}{}{-4}{lf1 0, re -40}{19}{}
+{16}{Io chiedere cosa?}{}{-4}{lf1 1, re 41}{25}{}
+{17}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re -40}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{[con tono molto sarcastico] Ah! Ospite! ...Non ci piace gente come voi da queste parti, signore...}{[con tono molto sarcastico] Ah! Ospite! ...Non ci piace gente come voi da queste parti, signora...}{}{}{}{}
+{20}{Ehm... io "ho" i soldi...}{}{5}{}{76}{}
+{21}{Bene! Non ho dubbi che il mio denaro sarà apprezzato altrove! Addio!}{}{5}{}{0}{}
+{22}{Uh... io c'ha soldi...}{}{-4}{}{76}{}
+{23}{Pah! Allora io porta soldi da n'altra parte!}{}{-4}{}{0}{}
+{24}{F:}{}{1}{}{0}{}
+{25}{Che volete?}{Che volete?}{}{}{}{lf1 1}
+{26}{Vorrei un letto per la notte.}{}{5}{gf2399 0, lf 10 0}{45}{}
+{27}{Quanto costa restare una settimana?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
+{28}{Quanto costa restare una settimana?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
+{29}{Io sta qui stanotte?}{}{-4}{gf2399 0, lf 10 0}{45}{}
+{30}{Io prende letto per settimana?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
+{31}{Io prende letto per settimana?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
+{32}{Vorrei ricevere l'addestramento da Esperto nel borseggio.}{}{5}{tr5 -1}{35}{et5 86}
+{33}{Uh... io vuole esse 'sperto di frega-tasche.}{}{-4}{tr5 -1}{35}{et5 86}
+{34}{E:}{}{1}{}{0}{}
+{35}{C'è qualcos'altro?}{C'è qualcos'altro?}{}{}{}{}
+{36}{Vorrei un letto per la notte.}{}{5}{gf2399 0, lf 10 0}{45}{}
+{37}{Quanto costa restare una settimana?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
+{38}{Quanto costa restare una settimana?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
+{39}{Io sta qui stanotte?}{}{-4}{gf2399 0, lf 10 0}{45}{}
+{40}{Io prende letto per settimana?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
+{41}{Io prende letto per settimana?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
+{42}{Vorrei ricevere l'addestramento da Esperto nel borseggio.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{43}{Uh... io vuole esse 'sperto di frega-tasche.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{44}{E:}{}{1}{}{0}{}
+{45}{Il prezzo è di 13 monete. Prendere o lasciare, amico...}{Il prezzo è di 13 monete. Prendere o lasciare, signora...}{}{}{}{}
+{46}{Ecco a voi. [porgigli le monete]}{}{5}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{47}{[guardandosi intorno] È un po' caro... ma ecco qui. [porgigli le monete]}{}{5}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{48}{Uh... ecco. [porgigli le monete]}{}{-4}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{49}{Per 'sta roba! È tanto... [sospiro] Ecco. [porgigli le monete]}{}{-4}{$$ 13}{-2}{$$-13, lf 13 1, lf 10 1}
+{50}{K:}{}{1}{}{35}{}
+{51}{F:}{}{1}{}{0}{re-2}
+{52}{Fatto fortuna giù ai moli, eh? Dev'essere bello essere ricchi. Hmm... [sembra sforzarsi per un momento] Non sono mai stato bravo con questi calcoli complicati... Vediamo... [riflette ancora un po'] Una settimana intera vi costerà 67 monete.}{Fatto fortuna giù ai moli, eh? Dev'essere bello essere ricchi. Hmm... [sembra sforzarsi per un momento] Non sono mai stato bravo con questi calcoli complicati... Vediamo... [riflette ancora un po'] Una settimana intera vi costerà 67 monete.}{}{}{}{}
+{53}{Ecco. [porgigli le monete]}{}{5}{$$ 67}{-5}{$$-67, lf 13 0, lf 10 1}
+{54}{Uh... gassie. Ecco. [porgigli le monete]}{}{-4}{$$ 67}{-5}{$$-67, lf 13 0, lf 10 1}
+{55}{K:}{}{1}{}{35}{}
+{56}{F:}{}{1}{}{0}{re-2}
+{57}{Fatto fortuna giù ai moli, eh? Dev'essere bello essere ricchi. Hmm... [sembra sforzarsi per un momento] Non sono mai stato bravo con questi calcoli complicati... Vediamo... [riflette ancora un po'] Una settimana intera vi costerà 90 monete.}{Fatto fortuna giù ai moli, eh? Dev'essere bello essere ricchi. Hmm... [sembra sforzarsi per un momento] Non sono mai stato bravo con questi calcoli complicati... Vediamo... [riflette ancora un po'] Una settimana intera vi costerà 90 monete.}{}{}{}{}
+{58}{Grazie. Ecco. [porgigli le monete]}{}{5}{$$ 90}{-5}{$$-90, lf 13 0, lf 10 1}
+{59}{Uh... gassie. Ecco. [porgigli le monete]}{}{-4}{$$ 90}{-5}{$$-90, lf 13 0, lf 10 1}
+{60}{K:}{}{1}{}{35}{}
+{61}{F:}{}{1}{}{0}{re-2}
+{62}{Va bene. Forza, sceglietevi una delle cuccette vuote. Questi soldi valgono solo per stanotte. Ricordate solo... non tollero risse né furti in questo locale, chiaro? Fatevi gli affari vostri e andrà tutto bene.}{Va bene. Forza, sceglietevi una delle cuccette vuote. Questi soldi valgono solo per stanotte. Ricordate solo... non tollero risse né furti in questo locale, chiaro? Fatevi gli affari vostri e andrà tutto bene.}{}{}{}{}
+{63}{Grazie.}{}{5}{}{0}{}
+{64}{Uh... Grassie.}{}{-4}{}{0}{}
+{65}{K:}{}{1}{}{35}{}
+{66}{Vorrei ricevere l'addestramento da Esperto nel borseggio.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{67}{Uh... io vuole esse 'sperto di frega-tasche.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Va bene. Forza, sceglietevi una delle cuccette vuote. Questi soldi valgono per le prossime sette notti. Ricordate solo... non tollero risse né furti in questo locale, chiaro? Fatevi gli affari vostri e andrà tutto bene.}{Va bene. Forza, sceglietevi una delle cuccette vuote. Questi soldi valgono per le prossime sette notti. Ricordate solo... non tollero risse né furti in questo locale, chiaro? Fatevi gli affari vostri e andrà tutto bene.}{}{}{}{}
+{70}{Grazie.}{}{5}{}{0}{}
+{71}{Uh... Grassie.}{}{-4}{}{0}{}
+{72}{K:}{}{1}{}{35}{}
+{73}{Vorrei ricevere l'addestramento da Esperto nel borseggio.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{74}{Uh... io vuole esse 'sperto di frega-tasche.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{75}{E:}{}{1}{}{0}{}
+{76}{Beh... in tal caso... cosa posso fare per voi?}{Beh... in tal caso... cosa posso fare per voi?}{}{}{}{}
+{77}{Vorrei un letto per la notte.}{}{5}{gf2399 0, lf 10 0}{45}{}
+{78}{Quanto costa restare una settimana?}{}{5}{ha7, gf2399 0, lf 10 0}{52}{}
+{79}{Quanto costa restare una settimana?}{}{5}{ha-6, gf2399 0, lf 10 0}{57}{}
+{80}{Io sta qui stanotte?}{}{-4}{gf2399 0, lf 10 0}{45}{}
+{81}{Io prende letto per settimana?}{}{-4}{ha7, gf2399 0, lf 10 0}{52}{}
+{82}{Io prende letto per settimana?}{}{-4}{ha-6, gf2399 0, lf 10 0}{57}{}
+{83}{Vorrei ricevere l'addestramento da Esperto nel borseggio.}{}{5}{tr5 1, tr5 -1, sk5 9}{86}{}
+{84}{Uh... io vuole esse 'sperto di frega-tasche.}{}{-4}{tr5 1, tr5 -1, sk5 9}{86}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Sì... posso farlo. Però voglio 500 monete per insegnarvelo. Ce le avete?}{Sì... posso farlo. Però voglio 500 monete per insegnarvelo. Ce le avete?}{}{}{}{}
+{87}{Sì. Ecco le monete. [gli porgi le monete]}{}{5}{$$500}{92}{}
+{88}{Devo mettere insieme qualche moneta prima. Tornerò.}{}{5}{$$-499}{0}{}
+{89}{Ehm... sì. Ecco le monete. [gli porgi le monete]}{}{-4}{$$500}{92}{}
+{90}{Io no avere monete. Io tornare.}{}{-4}{$$-499}{0}{}
+{91}{F:}{}{1}{}{0}{}
+{92}{[Sembra sorpreso] Grazie, amico. [Si prende qualche istante per valutare le vostre abilità e mostrarvi alcune nuove tecniche.] Ecco fatto. Consideratevi un Esperto nel Borseggio. Se mai vorrete diventare Maestro, andate a trovare Sammie White. Bazzica vicino alla Stazione della Metropolitana.}{[Sembra sorpreso] Grazie, signora. [Si prende qualche istante per valutare le vostre abilità e mostrarvi alcune nuove tecniche.] Ecco fatto. Consideratevi un'Esperta nel Borseggio. Se mai vorrete diventare Maestro, andate a trovare Sammie White. Bazzica vicino alla Stazione della Metropolitana.}{}{}{}{$$-500, tr5 2, ru2160}
+{93}{Grazie. Arrivederci.}{}{5}{}{0}{}
+{94}{K:}{}{1}{}{35}{}
+{95}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{96}{E:}{}{1}{}{0}{}

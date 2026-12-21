@@ -1,0 +1,136 @@
+{1}{...@pcname@! Che bello rivederti!}{...@pcname@! Che bello rivederti!}{}{}{}{re 65}
+{2}{Laura! Vedo che Madam Lil è rimasta colpita da te. Visto... te l'avevo detto.}{}{5}{ lf1 0}{15}{}
+{3}{Lara! Io felice che a Madam piaci tu! ...Proprio come dire io.}{}{-4}{ lf1 0}{15}{}
+{4}{Avanti Laura... Io voglio una vera donna.}{}{5}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{37}{}
+{5}{Tu essere donna per me, Lara?}{}{-4}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{37}{}
+{6}{Avanti Laura... Io voglio una vera donna.}{}{5}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{51}{}
+{7}{Tu essere donna per me, Lara?}{}{-4}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{51}{}
+{8}{Avanti Laura... Io voglio una vera donna.}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{65}{}
+{9}{Tu essere donna per me, Lara?}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{65}{}
+{10}{Avanti Laura... Io voglio una vera donna.}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{77}{}
+{11}{Tu essere donna per me, Lara?}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{77}{}
+{12}{Avanti Laura... Io voglio una vera donna.}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{89}{}
+{13}{Tu essere donna per me, Lara?}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{89}{}
+{14}{E:}{}{1}{}{0}{}
+{15}{Grazie mille! Hai fatto così tanto per me. ...Che ne dici di uno gratis, giusto per dire grazie? Non mi piacciono quelle porcherie perverse come ad alcune delle altre ragazze qui. A me piacciono le cose alla vecchia maniera. Semplici e pulite... Stare con un uomo come te è già abbastanza emozionante per me... Vuoi fare un tentativo?}{Grazie mille! Hai fatto così tanto per me. ...Che ne dici di uno gratis, giusto per dire grazie? Non mi piacciono quelle porcherie perverse come ad alcune delle altre ragazze qui. A me piacciono le cose alla vecchia maniera. Semplici e pulite... Stare con una donna come te è già abbastanza emozionante per me... Vuoi fare un tentativo?}{}{}{}{lf1 1}
+{16}{Questa sì che è una ricompensa! D'accordo!}{}{5}{}{-2}{lf2 1, lf13 1, lf 9 1}
+{17}{No, grazie. Sono solo felice che tu sia felice. Addio.}{1}{5}{}{0}{}
+{18}{No, grazie. Sono solo felice che tu sia felice. Addio.}{0}{5}{}{0}{}
+{19}{Va bene! Questo essere ringraziamento!}{}{-4}{}{-2}{lf2 1, lf13 1, lf 9 1}
+{20}{Uh... Grazie, ma no. Io felice che tu felice. Ciao ciao.}{1}{-4}{}{0}{}
+{21}{Uh... Grazie, ma no. Io felice che tu felice. Ciao ciao.}{0}{-4}{}{0}{}
+{22}{E:}{}{1}{}{0}{}
+{23}{Non mi piacciono quelle porcherie perverse come ad alcune delle altre ragazze qui. A me piacciono le cose alla vecchia maniera. Semplici e pulite... Stare con un uomo come te è già abbastanza emozionante per me... Vuoi fare un tentativo?}{Non mi piacciono quelle porcherie perverse come ad alcune delle altre ragazze qui. A me piacciono le cose alla vecchia maniera. Semplici e pulite... Stare con una donna come te è già abbastanza emozionante per me... Vuoi fare un tentativo?}{}{}{}{lf1 1}
+{24}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{25}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{115}{}
+{26}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{27}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{117}{}
+{28}{Sarai trasgressiva, se te lo chiedo?}{}{5}{}{101}{}
+{29}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{30}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{31}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{115}{}
+{32}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{33}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{117}{}
+{34}{Tu essere trasgressiva, se io volere?}{}{-4}{}{101}{}
+{35}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{36}{T:11}{}{1}{}{37}{}
+{37}{È per questo che ci sono io, tesoro...}{È per questo che ci sono io, tesoro...}{}{}{}{lf2 1}
+{38}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{39}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{115}{}
+{40}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{41}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{117}{}
+{42}{Sarai trasgressiva, se te lo chiedo?}{}{5}{}{101}{}
+{43}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{44}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{45}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{115}{}
+{46}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{47}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{117}{}
+{48}{Tu essere trasgressiva, se io volere?}{}{-4}{}{101}{}
+{49}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{50}{T:11}{}{1}{}{37}{}
+{51}{Sei pronta per un altro salto nel fieno, @pcname@?}{Sei pronta per un altro salto nel fieno, @pcname@?}{}{}{}{lf3 1}
+{52}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{53}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{115}{}
+{54}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{55}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{117}{}
+{56}{Sarai trasgressiva, se te lo chiedo?}{}{5}{}{101}{}
+{57}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{58}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{59}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{115}{}
+{60}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{61}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{117}{}
+{62}{Tu essere trasgressiva, se io volere?}{}{-4}{}{101}{}
+{63}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{64}{T:11}{}{1}{}{37}{}
+{65}{Quella dell'altra volta è stata una bella esibizione... Forse stavolta lo provo io con te?}{Quella dell'altra volta è stata una bella esibizione... Forse stavolta lo provo io con te?}{}{}{}{lf4 1}
+{66}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{67}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{115}{}
+{68}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{69}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{117}{}
+{70}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{71}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{72}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{115}{}
+{73}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{74}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{117}{}
+{75}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{76}{T:11}{}{1}{}{37}{}
+{77}{Ahh... @pcname@, mi hai dimostrato cosa sa fare un vero uomo. Vuoi che ti faccia vedere cosa sa fare una vera donna?}{Ahh... @pcname@, mi hai dimostrato cosa sa fare una vera donna. Vuoi mostrarmelo di nuovo?}{}{}{}{lf5 1}
+{78}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{79}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{115}{}
+{80}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{81}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{117}{}
+{82}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{83}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{84}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{115}{}
+{85}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{86}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{117}{}
+{87}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{88}{T:11}{}{1}{}{37}{}
+{89}{Oh @pcname@... Ho sentito la Magia esplodere l'ultima volta... Ti va di rifarlo?}{Oh @pcname@... Ho sentito la Magia esplodere l'ultima volta... Ti va di rifarlo?}{}{}{}{}
+{90}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{91}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{115}{}
+{92}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{93}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{117}{}
+{94}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{95}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{96}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{115}{}
+{97}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{98}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{117}{}
+{99}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{100}{T:11}{}{1}{}{37}{}
+{101}{Beh... lo farò se è questo che vuoi davvero da me... Ma le altre ragazze sono molto più abili in quel campo. Forse dovresti parlare con loro...}{Beh... lo farò se è questo che vuoi davvero da me... Ma le altre ragazze sono molto più abili in quel campo. Forse dovresti parlare con loro...}{}{}{}{}
+{102}{Grazie. Lo farò.}{}{5}{}{0}{}
+{103}{No... preferirei che lo facessi tu.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{104}{No... preferirei che lo facessi tu.}{}{5}{gf2335 1}{115}{}
+{105}{No... preferirei che lo facessi tu.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{106}{No... preferirei che lo facessi tu.}{}{5}{gf2336 1}{117}{}
+{107}{Uh... Va bene. Io va vedere lei.}{}{-4}{}{0}{}
+{108}{Uh... Io volere Laura.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{112}{}
+{109}{Uh... Io volere Laura.}{}{-4}{gf2335 1}{115}{}
+{110}{Uh... Io volere Laura.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{111}{Uh... Io volere Laura.}{}{-4}{gf2336 1}{117}{}
+{112}{Devi prima andare a pagare Madame Lil, @pcname@... Torna quando hai fatto, e allora potremo goderci un bel momentino.}{Devi prima andare a pagare Madame Lil, @pcname@... Torna quando hai fatto, e allora potremo goderci un bel momentino.}{}{}{}{}
+{113}{Oh... va bene. Torno molto presto.}{}{5}{}{0}{}
+{114}{Uh... Va bene. Io torna.}{}{-4}{}{0}{}
+{115}{Ha! Non credo proprio @pcname@... So che hai appena pagato Madam Lil per Belle... non per me. Immagino che ti divertirai un bel po'... [sorride divertita]}{Ha! Non credo proprio @pcname@... So che hai appena pagato Madam Lil per Belle... non per me. Immagino che ti divertirai un bel po'... [sorride divertita]}{}{}{}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Wow! Vuoi fare un threesome, eh tesoro? Beh... ci sto... Chi altro vuoi che vi intrattenga?}{Wow! Vuoi fare un threesome, eh tesoro? Beh... ci sto... Chi altro vuoi che vi intrattenga?}{}{}{}{gf 2445 1}
+{118}{Coniglietto}{}{5}{}{-25}{}
+{119}{Willow}{}{5}{}{-34}{}
+{120}{Alice}{}{5}{}{-31}{}
+{121}{Cassie}{}{5}{}{-28}{}
+{122}{Coniglietto}{}{-4}{}{-25}{}
+{123}{Aliss}{}{-4}{}{-31}{}
+{124}{Willo}{}{-4}{}{-34}{}
+{125}{Kassee}{}{-4}{}{-28}{}
+{126}{}{}{}{}{}{}
+{127}{Avanti allora! Divertiamoci un po'!}{Avanti allora! Divertiamoci un po'!}{}{}{}{gf 2445 1}
+{128}{Oh, sì! Andiamo!}{}{5}{}{-2}{lf2 1, lf13 1, gf 2445 1}
+{129}{Uh... Sì! Noi va!}{}{-4}{}{-2}{lf2 1, lf13 1, gf 2445 1}
+{130}{}{}{}{}{}{}
+{131}{Fammi ti togliere quei vestiti di dosso!}{Fammi ti togliere quei vestiti di dosso!}{}{}{}{lf13 0, gf2347 0, gv1040 0, gf 2445 0, gf 2338 0, lf 9 0}
+{132}{Questo sì che batte il lavare i pavimenti!}{Questo sì che batte il lavare i pavimenti!}{}{}{}{lf13 0 }
+{133}{Non avere tanta fretta. Perderai lo smalto prima di arrivare alla stazione!}{Non avere tanta fretta. Perderai lo smalto prima di arrivare alla stazione!}{}{}{}{}
+{134}{Il tempo scorre, Sir. Faresti meglio ad andare in camera da letto!}{Il tempo scorre, mia signora. Fareste meglio ad andare in camera!}{}{}{}{}
+{135}{}{}{}{}{}{}
+{136}{}{}{}{}{}{}

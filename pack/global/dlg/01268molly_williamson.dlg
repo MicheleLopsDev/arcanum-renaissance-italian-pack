@@ -1,0 +1,70 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Posso chiedere chi siete, signora?}{}{5}{re 41, me 0}{44}{}
+{3}{Signora! Perché mi parlate in questo modo?}{}{5}{re -40, me 0}{17}{}
+{6}{Saluti, Molly Williamson. Avete un momento?}{}{5}{re 41, me 1}{51}{}
+{7}{Signorina Williamson! Cosa ho fatto per meritarmi un simile trattamento?}{}{5}{re -40, me 1}{17}{}
+{8}{Ciao! Io non molto intelligente. Tu chi?}{}{-4}{me 0}{44}{}
+{9}{Ciao Molly! Io fare qualche domanda?}{}{-4}{me 1}{51}{}
+{10}{E:}{}{1}{me 1}{0}{}
+{17}{Mi spiace, signore, ma non mi piacciono gli estranei, e voi mi piacete ancora meno...}{Mi spiace, signora, ma non mi piacciono gli estranei, e voi mi piacete ancora meno...}{}{}{}{}
+{18}{Signora, siete DAVVERO sicura di questa opinione?}{}{5}{ch 16}{23}{re +15}
+{19}{Non sono qui per creare problemi, signora...}{}{5}{}{27}{re +10}
+{20}{Non ti conviene davvero parlarmi in quel modo, svergognata...}{}{5}{}{35}{re -5}
+{21}{E:}{}{5}{}{0}{}
+{23}{[Ti lancia un'occhiata astuta, poi sorride leggermente.] Forse hai ragione. Perdonami signore... a volte la mia tempra ha la meglio sul mio buon senso. Sei chiaramente un bravo ragazzo...}{[Ti lancia un'occhiata astuta, poi sorride leggermente.] Forse avete ragione. Perdonatemi signora... a volte la mia tempra ha la meglio sul mio buon senso. Siete chiaramente una brava ragazza...}{}{}{}{}
+{24}{Dimentichiamo l'accaduto, signora. Posso chiedere chi siete?}{}{5}{me 0}{44}{}
+{25}{È dimenticato, Molly. Avete un momento?}{}{5}{me 1}{51}{}
+{27}{[La donna si rilassa un po'.] Mi spiace, signore. La vita è dura per noi quaggiù. Perdonate il mio carattere...}{[La donna si rilassa un po'.] Mi spiace, signora. La vita è dura per noi quaggiù. Perdonate il mio carattere...}{}{}{}{}
+{28}{Dimentichiamo l'accaduto, signora. Posso chiedere chi siete?}{}{5}{me 0}{44}{}
+{29}{È dimenticato, Molly. Avete un momento?}{}{5}{me 1}{51}{}
+{35}{[Sputa a terra.] Mi stai minacciando, giovanotto? Non mi fai paura! La vita è stata dura per noi Williamson, e ho dato la lezione alla mia parte di forestieri dalla lingua lunga che capitano per caso sulle mie terre. Quindi continua a muovere la lingua e vedi un po'!}{[Sputa a terra.] Mi stai minacciando, giovanotta? Non mi fai paura! La vita è stata dura per noi Williamson, e ho dato la lezione alla mia parte di forestieri dalla lingua lunga che capitano per caso sulle mie terre. Quindi continua a muovere la lingua e vedi un po'!}{}{}{}{}
+{36}{Non credo sia necessario. Vi prego di accettare le mie scuse...}{}{5}{}{27}{re +10}
+{37}{La vostra vita si farà ANCORA più difficile, signora...}{}{5}{}{}{co, fl 40}
+{38}{E:}{}{5}{}{0}{}
+{40}{Maledetto intruso! Ti farò vedere io!}{Maledetto intruso! Ti farò vedere io!}{}{}{}{}
+{44}{Il mio nome è Molly Williamson, signore...}{Il mio nome è Molly Williamson, signora...}{}{}{}{}
+{45}{Piacere, Molly. Hai un momento per parlare?}{}{5}{}{51}{}
+{48}{Io @PCNAME@! Io fare domande?}{}{-4}{}{51}{}
+{51}{Certo. Cosa vi serve sapere?}{Certo. Cosa vi serve sapere?}{}{}{}{}
+{52}{Cosa fate qui fuori, Molly?}{}{5}{lf2 0}{65}{}
+{53}{Sto ancora cercando il tesoro e le fibbie...}{}{5}{lf2 1, ni 5624, ni 5625}{101}{}
+{54}{Sto ancora cercando il tesoro e le fibbie...}{}{5}{lf2 1, in 5624, ni 5625}{101}{}
+{55}{Sto ancora cercando il tesoro e le fibbie...}{}{5}{lf2 1, ni 5624, in 5625}{101}{}
+{56}{Vi ho portato il tesoro e le fibbie...}{}{5}{lf2 1, in 5624, in 5625}{104}{in 5624, in 5625}
+{57}{Che tu fare qui fuori, Moppy?}{}{-4}{lf2 0}{65}{}
+{58}{Io ancora cercare tesoro e fibbie!}{}{-4}{lf2 1, ni 5624, ni 5625}{101}{}
+{59}{Io ancora cercare tesoro e fibbie!}{}{-4}{lf2 1, in 5624, ni 5625}{101}{}
+{60}{Io ancora cercare tesoro e fibbie!}{}{-4}{lf2 1, ni 5624, in 5625}{101}{}
+{61}{Io portare tesoro e fibbie...!}{}{-4}{lf2 1, in 5624, in 5625}{104}{in 5624, in 5625}
+{62}{E:}{}{1}{}{0}{}
+{65}{Beh, signore... qui in mezzo al nulla la vita costa poco. Mangiamo quello che peschiamo dall'oceano, ci facciamo tutti i vestiti da soli e oltre a questo non abbiamo bisogno di molto. Il clan Williamson non ha mai avuto un granché di soldi. Non da quando è successo qualcosa al mio bisnonno Jonas Williamson, comunque...}{Beh, signora... qui in mezzo al nulla la vita costa poco. Mangiamo quello che peschiamo dall'oceano, ci facciamo tutti i vestiti da soli e oltre a questo non abbiamo bisogno di molto. Il clan Williamson non ha mai avuto un granché di soldi. Non da quando è successo qualcosa al mio bisnonno Jonas Williamson, comunque...}{}{}{}{lf1 1}
+{66}{In verità, sono qui per questo...}{}{5}{qa1054 1}{83}{}
+{67}{Non capisco... cosa è successo?}{}{5}{qu1054 0}{74}{}
+{68}{È per questo che io vengo qui!}{}{-4}{qa1054 1}{83}{}
+{69}{Uh... che succedere?}{}{-4}{qu1054 0}{74}{}
+{72}{E:}{}{1}{}{0}{}
+{74}{Beh, a quei tempi i Williamson non erano esattamente ricchi, ma stavamo bene... possedevamo terra e avevamo una bella casa. Ma un giorno il vecchio pirata Peppe Corda scese in paese e uccise di netto mio nonno Jonas, proprio in mezzo alla strada. La leggenda narra che il vecchio Peppe ridesse mentre lo faceva, persino quando rubò le fibbie d'argento dagli stivali del mio bisnonno!}{Beh, a quei tempi i Williamson non erano esattamente ricchi, ma stavamo bene... possedevamo terra e avevamo una bella casa. Ma un giorno il vecchio pirata Peppe Corda scese in paese e uccise di netto mio nonno Jonas, proprio in mezzo alla strada. La leggenda narra che il vecchio Peppe ridesse mentre lo faceva, persino quando rubò le fibbie d'argento dagli stivali del mio bisnonno!}{}{}{}{}
+{75}{Capisco. Davvero una tragica storia...}{}{5}{}{78}{}
+{76}{Questo molto triste...}{}{-4}{}{78}{}
+{78}{Sì... di certo non è una favola della buonanotte, signore. I Williamson... dopo siamo caduti in disgrazia. Senza un uomo a lavorare la terra, abbiamo perso la nostra terra e la nostra casa. La mia famiglia vive qui in questa catapecchia da 100 anni. Non passa giorno in cui non maledica il nome di quel maledetto Peppe Corda! [Sputa a terra.]}{Sì... di certo non è una favola della buonanotte, signorina. I Williamson... dopo siamo caduti in disgrazia. Senza un uomo a lavorare la terra, abbiamo perso la nostra terra e la nostra casa. La mia famiglia vive qui in questa catapecchia da 100 anni. Non passa giorno in cui non maledica il nome di quel maledetto Peppe Corda! [Sputa a terra.]}{}{}{}{}
+{79}{K:}{}{1}{}{51}{}
+{80}{E:}{}{1}{}{0}{}
+{83}{Di cosa stai parlando?}{Di cosa stai parlando?}{}{}{}{}
+{84}{So che suona strano, ma...[Le racconti la storia.]}{}{5}{}{87}{}
+{85}{Uh...[Le racconti la storia.]}{}{-4}{}{87}{}
+{87}{Mille fulmini. [La donna scuote la testa.] Ho sentito storie strane, ma questa le supera tutte. La tua le batte tutte, signore. Pensare che il fantasma di quel vecchio pirata voglia farsi perdonare per ciò che ha fatto quasi 200 anni fa...}{Mille fulmini. [La donna scuote la testa.] Ho sentito storie strane, ma questa le supera tutte. La tua le batte tutte, signora. Pensare che il fantasma di quel vecchio pirata voglia farsi perdonare per ciò che ha fatto quasi 200 anni fa...}{}{}{}{}
+{88}{Sì, è un po' incredibile...}{}{5}{}{91}{}
+{89}{Sì... divertente, eh?}{}{-4}{}{91}{}
+{91}{Allora... mi hai portato quel vecchio tesoro e le fibbie?}{Allora... mi hai portato quel vecchio tesoro e le fibbie?}{}{}{}{}
+{92}{Sì. [Glieli dai.]}{}{5}{in 5624, in 5625}{104}{in 5624, in 5625, qu1054 4}
+{93}{Sì! [Glieli dai.]}{}{-4}{in 5624, in 5625}{104}{in 5624, in 5625, qu1054 4}
+{94}{Uh... non ancora. Lo farò a breve...}{}{5}{}{101}{lf2 1}
+{95}{Uh... io non avere ancora. Ma io avere!}{}{-4}{}{101}{lf2 1}
+{96}{A dire il vero, penso che ti ammazzerò e mi terrò il tesoro...}{}{5}{}{}{co, fl 99}
+{97}{Penso che ammazzo te invece! Tenere tesoro per me!}{}{-4}{}{}{co, fl 99}
+{99}{State facendo un grosso errore! Noi Williamson non ce ne andiamo senza fiatare!}{State facendo un grosso errore! Noi Williamson non ce ne andiamo senza fiatare!}{}{}{}{}
+{101}{Già. Beh, se mai lo trovi, immagino potremmo farne uso di un po'...}{Già. Beh, se mai lo trovi, immagino potremmo farne uso di un po'...}{}{}{}{}
+{102}{E:}{}{1}{}{0}{}
+{104}{Beh, vi ringrazio. Suppongo che il vecchio Peppe Corda non sia poi un tipaccio così malvagio. Addio, signore...}{Beh, vi ringrazio. Suppongo che il vecchio Peppe Corda non sia poi un tipaccio così malvagio. Addio, signora...}{}{}{}{lf3 1, gf2748 1}
+{105}{E:}{}{1}{}{0}{}
+{107}{Grazie di cuore, signore. I Williamson potrebbero fare buon uso di quel tesoro...}{Grazie di cuore, signora. I Williamson potrebbero fare buon uso di quel tesoro...}{}{}{}{}

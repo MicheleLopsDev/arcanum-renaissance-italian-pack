@@ -1,0 +1,58 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve. Potrei chiederle chi è, signore?}{}{5}{me 0}{10}{}
+{3}{Salve. Ha un momento?}{}{5}{me 1}{81}{}
+{5}{Uh... io non molto sveglio. Tu chi?}{}{-4}{me 0}{10}{}
+{6}{Ciao! Io ha domande!}{}{-4}{me 1}{20}{}
+{7}{E:}{}{1}{}{0}{}
+{10}{[L'uomo di fronte a voi indossa abiti scuri. Si guarda furtivamente attorno, poi vi osserva con occhi duri e fissi.] Faresti meglio a non fare domande del genere, amico. Rischieresti di cacciarti in un mare di guai. Non offendere... è solo come vanno le cose da queste parti...}{[L'uomo di fronte a voi indossa abiti scuri. Si guarda furtivamente attorno, poi vi osserva con occhi duri e fissi.] Faresti meglio a non fare domande del genere. Rischieresti di cacciarti in un mare di guai.}{}{}{}{}
+{11}{Apprezzo il consiglio, amico.}{}{5}{}{20}{re +5 }
+{12}{Davvero? Forse ti piacerebbe dimostrarlo...}{}{5}{}{55}{re -5}
+{14}{Ehm... va bene!}{}{-4}{}{20}{re +5 }
+{15}{Tu dice cose brutte... forse io spacca tua testa...}{}{-4}{}{55}{re -5}
+{16}{E:}{}{1}{}{0}{}
+{20}{[L'uomo vi scruta, facendo calcoli... sembra prendere una decisione.] Cerchi lavoro, amico? Sei un uomo capace di tenere la bocca chiusa... e di guadagnarsi una manciata d'oro?}{[L'uomo vi scruta, facendo calcoli... sembra prendere una decisione.] Cerchi lavoro, amica? Sei una donna capace di tenere la bocca chiusa... e di guadagnarsi una manciata d'oro?}{}{}{}{}
+{21}{Apprezzerei il lavoro... sono qui da poco...}{}{5}{}{30}{re +5}
+{22}{Non credo proprio, ma grazie per l'offerta. Buona giornata...}{}{5}{}{0}{}
+{23}{Come se lavorassi per un maledetto degenerato come te...}{}{5}{lf4 0}{55}{re -5, lf4 1}
+{24}{Ehm... certo! Io serve soldi!}{}{-4}{}{27}{}
+{25}{E:}{}{-4}{}{0}{}
+{27}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Mi sembri un po' lento, ma non credere che non ti tagli la gola se mandi tutto all'aria. Non ho pazienza per i fallimenti...}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Mi sembri un po' lento, ma non credere che non ti tagli la gola se mandi tutto all'aria. Non ho pazienza per i fallimenti...}{}{}{}{}
+{28}{Io capisce! Cosa io deve fare?}{}{-4}{}{40}{}
+{29}{Ehm... a me non piace questo. Meglio andare...}{}{-4}{}{35}{lf1 1}
+{30}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Il lavoro non è difficile, ma il prezzo per il fallimento è la morte. Ci intendiamo?}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Il lavoro non è difficile, ma il prezzo per il fallimento è la morte. Ci intendiamo?}{}{}{}{}
+{31}{Chiaro... cosa devo fare?}{}{5}{}{40}{}
+{32}{Forse non sono la persona giusta per questo incarico...}{}{5}{}{35}{lf1 1}
+{35}{[L'uomo sorride appena.] Forse è meglio così, straniero. Questo non è un lavoro da prendere alla leggera. Ma, se cambi idea, io sarò in giro...}{[L'uomo sorride appena.] Forse è meglio così, straniero. Questo non è un lavoro da prendere alla leggera. Ma, se cambi idea, io sarò in giro...}{}{}{}{}
+{36}{E:}{}{1}{}{0}{}
+{40}{Ecco i patti, amico. Ho in mano un biglietto sigillato. Devi portarlo da qui direttamente all'indirizzo che ti indicherò. Non devi aprirlo né leggerlo. Sapremo se lo avrai fatto, e sarebbe davvero spiacevole. Riceverai 100 monete d'oro per il disturbo. Niente domande.}{Ecco i patti, amico. Ho in mano un biglietto sigillato. Devi portarlo da qui direttamente all'indirizzo che ti indicherò. Non devi aprirlo né leggerlo. Sapremo se lo avrai fatto, e sarebbe davvero spiacevole. Riceverai 100 monete d'oro per il disturbo. Niente domande.}{}{}{}{qu1061 1}
+{41}{Sono l'uomo che fa per te.}{1}{5}{}{48}{qu1061 2}
+{42}{Sono la donna giusta per questo lavoro.}{0}{5}{}{48}{qu1061 2}
+{43}{Preferirei non immischiarmi in questa faccenda. Buona giornata...}{}{5}{}{35}{lf1 1}
+{44}{Ochei-dochei.}{}{-4}{}{48}{qu1061 2}
+{45}{Ehm... io non fa questo...}{}{-4}{}{35}{lf1 1}
+{48}{Molto bene. [Ti porge il biglietto.] Come ho detto, non aprire il biglietto. Consegnalo al 36 di Low Dervish Row e riscuoti il tuo compenso. Ti auguro buona giornata.}{Molto bene. [Ti porge il biglietto.] Come ho detto, non aprire il biglietto. Consegnalo al 36 di Low Dervish Row e riscuoti il tuo compenso. Ti auguro buona giornata.}{}{}{}{in -5219}
+{49}{Buona giornata.}{}{5}{}{0}{lf2 1}
+{50}{Ciao-ciao.}{}{-4}{}{0}{lf2 1}
+{55}{[L'uomo si erge di fronte a voi.] Non sai quello che fai, ragazzo. Ti consiglio di andartene altrove.}{[L'uomo si erge di fronte a voi.] Non sai quello che fai, ragazza. Ti consiglio di andartene altrove.}{}{}{}{}
+{56}{Consiglio a TE di alzare i pugni, vigliacco!}{}{5}{}{}{co, fl 61}
+{57}{È evidente che non sei all'altezza della sfida. Buona giornata.}{}{5}{}{0}{lf3 1}
+{58}{Ehm... tu non ha senso. Io va via adesso.}{}{-4}{}{}{co, fl 61}
+{59}{Io sa che adesso ammazza te!}{}{-4}{}{0}{lf3 1}
+{61}{Hai provocato l'uomo sbagliato, ragazzo.}{Hai provocato la persona sbagliata, signora.}{}{}{}{}
+{63}{Ah... lo sciocco dalla lingua lunga. Hai imparato a tenerla a freno, ragazzo?}{Ah... la sciocca dalla lingua lunga. Hai imparato a tenerla a freno, donna?}{}{}{}{}
+{64}{Ascolta... forse siamo partiti con il piede sbagliato...}{}{5}{}{69}{re +5}
+{65}{No... sono qui per darti il colpo di grazia.}{}{5}{}{}{co, fl 61}
+{66}{Io dispiace per prima... forse noi diventa amici?}{}{-4}{}{69}{re +5}
+{67}{Ehm, no... io torna solo per uccidere te.}{}{-4}{}{}{co, fl 61}
+{69}{Capisco. Sì, forse potremmo continuare la nostra conversazione...}{Capisco. Sì, forse potremmo continuare la nostra conversazione...}{}{}{}{}
+{70}{Sarebbe magnifico...}{}{5}{}{20}{lf3 0}
+{71}{Sì!}{}{-4}{}{20}{lf3 0}
+{73}{Sei tornata? Hai cambiato idea riguardo all'incarico?}{Sei tornata? Hai cambiato idea riguardo all'incarico?}{}{}{}{}
+{74}{Credo di sì. Vediamo i dettagli.}{}{5}{}{40}{}
+{76}{Ehm... qual era lavoro?}{}{-4}{}{40}{}
+{77}{E:}{}{1}{}{0}{}
+{79}{Non abbiamo più nulla da dirci, amico. Per quanto ti riguarda, non ci siamo mai visti.}{Non abbiamo più nulla da dirci, amico. Per quanto ti riguarda, non ci siamo mai visti.}{}{}{}{}
+{81}{Sì?}{Sì?}{}{}{}{}
+{82}{Pensavo che forse potremmo continuare la nostra conversazione...}{}{5}{}{20}{}
+{84}{Ehm... forse noi parla ancora?}{}{-4}{}{20}{}
+{85}{E:}{}{-4}{}{0}{}

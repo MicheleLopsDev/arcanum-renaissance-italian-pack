@@ -1,0 +1,257 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Mi sorprende vedere un nano qui.}{}{5}{lf3 0, re41, ra -2, lf15 0, lf2 0}{13}{lf3 1 }
+{3}{Non mi aspettavo di trovare qui qualcuno del mio stesso sangue nanico.}{}{5}{lf3 0, re41, ra 2, lf15 0}{13}{lf3 1 }
+{4}{Vi chiedo perdono per il disturbo, signore.}{}{5}{re-40, ch-13}{112}{re+15 }
+{5}{Perché mi insultate? Non mi conoscete nemmeno.}{}{5}{re-40, ch14}{132}{re+20 }
+{7}{Come ha fatto un nano a diventare mago proprio a Qintarra, fra tutti i posti?}{}{5}{lf2 1, ra -2, lf15 0}{42}{lf15 1 }
+{8}{Come siete diventato mago proprio a Qintarra, fra tutti i posti?}{}{5}{ra2, lf2 1, lf15 0}{42}{lf15 1 }
+{9}{Mi stavate parlando dei vostri guai, l'ultima volta che abbiamo parlato.}{}{5}{lf15 1, lf16 0}{62}{ }
+{10}{Come osi parlare in questo modo a un altro nano!}{}{5}{re -40, ra 2}{142}{re-5 }
+{11}{Ti ucciderò sul posto, stolto nano.}{}{5}{re-40, ra-2}{152}{re-10 }
+{12}{E:}{}{1}{}{0}{ }
+{13}{Questa è casa mia. Che cosa desiderate da me?}{Questa è casa mia. Che cosa desiderate da me?}{}{}{}{ }
+{14}{Sto cercando gli elfi responsabili dell'esilio del Clan della Montagna Nera.}{}{5}{ss9, ss-9, lf1 0}{22}{lf1 1 }
+{15}{Cosa ci fa un nano a Qintarra?}{}{5}{ra-2}{172}{ }
+{16}{Cosa ci fate a Qintarra?}{}{5}{ra2}{172}{ }
+{21}{Me ne vado.}{}{5}{}{0}{ }
+{22}{Non ne so nulla. Ho rinunciato a ogni legame con la mia gente per venire qui a studiare le vie della magia. Per informazioni di questo tipo, dovreste consultare Raven.}{Non ne so nulla. Ho rinunciato a ogni legame con la mia gente per venire qui a studiare le vie della magia. Per informazioni di questo tipo, dovreste consultare Raven.}{}{}{}{ }
+{23}{Siete un mago? Sembra un po'... inusuale.}{}{5}{}{42}{ }
+{25}{Chi è Raven?}{}{5}{}{33}{ }
+{26}{Siete un traditore della nostra razza! Mi fate schifo!}{}{5}{ra2}{152}{lf2 1, re-10 }
+{32}{Piacere di avervi incontrato. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{33}{È la figlia della Dama d'Argento, la regina. Di fatto è Raven a governare Qintarra.}{È la figlia della Dama d'Argento, la regina. Di fatto è Raven a governare Qintarra.}{}{}{}{ }
+{34}{Avete detto di essere un mago? È un po'... inusuale, non trovate?}{}{5}{}{42}{ }
+{41}{Grazie per il vostro tempo. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{42}{Sono stato attratto dalla magia per tutta la vita. A differenza della maggior parte dei nani, non ho mai avuto alcuna affinità per le cose di natura tecnologica.}{Sono stato attratto dalla magia per tutta la vita. A differenza della maggior parte dei nani, non ho mai avuto alcuna affinità per le cose di natura tecnologica.}{}{}{}{ }
+{43}{Quindi è per questo che vivete qui?}{}{5}{}{52}{ }
+{52}{Sono vincolato da un accordo di apprendistato con il mio maestro, Wrath. Non posso andarmene finché il mio contratto non sarà concluso.}{Sono vincolato da un accordo di apprendistato con il mio maestro, Wrath. Non posso andarmene finché il mio contratto non sarà concluso.}{}{}{}{ }
+{53}{Sembra che vogliate andarvene adesso.}{}{5}{}{62}{ }
+{54}{Quanto dura questo contratto?}{}{5}{}{72}{ }
+{55}{Ho parlato con Wrath. È davvero molto astioso, vero?}{}{5}{gf2160 1}{607}{ }
+{61}{Devo andare.}{}{5}{}{0}{ }
+{62}{Non sopporto più di vivere con questi elfi! Pensavo che la mia inclinazione magica mi avrebbe reso in qualche modo affine a loro, ma non è affatto così. Devo trovare un modo per sciogliermi da questa servitù prima di impazzire!}{Non sopporto più di vivere con questi elfi! Pensavo che la mia inclinazione magica mi avrebbe reso in qualche modo affine a loro, ma non è affatto così. Devo trovare un modo per sciogliermi da questa servitù prima di impazzire!}{}{}{}{ }
+{63}{Qual è esattamente la durata del vostro contratto?}{}{5}{}{72}{ }
+{64}{Stai cercando di insultare me e la mia razza?}{}{5}{ra3}{240}{ }
+{65}{Gli elfi ti stanno così antipatici?}{}{5}{ra-3}{240}{ }
+{72}{Il mio contratto dura fino alla fine della vita di Wrath. In cambio dell'addestramento nelle arti magiche, ho accettato di servirlo. Ma quel vecchio elfo astioso potrebbe campare altri duecento, forse trecento anni!}{Il mio contratto dura fino alla fine della vita di Wrath. In cambio dell'addestramento nelle arti magiche, ho accettato di servirlo. Ma quel vecchio elfo astioso potrebbe campare altri duecento, forse trecento anni!}{}{}{}{ }
+{73}{Perché avete accettato un periodo di servizio così interminabile?}{}{5}{}{82}{ }
+{74}{Perché non ve ne andate e basta?}{}{5}{}{92}{ }
+{82}{Nessun elfo voleva prendere un nano come apprendista, era la migliore offerta che potessi ottenere. All'inizio non era male, quando Wrath era soltanto burbero. Negli ultimi cinquant'anni circa è diventato sempre più astioso e difficile da sopportare. Non so cosa farò se non riuscirò a convincerlo a lasciarmi andare presto.}{Nessun elfo voleva prendere un nano come apprendista, era la migliore offerta che potessi ottenere. All'inizio non era male, quando Wrath era soltanto burbero. Negli ultimi cinquant'anni circa è diventato sempre più astioso e difficile da sopportare. Non so cosa farò se non riuscirò a convincerlo a lasciarmi andare presto.}{}{}{}{ }
+{83}{Perché non ve ne andate e basta?}{}{5}{}{92}{ }
+{92}{Non mi disonorerei mai a tal punto. L'unica cosa che può sciogliermi dal vincolo, oltre alla sua morte, è la sua parola.}{Non mi disonorerei mai a tal punto. L'unica cosa che può sciogliermi dal vincolo, oltre alla sua morte, è la sua parola.}{}{}{}{gf2144 1, lf16 1 }
+{93}{Forse potrei convincerlo a liberarvi.}{}{5}{}{103}{ }
+{94}{Posso ucciderlo per voi. Dietro compenso, naturalmente.}{}{5}{ch15, ra-3}{192}{ }
+{95}{Posso ucciderlo per voi. Dietro compenso, naturalmente.}{}{5}{ch15, ra3}{201}{ }
+{96}{Posso ucciderlo per voi. Dietro compenso, naturalmente.}{}{5}{ch-14}{211}{ }
+{97}{Te lo meriti, traditore. Resta qui a soffrire.}{}{5}{ra2}{221}{re-10 }
+{98}{Perché i nani sono così ostinati? Lasciate perdere quel dannato idiota!}{}{5}{ra-2}{221}{re-10 }
+{102}{Spero che troviate un modo per liberarvi. Buona giornata.}{}{5}{}{0}{ }
+{103}{Vi ringrazio per l'offerta, ma la vostra intromissione servirebbe solo a farlo adirare, il che mi causerebbe tormenti ancora peggiori per mano sua.}{Vi ringrazio per l'offerta, ma la vostra intromissione servirebbe solo a farlo adirare, il che mi causerebbe tormenti ancora peggiori per mano sua.}{}{}{}{ }
+{104}{Se ne siete certo, suppongo che me ne andrò per la mia strada, allora.}{}{5}{}{0}{ }
+{112}{No, sono io a dovervi chiedere perdono. I sentimenti personali non dovrebbero essere esibiti così apertamente, soprattutto da qualcuno con la mia formazione.}{No, sono io a dovervi chiedere perdono. I sentimenti personali non dovrebbero essere esibiti così apertamente, soprattutto da qualcuno con la mia formazione.}{}{}{}{ }
+{113}{Il vostro addestramento? Siete un mago? Com'è successo?}{}{11}{lf3 0, lf16 0}{42}{lf3 1 }
+{114}{Che intendete con il vostro addestramento? Cosa ci fa un nano qui?}{}{5}{ra-2, lf16 0}{122}{ }
+{115}{Come ha fatto un nano a diventare mago proprio a Qintarra, fra tutti i posti?}{}{5}{lf2 1, ra -2, lf3 0, lf16 0}{42}{lf3 1 }
+{116}{Come siete diventato mago proprio a Qintarra, fra tutti i posti?}{}{5}{ra2, lf2 1, lf3 0, lf16 0}{42}{lf3 1 }
+{117}{Che intendete con il vostro addestramento? Cosa ci fate qui?}{}{5}{ra2, lf2 0, lf16 0}{122}{ }
+{118}{Mi stavate parlando dei vostri guai, l'ultima volta che abbiamo parlato.}{}{5}{lf15 1, lf16 0}{62}{ }
+{121}{E:}{}{5}{}{0}{ }
+{122}{Sono un mago, e questa è casa mia.}{Sono un mago, e questa è casa mia.}{}{}{}{ }
+{123}{Come ha fatto un nano a diventare mago proprio a Qintarra, fra tutti i posti?}{}{5}{ra-2, lf3 0, lf16 0}{42}{lf31 }
+{124}{Come siete diventato mago proprio a Qintarra, fra tutti i posti?}{}{5}{ra2, lf3 0, lf16 0}{42}{lf3 1 }
+{131}{È stato un piacere fare la vostra conoscenza. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{132}{È proprio vero. I sentimenti personali non dovrebbero essere esibiti così apertamente, soprattutto da qualcuno con la mia formazione. Vi chiedo umilmente perdono, signore.}{È proprio vero. I sentimenti personali non dovrebbero essere esibiti così apertamente, soprattutto da qualcuno con la mia formazione. Vi chiedo umilmente perdono, madama.}{}{}{}{ }
+{133}{Il vostro addestramento? Siete un mago? Com'è successo?}{}{11}{lf3 0, lf16 0}{42}{lf3 1 }
+{134}{Che intendete con il vostro addestramento? Cosa ci fa un nano qui?}{}{5}{ra-2, lf16 0}{122}{ }
+{135}{Come ha fatto un nano a diventare mago proprio a Qintarra, fra tutti i posti?}{}{5}{lf2 1, ra -2, lf16 0}{42}{ }
+{136}{Come siete diventato mago proprio a Qintarra, fra tutti i posti?}{}{5}{ra2, lf2 1, lf16 0}{42}{ }
+{137}{Che intendete con il vostro addestramento? Cosa ci fate qui?}{}{5}{ra2, lf16 0}{122}{ }
+{138}{Mi stavate parlando dei vostri guai, l'ultima volta che abbiamo parlato.}{}{5}{lf15 1, lf16 0}{62}{ }
+{141}{E:}{}{5}{}{0}{ }
+{142}{Avete ragione, fratello mio. Vi prego di perdonarmi. I sentimenti personali non dovrebbero essere così palesemente in mostra, specialmente da parte di qualcuno con il mio addestramento. Vi supplico umilmente di perdonarmi, signore.}{Avete ragione, sorella mia. Vi prego di perdonarmi. I sentimenti personali non dovrebbero essere così palesemente in mostra, specialmente da parte di qualcuno con il mio addestramento. Vi supplico umilmente di perdonarmi, signora.}{}{}{}{ }
+{143}{Il vostro addestramento? Siete un mago? Com'è successo?}{}{11}{lf3 0, lf16 0}{42}{lf3 1 }
+{144}{Come siete diventato mago proprio a Qintarra, fra tutti i posti?}{}{-10}{ra2, lf2 1, lf16 0}{42}{ }
+{145}{Che intendete con il vostro addestramento? Cosa ci fate qui?}{}{-10}{lf3 0, lf16 0}{122}{lf3 1 }
+{146}{Mi stavate parlando dei vostri guai, l'ultima volta che abbiamo parlato.}{}{5}{lf15 1, lf16 0}{62}{ }
+{150}{Non perdono così facilmente un insulto! Difenditi, pedina degli elfi!}{}{5}{}{152}{re-10 }
+{151}{E:}{}{5}{}{0}{ }
+{152}{Per quanto cerchiate di mettere alla prova la mia pazienza, la mia disciplina è tale che non cederò ai miei impulsi più violenti. Avete avuto fortuna. Vi prego di lasciare casa mia.}{Per quanto cerchiate di mettere alla prova la mia pazienza, la mia disciplina è tale che non cederò ai miei impulsi più violenti. Avete avuto fortuna. Vi prego di lasciare casa mia.}{}{}{}{ }
+{153}{Chiedo umilmente perdono. Ho parlato a sproposito.}{}{5}{}{162}{re+10 }
+{154}{Siete un codardo, come tutti i nani.}{}{5}{ra -2}{0}{fl 236 ,co}
+{155}{Siete un codardo e una vergogna per il vostro clan!}{}{5}{ra 2}{0}{fl 236 ,co}
+{162}{Le vostre scuse sono accettate. Il mio addestramento è tale che non avrei dovuto permettervi di provocarmi in questo modo, a prescindere.}{Le vostre scuse sono accettate. Il mio addestramento è tale che non avrei dovuto permettervi di provocarmi in questo modo, a prescindere.}{}{}{}{ }
+{163}{Il vostro addestramento? Siete un mago? Com'è successo?}{}{11}{lf3 0, lf16 0}{42}{lf3 1 }
+{164}{Che intendete con il vostro addestramento? Cosa ci fa un nano qui?}{}{5}{ra-2, lf16 0}{122}{ }
+{165}{Come ha fatto un nano a diventare mago proprio a Qintarra, fra tutti i posti?}{}{5}{lf2 1, ra -2, lf16 0}{42}{ }
+{166}{Come siete diventato mago proprio a Qintarra, fra tutti i posti?}{}{5}{ra2, lf2 1, lf16 0}{42}{ }
+{167}{Che intendete con il vostro addestramento? Cosa ci fate qui?}{}{5}{ra2, lf16 0}{122}{ }
+{168}{Mi stavate parlando dei vostri guai, l'ultima volta che abbiamo parlato.}{}{5}{lf15 1, lf16 0}{62}{ }
+{171}{E:}{}{5}{}{0}{ }
+{172}{Quale posto migliore per allenarsi nelle vie della magia?}{Quale posto migliore per allenarsi nelle vie della magia?}{}{}{}{ }
+{173}{Tulla, forse?}{}{11}{}{182}{ }
+{174}{Siete un mago? È un po'... inusuale, non trovate?}{}{5}{}{42}{ }
+{182}{La leggendaria città dei maghi? Lì avrei avuto ancora meno possibilità di essere accettato.}{La leggendaria città dei maghi? Lì avrei avuto ancora meno possibilità di essere accettato.}{}{}{}{ }
+{183}{È un po' insolito, non trovate? Voi che siete un mago, e tutto il resto...}{}{5}{}{42}{ }
+{192}{Ah! Mi piace la vostra arguzia, è rinfrescante in questo posto lugubre.}{Ah! Mi piace la vostra arguzia, è rinfrescante in questo posto lugubre.}{}{}{}{ }
+{193}{Comprendo la vostra pena. Andrò a parlare con Wrath per convincerlo a lasciarvi andare.}{}{5}{}{103}{ }
+{200}{Devo rimettermi in cammino. Addio.}{}{5}{}{0}{ }
+{201}{Ah! Mi piace la vostra arguzia, è rinfrescante in questo posto lugubre. [Vi guarda.] Non intendevo offendere voi né la vostra razza. Questo luogo è una prigione per me.}{Ah! Mi piace la vostra arguzia, è rinfrescante in questo posto lugubre. [Vi guarda.] Non intendevo offendere voi né la vostra razza. Questo luogo è una prigione per me.}{}{}{}{ }
+{202}{Comprendo la vostra pena. Andrò a parlare con Wrath per convincerlo a lasciarvi andare.}{}{5}{}{103}{ }
+{210}{Devo rimettermi in cammino. Addio.}{}{5}{}{0}{ }
+{211}{Spero per il vostro bene che stiate scherzando. Non voglio sentir parlare di violenza contro il mio mentore, per quanto io stesso possa nutrire in segreto simili desideri.}{Spero per il vostro bene che stiate scherzando. Non voglio sentir parlare di violenza contro il mio mentore, per quanto io stesso possa nutrire in segreto simili desideri.}{}{}{}{ }
+{212}{Comprendo la vostra pena. Andrò a parlare con Wrath per convincerlo a lasciarvi andare.}{}{5}{}{103}{ }
+{219}{Devo rimettermi in cammino. Addio.}{}{5}{}{0}{ }
+{221}{Per quanto cerchiate di mettere alla prova la mia pazienza, la mia disciplina è tale che non cederò ai miei impulsi più violenti. Avete avuto fortuna. Vi prego di lasciare casa mia.}{Per quanto cerchiate di mettere alla prova la mia pazienza, la mia disciplina è tale che non cederò ai miei impulsi più violenti. Avete avuto fortuna. Vi prego di lasciare casa mia.}{}{}{}{ }
+{222}{Chiedo umilmente perdono. Ho parlato a sproposito.}{}{5}{}{231}{ }
+{223}{Siete un codardo, come tutti i nani.}{}{5}{}{0}{fl 236 ,co}
+{224}{Siete un codardo e una vergogna per il vostro clan!}{}{5}{}{0}{fl 236 ,co}
+{225}{Buongiorno.}{}{5}{}{0}{ }
+{231}{Le vostre scuse sono accettate. Il mio addestramento è tale che non avrei dovuto permettervi di provocarmi in questo modo, a prescindere. Se volete scusarmi ora, devo meditare.}{Le vostre scuse sono accettate. Il mio addestramento è tale che non avrei dovuto permettervi di provocarmi in questo modo, a prescindere. Se volete scusarmi ora, devo meditare.}{}{}{}{ }
+{232}{E:}{}{5}{}{0}{ }
+{236}{La vostra vita è perduta!}{La vostra vita è perduta!}{}{}{}{ }
+{240}{Dovete accettare le mie scuse per il mio scatto d'ira. Non penso che i nani siano superiori agli elfi, è semplicemente il fatto che nani ed elfi sono troppo diversi per vivere insieme, tutto qui.}{Dovete accettare le mie scuse per il mio scatto d'ira. Non penso che i nani siano superiori agli elfi, è semplicemente il fatto che nani ed elfi sono troppo diversi per vivere insieme, tutto qui.}{}{}{}{ }
+{241}{Quanto dura il vostro contratto?}{}{5}{}{72}{ }
+{242}{Perché non ve ne andate se siete così infelice?}{}{5}{}{92}{ }
+{249}{Devo congedarmi. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{260}{Eccoti di ritorno.}{Eccoti di ritorno.}{}{}{}{ }
+{261}{Non credo che siate colpevole dell'omicidio di Wrath.}{}{5}{re41, gf2148 1, gf2149 1, lf7 0, lf5 0, lf25 0}{273}{lf25 1 }
+{262}{Non credo che siate colpevole dell'omicidio di Wrath.}{}{5}{re-40, gf2148 1, gf2149 1, lf7 0, lf5 0, lf25 0}{273}{re41, lf25 1 }
+{263}{Ho provato a resuscitare Wrath, ma senza successo.}{}{5}{gf2152 1}{577}{ }
+{264}{Perché lo avete ucciso? Per essere svincolato dal vostro contratto?}{}{5}{re41, lf7 0, lf5 0, lf25 0}{303}{lf25 1 }
+{265}{Perché lo avete ucciso? Per essere svincolato dal vostro contratto?}{}{5}{re-40, lf7 0, lf5 0, lf25 0}{303}{re41, lf25 1 }
+{266}{Ho deciso di accettare la vostra offerta in cambio del mio aiuto.}{}{5}{lf5 1}{443}{ }
+{267}{Ho altre informazioni dalla guardia.}{}{5}{lf7 1, gf2148 1, gf2149 1, lf5 0}{453}{ }
+{268}{Ho portato il bicchiere. [Gli consegna il bicchiere.]}{}{5}{in5639, lf8 1}{413}{ }
+{269}{Ho portato delle prove. [Gli consegna il bicchiere.]}{}{5}{in5639, lf8 0, lf20 1}{413}{ }
+{270}{Ho evocato lo spirito di Wrath. Ha detto di essere stato avvelenato.}{}{5}{gf2161 1, lf13 0}{616}{lf13 1 }
+{271}{Wrath si è ucciso per incastrare Sharpe.}{}{5}{gf2166 1}{640}{ }
+{272}{Devo congedarmi. Buona giornata.}{}{5}{}{0}{ }
+{273}{Perché dite questo?}{Perché dite questo?}{}{}{}{ }
+{274}{Non è stato ucciso con la Magia né con un'arma. Questo lascia solo il veleno.}{}{14}{}{283}{ }
+{275}{Io pensa che tu no uccide qualcuno a sangue freddo.}{}{-13}{}{343}{ }
+{283}{Mmm. C'è un solo speziale a Qintarra, Sharpe. Se il veleno è stato acquistato qui, dev'essere stato lui a venderlo. Devo riuscire a parlargli, in qualche modo. Poiché sono confinato in casa mia, ho bisogno di qualcuno che mi aiuti a riabilitare il mio nome. Vi interesserebbe darmi una mano?}{Mmm. C'è un solo speziale a Qintarra, Sharpe. Se il veleno è stato acquistato qui, dev'essere stato lui a venderlo. Devo riuscire a parlargli, in qualche modo. Poiché sono confinato in casa mia, ho bisogno di qualcuno che mi aiuti a riabilitare il mio nome. Vi interesserebbe darmi una mano?}{}{}{}{qu1081 1, ru2133, gf2165 1 }
+{284}{Certo, farò un tentativo.}{}{5}{}{293}{al+10 }
+{285}{Vi aiuterei volentieri, dietro compenso ovviamente.}{}{5}{}{293}{ }
+{286}{Aiuterei prima un elfo, traditore. [Gli sputa in faccia.]}{}{5}{ra2}{423}{lf6 1 }
+{287}{Preferirei non immischiarmi in questa faccenda.}{}{5}{ra-2}{293}{ }
+{293}{Vi darò il mio prezioso Bastone di Xoranth per il vostro aiuto, buon signore.}{Vi darò il mio prezioso Bastone di Xoranth per il vostro aiuto, madama.}{}{}{}{lf10 1 }
+{294}{Accetto la vostra offerta, signore. Buona giornata.}{}{5}{}{0}{qu1081 2 }
+{295}{Non so che farmene delle questioni di Magia.}{}{5}{ta40}{433}{ }
+{296}{Non è abbastanza per spingermi a immischiarmi in questa storia. Buona giornata.}{}{5}{}{0}{lf5 1 }
+{303}{Avrei preferito servire in silenzio per gli anni che mi restano piuttosto che alzare la mano contro il mio mentore, a prescindere dall'avversione che provo per lui.}{Avrei preferito servire in silenzio per gli anni che mi restano piuttosto che alzare la mano contro il mio mentore, a prescindere dall'avversione che provo per lui.}{}{}{}{ }
+{304}{Se non l'avete ucciso voi, chi è stato?}{}{5}{}{313}{ }
+{313}{Non ne ho alcuna idea. Come è stato ucciso?}{Non ne ho alcuna idea. Come è stato ucciso?}{}{}{}{ }
+{314}{Guardie dice che lui no ucciso con arma o con Magia.}{}{-13}{gf2148 1, gf2149 1}{353}{ }
+{315}{Io non sa.}{}{-13}{gf2148 0, gf2149 0}{323}{ }
+{316}{Né con un'arma né con la Magia. Questo lascia solo il veleno.}{}{14}{gf2148 1, gf2149 1}{283}{ }
+{323}{Forse potreste ottenere qualche altra informazione dal capitano della guardia qui fuori.}{Forse potreste ottenere qualche altra informazione dal capitano della guardia qui fuori.}{}{}{}{ }
+{324}{È una buona idea. Tornerò.}{}{5}{}{0}{lf7 1 }
+{325}{Forse vi lascerò semplicemente qui a marcire.}{}{5}{}{333}{lf7 1 }
+{333}{È un vostro diritto, naturalmente. Posso solo sperare che ci ripensiate. Siete l'unica persona in questa città che prenderebbe anche solo in considerazione l'idea di aiutarmi.}{È un vostro diritto, naturalmente. Posso solo sperare che ci ripensiate. Siete l'unica persona in questa città che prenderebbe anche solo in considerazione l'idea di aiutarmi.}{}{}{}{ }
+{334}{E:}{}{5}{}{0}{ }
+{343}{Apprezzo la vostra fiducia in me. È un peccato che nessun altro qui intorno condivida il vostro punto di vista. Devo ottenere maggiori informazioni se voglio sperare di liberarmi da questa brutta situazione. Sapete qualcosa che possa essermi d'aiuto?}{Apprezzo la vostra fiducia in me. È un peccato che nessun altro qui intorno condivida il vostro punto di vista. Devo ottenere maggiori informazioni se voglio sperare di liberarmi da questa brutta situazione. Sapete qualcosa che possa essermi d'aiuto?}{}{}{}{ }
+{344}{Guardia detto che lui no ucciso con Magia o arma.}{}{-13}{gf2148 1, gf2149 1}{353}{ }
+{345}{Non è stato ucciso con un'arma né con la Magia. Non resta che il veleno.}{}{14}{gf2148 1, gf2149 1}{283}{ }
+{346}{N:}{}{-13}{gf2148 0, gf2149 0}{323}{ }
+{353}{Ci sono prove di cui siate a conoscenza?}{Ci sono prove di cui siate a conoscenza?}{}{}{}{ }
+{354}{C'era un bicchiere da vino vuoto con un odore pungente.}{}{5}{gf2151 1, ni5639}{363}{ }
+{355}{Solo questo bicchiere. Ha uno strano odore. [Gli mostra il bicchiere.]}{}{5}{in5639}{413}{ }
+{356}{Non ho perquisito la sua casa.}{}{5}{gf2151 0}{403}{ }
+{363}{Che odore aveva?}{Che odore aveva?}{}{}{}{ }
+{364}{Se dovessi tirare a indovinare, direi che si è trattato di veleno.}{}{12}{}{283}{ }
+{365}{Io non riconosciuto odore.}{}{-11}{}{373}{ }
+{373}{Potresti prendere il bicchiere e portarlo qui? Forse potrei identificare l'odore.}{Potresti prendere il bicchiere e portarlo qui? Forse potrei identificare l'odore.}{}{}{}{lf8 1 }
+{374}{Ci proverò.}{}{5}{}{383}{ }
+{375}{Non credo. C'è una guardia qui fuori.}{}{5}{}{393}{ }
+{376}{Non ho alcun interesse ad aiutarvi.}{}{5}{}{333}{ }
+{383}{Apprezzo il vostro aiuto.}{Apprezzo il vostro aiuto.}{}{}{}{ }
+{384}{Tornerò.}{}{5}{}{0}{ }
+{393}{Posso comprendere la vostra titubanza. Vi ringrazio, comunque.}{Posso comprendere la vostra titubanza. Vi ringrazio, comunque.}{}{}{}{ }
+{394}{E:}{}{5}{}{0}{ }
+{403}{Se potessi perquisire la sua casa, forse troverei qualcosa su cui indagare.}{Se potessi perquisire la sua casa, forse troverei qualcosa su cui indagare.}{}{}{}{lf20 1 }
+{404}{Potrei aiutarvi a raccogliere qualche indizio, se lo desiderate.}{}{5}{}{383}{ }
+{405}{Buona fortuna.}{}{5}{}{0}{ }
+{413}{[Solleva il bicchiere davanti al viso e lo annusa.] Questo è veleno. Mmh. C'è un solo speziali, Sharpe, a Qintarra. Se il veleno è stato comprato qui, dev'essere stato lui a venderlo. Devo parlargli, in qualche modo. Visto che sono confinato in casa mia, ho bisogno di qualcuno che mi aiuti a scagionarmi. Vi interessa darmi una mano?}{[Solleva il bicchiere davanti al viso e lo annusa.] Questo è veleno. Mmh. C'è un solo speziali, Sharpe, a Qintarra. Se il veleno è stato comprato qui, dev'essere stato lui a venderlo. Devo parlargli, in qualche modo. Visto che sono confinato in casa mia, ho bisogno di qualcuno che mi aiuti a scagionarmi. Vi interessa darmi una mano?}{}{}{}{qu1081 1, ru2133, gf2165 1 }
+{414}{Certo, farò un tentativo.}{}{5}{}{293}{al+10 }
+{415}{Vi aiuterei volentieri, dietro compenso ovviamente.}{}{5}{}{293}{ }
+{416}{Aiuterei prima un elfo, traditore. [Gli sputa in faccia.]}{}{5}{ra2}{423}{lf6 1 }
+{417}{Preferirei non immischiarmi in questa faccenda.}{}{5}{ra-2}{293}{ }
+{423}{Se non fossi già agli arresti per omicidio, ti ucciderei sul posto. Ora fuori da casa mia.}{Se non fossi già agli arresti per omicidio, ti ucciderei sul posto. Ora fuori da casa mia.}{}{}{}{ }
+{424}{Addio, porco traditore.}{}{5}{}{0}{ }
+{425}{Non intendevi dire se non fossi un tale codardo piagnucoloso?}{}{5}{}{0}{fl 236 ,co}
+{433}{Il Bastone di Xoranth potrebbe fruttarvi una somma considerevole sul libero mercato.}{Il Bastone di Xoranth potrebbe fruttarvi una somma considerevole sul libero mercato.}{}{}{}{ }
+{434}{Accetto la vostra offerta, signore. Buona giornata.}{}{5}{}{0}{qu1081 2 }
+{435}{Non sono un mercante. Buona giornata.}{}{5}{}{0}{lf5 1 }
+{443}{Questa è davvero una buona notizia. Ci sono novità?}{Questa è davvero una buona notizia. Ci sono novità?}{}{}{}{ }
+{444}{Nessuna al momento.}{}{5}{}{0}{lf5 0 }
+{453}{Che c'è?}{Che c'è?}{}{}{}{ }
+{454}{Guardie dice che lui no ucciso con arma o con Magia.}{}{-13}{gf2148 1, gf2149 1}{353}{ }
+{455}{Non è stato ucciso con la Magia né con un'arma. Questo lascia solo il veleno.}{}{14}{}{283}{ }
+{472}{Lasciami in pace, cane.}{Lasciami in pace, cane.}{}{}{}{ }
+{473}{Grazie per aver riabilitato il mio nome.}{Grazie per aver riabilitato il mio nome.}{}{}{}{ }
+{474}{Non c'è di che.}{}{5}{re-40, lf10 1, lf11 0}{483}{re41 }
+{475}{Non c'è di che.}{}{5}{re41, lf10 1, lf11 0}{483}{ }
+{476}{Non c'è di che.}{}{5}{re-40, lf5 1, lf10 0, lf11 0}{523}{re41 }
+{477}{Non c'è di che.}{}{5}{re41, lf10 0, lf5 1, lf11 0}{523}{ }
+{478}{Potrei forse persuaderti ad avventurierete con me? [ad avventurarti con me?] ad avventurarti con me?}{}{5}{lf11 1}{513}{jo 0 503}
+{483}{Ecco il bastone che vi avevo promesso. La mia casa vi sarà sempre aperta.}{Ecco il bastone che vi avevo promesso. La mia casa vi sarà sempre aperta.}{}{}{}{in -2015 }
+{484}{Non te ne vai, ora che Wrath è morto?}{}{5}{}{493}{ }
+{492}{Grazie. Allora me ne vado per la mia strada.}{}{5}{}{0}{lf11 1, gf2153 1 }
+{493}{Sono certo che lascerò questo posto abbastanza presto. Prima devo decidere dove andare, eh?}{Sono certo che lascerò questo posto abbastanza presto. Prima devo decidere dove andare, eh?}{}{}{}{ }
+{494}{Perché non venite ad avventurarvi con me?}{}{5}{}{513}{jo 0 503}
+{495}{Forse un giorno ci incontreremo di nuovo. Buona giornata.}{}{5}{}{0}{lf11 1, gf2153 1 }
+{503}{Che idea splendida! Sarei più che felice di avventurarmi al vostro fianco, signore.}{Che splendida idea! Sarei più che lieto di viaggiare all'avventura al vostro fianco, madama.}{}{}{}{ }
+{504}{Potresti fare qualcosa per me prima che ce ne aniamo? [ce ne andiamo] ce ne andiamo?}{}{5}{}{543}{ }
+{505}{Mettiamoci in cammino, allora.}{}{5}{}{0}{ }
+{513}{Grazie comunque per aver riabilitato il mio nome.}{Grazie comunque per aver riabilitato il mio nome.}{}{}{}{ }
+{514}{E:}{}{5}{}{0}{lf11 1 }
+{523}{Vorrei donarvi questo bastone per avermi aiutato. La mia casa vi sarà sempre aperta.}{Vorrei donarvi questo bastone per avermi aiutato. La mia casa vi sarà sempre aperta.}{}{}{}{in -2015 }
+{524}{Non te ne vai, ora che Wrath è morto?}{}{5}{}{493}{ }
+{532}{Grazie. Allora me ne vado per la mia strada.}{}{5}{}{0}{lf11 1, gf2153 1 }
+{543}{Cosa posso fare per voi, signore?}{Cosa posso fare per voi, signora?}{}{}{}{ }
+{545}{B:}{}{1}{}{554}{ }
+{546}{Vorrei sapere alcune cose su di voi, Jormund...}{}{5}{}{}{ce }
+{547}{[Impartisci istruzioni.]}{}{1}{}{564}{ }
+{553}{E:}{}{1}{}{0}{ }
+{554}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{ }
+{555}{B:}{}{1}{}{554}{ }
+{556}{Vorrei sapere alcune cose su di voi, Jormund...}{}{5}{}{}{ce }
+{557}{[Impartisci istruzioni.]}{}{1}{}{564}{ }
+{563}{E:}{}{1}{}{0}{ }
+{564}{Che cosa desidera che faccia?}{Che cosa desidera che faccia?}{}{}{}{ }
+{565}{Spostati.}{}{1}{}{554}{so }
+{566}{Avvicinati.}{}{1}{}{554}{sc }
+{567}{Aspetta qui.}{}{1}{wa 0}{0}{wa, fl 574}
+{568}{Unisciti.}{}{1}{wa 1}{0}{uw 0 554}
+{569}{Sciogliete le righe.}{}{1}{}{0}{lf11 1,lv, fl 573}
+{570}{[Indietro]}{}{1}{}{554}{ }
+{573}{È stato un piacere andare all'avventura con voi. Forse un giorno le nostre strade si incroceranno di nuovo.}{È stato un piacere andare all'avventura con voi. Forse un giorno le nostre strade si incroceranno di nuovo.}{}{}{}{ }
+{574}{Sarò qui.}{Sarò qui.}{}{}{}{ }
+{577}{È curioso, considerando che non è morto da molto tempo. Ditemi, ci sono altri indizi di cui siate a conoscenza?}{È curioso, considerando che non è morto da molto tempo. Ditemi, ci sono altri indizi di cui siate a conoscenza?}{}{}{}{ }
+{578}{Non è stato ucciso con la Magia né con un'arma. Questo lascia solo il veleno.}{}{14}{}{587}{ }
+{579}{Guardie dice che lui no ucciso con arma o con Magia.}{}{-13}{gf2148 1, gf2149 1}{597}{ }
+{580}{Solo questo bicchiere. Ha uno strano odore. [Gli mostra il bicchiere.]}{}{5}{in5639}{413}{ }
+{586}{Io non sa di nessuna.}{}{-13}{}{323}{ }
+{587}{Certo! Esistono diversi veleni elfici noti per danneggiare il corpo in modo tale da rendere impossibile la resurrezione. C'è un solo speziale a Qintarra, Sharpe. Se il veleno è stato acquistato qui, dev'essere stato lui a venderlo. Devo riuscire a parlargli, in qualche modo. Vi interesserebbe darmi una mano?}{Certo! Esistono diversi veleni elfici noti per danneggiare il corpo in modo tale da rendere impossibile la resurrezione. C'è un solo speziale a Qintarra, Sharpe. Se il veleno è stato acquistato qui, dev'essere stato lui a venderlo. Devo riuscire a parlargli, in qualche modo. Vi interesserebbe darmi una mano?}{}{}{}{ru2133, qu1081 1, gf2165 1 }
+{588}{Certo, farò un tentativo.}{}{5}{}{293}{al+10 }
+{589}{Vi aiuterei volentieri, dietro compenso ovviamente.}{}{5}{}{293}{ }
+{590}{Aiuterei prima un elfo, traditore. [Gli sputa in faccia.]}{}{5}{ra2}{423}{lf6 1 }
+{591}{Preferirei non immischiarmi in questa faccenda.}{}{5}{ra-2}{293}{ }
+{597}{Mmm. Questo, unito alla vostra incapacità di resuscitarlo, mi fa sospettare una qualche sorta di veleno elfico. C'è un solo speziale a Qintarra, Sharpe. Se il veleno è stato acquistato qui, dev'essere stato lui a venderlo. Devo riuscire a parlargli, in qualche modo. Poiché sono confinato in casa mia, ho bisogno di qualcuno che mi aiuti a riabilitare il mio nome. Vi interesserebbe darmi una mano?}{Mmm. Questo, unito alla vostra incapacità di resuscitarlo, mi fa sospettare una qualche sorta di veleno elfico. C'è un solo speziale a Qintarra, Sharpe. Se il veleno è stato acquistato qui, dev'essere stato lui a venderlo. Devo riuscire a parlargli, in qualche modo. Poiché sono confinato in casa mia, ho bisogno di qualcuno che mi aiuti a riabilitare il mio nome. Vi interesserebbe darmi una mano?}{}{}{}{ru2133, qu1081 1, gf2165 1 }
+{598}{Certo, farò un tentativo.}{}{5}{}{293}{al+10 }
+{599}{Vi aiuterei volentieri, dietro compenso ovviamente.}{}{5}{}{293}{ }
+{600}{Aiuterei prima un elfo, traditore. [Gli sputa in faccia.]}{}{5}{ra2}{423}{lf6 1 }
+{601}{Preferirei non immischiarmi in questa faccenda.}{}{5}{ra-2}{293}{ }
+{607}{È l'elfo più astioso che potreste mai sperare di incontrare. E il mio contratto dura fino alla fine della sua vita! In cambio dell'addestramento nelle arti magiche, ho accettato di servirlo. Ma quel vecchio elfo astioso potrebbe campare altri duecento, forse trecento anni!}{È l'elfo più astioso che potreste mai sperare di incontrare. E il mio contratto dura fino alla fine della sua vita! In cambio dell'addestramento nelle arti magiche, ho accettato di servirlo. Ma quel vecchio elfo astioso potrebbe campare altri duecento, forse trecento anni!}{}{}{}{ }
+{608}{Perché avete accettato un periodo di servizio così interminabile?}{}{5}{}{82}{ }
+{609}{Perché non ve ne andate e basta?}{}{5}{}{92}{ }
+{616}{Ha fatto il nome del suo assassino?}{Ha fatto il nome del suo assassino?}{}{}{}{ }
+{617}{No, non lo ha fatto.}{}{5}{gf2162 0}{283}{ }
+{618}{Ha detto di avere molti nemici, sia dentro che fuori Qintarra.}{}{5}{gf2162 1}{626}{ }
+{626}{Beh, se è stato qualcuno a Qintarra, molto probabilmente ha acquistato il veleno da Sharpe, lo speziale. Devo riuscire a parlargli, in qualche modo. Poiché sono confinato in casa mia, ho bisogno di qualcuno che mi aiuti a riabilitare il mio nome. Vi interesserebbe darmi una mano?}{Beh, se è stato qualcuno a Qintarra, molto probabilmente ha acquistato il veleno da Sharpe, lo speziale. Devo riuscire a parlargli, in qualche modo. Poiché sono confinato in casa mia, ho bisogno di qualcuno che mi aiuti a riabilitare il mio nome. Vi interesserebbe darmi una mano?}{}{}{}{ }
+{627}{Certo, farò un tentativo.}{}{5}{}{293}{al+10 }
+{628}{Vi aiuterei volentieri, dietro compenso ovviamente.}{}{5}{}{293}{ }
+{629}{Aiuterei prima un elfo, traditore. [Gli sputa in faccia.]}{}{5}{ra2}{423}{lf6 1 }
+{630}{Preferirei non immischiarmi in questa faccenda.}{}{5}{ra-2}{293}{ }
+{640}{Non posso dire di esserne sorpreso. Era una persona subdola e astiosa. Dovreste dirlo alle guardie, così che io possa essere rilasciato.}{Non posso dire di esserne sorpreso. Era una persona subdola e astiosa. Dovreste dirlo alle guardie, così che io possa essere rilasciato.}{}{}{}{ }
+{641}{Torno subito.}{}{5}{}{0}{ }

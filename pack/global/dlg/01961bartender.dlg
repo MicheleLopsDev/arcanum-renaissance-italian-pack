@@ -1,0 +1,102 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, oste.}{}{5}{re 41}{25}{}
+{3}{[annuisce in segno di intesa]}{}{5}{re 41}{25}{}
+{4}{Ehm... d'accordo...}{}{5}{re-40}{25}{}
+{5}{[lancia un'occhiataccia all'oste]}{}{5}{re-40}{25}{}
+{6}{Vorrei diventare un Esperto nel gioco d'azzardo.}{}{5}{tr8-1}{43}{et8 94}
+{7}{Vorrei diventare un Esperto nel mercanteggiare.}{}{5}{tr9-1}{43}{et9 104}
+{13}{Ehm... ciao.}{}{-4}{re 41}{25}{}
+{14}{[annuisce in segno di intesa]}{}{-4}{re 41}{25}{}
+{15}{Eh...}{}{-4}{re-40}{25}{}
+{16}{[lancia un'occhiataccia all'oste]}{}{-4}{re-40}{25}{}
+{17}{Io vole esse Esperto di gioco d'azzardo...}{}{-4}{tr8-1}{43}{et8 94}
+{18}{Io vole esse Esperto a contrattà...}{}{-4}{tr9-1}{43}{et9 104}
+{24}{E:}{}{1}{}{0}{}
+{25}{Cosa posso fare per voi?}{Cosa posso fare per voi?}{}{}{}{}
+{26}{Vorrei qualcosa da bere, per favore.}{}{5}{}{79}{}
+{27}{Dammi qualcosa da bere.}{}{5}{}{79}{}
+{30}{Io vole da bbere, pefavore.}{}{-4}{}{79}{}
+{31}{Dammi da bbere.}{}{-4}{}{79}{}
+{32}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
+{33}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
+{34}{R:$0,1040-1049}{}{1}{lf2 1, ss7, ss-13}{43}{}
+{35}{R:$0,1040-1049}{}{1}{lf2 1, ss14}{43}{}
+{36}{R:$0, 1070-1080}{}{1}{lf3 1}{43}{}
+{37}{R:$0, 1090-1099}{}{1}{lf4 1}{43}{}
+{38}{R:$0, 1155-1165}{}{1}{lf5 1}{43}{}
+{39}{R:$0, 1175-1184}{}{1}{lf6 1}{43}{}
+{40}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
+{41}{C:}{}{1}{lf8 1}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Vi serve altro?}{Vi serve altro?}{}{}{}{}
+{44}{Vorrei qualcosa da bere, per favore.}{}{5}{}{79}{}
+{45}{Dammi qualcosa da bere.}{}{5}{}{79}{}
+{48}{Io vole da bbere, pefavore.}{}{-4}{}{79}{}
+{49}{Dammi da bbere.}{}{-4}{}{79}{}
+{50}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
+{51}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
+{52}{R:$0,1040-1049}{}{1}{lf2 1, ss7, ss-13}{43}{}
+{53}{R:$0,1040-1049}{}{1}{lf2 1, ss14}{43}{}
+{54}{R:$0, 1070-1080}{}{1}{lf3 1}{43}{}
+{55}{R:$0, 1090-1099}{}{1}{lf4 1}{43}{}
+{56}{R:$0, 1155-1165}{}{1}{lf5 1}{43}{}
+{57}{R:$0, 1175-1184}{}{1}{lf6 1}{43}{}
+{58}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
+{59}{C:}{}{1}{lf8 1}{43}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{Altro?}{Altro?}{}{}{}{}
+{62}{Vorrei un altro bicchiere, per favore.}{}{5}{}{79}{}
+{63}{Dammene un altro.}{}{5}{}{79}{}
+{66}{Vole n'altro da bbere, pefavore.}{}{-4}{}{79}{}
+{67}{Dammene n'altro.}{}{-4}{}{79}{}
+{68}{R:$0,1020-1033}{}{1}{lf1 1}{43}{}
+{69}{R:$0,1040-1049}{}{1}{lf2 1, ss-6}{43}{}
+{70}{R:$0,1040-1049}{}{1}{lf2 1, ss7, ss-13}{43}{}
+{71}{R:$0,1040-1049}{}{1}{lf2 1, ss14}{43}{}
+{72}{R:$0, 1070-1080}{}{1}{lf3 1}{43}{}
+{73}{R:$0, 1090-1099}{}{1}{lf4 1}{43}{}
+{74}{R:$0, 1155-1165}{}{1}{lf5 1}{43}{}
+{75}{R:$0, 1175-1184}{}{1}{lf6 1}{43}{}
+{76}{R:$0,1110-1117}{}{1}{lf7 1}{43}{}
+{77}{C:}{}{1}{lf8 1}{43}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{Sono 2 monete.}{Sono 2 monete.}{}{}{}{}
+{80}{Certamente. Ecco a lei, signore. [gli porge le monete]}{}{5}{$$ 2}{84}{$$-2}
+{81}{Ehm... Va bene. Tieni. [gli porge le monete]}{}{-4}{$$ 2}{84}{$$-2}
+{82}{[gli porge le monete]}{}{1}{$$ 2}{84}{$$-2}
+{83}{F:}{}{1}{}{0}{re-1}
+{84}{Ecco a lei, signore... Alla salute. [ti porge da bere]}{Ecco a lei, signorina...}{}{}{}{}
+{85}{Grazie. [beve tutto d'un fiato]}{}{5}{}{-26}{}
+{86}{[vuota il bicchiere]}{}{5}{}{-26}{}
+{87}{Ehm... gassie [beve tutto d'un fiato]}{}{-4}{}{-26}{}
+{88}{[vuota il bicchiere]}{}{-4}{}{-26}{}
+{89}{Ehi! Non voglio niente del genere qui dentro!}{Ehi! Non voglio niente del genere qui dentro!}{}{}{}{}
+{90}{Se continui così, dovrò chiederti di andartene...}{Se continui così, dovrò chiederti di andartene...}{}{}{}{}
+{91}{Smettila subito! Vuoi che chiami le guardie?}{Smettila subito! Vuoi che chiami le guardie?}{}{}{}{}
+{92}{Ti avverto! Stai alla larga dai miei clienti!}{Ti avverto! Stai alla larga dai miei clienti!}{}{}{}{}
+{93}{Ehi! Niente scherzi! Che razza di posto credi che gestisca qui?}{Ehi! Niente scherzi! Che razza di posto credi che gestisca qui?}{}{}{}{}
+{94}{Posso insegnartelo. Chiedo 500 monete. Le hai?}{Posso insegnartelo. Chiedo 500 monete. Le hai?}{}{}{}{}
+{95}{Sì. Ecco a lei. [gli porge le monete]}{}{5}{$$500}{100}{}
+{96}{Tornerò quando avrò più monete.}{}{5}{$$-499}{0}{}
+{97}{Ehm... sì. Tieni [gli porge le monete]}{}{-4}{$$500}{100}{}
+{98}{Io va prendere più monete. Poi torna.}{}{-4}{$$-499}{0}{}
+{99}{F:}{}{1}{}{0}{}
+{100}{Grazie. [Trascorre un po' di tempo a spiegarti le sottigliezze del gioco d'azzardo.] Ora sei un Esperto nel gioco d'azzardo. Se vuoi diventare un Maestro, dovrai parlare con Gurin Rockhollow. Vive a Tarant ma, se lo conosco bene, è più probabile trovarlo al club per gentiluomini che a casa sua.}{Grazie. [Trascorre un po' di tempo a spiegarti le sottigliezze del gioco d'azzardo.] Ora sei un Esperto nel gioco d'azzardo. Se vuoi diventare un Maestro, dovrai parlare con Gurin Rockhollow. Vive a Tarant ma, se lo conosco bene, è più probabile trovarlo al club per gentiluomini che a casa sua.}{}{}{}{tr8 2, ru2168, $$-500}
+{101}{Grazie.}{}{5}{}{43}{}
+{102}{Grazie.}{}{-4}{}{43}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Posso addestrarti. Ti costerà 500 monete, però... Le hai?}{Posso addestrarti. Ti costerà 500 monete, però... Le hai?}{}{}{}{}
+{105}{Sì. Ecco a lei. [gli porge le monete]}{}{5}{$$500}{110}{}
+{106}{Tornerò quando avrò più monete.}{}{5}{$$-499}{0}{}
+{107}{Ehm... sì. Tieni [gli porge le monete]}{}{-4}{$$500}{110}{}
+{108}{Io va prendere più monete. Poi torna.}{}{-4}{$$-499}{0}{}
+{109}{F:}{}{1}{}{0}{}
+{110}{Grazie. [Si prende del tempo per discutere le tue tecniche di contrattazione, offrendoti consigli e suggerimenti.] Ora sei un Esperto nel mercanteggiare. Se desideri diventare un Maestro, dovrai parlare con J.M. Morat. Vive a Tarant ma, se lo conosco bene, è più probabile trovarlo in una delle taverne che a casa sua.}{Grazie. [Si prende del tempo per discutere le tue tecniche di contrattazione, offrendoti consigli e suggerimenti.] Ora sei un Esperto nel mercanteggiare. Se desideri diventare un Maestro, dovrai parlare con J.M. Morat. Vive a Tarant ma, se lo conosco bene, è più probabile trovarlo in una delle taverne che a casa sua.}{}{}{}{tr9 2, ru2169, $$-500}
+{111}{Grazie.}{}{5}{}{0}{}
+{112}{Grazie.}{}{-4}{}{0}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{}{}{}{}{}{}
+{115}{}{}{}{}{}{}
+{116}{}{}{}{}{}{}
+{117}{Ehi! Non tollererò questo genere di cose nel mio locale!}{Ehi! Non tollererò questo genere di cose nel mio locale!}{}{}{}{}
+{118}{Adesso basta! Hai ucciso fin troppi miei clienti! Difenditi!}{Adesso basta! Hai ucciso fin troppi miei clienti! Difenditi!}{}{}{}{}

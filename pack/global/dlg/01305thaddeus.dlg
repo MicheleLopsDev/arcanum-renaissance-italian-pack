@@ -1,0 +1,457 @@
+{1}{G: 1 65, 2 65, 3 65, 5 65, 6 65, 7 75, 8 75, 9 2}{G: 1 65, 2 65, 3 65, 5 65, 6 65, 7 75, 8 75, 9 2}{}{}{}{ }
+{2}{Ehi! Che diamine pensate di fare? Vi ringrazierei se voleste lasciare la mia casa.}{Ehi! Che diamine pensate di fare? Vi ringrazierei se voleste lasciare la mia casa.}{}{}{}{ }
+{3}{Perdonatemi, stavo solo cercando del lavoro.}{}{5}{re40}{16}{ }
+{4}{Perdonatemi, stavo solo cercando del lavoro.}{}{5}{re-39, ch-15}{46}{ }
+{5}{Perdonatemi, stavo solo cercando del lavoro.}{}{5}{re-39, ch16}{60}{re+15 }
+{6}{Io serve soldi lavoro.}{}{-4}{}{46}{ }
+{7}{Credo che preferirei trattenermi un altro po'.}{}{5}{ch15}{31}{ }
+{8}{È un atteggiamento piuttosto scortese da avere.}{}{5}{ch-14}{26}{re-15 }
+{9}{E:}{}{1}{}{0}{ }
+{16}{[Ti squadra da capo a piedi come se stesse valutando qualcosa.] Non ho proprio alcun lavoro. C'è un motivo particolare per cui sei qui a chiedere un impiego proprio a me?}{[Ti squadra da capo a piedi come se stesse valutando qualcosa.] Non ho proprio alcun lavoro. C'è un motivo particolare per cui sei qui a chiedere un impiego proprio a me?}{}{}{}{ }
+{17}{No, sto solo cercando di guadagnarmi la paga giornaliera.}{}{5}{}{21}{ }
+{21}{Beh, allora, ehm, non capisco proprio perché mai tu venga qui a chiedermi lavoro.}{Beh, allora, ehm, non capisco proprio perché mai tu venga qui a chiedermi lavoro.}{}{}{}{lf1 1 }
+{22}{Va bene. Forse ci rivedremo in giro.}{}{5}{}{0}{ }
+{26}{Fuori dai piedi prima che ti sbatta fuori a calci nel sedere!}{Fuori dai piedi prima che ti sbatta fuori a calci nel sedere!}{}{}{}{lf2 1 }
+{27}{Provaci pure, razza di pigro zoticone.}{}{5}{}{0}{fl 85 ,co}
+{28}{Vi prego di scusare la mia scortesia, stavo semplicemente scherzando.}{}{5}{}{495}{ }
+{31}{Ah! Un uomo di ingegno e coraggio! È una combinazione rara, davvero. Cosa vi spinge qui, compare?}{Ah! Una donna di ingegno e coraggio! È una combinazione rara, davvero. Cosa vi spinge qui, signorina?}{}{}{}{ }
+{32}{Niente, in realtà. Stavo solo gironzolando.}{}{5}{}{36}{ }
+{33}{Sto semplicemente cercando una paga onesta per una giornata di lavoro, tutto qui.}{}{5}{}{21}{ }
+{36}{Beh, per quanto io apprezzi il tuo spirito, ti sarei grato se levassi le tende. Ho del lavoro da sbrigare.}{Beh, per quanto io apprezzi il tuo spirito, ti sarei grato se levassi le tende. Ho del lavoro da sbrigare.}{}{}{}{ }
+{37}{Forse potrei aiutare?}{}{5}{}{41}{ }
+{38}{Buona giornata, allora.}{}{5}{}{0}{ }
+{41}{Sarebbe davvero generoso da parte tua, ma al momento non ce n'è bisogno. Torna se, ehm, lascia perdere. Grazie ancora.}{Sarebbe davvero generoso da parte tua, ma al momento non ce n'è bisogno. Torna se, ehm, lascia perdere. Grazie ancora.}{}{}{}{lf1 1 }
+{42}{Buona giornata, allora.}{}{5}{}{0}{ }
+{46}{Che ti sembra questo posto? Un ufficio di collocamento? Fila via, non mi va a genio la gente della tua risma.}{Che ti sembra questo posto? Un ufficio di collocamento? Fila via, non mi va a genio la gente della tua risma.}{}{}{}{ }
+{47}{Le mie scuse, signore, non intendevo recare offesa.}{}{5}{}{52}{re+5 }
+{48}{Me spiace.}{}{-4}{}{52}{re+5 }
+{49}{Che ne diresti del mio stivale in faccia, teppista?}{}{5}{}{0}{fl 85 ,co}
+{50}{Tu muore. Adesso.}{}{-4}{}{0}{fl 85 ,co}
+{51}{E:}{}{1}{}{0}{ }
+{52}{Immagino di non dover essere così duro con te. Non è colpa tua se sei nato così, eh? Per rispondere alla tua domanda iniziale, non ho alcun lavoro al... ehm, non ho alcun lavoro. Buona giornata.}{Immagino di non dover essere così duro con te. Non è colpa tua se sei nato così, eh? Per rispondere alla tua domanda iniziale, non ho alcun lavoro al... ehm, non ho alcun lavoro. Buona giornata.}{}{}{}{ }
+{53}{Grazie. Buona giornata.}{}{5}{}{0}{lf1 1 }
+{54}{E:}{}{-4}{}{0}{lf1 1 }
+{55}{Ne ho abbastanza dei vostri insulti. Adesso vi punirò severamente.}{}{5}{}{0}{fl 85 ,co}
+{56}{Io ammazza te, stupido tipo cattivo.}{}{-4}{}{0}{fl 85 ,co}
+{60}{Oh! Ah, no, ah perdonatemi, signore. Non avevo capito, è solo che io, ehm, vi avevo scambiato per un teppista di bassa lega. Le mie scuse. [Ti squadra come se stesse decidendo qualcosa.] Non ho alcun lavoro disponibile. C'è un motivo particolare per cui siete qui a chiedere un impiego proprio a me?}{Oh! Ah, no, ah perdonatemi, signora. Non avevo capito, è solo che io, ehm, vi avevo scambiata per una sgualdrina di bassa lega. Le mie scuse. [Ti squadra come se stesse decidendo qualcosa.] Non ho alcun lavoro disponibile. C'è un motivo particolare per cui siete qui a chiedere un impiego proprio a me?}{}{}{}{ }
+{61}{No, sto solo cercando di guadagnarmi la paga giornaliera.}{}{5}{}{21}{ }
+{65}{Ehi! Che diamine pensate di fare? Vi ringrazierei se voleste lasciare la mia casa e portarvi via i vostri maledetti trucchetti da salotto!}{Ehi! Che diamine pensate di fare? Vi ringrazierei se voleste lasciare la mia casa e portarvi via i vostri maledetti trucchetti da salotto!}{}{}{}{ }
+{66}{Perdonatemi, stavo solo cercando del lavoro.}{}{5}{re40}{16}{ }
+{67}{Perdonatemi, stavo solo cercando del lavoro.}{}{5}{re-39, ch-15}{46}{ }
+{68}{Perdonatemi, stavo solo cercando del lavoro.}{}{5}{re-39, ch16}{60}{re+15 }
+{69}{Io serve soldi lavoro.}{}{-4}{}{46}{ }
+{70}{Credo che preferirei trattenermi un altro po'.}{}{5}{ch15}{31}{ }
+{71}{È un atteggiamento piuttosto scortese da avere.}{}{5}{ch-14}{26}{re-15 }
+{72}{E:}{}{1}{}{0}{ }
+{75}{Ehi! Che diamine pensate di fare? Vi ringrazierei se voleste lasciare la mia casa e, già che ci siete, indossare abiti decenti.}{Ehi! Che diamine pensate di fare? Vi ringrazierei se voleste lasciare la mia casa e, già che ci siete, indossare abiti decenti.}{}{}{}{ }
+{76}{Perdonatemi, stavo solo cercando del lavoro.}{}{5}{re40}{16}{ }
+{77}{Perdonatemi, stavo solo cercando del lavoro.}{}{5}{re-39, ch-15}{46}{ }
+{78}{Perdonatemi, stavo solo cercando del lavoro.}{}{5}{re-39, ch16}{60}{re+15 }
+{79}{Io serve soldi lavoro.}{}{-4}{}{46}{ }
+{80}{Credo che preferirei trattenermi un altro po'.}{}{5}{ch15}{31}{ }
+{81}{È un atteggiamento piuttosto scortese da avere.}{}{5}{ch-14}{26}{re-15 }
+{82}{E:}{}{1}{}{0}{ }
+{85}{Ti spacco la testa, stupido idiota!}{Ti spacco la testa, stupida sgualdrina!}{}{}{}{ }
+{90}{Ehilà! Ma guarda l'uomo che ha compiuto l'impossibile! Intrufolarsi in casa di Bates! Devo dire che sono davvero impressionato, giovanotto!}{Ehilà! Ma guarda la donna che ha compiuto l'impossibile! Intrufolarsi in casa di Bates! Devo dire che sono davvero impressionata, signorina!}{}{}{}{ }
+{91}{Come facevate a saperlo?}{}{5}{}{98}{ }
+{92}{Temo che tu abbia sbagliato persona.}{}{5}{}{115}{ }
+{93}{Urgh?}{}{-4}{}{98}{ }
+{94}{Devo congedarmi. Buona giornata.}{}{1}{}{0}{ }
+{98}{Via, Thaddeus ha i suoi metodi, eccome se li ha!}{Via, Thaddeus ha i suoi metodi, eccome se li ha!}{}{}{}{ }
+{99}{Siete voi Thaddeus?}{}{5}{}{110}{ }
+{100}{Chi Tadeus? Tu Tadimus?}{}{-4}{}{110}{ }
+{110}{Thaddeus Mynor, sono proprio io. Vorrei porgerti una sorta di invito, un invito che ti sei più che guadagnato con le tue imprese, aggiungerei.}{Thaddeus Mynor, sono proprio io. Vorrei porgerti una sorta di invito, un invito che ti sei più che guadagnato con le tue imprese, aggiungerei.}{}{}{}{ }
+{111}{E questo invito consisterebbe in?}{}{5}{}{140}{ }
+{112}{Eh?}{}{-4}{}{140}{ }
+{113}{Dovrò tornare un'altra volta per questo onore. Buona giornata.}{}{5}{}{0}{lf3 1 }
+{114}{E:}{}{-4}{}{0}{lf3 1 }
+{115}{Basta con la finta modestia. So bene chi siete, fermiamoci qui. Ho una proposta per voi. Vi interessa?}{Basta con la finta modestia. So bene chi siete, fermiamoci qui. Ho una proposta per voi. Vi interessa?}{}{}{}{ }
+{116}{Forse sì. Dipende dalla natura dell'offerta, naturalmente.}{}{5}{}{140}{ }
+{120}{Gira voce che tu stia cercando di unirti a noi del Sottobosco, eh?}{Gira voce che tu stia cercando di unirti a noi del Sottobosco, eh?}{}{}{}{ }
+{121}{Sì, è esatto.}{}{5}{}{130}{ }
+{122}{Y:}{}{-4}{}{130}{ }
+{123}{Devo aver sbagliato posto. Buona giornata.}{}{5}{}{0}{ }
+{124}{E:}{}{1}{}{0}{ }
+{130}{Giusto, giustissimo. Ho proprio il lavoro che vi garantirà lo status di membro a tutti gli effetti, ma devo spiegarvi le basi del malaffare prima di mandarvi nella vostra prima missione.}{Giusto, giustissimo. Ho proprio il lavoro che vi garantirà lo status di membro a tutti gli effetti, ma devo spiegarvi le basi del malaffare prima di mandarvi nella vostra prima missione.}{}{}{}{ }
+{131}{Vi ascolto.}{}{5}{}{150}{ }
+{132}{Cosa?}{}{-4}{}{150}{ }
+{133}{Dovrò tornare più tardi. Buona giornata.}{}{5}{}{0}{ }
+{134}{E:}{}{1}{}{0}{ }
+{140}{Vorrei offrirti l'ammissione nel Sotterraneo dei Ladri.}{Vorrei offrirti l'ammissione nel Sotterraneo dei Ladri.}{}{}{}{ }
+{141}{Che cos'è?}{}{5}{}{150}{ }
+{142}{Che è quello?}{}{-4}{}{150}{ }
+{150}{Il Sotterraneo dei Ladri è una libera confederazione di tutti i principali ladri delle grandi città, capisci? Ci guardiamo le spalle a vicenda e raccogliamo informazioni utili su ciò che accade nelle nostre rispettive città. Se fai parte del Sotterraneo, in ogni città c'è sempre qualcuno con cui parlare che può dirti ciò che ti serve sapere, incarichi e cose simili.}{Il Sotterraneo dei Ladri è una libera confederazione di tutti i principali ladri delle grandi città, capisci? Ci guardiamo le spalle a vicenda e raccogliamo informazioni utili su ciò che accade nelle nostre rispettive città. Se fai parte del Sotterraneo, in ogni città c'è sempre qualcuno con cui parlare che può dirti ciò che ti serve sapere, incarichi e cose simili.}{}{}{}{ }
+{151}{Quindi devo rivolgermi al Sotterraneo per avere i miei incarichi?}{}{5}{}{160}{ }
+{152}{Io va nel sotteraneo per avere lavoro con soldi?}{}{-4}{}{160}{ }
+{160}{Abbiamo interessi in quasi ogni colpo che valga la pena fare, ma questo non vuol dire che tu non possa lavorare un po' in proprio, se capisci cosa intendo. Però, quando prendi un incarico tramite noi, di solito abbiamo già studiato tutto per bene e sistemato ogni dettaglio che richiedeva attenzione. Tutto ciò che chiediamo in cambio è una piccola quota del bottino.}{Abbiamo interessi in quasi ogni colpo che valga la pena fare, ma questo non vuol dire che tu non possa lavorare un po' in proprio, se capisci cosa intendo. Però, quando prendi un incarico tramite noi, di solito abbiamo già studiato tutto per bene e sistemato ogni dettaglio che richiedeva attenzione. Tutto ciò che chiediamo in cambio è una piccola quota del bottino.}{}{}{}{ }
+{161}{E se dicessi di no?}{}{5}{}{170}{ }
+{162}{E se io non vuole?}{}{-4}{}{170}{ }
+{170}{Non fraintendetemi, noi non siamo scagnozzi. Se non volete far parte di tutto questo, potete semplicemente continuare per la vostra strada. Devo però mettervi in guardia: non parlatene mai con nessuno, a prescindere dal fatto che vi uniate a noi o meno. Dobbiamo proteggerci, capite.}{Non fraintendetemi, noi non siamo scagnozzi. Se non volete far parte di tutto questo, potete semplicemente continuare per la vostra strada. Devo però mettervi in guardia: non parlatene mai con nessuno, a prescindere dal fatto che vi uniate a noi o meno. Dobbiamo proteggerci, capite.}{}{}{}{ }
+{171}{Non avresti alcun problema se un altro ladro operasse nelle tue città?}{}{5}{}{180}{ }
+{172}{A te non importa se io ruba roba senza chiedere?}{}{-4}{}{180}{ }
+{180}{E perché dovremmo? Come ho detto, abbiamo interessi in ogni colpo che valga la pena fare. L'unico modo per partecipare ai colpi grossi è passare da noi. Ma ci sono sempre posti da svaligiare, negozi e roba simile. A noi interessano soprattutto i grossi guadagni.}{E perché dovremmo? Come ho detto, abbiamo interessi in ogni colpo che valga la pena fare. L'unico modo per partecipare ai colpi grossi è passare da noi. Ma ci sono sempre posti da svaligiare, negozi e roba simile. A noi interessano soprattutto i grossi guadagni.}{}{}{}{lf4 1 }
+{181}{Mi sta bene. Contate su di me.}{}{5}{qu1039 4}{192}{ }
+{182}{Va bene. Io essere Sotteraneo anche.}{}{-4}{qu1039 4}{192}{ }
+{183}{Mi sta bene. Contate su di me.}{}{5}{qb1039 2, lf16 0}{505}{ }
+{184}{Va bene. Io essere Sotteraneo anche.}{}{-4}{qb1039 2}{505}{ }
+{185}{Mi sta bene. Contate su di me.}{}{5}{lf16 1}{505}{ }
+{186}{Che fare io per entrare?}{}{-4}{lf16 1}{505}{ }
+{187}{Devo rifletterci ancora un po'. Buona giornata.}{}{5}{}{0}{ }
+{188}{Io non sa. Io deve andare.}{}{-4}{}{0}{ }
+{192}{Ti do il benvenuto nella nostra organizzazione, allora. [Ti stringe la mano.] Oh, e prima che mi scordi di dirtelo, c'è un ricettatore all'11 di Low Dervish Road, vicino a Devonshire. Se mai avessi bisogno di sbarazzarti di merce che scotta, quello è il posto giusto. È un buon posto anche per fare acquisti. Inoltre, ho giusto un lavoretto qui in attesa del talento adatto, se la cosa ti interessa.}{Ti do il benvenuto nella nostra organizzazione, allora. [Ti stringe la mano.] Oh, e prima che mi scordi di dirtelo, c'è un ricettatore all'11 di Low Dervish Road, vicino a Devonshire. Se mai avessi bisogno di sbarazzarti di merce che scotta, quello è il posto giusto. È un buon posto anche per fare acquisti. Inoltre, ho giusto un lavoretto qui in attesa del talento adatto, se la cosa ti interessa.}{}{}{}{rp1001, ru2158 }
+{193}{Certamente. Di cosa si tratta?}{}{5}{}{202}{ }
+{194}{Okay?}{}{-4}{}{202}{ }
+{195}{Forse più tardi. Devo andare.}{}{5}{}{0}{ }
+{196}{N:}{}{-4}{}{0}{ }
+{202}{Va bene, allora. Tarant ha un sistema fognario piuttosto esteso, giusto? Si potrebbero usare le fogne per accedere a un bel po' di luoghi in cui non si avrebbe alcun diritto di mettere piede, eh? Il guaio è che è facile perdersi laggiù. Abbiamo mandato diversi individui a mapparli, con scarso successo. La maggior parte di loro non fa ritorno.}{Va bene, allora. Tarant ha un sistema fognario piuttosto esteso, giusto? Si potrebbero usare le fogne per accedere a un bel po' di luoghi in cui non si avrebbe alcun diritto di mettere piede, eh? Il guaio è che è facile perdersi laggiù. Abbiamo mandato diversi individui a mapparli, con scarso successo. La maggior parte di loro non fa ritorno.}{}{}{}{ }
+{203}{Vuoi che ne tracci la mappa?}{}{5}{}{212}{ }
+{204}{Io fa mappa?}{}{-4}{}{212}{ }
+{212}{Non fate gli stolti, compare! Vi ho appena detto che abbiamo già perso brave persone nel tentativo di mapparli! Abbiamo bisogno di qualcuno che recuperi le vecchie piante della città che mostrano la disposizione completa delle fogne. I dirigenti comunali hanno deciso che solo individui autorizzati possono vederle. Pensano che la gente possa usarle per scopi nefandi, eh?}{Non fate le stolte, signora! Vi ho appena detto che abbiamo già perso brave persone nel tentativo di mapparli! Abbiamo bisogno di qualcuno che recuperi le vecchie piante della città che mostrano la disposizione completa delle fogne. I dirigenti comunali hanno deciso che solo individui autorizzati possono vederle. Pensano che la gente possa usarle per scopi nefandi, eh?}{}{}{}{ }
+{213}{Dove si trovano questi progetti?}{}{5}{qu1039 4, ni5222}{227}{qu1067 1 }
+{214}{Porcospini furiosi?}{}{-4}{qu1039 4, ni5222}{221}{qu1067 1 }
+{215}{Dove si trovano questi progetti?}{}{5}{qb1039 2, ni5222}{231}{qu1067 1 }
+{216}{Porcospini furiosi?}{}{-4}{qb1039 2, ni5222}{224}{qu1067 1 }
+{217}{Intendi questi progetti? [Gli mostri le mappe delle fogne.]}{}{5}{in5222, qu1039 4}{286}{ }
+{218}{Intendi questi progetti? [Gli mostri le mappe delle fogne.]}{}{5}{in5222, qb1039 2}{286}{ }
+{219}{Io ho piani. [Mostragli le mappe delle fogne.]}{}{-4}{in5222, qu1039 4}{286}{ }
+{220}{Io ho piani. [Mostragli le mappe delle fogne.]}{}{-4}{in5222, qb1039 2}{286}{ }
+{221}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{}{}{}{ }
+{222}{Io non vuole.}{}{-4}{}{250}{lf10 1 }
+{223}{Okay?}{}{-4}{}{0}{qu1067 2 }
+{224}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{}{}{}{ }
+{225}{Io non vuole.}{}{-4}{}{250}{lf10 1 }
+{226}{Okay?}{}{-4}{}{0}{qu1067 2 }
+{227}{Si trovano al Dipartimento delle Acque, in Municipio, all'87 di East End Ave., subito dopo la villa di Bates. Quando riporterai i progetti, ti darò 300 monete. Buona fortuna.}{Si trovano al Dipartimento delle Acque, in Municipio, all'87 di East End Ave., subito dopo la villa di Bates. Quando riporterai i progetti, ti darò 300 monete. Buona fortuna.}{}{}{}{lf11 1 }
+{228}{Non credo che questo incarico faccia per me, dopotutto.}{}{5}{}{250}{lf10 1 }
+{229}{Accetto la vostra proposta. Tornerò con i piani. Buona giornata.}{}{5}{ni5627}{0}{qu1067 2 }
+{230}{Accetto la vostra proposta. Tornerò con i piani. Buona giornata.}{}{5}{in5627, lf25 0}{235}{qu1067 2 }
+{231}{Si trovano al Dipartimento delle Acque, in Municipio, all'87 di East End Ave., subito dopo la villa di Bates. Quando riporterai i progetti, ti farò diventare un membro a tutti gli effetti.}{Si trovano al Dipartimento delle Acque, in Municipio, all'87 di East End Ave., subito dopo la villa di Bates. Quando riporterai i progetti, ti farò diventare un membro a tutti gli effetti.}{}{}{}{ }
+{232}{Non credo che questo incarico faccia per me, dopotutto.}{}{5}{}{250}{lf10 1 }
+{233}{Accetto la vostra proposta. Tornerò con i piani. Buona giornata.}{}{5}{ni5627}{0}{qu1067 2 }
+{234}{Accetto la vostra proposta. Tornerò con i piani. Buona giornata.}{}{5}{in5627, lf25 0}{235}{qu1067 2 }
+{235}{Oh, dimenticavo di chiederti se ti interesserebbe vendere un certo dipinto che a quanto pare hai acquisito.}{Oh, dimenticavo di chiederti se ti interesserebbe vendere un certo dipinto che a quanto pare hai acquisito.}{}{}{}{ }
+{236}{Come facevate a saperlo?}{}{5}{}{245}{ }
+{237}{Certo. Quanto offrite?}{}{5}{}{255}{ }
+{238}{Quanto tu da me?}{}{-4}{}{255}{ }
+{239}{Spiacente, non mi interessa vendere.}{}{5}{}{250}{lf5 1 }
+{240}{N:}{}{-4}{}{250}{lf5 1 }
+{245}{Te l'ho detto, noi del Sotterraneo sappiamo tutto ciò che di importante accade nella nostra città. Ti interessa vendere il dipinto? Potrei procurarti un prezzo molto migliore di quello che otterresti per strada.}{Te l'ho detto, noi del Sotterraneo sappiamo tutto ciò che di importante accade nella nostra città. Ti interessa vendere il dipinto? Potrei procurarti un prezzo molto migliore di quello che otterresti per strada.}{}{}{}{ }
+{246}{Che cosa offri?}{}{5}{}{255}{ }
+{247}{Spiacente, non mi interessa vendere.}{}{5}{}{250}{lf5 1 }
+{250}{È un peccato. Fammi sapere se cambi idea.}{È un peccato. Fammi sapere se cambi idea.}{}{}{}{ }
+{251}{E:}{}{1}{}{0}{ }
+{255}{Potrei darti, diciamo, 300 monete.}{Potrei darti, diciamo, 300 monete.}{}{}{}{ }
+{256}{D'accordo.}{}{5}{ha-11}{265}{in5627, lf25 1, lf11 1 }
+{257}{Via, sappiamo entrambi che vale molto di più.}{}{5}{ha12, ha-12}{267}{ }
+{258}{Via, sappiamo entrambi che vale molto di più.}{}{5}{ha13, ha-13}{273}{ }
+{259}{Via, sappiamo entrambi che vale molto di più.}{}{5}{ha14}{279}{ }
+{260}{Okay?}{}{-4}{ha-11}{265}{in5627, lf 25 1, lf11 1 }
+{261}{Io vuole di più.}{}{-4}{ha12, ha-12}{267}{ }
+{262}{Io vuole di più.}{}{-4}{ha13, ha-13}{273}{ }
+{263}{Io vuole di più.}{}{-4}{ha14}{279}{ }
+{264}{N:}{}{1}{}{250}{lf6 1  }
+{265}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci si vede in giro allora, eh?}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci si vede in giro allora, eh?}{}{}{}{$$300 }
+{266}{E:}{}{1}{}{0}{ }
+{267}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 350.}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 350.}{}{}{}{ }
+{268}{D'accordo.}{}{5}{}{271}{in5627, lf25 1 }
+{269}{Okay?}{}{-4}{}{271}{in5627, lf25 1 }
+{270}{N:}{}{1}{}{250}{lf7 1 }
+{271}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci si vede in giro allora, eh?}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci si vede in giro allora, eh?}{}{}{}{$$350 }
+{272}{E:}{}{1}{}{0}{ }
+{273}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 400.}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 400.}{}{}{}{ }
+{274}{D'accordo.}{}{5}{}{277}{in5627, lf25 1 }
+{275}{Okay?}{}{-4}{}{277}{in5627, lf25 1 }
+{276}{N:}{}{1}{}{250}{lf8 1 }
+{277}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci si vede in giro allora, eh?}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci si vede in giro allora, eh?}{}{}{}{$$400 }
+{278}{E:}{}{1}{}{0}{ }
+{279}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 450.}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 450.}{}{}{}{ }
+{280}{D'accordo.}{}{5}{}{283}{in5627, lf25 1 }
+{281}{Okay?}{}{-4}{}{283}{in5627, lf25 1 }
+{282}{N:}{}{1}{}{250}{lf9 1 }
+{283}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci si vede in giro allora, eh?}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci si vede in giro allora, eh?}{}{}{}{$$450 }
+{284}{E:}{}{1}{}{0}{ }
+{286}{Eccellente! Vedo di aver fatto la scelta giusta chiedendovi di unirvi a noi. 300 monete sono un prezzo giusto, eh?}{Eccellente! Vedo di aver fatto la scelta giusta chiedendovi di unirvi a noi. 300 monete sono un prezzo giusto, eh?}{}{}{}{ }
+{287}{A:}{}{1}{ha-12}{520}{in5222, $$300, qu1067 4 }
+{288}{Ritengo che l'incarico valesse più di così.}{}{5}{ha13, ha-13}{307}{ }
+{289}{Ritengo che l'incarico valesse più di così.}{}{5}{ha14, ha-14}{313}{ }
+{290}{Ritengo che l'incarico valesse più di così.}{}{5}{ha15}{317}{ }
+{291}{Io pensa lavoro vale di più.}{}{-4}{ha13, ha-13}{307}{ }
+{292}{Io pensa lavoro vale di più.}{}{-4}{ha14, ha-14}{313}{ }
+{293}{Io pensa lavoro vale di più.}{}{-4}{ha15}{317}{ }
+{296}{N:}{}{1}{}{0}{lf11 1 }
+{297}{I profitti continuano ad arrivare a fiumi, eh?}{I profitti continuano ad arrivare a fiumi, eh?}{}{}{}{lf16 1 }
+{298}{Altri lavori?}{}{1}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0}{327}{ }
+{299}{Altri lavori?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 0}{750}{ }
+{300}{Altri lavori?}{}{1}{le-17, gf1009 1}{422}{ }
+{301}{Altri lavori?}{}{1}{le18, gf1009 1}{427}{ }
+{302}{Ci sono altri lavori disponibili?}{}{5}{le-17, qa1039 4, gf1009 0}{422}{ }
+{303}{Altri lavori?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 1}{427}{ }
+{304}{Altri lavori?}{}{1}{le18, qa1039 4, gf1009 0}{427}{ }
+{306}{E:}{}{1}{}{0}{ }
+{307}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 400.}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 350.}{}{}{}{ }
+{308}{D'accordo.}{}{5}{}{520}{in5222, $$400, qu1067 4 }
+{309}{Okay?}{}{-4}{}{520}{in5222, $$400, qu1067 4 }
+{310}{N:}{}{1}{}{322}{lf12 1 }
+{313}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 450.}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 400.}{}{}{}{ }
+{314}{D'accordo.}{}{5}{}{520}{in5222, $$450, qu1067 4 }
+{315}{Okay?}{}{-4}{}{520}{in5222, $$450, qu1067 4 }
+{316}{N:}{}{1}{}{322}{lf13 1 }
+{317}{Sei davvero scaltro, eh? D'accordo, ti darò 500.}{Sai il fatto tuo, non c'è che dire. D'accordo, ti darò 450.}{}{}{}{ }
+{318}{D'accordo.}{}{5}{}{520}{in5222, $$500, qu1067 4 }
+{319}{Okay?}{}{-4}{}{520}{in5222, $$500, qu1067 4 }
+{320}{N:}{}{1}{}{322}{lf14 1 }
+{322}{Va bene, se la pensi così. Torna pure se cambi idea.}{Va bene, se la pensi così. Torna pure se cambi idea.}{}{}{}{ }
+{323}{E:}{}{1}{}{0}{ }
+{327}{Avrei qualcosa, non è esattamente uno dei nostri incarichi, solo una richiesta esterna. Cedric Appleby vuole che venga rubato qualcosa da casa di Gilbert Bates. Ha la chiave di una specie di ingresso segreto per la tenuta dei Bates. Eh, Appleby odia quel tizio con tutto il cuore. Risiede al 29 di Low Dervish Road, se ti interessa.}{Avrei qualcosa, non è esattamente uno dei nostri incarichi, solo una richiesta esterna. Cedric Appleby vuole che venga rubato qualcosa da casa di Gilbert Bates. Ha la chiave di una specie di ingresso segreto per la tenuta dei Bates. Eh, Appleby odia quel tizio con tutto il cuore. Risiede al 29 di Low Dervish Road, se ti interessa.}{}{}{}{ru2195 }
+{328}{Farò un tentativo.}{}{5}{}{337}{gf1006 1 }
+{329}{Okay?}{}{-4}{}{337}{gf1006 1 }
+{330}{Non direi. Il ricatto non fa per me. Avete altri incarichi?}{}{5}{}{332}{gf1006 1 }
+{331}{No. Io vuole altro lavoro.}{}{-4}{}{332}{gf1006 1 }
+{332}{Non per qualcuno con il tuo livello di esperienza. Dovrai affinare un po' di più le tue abilità prima di poter affrontare alcuni di questi altri lavoretti che ho.}{Non per qualcuno con il tuo livello di esperienza. Dovrai affinare un po' di più le tue abilità prima di poter affrontare alcuni di questi altri lavoretti che ho.}{}{}{}{ }
+{333}{Hmm. In tal caso, accetterò il lavoro di Appleby.}{}{5}{}{337}{ }
+{334}{Va bene. Io fa lavoro per ragazzo Mela.}{}{-4}{}{337}{ }
+{335}{Tornerò più tardi, allora.}{}{5}{}{0}{lf15 1 }
+{336}{E:}{}{-4}{}{0}{lf15 1 }
+{337}{Come ho detto, non è una nostra missione, quindi dovrete discutere i dettagli direttamente con il signor Appleby.}{Come ho detto, non è una nostra missione, quindi dovrete discutere i dettagli direttamente con il signor Appleby.}{}{}{}{ }
+{338}{E:}{}{1}{}{0}{ }
+{352}{Eccoti di ritorno.}{Eccoti di ritorno.}{}{}{}{ }
+{354}{Sì, hai qualcosa da ridire al riguardo?}{}{5}{qu1039 4, gf1067 0}{412}{re +15 }
+{355}{Urgh?}{}{-4}{qu1039 4, gf1067 0}{412}{re +15 }
+{356}{Ho deciso di vendervi il dipinto.}{}{5}{lf6 1, in5627, lf25 0}{442}{in5627, lf25 1 }
+{357}{Ho deciso di vendervi il dipinto.}{}{5}{lf7 1, in5627, lf25 0}{448}{in5627, lf25 1 }
+{358}{Ho deciso di vendervi il dipinto.}{}{5}{lf8 1, in5627, lf25 0}{454}{in5627, lf25 1 }
+{359}{Ho deciso di vendervi il dipinto.}{}{5}{lf9 1, in5627, lf25 0}{460}{in5627, lf25 1 }
+{360}{Io vende quadro a te.}{}{-4}{lf6 1, in5627, lf25 0}{442}{in5627, lf25 1 }
+{361}{Io vende quadro a te.}{}{-4}{lf7 1, in5627, lf25 0}{448}{in5627, lf25 1 }
+{362}{Io vende quadro a te.}{}{-4}{lf8 1, in5627, lf25 0}{454}{in5627, lf25 1 }
+{363}{Io vende quadro a te.}{}{-4}{lf9 1, in5627, lf25 0}{460}{in5627, lf25 1 }
+{364}{Siete sicuro di non avere alcun lavoro per me?}{}{5}{lf1 1, lf10 0, lf3 0, qb1062 2, qb1039 2}{0}{fl 468}
+{365}{Ho pensato solo di passare a salutare.}{}{5}{lf1 1, lf10 0, lf3 0, qu1062 4, qb1039 2}{472}{ }
+{366}{Tu hai lavoro con soldi per me?}{}{-4}{lf1 1, lf10 0, lf3 0, qb1062 2, qb1039 2}{0}{fl 468}
+{367}{Tu hai lavoro con soldi per me?}{}{-4}{lf1 1, lf10 0, lf3 0, qu1062 4, qb1039 2}{472}{ }
+{368}{Ho deciso di procurarvi i piani.}{}{5}{lf10 1}{0}{qu1067 2, fl 469}
+{369}{Io va a prendere piani per te.}{}{-4}{lf10 1}{0}{qu1067 2, fl 469}
+{370}{Mi avevi accennato a un'offerta?}{}{5}{lf3 1, lf10 0}{140}{ }
+{371}{Mi è stato detto di venire a parlare con voi del Sotterraneo.}{}{5}{gf2122 1, lf3 0, lf4 0, lf5 0, qu1039 4}{412}{ }
+{372}{Lavoro?}{}{-4}{lf3 1, lf10 0}{140}{ }
+{374}{Non ho ancora recuperato la vostra mappa.}{}{5}{qu1067 2, ni5222}{0}{fl 467}
+{376}{Io non ha piano.}{}{-4}{qu1067 2, ni5222}{0}{fl 467}
+{377}{Ho qui la vostra mappa delle fogne.}{}{5}{qu1067 2, in5222}{286}{ }
+{379}{Io ho mappa di fonga.}{}{-4}{qu1067 2, in5222}{286}{ }
+{381}{Ho deciso di vendervi i piani.}{}{5}{in5222, lf11 1}{402}{$$300 }
+{382}{Ho deciso di vendervi i piani.}{}{5}{lf12 1, in5222}{402}{$$400 }
+{383}{Ho deciso di vendervi i piani.}{}{5}{lf13 1, in5222}{402}{$$450 }
+{384}{Ho deciso di vendervi i piani.}{}{5}{lf14 1, in5222}{402}{$$500 }
+{385}{Io vende piani a te.}{}{-4}{in5222, lf11 1}{402}{$$300 }
+{386}{Io vende piani a te.}{}{-4}{lf12 1, in5222}{402}{$$400 }
+{387}{Io vende piani a te.}{}{-4}{lf13 1, in5222}{402}{$$450 }
+{388}{Io vende piani a te.}{}{-4}{lf14 1, in5222}{402}{$$500 }
+{389}{Sì, sono qui in cerca di lavoro.}{}{5}{qu1039 4, gf1067 0}{412}{re +15 }
+{390}{Mi è stato detto di venire a parlare con voi del Sotterraneo.}{}{5}{gf2122 1, lf3 0, lf4 0, lf5 0, qb1039 3}{130}{ }
+{391}{Tizio dire parlo a te, signor Tadpodio. Di Sottoterra.}{}{-4}{gf2122 1, lf3 0, lf4 0, lf5 0}{130}{ }
+{392}{Ho deciso di unirmi alla vostra... "organizzazione".}{}{5}{lf4 1, lf10 0, qu1067 0, qb1039 2}{505}{ }
+{393}{Io vuole essere sotteragno! Io vuole essere sottotreno!}{}{-4}{lf4 1, lf10 0, qu1067 0, qb1039 2}{505}{ }
+{394}{Ho deciso di unirmi alla vostra... "organizzazione".}{}{5}{lf4 1, lf10 0, qu1067 0, qu1039 4}{192}{ }
+{395}{Io vuole essere sotteragno! Io vuole essere sottotreno!}{}{-4}{lf4 1, lf10 0, qu1067 0, qu1039 4}{192}{ }
+{396}{Qualche lavoro per me?}{}{5}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0, rp1001}{327}{ }
+{397}{Quanto mi paghereste per questo dipinto?}{}{5}{rp1001, in5627, lf25 0}{255}{ }
+{398}{Tu hai lavori per me?}{}{-4}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0, rp1001}{327}{ }
+{399}{Cosa tu dai a me per questo quadro?}{}{-4}{rp1001, in5627, lf25 0}{255}{ }
+{401}{E:}{}{1}{}{0}{ }
+{402}{Eccellente. Ecco la tua moneta. Ben fatto, compare. Ben fatto. E ora che sei uno di noi, suppongo di dover menzionare che c'è un ricettatore al numero 11 di Low Dervish Road, vicino a Devonshire. Se mai avessi bisogno di sbarazzarti di merce scotta, quel posto fa al caso tuo. È anche un buon posto dove fare acquisti.}{Eccellente. Ecco la tua moneta. Ben fatto, signorina. Ben fatto. E ora che sei una di noi, suppongo di dover menzionare che c'è un ricettatore al numero 11 di Low Dervish Road, vicino a Devonshire. Se mai avessi bisogno di sbarazzarti di merce scotta, quel posto fa al caso tuo. È anche un buon posto dove fare acquisti.}{}{}{}{rp1001, qu1067 4, in5222, ru2158 }
+{403}{Altri lavori?}{}{1}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0}{327}{ }
+{404}{Altri lavori?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 0}{750}{ }
+{405}{Altri lavori?}{}{1}{le-17, gf1009 1}{422}{ }
+{406}{Altri lavori?}{}{1}{le18, gf1009 1}{427}{ }
+{407}{Ci sono altri lavori disponibili?}{}{5}{le-17, qa1039 4, gf1009 0}{422}{ }
+{408}{Altri lavori?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 1}{427}{ }
+{409}{Altri lavori?}{}{1}{le18, qa1039 4, gf1009 0}{427}{ }
+{411}{E:}{}{1}{}{0}{ }
+{412}{[Quest'uomo corpulento ti fissa torvo per un istante, come se stesse valutando il modo migliore per infliggerti più dolore possibile. Lentamente, un largo sorriso gli si dipinge in volto.] Intrufolarsi da Bates! Devo ammettere che sono davvero colpito, ragazzo! Hai compiuto l'impossibile!}{[Quest'uomo corpulento ti fissa torvo per un istante, come se stesse valutando il modo migliore per infliggerti più dolore possibile. Lentamente, un largo sorriso gli si dipinge in volto.] Intrufolarsi da Bates! Devo ammettere che sono davvero colpito, ragazza! Hai compiuto l'impossibile!}{}{}{}{ }
+{413}{Come facevate a saperlo?}{}{5}{}{98}{ }
+{414}{Temo che tu abbia sbagliato persona.}{}{5}{}{115}{ }
+{415}{Urgh?}{}{-4}{}{98}{ }
+{416}{Devo congedarmi. Buona giornata.}{}{1}{}{0}{ }
+{422}{Non per qualcuno con il tuo livello di esperienza. Dovrai affinare un po' di più le tue abilità prima di poter affrontare alcuni di questi altri lavoretti che ho.}{Non per qualcuno con il tuo livello di esperienza. Dovrai affinare un po' di più le tue abilità prima di poter affrontare alcuni di questi altri lavoretti che ho.}{}{}{}{ }
+{423}{E:}{}{1}{}{0}{ }
+{427}{A dire il vero ce n'è uno piuttosto pericoloso, sempre che siate tipi da imprese del genere.}{A dire il vero ce n'è uno piuttosto pericoloso, sempre che siate tipi da imprese del genere.}{}{}{}{ }
+{428}{Il pericolo non è un problema, purché il prezzo sia giusto.}{}{5}{}{540}{ }
+{429}{Io vuole lavoro con soldi.}{}{-4}{}{540}{ }
+{431}{Io no vuole pericolo. Io va via.}{}{-4}{}{0}{lf19 1 }
+{432}{Preferisco tenere la pelle intatta, grazie. Buona giornata.}{}{5}{}{0}{lf19 1 }
+{442}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio.}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci vediamo quando tornerai con i piani.}{}{}{}{$$300 }
+{443}{Ho anche i vostri piani.}{}{5}{in5222}{286}{ }
+{444}{Io preso piani.}{}{-4}{in5222}{286}{ }
+{445}{Vado a recuperare i piani, allora.}{}{5}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{446}{Io va a prendere piani.}{}{-4}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{447}{E:}{}{1}{}{0}{ }
+{448}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio.}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci vediamo quando tornerai con i piani.}{}{}{}{$$350 }
+{449}{Ho anche i vostri piani.}{}{5}{in5222}{286}{ }
+{450}{Io preso piani.}{}{-4}{in5222}{286}{ }
+{451}{Vado a recuperare i piani, allora.}{}{5}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{452}{Io va a prendere piani.}{}{-4}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{453}{E:}{}{1}{}{0}{ }
+{454}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio.}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci vediamo quando tornerai con i piani.}{}{}{}{$$400 }
+{455}{Ho anche i vostri piani.}{}{5}{in5222}{286}{ }
+{456}{Io preso piani.}{}{-4}{in5222}{286}{ }
+{457}{Vado a recuperare i piani, allora.}{}{5}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{458}{Io va a prendere piani.}{}{-4}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{459}{E:}{}{1}{}{0}{ }
+{460}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio.}{Vedi, te l'avevo detto che mettersi in affari con noi sarebbe stato redditizio. Ci vediamo quando tornerai con i piani.}{}{}{}{$$450 }
+{461}{Ho anche i vostri piani.}{}{5}{in5222}{286}{ }
+{462}{Io preso piani.}{}{-4}{in5222}{286}{ }
+{463}{Vado a recuperare i piani, allora.}{}{5}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{464}{Io va a prendere piani.}{}{-4}{ni5222, qb1066 2, qb1067 2}{0}{ }
+{465}{E:}{}{1}{}{0}{ }
+{467}{Beh, torna quando ce l'avrai. Ho del lavoro da fare, io. Buona giornata.}{Beh, torna quando ce l'avrai. Ho del lavoro da fare, io. Buona giornata.}{}{}{}{ }
+{468}{Chi ti ha messo in testa che avrei del lavoro per te? Beh, non ne ho!}{Chi ti ha messo in testa che avrei del lavoro per te? Beh, non ne ho!}{}{}{}{ }
+{469}{Si trovano al Dipartimento delle Acque in Municipio, all'87 di East End Ave. Non farti beccare... e se succede, ricordati di tenere la bocca chiusa.}{Si trovano al Dipartimento delle Acque in Municipio, all'87 di East End Ave. Non farti beccare... e se succede, ricordati di tenere la bocca chiusa.}{}{}{}{ }
+{472}{Un momento, voi siete il benefattore della signora Pettibone! Siete venuto nel posto giusto, giovanotto!}{Un momento, voi siete la benefattrice della signora Pettibone! Siete venuta nel posto giusto, signorina!}{}{}{}{ }
+{473}{Esatto. Sono qui per informarmi su come entrare nel Sotterraneo.}{}{5}{gf2122 1}{130}{ }
+{474}{Io diventa di sotteraneo!}{}{-4}{gf2122 1}{130}{ }
+{475}{Io, ehm, non so di cosa stiate parlando.}{}{5}{gf2122 0}{478}{ }
+{476}{Cosa?}{}{-4}{gf2122 0}{478}{ }
+{477}{E:}{}{1}{}{0}{ }
+{478}{Oh, beh, immagino che allora non ti offrirò l'aiuto della mia organizzazione.}{Oh, beh, immagino che allora non ti offrirò l'aiuto della mia organizzazione.}{}{}{}{ }
+{479}{La tua organizzazione?}{}{5}{}{482}{ }
+{480}{Cosa?}{}{-4}{}{482}{ }
+{482}{Sì. È un'organizzazione di ladri, proprio così, ma essendo una persona perbene non vorresti averci nulla a che fare, vero?}{Sì. È un'organizzazione di ladri, proprio così, ma essendo una persona perbene non vorresti averci nulla a che fare, vero?}{}{}{}{ }
+{483}{Forse sì. Cosa offrite?}{}{5}{}{150}{lf16 1 }
+{484}{Cosa?}{}{-4}{}{150}{lf16 1 }
+{485}{Esatto. Devo andare.}{}{5}{}{487}{lf3 1 }
+{486}{Io deve andare.}{}{-4}{}{487}{lf3 1 }
+{487}{Va bene, ma ti avverto di non farne mai parola con nessuno, sarebbe... poco salutare.}{Va bene, ma ti avverto di non farne mai parola con nessuno, sarebbe... poco salutare.}{}{}{}{ }
+{488}{È poco salutare minacciarmi, zotico. Difenditi!}{}{5}{}{0}{fl 85 ,co}
+{489}{Io picchia te adesso.}{}{-4}{}{0}{fl 85 ,co}
+{490}{E:}{}{1}{}{0}{ }
+{495}{D'accordo, allora. Ma ti sarei comunque grato se lasciassi casa mia.}{D'accordo, allora. Ma ti sarei comunque grato se lasciassi casa mia.}{}{}{}{ }
+{496}{Sapete dove potrei trovare un lavoro?}{}{5}{}{46}{ }
+{497}{E:}{}{5}{}{0}{ }
+{505}{Solo perché ti ho fatto l'offerta non significa che tu sia già dentro, ragazzo. Devi svolgere un lavoro per noi, e poi sarai un membro.}{Solo perché ti ho fatto l'offerta non significa che tu sia già dentro, signorina. Devi svolgere un lavoro per noi, e poi sarai un membro.}{}{}{}{ }
+{506}{D'accordo. Qual è l'incarico?}{}{5}{}{202}{ru2147 }
+{507}{Che lavoro essere?}{}{-4}{}{202}{ru2147 }
+{508}{Dovrò pensarci ancora un po'. Buona giornata.}{}{5}{}{0}{lf3 1 }
+{509}{Io va via.}{}{-4}{}{0}{lf3 1 }
+{520}{Ora che fai parte del Sotterraneo, non vedo altro che profitti nel tuo futuro, eh? Oh, e prima che mi dimentichi di dirtelo, c'è un ricettatore all'11 di Low Dervish Road, vicino a Devonshire. Se mai dovessi sbarazzarti di qualche articolo che scotta, quello è il posto giusto. È anche un buon posto per comprare.}{Ora che fai parte del Sotterraneo, non vedo altro che profitti nel tuo futuro, eh? Oh, e prima che mi dimentichi di dirtelo, c'è un ricettatore all'11 di Low Dervish Road, vicino a Devonshire. Se mai dovessi sbarazzarti di qualche articolo che scotta, quello è il posto giusto. È anche un buon posto per comprare.}{}{}{}{rp1001, ru2158 }
+{521}{Altri lavori?}{}{1}{le-17, qb1039 1, gf1009 0, ss2, gf1012 0}{327}{ }
+{522}{Altri lavori?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 0}{750}{ }
+{523}{Altri lavori?}{}{1}{le-17, gf1009 1}{422}{ }
+{524}{Altri lavori?}{}{1}{le18, gf1009 1}{427}{ }
+{525}{Ci sono altri lavori disponibili?}{}{5}{le-17, qa1039 4, gf1009 0}{422}{ }
+{526}{Altri lavori?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 1}{427}{ }
+{527}{Altri lavori?}{}{1}{le18, qa1039 4, gf1009 0}{427}{ }
+{528}{Il ricettatore potrebbe essere interessato a questo dipinto?}{}{5}{rp1001, in5627, lf25 0}{255}{ }
+{529}{Ricettatore vuole quadro?}{}{-4}{rp1001, in5627, lf25 0}{255}{ }
+{539}{E:}{}{1}{}{0}{ }
+{540}{Sempre, amico mio, il prezzo è sempre quello giusto quando si ha a che fare con Thaddeus. 1000 monete dovrebbero bastare allo scopo, non credi?}{Sempre, amico mio, il prezzo è sempre quello giusto quando si ha a che fare con Thaddeus. 1000 monete dovrebbero bastare allo scopo, non credi?}{}{}{}{ }
+{541}{È un compenso accettabile.}{}{5}{ha-16}{590}{lf20 1 }
+{542}{Okay?}{}{-4}{ha-16}{590}{lf20 1 }
+{543}{1500 sarebbe un prezzo più accettabile.}{}{5}{ha17, ha-17}{560}{lf21 1 }
+{544}{1750 sarebbe un prezzo più accettabile.}{}{5}{ha18, ha-18}{570}{lf22 1 }
+{545}{2000 sarebbe un prezzo più accettabile.}{}{5}{ha19}{580}{lf23 1 }
+{546}{Non credo proprio. Buona giornata.}{}{5}{}{0}{ }
+{547}{1500 voglio io.}{}{-4}{ha17, ha-17}{560}{lf21 1 }
+{548}{1750 voglio io.}{}{-4}{ha18, ha-18}{570}{lf22 1 }
+{549}{2000 voglio io.}{}{-4}{ha19}{580}{lf23 1 }
+{550}{No. Io va.}{}{-4}{}{0}{ }
+{560}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1500, allora.}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1500, allora.}{}{}{}{ }
+{561}{Di che lavoro si tratta?}{}{5}{}{590}{ }
+{562}{Cosa essere lavoro?}{}{-4}{}{590}{ }
+{570}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1750, allora.}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1750, allora.}{}{}{}{ }
+{571}{Di che lavoro si tratta?}{}{5}{}{590}{ }
+{572}{Cosa essere lavoro?}{}{-4}{}{590}{ }
+{580}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 2000, allora.}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 2000, allora.}{}{}{}{ }
+{581}{Di che lavoro si tratta?}{}{5}{}{590}{ }
+{582}{Cosa essere lavoro?}{}{-4}{}{590}{ }
+{590}{Come ho detto, è un lavoro pericoloso. Avete mai sentito parlare dei Barbari di Kree?}{Come ho detto, è un lavoro pericoloso. Avete mai sentito parlare dei Barbari di Kree?}{}{}{}{lf19 0 }
+{591}{H.T. Parnell me ne ha parlato un po', ma non molto.}{}{5}{gf2264 1}{600}{ }
+{592}{Tipo buffo di muzzeo detto a me di loro.}{}{-4}{gf2264 1}{600}{ }
+{593}{No, non l'ho fatto.}{}{5}{gf2264 0}{600}{ }
+{594}{Nah.}{}{-4}{gf2264 0}{600}{ }
+{600}{Beh, portano proprio il nome giusto. Seguaci di quel vecchio bastardo del Flagello di Kree. Si guadagnò quel nome quando massacrò l'intera città di Kree circa 2000 anni fa. I Barbari sono i discendenti delle orde di saccheggiatori che seguivano il Flagello. Ironia della sorte, vivono proprio tra le rovine dell'antica Kree.}{Beh, portano proprio il nome giusto. Seguaci di quel vecchio bastardo del Flagello di Kree. Si guadagnò quel nome quando massacrò l'intera città di Kree circa 2000 anni fa. I Barbari sono i discendenti delle orde di saccheggiatori che seguivano il Flagello. Ironia della sorte, vivono proprio tra le rovine dell'antica Kree.}{}{}{}{ }
+{601}{Quindi cosa devo fare?}{}{5}{}{610}{ }
+{602}{Cosa io deve fare?}{}{-4}{}{610}{ }
+{610}{Sono lieto che tu l'abbia chiesto. [Ghigna.] Quei selvaggi possiedono un idolo d'oro puro! Uno spreco per gente come loro, te lo assicuro. Tutto ciò che devi fare è intrufolarti a Kree e rubarlo. Non dovrebbe essere difficile per qualcuno con il tuo talento, eh?}{Sono lieto che tu l'abbia chiesto. [Ghigna.] Quei selvaggi possiedono un idolo d'oro puro! Uno spreco per gente come loro, te lo assicuro. Tutto ciò che devi fare è intrufolarti a Kree e rubarlo. Non dovrebbe essere difficile per qualcuno con il tuo talento, eh?}{}{}{}{mm43 }
+{611}{E se mi prendono, finisco con una testa rimpicciolita?}{}{5}{gf2264 1, ni5661}{620}{ }
+{612}{Va bene. Vado a rubare un idolo.}{}{5}{ni5661}{0}{qu1107 2 }
+{613}{Va bene. Io va a Kree.}{}{-4}{ni5661}{0}{qu1107 2 }
+{614}{Oh, quello. L'ho già rubato.}{}{5}{in5661}{720}{ }
+{615}{Io preso quella cosa!!}{}{-4}{in5661}{720}{ }
+{620}{Non lasciatevi ingannare dai racconti del vecchio Parnell. Quella testa rimpicciolita che ha è di plastica. Si dice solo che i Barbari siano cacciatori di teste, nessuno lo sa con certezza. Nessuno è mai tornato da lì per confermarlo. Ma io ho fede in voi.}{Non lasciatevi ingannare dai racconti del vecchio Parnell. Quella testa rimpicciolita che ha è di plastica. Si dice solo che i Barbari siano cacciatori di teste, nessuno lo sa con certezza. Nessuno è mai tornato da lì per confermarlo. Ma io ho fede in voi.}{}{}{}{ }
+{621}{Davvero rassicurante. Vado a rubare un idolo, allora.}{}{5}{}{0}{qu1107 2 }
+{640}{Ah, fratello. Cosa posso fare per voi?}{Ah, sorella. Cosa posso fare per voi?}{}{}{}{ }
+{641}{Ci sono altri lavori disponibili?}{}{5}{qu1067 4, le-17, ru2195}{422}{ }
+{642}{Ci sono altri lavori disponibili?}{}{5}{qu1107 4}{670}{ }
+{643}{Ho recuperato la vostra mappa.}{}{5}{qa1067 1, in5222}{680}{ }
+{644}{Sono qui per ricevere uno dei vostri incarichi da ladro.}{}{5}{qu1067 0}{202}{ }
+{645}{Ho deciso di procurarvi i piani.}{}{5}{lf10 1, qb1067 2, ni5222}{0}{fl 469}
+{646}{Non ho ancora recuperato l'idolo.}{}{5}{qu1107 2, ni5661}{0}{fl 710}
+{647}{Ho l'idolo dei Barbari.}{}{5}{qu1107 2, in5661}{720}{ }
+{648}{Voglio quell'incarico pericoloso che avete menzionato, per la giusta paga.}{}{5}{ lf19 1}{540}{ }
+{649}{Ci sono altri lavori disponibili?}{}{5}{qu1107 0, lf19 0, le18}{427}{ }
+{650}{Io vuole altro lavoro.}{}{-4}{qu1107 0, lf19 0, le18}{427}{ }
+{651}{Io vuole altro lavoro.}{}{-4}{qu1107 4}{670}{ }
+{652}{Io preso mappa!}{}{-4}{qa1067 1, in5222}{680}{ }
+{653}{Io vuole fare ladro.}{}{-4}{qu1067 0}{202}{ }
+{654}{Io va a prendere piani per te.}{}{-4}{lf10 1, qb1067 2, ni5222}{0}{fl 469}
+{655}{Io non ha cosa d'oro.}{}{-4}{qu1107 2, ni5661}{0}{fl 710}
+{656}{Io preso cosa d'oro!}{}{-4}{qu1107 2, in5661}{720}{ }
+{657}{Io vuole lavoro di pericolo e soldi. Per soldi.}{}{-4}{lf19 1}{540}{ }
+{658}{Io vuole altro lavoro.}{}{-4}{qu1067 4, le-17, ru2195}{422}{ }
+{659}{Qualche lavoro per me?}{}{5}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0, rp1001, ru-2195}{327}{ }
+{660}{Ti interesserebbe acquistare questo dipinto?}{}{5}{rp1001, in5627, lf25 0}{255}{ }
+{661}{Tu hai lavori per me?}{}{-4}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0, rp1001, ru-2195}{327}{ }
+{662}{Tu vuole questo quadro qui?}{}{-4}{rp1001, in5627, lf25 0}{255}{ }
+{669}{E:}{}{1}{}{0}{ }
+{670}{Spiacente, amico, sembra che qui intorno siamo in un periodo di magra. I nostri ladri sono semplicemente troppo bravi. Forse qualche altra città ha degli incarichi, non ho sentito nulla di recente.}{Spiacente, signorina, sembra che qui intorno siamo in un periodo di magra. I nostri ladri sono semplicemente troppo bravi. Forse qualche altra città ha degli incarichi, non ho sentito nulla di recente.}{}{}{}{ }
+{671}{E:}{}{1}{}{0}{ }
+{680}{Eccellente! Qual era il prezzo su cui ci eravamo accordati, allora?}{Eccellente! Qual era il prezzo su cui ci eravamo accordati, allora?}{}{}{}{ }
+{681}{300 era il nostro prezzo pattuito.}{}{5}{lf11 1}{700}{$$300, in5222 }
+{682}{400 era il nostro prezzo pattuito.}{}{5}{lf12 1}{700}{$$400, in5222 }
+{683}{450 era il nostro prezzo pattuito.}{}{5}{lf13 1}{700}{$$450, in5222 }
+{684}{500 era il nostro prezzo pattuito.}{}{5}{lf14 1}{700}{$$500, in5222 }
+{685}{Tu dice che paga me 300.}{}{-4}{lf11 1}{700}{$$300, in5222 }
+{686}{Tu dice che paga me 400.}{}{-4}{lf12 1}{700}{$$400, in5222 }
+{687}{Tu dice che tu paga 450.}{}{-4}{lf13 1}{700}{$$450, in5222 }
+{688}{Tu dà 500.}{}{-4}{lf14 1}{700}{$$500, in5222 }
+{699}{E:}{}{1}{}{0}{ }
+{700}{I profitti continuano ad arrivare a fiumi, eh?}{I profitti continuano ad arrivare a fiumi, eh?}{}{}{}{ }
+{701}{Altri lavori?}{}{1}{le-17, qb1039 2, gf1009 0, ss2, gf1012 0}{327}{ }
+{702}{Altri lavori?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 0}{750}{ }
+{703}{Altri lavori?}{}{1}{le-17, gf1009 1}{422}{ }
+{704}{Altri lavori?}{}{1}{le18, gf1009 1}{427}{ }
+{705}{Ci sono altri lavori disponibili?}{}{5}{le-17, qa1039 4, gf1009 0}{422}{ }
+{706}{Altri lavori?}{}{1}{le18, qb1039 2, gf1009 0, gf1012 1}{427}{ }
+{707}{Altri lavori?}{}{1}{le18, qa1039 4, gf1009 0}{427}{ }
+{709}{E:}{}{1}{}{0}{ }
+{710}{Beh, fa' attenzione laggiù a Kree. Non vorrei che ci rimettessi la testa! Ahahah.}{Beh, fa' attenzione laggiù a Kree. Non vorrei che ci rimettessi la testa! Ahahah.}{}{}{}{ }
+{720}{Eccellente! Qual era il prezzo su cui ci eravamo accordati, allora?}{Eccellente! Qual era il prezzo su cui ci eravamo accordati, allora?}{}{}{}{ }
+{721}{1000 era il prezzo pattuito.}{}{5}{lf20 1}{740}{$$1000, in5661 }
+{722}{1500 era il prezzo pattuito.}{}{5}{lf21 1}{740}{$$1500, in5661 }
+{723}{1750 era il prezzo pattuito.}{}{5}{lf22 1}{740}{$$1750, in5661 }
+{724}{2000 era il prezzo pattuito.}{}{5}{lf23 1}{740}{$$2000, in5661 }
+{725}{Tu dice 1000.}{}{-4}{lf20 1}{740}{$$1000, in5661 }
+{726}{Tu dice 1500.}{}{-4}{lf21 1}{740}{$$1500, in5661 }
+{727}{Tu dice 1750.}{}{-4}{lf22 1}{740}{$$1750, in5661 }
+{728}{Tu dice 2000.}{}{-4}{lf23 1}{740}{$$2000, in5661 }
+{729}{E:}{}{1}{}{0}{ }
+{740}{Eccovi servito. [Ti porge il denaro.] Un piacere fare affari con voi, come sempre.}{Eccovi servito. [Ti porge il denaro.] Un piacere fare affari con voi, come sempre.}{}{}{}{qu1107 4 }
+{741}{Ci sono altri incarichi disponibili?}{}{5}{gf2721 1}{670}{ }
+{742}{Altri lavori con soldi?}{}{-4}{gf2721 1}{670}{ }
+{743}{Ci sono altri incarichi disponibili?}{}{5}{gf2721 0, gf2720 0}{670}{fp }
+{744}{Altri lavori con soldi?}{}{-4}{gf2721 0, gf2720 0}{670}{fp }
+{745}{Ci sono altri incarichi disponibili?}{}{5}{gf2720 1}{670}{ }
+{746}{Altri lavori con soldi?}{}{-4}{gf2720 1}{670}{ }
+{747}{E:}{}{1}{gf2720 1}{0}{ }
+{748}{E:}{}{1}{gf2721 0, gf2720 0}{0}{fp }
+{749}{E:}{}{1}{gf2721 1}{0}{ }
+{750}{Avrei qualcosa, non è esattamente uno dei nostri incarichi, solo una richiesta esterna. Cedric Appleby vuole che venga rubato qualcosa da casa di Gilbert Bates. Ha la chiave di una specie di ingresso segreto per la tenuta dei Bates. Eh, Appleby odia quel tizio con tutto il cuore. Risiede al 29 di Low Dervish Road, se ti interessa.}{Avrei qualcosa, non è esattamente uno dei nostri incarichi, solo una richiesta esterna. Cedric Appleby vuole che venga rubato qualcosa da casa di Gilbert Bates. Ha la chiave di una specie di ingresso segreto per la tenuta dei Bates. Eh, Appleby odia quel tizio con tutto il cuore. Risiede al 29 di Low Dervish Road, se ti interessa.}{}{}{}{ru2195 }
+{751}{Farò un tentativo.}{}{5}{}{760}{gf1006 1 }
+{752}{Okay?}{}{-4}{}{760}{gf1006 1 }
+{753}{Non direi. Il ricatto non fa per me. Avete altri incarichi?}{}{5}{}{427}{gf1006 1 }
+{754}{No. Io vuole altro lavoro.}{}{-4}{}{427}{gf1006 1 }
+{760}{Come ho detto, non è una nostra missione, quindi dovrete discutere i dettagli direttamente con il signor Appleby. Ho anche un altro dei nostri lavori in sospeso, sebbene sia piuttosto pericoloso, sempre che siate tipi da imprese del genere.}{Come ho detto, non è una nostra missione, quindi dovrete discutere i dettagli direttamente con il signor Appleby. Ho anche un altro dei nostri lavori in sospeso, sebbene sia piuttosto pericoloso, sempre che siate tipi da imprese del genere.}{}{}{}{ }
+{761}{Il pericolo non è un problema, purché il prezzo sia giusto.}{}{5}{}{540}{ }
+{762}{Io vuole lavoro con soldi.}{}{-4}{}{540}{ }
+{764}{Io no vuole pericolo. Io va via.}{}{-4}{}{0}{lf19 1 }
+{765}{Preferisco tenere la pelle intatta, grazie. Buona giornata.}{}{5}{}{0}{lf19 1 }

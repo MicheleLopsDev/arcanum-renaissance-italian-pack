@@ -1,0 +1,252 @@
+{1}{Che cosa vuoi TU?}{Che cosa vuoi TU?}{}{}{}{}
+{2}{Chi siete, signore?}{}{5}{lf1 0}{21}{}
+{4}{Salve, Tollo. Hai un momento?}{}{5}{lf1 1}{48}{}
+{6}{Uh... chi tu?}{}{-4}{lf1 0}{21}{}
+{7}{Ciao Tollo! Posso farti qualche domanda?}{}{-4}{lf1 1}{48}{}
+{8}{E:}{}{1}{}{0}{}
+{21}{Io? Chi sono io? Potrei farti la stessa domanda, ragazzo! Stai facendo una passeggiata rilassante qui nelle Fosse di Dernholm, vero? Maledizione! A chi importa chi sono io o chi sei tu? Non importa un accidente qui sotto, in ogni caso...}{Io? Chi sono io? Potrei farti la stessa domanda, ragazza! Stai facendo una passeggiata rilassante qui nelle Fosse di Dernholm, vero? Maledizione! A chi importa chi sono io o chi sei tu? Non importa un accidente qui sotto, in ogni caso...}{}{}{}{}
+{22}{Forse sì. Sto cercando qualcuno in particolare...}{}{5}{}{58}{}
+{23}{Si direbbe che siate qui da molto tempo, signore...}{}{5}{}{30}{}
+{24}{Il tuo atteggiamento non mi piace molto, halfling...}{}{5}{}{36}{}
+{26}{Ehm... io dovere trovare qualcuno!}{}{-4}{}{58}{}
+{27}{Tue parole fare arrabbiare me, ometto. A me non piacere tu...}{}{-4}{}{36}{re -5}
+{28}{E:}{}{1}{}{0}{}
+{30}{Io? Sono qui da abbastanza tempo. 10 secondi sono abbastanza, capisci cosa intendo, ragazzo? Devo però ammettere... questo posto è una vacanza in confronto ad altri luoghi che ho visto. [Assume uno sguardo perso nel vuoto.] Sì, una fottuta vacanza estiva...}{Io? Sono qui da abbastanza tempo. 10 secondi sono abbastanza, capisci cosa intendo, ragazza? Devo però ammettere... questo posto è una vacanza in confronto ad altri luoghi che ho visto. [Assume uno sguardo perso nel vuoto.] Sì, una fottuta vacanza estiva...}{}{}{}{}
+{31}{Interessante. Sto CERCANDO un halfling che ha visto qualcosa...}{}{5}{}{71}{}
+{33}{Ehm... io dovere trovare qualcuno! Un halfling!}{}{-4}{}{71}{}
+{34}{E:}{}{1}{}{0}{}
+{36}{Ah, davvero? Beh, che diavolo hai intenzione di FARE al riguardo, ragazzo? Non sono vivo qui in questa Fossa perché non me la cavo in una rissa. Cerchi rogna con me?}{Ah, davvero? Beh, che diavolo hai intenzione di FARE al riguardo, ragazza? Non sono vivo qui in questa Fossa perché non me la cavo in una rissa. Cerchi rogna con me?}{}{}{}{}
+{37}{Certamente no. Perdonami se ti ho offeso...}{}{5}{}{44}{re +5}
+{38}{No. Ho intenzione di FINIRE una certa cosa, tappo...}{}{5}{}{}{co, fl 103}
+{40}{Ehm... no! Io non volere fare te arrabbiare...}{}{-4}{}{44}{re +5}
+{41}{Mi sono stancato di te. Sei piccolo e adesso ti schiaccio...}{}{-4}{}{}{co, fl 103}
+{42}{E:}{}{1}{}{0}{}
+{44}{Così va meglio, ragazzo. Continua a fare il furbo a questo modo e potresti persino campare qualche minuto in più quaggiù. Che diavolo ci fai qui sotto, comunque?}{Così va meglio, ragazza. Continua a fare la furba a questo modo e potresti persino campare qualche minuto in più quaggiù. Che diavolo ci fai qui sotto, comunque?}{}{}{}{}
+{45}{Sto cercando qualcuno in particolare...}{}{5}{}{58}{}
+{46}{Ehm... io dovere trovare qualcuno!}{}{-4}{}{58}{}
+{48}{Sì... fai in fretta...}{Sì... fai in fretta...}{}{}{}{}
+{49}{K'an Hua mi ha mandato... sono qui per aiutarti a fuggire...}{}{5}{lf1 1}{79}{}
+{50}{K'an Hua ha una proposta per te... riguarda Vendigroth...}{}{5}{lf3 1}{121}{}
+{51}{Che ti è successo mentre eri a Vendigroth?}{}{5}{lf4 1}{130}{}
+{53}{Ehm... Kan Ha mandato me per aiutare te scappare!}{}{-4}{lf1 1}{79}{}
+{54}{Kan Ha vuole che io faccia affare con te... aiuto in Ve-ndi-gr-o-th...}{}{-4}{lf3 1}{121}{}
+{55}{Perché a te non piacere Ve-ndi-gr-o-th...?}{}{-4}{lf4 1}{130}{}
+{56}{E:}{}{1}{}{0}{}
+{58}{Be', non vedo proprio come potresti non averne il tempo, amico! In questo posto... il tempo è tutto ciò che hai! Certo, io passo gran parte del mio ad ammazzare roba... che siano bestiacce o detenuti troppo curiosi. [Ti lancia un'occhiata dura.] Per me non fa alcuna differenza, purché mi si lasci in pace...}{Be', non vedo proprio come potresti non averne il tempo, amico! In questo posto... il tempo è tutto ciò che hai! Certo, io passo gran parte del mio ad ammazzare roba... che siano bestiacce o detenuti troppo curiosi. [Ti lancia un'occhiata dura.] Per me non fa alcuna differenza, purché mi si lasci in pace...}{}{}{}{}
+{59}{Hmmm. L'individuo che sto cercando è un halfling...}{}{5}{}{71}{}
+{60}{Si direbbe che siate qui da molto tempo, signore...}{}{5}{}{30}{}
+{61}{Spero vivamente che tu non mi stia minacciando, criminale...}{}{5}{}{66}{re -5}
+{63}{Ehm... io cercare uno che si chiama To-l-l-o Un-n-der-hil-l-l...?}{}{-4}{}{75}{}
+{64}{E:}{}{1}{}{0}{}
+{66}{E se anche lo fossi, RAGAZZO? [L'halfling sorride malvagiamente, una luce folle negli occhi.] Pensi di avere la stoffa per battere questo halfling? Al diavolo, ho ucciso ceffi più duri di te stamattina prima di colazione. Allora? Che intendi fare, RAGAZZO?}{E se anche lo fossi, ragazza? [L'halfling sorride malvagiamente, una luce folle negli occhi.] Pensi di avere la stoffa per battere questo halfling? Al diavolo, ho ucciso ceffi più duri di te stamattina prima di colazione. Allora? Che intendi fare, ragazza?}{}{}{}{}
+{67}{Hai appena pronunciato le tue ultime parole, feccia di halfling...}{}{5}{}{}{co, fl 103}
+{68}{Ti prego, perdonami. Sto cercando un halfling...}{}{5}{}{71}{re +5}
+{69}{E:}{}{5}{}{0}{}
+{71}{[Ti osserva con diffidenza.] Un halfling, dici? Che ci fa un uomo come te quaggiù a cercare un halfling? [Fa un passo indietro, giocherellando con un pugnale dall'aria minacciosa alla cintura.] Magari cerchi di regolare un vecchio conto...?}{[Ti osserva con diffidenza.] Un halfling, dici? Che ci fa una ragazza come te quaggiù a cercare un halfling? [Fa un passo indietro, giocherellando con un pugnale dall'aria minacciosa alla cintura.] Magari cerchi di regolare un vecchio conto...?}{}{}{}{}
+{72}{No. Niente del genere. Sto cercando Tollo Underhill...}{}{5}{}{75}{}
+{73}{Ehm... io cercare uno che si chiama To-l-l-o Un-n-der-hil-l-l...?}{}{-4}{}{75}{}
+{75}{[Ti squadra, sfilando il pugnale dal fodero.] Io sono Tollo Underhill, ragazzo. E tu chi saresti per venirmi a cercare?}{[Ti squadra, sfilando il pugnale dal fodero.] Io sono Tollo Underhill, ragazza. E tu chi saresti per venirmi a cercare?}{}{}{}{lf1 1}
+{76}{Sono stato mandato qui da K'an Hua per liberarti da questa prigione...}{}{5}{}{79}{re +5}
+{77}{Ehm... Kan Ha mandato me per tirare te fuori! Fuori!}{}{-4}{}{79}{}
+{79}{K'an Hua! Quel figlio di una cagna assassino e traditore...! aspetta, hai detto che ti ha mandato lui a liberarmi?}{K'an Hua! Quel figlio di una cagna assassino e traditore...! aspetta, hai detto che ti ha mandato lui a liberarmi?}{}{}{}{}
+{80}{Sì.}{}{5}{}{84}{re +5}
+{81}{Forse. Ma ti consiglio di mostrare un po' più di rispetto...}{}{5}{}{88}{re -5}
+{82}{Sì!}{}{-4}{}{84}{}
+{84}{Be', questa è tutta un'altra storia! A modo mio, quel vecchio bastardo contorto mi è sempre stato simpatico. Malvagio quanto il sole è giallo, ma... aspetta un momento! Il vecchio K'an Hua non ti ha mandato a tirarmi fuori per bontà d'animo... lo conosco troppo bene. Quanto mi costerà?}{Be', questa è tutta un'altra storia! A modo mio, quel vecchio bastardo contorto mi è sempre stato simpatico. Malvagio quanto il sole è giallo, ma... aspetta un momento! Il vecchio K'an Hua non ti ha mandato a tirarmi fuori per bontà d'animo... lo conosco troppo bene. Quanto mi costerà?}{}{}{}{}
+{85}{Sei l'unico uomo ad aver mai visto Vendigroth ed essere sopravvissuto...}{}{5}{}{121}{}
+{86}{Lui dice che tu puoi aiutarmi a Ve-ndi-gr-o-th...?}{}{-4}{}{121}{}
+{88}{[Tollo sputa per terra davanti a te.] Ah sì? Pensi di sì, ragazzo? E come diavolo pensi di poter dire a Tollo Underhill, il ladro più sanguinario mai vissuto, cosa può e non può dire?}{[Tollo sputa per terra davanti a te.] Ah sì? Pensi di sì, ragazza? E come diavolo pensi di poter dire a Tollo Underhill, il ladro più sanguinario mai vissuto, cosa può e non può dire?}{}{}{}{}
+{89}{Perché sono un ladro migliore di quanto sarai mai tu, Underhill...}{}{5}{}{-14}{}
+{90}{Perché sono letale quanto basta, Underhill. Semplice e chiaro...}{}{5}{}{-24}{}
+{93}{Ehm... perdonami. Hai diritto alle tue opinioni...}{}{5}{}{105}{}
+{94}{E:}{}{5}{}{0}{}
+{97}{[L'halfling ghigna, facendo un passo avanti.] Non credo che tu abbia la stoffa per reggere il confronto con quella boccaccia, ragazzo. Un'altra possibilità... nessuno dice a Tollo Underhill cosa fare, e questo è quanto. Mi stai ascoltando, RAGAZZO?}{[L'halfling ghigna, facendo un passo avanti.] Non credo che tu abbia la stoffa per reggere il confronto con quella boccaccia, RAGAZZA? Un'altra possibilità... nessuno dice a Tollo Underhill cosa fare, e questo è quanto. Mi stai ascoltando, RAGAZZA?}{}{}{}{}
+{99}{Sì, chiarissimo. Ora, riguardo alle condizioni per il tuo rilascio...}{}{5}{}{118}{re +5}
+{100}{Non me ne faccio nulla di un fanfarrone come te. Preparati a morire...}{}{5}{}{}{co, fl 103}
+{101}{E:}{}{5}{}{0}{}
+{103}{Nessuno parla così a Tollo Underhill, bastardo! Muori!}{Nessuno parla così a Tollo Underhill, cagna! Muori!}{}{}{}{}
+{105}{Sì, e vedi di non scordartelo, ragazzo. Ti pianterei una lama in pancia pur di non sentire più quella tua boccaccia stupida. Siamo intesi, RAGAZZO?}{Sì, e vedi di non scordartelo, ragazza. Ti pianterei una lama in pancia pur di non sentire più quella tua boccaccia stupida. Siamo intesi, RAGAZZA?}{}{}{}{}
+{106}{Sì. Ora, riguardo alle condizioni per il tuo rilascio...}{}{5}{}{118}{re +5}
+{108}{[Fa un passo indietro, dando l'impressione di crederti.] D'accordo. Non dirò più nulla sul vecchio K'an Hua. Cosa vuole in cambio per liberarmi da questo buco infernale?}{[Fa un passo indietro, dando l'impressione di crederti.] D'accordo. Non dirò più nulla sul vecchio K'an Hua. Cosa vuole in cambio per liberarmi da questo buco infernale?}{}{}{}{lf3 1}
+{109}{Sei l'unico uomo ad aver mai visto Vendigroth ed essere sopravvissuto...}{}{5}{}{121}{}
+{118}{Già... cosa vuole in cambio quel maledetto bastardo? Non c'è mai niente di gratis quando c'è di mezzo quel demonio dall'anima nera...}{Già... cosa vuole in cambio quel maledetto bastardo? Non c'è mai niente di gratis quando c'è di mezzo quel demonio dall'anima nera...}{}{}{}{lf3 1}
+{119}{Sei l'unico uomo ad aver mai visto Vendigroth ed essere sopravvissuto...}{}{5}{}{121}{}
+{121}{Vendigroth? Maledizione! Quell'Elfo Oscuro è impazzito del tutto? Hai idea di cosa ho passato per colpa di quel posto? È metà della ragione per cui mi trovo qui, adesso!}{Vendigroth? Maledizione! Quell'Elfo Oscuro è impazzito del tutto? Hai idea di cosa ho passato per colpa di quel posto? È metà della ragione per cui mi trovo qui, adesso!}{}{}{}{lf4 1}
+{122}{Che intendi dire? Cos'è successo?}{}{5}{}{130}{}
+{124}{Ascolta, Tollo... sono affari tuoi. Ecco quello che mi serve...}{}{5}{}{156}{}
+{125}{E:}{}{5}{}{0}{}
+{126}{Ehm... perché a te non piacere Ve-ndi-gr-o-th...?}{}{-4}{}{130}{}
+{127}{Ehm... tu non dovere andare, ma io avere bisogno tuo aiuto...}{}{-4}{}{156}{}
+{130}{Andavo all'avventura nelle Distese di Vendigroth con la mia vecchia banda... un gruppo dei tipi più rissosi che tu abbia mai incontrato. Mentre eravamo nelle Distese, ci siamo imbattuti nelle rovine di una città molto, molto antica. Ed era grande, più grande di qualsiasi cosa abbia mai visto... si estendeva per miglia. E non era su nessuna mappa...}{Andavo all'avventura nelle Distese di Vendigroth con la mia vecchia banda... un gruppo dei tipi più rissosi che tu abbia mai incontrato. Mentre eravamo nelle Distese, ci siamo imbattuti nelle rovine di una città molto, molto antica. Ed era grande, più grande di qualsiasi cosa abbia mai visto... si estendeva per miglia. E non era su nessuna mappa...}{}{}{}{}
+{131}{Ebbene? Cos'è successo?}{}{5}{}{134}{}
+{132}{Eh...}{}{-4}{}{134}{}
+{134}{Sotto la città c'erano gallerie e caverne infinite... un'intera città a sé stante. E siamo scesi in profondità, più in fondo di qualsiasi prigione in cui sia mai stato. E poi, dopo che lo vedemmo, hanno cominciato a uscire... [Rabbrividisce.]}{Sotto la città c'erano gallerie e caverne infinite... un'intera città a sé stante. E siamo scesi in profondità, più in fondo di qualsiasi prigione in cui sia mai stato. E poi, dopo che lo vedemmo, hanno cominciato a uscire... [Rabbrividisce.]}{}{}{}{}
+{138}{Cosa? Visto cosa? Cos'è uscito fuori?}{}{5}{}{141}{}
+{139}{Ehm... va bene... ehm...}{}{-4}{}{141}{}
+{141}{In fondo in fondo ai cunicoli abbiamo trovato un oggetto... sembrava qualcosa di tecnologico, tranne per il fatto che non avrebbe potuto esserlo, giusto? Voglio dire, quel posto aveva MIGLIAIA di anni. E una volta che l'avvistammo, c'erano creature ovunque, che spuntavano fuori dalle pareti insanguinate, cose malvagie come non ne avevo mai viste prima o dopo...}{In fondo in fondo ai cunicoli abbiamo trovato un oggetto... sembrava qualcosa di tecnologico, tranne per il fatto che non avrebbe potuto esserlo, giusto? Voglio dire, quel posto aveva MIGLIAIA di anni. E una volta che l'avvistammo, c'erano creature ovunque, che spuntavano fuori dalle pareti insanguinate, cose malvagie come non ne avevo mai viste prima o dopo...}{}{}{}{}
+{142}{E quindi?}{}{5}{}{145}{}
+{143}{Gaahhh! Uggh...}{}{-4}{}{145}{}
+{145}{E allora? Abbiamo corso, idiota patentato! Siamo corsi via di lì, con i cani dell'inferno stessi che ci urlavano dietro per tutto il tempo! Li ho persi tutti, ragazzo... ognuno dei miei compagni! Ero l'unico a essere uscito vivo da quel maledetto posto della morte...}{E allora? Abbiamo corso, idiota patentato! Siamo corsi via di lì, con i cani dell'inferno stessi che ci urlavano dietro per tutto il tempo! Li ho persi tutti, ragazza... ognuno dei miei compagni! Ero l'unico a essere uscito vivo da quel maledetto posto della morte...}{}{}{}{}
+{146}{Come ci sei finito qui, dunque?}{}{5}{}{149}{}
+{147}{E come tu arrivato qui?}{}{-4}{}{149}{}
+{149}{Dopo quel giorno non sono più stato lo stesso, ragazzo. Voglio dire, sono sempre stato un po' instabile qui, [Indica la sua testa.] ma dopo quella volta sono andato completamente in bestia. Finii in una mischia con quattro soldati di Dernholm una notte in una taverna, e tre di loro ci rimasero secchi. Il vecchio Re Praetor mi fece buttare nelle Fosse pochi giorni dopo...}{Dopo quel giorno non sono più stata... beh, non sono più stato lo stesso, ragazza. Voglio dire, sono sempre stato un po' instabile qui, [Indica la sua testa.] ma dopo quella volta sono andato completamente in bestia. Finii in una mischia con quattro soldati di Dernholm una notte in una taverna, e tre di loro ci rimasero secchi. Il vecchio Re Praetor mi fece buttare nelle Fosse pochi giorni dopo...}{}{}{}{}
+{150}{Capisco. Beh, ecco cosa mi serve da te, Tollo...}{}{5}{}{156}{}
+{153}{Ehm... tu non dovere andare, ma io avere bisogno tuo aiuto...}{}{-4}{}{156}{}
+{154}{E:}{}{1}{}{0}{}
+{156}{[Sembra un po' sospettoso.] Vai avanti...}{[Sembra un po' sospettoso.] Vai avanti...}{}{}{}{}
+{157}{Tutto ciò di cui ho bisogno è una mappa del luogo in cui hai trovato quel dispositivo...}{}{5}{}{163}{}
+{161}{Ho bisogno di una mappa di Ve-ndi-gr-o-th...}{}{-4}{}{163}{}
+{163}{Tutto qui? Non devo venire con te laggiù? [L'halfling sembra sollevato.] D'accordo. Se mi tiri fuori da questa Fossa, allora ti darò una mappa dettagliata delle rovine di Vendigroth...}{Tutto qui? Non devo venire con te laggiù? [L'halfling sembra sollevato.] D'accordo. Se mi tiri fuori da questa Fossa, allora ti darò una mappa dettagliata delle rovine di Vendigroth...}{}{}{}{}
+{164}{Affare fatto. Togliamoci di torno...}{}{5}{}{167}{}
+{165}{Bene! Noi andare...}{}{-4}{}{167}{}
+{167}{Allora... come diavolo faremo a uscirne? Forse le guardie non te l'hanno detto... non si esce dalla porta principale! Spero che tu abbia una specie di dannato piano!}{Allora... come diavolo faremo a uscirne? Forse le guardie non te l'hanno detto... non si esce dalla porta principale! Spero che tu abbia una specie di dannato piano!}{}{}{}{}
+{168}{Ehm, speravo in effetti che avessi un'idea tu...}{}{5}{}{173}{}
+{169}{Ho già trovato una via. Andiamo...}{}{5}{}{-34}{}
+{170}{Ehm... io pensato forse TU sapere strada...?}{}{-4}{}{173}{}
+{171}{Penso di aver trovato una via! Andiamo!}{}{-4}{}{-34}{}
+{173}{Cosa? [L'halfling si mette la testa tra le mani.] Per gli dèi, con che razza di idiota mi sono andato a mettere? Aaahhh! Ascolta, ragazzo, potrebbe esserci una via d'uscita da qui, ma chiunque ci abbia provato è finito all'obitorio... mi hai capito?}{Cosa? [L'halfling si mette la testa tra le mani.] Per gli dèi, con che razza di idiota mi sono andato a mettere? Aaahhh! Ascolta, ragazza, potrebbe esserci una via d'uscita da qui, ma chiunque ci abbia provato è finito all'obitorio... mi hai capito?}{}{}{}{}
+{174}{Sentiamo di che si tratta...}{}{5}{}{177}{}
+{175}{Ehm... di cosa parli?}{}{-4}{}{177}{}
+{177}{Se segui le caverne verso il basso e a ovest, c'è un netto cambiamento nell'aria. È molto più fresca e pulita. Ciò significa che c'è un passaggio laggiù verso l'esterno. Ma c'è anche un altro odore laggiù... l'odore di morte, e qualcos'altro... qualcosa che non ho mai annusato prima. Qualcosa di brutto, molto brutto...}{Se segui le caverne verso il basso e a ovest, c'è un netto cambiamento nell'aria. È molto più fresca e pulita. Ciò significa che c'è un passaggio laggiù verso l'esterno. Ma c'è anche un altro odore laggiù... l'odore di morte, e qualcos'altro... qualcosa che non ho mai annusato prima. Qualcosa di brutto, molto brutto...}{}{}{}{}
+{178}{Allora si scende e si va a ovest...}{}{5}{}{181}{}
+{179}{Bene! Noi andare...}{}{-4}{}{181}{}
+{181}{[L'halfling scuote lentamente il capo, tracciando una sorta di segno davanti alla fronte.] Maledizione! Non ho mai desiderato meno di essere salvato! Ma immagino non ci sia niente da fare. Andiamo allora, ragazzo. Immagino che la morte sia meglio che marcire qui in questo maledetto posto...}{[L'halfling scuote lentamente la testa, facendo una specie di segno sulla fronte.] Mannaggia alla miseria! Non avrei mai voluto così poco essere salvato! Ma suppongo non ci sia rimedio. Andiamo allora, ragazza. Suppongo che la morte sia meglio che marcire qui in questo maledetto posto...}{}{}{}{}
+{182}{Mettiamoci in cammino, allora...}{}{5}{}{-34}{}
+{183}{E:}{}{-4}{}{-34}{}
+{185}{Hmmmm. Non c'è male, ragazzo. Devo ammettere che non sapevo se avessi le palle per tirarci fuori da quel posto. Ecco, prenditi la tua mappa... te la sei guadagnata...}{Hmmmm. Non c'è male, ragazza. Devo ammettere che non sapevo se avessi le palle per tirarci fuori da quel posto. Ecco, prenditi la tua mappa... te la sei guadagnata...}{}{}{}{in -5237, qu1050 4, lf5 1}
+{186}{Mi chiedevo: ti piacerebbe unirti a me?}{}{5}{}{191}{}
+{187}{Grazie, Tollo. Buona giornata...}{}{5}{}{-37}{}
+{188}{Ehm... tu volere venire con noi, Tollo?}{}{-4}{}{191}{}
+{189}{E:}{}{-4}{}{-37}{}
+{191}{Cosa? Sei impazzito? Hai idea di quanto dovrebbe essere scemo un halfling per rimettere piede in quella maledetta tomba? Spiace, ragazzo, ma Vendigroth non vedrà mai più neanche l'ombra di Tollo Underhill. E nemmeno tu, ragazzo. Vado a cercarmi una buona taverna e a sbronzarmi. Buona fortuna, per quel che vale.}{Cosa? Sei impazzita? Hai idea di quanto dovrebbe essere scemo un halfling per rimettere piede in quella maledetta tomba? Spiace, ragazza, ma Vendigroth non vedrà mai più neanche l'ombra di Tollo Underhill. E nemmeno tu. Vado a cercarmi una buona taverna e a sbronzarmi. Buona fortuna, per quel che vale.}{}{}{}{}
+{192}{È un vero peccato che tu sia così spaventato. Potresti essermi utile...}{}{5}{}{197}{}
+{193}{Capisco. Buona giornata, Tollo...}{}{5}{}{-37}{}
+{194}{Io capisco. Tu hai paura. Peccato, ho bisogno di aiuto...}{}{-4}{}{197}{}
+{195}{E:}{}{-4}{}{-37}{}
+{197}{Spaventato? Chi ha detto che ho paura, ragazzo? Io non ho paura di niente! È solo che, ehm, non ho nessun buon motivo per tornarci, tutto qui. Dannazione, paura io, ah!}{Spaventato? Chi ha detto che ho paura, ragazza? Io non ho paura di niente! È solo che, ehm, non ho nessun buon motivo per tornarci, tutto qui. Dannazione, paura io, ah!}{}{}{}{}
+{198}{Capisco. Sembra solo che tu sia davvero spaventato, tutto qui...}{}{5}{}{206}{}
+{202}{Bene! Tu solo SEMBRARE tanto spaventato...}{}{-4}{}{206}{}
+{203}{E:}{}{1}{}{-37}{}
+{206}{Cosa? Paura un corno! Entrerò dritto in quella maledetta fossa mortale e le farò vedere chi ha paura! L'ho già fatto una volta e lo rifarò! Mi sono lasciato dietro una scia di morte! Sangue ovunque, e neanche una goccia era mio! Tollo Underhill! Il Flagello di Vendigroth!}{Cosa? Paura un corno! Entrerò dritto in quella maledetta fossa mortale e le farò vedere chi ha paura! L'ho già fatto una volta e lo rifarò! Mi sono lasciato dietro una scia di morte! Sangue ovunque, e neanche una goccia era mio! Tollo Underhill! Il Flagello di Vendigroth!}{}{}{}{}
+{207}{Quindi verrai con me?}{}{5}{}{213}{jo 0 219}
+{209}{Allora tu venire con me?}{}{-4}{}{213}{jo 0 219}
+{211}{E:}{}{1}{}{-37}{}
+{213}{Volevi qualcos'altro, ragazzo?}{Volevi qualcos'altro, ragazza?}{}{}{}{}
+{216}{E:}{}{1}{}{0}{lf6 1}
+{219}{Certo che verrò con te! Non dureresti 5 minuti là dentro senza di me ad aprire un sentiero di sangue davanti a te! Vedrai! Tollo Underhill non è un halfling con cui scherzare! Ammazzerò ogni creatura vivente in...}{Certo che verrò con te! Non dureresti 5 minuti là dentro senza di me ad aprire un sentiero di sangue davanti a te! Vedrai! Tollo Underhill non è un halfling con cui scherzare! Ammazzerò ogni creatura vivente in...}{}{}{}{}
+{221}{Giusto, giusto. Mettiamoci in marcia...}{}{5}{}{0}{lf5 0}
+{222}{Bene, Tollo! Io capito! Noi andare...}{}{-4}{}{0}{lf5 0}
+{225}{Che cosa vuoi TU da me, ragazzo?}{Che cosa vuoi TU da me, ragazza?}{}{}{}{}
+{226}{Mi chiedevo se forse ti andrebbe di unirti a me...?}{}{5}{lf6 0}{191}{}
+{227}{Ehm... forse tu volere venire con me?}{}{-4}{lf6 0}{191}{}
+{228}{Mi chiedevo se avessi cambiato idea riguardo all'unirti a me...?}{}{5}{lf6 1}{213}{jo 0 237}
+{229}{Ehm... forse tu cambiare idea e venire con me...?}{}{-4}{lf6 1}{213}{jo 0 237}
+{230}{E:}{}{1}{}{0}{}
+{237}{Be', sei un tipo dannatamente insistente, vero? Sì, credo che verrò con te. Meglio che restarmene qui con le mani in mano, in ogni caso...}{Be', sei una ragazza dannatamente insistente, vero? Sì, credo che verrò con te. Meglio che restarmene qui con le mani in mano, in ogni caso...}{}{}{}{}
+{238}{E:}{}{1}{}{0}{lf5 0}
+{239}{}{}{}{}{}{}
+{240}{Sì? Che diavolo vuoi?}{Sì? Che diavolo vuoi?}{}{}{}{}
+{241}{B:}{}{1}{wa 0}{}{}
+{242}{K:}{}{1}{wa 0}{248}{}
+{243}{Vorrei che tu facessi una cosa per me, Tollo...}{}{5}{wa 0}{361}{}
+{244}{Ho bisogno che tu faccia una cosa per me, Tollo...}{}{-4}{wa 0}{361}{}
+{245}{Puoi smettere di aspettare ora, Tollo...}{}{5}{wa 1}{384}{uw 0 369}
+{246}{Tu potere smettere aspettare, Tollo!}{}{-4}{wa 1}{384}{uw 0 369}
+{247}{E:}{}{1}{}{0}{}
+{248}{Allora? Sputa il rospo! Cosa vuoi sapere?}{Allora? Sputa il rospo! Cosa vuoi sapere?}{}{}{}{}
+{250}{Vorrei sapere un paio di cose su di te, Tollo...}{}{5}{}{}{ce}
+{251}{Voglio sapere cose su di te, Tollo!}{}{-4}{}{}{ce}
+{252}{Cosa sai di questo posto?}{}{5}{ia 1}{404}{}
+{253}{Cosa sai di questo posto?}{}{5}{ia 21}{408}{}
+{254}{Cosa sai di questo posto?}{}{5}{ia 3}{496}{}
+{255}{Cosa sai di questo posto?}{}{5}{ia 4}{500}{}
+{256}{Cosa sai di questo posto?}{}{5}{ia 5}{504}{}
+{257}{Cosa sai di questo posto?}{}{5}{ia 8}{508}{}
+{258}{Cosa sai di questo posto?}{}{5}{ia 10}{512}{}
+{259}{Cosa sai di questo posto?}{}{5}{ia 11}{516}{}
+{260}{Cosa sai di questo posto?}{}{5}{ia 13}{520}{}
+{261}{Cosa sai di questo posto?}{}{5}{ia 16}{524}{}
+{262}{Cosa sai di questo posto?}{}{5}{ia 19}{528}{}
+{263}{Cosa sai di questo posto?}{}{5}{ia 22}{532}{}
+{264}{Cosa sai di questo posto?}{}{5}{ia 23}{536}{}
+{265}{Che tu sa de sto posto?}{}{-4}{ia 1}{404}{}
+{266}{Che tu sa de sto posto?}{}{-4}{ia 21}{408}{}
+{267}{Che tu sa de sto posto?}{}{-4}{ia 3}{496}{}
+{268}{Che tu sa de sto posto?}{}{-4}{ia 4}{500}{}
+{269}{Che tu sa de sto posto?}{}{-4}{ia 5}{504}{}
+{270}{Che tu sa de sto posto?}{}{-4}{ia 8}{508}{}
+{271}{Che tu sa de sto posto?}{}{-4}{ia 10}{512}{}
+{272}{Che tu sa de sto posto?}{}{-4}{ia 11}{516}{}
+{273}{Che tu sa de sto posto?}{}{-4}{ia 13}{520}{}
+{274}{Che tu sa de sto posto?}{}{-4}{ia 16}{524}{}
+{275}{Che tu sa de sto posto?}{}{-4}{ia 19}{528}{}
+{276}{Che tu sa de sto posto?}{}{-4}{ia 22}{532}{}
+{277}{Che tu sa de sto posto?}{}{-4}{ia 23}{536}{}
+{278}{[Indietro.]}{}{1}{}{240}{}
+{279}{E:}{}{1}{}{0}{}
+{361}{Maledizione! Che cosa vuoi che faccia adesso?}{Maledizione! Che cosa vuoi che faccia adesso?}{}{}{}{}
+{362}{Allontanati...}{}{1}{}{0}{so}
+{363}{Avvicinati...}{}{1}{}{0}{sc}
+{364}{Aspetta qui...}{}{1}{wa 0}{372}{wa}
+{365}{Smetti di aspettare...}{}{1}{wa 1}{384}{uw 0 369}
+{366}{Lascia il gruppo...}{}{1}{}{375}{lv}
+{367}{[Indietro]}{}{1}{}{240}{}
+{369}{Mi hai fatto aspettare fin troppo, dannazione! Sei fortunato che sia ancora qui, ragazzo...}{Mi hai fatto aspettare fin troppo, dannazione! Sei fortunata che sia ancora qui, ragazza...}{}{}{}{}
+{370}{E:}{}{1}{}{0}{}
+{372}{Cosa? Aspettare che tu trascini di nuovo le chiappe qui? Faresti meglio a sbrigarti, ragazzo... Tollo Underhill non aspetta a lungo nessuno...}{Cosa? Aspettare che tu trascini di nuovo le chiappe qui? Faresti meglio a sbrigarti, ragazza... Tollo Underhill non aspetta a lungo nessuno...}{}{}{}{}
+{373}{E:}{}{1}{}{0}{}
+{375}{Cosa? Ti stai sbarazzando di ME? Bene. Faresti meglio a sperare che non trovi mai un motivo per venirti a cercare, ragazzo...}{Cosa? Ti stai sbarazzando di ME? Bene. Faresti meglio a sperare che non trovi mai un motivo per venirti a cercare, ragazza...}{}{}{}{lf31 1}
+{376}{E:}{}{1}{}{0}{}
+{378}{Eh? Hai il fegato di venire a parlare a Tollo dopo avermi piantato in in asso? Che cosa vuoi adesso?}{Eh? Hai il fegato di venire a parlare a Tollo dopo avermi piantato in in asso? Che cosa vuoi adesso?}{}{}{}{}
+{379}{Vorresti unirti di nuovo a me, Tollo?}{}{5}{}{384}{jo 0 387}
+{380}{Ehm... tu volere tornare con me, Tollo?}{}{-4}{}{}{}
+{381}{E:}{}{1}{}{0}{}
+{384}{Volevi qualcos'altro da me, ragazzo?}{Volevi qualcos'altro da me, ragazza?}{}{}{}{}
+{385}{E:}{}{1}{}{0}{}
+{387}{Hmmm. Sì, immagino che verrò con te. Devo dire che sei fortunato a essere ancora vivo visto che non c'ero io a tirarti fuori dai guai...}{Hmmm. Sì, immagino che verrò con te. Devo dire che sei fortunato a essere ancora vivo visto che non c'ero io a tirarti fuori dai guai...}{}{}{}{lf31 0}
+{388}{E:}{}{1}{}{0}{}
+{390}{Hai una bella faccia tosta, ragazzo... a farti vivo qui dopo avermi lasciato ad aspettare tutto questo tempo. Sei fortunato che non ti infilzi qui e ora...}{Hai una bella faccia tosta, ragazza... a farti viva qui dopo avermi lasciato ad aspettare tutto questo tempo. Sei fortunata che non ti infilzi qui e ora...}{}{}{}{}
+{391}{Speravo che ti unissi di nuovo a me, Tollo...}{}{5}{}{384}{jo 0 396}
+{392}{Ehm... tu volere tornare con me, Tollo?}{}{-4}{}{384}{jo 0 396}
+{393}{E:}{}{1}{}{0}{}
+{396}{Sì, credo di sì. Un po' d'azione mi farebbe proprio comodo adesso... e salvarti il sedere di solito basta e avanza. Andiamocene da qui...}{Sì, credo di sì. Un po' d'azione mi farebbe proprio comodo adesso... e salvarti il sedere di solito basta e avanza. Andiamocene da qui...}{}{}{}{}
+{397}{E:}{}{1}{}{0}{}
+{404}{Questa maledetta cittadina? Tristi Colline, credo la chiamino. Non c'è molto da vedere qui... ma ho sentito dire che c'è una bella banca da cui potrei giusto aver bisogno di fare un prelievo...}{Questa maledetta cittadina? Tristi Colline, credo la chiamino. Non c'è molto da vedere qui... ma ho sentito dire che c'è una bella banca da cui potrei giusto aver bisogno di fare un prelievo...}{}{}{}{}
+{405}{K:}{}{1}{}{240}{}
+{406}{E:}{}{1}{}{0}{}
+{408}{Cosa? Ma sei completamente idiota? Questa è Tarant! La dannata città più grande di tutta Arcanum! Se la memoria non mi inganna, qui c'è anche un grosso ramo del Sottobosco dei Ladri...}{Cosa? Ma sei completamente idiota? Questa è Tarant! La dannata città più grande di tutta Arcanum! Se la memoria non mi inganna, qui c'è anche un grosso ramo del Sottobosco dei Ladri...}{}{}{}{}
+{409}{K:}{}{1}{}{240}{}
+{410}{E:}{}{1}{}{0}{}
+{496}{Dove diavolo credi che siamo, testa vuota? Questa è Radice Nera! Un posto buono quanto un altro per trovare una barca, se è quello che cerchi. Io, quando vengo in città, passo quasi tutto il tempo al Cirripede Acido. Gira voce che anche Franklin Payne, quel dannato famoso avventuriero, viva qui...}{Dove diavolo credi che siamo, testa vuota? Questa è Radice Nera! Un posto buono quanto un altro per trovare una barca, se è quello che cerchi. Io, quando vengo in città, passo quasi tutto il tempo al Cirripede Acido. Gira voce che anche Franklin Payne, quel dannato famoso avventuriero, viva qui...}{}{}{}{}
+{497}{K:}{}{1}{}{240}{}
+{498}{E:}{}{1}{}{0}{}
+{500}{Be', posso dire sinceramente che sei l'individuo più inutile che abbia mai incontrato. Cosa ne sa un ladro di Caladon? È come chiedere cosa ne sa un pesce dell'acqua! Qui a Caladon ci sono un sacco di vecchie ricchezze, oltre al Palazzo Reale... il paradiso di un ladro, se sai il fatto tuo. E tu, ovviamente, non lo sai...}{Be', posso dire sinceramente che sei l'individuo più inutile che abbia mai incontrato. Cosa ne sa un ladro di Caladon? È come chiedere cosa ne sa un pesce dell'acqua! Qui a Caladon ci sono un sacco di vecchie ricchezze, oltre al Palazzo Reale... il paradiso di un ladro, se sai il fatto tuo. E tu, ovviamente, non lo sai...}{}{}{}{}
+{501}{K:}{}{1}{}{240}{}
+{502}{E:}{}{1}{}{0}{}
+{504}{Cosa? Che vuoi che sappia di questo posto? Sono rimasto rinchiuso qui negli ultimi 10 anni! Dernholm non ha molto, ma ha le Fosse e ha Re Praetor. Quei due mi bastano e avanzano... leviamoci subito di qui...}{Cosa? Che vuoi che sappia di questo posto? Sono rimasto rinchiuso qui negli ultimi 10 anni! Dernholm non ha molto, ma ha le Fosse e ha Re Praetor. Quei due mi bastano e avanzano... leviamoci subito di qui...}{}{}{}{}
+{505}{K:}{}{1}{}{240}{}
+{506}{E:}{}{1}{}{0}{}
+{508}{Maledetta Ashbury. Che diavolo c'è da sapere? È un bel porto, ma non offre praticamente nulla per un tipo come me. Preferirei sbrigarci e rimettermi in marcia, se non ti dispiace...}{Maledetta Ashbury. Che diavolo c'è da sapere? È un bel porto, ma non offre praticamente nulla per un tipo come me. Preferirei sbrigarci e rimettermi in marcia, se non ti dispiace...}{}{}{}{}
+{509}{K:}{}{1}{}{240}{}
+{510}{E:}{}{1}{}{0}{}
+{512}{Hmmm. Sembra Acquachiara. Ehi! C'è un culto di Geshtianna da queste parti, vero? [A Tollo viene un ghigno malvagio.] Ho passato molto tempo laggiù in quelle fosse...}{Hmmm. Sembra Acquachiara. Ehi! C'è un culto di Geshtianna da queste parti, vero? [A Tollo viene un ghigno malvagio.] Ho passato molto tempo laggiù in quelle fosse...}{}{}{}{}
+{513}{K:}{}{1}{}{240}{}
+{514}{E:}{}{1}{}{0}{}
+{516}{[Tollo abbassa la voce.] Questo sembra Tulla, la Città dei Magi. I maledetti fattucchieri mi mettono sempre in ansia. E dato che questo è praticamente il posto più segreto di tutto l'Arcanum, non ne so un accidenti, quindi smettila di chiedere...}{[Tollo abbassa la voce.] Questo sembra Tulla, la Città dei Magi. I maledetti fattucchieri mi mettono sempre in ansia. E dato che questo è praticamente il posto più segreto di tutto l'Arcanum, non ne so un accidenti, quindi smettila di chiedere...}{}{}{}{}
+{517}{K:}{}{1}{}{240}{}
+{518}{E:}{}{1}{}{0}{}
+{520}{Roseborough? Tutto ciò che so è che si trova vicino all'Anello di Brodgar. Questo, e che se devo restare qui un minuto di più, inizierò a infilzare la gente del posto solo per divertimento. E non pensare che non lo faccia anche a te subito dopo... siamo intesi?}{Roseborough? Tutto ciò che so è che si trova vicino all'Anello di Brodgar. Questo, e che se devo restare qui un minuto di più, inizierò a infilzare la gente del posto solo per divertimento. E non pensare che non lo faccia anche a te subito dopo... siamo intesi?}{}{}{}{}
+{521}{K:}{}{1}{}{240}{}
+{522}{E:}{}{1}{}{0}{}
+{524}{[Tollo sorride.] Questa è T'sen-Ang, dimora degli Elfi Oscuri. Ora QUEsta è la mia specie di gente...}{[Tollo sorride.] Questa è T'sen-Ang, dimora degli Elfi Oscuri. Ora QUEsta è la mia specie di gente...}{}{}{}{}
+{525}{K:}{}{1}{}{240}{}
+{526}{E:}{}{1}{}{0}{}
+{528}{[Tollo sembra preoccupato.] Ottimo, l'Isola della Disperazione. Mi sono appena fatto sbattere fuori da una prigione, e ora mi porti in un'altra! A volte non so perché ho accettato tutto questo casino...}{[Tollo sembra preoccupato.] Ottimo, l'Isola della Disperazione. Mi sono appena fatto sbattere fuori da una prigione, e ora mi porti in un'altra! A volte non so perché ho accettato tutto questo casino...}{}{}{}{}
+{529}{K:}{}{1}{}{240}{}
+{530}{E:}{}{1}{}{0}{}
+{532}{[Tollo sembra assolutamente terrorizzato.] Q-q-questo? Sono le rovine maledette di Vendigroth, idiota, il posto più malvagio in cui sia mai stato in tutta la mia vita! Adesso prendiamo quello per cui siamo qui e leviamoci d'inferno!}{[Tollo sembra assolutamente terrorizzato.] Q-q-questo? Sono le rovine maledette di Vendigroth, idiota, il posto più malvagio in cui sia mai stato in tutta la mia vita! Adesso prendiamo quello per cui siamo qui e leviamoci d'inferno!}{}{}{}{}
+{533}{K:}{}{1}{}{240}{}
+{534}{E:}{}{1}{}{0}{}
+{536}{Sembra proprio l'Isola dei Mostri, ragazzo... l'Isola di Thanatos. Ti consiglio di guardare dove mettiamo i piedi da queste parti...}{Sembra proprio l'Isola dei Mostri, ragazza... l'Isola di Thanatos. Ti consiglio di guardare dove mettiamo i piedi da queste parti...}{}{}{}{}
+{537}{K:}{}{1}{}{240}{}
+{538}{E:}{}{1}{}{0}{}

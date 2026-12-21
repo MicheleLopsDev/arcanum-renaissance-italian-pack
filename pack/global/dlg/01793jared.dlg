@@ -1,0 +1,125 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{3}{Mi scusi? Non si stava rivolgendo a me, vero?}{}{5}{re-40, ch10}{55}{re41 }
+{4}{La prego, onorevole signore, chiedo solo un misero istante del suo tempo.}{}{5}{re-40, ch-9}{50}{re+10 }
+{5}{Forse ti piacerebbe assaggiare il mio pugno, pedina capitalista!}{}{5}{re-40}{40}{re-10 }
+{6}{Ho deciso di andare a parlare con lo scalpellino per lei.}{}{5}{qu1133 1}{0}{re+10, fl 195}
+{7}{Le ho portato un biglietto da parte di Wilhemina.}{}{5}{in5242, qa1132 1, qb1132 3}{25}{in5242, al+50 }
+{8}{Io va parla con tipo pietra.}{}{-4}{qu1133 1}{0}{re+10, fl 195}
+{9}{W:}{}{-4}{lf1 0}{65}{lf1 1 }
+{10}{Io preso biglietto da ragazza morta.}{}{-4}{in5242, qa1132 1, qb1132 3}{25}{in5242, al+50 }
+{11}{Io va schianto dirigibile per te.}{}{-4}{qu1132 1}{160}{qu1132 2 }
+{12}{Volevo parlarle di Wilhemina.}{}{5}{lf5 1}{260}{ }
+{13}{Ho parlato con lo scalpellino. Passerà a trovarla.}{}{5}{qu1133 4}{0}{ fl 250}
+{14}{E:}{}{1}{}{0}{ }
+{15}{Mi chiamo Jared, capitano della guardia della Stazione Vermillion. Deve scusare il mio umore cupo, ultimamente sono piuttosto distratto.}{Mi chiamo Jared, capitano della guardia della Stazione Vermillion. Deve scusare il mio umore cupo, ultimamente sono piuttosto distratto.}{}{}{}{ }
+{16}{Cos'è che la turba, signore?}{}{5}{}{20}{ }
+{17}{Tu sei Jared? Hai una ragazza di nome Wilhemina?}{}{5}{gf2346 1}{210}{ }
+{19}{E:}{}{1}{}{0}{lf1 0 }
+{20}{La mia ragazza, Wilhemina, era sullo Zephyr. Sa, il dirigibile precipitato sulle Tristi Colline. Non abbiamo ancora notizie di sopravvissuti.}{La mia ragazza, Wilhemina, era sullo Zephyr. Sa, il dirigibile precipitato sulle Tristi Colline. Non abbiamo ancora notizie di sopravvissuti.}{}{}{}{lf5 1 }
+{21}{Io... ehm, facevo parte della squadra di soccorso. Ho un biglietto per lei.}{}{5}{in5242}{25}{in5242 }
+{22}{Io... ehm, facevo parte della squadra di soccorso. Ho qualcosa da dirle.}{}{5}{ni5242, gf2346 1}{35}{ }
+{23}{Io... ehm, facevo parte della squadra di soccorso.}{}{5}{ni5242, gf2346 0}{110}{ }
+{24}{Mi dispiace, non ne so nulla. Buona giornata.}{}{1}{}{0}{lf5 1 }
+{25}{[Legge il biglietto.] Wilhemina! Dov'è?}{[Legge il biglietto.] Wilhemina! Dov'è?}{}{}{}{lf5 0 }
+{26}{Mi dispiace. È morta.}{}{5}{}{30}{qu1132 4 }
+{27}{Lei essere morta.}{}{-4}{}{30}{qu1132 4 }
+{30}{Noooooo! [Scoppia in singhiozzi.]}{Noooooo! [Scoppia in singhiozzi.]}{}{}{}{ }
+{31}{Le mie condoglianze, signore.}{}{5}{}{170}{ }
+{32}{Me spiace.}{}{-4}{}{170}{ }
+{35}{Cosa?! Di che si tratta? Ha notizie di lei?}{Cosa?! Di che si tratta? Ha notizie di lei?}{}{}{}{lf5 0 }
+{36}{Mi dispiace. È morta.}{}{5}{}{30}{qu1132 4 }
+{37}{L'ha lasciata per un uomo che ha conosciuto sullo zeppelin.}{}{5}{na-200}{80}{al-50, qu1132 4, lf10 1 }
+{40}{Ignorerò questa provocazione, stolto. Circola, prima che ti costringa a dimostrare le tue parole.}{Ignorerò questa provocazione, stolto. Circola, prima che ti costringa a dimostrare le tue parole.}{}{}{}{ }
+{41}{Non so cosa mi abbia preso. Le chiedo perdono.}{}{5}{}{45}{re+5 }
+{42}{Ti consiglio di dire addio ai tuoi cari prima, cane.}{}{5}{}{0}{fl 240 ,co}
+{44}{Non ho bisogno di tutto questo. Me ne vado.}{}{5}{}{0}{ }
+{45}{[Ti guarda con sospetto.] Come mai questo improvviso cambio d'opinione, idiota?}{[Ti guarda con sospetto.] Come mai questo improvviso cambio d'opinione, idiota?}{}{}{}{ }
+{46}{Ho... ehm, problemi personali che mi tormentano l'anima.}{}{5}{}{75}{re+5 }
+{47}{Per coglierti alla sprovvista mentre ti pianto questo coltello nello stomaco!}{}{5}{}{0}{fl 240 ,co}
+{49}{E:}{}{5}{}{0}{ }
+{50}{Sì, beh, immagino che non ci sia motivo di trattare così un cittadino, a prescindere dai miei problemi personali, eh?}{Sì, beh, immagino che non ci sia motivo di trattare così un cittadino, a prescindere dai miei problemi personali, eh?}{}{}{}{ }
+{51}{Problemi? C'è qualcosa in cui posso aiutarla?}{}{5}{re41}{20}{lf1 1 }
+{52}{Problemi? C'è qualcosa in cui posso aiutarla?}{}{5}{re-40}{20}{re41, lf1 1 }
+{54}{E:}{}{5}{}{0}{ }
+{55}{Oh, ehm, signore, la prego di perdonare la mia impudenza, devo averla scambiata per qualcun altro. La mia mente è altrove, di questi tempi. Non potrò mai scusarmi abbastanza.}{Oh, ehm, signora, la prego di perdonare la mia impudenza, devo averla scambiata per qualcun'altra. La mia mente è altrove, di questi tempi. Non potrò mai scusarmi abbastanza.}{}{}{}{ }
+{56}{Va bene così. Come si chiama?}{}{5}{}{15}{lf1 1 }
+{57}{Non prendo le offese alla leggera. Esigo soddisfazione!}{}{5}{}{60}{re-5 }
+{59}{E:}{}{5}{}{0}{ }
+{60}{Mi dispiace davvero, come ho detto, avevo la testa altrove, signore.}{Mi dispiace davvero, come ho detto, avevo la testa altrove, signora.}{}{}{}{ }
+{61}{Immagino di poterla perdonare. Come si chiama?}{}{5}{}{15}{lf1 1 }
+{62}{Allora mandiamo altrove anche la tua testa, stolto!}{}{5}{}{0}{fl 240 ,co}
+{64}{Accetto le sue scuse, ma devo andare.}{}{5}{}{0}{ }
+{65}{Eh? Oh, capisco, uno dei poveri disgraziati delle fabbriche. IO MI CHIAMO JARED. IO FACCIO LA GUARDIA QUI.}{Eh? Oh, capisco, uno dei poveri disgraziati delle fabbriche. IO MI CHIAMO JARED. IO FACCIO LA GUARDIA QUI.}{}{}{}{ }
+{66}{Tu hai lavoro?}{}{-4}{gf2346 0, ni5242}{70}{ }
+{67}{Tu Jared? Tu ragazza Wilbehooma? [Gli dai il biglietto.]}{}{-4}{gf2346 1, in5242}{25}{in5242 }
+{68}{Tu Jared? Tu ragazza Wilbehooma? Lei è morta.}{}{-4}{gf2346 1, ni5242}{30}{ }
+{70}{Sì, in effetti sì. Ho bisogno di qualcuno che vada a scoprire se la mia ragazza è morta nello schianto dello Zephyr. Non ci sono ancora giunte notizie. Vada alle Tristi Colline e scopra per me se è viva.}{Sì, in effetti sì. Ho bisogno di qualcuno che vada a scoprire se la mia ragazza è morta nello schianto dello Zephyr. Non ci sono ancora giunte notizie. Vada alle Tristi Colline e scopra per me se è viva.}{}{}{}{qu1132 1 }
+{71}{Otei.}{}{1}{}{0}{qu1132 2 }
+{72}{No.}{}{1}{}{0}{fl 200}
+{74}{}{}{}{}{}{ }
+{75}{Già, so cosa vuol dire. Anch'io ho un peso sull'anima.}{Già, so cosa vuol dire. Anch'io ho un peso sull'anima.}{}{}{}{ }
+{76}{Problemi? C'è qualcosa in cui posso aiutarla?}{}{5}{}{20}{ }
+{80}{Cosa?!! La ammazzo! E pure lui, già che ci sono! Chi è?}{Cosa?!! La ammazzo! E pure lui, già che ci sono! Chi è?}{}{}{}{lf1 1 }
+{81}{Credo fosse uno gnomo, proprio come me.}{}{5}{ra5}{90}{re-10 }
+{82}{Un piccolo gnomo moccioso.}{}{5}{ra-5}{220}{ }
+{83}{Non lo so. Buona giornata.}{}{5}{}{0}{ }
+{90}{Voi stronzetti pensate che, siccome siete ricchi, potete fregarvi la ragazza di un poveretto, eh? Il mondo sta marcendo sempre di più da quando voi piccoli idioti avete preso il potere!}{Voi stronzetti pensate che, siccome siete ricchi, potete fregarvi la ragazza di un poveretto, eh? Il mondo sta marcendo sempre di più da quando voi piccoli idioti avete preso il potere!}{}{}{}{ }
+{91}{Mi perdoni, signore. Non ho rubato io la sua ragazza. Volevo solo...}{}{5}{}{100}{ }
+{92}{Cane infame! Me la pagherai! Difenditi!}{}{5}{}{0}{fl 240 ,co}
+{99}{Mi dispiace che la pensiate così. Buona giornata.}{}{5}{}{0}{ }
+{100}{Non me ne importa niente! Siete tutti uguali! Sparisci, prima che ti infilzi con la mia spada!}{Non me ne importa niente! Siete tutti uguali! Sparisci, prima che ti infilzi con la mia spada!}{}{}{}{ }
+{101}{Ti consiglio di dire addio ai tuoi cari prima, cane.}{}{5}{}{0}{fl 240 ,co}
+{104}{Mi dispiace che la pensiate così. Buona giornata.}{}{5}{}{0}{ }
+{110}{Lo avevi? Dimmi, ti prego, quali notizie?}{Lo avevi? Dimmi, ti prego, quali notizie?}{}{}{}{ }
+{111}{Non ho buone notizie. Tutti i passeggeri erano morti quando siamo arrivati.}{}{5}{}{120}{ }
+{120}{No, non può essere! Non può essere morta! Io... io... ho bisogno di saperlo... con certezza. Tornerebbe sul... luogo dello schianto a verificare se è tra i mor... le vittime, per me?}{No, non può essere! Non può essere morta! Io... io... ho bisogno di saperlo... con certezza. Tornerebbe sul... luogo dello schianto a verificare se è tra i mor... le vittime, per me?}{}{}{}{qu1132 1 }
+{121}{Certamente. Sarà un piacere aiutarla.}{}{5}{}{130}{re+10 }
+{122}{Quanto pagherebbe per il mio aiuto? È una bella camminata.}{}{5}{}{140}{ }
+{129}{Mi dispiace, non posso. La lascio al suo dolore.}{}{5}{}{0}{lf5 1, re-10, fl 150}
+{130}{La ringrazio, signore. Purtroppo non ho denaro per pagarla, tutto ciò che posso offrirle è la mia gratitudine.}{La ringrazio, signora. Purtroppo non ho denaro per pagarla, tutto ciò che posso offrirle è la mia gratitudine.}{}{}{}{ }
+{131}{Non c'è problema.}{}{5}{}{0}{re+10, qu1132 2 }
+{132}{Oh, in tal caso ho cambiato idea.}{}{5}{}{0}{lf5 1, re-10, fl 150}
+{140}{Purtroppo non ho denaro per pagarla, tutto ciò che posso offrirle è la mia gratitudine.}{Purtroppo non ho denaro per pagarla, tutto ciò che posso offrirle è la mia gratitudine.}{}{}{}{ }
+{141}{Non c'è problema. L'aiuterò ugualmente.}{}{5}{}{0}{re+10, qu1132 2, fl 160}
+{142}{Oh, in tal caso ho cambiato idea.}{}{5}{}{0}{lf5 1, re-10, fl 150}
+{150}{Beh, se la vede così, buona giornata, signore.}{Beh, se la vede così, buona giornata, signora.}{}{}{}{ }
+{160}{Grazie. La prego di farmi sapere cosa trova il prima possibile.}{Grazie. La prego di farmi sapere cosa trova il prima possibile.}{}{}{}{ }
+{169}{E:}{}{1}{}{0}{ }
+{170}{[Continua a singhiozzare per qualche istante prima di ricomporsi.] So di non avere il diritto di chiederti questo, ma... potresti farmi un favore?}{[Continua a singhiozzare per qualche istante prima di ricomporsi.] So di non avere il diritto di chiederti questo, ma... potresti farmi un favore?}{}{}{}{ }
+{171}{Certamente.}{}{5}{}{180}{ }
+{172}{Forse. Dipende da cosa sta chiedendo.}{}{5}{}{180}{ }
+{173}{Io non sa.}{}{-4}{}{180}{ }
+{180}{Potrebbe passare dallo scalpellino per me? Ho bisogno di far fare una lapide per la mia... Wilhemina. È molto importante per me. La sua bottega è all'angolo tra Mulligan Bone Alley ed East End Avenue. Gli dica di venire a trovarmi, non posso lasciare il mio posto.}{Potrebbe passare dallo scalpellino per me? Ho bisogno di far fare una lapide per la mia... Wilhemina. È molto importante per me. La sua bottega è all'angolo tra Mulligan Bone Alley ed East End Avenue. Gli dica di venire a trovarmi, non posso lasciare il mio posto.}{}{}{}{qu1133 1, lf9 1 }
+{181}{Certamente.}{}{5}{}{0}{qu1133 2, fl 195}
+{182}{Immagino che si aspetti che lo faccia gratis?}{}{5}{}{190}{ }
+{183}{Va bene.}{}{-4}{}{0}{qu1133 2, fl 195}
+{184}{No.}{}{-4}{}{0}{re-5,fl 200}
+{190}{Temo di non avere denaro da offrirle.}{Temo di non avere denaro da offrirle.}{}{}{}{ }
+{191}{Immagino di poterla aiutare comunque.}{}{5}{}{0}{qu1133 2, fl 195}
+{192}{Allora le è andata male.}{}{5}{}{0}{re-5,fl 200}
+{195}{Grazie.}{Grazie.}{}{}{}{ }
+{200}{Allora le sarei grato se proseguisse per la sua strada.}{Allora le sarei grato se proseguisse per la sua strada.}{}{}{}{ }
+{210}{Cosa?! Di che si tratta? Ha notizie di lei?}{Cosa?! Di che si tratta? Ha notizie di lei?}{}{}{}{ }
+{211}{Ho un biglietto per lei, da parte sua.}{}{5}{in5242}{25}{in5242 }
+{212}{Io... ehm, facevo parte della squadra di soccorso che ha trovato il dirigibile precipitato.}{}{5}{ni5242}{35}{ }
+{220}{Quei piccoli bastardi pensano che, siccome sono ricchi, possono semplicemente portar via la ragazza a un uomo, eh? Il mondo sta diventando sempre più marcio da quando quei piccoli idioti hanno preso il potere!}{Quei piccoli bastardi pensano che, siccome sono ricchi, possono semplicemente portar via la ragazza a un uomo, eh? Il mondo sta diventando sempre più marcio da quando quei piccoli idioti hanno preso il potere!}{}{}{}{lf1 1 }
+{221}{Sono d'accordo. Buona giornata.}{}{5}{}{0}{ }
+{222}{Non saprei, non sono tutti cattivi.}{}{5}{}{230}{ }
+{230}{Sì che lo sono! Sono tutti uguali! Sparisci, amante degli gnomi, prima che ti infilzi con la mia spada!}{Sì che lo sono! Sono tutti uguali! Sparisci, amante degli gnomi, prima che ti infilzi con la mia spada!}{}{}{}{ }
+{231}{Ti consiglio di dire addio ai tuoi cari prima, cane.}{}{5}{}{0}{fl 240 ,co}
+{239}{Mi dispiace che la pensiate così. Buona giornata.}{}{5}{}{0}{ }
+{240}{Ti sei scavato la tomba, idiota. Guardie!}{Ti sei scavato la tomba, idiota. Guardie!}{}{}{}{ }
+{250}{La prego, mi lasci al mio dolore.}{La prego, mi lasci al mio dolore.}{}{}{}{ }
+{260}{Sì, che c'è? Hai notizie di lei?}{Sì, che c'è? Hai notizie di lei?}{}{}{}{ }
+{261}{No, ma posso andare a cercare sul luogo dello schianto per lei.}{}{5}{ni5242, gf2346 0}{160}{qu1132 2 }
+{262}{Sì, le ho portato il suo biglietto. [Porgigli il biglietto.]}{}{5}{in5242}{25}{in5242 }
+{263}{L'ha lasciata per un uomo che ha conosciuto sullo zeppelin.}{}{5}{na-200}{80}{al-50, qu1132 4, lf10 1 }
+{264}{Sì, ma temo non siano buone notizie.}{}{5}{ni5242, gf2346 1}{35}{ }
+{269}{No, devo proprio andare.}{}{5}{}{0}{ }
+{270}{[Jared solleva lentamente lo sguardo da terra mentre ti avvicini. Vedi delle lacrime scorrergli sulle guance, sebbene la sua espressione sia di stoicismo.] Sì, che c'è?}{[Jared solleva lentamente lo sguardo da terra mentre ti avvicini. Vedi delle lacrime scorrergli sulle guance, sebbene la sua espressione sia di stoicismo.] Sì, che c'è?}{}{}{}{ }
+{271}{Ho parlato con lo scalpellino. Passerà a trovarla.}{}{5}{qu1133 4}{0}{lf10 1, fl 250}
+{272}{Ho deciso di andare a parlare con lo scalpellino per lei.}{}{5}{qu1133 1}{0}{qu1133 2, re+10, fl 195}
+{273}{Io parla tipo pietra. Lui viene qui.}{}{-4}{qu1133 4}{0}{lf10 1, fl 250}
+{274}{Io va parla con tipo pietra.}{}{-4}{qu1133 1}{0}{qu1133 2, re+10, fl 195}
+{279}{E:}{}{1}{}{0}{ }

@@ -1,0 +1,64 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{29}{}
+{3}{T:12, 2}{}{1}{}{29}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{41}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{41}{}
+{6}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{7}{Ehm... tu ripara cose?}{}{-4}{}{0}{ri}
+{8}{E:}{}{1}{}{0}{}
+{9}{[Vi osserva attentamente.] Fermi lì, mago! Avete un grande potere, lo vedo subito. Non ammetto quelli della vostra risma qui dentro: ho lavorato troppo duramente per lasciar distruggere la mia pregiata mercanzia dalla vostra aura imprevedibile.}{[Vi osserva attentamente.] Fermi lì, mago! Avete un grande potere, lo vedo subito. Non ammetto quelli della vostra risma qui dentro: ho lavorato troppo duramente per lasciar distruggere la mia pregiata mercanzia dalla vostra aura imprevedibile.}{}{}{}{lf1 1}
+{10}{I:}{}{1}{}{0}{re -3}
+{11}{F:}{}{1}{}{0}{re -1}
+{12}{E:}{}{1}{}{0}{}
+{13}{}{}{}{}{}{}
+{14}{}{}{}{}{}{}
+{15}{Lieto di rivedervi. Cosa posso fare per voi oggi?}{Lieto di rivedervi. Cosa posso fare per voi oggi?}{}{}{}{}
+{16}{T:12, 2}{}{1}{}{29}{}
+{17}{B:}{}{1}{}{29}{}
+{18}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{19}{Ehm... tu ripara cose?}{}{-4}{}{0}{ri}
+{20}{E:}{}{1}{}{0}{}
+{21}{Avete l'aria di un potente tecnologo. Lieto di fare la vostra conoscenza, signore. Posso fare qualcosa per voi?}{Avete l'aria di una potente tecnologa. Lieto di fare la vostra conoscenza, signora. Posso fare qualcosa per voi?}{}{}{}{}
+{22}{T:12, 2}{}{1}{}{29}{}
+{23}{Che genere di merce trattate qui?}{}{5}{}{41}{}
+{24}{Uh... Che c'hai 'qui?}{}{-4}{}{41}{}
+{25}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{26}{Ehm... tu ripara cose?}{}{-4}{}{0}{ri}
+{27}{B:}{}{1}{}{29}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Volete qualcos'altro?}{Volete qualcos'altro?}{}{}{}{}
+{30}{T:12, 2}{}{1}{}{29}{}
+{31}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{32}{Ehm... tu ripara cose?}{}{-4}{}{0}{ri}
+{33}{B:}{}{1}{}{29}{}
+{34}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1}{61}{}
+{35}{Dove sta tipo Esperto di Misscia? Per allenare me!}{}{-4}{tr2 1, tr2 -1}{61}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{}{}{}{}{}{}
+{38}{}{}{}{}{}{}
+{39}{}{}{}{}{}{}
+{40}{}{}{}{}{}{}
+{41}{Forgio armature e armi pregiate secondo i più alti standard nanici. Date un'occhiata in giro... sono certo che rimarrete colpiti dalla qualità della mia mercanzia.}{Forgio armature e armi pregiate secondo i più alti standard nanici. Date un'occhiata in giro... sono certo che rimarrete colpiti dalla qualità della mia mercanzia.}{}{}{}{}
+{42}{T:12, 2}{}{1}{}{29}{}
+{43}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{44}{Ehm... tu ripara cose?}{}{-4}{}{0}{ri}
+{45}{B:}{}{1}{}{29}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Che volete ora, @pcname@?}{Che volete ora, @pcname@?}{}{}{}{}
+{48}{T:12, 2}{}{1}{}{29}{}
+{49}{B:}{}{1}{}{29}{}
+{50}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{51}{Ehm... tu ripara cose?}{}{-4}{}{0}{ri}
+{52}{E:}{}{1}{}{0}{}
+{53}{Badate bene, qui ci sono congegni tecnologici delicati! Uscite subito dalla mia bottega!}{Badate bene, qui ci sono congegni tecnologici delicati! Uscite subito dalla mia bottega!}{}{}{}{lf2 1}
+{54}{I:}{}{1}{}{0}{re -3}
+{55}{F:}{}{1}{}{0}{re -1}
+{56}{E:}{}{1}{}{0}{}
+{57}{Volete rovinarmi? Fuori dalla mia bottega, mago!}{Volete rovinarmi? Fuori dalla mia bottega, mago!}{}{}{}{}
+{58}{I:}{}{1}{}{0}{re -3}
+{59}{F:}{}{1}{}{0}{re -1}
+{60}{E:}{}{1}{}{0}{}
+{61}{Potreste provare a cercare un Esperto di Mischia a Radice Nera o sull'Isola della Disperazione.}{Potreste provare a cercare un Esperto di Mischia a Radice Nera o sull'Isola della Disperazione.}{}{}{}{ru 2179}
+{62}{Grazie.}{}{5}{}{29}{}
+{63}{Grazie.}{}{-4}{}{29}{}
+{64}{E:}{}{1}{}{0}{}

@@ -1,0 +1,80 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Devo averti sentito male...}{}{5}{re-40, ch10}{120}{re50 }
+{4}{La prego, perdoni la mia presenza, signore. Non intendo offenderla.}{}{5}{re-40, ch-9}{130}{ }
+{5}{Parlatemi ancora così e vi ammazzerò.}{}{5}{re-40, sk2 12}{160}{re45 }
+{6}{W:}{}{-4}{lf1 0}{110}{re45 }
+{7}{Vorrei parlarvi di una barca...}{}{5}{lf1 1, re41, ss17}{90}{ }
+{8}{io volere parlare con te di barca!}{}{-4}{lf1 1, ss17}{90}{ }
+{9}{Avete una barca in vendita?}{}{5}{lf1 1, re41, ss-16}{0}{lf4 1, fl 80}
+{10}{Tu avere barche che io potere comprare?}{}{-4}{lf1 1, re41, ss-16}{0}{lf4 1, fl 80}
+{19}{E:}{}{1}{}{0}{ }
+{20}{Sono il maestro cantiere navale qui a Radice Nera. Piacere di fare la vostra conoscenza.}{Sono il maestro cantiere navale qui a Radice Nera. Piacere di fare la vostra conoscenza.}{}{}{}{ }
+{21}{Costruttore navale? Avete navi in vendita?}{}{5}{ss17}{30}{ }
+{22}{Costruttore navale? Avete navi in vendita?}{}{5}{ss-16}{0}{fl 80}
+{29}{E:}{}{1}{}{0}{ }
+{30}{[Vi sorride ampiamente.] Ma certo che sì, a dire il vero. [Indica la barca dietro di sé.] Abbiamo appena finito di costruirne una proprio qui. È un vero affare a 50.000 monete!}{[Vi sorride ampiamente.] Ma certo che sì, a dire il vero. [Indica la barca dietro di sé.] Abbiamo appena finito di costruirne una proprio qui. È un vero affare a 50.000 monete!}{}{}{}{lf4 1 }
+{31}{50.000 mi sembrano un po' esorbitanti. Che ne dite di 35.000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{32}{50.000 mi sembrano un po' esorbitanti. Che ne dite di 25.000?}{}{5}{tr9 3}{50}{ }
+{33}{Affare fatto.}{}{5}{$$50000}{60}{$$-50000 }
+{34}{Non ho abbastanza monete. Forse possiamo trovare un accordo?}{}{5}{}{70}{ }
+{36}{Troppi soldi!}{}{-4}{}{70}{ }
+{37}{Capito!}{}{-4}{$$50000}{60}{$$-50000 }
+{38}{Io va via.}{}{-4}{}{0}{ }
+{39}{Dovrò riflettere su questa cosa. Addio.}{}{5}{}{0}{ }
+{40}{Mh. Non so perché ci sto neanche pensando, di solito non contratterei mai per una barca di questa qualità! [Ci pensa un momento.] D'accordo! Vada per 75.000!}{Mh. Non so perché ci sto neanche pensando, di solito non contratterei mai per una barca di questa qualità! [Ci pensa un momento.] D'accordo! Vada per 75.000!}{}{}{}{ }
+{41}{Affare fatto.}{}{5}{$$35000}{60}{$$-35000 }
+{42}{Non ho abbastanza monete al momento. Tornerò.}{}{5}{}{0}{lf2 1 }
+{50}{Mh. Non so perché ci sto neanche pensando, di solito non contratterei mai per una barca di questa qualità! [Ci pensa un momento.] D'accordo! Vada per 50.000!}{Mh. Non so perché ci sto neanche pensando, di solito non contratterei mai per una barca di questa qualità! [Ci pensa un momento.] D'accordo! Vada per 50.000!}{}{}{}{ }
+{51}{Affare fatto.}{}{5}{$$25000}{60}{$$-25000 }
+{52}{Non ho abbastanza monete al momento. Tornerò.}{}{5}{}{0}{lf3 1 }
+{60}{Eccellente! È vostra! Buona navigazione, signore.}{Eccellente! È vostra! Buona navigazione, signora.}{}{}{}{gf2670 1, re+25 }
+{61}{Grazie.}{}{5}{}{0}{ }
+{70}{[Ride.] Mi spiace davvero, ma non ho alcuna epica avventura in cui mandarvi a recuperare un cimelio di famiglia magico! Ah! 50.000 è il prezzo, e questo è quanto.}{[Ride.] Mi spiace davvero, ma non ho alcuna epica avventura in cui mandarvi a recuperare un cimelio di famiglia magico! Ah! 50.000 è il prezzo, e questo è quanto.}{}{}{}{ }
+{71}{Ne siete sicuro? Mi sembra un po' esorbitante. Che ne dite di 35.000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{72}{Ne siete sicuro? Mi sembra un po' esorbitante. Che ne dite di 25.000?}{}{5}{tr9 3}{50}{ }
+{73}{D'accordo, affare fatto.}{}{5}{$$50000}{60}{$$-50000 }
+{74}{Capito!}{}{-4}{$$50000}{60}{$$-50000 }
+{78}{E:}{}{-4}{}{0}{ }
+{79}{Capisco. Addio allora.}{}{5}{}{0}{ }
+{80}{Al momento no. Stiamo ultimando i lavori proprio su questa, in questo momento. [Indica la barca dietro di sé.] Forse fareste meglio a tornare più tardi.}{Al momento no. Stiamo ultimando i lavori proprio su questa, in questo momento. [Indica la barca dietro di sé.] Forse fareste meglio a tornare più tardi.}{}{}{}{ }
+{90}{Sì?}{Sì?}{}{}{}{ }
+{91}{Ho portato i soldi per comprare la barca.}{}{5}{lf2 1, $$35000}{60}{$$-35000 }
+{92}{Ho portato i soldi per comprare la barca.}{}{5}{lf3 1, $$25000}{60}{$$-25000 }
+{93}{Volevo farvi una controfferta per la vostra barca.}{}{5}{lf4 1, lf3 0, lf2 0, tr9 3}{100}{ }
+{94}{Volevo farvi una controfferta per la vostra barca.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 20, tr9 -2}{100}{ }
+{95}{Ho portato i soldi per comprare la barca.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 -19, $$50000}{60}{$$-50000 }
+{96}{io avere soldi per barca!}{}{-4}{$$50000}{60}{$$-50000 }
+{97}{Ne avete una in vendita?}{}{5}{lf3 0, lf2 0}{30}{ }
+{98}{Quanto costa barca?}{}{-4}{lf3 0, lf2 0}{30}{ }
+{99}{Niente. Addio.}{}{5}{}{0}{ }
+{100}{E di cosa si tratterebbe?}{E di cosa si tratterebbe?}{}{}{}{ }
+{101}{Sarebbero 35.000.}{}{5}{sk9 20, tr9 -2}{40}{ }
+{102}{Sarebbero 25.000.}{}{5}{tr9 3}{50}{ }
+{110}{Oh, cielo, un imbecille. IO SONO QUELLO CHE COSTRUISCE BARCHE. COSA VOLETE?}{Oh, cielo, un imbecille. IO SONO QUELLO CHE COSTRUISCE BARCHE. COSA VOLETE?}{}{}{}{ }
+{111}{Navi? Tu avere qualcuna da fare comprare a me?}{}{-4}{ss17}{30}{ }
+{112}{Navi? Tu avere qualcuna da fare comprare a me?}{}{-4}{ss-16}{0}{fl 80}
+{119}{E:}{}{1}{}{0}{ }
+{120}{Scusate, dove ho la testa? Non so proprio a cosa potessi stare pensando... in cosa posso esservi utile?}{Scusate, dove ho la testa? Non so proprio a cosa potessi stare pensando... in cosa posso esservi utile?}{}{}{}{ }
+{121}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{122}{Vorrei parlarvi di una barca...}{}{5}{lf1 1, ss17}{90}{ }
+{123}{Avete una barca in vendita?}{}{5}{lf1 1, ss-16}{0}{fl 80}
+{129}{E:}{}{1}{}{0}{ }
+{130}{Sì, beh, di solito non frequento persone di così... bassa lega.}{Sì, beh, di solito non frequento persone di così... bassa lega.}{}{}{}{ }
+{131}{Ho bisogno solo di un momento del vostro tempo, signore...}{}{5}{}{140}{re41 }
+{132}{Ogni quanto vi picchiano, maiale?}{}{5}{}{0}{co }
+{139}{E:}{}{1}{}{0}{ }
+{140}{Oh, d'accordo. Di che si tratta?}{Oh, d'accordo. Di che si tratta?}{}{}{}{ }
+{141}{Posso chiedere chi siete, buon signore?}{}{5}{lf1 0}{150}{lf1 1 }
+{142}{Vorrei parlarvi di una barca...}{}{5}{lf1 1, ss17}{90}{re45 }
+{143}{Avete una barca in vendita?}{}{5}{lf1 1, ss-16}{0}{fl 80}
+{149}{E:}{}{1}{}{0}{ }
+{150}{Sono il maestro cantiere navale qui a Radice Nera. Ora, se non c'è altro...}{Sono il maestro cantiere navale qui a Radice Nera. Ora, se non c'è altro...}{}{}{}{ }
+{151}{Costruttore navale? Avete navi in vendita?}{}{5}{ss17}{30}{re50 }
+{152}{Costruttore navale? Avete navi in vendita?}{}{5}{ss-16}{0}{re50, fl 80}
+{159}{E:}{}{1}{}{0}{ }
+{160}{Non credo proprio, signore. Gli amici qui con me mi offrono una protezione più che adeguata. Ad ogni modo, mi scuso per qualsiasi offesa possa aver recato. Cosa posso fare per voi?}{Non credo proprio, signora. Gli amici qui con me mi offrono una protezione più che adeguata. Ad ogni modo, mi scuso per qualsiasi offesa possa aver recato. Cosa posso fare per voi?}{}{}{}{ }
+{161}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{162}{Vorrei parlarvi di una barca...}{}{5}{lf1 1, ss17}{90}{ }
+{163}{Avete una barca in vendita?}{}{5}{lf1 1, ss-16}{0}{fl 80}
+{169}{E:}{}{1}{}{0}{ }

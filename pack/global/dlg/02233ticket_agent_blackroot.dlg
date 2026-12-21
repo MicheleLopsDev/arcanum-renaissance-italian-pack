@@ -1,0 +1,395 @@
+{1}{Sì, posso aiutarvi con questo.}{Sì, posso aiutarvi con questo.}{}{}{}{}
+{2}{Vorrei prenotare dei posti.}{}{5}{gf 2487 1}{62}{}
+{3}{Vorrei prenotare dei posti.}{}{5}{gf 2487 0}{67}{}
+{4}{Quanto costano i posti riservati?}{}{5}{gf 2487 0}{11}{}
+{5}{Quali sono le regole sulla magia sul treno?}{}{12}{lf 4 0, gf 2487 0}{329}{lf 4 1}
+{6}{Devo ottenere un rimborso.}{}{5}{}{337}{}
+{7}{Io vado a Radicenera.}{}{-4}{gf 2487 1}{62}{}
+{8}{Io vado a Radicenera.}{}{-4}{gf 2487 0}{67}{}
+{9}{io voglio monete indietro.}{}{-4}{}{337}{}
+{10}{E:}{}{1}{}{-1}{}
+{11}{I posti riservati costano 75 monete per ogni persona in viaggio.}{I posti riservati costano 75 monete per ogni persona in viaggio.}{}{}{}{}
+{12}{Vorrei prenotare dei posti per Radice Nera.}{}{5}{gf 2487 1}{62}{}
+{13}{Vorrei prenotare dei posti per Radice Nera.}{}{5}{gf 2487 0}{67}{}
+{14}{Quali sono le regole sulla magia sul treno?}{}{12}{lf 4 0}{85}{lf 4 1}
+{15}{E:}{}{1}{}{-1}{}
+{16}{I posti riservati costano 75 monete ciascuno. Quanti posti vi occorreranno per il vostro gruppo?}{I posti riservati costano 75 monete ciascuno. Quanti posti vi occorreranno per il vostro gruppo?}{}{}{}{}
+{17}{Uno.}{}{1}{gv 1035 1}{163}{gv 1066 1}
+{18}{Due.}{}{1}{gv 1035 2}{177}{gv 1066 2}
+{19}{Tre.}{}{1}{gv 1035 3}{191}{gv 1066 3}
+{20}{Quattro.}{}{1}{gv 1035 4}{205}{gv 1066 4}
+{21}{Cinque.}{}{1}{gv 1035 5}{219}{gv 1066 5}
+{22}{Sei.}{}{1}{gv 1035 6}{233}{gv 1066 6}
+{23}{Sette.}{}{1}{gv 1035 7}{247}{gv 1066 7}
+{24}{Otto.}{}{1}{gv 1035 8}{261}{gv 1066 8}
+{25}{Nove.}{}{1}{gv 1035 9}{275}{gv 1066 9}
+{26}{Dieci.}{}{1}{gv 1035 10}{282}{gv 1066 10}
+{27}{Undici.}{}{1}{gv 1035 11}{289}{gv 1066 11}
+{28}{Dodici.}{}{1}{gv 1035 12}{296}{gv 1066 12}
+{29}{La tariffa di gruppo per gruppi numerosi, per favore.}{}{1}{gv 1035 13}{303}{gv 1066 13}
+{30}{Quel prezzo è alto! Non c'è un prezzo migliore disponibile?}{}{5}{ha 12}{59}{}
+{31}{Non c'è una tariffa di gruppo inferiore per gruppi numerosi?}{}{5}{gv 1035 13, ha 12}{59}{}
+{32}{Quel prezzo è alto! Non c'è un prezzo migliore disponibile?}{}{5}{ha -11}{54}{}
+{33}{E:}{}{5}{}{-1}{}
+{34}{E:}{}{-4}{}{-1}{}
+{35}{I posti riservati costano 50 monete ciascuno. Quanti posti riservati vi occorreranno per il vostro gruppo?}{I posti riservati costano 50 monete ciascuno. Quanti posti riservati vi occorreranno per il vostro gruppo?}{}{}{}{}
+{36}{Uno.}{}{1}{gv 1035 1}{156}{gv 1066 1}
+{37}{Due.}{}{1}{gv 1035 2}{170}{gv 1066 2}
+{38}{Tre.}{}{1}{gv 1035 3}{177}{gv 1066 3}
+{39}{Quattro.}{}{1}{gv 1035 4}{184}{gv 1066 4}
+{40}{Cinque.}{}{1}{gv 1035 5}{198}{gv 1066 5}
+{41}{Sei.}{}{1}{gv 1035 6}{205}{gv 1066 6}
+{42}{Sette.}{}{1}{gv 1035 7}{212}{gv 1066 7}
+{43}{Otto.}{}{1}{gv 1035 8}{226}{gv 1066 8}
+{44}{Nove.}{}{1}{gv 1035 9}{233}{gv 1066 9}
+{45}{Dieci.}{}{1}{gv 1035 10}{240}{gv 1066 10}
+{46}{Undici.}{}{1}{gv 1035 11}{254}{gv 1066 11}
+{47}{Dodici.}{}{1}{gv 1035 12}{261}{gv 1066 12}
+{48}{La tariffa di gruppo per gruppi numerosi, per favore.}{}{1}{gv 1035 13}{268}{gv 1066 13}
+{49}{Continuo a non potermi permettere di viaggiare a questi prezzi.}{}{5}{}{-1}{}
+{50}{io non ho soldi per treno.}{}{-4}{}{-1}{}
+{51}{}{}{}{}{}{}
+{52}{}{}{}{}{}{}
+{53}{}{}{}{}{}{}
+{54}{No, non ci sono altri posti riservati disponibili. Il prezzo per i posti riservati è di 75 monete. Posso aiutarvi o no?}{No, non ci sono altri posti riservati disponibili. Il prezzo per i posti riservati è di 75 monete. Posso aiutarvi o no?}{}{}{}{}
+{55}{D'accordo, non fa mai male cercare un affare.}{}{5}{}{16}{}
+{56}{Non posso permettermi di viaggiare a questi prezzi.}{}{5}{}{-1}{}
+{57}{io provo per buon prezzo. eh eh eh.}{}{-4}{}{16}{}
+{58}{io non ho soldi per treno.}{}{-4}{}{-1}{}
+{59}{Avete ragione! A volte abbiamo spazio disponibile sul treno a causa di cancellazioni. [controllando] Sembra che abbiamo alcuni posti riservati scontati. Siete fortunati oggi!}{Avete ragione! A volte abbiamo spazio disponibile sul treno a causa di cancellazioni. [controllando] Sembra che abbiamo alcuni posti riservati scontati. Siete fortunati oggi!}{}{}{}{}
+{60}{Eccellente, qual è il prezzo?}{}{5}{}{35}{}
+{61}{yippeee! yippeeee! io faccio buon affare!}{}{-4}{}{35}{}
+{62}{Mi scusi Signore, ma i miei registri mostrano che avete già una prenotazione.}{Mi scusi milady, ma i miei registri mostrano che avete già una prenotazione.}{}{}{}{}
+{63}{Ehm... Ho cambiato idea. Voglio un rimborso.}{}{5}{}{337}{}
+{64}{io voglio soldi indietro.}{}{-4}{}{337}{}
+{65}{F:}{}{1}{}{-1}{}
+{66}{E:}{}{1}{}{-1}{}
+{67}{Eccellente! Ma prima, le regole della compagnia impongono che vi faccia le seguenti domande. Rispondete onestamente: la vostra sicurezza e quella di chi viaggia con voi dipenderà da questo.}{Eccellente! Ma prima, le regole della compagnia impongono che vi faccia le seguenti domande. Rispondete onestamente: la vostra sicurezza e quella di chi viaggia con voi dipenderà da questo.}{}{}{}{}
+{68}{Certamente.}{}{5}{}{85}{lf 15 1}
+{69}{Non c'è bisogno di tornarci sopra, vero?}{}{5}{lf 15 1, ps -14}{78}{}
+{70}{Non c'è bisogno di tornarci sopra, vero?}{}{5}{lf 15 1, ps 15}{334}{}
+{71}{Ugh.}{}{-4}{}{85}{}
+{72}{E:}{}{1}{}{-1}{}
+{73}{}{}{}{}{}{}
+{74}{Come posso aiutarti?}{Come posso aiutarti?}{}{}{}{}
+{75}{Vorrei prenotare dei posti per Radice Nera.}{}{5}{}{67}{}
+{76}{Devo ottenere un rimborso.}{}{5}{}{337}{}
+{77}{E:}{}{1}{}{-1}{}
+{78}{Mi dispiace, le regole sono LE REGOLE. Siate paziente. Ci vorrà solo un momento ed è per la vostra sicurezza.}{Mi dispiace, le regole sono LE REGOLE. Siate paziente. Ci vorrà solo un momento ed è per la vostra sicurezza.}{}{}{}{}
+{79}{Diamoci una mossa allora!}{}{5}{}{85}{re -5}
+{80}{Capisco.}{}{5}{}{85}{}
+{81}{Va bene.}{}{5}{}{85}{}
+{82}{Duh.}{}{-4}{}{85}{}
+{83}{Ugh.}{}{-4}{}{85}{}
+{84}{Umpf.}{}{-4}{}{85}{}
+{85}{Siete, o qualsiasi membro del vostro gruppo è, un praticante di magia, elfo o di discendenza elfica?}{Siete, o qualsiasi membro del vostro gruppo è, un praticante di magia, elfo o di discendenza elfica?}{}{}{}{lf 4 1}
+{86}{No.}{}{5}{}{99}{}
+{87}{Sì.}{}{5}{}{92}{}
+{88}{Nooooo}{}{-4}{}{99}{}
+{89}{Sì sì}{}{-4}{}{92}{}
+{90}{E:}{}{1}{}{-1}{}
+{91}{}{}{}{}{}{}
+{92}{Cosa descrive al meglio il membro più magico del vostro gruppo.}{Cosa descrive al meglio il membro più magico del vostro gruppo.}{}{}{}{}
+{93}{Praticante di magie a bassa complessità.}{}{5}{}{99}{}
+{94}{Praticante di magie a complessità moderata.}{}{5}{}{99}{}
+{95}{Praticante di magie ad alta complessità.}{}{5}{}{142}{}
+{96}{faccio magia la la la la la la ...}{}{-4}{}{99}{}
+{97}{faccio magia bum bum bum ...}{}{-4}{}{142}{}
+{98}{E:}{}{1}{}{-1}{}
+{99}{State trasportando oggetti magici? Siete stati avvicinati e invitati a trasportare oggetti magici da persone che non viaggiano con il vostro gruppo?}{State trasportando oggetti magici? Siete stati avvicinati e invitati a trasportare oggetti magici da persone che non viaggiano con il vostro gruppo?}{}{}{}{}
+{100}{No.}{}{5}{}{114}{}
+{101}{Sì.}{}{5}{}{107}{}
+{102}{io penso no}{}{-4}{}{114}{}
+{103}{io penso sì}{}{-4}{}{107}{}
+{104}{E:}{}{1}{}{-1}{}
+{105}{}{}{}{}{}{}
+{106}{}{}{}{}{}{}
+{107}{Alcuni degli oggetti magici che trasportate sono carichi di fuoco esplosivo, calore, freddo o energie elettriche?}{Alcuni degli oggetti magici che trasportate sono carichi di fuoco esplosivo, calore, freddo o energie elettriche?}{}{}{}{}
+{108}{No.}{}{5}{}{114}{}
+{109}{Sì, temo di sì.}{}{5}{}{142}{}
+{110}{io dico no}{}{-4}{}{114}{}
+{111}{io dico sì}{}{-4}{}{142}{}
+{112}{E:}{}{1}{}{-1}{}
+{113}{}{}{}{}{}{}
+{114}{Quale delle seguenti categorie descrive meglio la vostra età fisica? A - Meno di 100 anni. B - Da 100 a 200 anni. C - Da 200 a 500. D - Più di 500 anni di età.}{Quale delle seguenti categorie descrive meglio la vostra età fisica? A - Meno di 100 anni. B - Da 100 a 200 anni. C - Da 200 a 500. D - Più di 500 anni di età.}{}{}{}{}
+{115}{A - Meno di 100 anni.}{}{1}{}{121}{}
+{116}{B - Tra 100 e 200 anni.}{}{1}{}{121}{}
+{117}{C - Tra 200 e 500 anni.}{}{1}{}{142}{}
+{118}{D - Oltre 500 anni.}{}{1}{}{142}{}
+{119}{E:}{}{1}{}{-1}{}
+{120}{}{}{}{}{}{}
+{121}{Viaggiate con elementali evocati, non-morti animati, controllati mentalmente, pietrificati o membri del gruppo altrimenti svantaggiati fisicamente che avranno bisogno di tempo e assistenza extra per salire sul treno?}{Viaggiate con elementali evocati, non-morti animati, controllati mentalmente, pietrificati o membri del gruppo altrimenti svantaggiati fisicamente che avranno bisogno di tempo e assistenza extra per salire sul treno?}{}{}{}{}
+{122}{No.}{}{5}{}{128}{}
+{123}{Sì.}{}{5}{}{142}{}
+{124}{uh hmmm io dico no.}{}{-4}{}{128}{}
+{125}{sì sì sì}{}{-4}{}{142}{}
+{126}{E:}{}{1}{}{-1}{}
+{127}{}{}{}{}{}{}
+{128}{Avete conoscenze e pratica, o pergamene incantate, o oggetti magici carichi con uno qualsiasi dei seguenti incantesimi magici: Dardo di Fuoco, Corpo di Fuoco, Evoca Elementale del Fuoco, Scossa, Saetta di Fulmine, Disintegrazione, Congela Tempo, Stasi, Accelerazione o Tempus Fugit.}{Avete conoscenze e pratica, o pergamene incantate, o oggetti magici carichi con uno qualsiasi dei seguenti incantesimi magici: Dardo di Fuoco, Corpo di Fuoco, Evoca Elementale del Fuoco, Scossa, Saetta di Fulmine, Disintegrazione, Congela Tempo, Stasi, Accelerazione o Tempus Fugit.}{}{}{}{}
+{129}{No.}{}{5}{}{149}{}
+{130}{Sì.}{}{5}{}{142}{}
+{131}{io dico no}{}{-4}{}{149}{}
+{132}{io dico sì sì}{}{-4}{}{142}{}
+{133}{E:}{}{1}{}{-1}{}
+{134}{}{}{}{}{}{}
+{135}{}{}{}{}{}{}
+{136}{}{}{}{}{}{}
+{137}{}{}{}{}{}{}
+{138}{}{}{}{}{}{}
+{139}{}{}{}{}{}{}
+{140}{}{}{}{}{}{}
+{141}{}{}{}{}{}{}
+{142}{Grazie per aver risposto a queste domande. Vi sarà richiesto di viaggiare nel Vagone dei Maghi. Il Capotreno del Vagone dei Maghi in fondo al treno vi assisterà nell'imbarco.}{Grazie per aver risposto a queste domande. Vi sarà richiesto di viaggiare nel Vagone dei Maghi. Il Capotreno del Vagone dei Maghi in fondo al treno vi assisterà nell'imbarco.}{}{}{}{}
+{143}{Sì, la cosa è assai ragionevole.}{}{5}{}{16}{}
+{144}{Capisco. Vorrei effettuare alcune prenotazioni.}{}{5}{}{16}{}
+{145}{Se non posso andare in Prima Classe, allora non viaggio.}{}{5}{}{-1}{}
+{146}{io devo allora io faccio.}{}{-4}{}{16}{}
+{147}{io non vado}{}{-4}{}{-1}{}
+{148}{E:}{}{1}{}{-1}{}
+{149}{Grazie per aver risposto a queste domande. Siete idonei per le prenotazioni negli scompartimenti di Prima Classe. Il Capotreno in testa al treno vi aiuterà.}{Grazie per aver risposto a queste domande. Siete idonei per le prenotazioni negli scompartimenti di Prima Classe. Il Capotreno in testa al treno vi aiuterà.}{}{}{}{}
+{150}{Sì, eccellente.}{}{5}{}{16}{}
+{151}{Vorrei effettuare alcune prenotazioni.}{}{5}{}{16}{}
+{152}{io devo allora io faccio.}{}{-4}{}{16}{}
+{153}{io non vado}{}{-4}{}{-1}{}
+{154}{E:}{}{1}{}{-1}{}
+{155}{}{}{}{}{}{}
+{156}{Il totale per i vostri posti riservati sarà di 50 monete.}{Il totale per i vostri posti riservati sarà di 50 monete.}{}{}{}{}
+{157}{Sì, fate la prenotazione per favore.}{}{5}{$$ 50}{310}{$$ -50, gf 2487 1}
+{158}{io vado a Radicenera.}{}{-4}{$$ 50}{310}{$$ -50, gf 2487 1}
+{159}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-49}{-1}{gv1066 0,    fl 313}
+{160}{io non ho soldi}{}{-4}{$$-49}{-1}{gv1066 0,    fl 313}
+{161}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{162}{}{}{}{}{}{}
+{163}{Il totale per i vostri posti riservati sarà di 75 monete.}{Il totale per i vostri posti riservati sarà di 75 monete.}{}{}{}{}
+{164}{Sì, fate la prenotazione per favore.}{}{5}{$$ 75}{310}{$$ -75, gf 2487 1}
+{165}{io vado a Radicenera.}{}{-4}{$$ 75}{310}{$$ -75, gf 2487 1}
+{166}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-74}{-1}{gv1066 0,    fl 313}
+{167}{io non ho soldi}{}{-4}{$$-74}{-1}{gv1066 0,    fl 313}
+{168}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{169}{}{}{}{}{}{}
+{170}{Il totale per i vostri posti riservati sarà di 100 monete.}{Il totale per i vostri posti riservati sarà di 100 monete.}{}{}{}{}
+{171}{Sì, fate la prenotazione per favore.}{}{5}{$$ 100}{310}{$$ -100, gf 2487 1}
+{172}{io vado a Radicenera.}{}{-4}{$$ 100}{310}{$$ -100, gf 2487 1}
+{173}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-99}{-1}{gv1066 0,    fl 313}
+{174}{io non ho soldi}{}{-4}{$$-99}{-1}{gv1066 0,    fl 313}
+{175}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{176}{}{}{}{}{}{}
+{177}{Il totale per i vostri posti riservati sarà di 150 monete.}{Il totale per i vostri posti riservati sarà di 150 monete.}{}{}{}{}
+{178}{Sì, fate la prenotazione per favore.}{}{5}{$$ 150}{310}{$$-150, gf 2487 1}
+{179}{io vado a Radicenera.}{}{-4}{$$ 150}{310}{$$-150, gf 2487 1}
+{180}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-149}{-1}{gv1066 0,    fl 313}
+{181}{io non ho soldi}{}{-4}{$$-149}{-1}{gv1066 0,    fl 313}
+{182}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{183}{}{}{}{}{}{}
+{184}{Il totale per i vostri posti riservati sarà di 200 monete.}{Il totale per i vostri posti riservati sarà di 200 monete.}{}{}{}{}
+{185}{Sì, fate la prenotazione per favore.}{}{5}{$$ 200}{310}{$$-200, gf 2487 1}
+{186}{io vado a Radicenera.}{}{-4}{$$ 200}{310}{$$-200, gf 2487 1}
+{187}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-199}{-1}{gv1066 0,    fl 313}
+{188}{io non ho soldi}{}{-4}{$$-199}{-1}{gv1066 0,    fl 313}
+{189}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{190}{}{}{}{}{}{}
+{191}{Il totale per i vostri posti riservati sarà di 225 monete.}{Il totale per i vostri posti riservati sarà di 225 monete.}{}{}{}{}
+{192}{Sì, fate la prenotazione per favore.}{}{5}{$$ 225}{310}{$$-225, gf 2487 1}
+{193}{io vado a Radicenera.}{}{-4}{$$ 225}{310}{$$-225, gf 2487 1}
+{194}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-224}{-1}{gv1066 0,    fl 313}
+{195}{io non ho soldi}{}{-4}{$$-224}{-1}{gv1066 0,    fl 313}
+{196}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{197}{}{}{}{}{}{}
+{198}{Il totale per i vostri posti riservati sarà di 250 monete.}{Il totale per i vostri posti riservati sarà di 250 monete.}{}{}{}{}
+{199}{Sì, fate la prenotazione per favore.}{}{5}{$$ 250}{310}{$$-250, gf 2487 1}
+{200}{io vado a Radicenera.}{}{-4}{$$ 250}{310}{$$-250, gf 2487 1}
+{201}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-249}{-1}{gv1066 0,    fl 313}
+{202}{io non ho soldi}{}{-4}{$$-249}{-1}{gv1066 0,    fl 313}
+{203}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{204}{}{}{}{}{}{}
+{205}{Il totale per i vostri posti riservati sarà di 300 monete.}{Il totale per i vostri posti riservati sarà di 300 monete.}{}{}{}{}
+{206}{Sì, fate la prenotazione per favore.}{}{5}{$$ 300}{310}{$$-300, gf 2487 1}
+{207}{io vado a Radicenera.}{}{-4}{$$ 300}{310}{$$-300, gf 2487 1}
+{208}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-299}{-1}{gv1066 0,    fl 313}
+{209}{io non ho soldi}{}{-4}{$$-299}{-1}{gv1066 0,    fl 313}
+{210}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{211}{}{}{}{}{}{}
+{212}{Il totale per i vostri posti riservati sarà di 350 monete.}{Il totale per i vostri posti riservati sarà di 350 monete.}{}{}{}{}
+{213}{Sì, fate la prenotazione per favore.}{}{5}{$$ 350}{310}{$$-350, gf 2487 1}
+{214}{io vado a Radicenera.}{}{-4}{$$ 350}{310}{$$-350, gf 2487 1}
+{215}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-349}{-1}{gv1066 0,    fl 313}
+{216}{io non ho soldi}{}{-4}{$$-349}{-1}{gv1066 0,    fl 313}
+{217}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{218}{}{}{}{}{}{}
+{219}{Il totale per i vostri posti riservati sarà di 375 monete.}{Il totale per i vostri posti riservati sarà di 375 monete.}{}{}{}{}
+{220}{Sì, fate la prenotazione per favore.}{}{5}{$$ 375}{310}{$$-375, gf 2487 1}
+{221}{io vado a Radicenera.}{}{-4}{$$ 375}{310}{$$-375, gf 2487 1}
+{222}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-374}{-1}{gv1066 0,    fl 313}
+{223}{io non ho soldi}{}{-4}{$$-374}{-1}{gv1066 0,    fl 313}
+{224}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{225}{}{}{}{}{}{}
+{226}{Il totale per i vostri posti riservati sarà di 400 monete.}{Il totale per i vostri posti riservati sarà di 400 monete.}{}{}{}{}
+{227}{Sì, fate la prenotazione per favore.}{}{5}{$$ 400}{310}{$$-400, gf 2487 1}
+{228}{io vado a Radicenera.}{}{-4}{$$ 400}{310}{$$-400, gf 2487 1}
+{229}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-399}{-1}{gv1066 0,    fl 313}
+{230}{io non ho soldi}{}{-4}{$$-399}{-1}{gv1066 0,    fl 313}
+{231}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{232}{}{}{}{}{}{}
+{233}{Il totale per i vostri posti riservati sarà di 450 monete.}{Il totale per i vostri posti riservati sarà di 450 monete.}{}{}{}{}
+{234}{Sì, fate la prenotazione per favore.}{}{5}{$$ 450}{310}{$$-450, gf 2487 1}
+{235}{io vado a Radicenera.}{}{-4}{$$ 450}{310}{$$-450, gf 2487 1}
+{236}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-449}{-1}{gv1066 0,    fl 313}
+{237}{io non ho soldi}{}{-4}{$$-449}{-1}{gv1066 0,    fl 313}
+{238}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{239}{}{}{}{}{}{}
+{240}{Il totale per i vostri posti riservati sarà di 500 monete.}{Il totale per i vostri posti riservati sarà di 500 monete.}{}{}{}{}
+{241}{Sì, fate la prenotazione per favore.}{}{5}{$$ 500}{310}{$$-500, gf 2487 1}
+{242}{io vado a Radicenera.}{}{-4}{$$ 500}{310}{$$-500, gf 2487 1}
+{243}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-499}{-1}{gv1066 0,    fl 313}
+{244}{io non ho soldi}{}{-4}{$$-499}{-1}{gv1066 0,    fl 313}
+{245}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{246}{}{}{}{}{}{}
+{247}{Il totale per i vostri posti riservati sarà di 525 monete.}{Il totale per i vostri posti riservati sarà di 525 monete.}{}{}{}{}
+{248}{Sì, fate la prenotazione per favore.}{}{5}{$$ 525}{310}{$$-525, gf 2487 1}
+{249}{io vado a Radicenera.}{}{-4}{$$ 525}{310}{$$-525, gf 2487 1}
+{250}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-524}{-1}{gv1066 0,    fl 313}
+{251}{io non ho soldi}{}{-4}{$$-524}{-1}{gv1066 0,    fl 313}
+{252}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{253}{}{}{}{}{}{}
+{254}{Il totale per i vostri posti riservati sarà di 550 monete.}{Il totale per i vostri posti riservati sarà di 550 monete.}{}{}{}{}
+{255}{Sì, fate la prenotazione per favore.}{}{5}{$$ 550}{310}{$$-550, gf 2487 1}
+{256}{io vado a Radicenera.}{}{-4}{$$ 550}{310}{$$-550, gf 2487 1}
+{257}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-549}{-1}{gv1066 0,    fl 313}
+{258}{io non ho soldi}{}{-4}{$$-549}{-1}{gv1066 0,    fl 313}
+{259}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{260}{}{}{}{}{}{}
+{261}{Il totale per i vostri posti riservati sarà di 600 monete.}{Il totale per i vostri posti riservati sarà di 600 monete.}{}{}{}{}
+{262}{Sì, fate la prenotazione per favore.}{}{5}{$$ 600}{310}{$$-600, gf 2487 1}
+{263}{io vado a Radicenera.}{}{-4}{$$ 600}{310}{$$-600, gf 2487 1}
+{264}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-599}{-1}{gv1066 0,    fl 313}
+{265}{io non ho soldi}{}{-4}{$$-599}{-1}{gv1066 0,    fl 313}
+{266}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{267}{}{}{}{}{}{}
+{268}{Il totale per i vostri posti riservati sarà di 650 monete.}{Il totale per i vostri posti riservati sarà di 650 monete.}{}{}{}{}
+{269}{Sì, fate la prenotazione per favore.}{}{5}{$$ 650}{310}{$$-650, gf 2487 1}
+{270}{io vado a Radicenera.}{}{-4}{$$ 650}{310}{$$-650, gf 2487 1}
+{271}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-649}{-1}{gv1066 0,    fl 313}
+{272}{io non ho soldi}{}{-4}{$$-649}{-1}{gv1066 0,    fl 313}
+{273}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{274}{}{}{}{}{}{}
+{275}{Il totale per i vostri posti riservati sarà di 675 monete.}{Il totale per i vostri posti riservati sarà di 675 monete.}{}{}{}{}
+{276}{Sì, fate la prenotazione per favore.}{}{5}{$$ 675}{310}{$$-675, gf 2487 1}
+{277}{io vado a Radicenera.}{}{-4}{$$ 675}{310}{$$-675, gf 2487 1}
+{278}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-674}{-1}{gv1066 0,    fl 313}
+{279}{io non ho soldi}{}{-4}{$$-674}{-1}{gv1066 0,    fl 313}
+{280}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{281}{}{}{}{}{}{}
+{282}{Il totale per i vostri posti riservati sarà di 750 monete.}{Il totale per i vostri posti riservati sarà di 750 monete.}{}{}{}{}
+{283}{Sì, fate la prenotazione per favore.}{}{5}{$$ 750}{310}{$$-750, gf 2487 1}
+{284}{io vado a Radicenera.}{}{-4}{$$ 750}{310}{$$-750, gf 2487 1}
+{285}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-749}{-1}{gv1066 0,    fl 313}
+{286}{io non ho soldi}{}{-4}{$$-749}{-1}{gv1066 0,    fl 313}
+{287}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{288}{}{}{}{}{}{}
+{289}{Il totale per i vostri posti riservati sarà di 825 monete.}{Il totale per i vostri posti riservati sarà di 825 monete.}{}{}{}{}
+{290}{Sì, fate la prenotazione per favore.}{}{5}{$$ 825}{310}{$$-825, gf 2487 1}
+{291}{io vado a Radicenera.}{}{-4}{$$ 825}{310}{$$-825, gf 2487 1}
+{292}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-824}{-1}{gv1066 0,    fl 313}
+{293}{io non ho soldi}{}{-4}{$$-824}{-1}{gv1066 0,    fl 313}
+{294}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{295}{}{}{}{}{}{}
+{296}{Il totale per i vostri posti riservati sarà di 900 monete.}{Il totale per i vostri posti riservati sarà di 900 monete.}{}{}{}{}
+{297}{Sì, fate la prenotazione per favore.}{}{5}{$$ 900}{310}{$$-900, gf 2487 1}
+{298}{io vado a Radicenera.}{}{-4}{$$ 900}{310}{$$-900, gf 2487 1}
+{299}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-899}{-1}{gv1066 0,    fl 313}
+{300}{io non ho soldi}{}{-4}{$$-899}{-1}{gv1066 0,    fl 313}
+{301}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{302}{}{}{}{}{}{}
+{303}{Il totale per i vostri posti riservati sarà di 975 monete.}{Il totale per i vostri posti riservati sarà di 975 monete.}{}{}{}{}
+{304}{Sì, fate la prenotazione per favore.}{}{5}{$$ 975}{310}{$$-975, gf 2487 1}
+{305}{io vado a Radicenera.}{}{-4}{$$ 975}{310}{$$-975, gf 2487 1}
+{306}{Non ho abbastanza monete per fare una prenotazione.}{}{5}{$$-974}{-1}{gv1066 0,    fl 313}
+{307}{io non ho soldi}{}{-4}{$$-974}{-1}{gv1066 0,    fl 313}
+{308}{F:}{}{1}{}{-1}{gv1066 0,    fl 313}
+{309}{}{}{}{}{}{}
+{310}{Le vostre prenotazioni sono state effettuate. La banchina è alla vostra sinistra.}{Le vostre prenotazioni sono state effettuate. La banchina è alla vostra sinistra.}{}{}{}{}
+{311}{Grazie.}{}{5}{}{-1}{}
+{312}{Ugh.}{}{-4}{}{-1}{}
+{313}{Mi dispiace Signore, ma tornate quando avrete le monete per la prenotazione.}{Mi dispiace Signora, ma tornate quando avrete le monete per la prenotazione.}{}{}{}{}
+{314}{}{}{}{}{}{}
+{315}{}{}{}{}{}{}
+{316}{}{}{}{}{}{}
+{317}{}{}{}{}{}{}
+{318}{}{}{}{}{}{}
+{319}{}{}{}{}{}{}
+{320}{Mi dispiace, non trovo alcun registro della vostra prenotazione sul treno. Non posso effettuare un rimborso senza i registri adeguati. Vi suggerisco di sbagliarvi, Signore.}{Mi spiace, non risultano registrazioni della vostra prenotazione sul treno. Non posso effettuare rimborsi senza i documenti adeguati. Suppongo vi stiate confondendo, milady.}{}{}{}{}
+{321}{F:}{}{5}{}{-1}{}
+{322}{E:}{}{5}{}{-1}{}
+{323}{F:}{}{-4}{}{-1}{}
+{324}{E:}{}{-4}{}{-1}{}
+{325}{[restituisce il denaro] Ecco il vostro rimborso Signore. In futuro, vi prego di non fare prenotazioni non necessarie. Le cancellazioni possono causare problemi e recare incomodo agli altri. Ne sono certo comprenderete... Grazie per la vostra cooperazione Signore.}{[restituisce il denaro] Ecco il vostro rimborso Signora. In futuro, vi prego di non fare prenotazioni non necessarie. Le cancellazioni possono causare problemi e recare incomodo agli altri. Ne sono certa comprenderete... Grazie per la vostra cooperazione Signora.}{}{}{}{}
+{326}{E:}{}{5}{}{-1}{}
+{327}{E:}{}{-4}{}{-1}{}
+{328}{}{}{}{}{}{}
+{329}{Grazie per aver chiesto. Le forze magiche influenzano il corretto funzionamento dei dispositivi meccanici. I macchinari complessi, come la nostra locomotiva a vapore, potrebbero non funzionare in presenza di Maggia. Nel caso di un treno, potrebbe essere disastroso!}{Grazie per aver chiesto. Le forze magiche influenzano il corretto funzionamento dei dispositivi meccanici. I macchinari complessi, come la nostra locomotiva a vapore, potrebbero non funzionare in presenza di Maggia. Nel caso di un treno, potrebbe essere disastroso!}{}{}{}{}
+{330}{Sì.}{}{5}{}{332}{}
+{331}{Dimmi di più.}{}{5}{}{332}{}
+{332}{Pertanto, tutti i passeggeri vengono interrogati per determinarne la natura magica. Quelli che sono molto magici devono sedersi in fondo al treno, il più lontano possibile dalla locomotiva, per minimizzare il rischio di un incidente. L'ultimo vagone di un treno si chiama caboose, quindi questo vagone è chiamato il Vagone dei Maghi.}{Pertanto, tutti i passeggeri vengono interrogati per determinarne la natura magica. Quelli che sono molto magici devono sedersi in fondo al treno, il più lontano possibile dalla locomotiva, per minimizzare il rischio di un incidente. L'ultimo vagone di un treno si chiama caboose, quindi questo vagone è chiamato il Vagone dei Maghi.}{}{}{}{}
+{333}{Capisco, grazie per l'informazione.}{}{5}{}{74}{}
+{334}{Beh, per voi farò un'eccezione... [fa un occhiolino] Posso dire che non ci creerete alcun problema.}{Beh, per voi farò un'eccezione... [fa un occhiolino] Posso dire che non ci creerete alcun problema.}{}{}{}{}
+{335}{Ma certo.}{}{5}{}{16}{}
+{336}{}{}{}{}{}{}
+{337}{[Sospira.] Oh davvero? C'è una tassa non rimborsabile di 25 monete a prenotazione per la maggior parte dei servizi di viaggio.}{[Sospira.] Oh davvero? C'è una tassa non rimborsabile di 25 monete a prenotazione per la maggior parte dei servizi di viaggio.}{}{}{}{}
+{338}{Va bene.}{}{1}{}{339}{}
+{339}{Qual è il problema?}{Qual è il problema?}{}{}{}{}
+{340}{Non mi hanno fatto salire sul treno.}{}{5}{gv 1066 1}{325}{$$ 50, gv1066 0, gf2487 0}
+{341}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 2}{325}{$$ 100, gv1066 0, gf2487 0}
+{342}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 3}{325}{$$ 150, gv1066 0, gf2487 0}
+{343}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 4}{325}{$$ 200, gv1066 0, gf2487 0}
+{344}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 5}{325}{$$ 250, gv1066 0, gf2487 0}
+{345}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 6}{325}{$$ 300, gv1066 0, gf2487 0}
+{346}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 7}{325}{$$ 350, gv1066 0, gf2487 0}
+{347}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 8}{325}{$$ 400, gv1066 0, gf2487 0}
+{348}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 9}{325}{$$ 450, gv1066 0, gf2487 0}
+{349}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 10}{325}{$$ 500, gv1066 0, gf2487 0}
+{350}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 11}{325}{$$ 550, gv1066 0, gf2487 0}
+{351}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 12}{325}{$$ 600, gv1066 0, gf2487 0}
+{352}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 13}{325}{$$ 650, gv1066 0, gf2487 0}
+{353}{Non ci hanno fatto salire sul treno.}{}{5}{gv 1066 0}{320}{}
+{354}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 1}{325}{$$ 50, gv1066 0, gf2487 0}
+{355}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 2}{325}{$$ 100, gv1066 0, gf2487 0}
+{356}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 3}{325}{$$ 150, gv1066 0, gf2487 0}
+{357}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 4}{325}{$$ 200, gv1066 0, gf2487 0}
+{358}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 5}{325}{$$ 250, gv1066 0, gf2487 0}
+{359}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 6}{325}{$$ 300, gv1066 0, gf2487 0}
+{360}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 7}{325}{$$ 350, gv1066 0, gf2487 0}
+{361}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 8}{325}{$$ 400, gv1066 0, gf2487 0}
+{362}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 9}{325}{$$ 450, gv1066 0, gf2487 0}
+{363}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 10}{325}{$$ 500, gv1066 0, gf2487 0}
+{364}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 11}{325}{$$ 550, gv1066 0, gf2487 0}
+{365}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 12}{325}{$$ 600, gv1066 0, gf2487 0}
+{366}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 13}{325}{$$ 650, gv1066 0, gf2487 0}
+{367}{uomo dice no passaggio ciuf ciuf.}{}{-4}{gv 1066 0}{320}{}
+{368}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 1}{325}{$$ 50, gv1066 0, gf2487 0}
+{369}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 2}{325}{$$ 100, gv1066 0, gf2487 0}
+{370}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 3}{325}{$$ 150, gv1066 0, gf2487 0}
+{371}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 4}{325}{$$ 200, gv1066 0, gf2487 0}
+{372}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 5}{325}{$$ 250, gv1066 0, gf2487 0}
+{373}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 6}{325}{$$ 300, gv1066 0, gf2487 0}
+{374}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 7}{325}{$$ 350, gv1066 0, gf2487 0}
+{375}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 8}{325}{$$ 400, gv1066 0, gf2487 0}
+{376}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 9}{325}{$$ 450, gv1066 0, gf2487 0}
+{377}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 10}{325}{$$ 500, gv1066 0, gf2487 0}
+{378}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 11}{325}{$$ 550, gv1066 0, gf2487 0}
+{379}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 12}{325}{$$ 600, gv1066 0, gf2487 0}
+{380}{Abbiamo avuto un cambiamento di piani.}{}{5}{gv 1066 13}{325}{$$ 650, gv1066 0, gf2487 0}
+{381}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 1}{325}{$$ 50, gv1066 0, gf2487 0}
+{382}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 2}{325}{$$ 100, gv1066 0, gf2487 0}
+{383}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 3}{325}{$$ 150, gv1066 0, gf2487 0}
+{384}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 4}{325}{$$ 200, gv1066 0, gf2487 0}
+{385}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 5}{325}{$$ 250, gv1066 0, gf2487 0}
+{386}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 6}{325}{$$ 300, gv1066 0, gf2487 0}
+{387}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 7}{325}{$$ 350, gv1066 0, gf2487 0}
+{388}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 8}{325}{$$ 400, gv1066 0, gf2487 0}
+{389}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 9}{325}{$$ 450, gv1066 0, gf2487 0}
+{390}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 10}{325}{$$ 500, gv1066 0, gf2487 0}
+{391}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 11}{325}{$$ 550, gv1066 0, gf2487 0}
+{392}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 12}{325}{$$ 600, gv1066 0, gf2487 0}
+{393}{io dico no vado. io confuso. io voglio monete indietro!}{}{-4}{gv 1066 13}{325}{$$ 650, gv1066 0, gf2487 0}
+{394}{F:}{}{1}{}{-1}{}
+{395}{}{}{}{}{}{}

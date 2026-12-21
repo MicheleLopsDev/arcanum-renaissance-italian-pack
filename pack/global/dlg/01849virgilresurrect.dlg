@@ -1,0 +1,15 @@
+{1}{Per gli dei! Ero morto! Grazie per avermi riportato in vita! Non sono ancora pronto ad affrontare la morte...}{Per gli dei! Ero morto! Grazie per avermi riportato in vita! Non sono ancora pronto ad affrontare la morte...}{}{1}{}{ }
+{2}{Non vale nemmeno la pena parlarne, davvero. Vuoi unirti di nuovo a me?}{}{5}{}{15}{lf30 1, jo 0 10}
+{3}{Tu unire.}{}{-4}{}{15}{lf30 1, jo 0 10}
+{9}{E:}{}{1}{}{0}{lf30 1 }
+{10}{Certamente. Non occorre nemmeno chiederlo.}{Certamente. Non occorre nemmeno chiederlo.}{}{2}{}{ }
+{11}{E:}{}{1}{}{-9}{ }
+{14}{}{}{}{}{}{ }
+{15}{Ci sarà altro?}{Ci sarà altro?}{}{3}{}{ }
+{16}{N:}{}{1}{}{0}{ }
+{20}{Aaaah! Vi prego, liberatemi da questa tortura!}{Aaaah! Vi prego, liberatemi da questa tortura!}{}{4}{}{ }
+{25}{Salve di nuovo, signore. Come posso esservi utile?}{Salve di nuovo, signora. Come posso esservi utile?}{}{5}{}{ }
+{26}{Vuoi unirti di nuovo a me, Virgil?}{}{5}{}{15}{jo 0 10}
+{27}{Tu unire.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{ }
+{34}{I miei ringraziamenti per avermi risuscitato, amico mio...}{I miei ringraziamenti per avermi risuscitato, amico mio...}{}{6}{}{ }

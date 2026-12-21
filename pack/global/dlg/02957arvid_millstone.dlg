@@ -1,0 +1,74 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. Posso chiedervi chi siete?}{}{5}{me 0, re 41}{32}{}
+{3}{Salve, Arvid. Potrei parlarvi un momento?}{}{5}{me 1, re 41}{69}{}
+{4}{Signore! Perché mi parlate in questo modo?}{}{5}{me 0, re -40}{11}{}
+{5}{Arvid! Cosa ho fatto per offendervi?}{}{5}{me 1, re -40}{11}{}
+{7}{Ciao! Chi essere tu?}{}{-4}{me 0}{32}{}
+{8}{Ehi Arvid! Tu parla con me...?}{}{-4}{me 1}{69}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Un nano vede molte cose laggiù nelle miniere, ma non posso dire di aver mai visto una creatura più ripugnante di voi! Sparite dalla mia vista!}{Un nano vede molte cose laggiù nelle miniere, ma non posso dire di aver mai visto una creatura più ripugnante di voi! Sparite dalla mia vista!}{}{}{}{}
+{12}{Siete proprio sicuro di questa vostra opinione, signore?}{}{5}{ch 13}{18}{}
+{13}{Buon nano! Non possiamo mettere da parte le nostre piccole divergenze?}{}{5}{me 0}{28}{re +10}
+{14}{Vi prego, Arvid. Credevo che tra noi ci fosse un accordo...}{}{5}{me 1}{28}{re +10}
+{15}{Ripetetelo ancora, e questa miniera diventerà la vostra tomba...}{}{5}{}{22}{re -5}
+{16}{E:}{}{5}{}{0}{}
+{18}{[Il nano sembra un po' sorpreso, poi sorride apertamente.] Beh! Lungi da questo nano non ammettere quando si sbaglia! Se avessi saputo che eravate un gentiluomo così rispettabile, non avrei pronunciato parole tanto sciocche. Perdonatemi, signore...}{[Il nano sembra un po' sorpreso, poi sorride apertamente.] Beh! Lungi da questo nano non ammettere quando si sbaglia! Se avessi saputo che eravate una dama così rispettabile, non avrei pronunciato parole tanto sciocche. Perdonatemi, signora...}{}{}{}{}
+{19}{È tutto perdonato, signore. Posso chiedervi chi siete?}{}{5}{me 0}{32}{}
+{20}{Certamente, Arvid. Potrei parlarvi un momento?}{}{5}{me 1}{69}{}
+{21}{E:}{}{5}{}{0}{}
+{22}{Come scusate? State minacciando un nano in casa sua? Non vi consiglio di farlo, signore. Potrei sentirmi spinto a fare qualcosa al riguardo... io e la mia squadra...}{Come scusate? State minacciando un nano in casa sua? Non vi consiglio di farlo, signora. Potrei sentirmi spinto a fare qualcosa al riguardo... io e la mia squadra...}{}{}{}{}
+{23}{Certamente, signore. Vi prego, perdonate la mia lingua lunga...}{}{5}{}{28}{re +10}
+{24}{Mentirò alla vostra famiglia e dirò che siete morto con onore...}{}{5}{}{}{co, fl 26}
+{25}{E:}{}{5}{}{0}{}
+{26}{Non si parla così a un nano restando vivi, ragazzo...}{Non si parla così a un nano restando vivi, ragazza...}{}{}{}{}
+{28}{[Il nano pondera le vostre parole, poi accenna un mezzo sorriso.] Beh, suppongo di poter mostrare un po' di clemenza verso qualcuno come voi. Almeno per ora. In cosa posso aiutarvi?}{[Il nano pondera le vostre parole, poi accenna un mezzo sorriso.] Beh, suppongo di poter mostrare un po' di clemenza verso qualcuno come voi. Almeno per ora. In cosa posso aiutarvi?}{}{}{}{}
+{29}{Vi ringrazio per la considerazione. Posso chiedervi chi siete?}{}{5}{me 0}{32}{re +5}
+{30}{Lo apprezzo, Arvid. Avete un momento?}{}{5}{me 1}{69}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{[Il nano davanti a voi è tarchiato, coperto di fuliggine e con tatuaggi sugli avambracci.] Mi chiamo Arvid Millstone e sono il caposquadra qui nelle Miniere del Clan della Ruota...}{[Il nano davanti a voi è tarchiato, coperto di fuliggine e con tatuaggi sugli avambracci.] Mi chiamo Arvid Millstone e sono il caposquadra qui nelle Miniere del Clan della Ruota...}{}{}{}{}
+{33}{Piacere mio, Arvid. Perché tutti questi minatori stanno fermi qui?}{}{5}{}{38}{}
+{35}{Ciao Arvid! Cosa fa tutti voi qui?}{}{-4}{}{38}{}
+{36}{E:}{}{-4}{}{0}{}
+{38}{Ebbene signore, ultimamente abbiamo avuto dei guai qui nelle miniere. Pochi giorni fa abbiamo aperto un nuovo tunnel con l'esplosivo, e da allora continuo a perdere minatori. [Il vecchio nano rabbrividisce involontariamente.] A volte, quando si scava così in profondità, si trovano cose che non avrebbero mai dovuto essere trovate. Credo che là dietro ci sia qualcosa di brutto, qualcosa di malvagio...}{Ebbene signora, ultimamente abbiamo avuto dei guai qui nelle miniere. Pochi giorni fa abbiamo aperto un nuovo tunnel con l'esplosivo, e da allora continuo a perdere minatori. [Il vecchio nano rabbrividisce involontariamente.] A volte, quando si scava così in profondità, si trovano cose che non avrebbero mai dovuto essere trovate. Credo che là dietro ci sia qualcosa di brutto, qualcosa di malvagio...}{}{}{}{}
+{39}{A dire il vero, mi sono già occupato della bestia...}{}{5}{gf2614 1}{90}{}
+{40}{Io già ucciso quello!}{}{-4}{gf2614 1}{90}{}
+{41}{Sembra proprio che abbiate bisogno di una mano qui, Arvid...}{}{5}{gf2614 0}{46}{}
+{42}{Forse io aiuta te, Arvid! Io spacca cose!}{}{-4}{gf2614 0}{46}{}
+{43}{Sembra piuttosto grave. Eviterò questa zona. Buongiorno a voi...}{}{5}{gf2614 0}{0}{}
+{44}{Quello fa paura! Io sta lontano da qui! Cia-ciao!}{}{-4}{gf2614 0}{0}{}
+{46}{Mmh. Avete più fegato di me. Ho visto cose qui sotto che non credereste possibili, ma qualunque cosa ci sia laggiù mi ha impietrito dalla paura. Il vostro aiuto sarebbe davvero gradito, viandante, anche se non so se consiglierei a CHIUNQUE di avventurarsi là dietro...}{Mmh. Avete più fegato di me. Ho visto cose qui sotto che non credereste possibili, ma qualunque cosa ci sia laggiù mi ha impietrito dalla paura. Il vostro aiuto sarebbe davvero gradito, viandante, anche se non so se consiglierei a CHIUNQUE di avventurarsi là dietro...}{}{}{}{}
+{47}{Non ho dubbi che sarò all'altezza del compito, Arvid...}{}{5}{}{52}{}
+{48}{Io uccide senza problemi! Io no paura!}{}{-4}{}{52}{}
+{49}{Capisco. Forse avete ragione. Tolgo il disturbo...}{}{5}{}{90}{}
+{50}{Uh... peggio per te. Cia-ciao...}{}{-4}{}{90}{}
+{52}{[Vi squadra da capo a piedi, annuendo.] Forse potreste esserlo. Non posso offrirvi nulla per questo incarico, ma so che i nani del Clan della Ruota vi sarebbero immensamente grati se distruggeste ciò che sta uccidendo tutti i nostri minatori...}{[Vi squadra da capo a piedi, annuendo.] Forse potreste esserlo. Non posso offrirvi nulla per questo incarico, ma so che i nani del Clan della Ruota vi sarebbero immensamente grati se distruggeste ciò che sta uccidendo tutti i nostri minatori...}{}{}{}{qu1156 1}
+{53}{Il loro rispetto è tutto ciò che mi serve. Mi occuperò io di questo mostro...}{}{5}{}{60}{re +10, qu1156 2}
+{54}{Certo! Io fa per loro! Io uccide! Io uccide!}{}{-4}{}{60}{re +10, qu1156 2}
+{56}{Mmh. Non è una ricompensa sufficiente per il rischio. Buongiorno, signore...}{}{5}{}{0}{re -5}
+{57}{Io no fa niente gratis. Cia-ciao.}{}{-4}{}{0}{re -5}
+{58}{Forse più tardi. Buongiorno...}{}{5}{}{0}{}
+{59}{Uh... forse dopo. Cia-ciao...}{}{-4}{}{0}{}
+{60}{[Arvid vi fa un cenno col capo, tendendovi la mano.] Grazie, signore. Vi sono davvero obbligato... io, e tutta la squadra qui...}{[Arvid vi fa un cenno col capo, tendendovi la mano.] Grazie, signora. Vi sono davvero obbligato... io, e tutta la squadra qui...}{}{}{}{}
+{61}{Con piacere, Arvid. Tornerò quando avrò eliminato la creatura...}{}{5}{}{65}{}
+{62}{Certo, Arvid! Tornerò quando l'avrò ucciso!}{}{-4}{}{65}{}
+{65}{Ancora grazie. Vi aspetteremo qui...}{Ancora grazie. Vi aspetteremo qui...}{}{}{}{}
+{67}{E:}{}{1}{}{0}{}
+{69}{Cosa ti serve?}{Cosa ti serve?}{}{}{}{}
+{70}{Perché siete tutti fermi qui, Arvid?}{}{5}{qu1156 0}{38}{}
+{71}{Forse potrei occuparmi io di questo mostro, Arvid...}{}{5}{qu1156 1, gf2614 0}{46}{}
+{72}{Devo ancora uccidere la creatura, Arvid...}{}{5}{qu1156 2, gf2614 0}{82}{}
+{73}{Ho ucciso le creature, Arvid...}{}{5}{qa1156 1, gf2614 1}{90}{}
+{76}{Cosa fa voi tutti fermi qui?}{}{-4}{qu1156 0}{38}{}
+{77}{Uh... forse io uccide cosa per te!}{}{-4}{qu1156 1, gf2614 0}{46}{}
+{78}{Io ancora no ucciso mostro, Arvid...}{}{-4}{qu1156 2, gf2614 0}{82}{}
+{79}{Io ucciso mostri! Io ucciso mostro!}{}{-4}{qa1156 1, gf2614 1}{90}{}
+{80}{E:}{}{1}{}{0}{}
+{82}{Fate attenzione là dentro. Buona fortuna...}{Fate attenzione là dentro. Buona fortuna...}{}{}{}{}
+{83}{K:}{}{1}{}{69}{}
+{84}{E:}{}{1}{}{0}{}
+{90}{Davvero! Sono colpito, signore! Cos'erano di preciso?}{Davvero! Sono colpito, signora! Cos'erano di preciso?}{}{}{}{}
+{91}{Sembrava essere una famiglia di ragni cristallini. Bestie spaventose...}{}{5}{}{96}{}
+{92}{Sembravano ragni di cri-stallo! Paura!}{}{-4}{}{96}{}
+{96}{Ho sentito leggende sui Terribili Ragni di Cristallo... forse vi siete imbattuto in qualcuno di quelli. Non ho mai pensato che esistessero davvero... [Rabbrividisce di nuovo.] Grazie, amico mio... il Clan della Ruota è in debito con voi...}{Ho sentito leggende sui Terribili Ragni di Cristallo... forse vi siete imbattuto in qualcuno di quelli. Non ho mai pensato che esistessero davvero... [Rabbrividisce di nuovo.] Grazie, amico mio... il Clan della Ruota è in debito con voi...}{}{}{}{qu1156 4, rp 1048, lf1 1}
+{97}{E:}{}{1}{}{0}{}
+{99}{Tutti nel Clan della Ruota sapranno del vostro coraggio, signore...}{Tutti nel Clan della Ruota sapranno del vostro coraggio, signora...}{}{}{}{}

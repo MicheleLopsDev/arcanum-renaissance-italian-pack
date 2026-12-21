@@ -1,0 +1,34 @@
+{1}{Salve, giovane. Ti piacerebbe fare un gioco?}{Salve, giovane. Ti piacerebbe fare un gioco?}{}{}{}{}
+{2}{Certo.}{}{5}{}{22}{}
+{3}{Che tipo di gioco, halfling?}{}{5}{}{7}{}
+{4}{E:}{}{5}{}{0}{}
+{7}{Oh, un gioco antico, questo è certo.  E divertente, se hai la stoffa giusta.  Pensi di essere all'altezza, eh?}{Oh, un gioco antico, questo è certo.  E divertente, se hai la stoffa giusta.  Pensi di essere all'altezza, eh?}{}{}{}{}
+{8}{Ci sto.}{}{5}{}{22}{}
+{9}{Quali sono le regole?}{}{5}{}{11}{}
+{11}{Le regole?  Regole?  Beh, se proprio devi saperlo... ti farò una domanda e, se saprai la risposta, il gioco continuerà.  Altrimenti, il gioco finisce.  D'accordo?}{Le regole?  Regole?  Beh, se proprio devi saperlo... ti farò una domanda e, se saprai la risposta, il gioco continuerà.  Altrimenti, il gioco finisce.  D'accordo?}{}{}{}{}
+{12}{Cosa intendi dire con "il gioco continua"?}{}{5}{}{16}{}
+{13}{Sembra interessante.  Cominciamo.}{}{5}{}{22}{}
+{14}{E:}{}{5}{}{0}{}
+{16}{Mmmm.  Non sei uno che ama rischiare, eh?  Beh, diciamo solo che se sei un ragazzo sveglio, potrai continuare a mettere alla prova quel cervello... Non dirò altro, per rispetto alle antiche usanze....}{Mmmm.  Non sei una che ama rischiare, eh?  Beh, diciamo solo che se sei una ragazza sveglia, potrai continuare a mettere alla prova quel cervello... Non dirò altro, per rispetto alle antiche usanze....}{}{}{}{}
+{17}{D'accordo.  Ci sto.}{}{5}{}{22}{}
+{18}{Lascia perdere.  Non mi immischio nelle faccende degli halfling.}{}{5}{}{0}{}
+{22}{Ah!  Bene, allora iniziamo subito.   Una domanda farò, e una risposta ci sarà.  Il saggio coglierà ciò che lo sciocco non vedrà.}{Ah!  Bene, allora iniziamo subito.   Una domanda farò, e una risposta ci sarà.  Il saggio coglierà ciò che lo sciocco non vedrà.}{}{}{}{qu 1009 1}
+{23}{Chiedi pure.}{}{5}{}{26}{}
+{24}{E:}{}{5}{}{0}{}
+{26}{Un volto dipinto, mani senz'ossa.  Il mio fratello maggiore era fatto di pietra.  Cosa sono?}{Un volto dipinto, mani senz'ossa.  Il mio fratello maggiore era fatto di pietra.  Cosa sono?}{}{}{}{}
+{27}{Un murale.}{}{5}{}{}{qu 1009 6, fl 33}
+{28}{Un orologio.}{}{5}{}{35}{qu 1009 2}
+{29}{Uno spaventapasseri.}{}{5}{}{}{qu 1009 6, fl 33}
+{30}{Un'esca da pesca.}{}{5}{}{}{qu 1009 6, fl 33}
+{31}{E:}{}{5}{}{0}{}
+{33}{Sbagliato, amico mio. Ma non importa!  Nessun danno!  Va' per la tua strada, e non ne uscirai più povero!  Buona giornata!}{Sbagliato, amico mio. Ma non importa!  Nessun danno!  Va' per la tua strada, e non ne uscirai più povero!  Buona giornata!}{}{}{}{}
+{35}{Esatto!  Ogni orologio ha mani senz'ossa, e tutti sappiamo che le prime meridiane erano fatte di pietra.  Sembri una persona piena di risorse... vorresti continuare?}{Esatto!  Ogni orologio ha mani senz'ossa, e tutti sappiamo che le prime meridiane erano fatte di pietra.  Sembri una persona piena di risorse... vorresti continuare?}{}{}{}{}
+{36}{Certamente.}{}{5}{}{39}{}
+{37}{Questa faccenda non mi convince del tutto.  Addio.}{}{5}{}{0}{}
+{39}{Ottimo spirito!  Ebbene, allora.  Se prosegui verso ovest, appena oltre l'accampamento dei ladri, troverai un antico boschetto che alcuni chiamano il Bosco Avvizzito.  Lì ti attende un altro della nostra stirpe.  Buona fortuna...}{Ottimo spirito!  Ebbene, allora.  Se prosegui verso ovest, appena oltre l'accampamento dei ladri, troverai un antico boschetto che alcuni chiamano il Bosco Avvizzito.  Lì ti attende un altro della nostra stirpe.  Buona fortuna...}{}{}{}{}
+{40}{Grazie.  Vado per la mia strada.}{}{5}{}{0}{}
+{42}{Non ho altro da dire... va' a ovest, verso il Bosco Avvizzito.}{Non ho altro da dire... va' a ovest, verso il Bosco Avvizzito.}{}{}{}{}
+{43}{Per avere una mente così acuta, ti comporti in modo un po' ottuso.  Attraversa il Bosco Avvizzito, fino al terreno pietroso.}{Per avere una mente così acuta, ti comporti in modo un po' ottuso.  Attraversa il Bosco Avvizzito, fino al terreno pietroso.}{}{}{}{}
+{44}{Ben fatto.  Ti ricorderemo per sempre.}{Ben fatto.  Ti ricorderemo per sempre.}{}{}{}{}
+{45}{Spiacente, giovane.  La tua partita è già stata giocata...}{Spiacente, giovane.  La tua partita è già stata giocata...}{}{}{}{}
+{46}{Pensavi di farla franca con i tuoi crimini?  Muori!}{Pensavi di farla franca con i tuoi crimini?  Muori!}{}{}{}{}

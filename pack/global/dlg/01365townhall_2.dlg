@@ -1,0 +1,20 @@
+{1}{Perché dovremmo costruire un monumento in primo luogo? È questo che voglio sapere! Potete darci una buona ragione per cui dovremmo costruire questa cosa?!}{Perché dovremmo costruire un monumento in primo luogo? È questo che voglio sapere! Potete darci una buona ragione per cui dovremmo costruire questa cosa?!}{}{}{}{}
+{2}{Una bella statua è un oggetto d'arte e virtù che tutti possono apprezzare.}{}{10}{}{-2}{gv1014 2}
+{3}{Ogni altra città ne ha una. Ne avete bisogno. È così semplice.}{}{5}{}{-2}{gv1014 0}
+{4}{Non so perché. È una domanda per il consiglio comunale.}{}{5}{}{-2}{gv1014 1}
+{5}{È giusto e opportuno che Ashbury Onori i suoi eroi.}{}{13}{}{-2}{gv1014 3}
+{6}{Chiedete perché? E perché no? Che vergogna... io dico "perché no"!}{}{10}{Ch 15}{-2}{gv1014 3}
+{7}{E:}{}{-4}{}{-27}{}
+{8}{}{}{}{}{}{}
+{9}{}{}{}{}{}{}
+{10}{Ci sono stati molti suggerimenti su dove mettere il monumento. Un miglioramento potrebbe essere realizzato con gusto, ma siamo divisi a metà tra due gruppi.}{Ci sono stati molti suggerimenti su dove mettere il monumento. Un miglioramento potrebbe essere realizzato con gusto, ma siamo divisi a metà tra due gruppi.}{}{}{}{}
+{11}{Ti prego, continua.}{}{1}{}{12}{}
+{12}{Il primo gruppo dice che dovrebbe andare nella piazza della città. L'altro dice che dovrebbe andare vicino all'ingresso della città. Qual è il vostro commento?}{Il primo gruppo dice che dovrebbe andare nella piazza della città. L'altro dice che dovrebbe andare vicino all'ingresso della città. Qual è il vostro commento?}{}{}{}{}
+{13}{Sono entrambe ottime scelte. Costruite due statue! Una per ciascuno!}{}{-10}{}{-10}{gv1014 1}
+{14}{Non preoccupatevi di questi dettagli ora. Lo scoprirete più tardi.}{}{11}{ch 13}{-10}{gv1014 3}
+{15}{Quando ho una decisione difficile come quella, lancio una moneta!}{}{-10}{}{-10}{gv1014 0}
+{16}{Indite un concorso di design e votate il miglior progetto.}{}{12}{}{-10}{gv1014 3}
+{17}{Entrambe le parti potrebbero concordare su una terza posizione?}{}{10}{}{-10}{gv1014 2}
+{18}{I principi di progettazione gerarchica richiedono una posizione centrale.}{}{12}{ma -25}{-10}{gv1014 3}
+{19}{Dovete decidere da soli. Non sono affari miei.}{}{11}{}{-10}{gv1014 0}
+{20}{E:}{}{-4}{}{-27}{}

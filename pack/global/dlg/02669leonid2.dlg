@@ -1,0 +1,64 @@
+{1}{Non ancora. Ti dirò quando sarà sicuro.}{Non ancora. Ti dirò quando sarà sicuro.}{}{}{}{ }
+{2}{Va bene, possiamo parlare qui.}{Va bene, possiamo parlare qui.}{}{}{}{lf1 1 }
+{3}{Che sta succedendo qui? Chi sei?}{}{5}{}{95}{ }
+{12}{Beh, questo potrà sembrarti strano, ma sono qui a Tarant per recuperare i teschi dei gemelli siamesi Ren'ar. I loro teschi sono la prova che... beh, ti metterò al corrente se me li porti.}{Beh, questo potrà sembrarti strano, ma sono qui a Tarant per recuperare i teschi dei gemelli siamesi Ren'ar. I loro teschi sono la prova che... beh, ti metterò al corrente se me li porti.}{}{}{}{qu1154 1 }
+{13}{Li ho già trovati. Eccoli. [Glieli dai.]}{}{5}{in5629}{22}{in5629, qu1154 4 }
+{14}{Li ho già trovati, ma li ho dati a qualcuno.}{}{5}{ni 5629, qu1069 4}{30}{ }
+{15}{Dove si potrebbero trovare questi teschi?}{}{5}{}{60}{ }
+{21}{Dovrò riflettere ulteriormente su questo. Buona giornata.}{}{5}{}{0}{ }
+{22}{Ah! Non posso credere a questa fortuna! Mi dispiace di aver dubitato di te prima.}{Ah! Non posso credere a questa fortuna! Mi dispiace di aver dubitato di te prima.}{}{}{}{ }
+{23}{Mi avresti detto cosa stava succedendo qui?}{}{5}{}{160}{ }
+{30}{Cosa? A chi li hai dati?}{Cosa? A chi li hai dati?}{}{}{}{ }
+{31}{Il dottor Gershwin, il frenologo.}{}{5}{}{40}{ }
+{40}{Un frenologo? Maledizione! Se è anche minimamente competente, sarà in grado di capire che c'è qualcosa di strano nei teschi!}{Un frenologo? Maledizione! Se è anche minimamente competente, sarà in grado di capire che c'è qualcosa di strano nei teschi!}{}{}{}{ }
+{41}{Strano? Che intendi dire, strano?}{}{5}{}{50}{ }
+{50}{Facevano parte di un bizzarro e contorto esperimento di riproduzione... ma non è questo il punto, adesso. Ho bisogno di quei teschi indietro! Pensi di poterli recuperare per me?}{Facevano parte di un bizzarro e contorto esperimento di riproduzione... ma non è questo il punto, adesso. Ho bisogno di quei teschi indietro! Pensi di poterli recuperare per me?}{}{}{}{ }
+{51}{Posso provare.}{}{5}{}{0}{qu1154 2, fl 59}
+{58}{Dovrò riflettere ulteriormente su questo. Buona giornata.}{}{5}{}{0}{ }
+{59}{Bene! Aspetterò qui...}{Bene! Aspetterò qui...}{}{}{}{ }
+{60}{Beh, è qui che la cosa si fa difficile. I teschi erano stati sepolti in un mausoleo nel cimitero di Tarant, ma quando sono andato a cercarli, erano già spariti.}{Beh, è qui che la cosa si fa difficile. I teschi erano stati sepolti in un mausoleo nel cimitero di Tarant, ma quando sono andato a cercarli, erano già spariti.}{}{}{}{ }
+{61}{Quindi dove dovrei cercarli?}{}{5}{}{70}{ }
+{70}{Non lo so. Credo siano ancora a Tarant in un magazzino da qualche parte, in attesa di essere spediti.}{Non lo so. Credo siano ancora a Tarant in un magazzino da qualche parte, in attesa di essere spediti.}{}{}{}{ }
+{71}{Va bene, lo farò. Tornerò con i teschi.}{}{5}{}{0}{qu1154 2 }
+{79}{Dovrò riflettere ulteriormente su questo. Buona giornata.}{}{5}{}{0}{ }
+{80}{Che novità ci sono?}{Che novità ci sono?}{}{}{}{ }
+{81}{Ho deciso di cercare i teschi. Dove si trovano?}{}{5}{qu1154 1, qb1069 2}{60}{qu1154 2 }
+{82}{Non ho ancora trovato i teschi.}{}{5}{qu1154 2, ni5629, gf2604 0}{0}{fl 105}
+{84}{Ti ho portato i teschi. [Glieli dai.]}{}{5}{qa1154 1, qb1154 3, in5629}{150}{in5629, qu1154 4 }
+{85}{Ho deciso di portare i teschi a Tyron per te. Dove si trova?}{}{5}{qu1155 1}{190}{in-5629, qu1155 2 }
+{86}{Tyron non è a Radice Nera.}{}{5}{gf2605 0, lf2 0, qu1155 2, gf2603 1}{130}{lf2 1 }
+{87}{Non ho ancora trovato Tyron.}{}{5}{gf2605 0, lf2 1}{0}{fl 119}
+{88}{Non riesco a riprendere i teschi dal dottor Gershwin.}{}{5}{gf2602 1, ni5629}{120}{ }
+{89}{Voglio capire in quale faccenda mi sono imbattuto...}{}{5}{qu1154 0}{12}{ }
+{90}{Ho già trovato i teschi, ma li ho dati a qualcun altro.}{}{5}{ni 5629, qu1069 4}{30}{ }
+{91}{Non ho trovato i teschi, ma ho parlato con Tyron a...}{}{5}{ni5629, gf2605 1, lf2 1, qb1069 3}{210}{ }
+{94}{E:}{}{1}{}{0}{ }
+{95}{Non posso darti queste risposte... ancora. Basti dire che faccio parte di qualcosa che... beh, nemmeno io so esattamente tutto ciò di cui faccio parte. È più sicuro così, nel caso in cui mi becchino... ma so alcune cose, che posso dirti se mi dimostri che ci si può fidare di te. Sembra proprio che avrò bisogno del tuo aiuto, ora che la mia presenza qui è stata compromessa.}{Non posso darti queste risposte... ancora. Basti dire che faccio parte di qualcosa che... beh, nemmeno io so esattamente tutto ciò di cui faccio parte. È più sicuro così, nel caso in cui mi becchino... ma so alcune cose, che posso dirti se mi dimostri che ci si può fidare di te. Sembra proprio che avrò bisogno del tuo aiuto, ora che la mia presenza qui è stata compromessa.}{}{}{}{lf1 1 }
+{96}{Come faccio a farlo?}{}{5}{}{12}{ }
+{104}{Non sono interessato a immischiarmi in tutta questa storia. Buona giornata.}{}{5}{}{0}{ }
+{105}{Beh, insisti... questo è della massima importanza.}{Beh, insisti... questo è della massima importanza.}{}{}{}{ }
+{119}{Ti prego, continua a cercarlo. È imperativo che riceva quei teschi.}{Ti prego, continua a cercarlo. È imperativo che riceva quei teschi.}{}{}{}{ }
+{120}{Devi usare qualsiasi mezzo necessario per convincerlo a darteli. Non si deve permettere a nessuno di intralciare questa indagine!}{Devi usare qualsiasi mezzo necessario per convincerlo a darteli. Non si deve permettere a nessuno di intralciare questa indagine!}{}{}{}{ }
+{121}{"Qualsiasi" significa?}{}{5}{}{0}{fl 129}
+{128}{E:}{}{1}{}{0}{ }
+{129}{Questo è quello che ho detto, ed è quello che intendevo. QUALSIASI mezzo.}{Questo è quello che ho detto, ed è quello che intendevo. QUALSIASI mezzo.}{}{}{}{ }
+{130}{Non c'è? Hai trovato qualcosa di suo?}{Non c'è? Hai trovato qualcosa di suo?}{}{}{}{ }
+{131}{Un biglietto che diceva: "Il corvo è in pericolo."}{}{5}{}{140}{ }
+{140}{Mhm. Temevo questo. Sono più vicini a noi di quanto pensassi. Così vicini, infatti, che non ha nemmeno lasciato la sua nuova posizione cifrata in quel biglietto...}{Mhm. Temevo questo. Sono più vicini a noi di quanto pensassi. Così vicini, infatti, che non ha nemmeno lasciato la sua nuova posizione cifrata in quel biglietto...}{}{}{}{ru2211 }
+{141}{Cosa devo fare adesso?}{}{5}{}{0}{fl 119}
+{150}{Eccellente! Questa è la svolta che stavamo cercando.}{Eccellente! Questa è la svolta che stavamo cercando.}{}{}{}{ }
+{151}{Mi avresti detto cosa stava succedendo qui, adesso?}{}{5}{}{160}{ }
+{160}{Posso dirti quello che so, e un uomo di nome Arthur Tyron potrà metterti al corrente del resto.}{Posso dirti quello che so, e un uomo di nome Arthur Tyron potrà metterti al corrente del resto.}{}{}{}{ }
+{161}{Ti prego, continua.}{}{5}{}{170}{ }
+{170}{Alcuni anni fa, strani esperimenti di riproduzione furono avviati in segreto per influenzare col tempo l'equilibrio di potere qui a Tarant. I gemelli Ren'ar furono la prima prole vitale prodotta da questi esperimenti. I loro teschi sono solo il primo pezzo di una lunga catena di prove che stiamo raccogliendo per smascherarli tutti!}{Alcuni anni fa, strani esperimenti di riproduzione furono avviati in segreto per influenzare col tempo l'equilibrio di potere qui a Tarant. I gemelli Ren'ar furono la prima prole vitale prodotta da questi esperimenti. I loro teschi sono solo il primo pezzo di una lunga catena di prove che stiamo raccogliendo per smascherarli tutti!}{}{}{}{ }
+{171}{Chi sta facendo questo? Qual era lo scopo di questi esperimenti?}{}{5}{}{180}{ }
+{180}{Ti ho detto tutto quello che oso... Tyron ti metterà al corrente del resto. Ho bisogno che tu gli porti i teschi, se vuoi. Sarebbe troppo pericoloso per me mettermi a cercarlo...}{Ti ho detto tutto quello che oso... Tyron ti metterà al corrente del resto. Ho bisogno che tu gli porti i teschi, se vuoi. Sarebbe troppo pericoloso per me mettermi a cercarlo...}{}{}{}{qu1155 1 }
+{181}{Va bene, lo farò.}{}{5}{gf2605 0}{190}{in-5629, qu1155 2 }
+{182}{Ho già parlato con lui, è a...}{}{5}{gf2605 1}{200}{in-5629, qu1155 2 }
+{189}{Non sono interessato a continuare su questa strada. Addio.}{}{5}{}{0}{ }
+{190}{Bene! Era a Radice Nera, l'ultima volta che ho saputo. Forse riesci ancora a trovarlo lì.}{Bene! Era a Radice Nera, l'ultima volta che ho saputo. Forse riesci ancora a trovarlo lì.}{}{}{}{mm3 }
+{191}{Va bene. Sono in cammino.}{}{5}{}{0}{ }
+{200}{[Ti interrompe bruscamente.] Non voglio saperlo - è meglio così. Ti prego, sbrigati a portargli i teschi... [sembra preoccupato] se sei riuscito a trovarlo tu, potrebbero esserci riusciti anche loro.}{[Ti interrompe bruscamente.] Non voglio saperlo - è meglio così. Ti prego, sbrigati a portargli i teschi... [sembra preoccupato] se sei riuscito a trovarlo tu, potrebbero esserci riusciti anche loro.}{}{}{}{ }
+{201}{Allora mi metto in cammino.}{}{5}{}{0}{ }
+{210}{[Ti interrompe bruscamente.] Non voglio saperlo - è meglio così. Devi trovare i teschi il prima possibile... [sembra preoccupato] se sei riuscito a trovarlo tu, potrebbero esserci riusciti anche loro.}{[Ti interrompe bruscamente.] Non voglio saperlo - è meglio così. Devi trovare i teschi il prima possibile... [sembra preoccupato] se sei riuscito a trovarlo tu, potrebbero esserci riusciti anche loro.}{}{}{}{ }
+{211}{Allora mi metto in cammino.}{}{5}{}{0}{ }

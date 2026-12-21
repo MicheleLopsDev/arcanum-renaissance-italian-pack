@@ -1,0 +1,173 @@
+{1}{Che affari avete qui? Jormund è in arresto per omicidio.}{Che affari avete qui? Jormund è in arresto per omicidio.}{}{}{}{ }
+{2}{Omicidio? Chi avrebbe dovuto ammazzare?}{}{-11}{}{20}{lf1 1 }
+{3}{Credi che abbia ucciso Wrath?}{}{12}{}{30}{lf1 1 }
+{10}{Di nuovo qui, eh?}{Di nuovo qui, eh?}{}{}{}{ }
+{11}{Ecco le prove che vi serviranno per condannare Sharpe.}{}{5}{in5641, lf1 1, qb1081 2}{231}{ }
+{12}{Sharpe aveva una boccetta vuota dello stesso veleno usato per uccidere Wrath.}{}{5}{gf2164 1, ni5641, lf1 1, qb1081 2, gf2166 0}{280}{ }
+{13}{Credo di sapere chi ha ucciso Wrath.}{}{5}{gf2698 1, lf25 0, gf2166 0}{450}{lf25 1 }
+{15}{Potete dirmi come è stato ucciso Wrath?}{}{5}{gf2163 1, lf2 0}{50}{lf2 1 }
+{16}{Posso entrare a parlare con Jormund?}{}{5}{lf3 1, gf2163 0}{150}{ }
+{17}{Ho parlato con Ivory. C'è qualcosa che dovreste sapere.}{}{5}{gf2166 1, qu1081 4}{310}{ }
+{18}{Wrath si è suicidato. Stava cercando di incastrare Sharpe.}{}{5}{gf2166 1, qb1081 2}{320}{ }
+{19}{E:}{}{5}{}{0}{ }
+{20}{Ha ucciso Wrath, il suo mentore. L'avversione di Jormund per Wrath è ben nota a Qintarra, così come il suo desiderio di essere liberato dal suo contratto.}{Ha ucciso Wrath, il suo mentore. L'avversione di Jormund per Wrath è ben nota a Qintarra, così come il suo desiderio di essere liberato dal suo contratto.}{}{}{}{ }
+{21}{Questo non dimostra che sia stato lui a ucciderlo.}{}{5}{}{30}{ }
+{29}{Tutto questo è molto interessante. Posso entrare a parlare con lui?}{}{5}{}{150}{ }
+{30}{Chi altro avrebbe potuto farlo? Gli elfi come noi non si uccidono a vicenda. A parte voi, era l'unico altro estraneo a Qintarra quando è avvenuto l'omicidio.}{Chi altro avrebbe potuto farlo? Gli elfi come noi non si uccidono a vicenda. A parte voi, era l'unico altro estraneo a Qintarra quando è avvenuto l'omicidio.}{}{}{}{lf15 1 }
+{31}{"Elfi come noi"? Esistono altri tipi di elfi?}{}{5}{ra-3}{40}{ }
+{32}{Questo non fa di me un sospettato?}{}{5}{}{140}{ }
+{33}{"Elfi come noi"? Esistono altri tipi di elfi?}{}{5}{ra3}{80}{ }
+{39}{Tutto questo è molto interessante. Posso entrare a parlare con lui?}{}{5}{}{150}{ }
+{40}{Uhm. No, non ce ne sono. Dev'essere un vostro fraintendimento.}{Uhm. No, non ce ne sono. Dev'essere un vostro fraintendimento.}{}{}{}{ }
+{41}{Come è stato ucciso, se non vi dispiace che chieda?}{}{5}{lf2 0}{50}{lf2 1 }
+{42}{State dicendo che non ci sono omicidi tra elfi "come voi"?}{}{5}{}{160}{ }
+{49}{Posso entrare a parlare con lui?}{}{5}{}{150}{ }
+{50}{Non lo abbiamo ancora determinato. A questo punto, tutto ciò che sappiamo è che non troviamo alcuna traccia di lesioni provocate da armi.}{Non lo abbiamo ancora determinato. A questo punto, tutto ciò che sappiamo è che non troviamo alcuna traccia di lesioni provocate da armi.}{}{}{}{gf2149 1, lf2 1 }
+{51}{Che dire della magia? "Estingui vita" avrebbe fatto al caso nostro.}{}{5}{}{60}{ }
+{60}{No. Noi di Qintarra siamo estremamente sintonizzati sui flussi. Se fosse stata usata una qualche oscura negromanzia, l'avremmo percepita.}{No. Noi di Qintarra siamo estremamente sintonizzati sui flussi. Se fosse stata usata una qualche oscura negromanzia, l'avremmo percepita.}{}{}{}{gf2148 1 }
+{61}{Niente armi o magia? Questo lascia il veleno, giusto?}{}{14}{}{70}{ }
+{62}{Interessante. Grazie per l'informazione.}{}{5}{gf2163 1}{0}{ }
+{69}{Tutto questo è molto interessante. Posso entrare a parlare con lui?}{}{5}{gf2163 0}{150}{ }
+{70}{Non sono libero di discutere oltre di questo caso con voi. Temo di aver già rivelato troppo.}{Non sono libero di discutere oltre di questo caso con voi. Temo di aver già rivelato troppo.}{}{}{}{ }
+{71}{Mi è permesso almeno entrare a parlare con lui?}{}{5}{}{150}{ }
+{79}{Vi ringrazio comunque per il vostro tempo.}{}{5}{}{0}{lf3 1 }
+{80}{Non giocate con me. Siete un elfo, sapete di cosa sto parlando.}{Non giocate con me. Siete un elfo, sapete di cosa sto parlando.}{}{}{}{ }
+{81}{In verità, non lo so.}{}{5}{}{90}{ }
+{82}{Uhm, certo. Come è stato ucciso, se non vi dispiace che chieda?}{}{5}{}{50}{ }
+{90}{Beh, o state mentendo o siete un ignorante. Non me ne faccio di nulla dell'uno o dell'altro.}{Beh, o state mentendo o siete un ignorante. Non me ne faccio di nulla dell'uno o dell'altro.}{}{}{}{ }
+{91}{Scusate la mia ignoranza. Come è stato ucciso, se posso chiedere?}{}{5}{}{50}{ }
+{92}{Vi prego, illuminatemi. Sono nuovo da queste parti.}{}{5}{ps8}{100}{ }
+{93}{Vi prego, illuminatemi. Sono nuovo da queste parti.}{}{5}{ps-7}{120}{ }
+{94}{Vi serve una bella ferita profonda allo stomaco, sciocco?}{}{5}{}{130}{re-10 }
+{100}{[Si guarda attorno per assicurarsi che nessun altro stia ascoltando, poi sussurra:] Gli oscuri! Non hai mai sentito parlare degli elfi oscuri?}{[Si guarda attorno per assicurarsi che nessun altro stia ascoltando, poi sussurra:] Gli elfi oscuri! Non hai mai sentito parlare degli elfi oscuri?}{}{}{}{ }
+{101}{No, non l'ho fatto. Cos'altro potete dirmi su di loro?}{}{5}{}{110}{ }
+{102}{Oh, sì, certo! Ad ditemi, come è stato ucciso Wrath?}{}{5}{}{50}{ }
+{110}{Non avrei nemmeno dovuto parlarne. Non so come abbiate fatto a strapparmelo di bocca, ma non vi dirò nient'altro.}{Non avrei nemmeno dovuto parlarne. Non so come abbiate fatto a strapparmelo di bocca, ma non vi dirò nient'altro.}{}{}{}{ }
+{111}{Potreste dirmi come è stato ucciso Wrath?}{}{5}{}{50}{ }
+{120}{Non è mio compito mettervi al corrente dei dettagli che riguardano la vostra stessa razza. Se continuate a farmi domande sciocche, vi sarei grato se voleste levarvi di torno.}{Non è mio compito mettervi al corrente dei dettagli che riguardano la vostra stessa razza. Se continuate a farmi domande sciocche, vi sarei grato se voleste levarvi di torno.}{}{}{}{ }
+{121}{Potete dirmi come è stato ucciso Wrath?}{}{5}{lf2 0}{50}{ }
+{129}{Buona giornata, allora.}{}{5}{}{0}{ }
+{130}{Molto divertente. Levatevi di torno, sciocco.}{Molto divertente. Levatevi di torno, sciocco.}{}{}{}{ }
+{131}{Le mie scuse. Potete dirmi come è stato ucciso Wrath?}{}{5}{lf2 0}{50}{ }
+{139}{Immagino che andrò avanti, allora.}{}{5}{}{0}{ }
+{140}{Ho già parlato con diverse persone che sostengono di avervi visto gironzolare durante il lasso di tempo in cui deve essere stato commesso l'omicidio.}{Ho già parlato con diverse persone che sostengono di avervi visto gironzolare durante il lasso di tempo in cui deve essere stato commesso l'omicidio.}{}{}{}{ }
+{141}{Come è stato ucciso, se non vi dispiace che chieda?}{}{5}{lf2 0}{50}{ }
+{149}{Posso entrare a parlare con lui?}{}{5}{}{150}{ }
+{150}{Certo, entrate pure. Ma non fate sciocchezze, starò ad ascoltare qui fuori.}{Certo, entrate pure. Ma non fate sciocchezze, starò ad ascoltare qui fuori.}{}{}{}{gf2163 1 }
+{151}{E:}{}{5}{}{0}{ }
+{160}{Non è mai successo, non nei miei anni. Semplicemente non accade. Gli elfi non sono come le altre razze.}{Non è mai successo, non nei miei anni. Semplicemente non accade. Gli elfi non sono come le altre razze.}{}{}{}{ }
+{161}{Sono certo che lo crediate anche voi.}{}{5}{ra-3}{170}{re-5 }
+{162}{Naturalmente, questo va da sé.}{}{5}{ra3}{380}{ }
+{163}{Torniamo alla questione principale. Come è stato ucciso Wrath?}{}{5}{lf2 0}{50}{ }
+{169}{Capisco. Beh, posso entrare a parlare con Jormund?}{}{5}{}{150}{ }
+{170}{Le prove sono proprio davanti ai vostri occhi. Guardate questo pacifico villaggio.}{Le prove sono proprio davanti ai vostri occhi. Guardate questo pacifico villaggio.}{}{}{}{ }
+{172}{Torniamo alla questione principale. Come è stato ucciso Wrath?}{}{5}{lf2 0}{50}{ }
+{173}{Tranne per l'omicidio.}{}{5}{}{180}{ }
+{178}{}{}{}{}{}{ }
+{179}{Capisco. Beh, posso entrare a parlare con Jormund?}{}{5}{}{150}{ }
+{180}{Esattamente. Non avremmo mai dovuto permettere a un nano di vivere tra di noi.}{Esattamente. Non avremmo mai dovuto permettere a un nano di vivere tra di noi.}{}{}{}{ }
+{181}{Penso che abbiate una predisposizione a credere che sia lui l'assassino.}{}{5}{ra-2}{190}{ }
+{182}{Ascoltate, elfo, i nani sono una razza superiore agli elfi. E lo sapete bene.}{}{5}{ra2}{220}{re-10 }
+{183}{Torniamo alla questione principale. Come è stato ucciso Wrath?}{}{5}{lf2 0}{50}{ }
+{184}{Penso che abbiate una predisposizione a credere che sia lui l'assassino.}{}{5}{ra2}{210}{ }
+{189}{Capisco. Beh, posso entrare a parlare con Jormund?}{}{5}{}{150}{ }
+{190}{Certo che lo siamo. Perché non dovremmo esserlo? I nani sono una razza violenta e primitiva. Come si possa vivere sottoterra va oltre la mia comprensione.}{Certo che lo siamo. Perché non dovremmo esserlo? I nani sono una razza violenta e primitiva. Come si possa vivere sottoterra va oltre la mia comprensione.}{}{}{}{ }
+{191}{Penso che si debbano considerare i fatti e non i sentimenti personali.}{}{5}{}{200}{ }
+{192}{Torniamo alla questione principale. Come è stato ucciso Wrath?}{}{5}{lf2 0}{50}{ }
+{199}{Beh, posso entrare a parlare con Jormund?}{}{5}{}{150}{ }
+{200}{Oh, capisco. Un idealista. Beh, i fatti sono questi: un elfo è morto, un nano lo odiava. Non ho bisogno di altri fatti oltre a questi.}{Oh, capisco. Un idealista. Beh, i fatti sono questi: un elfo è morto, un nano lo odiava. Non ho bisogno di altri fatti oltre a questi.}{}{}{}{ }
+{201}{Spero di dimostrare che vi sbagliate. Ditemi, come è stato ucciso Wrath?}{}{5}{lf2 0}{50}{ }
+{209}{Capisco. Beh, posso entrare a parlare con quel nano assassino?}{}{5}{}{150}{ }
+{210}{Ascoltate, nano, ecco i fatti: voi siete una razza primitiva e violenta. Per gli dèi, come potete vivere sottoterra, tra tutti i posti?}{Ascoltate, nano, ecco i fatti: voi siete una razza primitiva e violenta. Per gli dèi, come potete vivere sottoterra, tra tutti i posti?}{}{}{}{ }
+{211}{Beh, qui non si va da nessuna parte. Ditemi, come è stato ucciso Wrath?}{}{5}{}{50}{ }
+{218}{Ascoltate, elfo, i nani sono una razza superiore agli elfi. E lo sapete bene.}{}{5}{}{220}{re-10 }
+{219}{Capisco. Posso entrare a parlare con i miei fratelli assassini?}{}{5}{}{150}{ }
+{220}{Ne ho abbastanza della vostra insolenza, nano. Se intendete insistere con questa sciocchezza, vi ringrazierei se voleste levarvi di torno.}{Ne ho abbastanza della vostra insolenza, nano. Se intendete insistere con questa sciocchezza, vi ringrazierei se voleste levarvi di torno.}{}{}{}{ }
+{221}{Chiedo venia. Potete dirmi come è stato ucciso Wrath?}{}{5}{lf2 0}{50}{lf2 1 }
+{228}{Basta così, orecchie a punta. È ora che voi muoriate, tra le sofferenze!}{}{5}{}{0}{fl 230 ,co}
+{229}{Le mie scuse. Posso entrare a parlare con Jormund?}{}{5}{}{150}{ }
+{230}{Ti rendi conto che combatti come un halfling, nano?}{Ti rendi conto che combatti come un halfling, nano?}{}{}{}{ }
+{231}{[Osserva la fiala di veleno vuota.] Non è possibile. Gli elfi non si uccidono a vicenda... semplicemente non succede! [Scuote la testa.] Avrei dovuto capirlo, visto che vivevano nella stessa casa comportandosi come se fossero "sposati".}{[Osserva la fiala di veleno vuota.] Non è possibile. Gli elfi non si uccidono a vicenda... semplicemente non succede! [Scuote la testa.] Avrei dovuto capirlo, visto che vivevano nella stessa casa comportandosi come se fossero "sposati".}{}{}{}{ }
+{232}{Che intendi?}{}{5}{ra-3}{241}{ }
+{233}{Che intendi?}{}{-10}{ra3}{251}{ }
+{234}{È difficile credere che ignorino le usanze elfiche in quel modo.}{}{11}{ra3}{300}{ }
+{241}{Il nostro villaggio è la nostra famiglia. L'amore romantico può essere qualcosa con cui alcuni di noi civettano da giovani, ma nessun adulto che abbia un minimo di rispetto per se stesso si isola dalla comunità in quel modo. Questo interrompe il flusso comunitario.}{Il nostro villaggio è la nostra famiglia. L'amore romantico può essere qualcosa con cui alcuni di noi civettano da giovani, ma nessun adulto che abbia un minimo di rispetto per se stesso si isola dalla comunità in quel modo. Questo interrompe il flusso comunitario.}{}{}{}{ }
+{242}{Ovviamente Sharpe era deciso a rovinare l'ordine sociale!}{}{5}{}{260}{ }
+{251}{[Ti guarda confuso.] Da dove vieni? Non dirmi che voi elfi stranieri vi sposate!}{[Ti guarda confuso.] Da dove vieni? Non dirmi che voi elfi stranieri vi sposate!}{}{}{}{ }
+{252}{Alcune delle nostre usanze sono diverse. Quali sono le vostre credenze?}{}{5}{}{241}{ }
+{253}{No, naturalmente no! Non posso credere che l'abbiate permesso qui!}{}{5}{}{260}{ }
+{254}{Vi ringrazierei se teneste a freno la lingua, prima che ve la strappi di bocca!}{}{5}{}{390}{re-10 }
+{260}{Sapevo che prima o poi sarebbe successa una cosa del genere. Quei fanatici che cercano di rovinare Qintarra con il loro "matrimonio". Ora tutto ha un senso.}{Sapevo che prima o poi sarebbe successa una cosa del genere. Quei fanatici che cercano di rovinare Qintarra con il loro "matrimonio". Ora tutto ha un senso.}{}{}{}{ }
+{261}{Presumo che ora rilascerete Jormund, giusto?}{}{5}{}{270}{ }
+{270}{Naturalmente è libero di andarsene. Manderò anche dei miei uomini ad arrestare quell'anarchico!}{Naturalmente è libero di andarsene. Manderò anche dei miei uomini ad arrestare quell'anarchico!}{}{}{}{qu1081 4 }
+{271}{E:}{}{5}{}{0}{ }
+{280}{State insinuando qualcosa?}{State insinuando qualcosa?}{}{}{}{ }
+{281}{Non sto insinuando, lo sto dicendo chiaramente. Sharpe ha avvelenato Wrath!}{}{5}{}{290}{ }
+{290}{Ma... gli elfi semplicemente non fanno una cosa simile! È inimmaginabile. [Scuote la testa.] Avrei dovuto immaginarlo, visto che vivono nella stessa casa comportandosi come se fossero "sposati".}{Ma... gli elfi semplicemente non fanno una cosa simile! È inimmaginabile. [Scuote la testa.] Avrei dovuto immaginarlo, visto che vivono nella stessa casa comportandosi come se fossero "sposati".}{}{}{}{ }
+{291}{Che intendi?}{}{5}{ra-3}{241}{ }
+{292}{Che intendi?}{}{-10}{ra3}{251}{ }
+{293}{È difficile credere che ignorino le usanze elfiche in quel modo.}{}{11}{ra3}{300}{ }
+{300}{Non è vero? Ostentano il loro disprezzo per la comunità familiare del villaggio! Tutti noi possiamo giocare all'amore romantico quando siamo giovani, ma nessun adulto che abbia un minimo di rispetto per se stesso si isola dalla comunità in quel modo. Mi dispiace solo che un visitatore come voi sia dovuto rimanere coinvolto in questa disgrazia.}{Non è vero? Ostentano il loro disprezzo per la comunità familiare del villaggio! Tutti noi possiamo giocare all'amore romantico quando siamo giovani, ma nessun adulto che abbia un minimo di rispetto per se stesso si isola dalla comunità in quel modo. Mi dispiace solo che un visitatore come voi sia dovuto rimanere coinvolto in questa disgrazia.}{}{}{}{ }
+{301}{Per me è ovvio che Sharpe sia deciso a rovinare l'ordine sociale.}{}{5}{}{260}{ }
+{310}{E sarebbe a dire?}{E sarebbe a dire?}{}{}{}{ }
+{311}{Wrath si è ucciso e ha incastrato Sharpe.}{}{5}{}{320}{ }
+{320}{Un elfo che si uccide? Non si è mai sentito! Uccidere il corpo fisico interromperebbe il flusso, sarebbe la morte definitiva! Mi aspetterei che un agitatore come Ivory pensi a qualcosa di così ridicolo.}{Un elfo che si uccide? Non si è mai sentito! Uccidere il corpo fisico interromperebbe il flusso, sarebbe la morte definitiva! Mi aspetterei che un agitatore come Ivory pensi a qualcosa di così ridicolo.}{}{}{}{ }
+{321}{È stato Wrath a ideare la loro convivenza.}{}{5}{}{330}{ }
+{322}{Cosa succede quando gli elfi muoiono, in circostanze normali?}{}{5}{ra-3}{350}{ }
+{323}{Quindi non ci sarebbe stata alcuna trasmutazione al livello successivo?}{}{5}{ra3}{370}{ }
+{330}{Quel degenerato! Sapevo che Sharpe doveva essere stato sviato da qualcuno. È sempre stato un bravo ragazzo, lui.}{Quel degenerato! Sapevo che Sharpe doveva essere stato sviato da qualcuno. È sempre stato un bravo ragazzo, lui.}{}{}{}{ }
+{331}{Quindi farete rilasciare Sharpe, allora?}{}{5}{qu1081 4}{340}{gf2474 1 }
+{332}{Quindi farete rilasciare Jormund, allora?}{}{5}{qb1081 2}{340}{qu1081 4, gf2474 1 }
+{340}{Certamente. Grazie per tutto il vostro aiuto.}{Certamente. Grazie per tutto il vostro aiuto.}{}{}{}{al+100, fp }
+{341}{Non c'è di che, buon signore.}{}{5}{}{0}{lf10 1 }
+{350}{Se un elfo non è in grado di trasmutare il proprio corpo fisico prima che il suo spirito sia trapassato, non può continuare la sua esistenza sul piano successivo. Ecco perché un omicidio è inaudito anche tra gli elfi.}{Se un elfo non è in grado di trasmutare il proprio corpo fisico prima che il suo spirito sia trapassato, non può continuare la sua esistenza sul piano successivo. Ecco perché un omicidio è inaudito anche tra gli elfi.}{}{}{}{ }
+{351}{Sospetto che Wrath fosse semplicemente squilibrato.}{}{5}{}{360}{ }
+{360}{Concorderei sul fatto che Wrath fosse un tipo strano, ma perché dite che fosse squilibrato? Almeno viveva come dovrebbe vivere un elfo, per conto suo.}{Concorderei sul fatto che Wrath fosse un tipo strano, ma perché dite che fosse squilibrato? Almeno viveva come dovrebbe vivere un elfo, per conto suo.}{}{}{}{ }
+{361}{È stato Wrath a ideare la loro convivenza.}{}{5}{}{330}{ }
+{370}{Esattamente. Come ben sapete, se un elfo non è in grado di trasmutare il proprio corpo fisico prima che il suo spirito sia trapassato, non può continuare la sua esistenza sul piano successivo. Ecco perché un omicidio è inaudito tra di noi.}{Esattamente. Come ben sapete, se un elfo non è in grado di trasmutare il proprio corpo fisico prima che il suo spirito sia trapassato, non può continuare la sua esistenza sul piano successivo. Ecco perché un omicidio è inaudito tra di noi.}{}{}{}{ }
+{371}{Sospetto che Wrath fosse semplicemente squilibrato.}{}{5}{}{360}{ }
+{380}{Sapevo che un altro elfo sarebbe stato d'accordo. Voglio dire, le prove sono proprio davanti ai vostri occhi. Guardate questo pacifico villaggio.}{Sapevo che un altro elfo sarebbe stato d'accordo. Voglio dire, le prove sono proprio davanti ai vostri occhi. Guardate questo pacifico villaggio.}{}{}{}{ }
+{381}{Tranne per l'omicidio.}{}{5}{}{180}{ }
+{382}{Torniamo alla questione principale. Come è stato ucciso Wrath?}{}{5}{}{50}{ }
+{389}{Capisco. Beh, posso entrare a parlare con Jormund?}{}{5}{}{150}{ }
+{390}{Sei fortunato a essere un elfo, ragazzo. Se qualcun altro si fosse rivolto a me in questo modo, lo avrei ucciso.}{Sei fortunata a essere un'elfa, ragazza. Se qualcun altro si fosse rivolto a me in questo modo, lo avrei ucciso.}{}{}{}{ }
+{391}{Hai ragione, ho perso la testa per un momento.}{}{5}{}{400}{ }
+{392}{Temete un vero combattimento, eh?}{}{5}{}{0}{fl 410 ,co}
+{399}{E:}{}{5}{}{0}{ }
+{400}{Guardate che non accada di nuovo.}{Guardate che non accada di nuovo.}{}{}{}{ }
+{401}{E che dire dell'assassino, Sharpe?}{}{5}{}{260}{ }
+{410}{Ti darò un vero combattimento, giovanotto!}{Ti darò un vero combattimento, ragazzina!}{}{}{}{ }
+{411}{Ah! È un bene vedervi, @pcname@}{Ah! È un bene vedervi, @pcname@}{}{}{}{ }
+{420}{Che affari avete qui? Jormund è in arresto per omicidio... e aggirarsi qui intorno invisibili in quel modo non vi porterà da nessuna parte con me.}{Che affari avete qui? Jormund è in arresto per omicidio... e aggirarsi qui intorno invisibili in quel modo non vi porterà da nessuna parte con me.}{}{}{}{ }
+{421}{Riesci a vedermi?}{}{5}{}{430}{ }
+{422}{Omicidio? Chi avrebbe dovuto ammazzare?}{}{-11}{}{20}{lf1 1 }
+{423}{Credi che abbia ucciso Wrath?}{}{12}{}{30}{lf1 1 }
+{429}{E:}{}{1}{}{0}{ }
+{430}{Certo che vi vedo. Cosa, credevate che il Capitano della Guardia di Qintarra non fosse in grado di individuare chi è avvolto dall'invisibilità? Sarei alquanto inefficace in questo mondo intriso di magia, non vi pare?}{Certo che vi vedo. Cosa, credevate che il Capitano della Guardia di Qintarra non fosse in grado di individuare chi è avvolto dall'invisibilità? Sarei alquanto inefficace in questo mondo intriso di magia, non vi pare?}{}{}{}{ }
+{431}{Sì, certo. A dire il vero mi ero dimenticato di averlo lanciato...}{}{5}{}{440}{ }
+{440}{Sia come sia, cosa volete da Jormund? Come ho detto, è in arresto per omicidio.}{Sia come sia, cosa volete da Jormund? Come ho detto, è in arresto per omicidio.}{}{}{}{ }
+{441}{Omicidio? Chi avrebbe dovuto ammazzare?}{}{-11}{}{20}{lf1 1 }
+{442}{Credi che abbia ucciso Wrath?}{}{12}{}{30}{lf1 1 }
+{450}{Oh? E chi sarebbe?}{Oh? E chi sarebbe?}{}{}{}{ }
+{451}{Sharpe. Wrath e Sharpe erano innamorati della stessa donna.}{}{5}{lf15 1}{460}{ }
+{452}{Sharpe. Wrath e Sharpe erano innamorati della stessa donna.}{}{5}{lf15 0}{470}{ }
+{460}{Sì, sì, so tutto di quella stranezza. Ma come vi ho già spiegato, gli elfi semplicemente non si uccidono a vicenda. Dovrete portarmi delle prove concrete affinché io creda alle vostre temerarie accuse.}{Sì, sì, so tutto di quella stranezza. Ma come vi ho già spiegato, gli elfi semplicemente non si uccidono a vicenda. Dovrete portarmi delle prove concrete affinché io creda alle vostre temerarie accuse.}{}{}{}{ }
+{461}{Così? [Mostrategli la fiala di veleno vuota.]}{}{5}{in5641, lf1 1, qb1081 2}{231}{ }
+{462}{Sharpe aveva una boccetta vuota dello stesso veleno usato per uccidere Wrath.}{}{5}{gf2164 1, ni5641, lf1 1, qb1081 2}{290}{ }
+{469}{Capisco. Addio.}{}{5}{}{0}{ }
+{470}{Sì, sì, so tutto di quelle stranezze. Ma noi elfi non ci uccidiamo a vicenda. Dovrai portarmi delle prove perché io possa credere alle tue avventate accuse.}{Sì, sì, so tutto di quelle stranezze. Ma noi elfi non ci uccidiamo a vicenda. Dovrai portarmi delle prove perché io possa credere alle tue avventate accuse.}{}{}{}{ }
+{471}{"Elfi come voi"? Esistono altri tipi di elfi?}{}{5}{ra-3, gf2164 0, ni5641}{480}{ }
+{472}{"Elfi come noi"? Esistono altri tipi di elfi?}{}{5}{ra-3, gf2164 0, ni5641}{490}{ }
+{473}{Così? [Mostrategli la fiala di veleno vuota.]}{}{5}{in5641, lf1 1, qb1081 2}{231}{ }
+{474}{Sharpe aveva una boccetta vuota dello stesso veleno usato per uccidere Wrath.}{}{5}{gf2164 1, ni5641, lf1 1, qb1081 2}{290}{ }
+{480}{Uhm. No, non ce ne sono. Dev'essere un vostro fraintendimento.}{Uhm. No, non ce ne sono. Dev'essere un vostro fraintendimento.}{}{}{}{ }
+{489}{Capisco. Addio.}{}{5}{}{0}{ }
+{490}{Non giocate con me. Siete un elfo, sapete di cosa sto parlando.}{Non giocate con me. Siete un elfo, sapete di cosa sto parlando.}{}{}{}{ }
+{491}{Vi prego, illuminatemi. Sono nuovo da queste parti.}{}{5}{ps8}{500}{ }
+{492}{Vi prego, illuminatemi. Sono nuovo da queste parti.}{}{5}{ps-7}{120}{ }
+{499}{Oh, sì... certo. Me ne vado, allora.}{}{5}{}{0}{ }
+{500}{[Si guarda attorno per assicurarsi che nessun altro stia ascoltando, poi sussurra:] Gli oscuri! Non hai mai sentito parlare degli elfi oscuri?}{[Si guarda attorno per assicurarsi che nessun altro stia ascoltando, poi sussurra:] Gli oscuri! Non hai mai sentito parlare degli elfi oscuri?}{}{}{}{ }
+{501}{No, non l'ho fatto. Cos'altro potete dirmi su di loro?}{}{5}{}{510}{ }
+{502}{Oh, sì... certo. Me ne vado, allora.}{}{5}{}{0}{ }
+{510}{Non avrei nemmeno dovuto parlarne. Non so come abbiate fatto a strapparmelo di bocca, ma non vi dirò nient'altro.}{Non avrei nemmeno dovuto parlarne. Non so come abbiate fatto a strapparmelo di bocca, ma non vi dirò nient'altro.}{}{}{}{ }
+{519}{Oh, sì... certo. Me ne vado, allora.}{}{5}{}{0}{ }

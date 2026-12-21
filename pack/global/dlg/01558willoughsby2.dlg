@@ -1,0 +1,139 @@
+{1}{G:}{G:}{}{}{}{gf2257 1}
+{2}{Signor Willoughsby! C'è una cospirazione per uccidere Re Farad!!!}{}{5}{gf2218 1, lf6 0}{191}{lf6 1}
+{3}{Salve, signor Willoughsby... ha tempo per parlare?}{}{5}{re 41, lf1 0}{30}{lf1 1}
+{4}{Salve, signor Willoughsby. Avrei qualche domanda...}{}{5}{lf1 1}{156}{}
+{5}{Signor Willoughsby! Non è decisamente questo il modo in cui parla un galantuomo!}{}{5}{ re-40}{14}{lf1 1}
+{6}{E:}{}{5}{}{0}{}
+{7}{Ciao Willuby! Vuoi parlare?}{}{-4}{me 0}{30}{}
+{14}{Sono molto spiacente... so che ci siamo già incontrati, ma temo di non essere stato molto saggio a invitarla nel mio ufficio. Lei è chiaramente una persona con cui non dovrei avere nulla a che fare. Se ne vada!}{Sono molto spiacente... so che ci siamo già incontrati, ma temo di non essere stato molto saggio a invitarla nel mio ufficio. Lei è chiaramente una persona con cui non dovrei avere nulla a che fare. Se ne vada!}{}{}{}{}
+{15}{L'etichetta impone di provare a superare le nostre divergenze...}{}{5}{}{26}{re +10}
+{17}{Non credo di poter passare sopra a questa offesa...}{}{5}{}{19}{re -5}
+{18}{E:}{}{5}{}{0}{}
+{19}{Credo che farebbe meglio ad andarsene subito, signore. [Fa un cenno verso il suo mezzogre.] Un'altra parola minacciosa, e Lorham qui presente potrebbe essere costretto a dar prova della sua ferocia...}{Credo che farebbe meglio ad andarsene subito, signora. [Fa un cenno verso il suo mezzogre.] Un'altra parola minacciosa, e Lorham qui presente potrebbe essere costretto a dar prova della sua ferocia...}{}{}{}{}
+{20}{Non ce n'è bisogno. Ti prego, perdonami...}{}{5}{}{26}{re +10}
+{22}{Mi divertirò un mondo a sbudellarvi entrambi...}{}{5}{}{-5}{}
+{23}{E:}{}{5}{}{0}{}
+{24}{Che pena. Lorham, ti prego, sbarazzati di questa plebaglia...}{Che pena. Lorham, ti prego, sbarazzati di questa plebaglia...}{}{}{}{}
+{26}{[Willoughsby sembra ripensare al suo comportamento.] Ti prego, signore, perdonami le parole avventate. Con tutte le mie responsabilità qui in città, a volte dimentico come comportarmi da buon galantuomo della società...}{[Willoughsby sembra ripensare al suo comportamento.] Ti prego, signora, perdonami le parole avventate. Con tutte le mie responsabilità qui in città, a volte dimentico come comportarmi da buon galantuomo della società...}{}{}{}{}
+{27}{Mettiamoci la pietra sopra. Hai un momento per parlare?}{}{5}{me 0}{30}{re +5}
+{28}{Non ci pensare, signor Willoughsby. Posso farti qualche domanda?}{}{5}{me 1}{156}{}
+{29}{E:}{}{5}{}{0}{}
+{30}{Ma certo. Mi piace molto conversare con i miei elettori. Linfa vitale della città e via dicendo... sai qualcosa della politica qui a Tarant, giovanotto?}{Ma certo. Mi piace molto conversare con i miei elettori. Linfa vitale della città e via dicendo... sai qualcosa della politica qui a Tarant, signorina?}{}{}{}{}
+{31}{No. Potremmo parlarne?}{}{5}{}{42}{}
+{32}{Uh... no. Io non sapere cose così...}{}{-4}{}{37}{}
+{33}{E:}{}{1}{}{0}{}
+{37}{Ah... capisco. [Willoughsby sembra farsi un'idea sulle tue capacità mentali.] Forse la politica non è il suo forte, giovanotto. Oh! E guardi che ora è! Ho delle carte da sbrigare, qui. Se non le dispiace, devo congedarmi e tornare al lavoro. Buona giornata!}{Ah... capisco. [Willoughsby sembra farsi un'idea sulle tue capacità mentali.] Forse la politica non è il suo forte, signorina. Oh! E guardi che ora è! Ho delle carte da sbrigare, qui. Se non le dispiace, devo congedarmi e tornare al lavoro. Buona giornata!}{}{}{}{lf5 1}
+{38}{E:}{}{1}{}{0}{}
+{40}{Ah sì, ehm... ho davvero molto da fare, brav'uomo. Grazie per essere passato...}{Ah sì, ehm... ho davvero molto da fare, signora. Grazie per essere passata...}{}{}{}{}
+{42}{Tarant è governata dal Consiglio Industriale di Tarant, di cui sono il Presidente. Siamo un gruppo di uomini d'affari e politici che fanno leggi basate su ciò che riteniamo sia meglio sia per il futuro commerciale che [Si schiarisce la voce.] culturale della nostra bella città...}{Tarant è governata dal Consiglio Industriale di Tarant, di cui sono il Presidente. Siamo un gruppo di uomini d'affari e politici che fanno leggi basate su ciò che riteniamo sia meglio sia per il futuro commerciale che [Si schiarisce la voce.] culturale della nostra bella città...}{}{}{}{}
+{43}{Tarant è sempre stata governata così, o un tempo c'era un re?}{}{5}{}{49}{}
+{44}{E:}{}{5}{}{0}{}
+{49}{No. La monarchia... beh, come dire?... è diventata, uh, "superata" circa cinquant'anni fa. Qui a Tarant non ne parliamo molto. [Si capisce che la cosa lo mette a disagio.] Basti dire che la città è prosperata sotto il nostro nuovo sistema di governo. Conosci il Regno Unito, amico mio?}{No. La monarchia... beh, come dire?... è diventata, uh, "superata" circa cinquant'anni fa. Qui a Tarant non ne parliamo molto. [Si capisce che la cosa lo mette a disagio.] Basti dire che la città è prosperata sotto il nostro nuovo sistema di governo. Conosci il Regno Unito, amico mio?}{}{}{}{}
+{50}{No... cos'è il Regno Unito?}{}{5}{}{55}{}
+{51}{Capisco. Avrei ancora qualche domanda su Tarant...}{}{5}{}{184}{}
+{52}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{53}{E:}{}{5}{}{0}{}
+{55}{Il Regno Unito è un'alleanza di due regni principali... quelli di Tarant e Ashbury. Condividiamo risorse commerciali e forza militare. E ci sono molte città che stanno attualmente valutando di unirsi al Regno Unito. I negoziati con i futuri membri fanno parte del mio lavoro...}{Il Regno Unito è un'alleanza di due regni principali... quelli di Tarant e Ashbury. Condividiamo risorse commerciali e forza militare. E ci sono molte città che stanno attualmente valutando di unirsi al Regno Unito. I negoziati con i futuri membri fanno parte del mio lavoro...}{}{}{}{}
+{56}{Ah... Caladon ha accettato di unirsi al Regno Unificato?}{}{5}{lf3 1}{108}{lf3 0}
+{57}{Capisco. Avrei ancora qualche domanda su Tarant...}{}{5}{}{184}{}
+{58}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{59}{E:}{}{5}{}{0}{}
+{61}{Tarant ha molte industrie... siamo il fondamento della stabilità economica di Arcanum. Con Gilbert Bates qui in città, forniamo più motori a vapore e macchinari tecnologici di tutto il resto del continente messo insieme. Insieme alla ferrovia e ai nostri cantieri navali, controlliamo la parte del leone nell'esportazione di prodotti e risorse per tutto l'Arcanum...}{Tarant ha molte industrie... siamo il fondamento della stabilità economica di Arcanum. Con Gilbert Bates qui in città, forniamo più motori a vapore e macchinari tecnologici di tutto il resto del continente messo insieme. Insieme alla ferrovia e ai nostri cantieri navali, controlliamo la parte del leone nell'esportazione di prodotti e risorse per tutto l'Arcanum...}{}{}{}{}
+{62}{Non c'è forse città che possa rivaleggiare con Tarant?}{}{5}{}{64}{}
+{64}{Certamente no! Siamo superiori in ogni aspetto del commercio! Beh... [Abbassa la voce, sporgendosi verso di te.] ...suppongo che SI POTREBBE menzionare Caladon. Solo di passaggio, sia chiaro! Sono un regno arrivista, nient'altro...}{Certamente no! Siamo superiori in ogni aspetto del commercio! Beh... [Abbassa la voce, sporgendosi verso di te.] ...suppongo che SI POTREBBE menzionare Caladon. Solo di passaggio, sia chiaro! Sono un regno arrivista, nient'altro...}{}{}{}{}
+{65}{Capisco. Magari ancora qualche domanda su Tarant?}{}{5}{}{184}{}
+{66}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{67}{E:}{}{5}{}{0}{}
+{69}{Oh... abbiamo molti problemi qui a Tarant. L'aumento della criminalità nel Budello è uno di questi. Sto prendendo... uh, misure personali... per alleviare il problema. C'è anche una crescente popolazione di orchi e mezzorchi qui a Tarant... hanno creato SINDACATI [Sputa fuori il nome.] e hanno causato un generale malcontento tra i lavoratori della città...}{Oh... abbiamo molti problemi qui a Tarant. L'aumento della criminalità nel Budello è uno di questi. Sto prendendo... uh, misure personali... per alleviare il problema. C'è anche una crescente popolazione di orchi e mezzorchi qui a Tarant... hanno creato SINDACATI [Sputa fuori il nome.] e hanno causato un generale malcontento tra i lavoratori della città...}{}{}{}{}
+{70}{Quali "misure personali" stai prendendo nel Budello?}{}{5}{}{76}{}
+{71}{Cosa hanno fatto i sindacati?}{}{5}{}{85}{}
+{72}{Forse qualche altra domanda su Tarant?}{}{5}{}{184}{}
+{73}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{74}{E:}{}{5}{}{0}{}
+{76}{[Si schiarisce la voce, con l'aria di chi pensa di aver detto troppo.] Oh, niente. Dimentichiamoci che l'abbia detto...}{[Si schiarisce la voce, con l'aria di chi pensa di aver detto troppo.] Oh, niente. Dimentichiamoci che l'abbia detto...}{}{}{}{}
+{77}{Suvvia, vecchio mio, Willoughsby. [Occhiolino.] Puoi fidarti di me...}{}{5}{ch 8, lf2 0}{90}{lf2 1}
+{78}{Suvvia, vecchio mio, Willoughsby. [Occhiolino.] Puoi fidarti di me...}{}{5}{ch -7, lf2 0}{99}{lf2 1}
+{80}{D'accordo... e i sindacati? Che cosa hanno fatto?}{}{5}{}{85}{}
+{81}{Forse qualche altra domanda su Tarant?}{}{5}{}{184}{}
+{82}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{83}{E:}{}{5}{}{0}{}
+{85}{I sindacati? Oh, non hanno fatto altro che portare l'efficienza manifatturiera a un arresto improvviso! Sempre con le loro proteste e i loro diritti uguali! Nessuno di loro apprezza più una giornata di lavoro decente!}{I sindacati? Oh, non hanno fatto altro che portare l'efficienza manifatturiera a un arresto improvviso! Sempre con le loro proteste e i loro diritti uguali! Nessuno di loro apprezza più una giornata di lavoro decente!}{}{}{}{}
+{86}{Forse qualche altra domanda su Tarant?}{}{5}{}{184}{}
+{87}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{88}{E:}{}{5}{}{0}{}
+{90}{[Ridacchia, ricambiando l'occhiolino.] Sììì, forse sei il tipo di ragazzo in cui posso riporre la mia fiducia. Ho un uomo che lavora per me... Sebastian è il suo nome. L'ho assoldato per, uh, sbrigare faccende nel Budello. Se sei il tipo di uomo interessato ad aiutare in questo genere di cose, bevi qualcosa da Caleb Malloy, nel Budello. Di solito si aggira lì intorno...}{[Ridacchia, ricambiando l'occhiolino.] Sììì, forse sei qualcuno a cui posso confidare i miei segreti. Ho un uomo che lavora per me... Sebastian è il suo nome. L'ho assoldato per, uh, sbrigare faccende nel Budello. Se sei il tipo di donna interessata ad aiutare in questo genere di cose, bevi qualcosa da Caleb Malloy, nel Budello. Di solito si aggira lì intorno...}{}{}{}{ru 2139}
+{91}{Forse qualche altra domanda su Tarant?}{}{5}{}{184}{}
+{92}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{93}{E:}{}{5}{}{0}{}
+{99}{[Sembra non convinto.] Come ho detto, preferirei non parlarne...}{[Sembra non convinto.] Mi dispiace, signora. Non è il tipo di cose in cui coinvolgerei una signora...}{}{}{}{}
+{100}{Forse qualche altra domanda su Tarant?}{}{5}{}{184}{}
+{101}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{102}{E:}{}{5}{}{0}{}
+{104}{Il mio lavoro? Oh... ho molte responsabilità in quanto presidente del Consiglio Industriale e proprietario delle mie considerevoli imprese. Ultimamente, ho seguito i negoziati con Caladon. Caladon, vedi, sta valutando di entrare a far parte del Regno Unito...}{Il mio lavoro? Oh... ho molte responsabilità in quanto presidente del Consiglio Industriale e proprietario delle mie considerevoli imprese. Ultimamente, ho seguito i negoziati con Caladon. Caladon, vedi, sta valutando di entrare a far parte del Regno Unito...}{}{}{}{lf3 1}
+{105}{Cos'è il Regno Unito?}{}{5}{}{55}{}
+{106}{Davvero? Hanno già accettato di farlo?}{}{5}{}{108}{}
+{108}{No... ci siamo scontrati con un ostacolo nei negoziati e non sappiamo bene cosa fare... abbiamo disperatamente bisogno di un abile diplomatico che si rivolga ai consiglieri del Re con le nostre ultime proposte e si assicuri che la loro decisione sia di raccomandare a Caladon di unirsi a noi. Facciamo fatica a trovare un uomo con le capacità per farlo con successo...}{No... ci siamo scontrati con un ostacolo nei negoziati e non sappiamo bene cosa fare... abbiamo disperatamente bisogno di un abile diplomatico che si rivolga ai consiglieri del Re con le nostre ultime proposte e si assicuri che la loro decisione sia di raccomandare a Caladon di unirsi a noi. Facciamo fatica a trovare una persona con le capacità per farlo con successo...}{}{}{}{lf7 1, qu1098 1}
+{109}{Mmmm. Potrei essere la persona che sta cercando...}{}{5}{qu1076 4, ps 20, tr  11 2, tr 11 -2}{128}{}
+{110}{Mmmm. Potrei essere la persona che sta cercando...}{}{5}{qb1076 3, ps 20, tr  11 2, tr 11 -2}{122}{}
+{111}{Mmmm. Potrei essere la persona che sta cercando...}{}{5}{ps 20, tr 11 -1}{117}{}
+{112}{Mmmm. Potrei essere la persona che sta cercando...}{}{5}{ps -19}{117}{}
+{113}{Forse qualche altra domanda su Tarant?}{}{5}{}{184}{}
+{114}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{115}{E:}{}{5}{}{0}{}
+{117}{[Ti osserva un momento.] No, non credo che tu sia l'uomo che stiamo cercando. Questo compito richiederà il mediatore più abile e, senza offesa, ma non credo proprio che le tue capacità di persuasione siano ancora all'altezza. Questo lavoro richiederà un negoziatore esperto con le MASSIME capacità, vedi...}{[Ti osserva un momento.] No, non credo che tu sia l'uomo che stiamo cercando. Questo compito richiederà il mediatore più abile e, senza offesa, ma non credo proprio che le tue capacità di persuasione siano ancora all'altezza. Questo lavoro richiederà un negoziatore esperto con le MASSIME capacità, vedi...}{}{}{}{gf2217 1}
+{118}{Ancora qualche domanda su Tarant...}{}{5}{}{184}{}
+{119}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{120}{E:}{}{5}{}{0}{}
+{122}{Mmmm. Forse lei potrebbe essere l'uomo che stiamo cercando. Non sottolineerò mai abbastanza la delicatezza di questi negoziati... la persona che sceglieremo dovrà conoscere a fondo tutte le questioni coinvolte, oltre a essere esperta nell'arte della mediazione e del compromesso. Ritiene di possedere le qualità necessarie, amico mio?}{Mmmm. Forse lei potrebbe essere la donna che stiamo cercando. Non sottolineerò mai abbastanza la delicatezza di questi negoziati... la persona che sceglieremo dovrà conoscere a fondo tutte le questioni coinvolte, oltre a essere esperta nell'arte della mediazione e del compromesso. Ritiene di possedere le qualità necessarie, amica mia?}{}{}{}{}
+{123}{Confido di essere all'altezza del compito. Che cosa bisogna fare?}{}{5}{}{138}{}
+{124}{Ancora qualche domanda su Tarant, per favore...}{}{5}{}{156}{}
+{125}{Ancora qualche domanda generale...}{}{5}{}{184}{}
+{126}{E:}{}{5}{}{0}{}
+{128}{Sai... pensavo di averti riconosciuto. È giunta voce da Ashbury riguardo al tuo discorso sulla costruzione di quel monumento. Hai avuto successo, vero? Immaginavo. Potresti essere proprio l'uomo che stiamo cercando. Non sottolineerò mai abbastanza la delicatezza di questi negoziati... l'individuo che sceglieremo deve essere ferrato su tutte le questioni in gioco...}{Sai... pensavo di averti riconosciuto. È giunta voce da Ashbury riguardo al tuo discorso sulla costruzione di quel monumento. Hai avuto successo, vero? Immaginavo. Potresti essere proprio la donna che stiamo cercando. Non sottolineerò mai abbastanza la delicatezza di questi negoziati... l'individuo che sceglieremo deve essere ferrato su tutte le questioni in gioco...}{}{}{}{}
+{129}{Confido di essere all'altezza del compito. Che cosa bisogna fare?}{}{5}{}{138}{}
+{130}{Ancora qualche domanda su Tarant...}{}{5}{}{156}{}
+{131}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{132}{E:}{}{5}{}{0}{}
+{138}{Capisco. Ebbene, forse manderò lei, se accetta le mie condizioni. Le sarà corrisposta una somma commisurata alla sua prestazione, qualora riesca effettivamente a convincere i consiglieri del Re ad accettare l'ingresso nel Regno Unificato. Se riterrò soddisfacente il suo operato, la addestrerò anche per diventare Maestro nelle arti della persuasione...}{Capisco. Ebbene, forse manderò lei, se accetta le mie condizioni. Le sarà corrisposta una somma commisurata alla sua prestazione, qualora riesca effettivamente a convincere i consiglieri del Re ad accettare l'ingresso nel Regno Unificato. Se riterrò soddisfacente il suo operato, la addestrerò anche per diventare Maestro nelle arti della persuasione...}{}{}{}{}
+{139}{E come verrà valutata la mia 'prestazione', signore?}{}{5}{}{141}{}
+{141}{Beh, in ogni negoziato c'è un compromesso. Ti verrà consegnato un dossier che delinea gli articoli di adesione al Regno Unito. Meno dovrai scendere a compromessi su quegli articoli, più verrai pagato. Siamo intesi?}{Beh, in ogni negoziato c'è un compromesso. Ti verrà consegnato un dossier che delinea gli articoli di adesione al Regno Unito. Meno dovrai scendere a compromessi su quegli articoli, più verrai pagato. Siamo intesi?}{}{}{}{}
+{142}{Fatto...}{}{5}{}{147}{qu1098 2, gf2217 0}
+{143}{Forse. Ho altre domande su Tarant...}{}{5}{}{184}{}
+{144}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{145}{E:}{}{5}{}{0}{}
+{147}{Sono lieto che abbia accettato. Si rechi a Caladon... quando arriverà lì, incontrerà fuori dal Castello Reale un uomo di nome Renard. Sarà lui a consigliarla poco prima dei negoziati.}{Sono lieto che abbia accettato. Si rechi a Caladon... quando arriverà lì, incontrerà fuori dal Castello Reale un uomo di nome Renard. Sarà lui a consigliarla poco prima dei negoziati.}{}{}{}{ru 2140}
+{148}{C'è altro?}{}{5}{}{151}{}
+{151}{Ecco il dossier di cui le parlavo. Lo legga attentamente... dovrà conoscerlo alla perfezione prima dell'incontro con i consiglieri del Re. Renard le dirà dove incontrarmi una volta conclusi i negoziati. E ricordi... queste trattative sono molto delicate. Non ne parli con NESSUNO... inteso?}{Ecco il dossier di cui le parlavo. Lo legga attentamente... dovrà conoscerlo alla perfezione prima dell'incontro con i consiglieri del Re. Renard le dirà dove incontrarmi una volta conclusi i negoziati. E ricordi... queste trattative sono molto delicate. Non ne parli con NESSUNO... inteso?}{}{}{}{gf2221 1, in -5228}
+{152}{Sì, certo. Ho altre domande su Tarant...}{}{5}{}{184}{}
+{153}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{154}{E:}{}{5}{}{0}{}
+{156}{Certamente. Come posso esservi utile...?}{Certamente. Come posso esservi utile...?}{}{}{}{}
+{158}{Hai detto di essere il Presidente del Consiglio Industriale di Tarant?}{}{5}{lf4 0}{42}{lf4 1}
+{159}{Avrei qualche domanda su Tarant...}{}{5}{lf4 1}{184}{}
+{160}{Mi chiedevo se volesse riconsiderarmi per i negoziati?}{}{5}{qu1076 4, ps 20, tr 11 2, tr 11 -2, qu1098 1}{128}{}
+{161}{Mi chiedevo se volesse riconsiderarmi per i negoziati?}{}{5}{qb1076 3, ps 20, tr 11 2, tr 11 -2, qu1098 1}{122}{}
+{162}{Mi chiedevo se volesse riconsiderarmi per i negoziati?}{}{5}{ps 20, tr 11 -1, lf7 1, qu1098 1}{117}{}
+{163}{Mi chiedevo se volesse riconsiderarmi per i negoziati?}{}{5}{ps -19, lf7 1, qu1098 1}{117}{}
+{165}{Devo ancora mediare i negoziati con Caladon...}{}{5}{qu1098 2}{175}{}
+{166}{E:}{}{1}{}{0}{}
+{175}{Beh, ti consiglio di arrivarci il prima possibile. Odio l'idea che il Regno Unito perda Caladon a causa del tuo atteggiamento negligente...}{Beh, ti consiglio di arrivarci il prima possibile. Odio l'idea che il Regno Unito perda Caladon a causa del tuo atteggiamento negligente...}{}{}{}{}
+{176}{E:}{}{5}{}{0}{}
+{184}{Di cosa vorresti sapere?}{Di cosa vorresti sapere?}{}{}{}{}
+{185}{Che tipo di governo ha Tarant?}{}{5}{}{42}{}
+{186}{Quali sono le principali industrie a Tarant?}{}{5}{}{61}{}
+{187}{Quali sono, secondo te, i problemi principali a Tarant?}{}{5}{}{69}{}
+{188}{In cosa consiste il tuo lavoro, signor Willoughsby?}{}{5}{}{104}{}
+{189}{Ancora qualche domanda generale...}{}{5}{}{156}{}
+{191}{Cosa? Di cosa state parlando?}{Cosa? Di cosa state parlando?}{}{}{}{}
+{192}{Mi è stato avvicinato da un uomo di nome Jenks... [Glielo racconti.]}{}{5}{gf2755 0}{194}{}
+{193}{Un uomo chiamato Jenks avvicinato me, ma io ucciso lui... [Raccontaglielo.]}{}{5}{gf2755 1}{205}{}
+{194}{Per tutti i diavoli! Hai fatto la cosa giusta, ragazzo mio! Dov'è questo Jenks?}{Per tutti i diavoli! Ha fatto la cosa giusta, signora! Dov'è questo Jenks?}{}{}{}{}
+{195}{Proprio qui fuori all'angolo...}{}{5}{}{197}{}
+{197}{Lorham! Va' a occuparti di questo traditore! Non possiamo permettere che accada!}{Lorham! Va' a occuparti di questo traditore! Non possiamo permettere che accada!}{}{}{}{}
+{198}{Molto bene, signore...}{}{5}{}{-2}{}
+{200}{Tarant ti ringrazia, amico mio! Ci hai reso un grande servizio. Lorham farà in modo che tutto questo non porti a nulla. Ora... c'è qualcos'altro in cui posso aiutarti?}{Tarant ti ringrazia, amico mio! Ci hai reso un grande servizio. Lorham farà in modo che tutto questo non porti a nulla. Ora... c'è qualcos'altro in cui posso aiutarti?}{}{}{}{}
+{201}{K:}{}{1}{}{156}{}
+{202}{E:}{}{1}{}{0}{}
+{205}{Ah! Ben fatto, ragazzo mio! Tarant apprezza i tuoi sforzi! Ecco, prendi questa piccola donazione in segno della nostra gratitudine! [Ti porge 500 monete d'oro.]}{Ah! Ben fatto, signorina! Tarant apprezza i suoi sforzi! Ecco, prenda questa piccola donazione in segno della nostra gratitudine! [Ti porge 500 monete d'oro.]}{}{}{}{$$500}
+{206}{Non ci pensare, vecchio mio Willoughsby. Qualche altra domanda...}{}{5}{}{156}{}
+{207}{E:}{}{1}{}{0}{}

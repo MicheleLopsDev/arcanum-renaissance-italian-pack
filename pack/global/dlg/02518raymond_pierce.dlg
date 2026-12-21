@@ -1,0 +1,120 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{ta -69, ma -69}{71}{}
+{3}{T:9, 11, 12}{}{1}{ta -69, ma -69}{71}{}
+{4}{Che genere di merce trattate qui?}{}{5}{re 41}{86}{}
+{5}{Che tu tenuto per me comprare?}{}{-4}{re 41}{86}{}
+{6}{Questo era fuori luogo.}{}{5}{re -40, ta -69, ma -69}{80}{}
+{7}{Salute, signore.}{}{5}{re 41, me0, ma 70}{29}{}
+{8}{È stato scortese!}{}{5}{re -40, me0, ma 70}{40}{}
+{9}{Saluti, signor Pierce.}{}{5}{re 41, me1, ma 70}{35}{}
+{10}{Siete sempre così scortese quando entrano i clienti, signor Pierce?}{}{5}{re -40, me1, ma 70}{46}{}
+{11}{Salute, signore.}{}{5}{re 41, me0, ta 70}{50}{}
+{12}{È stato scortese!}{}{5}{re -40, me0, ta 70}{56}{}
+{13}{Saluti, signor Pierce.}{}{5}{re 41, me1, ta 70}{61}{}
+{14}{Siete sempre così scortese quando entrano i clienti, signor Pierce?}{}{5}{re -40, me1, ta 70}{67}{}
+{15}{Potete fabbricarmi degli occhiali su misura, signor Pierce?}{}{5}{lf1 1, gf1035 1}{100}{}
+{16}{Uh... Me volè roba da occhio fatta.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{17}{Sono venuto per gli occhiali, signor Pierce.}{}{5}{lf2 1}{118}{}
+{18}{Uh... Loro pronti?}{}{-4}{lf2 1}{118}{}
+{19}{Che cattivo.}{}{-4}{re -40, ta -69, ma -69}{80}{}
+{20}{Uh... Ciao.}{}{-4}{re 41, me0, ma 70}{29}{}
+{21}{Che cattivo.}{}{-4}{re -40, me0, ma 70}{40}{}
+{22}{Uh... Ciao Mesciare Peers.}{}{-4}{re 41, me1, ma 70}{35}{}
+{23}{Uh... Mesciare Peers vol dire sempre?}{}{-4}{re -40, me1, ma 70}{46}{}
+{24}{Uh... Ciao.}{}{-4}{re 41, me0, ta 70}{50}{}
+{25}{Che cattivo.}{}{-4}{re -40, me0, ta 70}{56}{}
+{26}{Uh... Ciao Mesciare Peers.}{}{-4}{re 41, me1, ta 70}{61}{}
+{27}{Uh... Mesciare Peers vol dire sempre?}{}{-4}{re -40, me1, ta 70}{67}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Ahh... Un potente mago. Sono lieto di fare la vostra conoscenza, signore. In cosa posso esservi utile in questa splendida giornata?}{Ahh... Una potente maga. Sono lieto di fare la vostra conoscenza, signora. In cosa posso esservi utile in questa splendida giornata?}{}{}{}{}
+{30}{T:9, 11, 12}{}{1}{}{71}{}
+{31}{Che genere di merce trattate qui?}{}{5}{lf1 0}{86}{}
+{32}{Che tu qua per me da comprare?}{}{-4}{lf1 0}{86}{}
+{33}{B:}{}{1}{}{71}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{In cosa posso aiutarvi oggi, @pcname@?}{In cosa posso aiutarvi oggi, @pcname@?}{}{}{}{}
+{36}{T:9, 11, 12}{}{1}{}{71}{}
+{37}{B:}{}{1}{}{71}{}
+{38}{C:}{}{1}{}{71}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Mio Dio! Perdonate la mia scortesia, grande maga. Dapprima non avevo percepito il vostro potere. In cosa posso esservi utile in questa splendida giornata?}{Mio Dio! Perdonate la mia scortesia, grande maga. Dapprima non avevo percepito il vostro potere. In cosa posso esservi utile in questa splendida giornata?}{}{}{}{}
+{41}{T:9, 11, 12}{}{1}{}{71}{}
+{42}{Che genere di merce trattate qui?}{}{5}{lf1 0}{86}{}
+{43}{Che tu qua per me da comprare?}{}{-4}{lf1 0}{86}{}
+{44}{B:}{}{1}{}{71}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Oh! Le mie scuse. A volte i miei pregiudizi hanno la meglio su di me. Perdonate la mia scortesia, @pcname@. Eravate interessata a qualcosa di speciale oggi?}{Oh! Le mie scuse. A volte i miei pregiudizi hanno la meglio su di me. Perdonate la mia scortesia, @pcname@. Eravate interessata a qualcosa di speciale oggi?}{}{}{}{}
+{47}{T:9, 11, 12}{}{1}{}{71}{}
+{48}{B:}{}{1}{}{71}{}
+{49}{E:}{}{1}{}{0}{}
+{50}{Ahh... Avete l'aria di un potente tecnologo. Sono lieto di fare la vostra conoscenza, signore. In cosa posso esservi utile in questa splendida giornata?}{Ahh... Avete l'aria di un potente tecnologo. Sono lieto di fare la vostra conoscenza, signora. In cosa posso esservi utile in questa splendida giornata?}{}{}{}{}
+{51}{T:9, 11, 12}{}{1}{}{71}{}
+{52}{Che genere di merce trattate qui?}{}{5}{lf1 0}{86}{}
+{53}{Che tu qua per me da comprare?}{}{-4}{lf1 0}{86}{}
+{54}{B:}{}{1}{}{71}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{In cosa posso aiutarvi oggi, @pcname@?}{In cosa posso aiutarvi oggi, @pcname@?}{}{}{}{}
+{57}{T:9, 11, 12}{}{1}{}{71}{}
+{58}{B:}{}{1}{}{71}{}
+{59}{C:}{}{1}{}{71}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{Mio Dio! Perdonate la mia scortesia... Hmmm. Sembrate un tecnologo molto esperto. È un piacere conoscervi. In cosa posso esservi utile in questa splendida giornata?}{Mio Dio! Perdonate la mia scortesia... Hmmm. Sembrate un tecnologo molto esperto. È un piacere conoscervi. In cosa posso esservi utile in questa splendida giornata?}{}{}{}{}
+{62}{T:9, 11, 12}{}{1}{}{71}{}
+{63}{Che genere di merce trattate qui?}{}{5}{lf1 0}{86}{}
+{64}{Che tu qua per me da comprare?}{}{-4}{lf1 0}{86}{}
+{65}{B:}{}{1}{}{71}{}
+{66}{E:}{}{1}{}{0}{}
+{67}{Oh! A volte i miei pregiudizi hanno la meglio su di me. Perdonate la mia scortesia, @pcname@. Eravate interessato a qualcosa di speciale oggi?}{Oh! A volte i miei pregiudizi hanno la meglio su di me. Perdonate la mia scortesia, @pcname@. Eravate interessato a qualcosa di speciale oggi?}{}{}{}{}
+{68}{T:9, 11, 12}{}{1}{}{71}{}
+{69}{B:}{}{1}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{72}{T:9, 11, 12}{}{1}{}{71}{}
+{73}{C:}{}{1}{}{71}{}
+{74}{B:}{}{1}{}{71}{}
+{75}{Che genere di merce trattate qui?}{}{5}{lf1 0}{93}{}
+{76}{Che tu qua per me da comprare?}{}{-4}{lf1 0}{93}{}
+{77}{Potete fabbricarmi degli occhiali su misura, signor Pierce?}{}{5}{lf1 1, gf1035 1}{100}{}
+{78}{Uh... Me volè roba da occhio fatta.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{Che volete?}{Che volete?}{}{}{}{}
+{81}{T:9, 11, 12}{}{1}{}{71}{}
+{82}{B:}{}{1}{}{71}{}
+{83}{Che genere di merce trattate qui?}{}{5}{lf1 0}{93}{}
+{84}{Che tu qua per me da comprare?}{}{-4}{lf1 0}{93}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Oh, le mie abilità sono una vera specialità, signore! Vedete, realizzo strumenti ottici di qualità che migliorano la vista. Ho diversi paia di occhiali pronti al momento. Sentitevi libero di esaminarli. Potete constatare voi stesso che sono del massimo livello. E ricordate, se mai doveste aver bisogno di un paio, sono pienamente capace di preparare occhiali su misura.}{Oh, le mie abilità sono una vera specialità, signora! Vedete, realizzo strumenti ottici di qualità che migliorano la vostra vista. Ho diverse paia di occhiali pronte al momento. Sentitevi libera di esaminarli. Potete constatare voi stessa che sono del massimo livello. E ricordate, se doveste mai aver bisogno di un paio, sono pienamente capace di preparare occhiali su misura.}{}{}{}{lf1 1}
+{87}{T:9, 11, 12}{}{1}{}{71}{}
+{88}{C:}{}{1}{}{71}{}
+{89}{B:}{}{1}{}{71}{}
+{90}{Potete fabbricarmi degli occhiali su misura, signor Pierce?}{}{5}{lf1 1, gf1035 1}{100}{}
+{91}{Uh... Me volè roba da occhio fatta.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Oh, le mie abilità sono una vera specialità, signore! Vedete, realizzo strumenti ottici di qualità che migliorano la vista. Sono persino in grado di preparare occhiali su misura per chi ne ha bisogno. Ho diversi paia di occhiali pronti al momento. Potete guardarli, ma non toccateli! Sono certo che non abbiate i mezzi per pagare articoli di tale specialità!}{Oh, le mie abilità sono una vera specialità, signora! Vedete, realizzo strumenti ottici di qualità che migliorano la vostra vista. Sono persino capace di preparare occhiali su misura, per chi ne ha bisogno. Ho diverse paia di occhiali pronte al momento. Potete guardarli, ma non toccate! Sono ben sicuro che siate sprovvista dei mezzi per pagare articoli di tale specialità!}{}{}{}{lf1 1}
+{94}{T:9, 11, 12}{}{1}{}{71}{}
+{95}{C:}{}{1}{}{71}{}
+{96}{B:}{}{1}{}{71}{}
+{97}{Potete fabbricarmi degli occhiali su misura, signor Pierce?}{}{5}{lf1 1, gf1035 1}{100}{}
+{98}{Uh... Me volè roba da occhio fatta.}{}{-4}{lf1 1, gf1035 1}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Occhiali su misura? Oh, sì, signore! Sono perfettamente in grado di realizzare simili articoli. Quali sono le vostre necessità, se posso chiedere?}{Occhiali su misura? Oh, sì, signora! Sono perfettamente in grado di realizzare simili articoli. Quali sono le vostre necessità, se posso chiedere?}{}{}{}{}
+{101}{Mi serve un paio in cristallo di kathorin.}{}{5}{}{104}{}
+{102}{Uh... Bisogno vetro de cristo kathoreen.}{}{-4}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Ebbene. Non capita spesso che mi venga chiesto un simile paio... Ma sì. Posso fabbricarli. Tuttavia è un compito delicato, lavorare con il cristallo di kathorin. Dovrò chiedervi 1000 monete per un simile paio e dovrete fornire voi il cristallo, naturalmente. Inoltre, terrò per me gli eventuali frammenti di cristallo rimanenti. Per voi questi termini sono accettabili?}{Ebbene. Non capita spesso che mi venga chiesto un simile paio... Ma sì. Posso fabbricarli. Tuttavia è un compito delicato, lavorare con il cristallo di kathorin. Dovrò chiedervi 1000 monete per un simile paio e dovrete fornire voi il cristallo, naturalmente. Inoltre, terrò per me gli eventuali frammenti di cristallo rimanenti. Per voi questi termini sono accettabili?}{}{}{}{}
+{105}{È accettabile. Ecco la moneta e il cristallo.}{}{5}{$$1000, in5693}{112}{$$-1000, in5693}
+{106}{Uh... Okay. Ecco. Me preso moneta. Me preso pure cristo.}{}{-4}{$$1000, in5693}{112}{$$-1000, in5693}
+{107}{Tornerò più tardi con la moneta.}{}{5}{$$-999}{0}{}
+{108}{Uh... Me prende moneta. Torna.}{}{-4}{$$-999}{0}{}
+{109}{Tornerò presto con il cristallo. Grazie.}{}{5}{in-5693}{0}{}
+{110}{Uh... Me prende cristo. Me torna.}{}{-4}{in-5693}{0}{}
+{111}{F:}{}{1}{}{0}{}
+{112}{Ottimo. Ottimo... [Fa una pausa per un momento, riflettendo.] Non dovrebbe volerci molto. Vi prego di attendere qui per loro.}{Ottimo. Ottimo... [Fa una pausa per un momento, riflettendo.] Non dovrebbe volerci molto. Vi prego di attendere qui per loro.}{}{}{}{}
+{113}{[attendi]}{}{1}{}{115}{}
+{114}{E:}{}{1}{}{0}{lf2 1}
+{115}{[Si dà da fare, intagliando con cura il cristallo, plasmandolo lentamente in un paio di lenti e montandoli nelle montature di occhiali che aveva in scorta.]}{[Si dà da fare, intagliando con cura il cristallo, plasmandolo lentamente in un paio di lenti e montandoli nelle montature di occhiali che aveva in scorta.]}{}{}{}{}
+{116}{[attendi]}{}{1}{}{118}{}
+{117}{E:}{}{1}{}{0}{lf2 1}
+{118}{Ah, sì. Eccolì. Un'ottima coppia, se è per questo.}{Ah, sì. Eccolì. Un'ottima coppia, se è per questo.}{}{}{}{}
+{119}{Grazie, signor Pierce.}{}{5}{}{-2}{}
+{120}{Graziie Mesciare Peers.}{}{-4}{}{-2}{}

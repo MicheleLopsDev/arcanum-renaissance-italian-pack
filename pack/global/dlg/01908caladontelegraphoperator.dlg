@@ -1,0 +1,61 @@
+{1}{Come possiamo aiutarvi oggi qui all'Ufficio Telegrafico di Caladon? Vi piacerebbe forse inviare un telegramma?}{Come possiamo aiutarvi oggi qui all'Ufficio Telegrafico di Caladon? Vi piacerebbe forse inviare un telegramma?}{}{}{}{ }
+{2}{Voglio inviare un telegramma al Prof. Eakins presso l'Università di Tarant.}{}{5}{gf2214 1, gf2385 1, gf2480 0, gf2736 0, qu1103 0}{10}{ }
+{8}{Io non serve aiuto. Ciao.}{}{-4}{}{0}{ }
+{9}{Oggi no, grazie.}{}{5}{}{0}{ }
+{10}{[Mescola alcune carte.] Vediamo un po'... saranno 5 monete. Vi sta bene?}{[Mescola alcune carte.] Vediamo un po'... saranno 5 monete. Vi sta bene?}{}{}{}{ }
+{11}{Sì. Eccole qui. [Dategli le monete.]}{}{5}{$$5}{20}{$$-5 }
+{13}{Sono un bel po' a corto di questa cifra.}{}{5}{$$-5}{0}{fl 30}
+{19}{Forse un'altra volta. Buona giornata.}{}{5}{}{0}{ }
+{20}{Cosa volete che dica questo telegramma?}{Cosa volete che dica questo telegramma?}{}{}{}{lf1 1 }
+{21}{L'anamelach è libero. Si prega di consigliare il metodo per fermarlo.}{}{5}{re41}{110}{gf2378 1 }
+{22}{L'anamelach è libero. Si prega di consigliare il metodo per fermarlo.}{}{5}{re-40}{115}{gf2378 1 }
+{30}{Per favore, tornate quando potrete pagare il telegramma. Buona giornata.}{Per favore, tornate quando potrete pagare il telegramma. Buona giornata.}{}{}{}{ }
+{40}{Che cosa potete volere dall'Ufficio Telegrafico? Di certo non ho nulla per qualcuno della vostra... classe.}{Che cosa potete volere dall'Ufficio Telegrafico? Di certo non ho nulla per qualcuno della vostra... classe.}{}{}{}{ }
+{41}{Devo inviare un telegramma al Prof. Eakins presso l'Università di Tarant.}{}{5}{gf2214 1, gf2385 1, ch-13, gf2480 0, gf2736 0, qu1103 0}{49}{ }
+{43}{Devo inviare un telegramma al Prof. Eakins presso l'Università di Tarant.}{}{5}{gf2214 1, gf2385 1, ch14, gf2480 0, gf2736 0, qu1103 0}{70}{re50 }
+{44}{Potrei avere qualcosa per te: un bel calcio ben assestato in testa.}{}{5}{}{80}{re-10 }
+{48}{E:}{}{1}{}{0}{ }
+{49}{[Mescola alcune carte e vi guarda con sospetto.] Vi costerà 15 monete. Immagino che non siate più interessati ora che conoscete il costo.}{[Mescola alcune carte e vi guarda con sospetto.] Vi costerà 15 monete. Immagino che non siate più interessati ora che conoscete il costo.}{}{}{}{ }
+{50}{Va bene, ecco qua. [Gli dai le monete.]}{}{5}{$$15}{20}{$$-15}
+{52}{Sono un bel po' a corto di questa cifra.}{}{5}{$$-2}{0}{fl 69}
+{58}{E:}{}{1}{}{0}{ }
+{69}{Perché state perdendo il mio tempo, allora? Sapevo che non avevate affari da sbrigare qui.}{Perché state perdendo il mio tempo, allora? Sapevo che non avevate affari da sbrigare qui.}{}{}{}{ }
+{70}{Oh, per favore scusatemi, signore. Vi avevo scambiato per qualcuno delle classi inferiori. Spero possiate perdonare la mia impertinenza. [Mischia alcune carte.] Vi costerà... beh, alla luce della mia scortesia, diciamo pure che per voi sarà gratis.}{Oh, per favore scusatemi, signora. Vi avevo scambiata per qualcuno delle classi inferiori. Spero possiate perdonare la mia impertinenza. [Mischia alcune carte.] Vi costerà... beh, alla luce della mia scortesia, diciamo pure che per voi sarà gratis.}{}{}{}{ }
+{71}{Grazie.}{}{5}{}{20}{ }
+{75}{Grazie, tornate presto.}{Grazie, tornate presto.}{}{}{}{ }
+{80}{Non trovo affatto divertente ciò che passa per umorismo tra voi villani. Vi consiglio di andarvene.}{Non trovo affatto divertente ciò che passa per umorismo tra voi villani. Vi consiglio di andarvene.}{}{}{}{ }
+{81}{Dopo che avrò inviato un telegramma al Prof. Eakins presso l'Università di Tarant.}{}{5}{gf2214 1, gf2385 1, gf2480 0, gf2736 0, qu1103 0}{90}{ }
+{82}{Dopo aver posto fine alla tua misera vita.}{}{5}{}{0}{fl 85 ,co}
+{84}{E:}{}{5}{}{0}{ }
+{85}{Guardie!}{Guardie!}{}{}{}{ }
+{90}{[Mescola alcune carte e vi guarda con sospetto.] Vi costerà 25 monete. Immagino che non siate più interessati ora che conoscete il costo.}{[Mescola alcune carte e vi guarda con sospetto.] Vi costerà 25 monete. Immagino che non siate più interessati ora che conoscete il costo.}{}{}{}{ }
+{91}{Va bene, ecco qua. [Gli dai le monete.]}{}{5}{$$25}{20}{$$-25 }
+{92}{Sono un bel po' a corto di questa cifra.}{}{5}{$$-25}{0}{fl 69}
+{93}{È ridicolo!}{}{5}{}{100}{ }
+{99}{E:}{}{5}{}{0}{ }
+{100}{Forse in futuro baderete alle vostre maniere se volete pagare un prezzo ragionevole per i telegrammi nel MIO ufficio.}{Forse in futuro baderete alle vostre maniere se volete pagare un prezzo ragionevole per i telegrammi nel MIO ufficio.}{}{}{}{ }
+{101}{Va bene, ecco qua. [Gli dai le monete.]}{}{5}{$$25}{20}{$$-25 }
+{102}{Sono un bel po' a corto di questa cifra.}{}{5}{$$-25}{0}{fl 69}
+{103}{Mi sono stancato di te. Adesso morirai.}{}{5}{}{0}{fl 85 ,co}
+{109}{E:}{}{5}{}{0}{ }
+{110}{Invierò questo messaggio con la massima urgenza, siete pregato di passare più tardi per una risposta. Buona giornata.}{Invierò questo messaggio con la massima urgenza, siete pregato di passare più tardi per una risposta. Buona giornata.}{}{}{}{ }
+{111}{E:}{}{1}{}{-8}{ }
+{115}{Invierò questo messaggio con la massima urgenza. Qualsiasi cosa pur di levarvi dai piedi dal mio ufficio. Potete passare più tardi per una risposta, ma non riesco a immaginare un professore di Tarant che dia riscontro a un messaggio proveniente da uno come voi. Buona giornata.}{Invierò questo messaggio con la massima urgenza. Qualsiasi cosa pur di levarvi dai piedi dal mio ufficio. Potete passare più tardi per una risposta, ma non riesco a immaginare un professore di Tarant che dia riscontro a un messaggio proveniente da uno come voi. Buona giornata.}{}{}{}{ }
+{116}{E:}{}{1}{}{-8}{ }
+{120}{Sì, cosa possiamo fare per voi qui all'ufficio telegrafico?}{Sì, cosa possiamo fare per voi qui all'ufficio telegrafico?}{}{}{}{ }
+{121}{Avete già ricevuto risposta al mio telegramma?}{}{5}{in-5246}{135}{ }
+{122}{Avete già ricevuto risposta al mio telegramma?}{}{5}{ni-5246, lf2 0}{0}{fl 130}
+{129}{Oggi niente.}{}{5}{}{0}{ }
+{130}{Ancora niente. Riprovate più tardi.}{Ancora niente. Riprovate più tardi.}{}{}{}{ }
+{135}{Sì, ce l'abbiamo. Ed è arrivato anche un libro insieme ad esso. Eccolo qui. [Ve li porge.]}{Sì, ce l'abbiamo. Ed è arrivato anche un libro insieme ad esso. Eccolo qui. [Ve li porge.]}{}{}{}{in-5246, in-5229, lf2 1 }
+{149}{Grazie. Buona giornata.}{}{5}{}{0}{ }
+{150}{Oh, che volete adesso? [Alza gli occhi al cielo.]}{Oh, che volete adesso? [Alza gli occhi al cielo.]}{}{}{}{ }
+{151}{Avete già ricevuto risposta al mio telegramma?}{}{5}{in-5246, ch-13}{160}{ }
+{152}{Avete già ricevuto risposta al mio telegramma?}{}{5}{ni-5246, lf2 0}{0}{fl 130}
+{153}{Avete già ricevuto risposta al mio telegramma?}{}{5}{in-5246, ch14}{170}{re50 }
+{159}{Oggi niente.}{}{5}{}{0}{ }
+{160}{Sono sbalordito, ma abbiamo ricevuto una risposta. È arrivato anche un libro insieme ad essa, sebbene non sia sicuro di quale utilità possa essere per qualcuno come voi. [Ve li consegna.]}{Sono sbalordito, ma abbiamo ricevuto una risposta. È arrivato anche un libro insieme ad essa, sebbene non sia sicuro di quale utilità possa essere per qualcuno come voi. [Ve li consegna.]}{}{}{}{in-5246, in-5229, lf2 1 }
+{161}{Un libro pesante è sempre ottimo per spaccare teste come la vostra!}{}{5}{}{0}{fl 85 ,co}
+{169}{Grazie. Buona giornata.}{}{5}{}{0}{ }
+{170}{Oh, uh, sì signore, l'abbiamo ricevuta! Eccola qui, ed è arrivata anche con un libro. Vi prego di accettare le mie scuse, non so cosa stessi pensando. Devo avervi scambiato per qualcun altro.}{Oh, uh, sì signora, l'abbiamo ricevuta! Eccola qui, ed è arrivata anche con un libro. Vi prego di accettare le mie scuse, non so cosa stessi pensando. Devo avervi scambiata per qualcun altro.}{}{}{}{in-5246, in-5229, lf2 1 }
+{171}{Grazie. Buona giornata.}{}{5}{}{0}{ }

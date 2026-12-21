@@ -1,0 +1,303 @@
+{1}{Questa è la vostra ultima possibilità, signore, prima che chiami le guardie.}{Questa è la vostra ultima possibilità, signora, prima che chiami le guardie.}{}{}{}{}
+{2}{B:}{}{5}{}{}{}
+{3}{Dimmi, che razza di cianfrusaglie stai spacciando comunque?}{}{5}{}{-20}{}
+{4}{I:}{}{5}{}{1}{Re -5}
+{5}{E:}{}{5}{}{}{}
+{6}{B:}{}{-4}{}{}{}
+{7}{Che cianfrusaglie hai? Eh?}{}{-4}{}{-20}{}
+{8}{I:}{}{-4}{}{1}{Re -5}
+{9}{E:}{}{-4}{}{}{}
+{10}{}{}{}{}{}{}
+{11}{}{}{}{}{}{}
+{12}{}{}{}{}{}{}
+{13}{}{}{}{}{}{}
+{14}{}{}{}{}{}{}
+{15}{I:}{}{}{}{}{}
+{16}{B:}{}{5}{}{}{}
+{17}{Che genere di merce scadente state cercando di vendere qui?}{}{5}{}{-20}{}
+{18}{I:}{}{5}{}{15}{Re -5}
+{19}{E:}{}{5}{}{}{}
+{20}{}{}{}{}{}{}
+{21}{B:}{}{-4}{}{}{}
+{22}{Che cianfrusaglie hai? Eh?}{}{-4}{}{-20}{}
+{23}{I:}{}{-4}{}{15}{Re -5}
+{24}{E:}{}{-4}{}{}{}
+{25}{}{}{}{}{}{}
+{26}{}{}{}{}{}{}
+{27}{}{}{}{}{}{}
+{28}{}{}{}{}{}{}
+{29}{}{}{}{}{}{}
+{30}{G:}{}{}{}{}{}
+{31}{B:}{}{5}{}{}{}
+{32}{Che cosa avete in vendita?}{}{5}{}{-15}{}
+{33}{E:}{}{5}{}{}{}
+{34}{B:}{}{-4}{}{}{}
+{35}{Che cosa hai? Eh?}{}{-4}{}{-15}{}
+{36}{E:}{}{-4}{}{}{}
+{37}{}{}{-4}{}{}{}
+{38}{}{}{}{}{}{}
+{39}{}{}{}{}{}{}
+{40}{}{}{}{}{}{}
+{41}{}{}{}{}{}{}
+{42}{}{}{}{}{}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{G:}{}{}{}{}{}
+{46}{B:}{}{5}{}{}{}
+{47}{Che cosa avete in vendita?}{}{5}{}{-15}{}
+{48}{E:}{}{5}{}{}{}
+{49}{B:}{}{-4}{}{}{}
+{50}{E:}{}{-4}{}{}{}
+{51}{}{}{}{}{}{}
+{52}{}{}{}{}{}{}
+{53}{}{}{}{}{}{}
+{54}{}{}{}{}{}{}
+{55}{}{}{}{}{}{}
+{56}{}{}{}{}{}{}
+{57}{}{}{}{}{}{}
+{58}{}{}{}{}{}{}
+{59}{}{}{}{}{}{}
+{60}{Date solo un'occhiata in giro, signore... La nostra specialità qui sono merci a prezzi ragionevoli, di eccellente valore. Cappotti di pelle corazzati, scudi e elmi per il vostro diletto.}{Date solo un'occhiata in giro, mia signora... La nostra specialità qui sono merci a prezzi ragionevoli, di eccellente valore. Cappotti di pelle corazzati, scudi e elmi per il vostro diletto.}{}{}{}{}
+{61}{B:}{}{1}{}{}{}
+{62}{F:}{}{1}{}{30}{}
+{63}{E:}{}{}{}{}{}
+{64}{}{}{}{}{}{}
+{65}{}{}{}{}{}{}
+{66}{}{}{}{}{}{}
+{67}{}{}{}{}{}{}
+{68}{}{}{}{}{}{}
+{69}{}{}{}{}{}{}
+{70}{Solo il meglio, signore... Perché andare altrove? Quando tengo le giacche, gli abiti e gli accessori migliori per ogni occasione.}{Solo il meglio, signora... Perché andare altrove? Quando tengo le giacche, gli abiti e gli accessori migliori per ogni occasione.}{}{}{}{}
+{71}{B:}{}{1}{}{}{}
+{72}{F:}{}{1}{}{30}{}
+{73}{E:}{}{}{}{}{}
+{74}{}{}{}{}{}{}
+{75}{}{}{}{}{}{}
+{76}{}{}{}{}{}{}
+{77}{}{}{}{}{}{}
+{78}{}{}{}{}{}{}
+{79}{}{}{}{}{}{}
+{80}{Commercio quasi esclusivamente beni di produzione barbarica. I prezzi di questi beni sono i più bassi che troverete ovunque. La qualità non è delle migliori, ma d'altra parte, si ottiene ciò per cui si paga.}{Commercio quasi esclusivamente beni di produzione barbarica. I prezzi di questi beni sono i più bassi che troverete ovunque. La qualità non è delle migliori, ma d'altra parte, si ottiene ciò per cui si paga.}{}{}{}{}
+{81}{B:}{}{1}{}{}{}
+{82}{F:}{}{1}{}{30}{}
+{83}{E:}{}{}{}{}{}
+{84}{}{}{}{}{}{}
+{85}{}{}{}{}{}{}
+{86}{}{}{}{}{}{}
+{87}{}{}{}{}{}{}
+{88}{}{}{}{}{}{}
+{89}{}{}{}{}{}{}
+{90}{Mh... diciamo solo che abbiamo le cose di cui uno potrebbe aver bisogno se fosse uh... Diciamo... nel settore degli sconti. Abbiamo vestiti, attrezzi e altra roba varia sia per professionisti che per dilettanti.}{Mh... diciamo solo che abbiamo le cose di cui uno potrebbe aver bisogno se fosse uh... Diciamo... nel settore degli sconti. Abbiamo vestiti, attrezzi e altra roba varia sia per professionisti che per dilettanti.}{}{}{}{}
+{91}{B:}{}{1}{}{}{}
+{92}{F:}{}{1}{}{30}{}
+{93}{E:}{}{}{}{}{}
+{94}{}{}{}{}{}{}
+{95}{}{}{}{}{}{}
+{96}{}{}{}{}{}{}
+{97}{}{}{}{}{}{}
+{98}{}{}{}{}{}{}
+{99}{}{}{}{}{}{}
+{100}{Come potete vedere, possiedo un'eccellente collezione delle migliori armature di maglia, a scaglie e a piastre. Potete comprare con fiducia perché questo equipaggiamento è merce di altissima qualità e un investimento prudente.}{Come potete vedere, possiedo un'eccellente collezione delle migliori armature di maglia, a scaglie e a piastre. Potete comprare con fiducia perché questo equipaggiamento è merce di altissima qualità e un investimento prudente.}{}{}{}{}
+{101}{B:}{}{1}{}{}{}
+{102}{F:}{}{1}{}{30}{}
+{103}{E:}{}{}{}{}{}
+{104}{}{}{}{}{}{}
+{105}{}{}{}{}{}{}
+{106}{}{}{}{}{}{}
+{107}{}{}{}{}{}{}
+{108}{}{}{}{}{}{}
+{109}{}{}{}{}{}{}
+{110}{Se non è forgia nanica, non mi importerebbe possederla! Qualità destinata a durare mille anni. Tratto cotta di maglia e armature a piastre. A volte mi arriva una corazza di mithril, ma va a ruba. Guardatevi intorno e servitevi pure.}{Se non è forgia nanica, non mi importerebbe possederla! Qualità destinata a durare mille anni. Tratto cotta di maglia e armature a piastre. A volte mi arriva una corazza di mithril, ma va a ruba. Guardatevi intorno e servitevi pure.}{}{}{}{}
+{111}{B:}{}{1}{}{}{}
+{112}{F:}{}{1}{}{30}{}
+{113}{E:}{}{}{}{}{}
+{114}{}{}{}{}{}{}
+{115}{}{}{}{}{}{}
+{116}{}{}{}{}{}{}
+{117}{}{}{}{}{}{}
+{118}{}{}{}{}{}{}
+{119}{}{}{}{}{}{}
+{120}{Teniamo una modesta selezione di abiti durevoli e resistenti per la gente laboriosa di ogni mestiere. Se voi state bene, noi stiamo bene, dico io. Abiti comuni per gente comune. Questo è il nostro motto.}{Teniamo una modesta selezione di abiti durevoli e resistenti per la gente laboriosa di ogni mestiere. Se voi state bene, noi stiamo bene, dico io. Abiti comuni per gente comune. Questo è il nostro motto.}{}{}{}{}
+{121}{B:}{}{1}{}{}{}
+{122}{F:}{}{1}{}{30}{}
+{123}{E:}{}{}{}{}{}
+{124}{}{}{}{}{}{}
+{125}{}{}{}{}{}{}
+{126}{}{}{}{}{}{}
+{127}{}{}{}{}{}{}
+{128}{}{}{}{}{}{}
+{129}{}{}{}{}{}{}
+{130}{Per il vostro diletto, ho raccolto un fine assortimento di armamenti. Una buona selezione di armi di pregio per il gentleman esigente.}{Per il vostro diletto, ho raccolto un fine assortimento di armamenti. Una buona selezione di armi di pregio per la signora esigente.}{}{}{}{}
+{131}{B:}{}{1}{}{}{}
+{132}{F:}{}{1}{}{30}{}
+{133}{E:}{}{}{}{}{}
+{134}{}{}{}{}{}{}
+{135}{}{}{}{}{}{}
+{136}{}{}{}{}{}{}
+{137}{}{}{}{}{}{}
+{138}{}{}{}{}{}{}
+{139}{}{}{}{}{}{}
+{140}{Sono felice che me lo chiediate! La mia specialità qui sono gli articoli protettivi di natura magica. Dispongo di armature in pelle, maglia e piastre incantate magicamente, tuniche protettive e altri articoli vari. Sentitevi libero di dare un'occhiata! Sono al vostro servizio, buon signore.}{Sono felice che me lo chiediate! La mia specialità qui sono gli articoli protettivi di natura magica. Dispongo di armature in pelle, maglia e piastre incantate magicamente, tuniche protettive e altri articoli vari. Sentitevi libera di dare un'occhiata! Sono al vostro servizio, mia signora.}{}{}{}{}
+{141}{B:}{}{1}{}{}{}
+{142}{F:}{}{1}{}{30}{}
+{143}{E:}{}{}{}{}{}
+{144}{}{}{}{}{}{}
+{145}{}{}{}{}{}{}
+{146}{}{}{}{}{}{}
+{147}{}{}{}{}{}{}
+{148}{}{}{}{}{}{}
+{149}{}{}{}{}{}{}
+{150}{Vendiamo pistole di precisione e munizioni. Teniamo anche alcuni articoli speciali. Niente magia consentita in questo negozio, conoscete le regole! Guardatevi intorno quanto volete, ma fate attenzione. Se avete domande, fatemelo sapere.}{Vendiamo pistole di precisione e munizioni. Teniamo anche alcuni articoli speciali. Niente magia consentita in questo negozio, conoscete le regole! Guardatevi intorno quanto volete, ma fate attenzione. Se avete domande, fatemelo sapere.}{}{}{}{}
+{151}{B:}{}{1}{}{}{}
+{152}{F:}{}{1}{}{30}{}
+{153}{E:}{}{}{}{}{}
+{154}{}{}{}{}{}{}
+{155}{}{}{}{}{}{}
+{156}{}{}{}{}{}{}
+{157}{}{}{}{}{}{}
+{158}{}{}{}{}{}{}
+{159}{}{}{}{}{}{}
+{160}{Trattiamo il massimo della protezione personale. Set completi di armature di maglia e a piastre migliorate. Il nostro equipaggiamento è più leggero, più resistente e impermeabile a fiamme e fuoco. Niente magia ammessa in questo negozio, vi prego! La mia compagnia assicurativa lo pretende!}{Trattiamo il massimo della protezione personale. Set completi di armature di maglia e a piastre migliorate. Il nostro equipaggiamento è più leggero, più resistente e impermeabile a fiamme e fuoco. Niente magia ammessa in questo negozio, vi prego! La mia compagnia assicurativa lo pretende!}{}{}{}{}
+{161}{B:}{}{1}{}{}{}
+{162}{F:}{}{1}{}{30}{}
+{163}{E:}{}{}{}{}{}
+{164}{}{}{}{}{}{}
+{165}{}{}{}{}{}{}
+{166}{}{}{}{}{}{}
+{167}{}{}{}{}{}{}
+{168}{}{}{}{}{}{}
+{169}{}{}{}{}{}{}
+{170}{L'armatura nanica è la migliore di Arcanum! Il nostro equipaggiamento è il più leggero, resistente e duraturo in circolazione. Fatta per durare cinquecento anni, la nostra qualità e fattura sono insuperabili. Abbiamo anche una buona selezione di taglie. Fatemi sapere se posso esservi ulteriormente utile.}{L'armatura nanica è la migliore di Arcanum! Il nostro equipaggiamento è il più leggero, resistente e duraturo in circolazione. Fatta per durare cinquecento anni, la nostra qualità e fattura sono insuperabili. Abbiamo anche una buona selezione di taglie. Fatemi sapere se posso esservi ulteriormente utile.}{}{}{}{}
+{171}{B:}{}{1}{}{}{}
+{172}{F:}{}{1}{}{30}{}
+{173}{E:}{}{}{}{}{}
+{174}{}{}{}{}{}{}
+{175}{}{}{}{}{}{}
+{176}{}{}{}{}{}{}
+{177}{}{}{}{}{}{}
+{178}{}{}{}{}{}{}
+{179}{}{}{}{}{}{}
+{180}{Gentile signore, ho per il vostro diletto i pezzi di gioielleria più squisiti che possiate trovare altrove. I materiali più pregiati, selezionati a mano e lavorati singolarmente in opere d'arte! E non semplici oggetti di moda, come sono certo sappiate. Incantati magicamente per un beneficio massimo in svariate situazioni. Si prega di esaminare la nostra selezione a vostro piacimento.}{Signora, ho per il vostro diletto i pezzi di gioielleria più squisiti che possiate trovare altrove. I materiali più pregiati, selezionati a mano e lavorati singolarmente in opere d'arte! E non semplici oggetti di moda, come sono certo sappiate. Incantati magicamente per un beneficio massimo in svariate situazioni. Si prega di esaminare la nostra selezione a vostro piacimento.}{}{}{}{}
+{181}{B:}{}{1}{}{}{}
+{182}{F:}{}{1}{}{30}{}
+{183}{E:}{}{}{}{}{}
+{184}{}{}{}{}{}{}
+{185}{}{}{}{}{}{}
+{186}{}{}{}{}{}{}
+{187}{}{}{}{}{}{}
+{188}{}{}{}{}{}{}
+{189}{}{}{}{}{}{}
+{190}{Dispongo di pozioni magiche, elisir e altra mercanzia. Queste pozioni sono garantite come affidabili, create con i migliori ingredienti, raccolti ai confini di Arcanum e miscelate appositamente per i miei clienti. Se avete bisogno di aiuto fatemi sapere.}{Dispongo di pozioni magiche, elisir e altra mercanzia. Queste pozioni sono garantite come affidabili, create con i migliori ingredienti, raccolti ai confini di Arcanum e miscelate appositamente per i miei clienti. Se avete bisogno di aiuto fatemi sapere.}{}{}{}{}
+{191}{B:}{}{1}{}{}{}
+{192}{F:}{}{1}{}{30}{}
+{193}{E:}{}{}{}{}{}
+{194}{}{}{}{}{}{}
+{195}{}{}{}{}{}{}
+{196}{}{}{}{}{}{}
+{197}{}{}{}{}{}{}
+{198}{}{}{}{}{}{}
+{199}{}{}{}{}{}{}
+{200}{Dispongo dei rimedi, elisir, pillole, polveri e unguenti con le formule più avanzate in circolazione. Ogni articolo è confezionato singolarmente e la sua efficacia è garantita. Se avete bisogno di qualcosa, ve lo procurerò, fatemi solo sapere.}{Dispongo dei rimedi, elisir, pillole, polveri e unguenti con le formule più avanzate in circolazione. Ogni articolo è confezionato singolarmente e la sua efficacia è garantita. Se avete bisogno di qualcosa, ve lo procurerò, fatemi solo sapere.}{}{}{}{}
+{201}{B:}{}{1}{}{}{}
+{202}{F:}{}{1}{}{30}{}
+{203}{E:}{}{}{}{}{}
+{204}{}{}{}{}{}{}
+{205}{}{}{}{}{}{}
+{206}{}{}{}{}{}{}
+{207}{}{}{}{}{}{}
+{208}{}{}{}{}{}{}
+{209}{}{}{}{}{}{}
+{210}{Date un'occhiata in giro voi stesso, e fate in fretta. O comprate qualcosa o ve ne andate! Non ho tutto il giorno per gente come voi.}{Vi tengo d'occhio. O comprate qualcosa o ve ne andate!}{}{}{}{}
+{211}{B:}{}{5}{}{}{}
+{212}{I:}{}{5}{}{}{Re -5}
+{213}{F:}{}{5}{}{}{}
+{214}{E:}{}{5}{}{}{}
+{215}{B:}{}{-4}{}{}{}
+{216}{E:}{}{-4}{}{}{}
+{217}{Tutto ciò che potete comprare si trova proprio qui. Se non ho quello che volete vi consiglio di andare altrove.}{Tutto ciò che potete comprare si trova proprio qui. Se non ho quello che volete, dovrete semplicemente andare altrove.}{}{}{}{}
+{218}{B:}{}{5}{}{}{}
+{219}{I:}{}{5}{}{}{Re -5}
+{220}{F:}{}{5}{}{}{}
+{221}{E:}{}{5}{}{}{}
+{222}{B:}{}{-4}{}{}{}
+{223}{E:}{}{-4}{}{}{}
+{224}{Perché dovrei seccarmi con le vostre domande. Dubito che possiate permettervi persino la roba economica! Perché non fate un favore a entrambi e ve ne andate da qui.}{Perché dovrei seccarmi con le vostre domande. Dubito che possiate permettervi persino la roba economica! Perché non fate un favore a entrambi e ve ne andate da qui.}{}{}{}{}
+{225}{B:}{}{5}{}{}{}
+{226}{I:}{}{5}{}{}{Re -5}
+{227}{F:}{}{5}{}{}{}
+{228}{E:}{}{5}{}{}{}
+{229}{B:}{}{-4}{}{}{}
+{230}{E:}{}{-4}{}{}{}
+{231}{}{}{}{}{}{}
+{232}{}{}{}{}{}{}
+{233}{}{}{}{}{}{}
+{234}{}{}{}{}{}{}
+{235}{}{}{}{}{}{}
+{236}{}{}{}{}{}{}
+{237}{}{}{}{}{}{}
+{238}{}{}{}{}{}{}
+{239}{}{}{}{}{}{}
+{240}{Mercante gnomo (testo)}{Mercante gnomo (testo)}{}{}{}{}
+{241}{B:}{}{1}{}{}{}
+{242}{F:}{}{1}{}{30}{}
+{243}{E:}{}{}{}{}{}
+{244}{}{}{}{}{}{}
+{245}{}{}{}{}{}{}
+{246}{}{}{}{}{}{}
+{247}{}{}{}{}{}{}
+{248}{}{}{}{}{}{}
+{249}{}{}{}{}{}{}
+{250}{Inventore (testo)}{Inventore (testo)}{}{}{}{}
+{251}{B:}{}{1}{}{}{}
+{252}{F:}{}{1}{}{30}{}
+{253}{E:}{}{}{}{}{}
+{254}{}{}{}{}{}{}
+{255}{}{}{}{}{}{}
+{256}{}{}{}{}{}{}
+{257}{}{}{}{}{}{}
+{258}{}{}{}{}{}{}
+{259}{}{}{}{}{}{}
+{260}{Rigattiere (testo)}{Rigattiere (testo)}{}{}{}{}
+{261}{B:}{}{1}{}{}{}
+{262}{F:}{}{1}{}{30}{}
+{263}{E:}{}{}{}{}{}
+{264}{}{}{}{}{}{}
+{265}{}{}{}{}{}{}
+{266}{}{}{}{}{}{}
+{267}{}{}{}{}{}{}
+{268}{}{}{}{}{}{}
+{269}{}{}{}{}{}{}
+{270}{Magia (Generale) Testo}{Magia (Generale) Testo}{}{}{}{}
+{271}{B:}{}{1}{}{}{}
+{272}{F:}{}{1}{}{30}{}
+{273}{E:}{}{}{}{}{}
+{274}{}{}{}{}{}{}
+{275}{}{}{}{}{}{}
+{276}{}{}{}{}{}{}
+{277}{}{}{}{}{}{}
+{278}{}{}{}{}{}{}
+{279}{}{}{}{}{}{}
+{280}{Magia (Oscura) Testo}{Magia (Oscura) Testo}{}{}{}{}
+{281}{B:}{}{1}{}{}{}
+{282}{F:}{}{1}{}{30}{}
+{283}{E:}{}{}{}{}{}
+{284}{}{}{}{}{}{}
+{285}{}{}{}{}{}{}
+{286}{}{}{}{}{}{}
+{287}{}{}{}{}{}{}
+{288}{}{}{}{}{}{}
+{289}{}{}{}{}{}{}
+{290}{Commerciante elfo (Testo)}{Commerciante elfo (Testo)}{}{}{}{}
+{291}{B:}{}{1}{}{}{}
+{292}{F:}{}{1}{}{30}{}
+{293}{E:}{}{}{}{}{}
+{294}{}{}{}{}{}{}
+{295}{}{}{}{}{}{}
+{296}{}{}{}{}{}{}
+{297}{}{}{}{}{}{}
+{298}{}{}{}{}{}{}
+{299}{}{}{}{}{}{}
+{300}{Emporio (testo)}{Emporio (testo)}{}{}{}{}
+{301}{B:}{}{1}{}{}{}
+{302}{F:}{}{1}{}{30}{}
+{303}{E:}{}{}{}{}{}

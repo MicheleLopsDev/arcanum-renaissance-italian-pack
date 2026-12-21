@@ -1,0 +1,41 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Potrei rubarvi un momento del vostro tempo, per favore?}{}{5}{}{13}{}
+{3}{Ehm... Salve, signore.}{}{5}{}{13}{}
+{7}{Ehm... questo no bello.}{}{-4}{}{13}{}
+{8}{Uh... Ciao.}{}{-4}{}{13}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{[Sembra molto agitato dalla vostra presenza.] Che cosa volete, straniero?}{[Sembra molto agitato dalla vostra presenza.] Che cosa volete, straniero?}{}{}{}{}
+{14}{Volevo soltanto porvi alcune domande.}{}{5}{tr4 -2, sk4 -17}{}{fl 21}
+{15}{Vorrei che mi addestraste come Maestro di Pugnalata alle Spalle, Dott. Craig...}{}{5}{tr4 2, tr4 -2, sk4 18}{22}{}
+{17}{Ehm... io fa qualke domanta?}{}{-4}{tr4 -2, sk4 -17}{}{fl 21}
+{18}{Ehm... Io vole imparà ess're Ma'stro Pugnalata Spalle, Doktur Krayg...}{}{-4}{tr4 2, tr4 -2, sk4 18}{22}{}
+{20}{E:}{}{1}{}{0}{}
+{21}{[Si guarda attorno pensieroso, poi vi parla con sarcasmo trasudante da ogni parola.] Vi sembra forse una taverna, questa? Gradireste magari qualcosa da bere, mentre intavoliamo una lunga conversazione? [Il suo atteggiamento si fa improvvisamente minaccioso.] Non ho "nulla" da dirvi! Ora toglietevi dai piedi e uscite da casa mia! Non costringetemi a usare la violenza...}{[Si guarda attorno pensieroso, poi vi parla con sarcasmo trasudante da ogni parola.] Vi sembra forse una taverna, questa? Gradireste magari qualcosa da bere, mentre intavoliamo una lunga conversazione? [Il suo atteggiamento si fa improvvisamente minaccioso.] Non ho "nulla" da dirvi! Ora toglietevi dai piedi e uscite da casa mia! Non costringetemi a usare la violenza...}{}{}{}{}
+{22}{[Sul suo volto compare la sorpresa, poi torna il sospetto.] Chi vi ha detto dove mi trovavo?}{[Sul suo volto compare la sorpresa, poi torna il sospetto.] Chi vi ha detto dove mi trovavo?}{}{}{}{}
+{23}{Nessuno. È stato estremamente difficile rintracciarvi.}{}{5}{}{30}{}
+{26}{Ehm... Nesuno detto... Io cercato tanto... stato diffic'le trova' Doktur...}{}{-4}{}{30}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Che cosa intendete fare, ora che mi avete trovato?}{Che cosa intendete fare, ora che mi avete trovato?}{}{}{}{}
+{31}{Voglio solo ricevere addestramento. Quello che fate "voi" sono affari vostri.}{}{5}{}{38}{}
+{34}{Ehm... imparà? Io vole ess're Ma'stro Pugnalata Spalle anke io. Tu insegna?}{}{-4}{}{38}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{Immagino ci sia una lauta ricompensa per chiunque fornisca informazioni su dove mi trovi.}{Immagino ci sia una lauta ricompensa per chiunque fornisca informazioni su dove mi trovi.}{}{}{}{}
+{39}{Non mi interessa affatto. Desidero soltanto ricevere addestramento.}{}{5}{}{46}{}
+{42}{Ehm... io no vole monete! Io vole tu insegna!}{}{-4}{}{46}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Se accetto di addestrarvi... mi promettete di andarvene da qui e dimenticare di avermi mai visto?}{Se accetto di addestrarvi... mi promettete di andarvene da qui e dimenticare di avermi mai visto?}{}{}{}{}
+{47}{Ve lo prometto. Non ho la minima idea di dove vi troviate.}{}{5}{}{54}{}
+{50}{Uh... va bene.}{}{-4}{}{54}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{[Acconsente di malavoglia, pur rimanendo molto guardingo.] Molto bene. Venite, vi addestrerò. Trascorre le ore successive a spiegarvi l'anatomia e l'esatto posizionamento delle armi affinché provochino morte istantanea. Molto bene, @pcname@. Il vostro addestramento è completo. Ora lasciate questo luogo e non pronunciate mai più il mio nome.}{[Acconsente di malavoglia, pur rimanendo molto guardingo.] Molto bene. Venite, vi addestrerò. Trascorre le ore successive a spiegarvi l'anatomia e l'esatto posizionamento delle armi affinché provochino morte istantanea. Molto bene, @pcname@. Il vostro addestramento è completo. Ora lasciate questo luogo e non pronunciate mai più il mio nome.}{}{}{}{tr4 3, rq2166}
+{55}{Grazie.}{}{5}{}{62}{}
+{58}{Uh... va bene.}{}{-4}{}{62}{}
+{62}{Non dovete far parola di dove mi trovo, intesi?! [La sua agitazione sembra crescere.]}{Non dovete far parola di dove mi trovo. Avete capito bene, signora?! [La sua agitazione sembra crescere.]}{}{}{}{}
+{63}{Non ho alcuna intenzione di tradirvi, Dottor Craig.}{}{5}{}{70}{}
+{66}{Uh... va bene.}{}{-4}{}{70}{}
+{70}{Come posso esserne sicuro? [Sembra lottare con un tumulto interiore, poi si fa risoluto.] Va bene. Mi fiderò di voi. Credo sia ora che voi ce ne andiate. Addio, @pcname@.}{Come posso esserne sicuro? [Sembra lottare con un tumulto interiore, poi si fa risoluto.] Va bene. Mi fiderò di voi. Credo sia ora che voi ce ne andiate. Addio, @pcname@.}{}{}{}{}
+{71}{Addio, Dottore.}{}{5}{}{74}{}
+{72}{Me ne andrò. Potete fidarvi di me... Addio, Dottor Craig.}{}{5}{}{74}{}
+{73}{Ehm... Cia-ciao.}{}{-4}{}{74}{}
+{74}{[Mentre vi voltate per andarvene, estrae all'improvviso un pugnale e ve lo affonda nella schiena con precisione chirurgica. Un dolore atroce vi offusca la vista, mentre cercate disperatamente di difendervi.]}{[Mentre vi voltate per andarvene, estrae all'improvviso un pugnale e ve lo affonda nella schiena con precisione chirurgica. Un dolore atroce vi offusca la vista, mentre cercate disperatamente di difendervi.]}{}{}{}{}
+{75}{[difendetevi.]}{}{1}{}{-3}{}

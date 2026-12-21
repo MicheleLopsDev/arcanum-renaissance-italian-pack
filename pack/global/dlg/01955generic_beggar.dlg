@@ -1,0 +1,23 @@
+{1}{[Ti afferra il braccio mentre passi] Qualche moneta per un povero vecchio mendicante, signore?}{[Ti afferra il braccio mentre passi] Qualche moneta per un povero vecchio mendicante, signorina?}{}{}{}{}
+{2}{Ma certo. Ecco, prendi queste 10 monete.}{}{5}{$$10}{16}{$$-10, al +2}
+{3}{Mi spiace... Non ho monete.}{}{5}{$$10, ni3608}{0}{al -4, re -2}
+{4}{Mi spiace... Non ho monete.}{}{5}{in3608}{23}{}
+{5}{Mi spiace... Non ho monete.}{}{5}{$$-9, ni3608}{0}{}
+{6}{Lasciami andare! Trova un lavoro, feccia inutile!}{}{5}{}{0}{al -8, re -5}
+{7}{Uh... va bene. Ecco 10 moneta.}{}{-4}{$$10}{16}{$$-10, al +2}
+{8}{Io dispiaciuto. No avere monete.}{}{-4}{$$10, ni3608}{0}{al -4, re -2}
+{9}{Io dispiaciuto. No avere monete.}{}{-4}{in3608}{23}{}
+{10}{Io dispiaciuto. No avere monete.}{}{-4}{$$-9, ni3608}{0}{}
+{11}{Lasciami andare! Va a cercarti un lavoro, pigro!}{}{-4}{}{0}{al -8, re -5}
+{16}{Siete davvero un brav'uomo. Vi ringrazio.}{Siete davvero gentile, signora. Vi ringrazio.}{}{}{}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{C:}{}{1}{}{20}{}
+{20}{Volete qualcos'altro?}{Volete qualcos'altro?}{}{}{}{}
+{21}{E:}{}{1}{}{0}{}
+{23}{Perbacco! Che bella bottiglia di distillato avete lì, signore... Mi tirerebbe davvero su lo spirito, se non vi dispiace che lo dica...}{Perbacco! Che bella bottiglia di distillato avete lì, signorina... Mi tirerebbe davvero su lo spirito, se non vi dispiace che lo dica...}{}{}{}{}
+{24}{Oh! Certamente. Ecco a voi. [Porgi una bottiglia.]}{}{5}{}{16}{in3608, al -4, re -2}
+{25}{No. Rifiuto di sostenere il tuo vagabondaggio. Ora per favore lasciami andare.}{}{5}{}{0}{}
+{26}{Ma guarda che lurido ubriacone! Come osi! Stai lontano da me!}{}{5}{}{0}{al -4, re -2}
+{27}{Uh... va bene. [Porgi una bottiglia.]}{}{-4}{}{16}{in3608, al -4, re -2}
+{28}{No. Io no aiuto! Tu sei straccione. Uh... Prego lascia andare me.}{}{-4}{}{0}{}
+{29}{Tu 'tupido ubriaco! Io no do niente a te! Ora lascia andare!}{}{-4}{}{0}{al -4, re -2}

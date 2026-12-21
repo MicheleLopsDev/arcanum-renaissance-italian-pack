@@ -1,0 +1,120 @@
+{1}{Ti porto i miei saluti, buon signore.}{Ti porto i miei saluti, signora. Sembri l'immagine della perfezione.}{}{}{}{re 50}
+{2}{Ciao di nuovo, signor Morat. Posso farti qualche domanda?}{}{5}{lf1 1}{43}{}
+{3}{E altrettanto a te, buon gnomo. Posso chiederti il tuo nome?}{}{5}{lf1 0}{16}{}
+{4}{Saluti, gnomo. Come ti chiami?}{}{5}{lf1 0}{16}{}
+{5}{Ho deciso che ti procurerò la somma che desideri per l'addestramento.}{}{5}{qu1106 1}{101}{qu1106 2}
+{6}{Non ho ancora raccolto fondi a sufficienza per pagarti...}{}{5}{qu1106 2}{58}{}
+{7}{Ho accumulato la somma che hai chiesto per l'addestramento.}{}{5}{qu1106 2, $$10000}{65}{qu1106 3}
+{8}{Ho accumulato la somma che hai chiesto per l'addestramento.}{}{5}{qu1106 2, $$-9999}{82}{}
+{9}{Me chiedere signor Mu rat qualcosa?}{}{-4}{lf1 1}{43}{}
+{10}{Uh... Ciao. Tu come chiama?}{}{-4}{lf1 0}{16}{}
+{11}{Me va a prendere monete... poi tu addestra me.}{}{-4}{qu1106 1}{101}{qu1106 2}
+{12}{Io ancora cercare tante monete... Molto difficile.}{}{-4}{qu1106 2}{58}{}
+{13}{Me avere abbastanza monete! Me avere abbastanza monete! Tu addestra ora!}{}{-4}{qu1106 2, $$10000}{65}{qu1106 3}
+{14}{Me avere abbastanza monete! Me avere abbastanza monete! Tu addestra ora!}{}{-4}{qu1106 2, $$-9999}{82}{}
+{15}{E:}{}{1}{}{0}{}
+{16}{J.M. Morat, al vostro servizio. Posso chiedere anche quale sia la vostra qualifica?}{J.M. Morat, al vostro servizio. Posso chiedere anche quale sia la vostra qualifica?}{}{}{}{lf1 1}
+{17}{Ma certo, io sono @pcname@.}{}{5}{}{24}{}
+{18}{Mi chiamo @pcname@.}{}{5}{}{24}{}
+{19}{Voi siete il Maestro di Contrattazione! È un piacere, signore. Io sono @pcname@.}{}{5}{tr9 2, tr9 -2}{54}{}
+{20}{Tu Maest'o di contrattazione! Io cerca... Io trova! Io chiama @pcname@.}{}{-4}{tr9 2, tr9 -2}{54}{}
+{21}{Uh, ...co-cosa?}{}{-4}{}{22}{}
+{22}{Il vostro nome, brav'uomo. Vi sto chiedendo il vostro nome, per cortesia...}{Il vostro nome, signora. Vi sto chiedendo il vostro nome, per cortesia...}{}{}{}{}
+{23}{Oh, io chiama @pcname@.}{}{-4}{}{24}{}
+{24}{Che cosa vi porta in questo raffinato locale, @pcname@? Permettetemi di consigliarvi la birra. È senza dubbio la migliore di Tarant.}{Che cosa vi porta in questo raffinato locale, @pcname@? Permettetemi di consigliarvi la birra. È senza dubbio la migliore di Tarant.}{}{}{}{}
+{25}{Sono appena arrivato. Posso farti qualche domanda?}{}{5}{}{43}{}
+{26}{Avevo bisogno di bere qualcosa. Ho alcune domande...}{}{5}{}{43}{}
+{27}{Me appena arrivato. Me chiedere te qualcosa?}{}{-4}{}{43}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Oh! Che inciviltà! Ragazzi! Occupatevi di questo degenerato!}{Oh! Che inciviltà! Ragazzi! Occupatevi di questo degenerato!}{}{}{}{}
+{30}{Oh! Quante meraviglie da ammirare qui a Tarant! Se ne avete l'occasione... la Locomotiva è una tappa obbligata di qualsiasi giro turistico.}{Oh! Quante meraviglie da ammirare qui a Tarant! Se ne avete l'occasione... la Locomotiva è una tappa obbligata di qualsiasi giro turistico.}{}{}{}{}
+{31}{Ho sentito voci sulla bestia. Sicuramente rimarrò sbalordito dal suo potere.}{}{5}{}{37}{}
+{32}{Quel malvagio aggeggio tecnologico! Ne ho sentito parlare.}{}{5}{}{37}{}
+{33}{Dubito che sia così straordinario. C'è nient'altro?}{}{5}{}{37}{}
+{34}{Loko moteev? Quello forse divertente... Altro?}{}{-4}{}{37}{}
+{35}{Malvagia bestia tecnologica! Me sentito parlare. Io non sapere...}{}{-4}{}{37}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Per allontanarsi dalla tecnologia, potrei consigliarvi la grande biblioteca. In nessun altro luogo troverete un così magnifico scrigno di sapere! È davvero straordinario immergersi nella nostra storia. Ve la consiglio vivamente.}{Per allontanarsi dalla tecnologia, potrei consigliarvi la grande biblioteca. In nessun altro luogo troverete un così magnifico scrigno di sapere! È davvero straordinario immergersi nella nostra storia. Ve la consiglio vivamente.}{}{}{}{}
+{38}{Sarà un piacere farvi visita. Posso farti un'altra domanda?}{}{5}{}{43}{}
+{39}{Ora questa è una cosa che mi piacerà! Posso chiedere qualcos'altro?}{}{5}{}{43}{}
+{40}{Hmm... Forse. C'è qualcos'altro...}{}{5}{}{43}{}
+{41}{Non so. Me non bravo a leggere. Chiedere altro?}{}{-4}{}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Ah, ma certo. Chiedi pure quello che vuoi... farò del mio meglio per rispondere.}{Ah, ma certo. Chiedi pure quello che vuoi... farò del mio meglio per rispondere.}{}{}{}{}
+{44}{Sono nuovo a Tarant. Quali attrazioni mi consigli di visitare?}{}{5}{me 0}{30}{}
+{45}{Vorresti diventare un maestro della contrattazione. Mi addestrerai?}{}{5}{tr9 2, tr9 -2, sk9 18, qu1106 0}{87}{}
+{46}{Vorresti diventare un maestro della contrattazione. Mi addestrerai?}{}{5}{tr9 2, tr9 -2, sk9 -17, qu1106 0}{106}{}
+{47}{Cosa può dirmi di questo posto?}{}{5}{me 1,  tr9 -1}{30}{}
+{48}{Siete davvero fin troppo gentile. Temo che dobbiate morire...}{}{5}{}{}{co, fl 29}
+{49}{Me nuovo qui. Cosa fare prima?}{}{-4}{}{30}{}
+{50}{Tu allena me? Diventa Maest'o come te?}{}{-4}{tr9 2, tr9 -2, sk9 18, qu1106 0}{87}{}
+{51}{Tu allena me? Diventa Maest'o come te?}{}{-4}{tr9 2, tr9 -2, sk9 -17, qu1106 0}{106}{}
+{52}{Tu troppo gentile. Qualcosa strano. Io uccide te adesso.}{}{-4}{}{}{co, fl 29}
+{53}{E:}{}{1}{}{0}{}
+{54}{Ma certo. Sono noto come il Maestro di Contrattazione. Dovete aver ricevuto un'istruzione formale per aver sentito parlare di me. Avete dunque raggiunto il grado di Esperto nel nostro campo?}{Ma certo. Sono noto come il Maestro di Contrattazione. Dovete aver ricevuto un'istruzione formale per aver sentito parlare di me. Avete dunque raggiunto il grado di Esperto nel nostro campo?}{}{}{}{}
+{55}{Sì! Ho studiato con grande diligenza. Posso chiedervi un favore?}{}{5}{}{43}{}
+{56}{Sì! Sì! Io E-sperto! Io bravo! Io chiede cosa?}{}{-4}{}{43}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Non ti preoccupare. Sarò qui ad aspettarti una volta che avrai raccolto la cifra. Ahhh, la pensione sarà una bella ricompensa!...}{Non ti preoccupare. Sarò qui ad aspettarti una volta che avrai raccolto la cifra. Ahhh, la pensione sarà una bella ricompensa!...}{}{}{}{}
+{59}{Continuerò a lavorare per il tuo obiettivo. Non vedo l'ora di fare pratica.}{}{5}{}{0}{}
+{60}{È troppa fatica. Forse sarebbe più semplice se foste morto...}{}{5}{}{}{co, fl 29}
+{61}{oookey. Io va a prendere monete... poi tu allena.}{}{-4}{}{0}{}
+{62}{K:}{}{1}{}{43}{}
+{63}{Questo troppo difficile. Meglio se tu morto...}{}{-4}{}{}{co, fl 29}
+{64}{E:}{}{1}{}{0}{}
+{65}{Bravo ragazzo! Sapevo che ce l'avreste fatta. Avevo la sensazione che foste l'unico allievo che avessi visto da tempo con abbastanza spirito da padroneggiare l'arte della contrattazione. Posso avere le monete, per favore?}{Questo è lo spirito giusto, signora! Sapevo che ce l'avreste fatta. Avevo la sensazione che foste l'unica allieva che avessi visto da tempo con abbastanza spirito da padroneggiare l'arte della contrattazione. Posso avere le monete, per favore?}{}{}{}{}
+{66}{Sì. È stata una bella sfida. Ecco a voi...}{}{5}{}{71}{$$ -10000}
+{67}{Eccoti qui, signor Morat. Ora riguardo a quell'addestramento...}{}{5}{}{71}{$$ -10000}
+{68}{Dopo tutto quel lavoro, ho deciso che preferisco tenermi i soldi!}{}{5}{}{}{co, fl 29}
+{69}{Ecco a te. Quello essere duro da trovare!}{}{-4}{}{71}{$$ -10000}
+{70}{Me pensa di tenere. Era duro da prendere. Uccidere te invece...}{}{-4}{}{}{co, fl 29}
+{71}{Oh ben fatto! Molto bene davvero! Ti trasmetterò davvero i miei segreti ed eleverò il tuo status a Maestro della contrattazione. Ora ascolta attentamente... per essere un Maestro nell'arte della contrattazione, devi solo renderti conto che le persone sono creature meschine. Accarezzale a dovere, fanne tue amiche e ti venderanno qualsiasi cosa!}{Oh ben fatto! Molto bene davvero! Ti trasmetterò davvero i miei segreti ed eleverò il tuo status a Maestro della contrattazione. Ora ascolta attentamente... per essere un Maestro nell'arte della contrattazione, devi solo renderti conto che le persone sono creature meschine. Accarezzale a dovere, fanne tue amiche e ti venderanno qualsiasi cosa!}{}{}{}{qu1106 4, tr9 3, rq2169, rp1017}
+{72}{Siete molto saggio, signor Morat. Terrò a cuore le vostre parole.}{}{5}{}{76}{}
+{73}{Tutto qui!?! Vi ho dato tutte quelle monete per questo!?! Difendetevi!}{}{5}{}{}{co, fl 29}
+{74}{Tu furbo. Io ascolta bene... io Maest'o adesso!}{}{-4}{}{76}{}
+{75}{Questo tutto?!? Tu non dici niente di nuovo! Me fare male adesso, riprendere monete!}{}{-4}{}{}{co, fl 29}
+{76}{Inoltre, permettimi di conferirti il mio assistente segreto. Ecco. Affettuosamente lo chiamo l'Anello del Maestro dei Mercanti. Se sai che affronterai una transazione difficile, assicurati di indossarlo. La concorrenza sarà come cera nelle tue mani! Ti auguro ogni bene. Considerami in pensione!}{Inoltre, permettimi di conferirti il mio assistente segreto. Ecco. Affettuosamente lo chiamo l'Anello del Maestro dei Mercanti. Se sai che affronterai una transazione difficile, assicurati di indossarlo. La concorrenza sarà come cera nelle tue mani! Ti auguro ogni bene. Considerami in pensione!}{}{}{}{in -2817}
+{77}{Ti ringrazio per la tua conoscenza e per il tuo dono, signor Morat.}{}{5}{}{0}{}
+{78}{Ah, eccellente. Ora ti liquiderò e riprenderò le mie monete...}{}{5}{}{}{co, fl 29}
+{79}{Grazie, signor Mu rat. Me essere maestro ora. Che bello! Ciao ciao!}{}{-4}{}{0}{}
+{80}{Oh che bello! Me maestro. Tu muori adesso... Me riprende monete...}{}{-4}{}{}{co, fl 29}
+{81}{E:}{}{1}{}{0}{}
+{82}{Oh, aspettate un attimo. Sembra che abbiate fatto male i conti. Temo che vi manchino alcune monete. Vi prego di tornare quando avrete l'intera somma.}{Oh, aspettate un attimo. Sembra che abbiate fatto male i conti. Temo che vi manchino alcune monete. Vi prego di tornare quando avrete l'intera somma.}{}{}{}{}
+{83}{Oh, mi dispiace moltissimo... Tornerò con la somma esatta.}{}{5}{}{0}{}
+{84}{Ma guarda un po'... Ho dimenticato di uccidervi... Permettetemi di rimediare al mio errore...}{}{5}{}{}{co, fl 29}
+{85}{Uh. Ops! Io contato male. Io va a prendere altre.}{}{-4}{}{0}{}
+{86}{No! Tu conti male! Bugiardo! Me prende te adesso!}{}{-4}{}{}{co, fl 29}
+{87}{Desiderate l'addestramento per diventare Maestro di Contrattazione? Avete senz'altro l'esperienza necessaria. Penso che sareste eccellente in questo ruolo. Prima di addestrarvi, però, vorrei chiedervi un favore...}{Desiderate l'addestramento per diventare Maestro di Contrattazione? Avete senz'altro l'esperienza necessaria. Penso che sareste eccellente in questo ruolo. Prima di addestrarvi, però, vorrei chiedervi un favore...}{}{}{}{}
+{88}{Cosa vorresti che facessi?}{}{5}{}{91}{}
+{89}{Cosa io fa?}{}{-4}{}{91}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{Nell'arte della contrattazione, sono stato il Maestro per molto, molto tempo. Sono stanco di contrattare. Mi piacerebbe molto lasciare questa posizione e godermi la pensione. Se mi portassi 10.000 monete, così che io possa ritirarmi nello stile a cui sono abituato, cederei con gioia il titolo di Maestro dei Mercanti a te. Che ne dici?}{Nell'arte della contrattazione, sono stato il Maestro per molto, molto tempo. Sono stanco di contrattare. Mi piacerebbe molto lasciare questa posizione e godermi la pensione. Se mi portassi 10.000 monete, così che io possa ritirarmi nello stile a cui sono abituato, cederei con gioia il titolo di Maestro dei Mercanti a te. Che ne dici?}{}{}{}{qu1106 1}
+{92}{È una bella somma. Ma la raccoglierò, se è questo ciò che desiderate.}{}{5}{$$-9999}{101}{qu1106 2}
+{93}{Ho già la somma! Iniziamo l'addestramento?}{}{5}{$$10000}{113}{qu1106 2}
+{94}{Dovrò riflettere sulla tua richiesta. È una somma molto alta.}{}{5}{}{0}{}
+{95}{Forse dovrei semplicemente aiutarvi a lasciare questo mondo?!? Costerebbe meno!}{}{5}{}{}{co, fl 29}
+{96}{Uau! Quelle tante monete. Ma io prende, se tu vuole...}{}{-4}{$$-9999}{101}{qu1106 2}
+{97}{Me avere monete. Me volere addestramento.}{}{-4}{$$10000}{113}{qu1106 2}
+{98}{Ugh. Quelle tante monete. Io pensa su, poi torna.}{}{-4}{}{0}{}
+{99}{Questo troppo! Me non capire... Magari tu muori e basta?}{}{-4}{}{}{co, fl 29}
+{100}{E:}{}{1}{}{0}{}
+{101}{Oh eccellente! So che sarà semplice per un uomo delle tue capacità raccogliere quella cifra. Ti prego di tornare da me quando ne avrai raccolte abbastanza, e ti addestrerò. Diventerai il miglior Maestro dei Mercanti di sempre, ne sono sicuro!}{Oh eccellente! So che sarà semplice per una donna delle tue capacità raccogliere quella cifra. Ti prego di tornare da me quando ne avrai raccolte abbastanza, e ti addestrerò. Diventerai il miglior Maestro dei Mercanti di sempre, ne sono sicuro!}{}{}{}{}
+{102}{Grazie, signor Morat. Tornerò presto con le vostre monete.}{}{5}{}{0}{}
+{103}{va bene. Io va a prendere tue monete... Poi tu allena. Bene così.}{}{-4}{}{0}{}
+{104}{K:}{}{1}{}{43}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Hmmm. Sì. Posso dire che sei diventato un mercante esperto, il che è un bel traguardo. Sfortunatamente, temo che la tua abilità non sia ancora all'altezza del livello di maestro. Ti prego, @pcname@, va' ad aumentare la tua abilità nel contrattare. Allora riconsidererò la tua richiesta. Attendo con ansia il tuo ritorno.}{Hmmm. Sì. Posso dire che sei diventato un mercante esperto, il che è un bel traguardo. Sfortunatamente, temo che la tua abilità non sia ancora all'altezza del livello di maestro. Ti prego, @pcname@, va' ad aumentare la tua abilità nel contrattare. Allora riconsidererò la tua richiesta. Attendo con ansia il tuo ritorno.}{}{}{}{}
+{107}{Vi ringrazio. Tornerò presto.}{}{5}{}{0}{}
+{108}{Come!?! Mi insultate con la vostra arroganza. Difendetevi!}{}{5}{}{}{co, fl 29}
+{109}{G-grazie. Io migliora, poi torna.}{}{-4}{}{0}{}
+{110}{K:}{}{1}{}{43}{}
+{111}{Cosa? Io non abbastanza bravo ancora? Io fa vedere a te!}{}{-4}{}{}{co, fl 29}
+{112}{E:}{}{1}{}{0}{}
+{113}{Oh eccellente! Chiunque abbia la previsione di avere un'ampia scorta di monete per opportunità inaspettate se la caverà bene come Maestro dei Mercanti. Ne sono sicuro!}{Oh eccellente! Chiunque abbia la previsione di avere un'ampia scorta di monete per opportunità inaspettate se la caverà bene come Maestro dei Mercanti. Ne sono sicuro!}{}{}{}{}
+{114}{Grazie. Quali altri consigli potete offrirmi?}{}{5}{}{116}{$$ -10000}
+{115}{Me dire grazie. Me volere imparare di più.}{}{-4}{}{116}{$$ -10000}
+{116}{Ora ascolta attentamente... per essere un Maestro nell'arte della contrattazione, devi solo renderti conto che le persone sono creature meschine. Accarezzale a dovere, fanne tue amiche e ti venderanno qualsiasi cosa! Sfruttato adeguatamente, questo semplice segreto della negoziazione eleverà il tuo status a Maestro della Contratta.}{Ora ascolta attentamente... per essere un Maestro nell'arte della contrattazione, devi solo renderti conto che le persone sono creature meschine. Accarezzale a dovere, fanne tue amiche e ti venderanno qualsiasi cosa! Sfruttato adeguatamente, questo semplice segreto della negoziazione eleverà il tuo status a Maestro della Contratta.}{}{}{}{qu1106 4, tr9 3, rq2169, rp1017}
+{117}{Siete molto saggio, signor Morat. Terrò a cuore le vostre parole.}{}{5}{}{76}{}
+{118}{Tutto qui!?! Vi ho dato tutte quelle monete per questo!?! Difendetevi!}{}{5}{}{}{co, fl 29}
+{119}{Tu furbo. Io ascolta bene... io Maest'o adesso!}{}{-4}{}{76}{}
+{120}{Questo tutto?!? Tu non dici niente di nuovo! Me fare male adesso, riprendere monete!}{}{-4}{}{}{co, fl 29}

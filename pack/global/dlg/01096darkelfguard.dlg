@@ -1,0 +1,48 @@
+{1}{G: 1 43, 2 43, 3 43, 5 43, 6 43, 7 54}{G: 1 43, 2 43, 3 43, 5 43, 6 43, 7 54}{}{}{}{}
+{2}{Cos'è questo posto?}{}{5}{qb1020 3}{10}{}
+{3}{Sono qui per vedere M'in Gorad.}{}{5}{qu1020 4}{19}{}
+{4}{Cos'è 'sto posto?}{}{-4}{qb1020 3}{10}{}
+{5}{Io qui per vedere Minnie Grad.}{}{-4}{qu1020 4}{19}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Non dovreste essere qui. Vi suggerrisco di andarvene immediatamente.}{Non dovreste essere qui. Vi suggerrisco di andarvene immediatamente.}{}{}{}{}
+{11}{Ti consiglio di morire.}{}{5}{}{0}{fl 34 ,co}
+{12}{Io ammazzo te!}{}{-4}{}{0}{fl 34 ,co}
+{16}{Suppongo che farei meglio ad andarmene, allora.}{}{5}{}{0}{}
+{17}{Io andare via adesso.}{}{-4}{}{0}{}
+{19}{Conosci la procedura. Dov'è il tuo amuleto, Molocheano?}{Conosci la procedura. Dov'è il tuo amuleto, Molocheano?}{}{}{}{gf1085 1}
+{20}{Eccolo qui. [Mostrargli l'Amuletto della Mano Molocheana.]}{}{5}{in2807}{25}{}
+{21}{Non ce l'ho con me.}{}{5}{}{29}{re -5}
+{22}{Eccolo. [Mostrargli l'Amuletto della Mano Molocheana.]}{}{-4}{in2807}{25}{}
+{23}{Io non ce l'ho. Ecco.}{}{-4}{}{29}{re -5}
+{25}{Potete entrare.}{Potete entrare.}{}{}{}{lf2 1, gf2541 1}
+{26}{A:}{}{5}{}{0}{}
+{27}{Grazie mille davvero.}{}{-4}{}{0}{}
+{29}{[Lui stringe gli occhi e ti scruta da capo a piedi.] Non tornare mai più qui senza il tuo amuleto. La prossima volta penseremo che tu sia un impostore e ti uccideremo, cane.}{[Lui stringe gli occhi e ti scruta da capo a piedi.] Non tornare mai più qui senza il tuo amuleto. La prossima volta penseremo che tu sia un impostore e ti uccideremo, cane.}{}{}{}{lf3 1}
+{30}{Darò per scontato che tu sia morto.}{}{5}{}{0}{fl 34 ,co}
+{31}{Io ammazzo te!}{}{-4}{}{0}{fl 34 ,co}
+{32}{Grazie dell'avvertimento.}{}{5}{}{0}{}
+{33}{Va bene. Ciao ciao.}{}{-4}{}{0}{}
+{34}{I:}{I:}{}{}{}{}
+{35}{Potete entrare.}{Potete entrare.}{}{}{}{}
+{36}{Hai portato il tuo amuleto stavolta, vero?}{Hai portato il tuo amuleto stavolta, vero?}{}{}{}{}
+{37}{Eccolo qui. [Mostrargli l'Amuletto della Mano Molocheana.]}{}{5}{in2807}{25}{}
+{38}{Devo averlo smarrito.}{}{5}{}{0}{fl 42 ,co}
+{39}{Ecco ambulotto. [Mostrargli l'Amuletto della Mano Molocheana.]}{}{-4}{in2807}{25}{}
+{40}{Io non ce l'ho. Ecco.}{}{-4}{}{0}{fl 42 ,co}
+{42}{Ti avevo avvertito di non tornare senza, impostore! Adesso morirai!}{Ti avevo avvertito di non tornare senza, impostore! Adesso morirai!}{}{}{}{}
+{43}{Non apprezziamo la vostra sfacciata esibizione di prodezza magica, contadino.}{Non apprezziamo la vostra sfacciata esibizione di prodezza magica, contadino.}{}{}{}{}
+{44}{Cos'è questo posto?}{}{5}{qb1020 3}{10}{}
+{45}{Sono qui per vedere M'in Gorad.}{}{5}{qu1020 4}{19}{}
+{46}{Cos'è 'sto posto?}{}{-4}{qb1020 3}{10}{}
+{47}{Io qui per vedere Minnie Grad.}{}{-4}{qu1020 4}{19}{}
+{51}{Non apprezzo affatto il fatto che tu stia respirando. Ti aiuterò a smettere.}{}{5}{}{0}{fl 34 ,co}
+{52}{Io ammazzo te!}{}{-4}{}{0}{fl 34 ,co}
+{53}{E:}{}{1}{}{0}{}
+{54}{Ascolta, sciocco. Mettiti dei vestiti addosso.}{Ascolta, sciocco. Mettiti dei vestiti addosso.}{}{}{}{}
+{55}{Cos'è questo posto?}{}{5}{qb1020 3}{10}{}
+{56}{Sono qui per vedere M'in Gorad.}{}{5}{qu1020 4}{19}{}
+{57}{Cos'è 'sto posto?}{}{-4}{qb1020 3}{10}{}
+{58}{Io qui per vedere Minnie Grad.}{}{-4}{qu1020 4}{19}{}
+{62}{Non apprezzo affatto il fatto che tu stia respirando. Ti aiuterò a smettere.}{}{5}{}{0}{fl 34 ,co}
+{63}{Io ammazzo te!}{}{-4}{}{0}{fl 34 ,co}
+{64}{E:}{}{1}{}{0}{}

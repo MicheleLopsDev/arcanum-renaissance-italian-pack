@@ -1,0 +1,110 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{B:}{}{1}{ta -69, ma -69}{77}{}
+{3}{T:9, 11}{}{1}{ta -69, ma -69}{77}{}
+{4}{È stato molto offensivo!}{}{5}{re -40, ta -69, ma -69}{84}{}
+{5}{Facciamo affari?}{}{5}{re 41, me0, ma 70}{23}{}
+{6}{È stato molto offensivo... Facciamo affari?}{}{5}{re -40, me0, ma 70}{37}{}
+{7}{Facciamo affari?}{}{5}{re 41, me1, ma 70}{30}{}
+{8}{È stato molto offensivo... Facciamo affari?}{}{5}{re -40, me1, ma 70}{44}{}
+{9}{Facciamo affari?}{}{5}{re 41, me0, ta 70}{50}{}
+{10}{È stato molto offensivo... Facciamo affari?}{}{5}{re -40, me0, ta 70}{57}{}
+{11}{Facciamo affari?}{}{5}{re 41, me1, ta 70}{64}{}
+{12}{È stato molto offensivo... Facciamo affari?}{}{5}{re -40, me1, ta 70}{71}{}
+{13}{Che cattivo.}{}{-4}{re -40, ta -69, ma -69}{84}{}
+{14}{Noi scambiare cose.}{}{-4}{re 41, me0, ma 70}{23}{}
+{15}{Che cattivo. Uh... Noi scambiare roba.}{}{-4}{re -40, me0, ma 70}{37}{}
+{16}{Noi scambiare cose.}{}{-4}{re 41, me1, ma 70}{30}{}
+{17}{Che cattivo. Uh... Noi scambiare roba.}{}{-4}{re -40, me1, ma 70}{44}{}
+{18}{Noi scambiare cose.}{}{-4}{re 41, me0, ta 70}{50}{}
+{19}{Che cattivo. Uh... Noi scambiare roba.}{}{-4}{re -40, me0, ta 70}{57}{}
+{20}{Uh... Noi scambiare roba.}{}{-4}{re 41, me1, ta 70}{64}{}
+{21}{Che cattivo. Uh... Noi scambiare roba.}{}{-4}{re -40, me1, ta 70}{71}{}
+{22}{E:}{}{1}{}{0}{}
+{23}{Ahh... Sento che davanti a me si trova un grande mago. Ne sono davvero onorato. Come posso esservi utile, buon signore?}{Ahh... Sento che davanti a me si trova una grande maga. Ne sono davvero onorato. Come posso esservi utile, signora?}{}{}{}{}
+{24}{T:9, 11}{}{1}{}{77}{}
+{25}{A:}{}{1}{}{77}{}
+{26}{B:}{}{1}{}{77}{}
+{27}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{28}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Mi onorate con il vostro ritorno, @pcname@. Grazie, la vostra clientela è un dono generoso. Siete alla ricerca di qualcosa in particolare durante questa visita?}{Mi onorate con il vostro ritorno, @pcname@. Grazie, la vostra clientela è un dono generoso. Siete alla ricerca di qualcosa in particolare durante questa visita?}{}{}{}{}
+{31}{T:9, 11}{}{1}{}{77}{}
+{32}{B:}{}{1}{}{77}{}
+{33}{C:}{}{1}{}{77}{}
+{34}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{35}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Perdonate il mio momentaneo pregiudizio, buon signore... Sento una grande magia in voi. È un onore servirvi, mago. Come posso esservi utile?}{Perdonate il mio momentaneo pregiudizio, signora... Sento una grande magia in voi. È un onore servirvi, maga. Come posso esservi utile?}{}{}{}{}
+{38}{T:9, 11}{}{1}{}{77}{}
+{39}{A:}{}{1}{}{77}{}
+{40}{B:}{}{1}{}{77}{}
+{41}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{42}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{43}{E:}{}{1}{}{0}{}
+{44}{Scusatemi se non vi ho riconosciuto subito @pcname@. Mi onorate tornando nella mia umile bottega. Grazie, il vostro patrocinio è un dono generoso. Siete interessati a qualcosa in particolare in questa visita?}{Scusatemi se non vi ho riconosciuto subito @pcname@. Mi onorate tornando nella mia umile bottega. Grazie, il vostro patrocinio è un dono generoso. Siete interessati a qualcosa in particolare in questa visita?}{}{}{}{}
+{45}{T:9, 11}{}{1}{}{77}{}
+{46}{B:}{}{1}{}{77}{}
+{47}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{48}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{49}{E:}{}{1}{}{0}{}
+{50}{Vedo che davanti a me si trova un uomo di grande saggezza. Sono onorato di fare la conoscenza di un tecnologo così straordinario. Come posso esservi utile?}{Vedo una dama di grande saggezza ergersi dinanzi a me. È un onore fare la conoscenza di una così illustre tecnologa. Come posso esservi utile?}{}{}{}{}
+{51}{T:9, 11}{}{1}{}{77}{}
+{52}{A:}{}{1}{}{77}{}
+{53}{B:}{}{1}{}{77}{}
+{54}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{55}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Mi onorate con il vostro ritorno, @pcname@. Grazie, la vostra clientela è un dono generoso. Siete alla ricerca di qualcosa in particolare durante questa visita?}{Mi onorate con il vostro ritorno, @pcname@. Grazie, la vostra clientela è un dono generoso. Siete alla ricerca di qualcosa in particolare durante questa visita?}{}{}{}{}
+{58}{T:9, 11}{}{1}{}{77}{}
+{59}{B:}{}{1}{}{77}{}
+{60}{C:}{}{1}{}{77}{}
+{61}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{62}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Perdonate il mio momentaneo pregiudizio, buon signore... Sento una grande maestria nella tecnologia in voi. È un onore servire uno del vostro calibro. Come posso esservi utile?}{Perdonate il mio momentaneo pregiudizio, signora... Sento una grande maestria nella tecnologia in voi. È un onore servire una persona del vostro calibro. Come posso esservi utile?}{}{}{}{}
+{65}{T:9, 11}{}{1}{}{77}{}
+{66}{A:}{}{1}{}{77}{}
+{67}{B:}{}{1}{}{77}{}
+{68}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{69}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Scusatemi se non vi ho riconosciuto subito @pcname@. Mi onorate tornando nella mia umile bottega. Grazie, il vostro patrocinio è un dono generoso. C'è qualcosa in particolare con cui posso aiutarvi in questa visita?}{Scusatemi se non vi ho riconosciuto subito @pcname@. Mi onorate tornando nella mia umile bottega. Grazie, il vostro patrocinio è un dono generoso. C'è qualcosa in particolare con cui posso aiutarvi in questa visita?}{}{}{}{}
+{72}{T:9, 11}{}{1}{}{77}{}
+{73}{B:}{}{1}{}{77}{}
+{74}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{75}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{C'è qualcos'altro che posso fare per voi, signore?}{C'è qualcos'altro che posso fare per voi, signora?}{}{}{}{}
+{78}{T:9, 11}{}{1}{}{77}{}
+{79}{C:}{}{1}{}{77}{}
+{80}{B:}{}{1}{}{77}{}
+{81}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{82}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Cosa desiderate, signore?}{Cosa desiderate, signora?}{}{}{}{}
+{85}{T:9, 11}{}{1}{}{77}{}
+{86}{B:}{}{1}{}{77}{}
+{87}{Dunque, di cosa tratta questo posto?}{}{5}{lf5 0}{90}{}
+{88}{A che serve sto negozio?}{}{-4}{lf5 0}{90}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{L'Anello di Brodgar? Di sicuro avrete sentito parlare del bando del malvagio Arronax!}{L'Anello di Brodgar? Di sicuro avrete sentito parlare del bando del malvagio Arronax!}{}{}{}{}
+{91}{[continua]}{}{1}{}{93}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Molto, molto tempo fa, nell'Età delle Leggende, salì al potere un mago malvagio. Il suo nome era Arronax. Nella sua mente contorta, credeva che gli elfi fossero di ordine superiore a tutte le altre razze, e cercò di renderle sue schiave.}{Molto, molto tempo fa, nell'Età delle Leggende, salì al potere un mago malvagio. Il suo nome era Arronax. Nella sua mente contorta, credeva che gli elfi fossero di ordine superiore a tutte le altre razze, e cercò di renderle sue schiave.}{}{}{}{}
+{94}{[continua]}{}{1}{}{96}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Arronax accumulò molti seguaci elfici, e sembrava sul punto di dominare tutte le razze. Fino all'apparizione del grande mago Nasrudin. Nasrudin divenne il salvatore delle razze minori, opponendosi ad Arronax e alla sua malvagia tirannia.}{Arronax accumulò molti seguaci elfici, e sembrava sul punto di dominare tutte le razze. Fino all'apparizione del grande mago Nasrudin. Nasrudin divenne il salvatore delle razze minori, opponendosi ad Arronax e alla sua malvagia tirannia.}{}{}{}{}
+{97}{[continua]}{}{1}{}{99}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{I grandi maghi del passato scelsero da che parte stare, e loro insieme ai loro eserciti combatterono una battaglia epica proprio dove ci troviamo ora... Molti morirono quel giorno.}{I grandi maghi del passato scelsero da che parte stare, e loro insieme ai loro eserciti combatterono una battaglia epica proprio dove ci troviamo ora... Molti morirono quel giorno.}{}{}{}{}
+{100}{[continua]}{}{1}{}{102}{}
+{101}{E:}{}{1}{}{0}{}
+{102}{Mentre la battaglia volgeva al termine, il potente Nasrudin invocò tutte le sue forze e aprì un'enorme spaccatura in cui il malvagio Arronax fu scagliato, bandendolo per sempre dalla nostra terra.}{Mentre la battaglia volgeva al termine, il potente Nasrudin invocò tutte le sue forze e aprì un'enorme spaccatura in cui il malvagio Arronax fu scagliato, bandendolo per sempre dalla nostra terra.}{}{}{}{}
+{103}{[continua]}{}{1}{}{105}{}
+{104}{E:}{}{1}{}{0}{}
+{105}{Così potente fu la magia che Nasrudin scagliò quel giorno, che ci vollero i restanti grandi maghi per sigillare la grande spaccatura. L'Anello di Brodgar fu ciò che crearono quel grande giorno, tanto tempo fa, quando la spaccatura fu sigillata e la terra fu liberata da Arronax e dai suoi malvagi servitori.}{Così potente fu la magia che Nasrudin scagliò quel giorno, che ci vollero i restanti grandi maghi per sigillare la grande spaccatura. L'Anello di Brodgar fu ciò che crearono quel grande giorno, tanto tempo fa, quando la spaccatura fu sigillata e la terra fu liberata da Arronax e dai suoi malvagi servitori.}{}{}{}{lf5 1}
+{106}{È davvero un bel racconto...}{}{5}{}{77}{}
+{107}{Bah! Non posso credere che la gente ascolti simili sciocchezze!}{}{5}{}{77}{re-3}
+{108}{Bella storia...}{}{-4}{}{77}{}
+{109}{[ghigno!] gente che crede a sta roba... allora so' 'storti!}{}{-4}{}{77}{re-3}
+{110}{E:}{}{1}{}{0}{}

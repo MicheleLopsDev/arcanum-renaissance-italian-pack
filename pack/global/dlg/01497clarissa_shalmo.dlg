@@ -1,0 +1,200 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saluti, splendida dama. Posso chiedere il vostro nome e la vostra carica?}{1}{5}{lf1 0, re 41}{43}{}
+{3}{Saluti, milady. Posso chiedere il vostro nome e la vostra carica?}{0}{5}{lf1 0, re 41}{43}{}
+{4}{Saluti, Clarissa! Posso approfittare della vostra cortesia per un momento?}{}{5}{lf1 1, re 41}{101}{}
+{5}{Tale linguaggio da una creatura così bella?!}{1}{5}{lf1 0, re -40}{14}{}
+{6}{Signora! Lanciate sempre insulti agli sconosciuti?!}{0}{5}{lf1 0, re -40}{14}{}
+{7}{Perdonate l'intrusione. Vi chiedo solo un istante, bellissima Clarissa.}{1}{5}{lf1 1, re -40}{101}{re+2}
+{8}{Perdonate l'intrusione. Vi chiedo solo un istante del vostro tempo, Clarissa.}{0}{5}{lf1 1, re -40}{101}{re+2}
+{9}{Uh... Posso chiedere una cosa?}{}{-4}{lf1 1}{101}{}
+{10}{Tu chi sei, bella?}{1}{-4}{lf1 0, re 41}{14}{}
+{11}{Tu chi sei?}{0}{-4}{lf1 0, re 41}{14}{}
+{12}{Oh.... Bella signora non gentile.}{}{-4}{lf1 0, re -40}{14}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Togliti di mezzo, debolezza! Non ho tempo per cani piagnucolosi!}{Togliti di mezzo, debolezza! Non ho tempo per cani piagnucolosi!}{}{}{}{}
+{15}{Vi prego incantevole fanciulla, ho solo qualche domanda da farvi.}{1}{5}{lf1 0}{37}{re +3}
+{16}{Vi prego nobile signora, ho solo qualche domanda da farvi.}{0}{5}{lf1 0}{37}{}
+{17}{Vi prego guerriera... Ho bisogno del vostro aiuto.}{}{5}{lf1 0}{37}{re +5}
+{18}{Vi prego di perdonarmi se in qualche modo vi ho offesa, Clarissa.}{}{5}{lf1 1}{37}{re +3}
+{19}{Anche un cane piagnucoloso a volte morde.}{}{5}{}{23}{re -5}
+{20}{Fatto male? Scusa.}{}{-4}{}{32}{re -5}
+{21}{Settimana? Ti faccio vedere io la settimana!}{}{-4}{}{23}{re -10}
+{22}{E:}{}{1}{}{0}{}
+{23}{Ah ah! Non siete così pazza da minacciarmi! O forse sì?}{Ah ah! Non siete così stolta da minacciarmi .....o forse sì?}{}{}{}{}
+{24}{Non intendevo offendervi. Le mie scuse per il malinteso.}{}{5}{lf1 0}{37}{re +3}
+{25}{Oh Clarissa! Sapete che non oserei mai minacciarvi.}{}{5}{lf1 1}{37}{re +5}
+{26}{Bella o no, ne ho abbastanza del vostro atteggiamento, mezzosangue!}{1}{5}{ra -7}{}{co, fl 36}
+{27}{Ne ho abbastanza del vostro atteggiamento, mezzosangue!}{0}{5}{ra -7}{}{co, fl 36}
+{28}{Preparati a morire, "sorella"...}{}{5}{ra 7}{}{co, fl 36}
+{29}{Uh, cosa?}{}{-4}{}{32}{re -5}
+{30}{Non sono scemo! Te lo faccio vedere!}{}{-4}{}{}{co, fl 36}
+{31}{E:}{}{1}{}{0}{}
+{32}{Né ho tempo per gli imbecilli!}{Né ho tempo per gli imbecilli!}{}{}{}{}
+{33}{Tu donna cattiva! Io prende te, tu no gentile...}{}{-4}{}{}{co, fl 36}
+{34}{Scusa se fatto arrabbiare bella signora. Posso prova' ancora? Per favore?}{}{-4}{}{37}{}
+{35}{E:}{}{-4}{}{0}{}
+{36}{Preparati a morire, stolto insolente...}{Preparati a morire, stolto insolente...}{}{}{}{}
+{37}{A quanto pare avete un po' di cervello dopo tutto... Perché mi avete interrotta?}{A quanto pare avete un po' di cervello dopo tutto... Perché mi avete interrotta?}{}{}{}{}
+{38}{Siete molto cortese. Posso chiedervi il vostro nome?}{}{5}{lf1 0}{43}{re +2}
+{39}{Grazie Clarissa. Avrei una o due domande, se me lo permettete.}{}{5}{lf1 1}{101}{}
+{40}{Grazie. Tu come ti chiami?}{}{-4}{lf1 0}{43}{re +2}
+{41}{Grazie Clarissa. Posso chiederti una cosa?}{}{-4}{lf1 1}{101}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Siete sicuramente qui da poco! Tutti sanno che "io" sono Clarissa Shalmo, Maestra delle armi da lancio. Non ho mai trovato nessuno all'altezza della mia abilità. Avrete pur sentito parlare di me, vero?}{Siete sicuramente qui da poco! Tutti sanno che "io" sono Clarissa Shalmo, Maestra delle armi da lancio. Non ho mai trovato nessuno all'altezza della mia abilità. Avrete pur sentito parlare di me, vero?}{}{}{}{lf1 1}
+{44}{Ehm..... ma certo, grande maestra. Cosa fate qui?}{}{5}{}{53}{}
+{45}{Ah, sì. La vostra abilità è leggendaria. Cosa vi porta qui?}{}{5}{}{53}{re +3}
+{46}{Un piacere, Clarissa. Potrei farvi una domanda o due?}{}{5}{}{101}{}
+{47}{Avete trovato qualcuno alla vostra altezza?}{}{5}{}{}{re -20, co, fl 36}
+{48}{Uh... Sì! ...Certo! Io conosco Maestro. Che fai qui?}{}{-4}{}{53}{}
+{49}{Sentito tanto su di te. Che fai qui?}{}{-4}{}{53}{re +3}
+{50}{Piacere di conoscerti. Posso chiederti una cosa?}{}{-4}{}{101}{}
+{51}{Ah! Ti credi proprio bravo, eh?}{}{-4}{}{}{re -20, co, fl 36}
+{52}{E:}{}{1}{}{0}{}
+{53}{Attualmente lavoro sotto contratto. Poiché "sono" la Maestra, le mie competenze sono molto richieste. Vedete, eccello con tutte le armi da lancio: pugnali, boomerang, chakram... persino bombe. La mia compostezza e la mia mira sono impeccabili. Dovreste proprio vedermi in azione, sono davvero straordinaria.}{Attualmente lavoro sotto contratto. Poiché "sono" la Maestra, le mie competenze sono molto richieste. Vedete, eccello con tutte le armi da lancio: pugnali, boomerang, chakram... persino bombe. La mia compostezza e la mia mira sono impeccabili. Dovreste proprio vedermi in azione, sono davvero straordinaria.}{}{}{}{lf2 1}
+{54}{Notevole. Deve essere un grande onore essere così richiesti.}{}{5}{}{64}{re +2}
+{55}{Padroneggiate "tutte" le armi da lancio? Non vi rimane più alcuna sfida?}{}{5}{}{69}{}
+{56}{Le vostre capacità sembrano impressionanti, guerriera.}{}{5}{}{64}{re +2}
+{57}{I vostri talenti sono molteplici. Posso porvi un'altra domanda?}{}{5}{}{101}{}
+{58}{È proprio la vostra vanità ciò che trovo incredibile!}{}{5}{}{}{co, fl 36}
+{59}{Accidenti. Deve essere bello essere così importanti.}{}{-4}{}{64}{re +2}
+{60}{Tu maest'a di tutte? Nessuno più sfida te?}{}{-4}{}{69}{}
+{61}{Tu sembra grande guerriera.}{}{-4}{}{64}{re +2}
+{62}{Molto bello. Posso chiedere ancora una cosa?}{}{-4}{}{101}{}
+{63}{Tu così vanitosa! Ques'o io pensa incredibile!}{}{-4}{}{}{co, fl 36}
+{64}{Sì, è bello essere i migliori. Ma a volte può diventare noioso. È allora che vi ritrovate a cercare una nuova arma da padroneggiare, anche se ne sono rimaste ben poche che possano davvero mettermi alla prova.}{Sì, è bello essere i migliori. Ma a volte può diventare noioso. È allora che vi ritrovate a cercare una nuova arma da padroneggiare, anche se ne sono rimaste ben poche che possano davvero mettermi alla prova.}{}{}{}{}
+{65}{Quale arma state attualmente padroneggiando?}{}{5}{}{69}{}
+{66}{Sì. Con quale stai lavorando adesso?}{}{-4}{}{69}{}
+{67}{K:}{}{1}{}{101}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Purtroppo è da molto tempo che non vengo messa alla prova con una nuova arma. Tuttavia... Ho sentito di recente storie sulla Stella di Azram. Si dice che sia una delle migliori armi da lancio mai forgiate. Se la Stella è come ho sentito dire, sarà la prossima arma che padroneggerò. [sospira] Ma dovrà attendere il completamento del mio contratto.}{Purtroppo è da molto tempo che non vengo messa alla prova con una nuova arma. Tuttavia... Ho sentito di recente storie sulla Stella di Azram. Si dice che sia una delle migliori armi da lancio mai forgiate. Se la Stella è come ho sentito dire, sarà la prossima arma che padroneggerò. [sospira] Ma dovrà attendere il completamento del mio contratto.}{}{}{}{}
+{70}{La Stella di Azram? Non ne ho mai sentito parlare.}{}{5}{}{75}{}
+{71}{In tutti i miei viaggi non ho sentito nulla di quest'arma. Di che si tratta?}{}{5}{}{75}{}
+{72}{Stella? Mai sentito prima. Che roba è?}{}{-4}{}{75}{}
+{73}{Viaggiato tanto. Mai sentito stella prima. Racconta di più.}{}{-4}{}{75}{}
+{74}{E:}{}{1}{}{0}{}
+{75}{A quanto pare è un manufatto che risale all'Era della Leggenda. Si dice che non abbia una, bensì cinque lame che sporgono dalla base e che infligga danni incredibili! Inoltre, ho sentito che possiede il potere di tornare dal suo padrone dopo aver colpito il bersaglio. Che arma straordinaria sarebbe!}{A quanto pare è un manufatto che risale all'Era della Leggenda. Si dice che non abbia una, bensì cinque lame che sporgono dalla base e che infligga danni incredibili! Inoltre, ho sentito che possiede il potere di tornare dal suo padrone dopo aver colpito il bersaglio. Che arma straordinaria sarebbe!}{}{}{}{}
+{76}{Un'arma del genere vi renderebbe probabilmente invincibile.}{}{5}{tr3 1}{80}{re +2}
+{77}{Mi sorprende che non l'abbiate ancora recuperata voi stessa.}{}{5}{tr3 1}{80}{}
+{78}{Quella stella fa te davvero forte?}{}{-4}{tr3 1}{80}{re +2}
+{79}{K:}{}{1}{}{101}{}
+{80}{Mh. Sì... È un vero peccato che io sia sotto contratto e non possa partire. Credo persino di aver scoperto la sua esatta ubicazione. [ti scruta con attenzione] Forse avete abbastanza abilità... Forse sareste disposta a recuperare la lama per me? Vi ricompenserei lautamente per un oggetto simile!}{Mh. Sì... È un vero peccato che io sia sotto contratto e non possa partire. Credo persino di aver scoperto la sua esatta ubicazione. [ti scruta con attenzione] Forse avete abbastanza abilità... Forse sareste disposta a recuperare la lama per me? Vi ricompenserei lautamente per un oggetto simile!}{}{}{}{qu1097 1}
+{81}{Che tipo di ricompensa state offrendo, Clarissa?}{}{5}{}{95}{}
+{82}{Ci rifletterò. Buona giornata...}{}{5}{}{0}{}
+{83}{Che mi dai se te lo prendo?}{}{-4}{}{95}{}
+{84}{Ci penso. Ciao ciao.}{}{-4}{}{0}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{C'è un antico dungeon, nel profondo dei boschi elfici. Si dice che contenga magia molto potente e molto antica. Si dice che sia rimasto intatto per centinaia di anni... Sospetto che sarà piuttosto difficile da recuperare. Siete certa di essere preparata per un compito simile?}{C'è un antico dungeon, nel profondo dei boschi elfici. Si dice che contenga magia molto potente e molto antica. Si dice che sia rimasto intatto per centinaia di anni... Sospetto che sarà piuttosto difficile da recuperare. Siete certa di essere preparata per un compito simile?}{}{}{}{}
+{87}{Vi prego di lasciarmi riflettere ancora un po'...}{}{5}{}{0}{}
+{88}{Lo sono. Dov'è?}{}{5}{}{92}{qu1097 2}
+{89}{Devo pensa' ancora. Ciao ciao.}{}{-4}{}{0}{}
+{90}{Uh... Sì! Dov'è?}{}{-4}{}{92}{qu1097 2}
+{91}{E:}{}{1}{}{0}{}
+{92}{Nelle rovine di K'na Tha. Mostratemi la vostra mappa, ve la indicherò.}{Nelle rovine di K'na Tha. Mostratemi la vostra mappa, ve la indicherò.}{}{}{}{}
+{93}{Ecco. [Esamina la tua mappa, segnandoti la posizione.]}{}{5}{}{123}{mm58}
+{94}{Ecco. [Esamina la tua mappa, segnandoti la posizione.]}{}{-4}{}{123}{mm58}
+{95}{Beh, non so quanto siate abile con un'arma da lancio, ma se potete dimostrare almeno un livello di abilità da Apprendista, sarei disposta ad addestrarvi fino allo status di Maestro, in cambio della Stella di Azram.}{Beh, non so quanto siate abile con un'arma da lancio, ma se potete dimostrare almeno un livello di abilità da Apprendista, sarei disposta ad addestrarvi fino allo status di Maestro, in cambio della Stella di Azram.}{}{}{}{}
+{96}{Vi prego di lasciarmi riflettere ancora un po'...}{}{5}{}{0}{}
+{97}{Affare fatto! Dove si trova?}{}{5}{}{86}{}
+{98}{Devo pensa' ancora. Ciao ciao.}{}{-4}{}{0}{}
+{99}{Okay! Lo prendo! Dov'è?}{}{-4}{}{86}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Avete la mia attenzione.}{Avete la mia attenzione.}{}{}{}{}
+{102}{Qual è la vostra posizione qui?}{}{5}{lf2 0}{53}{}
+{103}{Tenterò di recuperare la Stella di Azram per voi.}{}{5}{qu1097 1, ni 2019}{123}{qu1097 2}
+{104}{Anch'io vorrei diventare un Maestro delle armi da lancio.}{}{5}{tr3 1, qu1097 0}{127}{}
+{105}{Forse sareste interessata ad unirvi al mio viaggio?}{}{5}{re -80, lf13 0}{139}{re +3}
+{106}{Non sono ancora riuscito a recuperare la Stella di Azram.}{}{5}{qu1097 2, ni 2019}{123}{}
+{107}{Sono in possesso della Stella di Azram!}{}{5}{qa1097 1, in 2019}{142}{}
+{108}{Volevo solo ringraziarvi per l'addestramento.}{}{5}{tr3 3, re -80}{189}{re +2}
+{109}{Mi sono allenato nel lancio e ho portato la moneta...}{}{5}{qu1153 2, $$1000, sk3 18}{184}{}
+{110}{Mi sono allenato nel lancio...}{}{5}{qu1153 2, sk3 -17}{182}{}
+{111}{Ho lanciato un sacco di cose e ho portato anche la moneta...}{}{-4}{qu1153 2, $$1000, sk3 18}{184}{}
+{112}{Ho lanciato un sacco di cose...}{}{-4}{qu1153 2, sk3 -17}{182}{}
+{113}{Mi sono allenato nel lancio...}{}{5}{lf14 1, sk3 18}{197}{}
+{114}{Che fai qui?}{}{-4}{lf2 0}{53}{}
+{115}{Provo a prende' stella per te.}{}{-4}{qu1097 1, ni 2019}{123}{qu1097 2}
+{116}{Tu allena me come Maes'ro, come te?}{}{-4}{tr3 1, qu1097 0}{127}{}
+{117}{Tu viene con me?}{}{-4}{re -80}{139}{re +3}
+{118}{Non ancora preso stella...}{}{-4}{qu1097 2, ni 2019}{123}{}
+{119}{Ho stella! Ho stella!}{}{-4}{qa1097 1, in 2019}{142}{}
+{120}{Grazie per insegnarmi a lanciare bene le cose.}{}{-4}{tr3 3, re -80}{189}{re +2}
+{121}{Uh... adesso sono Maestro?}{}{-4}{lf14 1, sk3 18}{197}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Apprezzerei molto se tornaste presto con essa. L'attesa di poterla padroneggiare è praticamente insopportabile.}{Apprezzerei molto se tornaste presto con essa. L'attesa di poterla padroneggiare è praticamente insopportabile.}{}{}{}{}
+{124}{Tornerò a breve.}{}{5}{}{0}{}
+{125}{Me torna presto!}{}{-4}{}{0}{}
+{126}{E:}{}{1}{}{0}{}
+{127}{Naturalmente sono pienamente capace di addestrarvi. Tuttavia, vorrei prima che faceste qualcosa per me.}{Naturalmente sono pienamente capace di addestrarvi. Tuttavia, vorrei prima che faceste qualcosa per me.}{}{}{}{}
+{128}{Tutto ciò che desiderate, Clarissa}{}{5}{}{69}{re +2}
+{129}{E sarebbe a dire?}{}{5}{}{69}{}
+{130}{Oh, non me l'aspettavo!...... Che cosa volete, donna!?!}{}{5}{}{135}{re -7}
+{131}{Io fo tutto!}{}{-4}{}{69}{re +2}
+{132}{Cosa vuoi che faccio?}{}{-4}{}{69}{}
+{133}{E:}{}{1}{}{0}{}
+{134}{Se è la morte che desiderate, sia così.... Stolto.}{Se è la morte che desiderate, sia così.... Stolto.}{}{}{}{}
+{135}{Il vostro atteggiamento necessita di una bella regolata. Fareste meglio a tenere a freno la lingua, o ne pagherete le conseguenze!}{Il vostro atteggiamento necessita di una bella regolata. Fareste meglio a tenere a freno la lingua, o ne pagherete le conseguenze!}{}{}{}{}
+{136}{Chiedo scusa. Ho oltrepassato il limite. Vi prego di perdonarmi.}{}{5}{}{101}{re +3}
+{137}{Affronta queste conseguenze!}{}{-4}{}{}{co, fl 134}
+{138}{E:}{}{-4}{}{0}{re -5}
+{139}{La vostra offerta è molto allettante, @pcname@. Tuttavia, sono vincolata da un lungo contratto, che intendo onorare fino alla sua conclusione.}{La vostra offerta è molto allettante, @pcname@. Tuttavia, sono vincolata da un lungo contratto, che intendo onorare fino alla sua conclusione.}{}{}{}{lf13 1}
+{140}{K:}{}{1}{}{101}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{Oh! Pensavo che non l'avreste mai riportata! Presto... fatemela vedere!}{Oh! Pensavo che non l'avreste mai riportata! Presto... fatemela vedere!}{}{}{}{}
+{143}{Eccomi qui! Volete addestrarmi come avevate promesso?}{}{5}{sk3 18, tr3 2, tr3 -2}{154}{qu1097 4, in 2019}
+{144}{Eccomi qui! Volete addestrarmi come avevate promesso?}{}{5}{sk3 -17, tr3 2, tr3 -2}{192}{qu1097 4, in 2019}
+{145}{Eccomi qui! Volete addestrarmi come avevate promesso?}{}{5}{tr3 1, tr3 -1}{162}{qu1097 4, in 2019}
+{146}{A dire il vero, sono qui solo per uccidervi con essa...}{}{5}{tr3 1}{}{co, fl 134}
+{147}{Un momento. Vorrei ricevere prima il mio addestramento.}{}{5}{sk3 18, tr3 2, tr3 02, ps 12}{177}{re -5}
+{148}{Ecco! Adesso mi addestri?}{}{-4}{sk3 18, tr3 2, tr3 -2}{154}{qu1097 4, in 2019}
+{149}{Ecco! Adesso mi addestri?}{}{-4}{sk3 -17, tr3 2, tr3 -2}{192}{qu1097 4, in 2019}
+{150}{Ecco! Adesso mi addestri?}{}{-4}{tr3 1, tr3 -1}{162}{qu1097 4, in 2019}
+{151}{No... Sono tornato solo per ucciderti con essa...}{}{-4}{tr3 1}{}{co, fl 134}
+{152}{Aspetta. Voglio prima l'addestramento!}{}{-4}{sk3 18, tr3 2, tr3 02, ps 12}{177}{re -5}
+{153}{E:}{}{1}{}{0}{}
+{154}{Che straordinaria opera d'arte! Sarò dieci volte il guerriero che ero prima di ricevere questo! Sì, sì, vi siete ampiamente guadagnato l'addestramento. Grazie!}{Che straordinaria opera d'arte! Sarò dieci volte il guerriero che ero prima di ricevere questo! Sì, sì, vi siete ampiamente guadagnato l'addestramento. Grazie!}{}{}{}{tr3 3, rq2165, rp1015}
+{155}{Vi ringrazio, Clarissa.}{}{5}{}{0}{}
+{156}{Grazie. Possa la Stella essere tutto ciò che sperate.}{}{5}{}{0}{}
+{157}{Grazie, stolto... e ora preparati a incontrare pane per i tuoi denti!}{}{5}{}{}{co, fl 134}
+{158}{Vi ringrazio, Clarissa.}{}{-4}{}{0}{}
+{159}{Grazie. Spero che la Stella sia bella come volete.}{}{-4}{}{0}{}
+{160}{Grazie signora stupida. Ora tempo per ucciderti!}{}{-4}{}{}{co, fl 134}
+{161}{E:}{}{1}{}{0}{}
+{162}{Che straordinaria opera d'arte! Sarò dieci volte il guerriero che ero prima di ricevere questo! Sì, sì, vi siete ampiamente guadagnato l'addestramento. [Si prende del tempo per esaminare la vostra postura di lancio, apportando correzioni se necessario e fornendo consigli su come migliorare la mira.] Posso conferirvi formalmente il titolo di Maestro. Grazie @pcname@!}{Che straordinaria opera d'arte! Sarò dieci volte il guerriero che ero prima di ricevere questo! Sì, sì, vi siete ampiamente guadagnato l'addestramento. [Si prende del tempo per esaminare la vostra postura di lancio, apportando correzioni se necessario e fornendo consigli su come migliorare la mira.] Posso conferirvi formalmente il titolo di Maestro. Grazie @pcname@!}{}{}{}{TR3 2}
+{163}{Grazie, Clar... Ehi! Sono solo un Esperto, che mi dite del Maestro?}{}{5}{}{165}{}
+{164}{Grazie Clar... Ehi! Sono Esperto! Hai detto Maestro!?!}{}{-4}{}{165}{}
+{165}{Prima che io possa insegnarvi oltre, dovete esercitarvi per un po' nelle vostre nuove abilità, @pcname@.}{Prima che io possa insegnarvi oltre, dovete esercitarvi per un po' nelle vostre nuove abilità, @pcname@.}{}{}{}{}
+{166}{Non era questo ciò su cui eravamo d'accordo.}{}{5}{}{172}{}
+{167}{Ehi! Non potete farlo! Che ne è del vostro "onore"?}{}{5}{}{172}{}
+{168}{Forse dovrei fare pratica su di voi!}{}{5}{}{}{co, fl 134}
+{169}{Quello no quello che tu detto prima!}{}{-4}{}{172}{}
+{170}{Ehi! Non puoi fà così! Tu no hai onore?}{}{-4}{}{172}{}
+{171}{Penso che mi alleno su di te!}{}{-4}{}{}{co, fl 134}
+{172}{Osate mettere in dubbio me? La Maestra? Ora, oltre a dovervi esercitare per un po' nelle vostre abilità, non vi addestrerò al grado di Maestro a meno che non mi portiate 1.000 monete. Infastiditemi ancora, e vi costerà di più!}{Osate mettere in dubbio me? La Maestra? Ora, oltre a dovervi esercitare per un po' nelle vostre abilità, non vi addestrerò al grado di Maestro a meno che non mi portiate 1.000 monete. Infastiditemi ancora, e vi costerà di più!}{}{}{}{lf3 1}
+{173}{Ma! Ma.... Ehm..., mi eserciterò nelle mie abilità e tornerò con il compenso.}{}{5}{}{0}{qu1153 2}
+{174}{Infastidirvi! Vi mostrerò io chi avrà di che irritarsi!}{}{5}{}{}{co, fl 134}
+{175}{Uh... Ma... Io... Okay. Vado a diventare più bravo e a prendere la moneta.}{}{-4}{}{0}{qu1153 2}
+{176}{Infastidirvi! Vi mostrerò io chi avrà di che irritarsi!}{}{-4}{}{}{co, fl 134}
+{177}{Beh, è un po' anticonvenzionale, ma iniziamo. [Si prende del tempo per esaminare la vostra postura di lancio, apportando correzioni se necessario e fornendo consigli su come migliorare la mira.] Avete completato l'addestramento e ora siete un Maestro nel campo delle armi da lancio... Ora datemi la lama.}{Beh, è un po' anticonvenzionale, ma iniziamo. [Si prende del tempo per esaminare la vostra postura di lancio, apportando correzioni se necessario e fornendo consigli su come migliorare la mira.] Avete completato l'addestramento e ora siete un Maestro nel campo delle armi da lancio... Ora datemi la lama.}{}{}{}{tr3 3, rq2165, rp1015}
+{178}{Grazie per aver onorato il vostro accordo. Ecco la Stella.}{}{5}{}{0}{qu1097 4, in 2019}
+{179}{Sì. Ma un Maestro con la Stella di Azram può essere anticonvenzionale!}{}{5}{}{}{qu1097 5, re -50, co, fl 134}
+{180}{Grazie. Ecco a voi.}{}{-4}{}{0}{qu1097 4, in 2019}
+{181}{Ora Maestro con Stella... Ora tu muori!}{}{-4}{}{}{qu1097 5, re -50, co, fl 134}
+{182}{Dovrete esercitarvi ben più duramente se sperate di padroneggiare l'arte del lancio, @pcname@. Ora non disturbatemi finché non avrete ciò che serve per diventare un maestro!}{Dovrete esercitarvi ben più duramente se sperate di padroneggiare l'arte del lancio, @pcname@. Ora non disturbatemi finché non avrete ciò che serve per diventare un maestro!}{}{}{}{}
+{183}{E:}{}{1}{}{0}{}
+{184}{Sì. Vedo che la vostra abilità è notevolmente migliorata. Molto bene. [Prende la moneta da voi e si prende il tempo di esaminare la vostra postura di lancio, apportando correzioni se necessario e fornendo consigli su come migliorare la mira.] Il vostro addestramento è completo. Ora siete un Maestro nel campo delle armi da lancio. Anzi, il vostro talento è probabilmente pari al mio. Vi congratulo, @pcname@.}{Sì. Vedo che la vostra abilità è notevolmente migliorata. Molto bene. [Prende la moneta da voi e si prende il tempo di esaminare la vostra postura di lancio, apportando correzioni se necessario e fornendo consigli su come migliorare la mira.] Il vostro addestramento è completo. Ora siete un Maestro nel campo delle armi da lancio. Anzi, il vostro talento è probabilmente pari al mio. Vi congratulo, @pcname@.}{}{}{}{tr3 3, rq2165, $$-1000, qu1153 4, rp1015}
+{185}{La vostra insistenza affinché mi esercitassi mi è stata enormemente d'aiuto. Vi ringrazio.}{}{5}{}{0}{}
+{186}{Anzi, scommetto che la mia abilità è molto superiore alla vostra, brutta ladra.}{}{5}{}{}{co, fl 134}
+{187}{Contento che ho fatto pratica. Molto meglio ora. Grazie.}{}{-4}{}{0}{}
+{188}{Scommetto che mia è meglio... Ladra!}{}{-4}{}{}{co, fl 134}
+{189}{Prego.}{Il vostro addestramento è concluso. Siete ormai una Maestra nell'arte delle armi da lancio. A dirla tutta, il vostro talento è probabilmente pari al mio. Congratulazioni!}{}{}{}{}
+{190}{K:}{}{5}{}{101}{}
+{191}{E:}{}{5}{}{0}{}
+{192}{Che straordinaria opera d'arte! Sarò dieci volte il guerriero che ero prima di ricevere questo! Sì, sì, vi siete ampiamente guadagnato l'addestramento... Tuttavia, non avete ancora l'abilità necessaria affinché io possa insegnarvi. Dovete esercitarvi ancora un po' con le vostre nuove abilità prima che io possa completare il vostro addestramento.}{Che straordinaria opera d'arte! Sarò dieci volte il guerriero che ero prima di ricevere questo! Sì, sì, vi siete ampiamente guadagnato l'addestramento... Tuttavia, non avete ancora l'abilità necessaria affinché io possa insegnarvi. Dovete esercitarvi ancora un po' con le vostre nuove abilità prima che io possa completare il vostro addestramento.}{}{}{}{}
+{193}{Non era questo ciò su cui eravamo d'accordo.}{}{5}{}{172}{}
+{194}{Tornerò a breve.}{}{5}{}{0}{lf14 1}
+{195}{Quello no quello che tu detto prima!}{}{-4}{}{172}{}
+{196}{Me torna presto!}{}{-4}{}{0}{lf14 1}
+{197}{Sì. Vedo che la vostra abilità è notevolmente migliorata. Molto bene. [Si prende il tempo di esaminare la vostra postura di lancio, apportando correzioni se necessario e fornendo consigli su come migliorare la mira.] Il vostro addestramento è completo. Ora siete un Maestro nel campo delle armi da lancio. Anzi, il vostro talento è probabilmente pari al mio. Vi congratulo, @pcname@.}{Sì. Vedo che la vostra abilità è notevolmente migliorata. Molto bene. [Si prende il tempo di esaminare la vostra postura di lancio, apportando correzioni se necessario e fornendo consigli su come migliorare la mira.] Il vostro addestramento è completo. Ora siete un Maestro nel campo delle armi da lancio. Anzi, il vostro talento è probabilmente pari al mio. Vi congratulo, @pcname@.}{}{}{}{tr3 3, rq2165, rp1015}
+{198}{La vostra insistenza affinché mi esercitassi mi è stata enormemente d'aiuto. Vi ringrazio.}{}{5}{}{0}{}
+{199}{Contento che ho fatto pratica. Molto meglio ora. Grazie.}{}{-4}{}{0}{}
+{200}{E:}{}{1}{}{0}{}

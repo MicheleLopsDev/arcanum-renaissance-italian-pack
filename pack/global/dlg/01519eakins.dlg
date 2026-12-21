@@ -1,0 +1,167 @@
+{1}{[Davanti a voi sta un uomo alto dall'aria studiosa, con gli occhiali posati sulla sommità del capo. È ignaro della vostra presenza, poiché tutta la sua attenzione è assorbita dal grosso tomo aperto davanti a sé. All'improvviso si accorge di voi e alza lo sguardo.] Mmm, sì, cosa posso fare per voi?}{[Davanti a voi sta un uomo alto dall'aria studiosa, con gli occhiali posati sulla sommità del capo. È ignaro della vostra presenza, poiché tutta la sua attenzione è assorbita dal grosso tomo aperto davanti a sé. All'improvviso si accorge di voi e alza lo sguardo.] Mmm, sì, cosa posso fare per voi?}{}{}{}{ }
+{2}{Ho bisogno di informazioni su L'anamelach.}{}{5}{ra7, lf2 0, gf2214 1}{10}{ }
+{3}{Ho bisogno di informazioni su L'anamelach.}{}{5}{ra3, lf2 0, gf2214 1}{15}{ }
+{4}{Ho bisogno di informazioni su L'anamelach.}{}{5}{ra2, lf2 0, gf2214 1}{20}{ }
+{5}{Ho bisogno di informazioni su L'anamelach.}{}{5}{ra8, lf2 0, gf2214 1}{25}{ }
+{6}{Ho bisogno di informazioni su L'anamelach.}{}{5}{ra-7, ra-3, ra-2, ra-8, lf2 0, gf2214 1}{40}{ }
+{7}{Io non sapere perché io stare qui.}{}{-4}{}{250}{ }
+{8}{Mi stavate parlando di L'anamelach.}{}{5}{lf2 1}{90}{ }
+{9}{E:}{}{1}{}{0}{lf0 1 }
+{10}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{11}{La mia testa? Suppongo non possa far male.}{}{5}{lf3 0}{30}{lf3 1 }
+{12}{Non ho tempo per questo. Ho bisogno di informazioni.}{}{5}{lf3 0}{50}{ }
+{13}{Ne abbiamo già parlato, e ho bisogno di alcune informazioni.}{}{5}{lf3 1}{50}{ }
+{14}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
+{15}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{16}{La mia testa? Suppongo non possa far male.}{}{5}{lf3 0}{30}{lf3 1 }
+{17}{Non ho tempo per questo. Ho bisogno di informazioni.}{}{5}{lf3 0}{50}{ }
+{18}{Ne abbiamo già parlato, e ho bisogno di alcune informazioni.}{}{5}{lf3 1}{50}{ }
+{19}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
+{20}{[Sembra felicissimo di vedervi] Oh, un nano! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un nano! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{21}{La mia testa? Suppongo non possa far male.}{}{5}{lf3 0}{30}{lf3 1 }
+{22}{Non ho tempo per questo. Ho bisogno di informazioni.}{}{5}{lf3 0}{50}{ }
+{23}{Ne abbiamo già parlato, e ho bisogno di alcune informazioni.}{}{5}{lf3 1}{50}{ }
+{24}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
+{25}{[Sembra felicissimo di vedervi] Oh, un mezzogre! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un mezzogre! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{26}{La mia testa? Suppongo non possa far male.}{}{5}{lf3 0}{30}{lf3 1 }
+{27}{Non ho tempo per questo. Ho bisogno di informazioni.}{}{5}{lf3 0}{50}{ }
+{28}{Ne abbiamo già parlato, e ho bisogno di alcune informazioni.}{}{5}{lf3 1}{50}{ }
+{29}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
+{30}{[Muove rapidamente le dita sulla superficie del vostro cranio, borbottando per tutto il tempo. È evidente che si sta divertendo.] Sì, sì, certamente. Perfetto, perfetto!}{[Muove rapidamente le dita sulla superficie del vostro cranio, borbottando per tutto il tempo. È evidente che si sta divertendo.] Sì, sì, certamente. Perfetto, perfetto!}{}{}{}{ }
+{31}{Scusatemi, devo chiedervi informazioni su un demone chiamato L'anamelach.}{}{5}{gf2214 1}{40}{ }
+{32}{Ehm, stavate per presentarvi?}{}{5}{gf2214 0}{370}{ }
+{39}{Devo andarmene, mi avete messo estremamente a disagio.}{}{5}{}{0}{lf1 0 }
+{40}{Avete detto L'anamelach? Per gli dèi, perché non l'avete detto prima?}{Avete detto L'anamelach? Per gli dèi, perché non l'avete detto prima?}{}{}{}{ }
+{41}{Ehm... potete parlarmi di lui? È molto importante.}{}{5}{}{70}{ }
+{42}{L'ho fatto, eravate troppo rapito dalla mia testa.}{}{5}{lf3 1}{50}{ }
+{50}{[Sembra sinceramente turbato dalla vostra osservazione.] Così poche persone comprendono i veri progressi che le scienze possono offrire...}{[Sembra sinceramente turbato dalla vostra osservazione.] Così poche persone comprendono i veri progressi che le scienze possono offrire...}{}{}{}{ }
+{51}{Siete uno scienziato? Credevo che studiaste la magia e i demoni.}{}{5}{}{60}{ }
+{52}{A proposito di questo demone...}{}{5}{}{70}{ }
+{60}{Sono uno studioso, dedito alla ricerca. La magia e la scienza sono le due facce della stessa medaglia. Per possedere una vera conoscenza, bisogna studiare un'enorme varietà di discipline. La specializzazione è roba da insetti e orchi.}{Sono uno studioso, dedito alla ricerca. La magia e la scienza sono le due facce della stessa medaglia. Per possedere una vera conoscenza, bisogna studiare un'enorme varietà di discipline. La specializzazione è roba da insetti e orchi.}{}{}{}{ }
+{61}{Cosa potete dirmi del demone? È molto importante.}{}{5}{}{70}{ }
+{70}{Sì che lo è, perché vi ostinate a perdere tempo? È una faccenda seria.}{Sì che lo è, perché vi ostinate a perdere tempo? È una faccenda seria.}{}{}{}{ }
+{71}{Credo che sia lui l'assassino di Whytechurch.}{}{5}{}{80}{ }
+{79}{Devo proprio andare. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{80}{Sospettavo che quegli omicidi avessero natura demoniaca, ma non avrei mai sospettato di L'anamelach. Questa è davvero una pessima notizia.}{Sospettavo che quegli omicidi avessero natura demoniaca, ma non avrei mai sospettato di L'anamelach. Questa è davvero una pessima notizia.}{}{}{}{ }
+{81}{Perché è così grave?}{}{5}{}{90}{ }
+{89}{Non ho tempo per queste cortesie. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{90}{L'anamelach è uno dei pochi demoni capaci di possedere un essere vivente. In quanto tale, può muoversi tra noi senza essere individuato. Nei tempi antichi erano necessari sacrifici umani di migliaia di vittime per saziarlo una volta evocato. Rimarrà tra noi a lungo se non agiremo per fermarlo.}{L'anamelach è uno dei pochi demoni capaci di possedere un essere vivente. In quanto tale, può muoversi tra noi senza essere individuato. Nei tempi antichi erano necessari sacrifici umani di migliaia di vittime per saziarlo una volta evocato. Rimarrà tra noi a lungo se non agiremo per fermarlo.}{}{}{}{ }
+{91}{È stato evocato qui? A quale scopo?}{}{5}{}{100}{ }
+{100}{È una lunga storia; diciamo semplicemente che l'evocatore sta scontando la penitenza per l'evocazione. È lui l'attuale ospite della bestia, e lo è da ormai 500 anni. Scommetto che quell'elfo vorrebbe avere una vita molto più breve, adesso.}{È una lunga storia; diciamo semplicemente che l'evocatore sta scontando la penitenza per l'evocazione. È lui l'attuale ospite della bestia, e lo è da ormai 500 anni. Scommetto che quell'elfo vorrebbe avere una vita molto più breve, adesso.}{}{}{}{ }
+{101}{Come è riuscito a impossessarsi di questo elfo?}{}{5}{}{110}{ }
+{102}{Ho quasi paura a chiederlo, ma come faccio a ucciderlo?}{}{5}{}{120}{ }
+{110}{Come dicevo, è una lunga storia, ma credo di avere... ah, sì. Eccolo qui. "La leggenda di T'erre d' V'nt". Potete leggere la storia del demone qui dentro. [Vi consegna il libro]}{Come dicevo, è una lunga storia, ma credo di avere... ah, sì. Eccolo qui. "La leggenda di T'erre d' V'nt". Potete leggere la storia del demone qui dentro. [Vi consegna il libro]}{}{}{}{in -5229, gf2736 1 }
+{111}{Non sono un grande lettore. Potete darmi i punti salienti?}{}{5}{}{180}{ }
+{112}{Ho quasi paura a chiederlo, ma come faccio a ucciderlo?}{}{5}{}{120}{ }
+{120}{Dovete trafiggergli il cuore con la Lama di Xerxes.}{Dovete trafiggergli il cuore con la Lama di Xerxes.}{}{}{}{ }
+{121}{Lasciatemi indovinare: si trova in qualche sotterraneo, sorvegliato da demoni.}{}{5}{ni2021}{130}{ }
+{122}{Questa cosa? [Mostragli il coltello.] Mi chiedevo proprio a cosa servisse.}{}{5}{in2021}{170}{ }
+{130}{Non un sotterraneo qualsiasi: il Pozzo dei Fuochi, nelle profondità dei Monti Stonewall! Forgiata negli abissi degli inferi dai demoni del fuoco, è l'unica arma su Arcanum capace di abbattere con certezza il demone. Se qualcuno tentasse di sconfiggere il demone con qualsiasi altra arma che non sia quella lama, sarebbe davvero un disastro.}{Non un sotterraneo qualsiasi: il Pozzo dei Fuochi, nelle profondità dei Monti Stonewall! Forgiata negli abissi degli inferi dai demoni del fuoco, è l'unica arma su Arcanum capace di abbattere con certezza il demone. Se qualcuno tentasse di sconfiggere il demone con qualsiasi altra arma che non sia quella lama, sarebbe davvero un disastro.}{}{}{}{qu1103 1 }
+{131}{Perché?}{}{5}{}{140}{ }
+{140}{Se la Lama viene immersa nel cuore dell'ospite, il demone verrà rispedito negli inferi nel momento stesso in cui lo sventurato ospite muore. Se invece venisse ucciso con qualsiasi altro metodo, il demone si libererebbe dai vincoli del suo ospite e diventerebbe pressoché inarrestabile.}{Se la Lama viene immersa nel cuore dell'ospite, il demone verrà rispedito negli inferi nel momento stesso in cui lo sventurato ospite muore. Se invece venisse ucciso con qualsiasi altro metodo, il demone si libererebbe dai vincoli del suo ospite e diventerebbe pressoché inarrestabile.}{}{}{}{ }
+{141}{E questo sarebbe un male.}{}{5}{}{150}{ }
+{142}{E dove si trova esattamente il Pozzo dei Fuochi sui Monti Stonewall?}{}{5}{}{160}{ }
+{150}{Infinitamente. Avete intenzione di recuperare la Lama per porre fine alla sua furia?}{Infinitamente. Avete intenzione di recuperare la Lama per porre fine alla sua furia?}{}{}{}{ }
+{151}{Sì. Dove si trova il Pozzo dei Fuochi sui Monti Stonewall?}{}{5}{}{160}{qu1103 2 }
+{160}{È semplice da trovare, davvero. L'ingresso è un po' a sud-ovest del... no, non è la strada migliore... è un po' a ovest di... mmm. Tenete, lasciate che ve lo segni sulla mappa. Sarà più semplice così.}{È semplice da trovare, davvero. L'ingresso è un po' a sud-ovest del... no, non è la strada migliore... è un po' a ovest di... mmm. Tenete, lasciate che ve lo segni sulla mappa. Sarà più semplice così.}{}{}{}{qu1103 2, mm44 }
+{161}{Sarà di certo interessante. Buona giornata.}{}{5}{}{0}{ }
+{170}{La possedete già? E perché state ancora qui senza far nulla, allora? Andate a uccidere la bestia.}{La possedete già? E perché state ancora qui senza far nulla, allora? Andate a uccidere la bestia.}{}{}{}{qu1103 4 }
+{171}{Ottima osservazione.}{}{5}{}{0}{ }
+{180}{Posso fornirvi una breve sintesi. Il Re di Tarant impazzì all'improvviso. Il suo giovane mago sospettò una possessione demoniaca, specialmente quando il re iniziò a richiedere sacrifici di vergini per poterne divorare i cuori.}{Posso fornirvi una breve sintesi. Il Re di Tarant impazzì all'improvviso. Il suo giovane mago sospettò una possessione demoniaca, specialmente quando il re iniziò a richiedere sacrifici di vergini per poterne divorare i cuori.}{}{}{}{ }
+{181}{Continuate.}{}{5}{}{190}{ }
+{182}{Leggerò il resto per conto mio, grazie. Come faccio a uccidere quella cosa?}{}{5}{}{120}{ }
+{190}{Ebbene, il mago elfo decise di esorcizzare il demone da solo, senza molta preparazione. Il re morì durante il tentativo e il mago non riuscì a contenere il demone, che uccise centinaia di persone prima che il mago riuscisse a fermarlo.}{Ebbene, il mago elfo decise di esorcizzare il demone da solo, senza molta preparazione. Il re morì durante il tentativo e il mago non riuscì a contenere il demone, che uccise centinaia di persone prima che il mago riuscisse a fermarlo.}{}{}{}{ }
+{191}{Cosa accadde allora?}{}{5}{}{200}{ }
+{192}{Leggerò il resto per conto mio, grazie. Come faccio a uccidere quella cosa?}{}{5}{}{120}{ }
+{200}{Accolse il demone nel proprio corpo, sperando di riuscire a controllarlo. Fu certamente coraggioso, ma non fu una scelta particolarmente brillante. Chi mai, sano di mente, cercherebbe di accogliere un demone nel proprio corpo pensando di poterlo contenere? Il fatto che fosse un elfo è stato una sventura, poiché la loro longevità ha concesso al demone una lunga vita su Arcanum.}{Accolse il demone nel proprio corpo, sperando di riuscire a controllarlo. Fu certamente coraggioso, ma non fu una scelta particolarmente brillante. Chi mai, sano di mente, cercherebbe di accogliere un demone nel proprio corpo pensando di poterlo contenere? Il fatto che fosse un elfo è stato una sventura, poiché la loro longevità ha concesso al demone una lunga vita su Arcanum.}{}{}{}{ }
+{201}{Quindi è stato a piede libero per tutto questo tempo?}{}{5}{}{210}{ }
+{202}{Leggerò il resto per conto mio, grazie. Come faccio a uccidere quella cosa?}{}{5}{}{120}{ }
+{210}{Non esattamente. Vagò per Arcanum uccidendo indiscriminatamente finché, si ritiene, non venne sepolto vivo. Più o meno all'epoca della sua scomparsa, fu registrata un'enorme esplosione sotterranea nelle catacombe sotto Caladon. Sembrerebbe che abbia ripreso il controllo sulla bestia abbastanza a lungo da trascinarsi sottoterra e usare le sue arti magiche per far crollare i cunicoli.}{Non esattamente. Vagò per Arcanum uccidendo indiscriminatamente finché, si ritiene, non venne sepolto vivo. Più o meno all'epoca della sua scomparsa, fu registrata un'enorme esplosione sotterranea nelle catacombe sotto Caladon. Sembrerebbe che abbia ripreso il controllo sulla bestia abbastanza a lungo da trascinarsi sottoterra e usare le sue arti magiche per far crollare i cunicoli.}{}{}{}{ }
+{211}{Quindi è per questo che si trova nelle fogne?}{}{5}{}{230}{ }
+{212}{Leggerò il resto per conto mio, grazie. Come faccio a uccidere quella cosa?}{}{5}{}{120}{ }
+{230}{Esatto. Credo che sia stato liberato quando hanno iniziato ad ampliare il sistema fognario qualche mese fa. Sembra aver riacquistato un controllo parziale sul demone, come dimostra la sua scelta delle vittime. Ovviamente nutre una qualche obiezione morale nei confronti della loro professione.}{Esatto. Credo che sia stato liberato quando hanno iniziato ad ampliare il sistema fognario qualche mese fa. Sembra aver riacquistato un controllo parziale sul demone, come dimostra la sua scelta delle vittime. Ovviamente nutre una qualche obiezione morale nei confronti della loro professione.}{}{}{}{ }
+{231}{Come faccio a uccidere la bestia?}{}{5}{}{120}{ }
+{232}{Allora perché ha scritto il suo nome col sangue? E per di più sangue verde?}{}{5}{}{300}{ }
+{240}{Ah, il celebre sterminatore di demoni fa ritorno! Buongiorno a voi, signore.}{Ah, la celebre sterminatrice di demoni fa ritorno! Buongiorno a voi, madama.}{}{}{}{ }
+{241}{Non dovete sentirvi troppo male per aver fallito nell'impresa di uccidere il demone. In molti ci hanno provato, ma ci è voluto qualcuno del calibro di Payne per riuscirci.}{Non dovete sentirvi troppo male per aver fallito nell'impresa di uccidere il demone. In molti ci hanno provato, ma ci è voluto qualcuno del calibro di Payne per riuscirci.}{}{}{}{ }
+{250}{Ah, ma questa è l'eterna domanda, non è vero? Perché mai siamo qui, noi tutti?}{Ah, ma questa è l'eterna domanda, non è vero? Perché mai siamo qui, noi tutti?}{}{}{}{ }
+{251}{Io fame.}{}{-4}{}{260}{ }
+{260}{Come me, come me. La fame di conoscenza è una spinta potente. Vedo che condividete il mio amore per i tomi del sapere. Filosofia, Arti Magiche e persino meraviglie Scientifiche sono tutte racchiuse in questi libri [fa un gesto indicando tutti i libri intorno a lui].}{Come me, come me. La fame di conoscenza è una spinta potente. Vedo che condividete il mio amore per i tomi del sapere. Filosofia, Arti Magiche e persino meraviglie Scientifiche sono tutte racchiuse in questi libri [fa un gesto indicando tutti i libri intorno a lui].}{}{}{}{ }
+{261}{Libri difficili da leggere. Io no intelligente.}{}{-4}{}{270}{ }
+{262}{Io deve andare.}{}{-4}{}{0}{ }
+{270}{Sebbene sia vero che alcune di queste opere risultino un po' ostiche da affrontare, non dovete sottovalutare il vostro intelletto. A tutti noi capita di sentirci poco brillanti, a volte, amico mio.}{Sebbene sia vero che alcune di queste opere risultino un po' ostiche da affrontare, non dovete sottovalutare il vostro intelletto. A tutti noi capita di sentirci poco brillanti, a volte, amico mio.}{}{}{}{ }
+{271}{No, io davvero stupido.}{}{-4}{}{280}{ }
+{272}{Tu tipo intelligente.}{}{-4}{}{290}{ }
+{273}{Io deve andare.}{}{-4}{}{0}{ }
+{280}{[Si cala gli occhiali sugli occhi e vi osserva più da vicino.] La fronte sfuggente, lo sguardo intontito negli occhi... sì, credo abbiate ragione, siete completamente imbecille.}{[Si cala gli occhiali sugli occhi e vi osserva più da vicino.] La fronte sfuggente, lo sguardo intontito negli occhi... sì, credo abbiate ragione, siete completamente imbecille.}{}{}{}{ }
+{281}{Grazie.}{}{-4}{}{0}{ }
+{290}{Molto gentile da parte vostra notarlo, signore. Io, ehm... [Si cala gli occhiali sugli occhi e vi osserva più da vicino.] La fronte sfuggente, lo sguardo intontito negli occhi... mmm. Siete un perfetto imbecille.}{Molto gentile da parte vostra notarlo, madama. Io, ehm... [Si cala gli occhiali sugli occhi e vi osserva più da vicino.] La fronte sfuggente, lo sguardo intontito negli occhi... mmm. Siete una perfetta imbecille.}{}{}{}{ }
+{291}{Grazie.}{}{-4}{}{0}{ }
+{300}{Ovviamente l'ospite sta cercando di farci sapere quale demone sia responsabile di questa carneficina, affinché possiamo trovare un modo efficace per fermarlo. Il sangue apparteneva al demone stesso, e sospetto che l'ospite si stesse ferendo per usare il dolore come fulcro per esercitare la propria volontà sui demoni, sia pure temporaneamente.}{Ovviamente l'ospite sta cercando di farci sapere quale demone sia responsabile di questa carneficina, affinché possiamo trovare un modo efficace per fermarlo. Il sangue apparteneva al demone stesso, e sospetto che l'ospite si stesse ferendo per usare il dolore come fulcro per esercitare la propria volontà sui demoni, sia pure temporaneamente.}{}{}{}{ }
+{301}{Come faccio a uccidere questa cosa?}{}{5}{}{120}{ }
+{310}{[Davanti a voi sta un uomo alto dall'aria studiosa, con gli occhiali posati sulla sommità del capo. È ignaro della vostra presenza, poiché tutta la sua attenzione è assorbita da un telegramma. All'improvviso si accorge di voi e alza lo sguardo.] Oh, scusatemi, mi lascio coinvolgere così tanto da questi telegrammi che la gente mi invia. Ricevo domande sui demoni da ogni dove. Davvero stupefacente.}{[Davanti a voi sta un uomo alto dall'aria studiosa, con gli occhiali posati sulla sommità del capo. È ignaro della vostra presenza, poiché tutta la sua attenzione è assorbita da un telegramma. All'improvviso si accorge di voi e alza lo sguardo.] Oh, scusatemi, mi lascio coinvolgere così tanto da questi telegrammi che la gente mi invia. Ricevo domande sui demoni da ogni dove. Davvero stupefacente.}{}{}{}{ }
+{311}{W:}{}{5}{ra7, lf1 0}{330}{lf1 1 }
+{312}{W:}{}{5}{ra3, lf1 0}{340}{lf1 1 }
+{313}{W:}{}{5}{ra2, lf1 0}{350}{lf1 1 }
+{314}{W:}{}{5}{ra8, lf1 0}{360}{lf1 1 }
+{315}{W:}{}{5}{ra-7, ra-3, ra-2, ra-8, lf1 0}{370}{lf1 1 }
+{318}{Io non sapere perché io stare qui.}{}{-4}{}{250}{ }
+{319}{K:}{}{5}{lf1 1}{430}{ }
+{329}{E:}{}{1}{}{0}{lf0 1 }
+{330}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{331}{La mia testa? Suppongo non possa far male.}{}{5}{}{30}{lf3 1 }
+{339}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
+{340}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{341}{La mia testa? Suppongo non possa far male.}{}{5}{}{30}{lf3 1 }
+{349}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
+{350}{[Sembra felicissimo di vedervi] Oh, un nano! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un nano! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{351}{La mia testa? Suppongo non possa far male.}{}{5}{}{30}{lf3 1 }
+{359}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
+{360}{[Sembra felicissimo di vedervi] Oh, un mezzogre! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un mezzogre! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{361}{La mia testa? Suppongo non possa far male.}{}{5}{}{30}{lf3 1 }
+{369}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
+{370}{Sì, sì, certamente. Dovrete scusare il mio entusiasmo, sono nuovo in questa disciplina della frenologia. Il mio collega, il professor Gershwin, sta compiendo cose meravigliose in questo campo. Per presentarmi, sono il professor Eakins, Scienziato ed Esperto di Demonologia.}{Sì, sì, certamente. Dovrete scusare il mio entusiasmo, sono nuovo in questa disciplina della frenologia. Il mio collega, il professor Gershwin, sta compiendo cose meravigliose in questo campo. Per presentarmi, sono il professor Eakins, Scienziato ed Esperto di Demonologia.}{}{}{}{gf2385 1 }
+{371}{Scienziato e demonologo? Mescolate la magia e la scienza?}{}{5}{ra-7}{380}{ }
+{372}{Scienziato e demonologo? Mescolate la magia e la scienza?}{}{5}{ra7}{450}{ }
+{373}{Ho bisogno di informazioni su L'anamelach.}{}{5}{gf2214 1}{40}{ }
+{380}{Sono uno studioso, dedito alla ricerca. La magia e la scienza sono le due facce della stessa medaglia. Per possedere una vera conoscenza, bisogna studiare un'enorme varietà di discipline. La specializzazione è roba da insetti e orchi.}{Sono uno studioso, dedito alla ricerca. La magia e la scienza sono le due facce della stessa medaglia. Per possedere una vera conoscenza, bisogna studiare un'enorme varietà di discipline. La specializzazione è roba da insetti e orchi.}{}{}{}{ }
+{381}{Cosa potete dirmi sulla demonologia?}{}{5}{lf10 0}{390}{lf10 1 }
+{382}{Cosa potete dirmi delle vostre imprese scientifiche?}{}{5}{lf11 0}{420}{lf11 1 }
+{383}{Ho bisogno di informazioni su L'anamelach.}{}{5}{gf2214 1}{40}{ }
+{389}{Devo andare. Buona giornata.}{}{5}{}{0}{ }
+{390}{Beh, riguarda lo studio dei demoni, ovviamente. Eh. A dire il vero, stavo giusto pensando a uno piuttosto buffo. Si chiamava Gorgoth.}{Beh, riguarda lo studio dei demoni, ovviamente. Eh. A dire il vero, stavo giusto pensando a uno piuttosto buffo. Si chiamava Gorgoth.}{}{}{}{ }
+{391}{Potete parlarmene?}{}{5}{ra-6}{400}{ }
+{392}{Cosa potete dirmi delle vostre imprese scientifiche?}{}{5}{lf11 0}{420}{lf11 1 }
+{393}{Potete parlarmene?}{}{5}{ra6}{440}{ }
+{394}{Ho bisogno di informazioni su L'anamelach.}{}{5}{gf2214 1}{40}{ }
+{399}{Devo andare. Buona giornata.}{}{5}{}{0}{ }
+{400}{Gorgoth era un demone privo di intelletto che vagava per le campagne. Aveva un appetito insaziabile e divorava qualsiasi cosa incontrasse. E [ridacchia], ecco la parte divertente: si imbatté in un villaggio di halfling e li mangiò tutti! Pare che fosse ghiotto di halfling! Ah! Non è fantastico?}{Gorgoth era un demone privo di intelletto che vagava per le campagne. Aveva un appetito insaziabile e divorava qualsiasi cosa incontrasse. E [ridacchia], ecco la parte divertente: si imbatté in un villaggio di halfling e li mangiò tutti! Pare che fosse ghiotto di halfling! Ah! Non è fantastico?}{}{}{}{ }
+{401}{Ehm, immagino di sì. Che ne è stato di lui?}{}{5}{}{410}{ }
+{402}{K:}{}{5}{}{430}{ }
+{409}{E:}{}{5}{}{0}{ }
+{410}{Oh, fu bandito in qualche altro reame o una sciocchezza del genere. Era ciò che facevano con i piantagrane a quei tempi.}{Oh, fu bandito in qualche altro reame o una sciocchezza del genere. Era ciò che facevano con i piantagrane a quei tempi.}{}{}{}{ }
+{411}{K:}{}{5}{}{430}{ }
+{419}{E:}{}{5}{}{0}{ }
+{420}{Vorrei che ci fosse altro da raccontare, a dire il vero. Sto solo scalfendo la superficie delle nuove frontiere del sapere scientifico, come le mie ricerche sulla frenologia. La scienza risolverà tutti i mali del mondo entro cinquant'anni, sapete.}{Vorrei che ci fosse altro da raccontare, a dire il vero. Sto solo scalfendo la superficie delle nuove frontiere del sapere scientifico, come le mie ricerche sulla frenologia. La scienza risolverà tutti i mali del mondo entro cinquant'anni, sapete.}{}{}{}{ }
+{421}{K:}{}{5}{}{430}{ }
+{429}{E:}{}{5}{}{0}{ }
+{430}{Sì, a quali domande posso rispondere per voi?}{Sì, a quali domande posso rispondere per voi?}{}{}{}{ }
+{431}{Cosa potete dirmi delle vostre imprese scientifiche?}{}{5}{lf11 0}{420}{lf11 1 }
+{432}{Cosa potete dirmi sulla demonologia?}{}{5}{lf10 0}{390}{lf10 1 }
+{433}{Ho bisogno di informazioni su L'anamelach.}{}{5}{gf2214 1}{40}{ }
+{439}{E:}{}{5}{}{0}{ }
+{440}{Gorgoth era un demone privo di intelletto che vagava per le campagne. Aveva un appetito insaziabile e divorava qualsiasi cosa incontrasse. E [ridacchia], ecco la parte divertente: si imbatté in un villaggio di halfling e li mangiò tutti! Pare che fosse ghiotto di... [si interrompe di colpo, forse rendendosi conto che siete un halfling.] Oh, ehm, suppongo che dopotutto non fosse poi così divertente.}{Gorgoth era un demone privo di intelletto che vagava per le campagne. Aveva un appetito insaziabile e divorava qualsiasi cosa incontrasse. E [ridacchia], ecco la parte divertente: si imbatté in un villaggio di halfling e li mangiò tutti! Pare che fosse ghiotto di... [si interrompe di colpo, forse rendendosi conto che siete un halfling.] Oh, ehm, suppongo che dopotutto non fosse poi così divertente.}{}{}{}{ }
+{441}{K:}{}{5}{}{430}{ }
+{449}{E:}{}{5}{}{0}{ }
+{450}{Sono uno studioso, dedito alla ricerca. La magia e la scienza sono le due facce della stessa medaglia. Per possedere una vera conoscenza, bisogna studiare un'enorme varietà di discipline. La specializzazione è roba da insetti e orchi... ehm, volevo dire ogre. Vi chiedo scusa, non intendevo offendervi. Un lapsus, capite.}{Sono uno studioso, dedito alla ricerca. La magia e la scienza sono le due facce della stessa medaglia. Per possedere una vera conoscenza, bisogna studiare un'enorme varietà di discipline. La specializzazione è roba da insetti e orchi... ehm, volevo dire ogre. Vi chiedo scusa, non intendevo offendervi. Un lapsus, capite.}{}{}{}{ }
+{451}{Nessun problema. Cosa potete dirmi dei vostri studi scientifici?}{}{5}{lf11 0}{420}{lf11 1 }
+{452}{Nessun problema. Cosa potete dirmi sulla demonologia?}{}{5}{lf10 0}{390}{lf10 1 }
+{459}{Non ho mai ricevuto un simile insulto in tutta la mia vita! Buona giornata, signore!}{}{5}{}{0}{ }
+{460}{Avete eliminato quel temibile L'anamelach?}{Avete eliminato quel temibile L'anamelach?}{}{}{}{ }
+{461}{Non ancora, ma ci sto lavorando.}{}{5}{gf2249 0}{0}{ }
+{462}{Sì, l'ho fatto.}{}{5}{gf2249 1}{470}{ }
+{470}{Vi dobbiamo tutti la nostra gratitudine, buon signore.}{Vi dobbiamo tutti la nostra gratitudine, madama.}{}{}{}{lf25 1 }
+{471}{Non è stato nulla.}{}{5}{}{0}{fl 480}
+{472}{Direi proprio di sì.}{}{5}{}{0}{fl 480}
+{480}{Ora tornerò ai miei studi, se volete scusarmi.}{Ora tornerò ai miei studi, se volete scusarmi.}{}{}{}{ }
+{490}{[Il professor Eakins alza appena lo sguardo dall'enorme tomo in cui è immerso e vi fa un cenno con la testa.]}{[Il professor Eakins alza appena lo sguardo dall'enorme tomo in cui è immerso e vi fa un cenno con la testa.]}{}{}{}{ }

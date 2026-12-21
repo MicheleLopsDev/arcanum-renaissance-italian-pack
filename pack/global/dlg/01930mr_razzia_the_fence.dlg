@@ -1,0 +1,165 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve signore. Posso chiedere il vostro nome?}{}{5}{re 41, lf1 0}{25}{}
+{3}{Saluti @npcname@. Ho qualcosa che state cercando.}{}{5}{re 41, lf1 1, rp1001}{43}{}
+{4}{Ehm... d'accordo... Posso chiedere il vostro nome?}{}{5}{re -40, lf1 0}{25}{}
+{5}{Ehm... Ho qualcosa che sta cercando, @npcname@.}{}{5}{re -40, lf1 1, rp1001}{43}{}
+{6}{Salve, signor Razzia. Avrei qualche domanda...}{}{5}{rp-1001, lf1 1}{}{fl 101}
+{7}{Potete addestrarmi come Esperto nello scippo?}{}{5}{rp1001, tr5 -1}{35}{et5 102}
+{8}{Potete addestrarmi come Esperto nell'incedere furtivo?}{}{5}{rp1001, tr6 -1}{35}{et6 114}
+{9}{Ehm... Ho qualcosa che sta cercando, @npcname@.}{}{5}{GF2386 1}{}{co, fl 126}
+{10}{Ho alcune domande su un passaporto che avete fatto...}{}{5}{GF2410 1, lf5 0}{127}{}
+{11}{Potete addestrarmi come Esperto nell'attacco alle spalle?}{}{5}{rp1001, tr4 -1}{35}{et4 158}
+{13}{Ehm... Ciao. Come tu chiami?}{}{-4}{lf1 0}{25}{}
+{14}{Ehm... Signor Black... Io avere cosa che tu forse vuole.}{}{-4}{re 41, lf1 1, rp1001}{43}{}
+{15}{Ehi! Che maleducato quel signor Black... Io avere qualcosa che tu forse volere.}{}{-4}{re -40, lf1 1, rp1001}{43}{}
+{16}{Ehm... Salve signor Black. Io chiede cosa?}{}{-4}{rp-1001, lf1 1}{}{fl 101}
+{17}{Io vuole allenamento per essere borseggiatore Esperto...}{}{-4}{rp1001, tr5 -1}{35}{et5 102}
+{18}{Io vuole allenamento per essere ladro Esperto...}{}{-4}{rp1001, tr6 -1}{35}{et6 114}
+{19}{Ehm... Signor Black... Io avere cosa che tu forse vuole.}{}{-4}{GF2386 1}{}{co, fl 126}
+{20}{Io volere addestrare essere Esperto di colpo dietro...}{}{-4}{rp1001, tr4 -1}{35}{et4 158}
+{24}{E:}{}{1}{}{0}{}
+{25}{Io sono il signor Razzia. ...Cosa volete?}{Io sono il signor Razzia. ...Cosa volete?}{}{}{}{lf1 1}
+{26}{Ho qualcosa che potrebbe interessarvi.}{}{5}{rp1001}{43}{}
+{27}{Cosa potete dirmi di questo posto?}{}{5}{rp-1001}{}{fl 101}
+{28}{Potete addestrarmi come Esperto nello scippo?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{29}{Potete addestrarmi come Esperto nell'incedere furtivo?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{30}{Io avere qualcosa che tu forse volere...}{}{-4}{rp1001}{43}{}
+{31}{Dimmi di questo posto?}{}{-4}{rp-1001}{}{fl 101}
+{32}{Io volere addestrare essere Esperto borseggiatore...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{33}{Io volere addestrare essere Esperto furtivo...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{C'è qualcos'altro?}{C'è qualcos'altro?}{}{}{}{}
+{36}{Ho qualcosa che potrebbe interessarvi.}{}{5}{rp1001}{43}{}
+{37}{Potete addestrarmi come Esperto nello scippo?}{}{5}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{38}{Potete addestrarmi come Esperto nell'incedere furtivo?}{}{5}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{39}{Io avere qualcosa che tu forse volere...}{}{-4}{rp1001}{43}{}
+{40}{Io volere addestrare essere Esperto borseggiatore...}{}{-4}{rp1001, tr5 1, tr5 -1, sk5 10}{102}{}
+{41}{Io volere addestrare essere Esperto furtivo...}{}{-4}{rp1001, tr6 1, tr6 -1, sk6 10}{114}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Che cos'hai?}{Che cos'hai?}{}{}{}{}
+{44}{Ho l'amuleto appartenente alla coppia del Fungo.}{}{5}{ru1145, rq-1145, in2851}{59}{}
+{45}{Ho recuperato l'orologio da tasca di Ryan Sander.}{}{5}{ru1146, rq-1146, in5689}{65}{}
+{46}{Ho recuperato lo scrigno d'oro dal relitto della nave.}{}{5}{ru1147, rq-1147, in5674}{71}{}
+{47}{Ho ottenuto un'armatura da crociato di Caladon.}{}{5}{ru1148, rq-1148, in2850}{77}{}
+{48}{Ho il fascicolo dei precedenti penali di Ryan Marshall.}{}{5}{ru1149, rq-1149, in5690}{83}{}
+{49}{Ho la borsa postale diretta a Tarant.}{}{5}{ru1150, rq-1150, in5676}{89}{}
+{50}{Ho recuperato il Bastone del Restauratore di Jonathan Sander.}{}{5}{ru1151, rq-1151, in2028}{95}{}
+{51}{Io preso amuleto da quella gente al fungo.}{}{-4}{ru1145, rq-1145, in2851}{59}{}
+{52}{Io preso orologio.}{}{-4}{ru1146, rq-1146, in5689}{65}{}
+{53}{Io preso oro dalla nave.}{}{-4}{ru1147, rq-1147, in5674}{71}{}
+{54}{Io trovato armatura da casa della guardia.}{}{-4}{ru1148, rq-1148, in2850}{77}{}
+{55}{Io trovato carte della pula su Rian Marshall.}{}{-4}{ru1149, rq-1149, in5690}{83}{}
+{56}{Io trovato sacco di lettere.}{}{-4}{ru1150, rq-1150, in5676}{89}{}
+{57}{Io preso bastone da casa di Sandur.}{}{-4}{ru1151, rq-1151, in2028}{95}{}
+{58}{F:}{}{1}{}{0}{}
+{59}{Sì... Stavamo aspettando l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. L'Underground paga una taglia di 250 monete per esso. Eccole, @pcname@. Bel lavoro.}{Sì... Stavamo aspettando l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. L'Underground paga una taglia di 250 monete per esso. Eccole, @pcname@. Bel lavoro.}{}{}{}{$$250, rq1145, in2851, xp4}
+{60}{Piacere mio. Addio @npcname@.}{}{5}{}{0}{}
+{61}{Grazie. Ho qualcos'altro...}{}{5}{}{43}{}
+{62}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{63}{Grazie. Io avere di più...}{}{-4}{}{43}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Sì... Stavamo aspettando l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. L'Underground paga una taglia di 300 monete per esso. Eccole, @pcname@. Bel lavoro.}{Sì... Stavamo aspettando l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. L'Underground paga una taglia di 300 monete per esso. Eccole, @pcname@. Bel lavoro.}{}{}{}{$$300, rq1146, in5689, xp4}
+{66}{Piacere mio. Addio @npcname@.}{}{5}{}{0}{}
+{67}{Grazie. Ho qualcos'altro...}{}{5}{}{43}{}
+{68}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{69}{Grazie. Io avere di più...}{}{-4}{}{43}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Sì... Stavamo aspettando l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. L'Underground paga una taglia di 700 monete per esso. Eccole, @pcname@. Bel lavoro.}{Sì... Stavamo aspettando l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. L'Underground paga una taglia di 700 monete per esso. Eccole, @pcname@. Bel lavoro.}{}{}{}{$$700, rq1147, in5674, xp2}
+{72}{Piacere mio. Addio @npcname@.}{}{5}{}{0}{}
+{73}{Grazie. Ho qualcos'altro...}{}{5}{}{43}{}
+{74}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{75}{Grazie. Io avere di più...}{}{-4}{}{43}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Sì... Attendevamo l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. I Sotterranei pagano una ricompensa di 400 monete per questo. Ecco a te, @pcname@. Ottimo lavoro.}{Sì... Attendevamo l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. I Sotterranei pagano una ricompensa di 400 monete per questo. Ecco a te, @pcname@. Ottimo lavoro.}{}{}{}{$$400, rq1148, in2850, xp7}
+{78}{Piacere mio. Addio @npcname@.}{}{5}{}{0}{}
+{79}{Grazie. Ho qualcos'altro...}{}{5}{}{43}{}
+{80}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{81}{Grazie. Io avere di più...}{}{-4}{}{43}{}
+{82}{E:}{}{1}{}{0}{}
+{83}{Sì... Stavamo aspettando l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. L'Underground paga una taglia di 300 monete per esso. Eccole, @pcname@. Bel lavoro.}{Sì... Stavamo aspettando l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. L'Underground paga una taglia di 300 monete per esso. Eccole, @pcname@. Bel lavoro.}{}{}{}{$$300, rq1149, in5690, xp10}
+{84}{Piacere mio. Addio @npcname@.}{}{5}{}{0}{}
+{85}{Grazie. Ho qualcos'altro...}{}{5}{}{43}{}
+{86}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{87}{Grazie. Io avere di più...}{}{-4}{}{43}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Sì... Attendevamo l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. I Sotterranei pagano una ricompensa di 350 monete per questo. Ecco a te, @pcname@. Ottimo lavoro.}{Sì... Attendevamo l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. I Sotterranei pagano una ricompensa di 350 monete per questo. Ecco a te, @pcname@. Ottimo lavoro.}{}{}{}{$$350, rq1150, in5676, xp6}
+{90}{Piacere mio. Addio @npcname@.}{}{5}{}{0}{}
+{91}{Grazie. Ho qualcos'altro...}{}{5}{}{43}{}
+{92}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{93}{Grazie. Io avere di più...}{}{-4}{}{43}{}
+{94}{E:}{}{1}{}{0}{}
+{95}{Sì... Attendevamo l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. I Sotterranei pagano una ricompensa di 500 monete per questo. Ecco a te, @pcname@. Ottimo lavoro.}{Sì... Attendevamo l'arrivo di quel pezzo. Grazie per averlo recuperato per noi. I Sotterranei pagano una ricompensa di 500 monete per questo. Ecco a te, @pcname@. Ottimo lavoro.}{}{}{}{$$500, rq1151, in2028, xp9}
+{96}{Piacere mio. Addio @npcname@.}{}{5}{}{0}{}
+{97}{Grazie. Ho qualcos'altro...}{}{5}{}{43}{}
+{98}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{99}{Grazie. Io avere di più...}{}{-4}{}{43}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{[con aria seccata] Senti, amico... Non ho tempo per le tue interruzioni. Se ti serve assistenza, parla con il negoziante. Addio.}{[con aria seccata] Senti, signora... Non ho tempo per le tue interruzioni. Se ti serve assistenza, parla con il negoziante. Addio.}{}{}{}{}
+{102}{Sì. Posso senz'altro impartirti un addestramento da Esperto nel borseggio. La tariffa è di 500 monete. Ti interessa?}{Sì. Posso senz'altro impartirti un addestramento da Esperto nel borseggio. La tariffa è di 500 monete. Ti interessa?}{}{}{}{}
+{103}{Sì. Ecco le monete. [gli porgi le monete]}{}{5}{$$500}{108}{}
+{104}{Devo mettere insieme qualche moneta prima. Tornerò.}{}{5}{$$-499}{0}{}
+{105}{Ehm... sì. Ecco le monete. [gli porgi le monete]}{}{-4}{$$500}{108}{}
+{106}{Io no avere monete. Io tornare.}{}{-4}{$$-499}{0}{}
+{107}{F:}{}{1}{}{0}{}
+{108}{Grazie @pcname@. [Si prende qualche istante per esaminare le tue abilità e mostrarti alcune nuove tecniche] Ora sei un esperto nel Borseggio. Se desideri diventare un Maestro in quest'arte, dovrai cercare Sammie White. Vive a Tarant e di solito lo si trova vicino alla stazione della metropolitana. ...Possa la tua nuova abilità portarti molte monete.}{Grazie @pcname@. [Si prende qualche istante per esaminare le tue abilità e mostrarti alcune nuove tecniche] Ora sei un esperto nel Borseggio. Se desideri diventare un Maestro in quest'arte, dovrai cercare Sammie White. Vive a Tarant e di solito lo si trova vicino alla stazione della metropolitana. ...Possa la tua nuova abilità portarti molte monete.}{}{}{}{$$-500, tr5 2, ru2160}
+{109}{Grazie. Arrivederci.}{}{5}{}{0}{}
+{110}{Grazie. Ho qualcosa che potrebbe interessarle.}{}{5}{}{43}{}
+{111}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{112}{Grazie. Io forse avere qualcosa tu volere.}{}{-4}{}{43}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{Sì. Posso impartirti un addestramento da Esperto nel muoversi furtivamente. La tariffa è di 500 monete. Ti interessa?}{Sì. Posso impartirti un addestramento da Esperto nel muoversi furtivamente. La tariffa è di 500 monete. Ti interessa?}{}{}{}{}
+{115}{Sì. Ecco le monete. [gli porgi le monete]}{}{5}{$$500}{120}{}
+{116}{Devo mettere insieme qualche moneta prima. Tornerò.}{}{5}{$$-499}{0}{}
+{117}{Ehm... sì. Ecco le monete. [gli porgi le monete]}{}{-4}{$$500}{120}{}
+{118}{Io no avere monete. Io tornare.}{}{-4}{$$-499}{0}{}
+{119}{F:}{}{1}{}{0}{}
+{120}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{}{}{}{$$-500, tr6 2, ru2161, in-5233}
+{121}{Grazie. Arrivederci.}{}{5}{}{0}{}
+{122}{Grazie. Ho qualcosa che potrebbe interessarle.}{}{5}{}{43}{}
+{123}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{124}{Grazie. Io forse avere qualcosa tu volere.}{}{-4}{}{43}{}
+{125}{E:}{}{1}{}{0}{}
+{126}{Assassino! Morirai per quello che hai fatto a Mr. Black!}{Assassino! Morirai per quello che hai fatto a Mr. Black!}{}{}{}{}
+{127}{Non so di cosa stia parlando. Io non "faccio" passaporti... è contro la legge.}{Non so di cosa stia parlando. Io non "faccio" passaporti... è contro la legge, signora.}{}{}{}{}
+{128}{Il signor Preston Radcliffe la pensa diversamente... [mostra il passaporto]}{}{5}{in5701}{132}{}
+{129}{Via, signor Razzia... Io "sono" uno di voi...}{}{5}{rp1001, ni5701}{136}{}
+{130}{Il nome Preston Radcliffe le rinfresca la memoria?}{}{5}{ni5701}{154}{}
+{131}{E:}{}{1}{}{0}{}
+{132}{[sembra sconvolto... e leggermente spaventato] Dove l'hai preso?}{[sembra sconvolto... e leggermente spaventato] Dove l'hai preso?}{}{}{}{}
+{133}{L'ho trovato sul suo corpo tra i rottami dell'IFS Zephyr.}{}{5}{}{136}{}
+{134}{Da un cadavere vicino all'IFS Zephyr. Mi servono informazioni su di lui.}{}{5}{}{136}{}
+{135}{E:}{}{1}{}{0}{}
+{136}{[ti guarda con diffidenza] Chi era quest'uomo, comunque? Non sei l'unica persona che ha fatto domande...}{[ti guarda con diffidenza] Chi era quest'uomo, comunque? Non sei l'unica persona che ha fatto domande...}{}{}{}{}
+{137}{Chi altri è stato qui?}{}{5}{}{140}{}
+{138}{Ci sono altri che lo stanno cercando?}{}{5}{}{140}{}
+{139}{E:}{}{1}{}{0}{}
+{140}{[n] Un paio di scagnozzi sono passati subito dopo che lo Zephyr ha lasciato Caladon. Volevano informazioni su di lui. Quando mi sono rifiutato di parlare, hanno deciso che avevo bisogno di un po' di incoraggiamento [vedi il dolore nei suoi occhi] Non so chi fossero...}{[n] Un paio di scagnozzi sono passati subito dopo che lo Zephyr ha lasciato Caladon. Volevano informazioni su di lui. Quando mi sono rifiutato di parlare, hanno deciso che avevo bisogno di un po' di incoraggiamento [vedi il dolore nei suoi occhi] Non so chi fossero...}{}{}{}{}
+{141}{Cosa avete detto loro?}{}{5}{}{144}{}
+{142}{Cosa sono riusciti a strapparvi?}{}{5}{}{144}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{Ho detto loro che gli avevo fatto un passaporto... che aveva scelto Preston Radcliffe come nome, uno gnomo di Tarant. Li ho anche informati che erano troppo tardi... Era appena partito sullo Zephyr e non c'era più nulla da fare... o almeno così credevo...}{Ho detto loro che gli avevo fatto un passaporto... che aveva scelto Preston Radcliffe come nome, uno gnomo di Tarant. Li ho anche informati che erano troppo tardi... Era appena partito sullo Zephyr e non c'era più nulla da fare... o almeno così credevo...}{}{}{}{}
+{145}{Cosa hanno fatto?}{}{5}{}{147}{}
+{146}{E:}{}{1}{}{0}{}
+{147}{Erano "iridi"... insistenti nel volere informazioni su come arrivare allo Zephyr. Ho riso amaramente dicendo loro che avevano perso il senno... Il vecchio e pazzo Maxim aveva costruito lo Zephyr nella sua fabbrica fuori città, ed era una bestia unica nel suo genere...}{Erano "iridi"... insistenti nel volere informazioni su come arrivare allo Zephyr. Ho riso amaramente dicendo loro che avevano perso il senno... Il vecchio e pazzo Maxim aveva costruito lo Zephyr nella sua fabbrica fuori città, ed era una bestia unica nel suo genere...}{}{}{}{}
+{148}{Gli avete detto dove si trovava la fabbrica?}{}{5}{}{150}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{Non ci ho fatto caso. Tutti sapevano dove si trovava la fabbrica di Maxim... È proprio quella notte che è stata rasa al suolo. Questo è tutto ciò che so.}{Non ci ho fatto caso. Tutti sapevano dove si trovava la fabbrica di Maxim... È proprio quella notte che è stata rasa al suolo. Questo è tutto ciò che so.}{}{}{}{lf5 1}
+{151}{Grazie. Siete stati di grande aiuto.}{}{5}{}{0}{}
+{152}{Grazie.}{}{5}{}{0}{}
+{153}{E:}{}{1}{}{0}{}
+{154}{Come ho già detto, non so di cosa stia parlando. Gradirei che se ne andasse.}{Come ho già detto, non so di cosa stia parlando. Gradirei che se ne andasse.}{}{}{}{}
+{155}{[minaccioso] Non "costringetemi" alla violenza, "signore"...}{}{5}{}{136}{}
+{156}{[minaccioso] Voglio delle risposte... Adesso!}{}{5}{}{136}{}
+{157}{E:}{}{1}{}{0}{}
+{158}{Sì. Posso impartirti un addestramento da Esperto nel pugnalare alle spalle. La tariffa è di 500 monete. Ti interessa?}{Sì. Posso impartirti un addestramento da Esperto nel pugnalare alle spalle. La tariffa è di 500 monete. Ti interessa?}{}{}{}{}
+{159}{Sì. Ecco le monete. [gli porgi le monete]}{}{5}{$$500}{164}{}
+{160}{Devo mettere insieme qualche moneta prima. Tornerò.}{}{5}{$$-499}{0}{}
+{161}{Ehm... sì. Ecco le monete. [gli porgi le monete]}{}{-4}{$$500}{164}{}
+{162}{Io no avere monete. Io tornare.}{}{-4}{$$-499}{0}{}
+{163}{F:}{}{1}{}{0}{}
+{164}{Grazie @pcname@. [Si prende qualche istante per esaminare e commentare le tue abilità, poi ti mostra alcune nuove tecniche.] Ora sei un pugnalatore Esperto. Se mai vorrai diventare un Maestro, dovrai rintracciare il dottor Edmund Craig. Si nasconde da qualche parte dopo un recente incidente a Tarant. Non so dove...}{Grazie @pcname@. [Si prende qualche istante per esaminare e commentare le tue abilità, poi ti mostra alcune nuove tecniche.] Ora sei un pugnalatore Esperto. Se mai vorrai diventare un Maestro, dovrai rintracciare il dottor Edmund Craig. Si nasconde da qualche parte dopo un recente incidente a Tarant. Non so dove...}{}{}{}{$$-500, tr4 2, ru2166}
+{165}{Grazie. Arrivederci.}{}{5}{}{0}{}
+{166}{Grazie. Ho qualcosa che potrebbe interessarle.}{}{5}{}{43}{}
+{167}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{168}{Grazie. Io forse avere qualcosa tu volere.}{}{-4}{}{43}{}
+{169}{E:}{}{1}{}{0}{}

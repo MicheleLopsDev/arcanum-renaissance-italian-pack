@@ -1,0 +1,75 @@
+{1}{[La donna davanti a te è alta, dalla corporatura robusta, con un paio di cicatrici che vanno dall'angolo di ciascun occhio fino al fondo della mascella. Sembra quasi che stia piangendo.] Che cosa vuoi? Hai un motivo per seccarmi o ti diverti a giocare col fuoco?}{Che cosa vuoi? Hai un motivo per seccarmi o ti diverti a giocare col fuoco?}{}{}{}{}
+{2}{Se stai insinuando che la mia vita sia in pericolo, ti sbagli di grosso.}{}{5}{}{9}{re -10}
+{3}{Uno dei tuoi uomini mi ha detto che potevo parlare con te per un lavoro...}{}{5}{gf2172 1}{19}{}
+{4}{Io pensa che tu dice cosa stupida, signora...}{}{-4}{}{9}{}
+{5}{Uomo dice che io chiede lavoro a te...}{}{-4}{gf2172 1}{19}{}
+{6}{E:}{}{1}{}{}{lf1 1, fl 17}
+{9}{Davvero? [Si gira di scatto verso di te, con un paio di lame che le compaiono tra le mani.] Vuoi mettere alla prova questa teoria, straniero? Ti sbudello più in fretta di un pescecane del Morbihan...}{Davvero? [Si gira di scatto verso di te, con un paio di lame che le compaiono tra le mani.] Vuoi mettere alla prova questa teoria, sgualdrina? Ti sbudello più in fretta di un pescecane del Morbihan...}{}{}{}{}
+{10}{La cosa mi farebbe davvero piacere, signorina...}{}{5}{}{}{co, fl 15}
+{11}{No, credo che preferirei semplicemente andarmene, grazie...}{}{5}{}{}{lf1 1, fl 17}
+{12}{Sì! Combattiamo!}{}{-4}{}{}{co, fl 15}
+{13}{E:}{}{-4}{}{}{lf1 1, fl 17}
+{15}{Parole coraggiose per un uomo morto...}{Parole coraggiose per una donna morta...}{}{}{}{}
+{17}{Sì... cane, fila via. Se torni qui senza un motivo, te ne pentirai...}{Sì... sgualdrina, fila via. Se torni qui senza un motivo, te ne pentirai...}{}{}{}{}
+{19}{Oh, davvero? [Ti squadra.] Mmm. Potremmo avere un lavoretto o due per te. Sai per chi lavorerai...?}{Oh, davvero? [Ti squadra.] Mmm. Potremmo avere un lavoretto o due per te. Sai per chi lavorerai...?}{}{}{}{}
+{20}{Sì... ha menzionato un mezzorco di nome Pollock...}{}{5}{}{23}{}
+{21}{Uh... Po-l-l-ak-k?}{}{-4}{}{23}{}
+{23}{Sì, si chiama Pollock e non è un orco molto comprensivo, se afferra il concetto. [Due lame scintillano da sotto la sua armatura.] Un uomo fa un errore con Pollock e non ce ne sono altri. Parliamo la stessa lingua, signore?}{Sì, si chiama Pollock e non è un orco molto comprensivo, se afferra il concetto. [Due lame scintillano da sotto la sua armatura.] Un uomo fa un errore con Pollock e non ce ne sono altri. Parliamo la stessa lingua, signorina?}{}{}{}{}
+{24}{Naturalmente...}{}{5}{}{29}{}
+{25}{Non credo di volermi immischiare in faccende di questo genere...}{}{5}{}{0}{lf1 1, fl 17}
+{26}{Sì!}{}{-4}{}{29}{}
+{27}{Uh... non mi piace. Credo che me ne vado ora...}{}{-4}{}{0}{lf1 1, fl 17}
+{29}{Bene. Perché quello che sto cercando di dirti è che non ti metti in affari con un tipo come Pollock se non sei pronto ad andare fino in fondo. Un sacco di tizi pensavano di voler entrare nella banda di Pollock, poi hanno visto troppo, si sono presi paura e hanno cercato di scappare. [Sorride perfidamente.] Ed è lì che entro in gioco io...}{Bene. Perché quello che sto cercando di dirti è che non ti metti in affari con un tipo come Pollock se non sei pronto ad andare fino in fondo. Un sacco di tizi pensavano di voler entrare nella banda di Pollock, poi hanno visto troppo, si sono presi paura e hanno cercato di scappare. [Sorride perfidamente.] Ed è lì che entro in gioco io...}{}{}{}{}
+{30}{E voi chi sareste?}{}{5}{}{35}{}
+{31}{Non credo di volermi immischiare in faccende di questo genere...}{}{5}{}{0}{lf1 1, fl 17}
+{32}{Chi tu, signora?}{}{-4}{}{35}{}
+{33}{Uh... non mi piace. Credo che me ne vado ora...}{}{-4}{}{0}{lf1 1, fl 17}
+{35}{Il mio nome è Tears... Miranda Tears. Mi occupo di certe faccende per Pollock, di ogni genere. Come assicurarmi che non abbia nessun rammollito a lavorare per lui. Se a Pollock non piace qualcosa o qualcuno [Ti lancia uno sguardo diretto.], allora ci pensa Miranda.}{Il mio nome è Tears... Miranda Tears. Mi occupo di certe faccende per Pollock, di ogni genere. Come assicurarmi che non abbia nessun rammollito a lavorare per lui. Se a Pollock non piace qualcosa o qualcuno [Ti lancia uno sguardo diretto.], allora ci pensa Miranda.}{}{}{}{}
+{36}{Allora. Quando la smetti di parlare e mi dai un lavoro?}{}{5}{ch 15}{43}{re +5}
+{37}{Allora. Quando la smetti di parlare e mi dai un lavoro?}{}{5}{ch -14}{46}{re -10}
+{38}{Certamente, Miranda. Possiamo parlare di lavoro?}{}{5}{}{50}{}
+{39}{Non credo di volermi immischiare in faccende di questo genere...}{}{5}{}{}{lf1 1, fl 17}
+{40}{Va bene! Io vuole lavoro!}{}{-4}{}{50}{}
+{41}{Uh... non mi piace. Credo che me ne vado ora...}{}{-4}{}{}{lf1 1, fl 17}
+{43}{[Ti guarda valutandoti, poi ride.] Penso che te la caverai nella Banda di Pollock, compare. Sarai anche un po' inesperto, ma sembri sapere come comportarti. Penso che possiamo fare affari...}{[Ti guarda valutandoti, poi ride.] Penso che te la caverai nella Banda di Pollock. Sarai anche un po' inesperta, ma sembri sapere come comportarti. Penso che possiamo fare affari...}{}{}{}{}
+{44}{Mettiamoci all'opera, allora...}{}{5}{}{50}{}
+{46}{[Ti afferra per il colletto della camicia, una lama ti sfiora la gola.] Pensi di conoscere le usanze qui al Bollitore, signore, ma con Miranda Tears non si scherza. Quando parli con me, porti rispetto, chiaro?}{[Ti afferra per il colletto della camicia, una lama ti sfiora la gola.] Pensi di conoscere le usanze qui al Bollitore, sorella, ma con Miranda Tears non si scherza. Quando parli con me, porti rispetto, chiaro?}{}{}{}{}
+{47}{Certamente, Miranda. Perdona la mia lingua lunga. Riguardo a quel lavoro...}{}{5}{}{50}{re +5}
+{48}{Se meritassi rispetto, te lo darei, donnaccia.}{}{5}{}{}{co, fl 15}
+{50}{Sì, il lavoro. Be', non è troppo difficile, specialmente per qualcuno che ha un cervello nel cranio. La birra sta finendo da queste parti e a Pollock non piace quando resta senza la sua birra...}{Sì, il lavoro. Be', non è troppo difficile, specialmente per qualcuno che ha un cervello nel cranio. La birra sta finendo da queste parti e a Pollock non piace quando resta senza la sua birra...}{}{}{}{}
+{51}{Capisco. Cosa devo fare?}{}{5}{}{54}{}
+{52}{Uh... va bene. Dove prendo altra birra?}{}{-4}{}{54}{}
+{54}{C'è un piccolo magazzino qui nel Ribollio, appena qualche isolato a nord di qui. È di proprietà del Clan Maug ed è pieno di birra. Di solito c'è una guardia davanti e una che pattuglia attorno. Portami una cassa di birra e parleremo di altre opportunità di lavoro...}{C'è un piccolo magazzino qui nel Ribollio, appena qualche isolato a nord di qui. È di proprietà del Clan Maug ed è pieno di birra. Di solito c'è una guardia davanti e una che pattuglia attorno. Portami una cassa di birra e parleremo di altre opportunità di lavoro...}{}{}{}{qu1085 1}
+{55}{Lo farò.}{}{5}{}{66}{qu1085 2, rp 1003}
+{56}{Scordatelo. Non farò da galoppino né per te né per Pollock.}{}{5}{}{60}{}
+{57}{Va bene! Io va a prendere birra...}{}{-4}{}{66}{qu1085 2, rp 1003}
+{58}{Uh... scusa. Non voglio fare il tuo lavoro stupido...}{}{-4}{}{60}{}
+{60}{Cosa? [Si sporge verso di te con gli occhi minacciosi.] Ti consiglio di cambiare idea, signore. È un po' tardi per avere ripensamenti. Come andrà a finire?}{Cosa? [Si sporge verso di te con gli occhi minacciosi.] Ti consiglio di cambiare idea, signore. È un po' tardi per avere ripensamenti. Come andrà a finire?}{}{}{}{}
+{61}{Non te lo ripeterò. NON accetto l'incarico...}{}{5}{}{}{co, fl 15}
+{62}{Va bene. Lo farò...}{}{5}{}{66}{qu1085 2, rp 1003}
+{63}{Uh... tu stanchi me, signora. Spacco cranio ora...}{}{-4}{}{}{co, fl 15}
+{64}{Va bene, Manda, io prende lavoro...}{}{-4}{}{66}{qu1085 2, rp 1003}
+{66}{Bene. Torna qui quando avrai quella birra. Gioca bene le tue carte, e potresti persino incontrare Pollock in persona...}{Bene. Torna qui quando avrai quella birra. Gioca bene le tue carte, e potresti persino incontrare Pollock in persona...}{}{}{}{}
+{67}{Non vedo l'ora. Buona giornata...}{}{5}{}{0}{lf1 1}
+{68}{E:}{}{-4}{}{0}{lf1 1}
+{70}{Che cosa ti riporta qui così presto?}{Che cosa ti riporta qui così presto?}{}{}{}{}
+{71}{Nessun motivo particolare...}{}{5}{}{}{co, fl 84}
+{72}{Uno dei tuoi uomini mi ha detto che potevo parlare con te per un lavoro...}{}{5}{gf 2172 1, qu1085 0}{19}{}
+{73}{Sto ancora risolvendo quella tua faccenda della birra...}{}{5}{ni 5646, qu1085 2, lf2 0}{86}{}
+{74}{Sto ancora risolvendo quella tua faccenda della birra...}{}{5}{ni 5646, qu1085 2, lf2 1}{}{co, fl 84}
+{75}{Ho riportato la cassa di birra... eccola qui...}{}{5}{in 5646, qu1085 2}{90}{in 5646}
+{76}{Uh... io non sa...}{}{-4}{}{}{co, fl 84}
+{77}{Uh... uomo dice che chiedo te per lavoro...}{}{-4}{gf 2172 1, qu1085 0}{19}{}
+{78}{Io ancora cerca birra...}{}{-4}{ni 5646, qu1085 2, lf2 0}{86}{}
+{79}{Io ancora cerca birra...}{}{-4}{ni 5646, qu1085 2, lf2 1}{}{co, fl 84}
+{80}{Io porta indietro birra... eccola!}{}{-4}{in 5646, qu1085 2}{90}{in 5646}
+{84}{Ti avevo detto di non tornare qui senza motivo. Ora ne paghi il prezzo...}{Ti avevo detto di non tornare qui senza motivo. Ora ne paghi il prezzo...}{}{}{}{}
+{86}{Beh, che ci fai qui dentro invece di essere fuori a risolvere quel problema? [Ti spinge via.] Vattene da qui e non tornare se non hai un buon motivo...}{Beh, che ci fai qui dentro invece di essere fuori a risolvere quel problema? [Ti spinge via.] Vattene da qui e non tornare se non hai un buon motivo...}{}{}{}{}
+{87}{D'accordo. Tornerò quando ce l'avrò.}{}{5}{}{0}{lf2 1}
+{88}{E:}{}{-4}{}{0}{lf2 1}
+{90}{Davvero? Ottimo lavoro. Benvenuto nella Banda di Pollock. Gli ho parlato di te e vuole incontrarti al più presto. Se vai giù al Bollitore del Sud, troverai dove vive. Di' alla guardia che Miranda ti ha dato il permesso di entrare. Stai in guardia e non fare stupidaggini. Pollock ti starà aspettando...}{Davvero? Ottimo lavoro. Benvenuto nella Banda di Pollock. Gli ho parlato di te e vuole incontrarti al più presto. Se vai giù al Bollitore del Sud, troverai dove vive. Di' alla guardia che Miranda ti ha dato il permesso di entrare. Stai in guardia e non fare stupidaggini. Pollock ti starà aspettando...}{}{}{}{qu1085 4, gf2189 1}
+{91}{Farò così, Miranda. Buona giornata...}{}{5}{}{0}{lf3 1}
+{92}{E:}{}{-4}{}{0}{lf3 1}
+{94}{Va' a parlare con Pollock... digli che ti manda Miranda...}{Va' a parlare con Pollock... digli che ti manda Miranda...}{}{}{}{}
+{95}{[Ti fissa con odio, mentre i pugnali lampeggiano sotto i suoi polsi.] So che fai parte del Clan Maug. Filatela prima di farti male...}{[Ti fissa con odio, mentre i pugnali lampeggiano sotto i suoi polsi.] So che fai parte del Clan Maug. Filatela prima di farti male...}{}{}{}{}
+{100}{[La donna ti fissa in cagnesco.] Non lo sai? Il capo è morto. La Banda di Pollock è finita e io pure. [Ti volta le spalle, scuotendo la testa.] Togliti dalla vista...}{[La donna ti fissa in cagnesco.] Non lo sai? Il capo è morto. La Banda di Pollock è finita e io pure. [Ti volta le spalle, scuotendo la testa.] Togliti dalla vista...}{}{}{}{}

@@ -1,0 +1,143 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signora. Posso chiedere chi siete?}{}{5}{me 0, re 41}{11}{}
+{3}{Saluti, signorina Beston. Posso parlarvi un momento?}{}{5}{me 1, re 41}{25}{}
+{4}{Vi prego, signora! Il nostro primo incontro e già parole dure?}{}{5}{me 0, re -40}{17}{re +10}
+{5}{Signorina Beston! Un simile linguaggio da parte di una signora!}{}{5}{me 1, re -40}{21}{re +10}
+{7}{Uh, salve signora! Tu chi sei?}{}{-4}{me 0}{11}{}
+{8}{Ehi, signora Beston! Posso farti domande?}{}{-4}{me 1}{25}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[La donna vi osserva con gli occhi sgranati, poi sembra riacquistare la calma.] Sì, certamente. Sono Delores Beston, medium spiritica e chiaroveggente! Vivo qui per servire i buoni e nobili cittadini di Tarant... per fare luce quando tutto è oscuro, per invocare aiuto quando serve. Come posso aiutarvi?}{[La donna vi osserva con gli occhi sgranati, poi sembra riacquistare la calma.] Sì, certamente. Sono Delores Beston, medium spiritica e chiaroveggente! Vivo qui per servire i buoni e nobili cittadini di Tarant... per fare luce quando tutto è oscuro, per invocare aiuto quando serve. Come posso aiutarvi?}{}{}{}{lf1 1}
+{12}{Potrei farti qualche domanda, Delores?}{}{5}{}{25}{}
+{14}{Salve Delores! Posso farti domande...?}{}{-4}{}{25}{}
+{15}{E:}{}{-4}{}{0}{}
+{17}{[La donna sembra spaventata nel vedervi.] Mi dispiace... non intendevo offendervi. Forse questo dimostra quanto siano inaffidabili le prime impressioni... vi prego, perdonatemi...}{[La donna sembra spaventata nel vedervi.] Mi dispiace... non intendevo offendervi. Forse questo dimostra quanto siano inaffidabili le prime impressioni... vi prego, perdonatemi...}{}{}{}{}
+{18}{È già dimenticato, signora. Posso chiedere chi siete?}{}{5}{}{11}{}
+{19}{E:}{}{5}{}{0}{}
+{21}{Oh... mi dispiace tanto. Sei già stata qui! Ti prego... perdona lo sfogo...}{Oh... mi dispiace tanto. Sei già stata qui! Ti prego... perdona lo sfogo...}{}{}{}{}
+{22}{Non crucciarti per questo, Delores. Hai un momento libero?}{}{5}{}{25}{}
+{23}{E:}{}{5}{}{0}{}
+{25}{Naturalmente...}{Naturalmente...}{}{}{}{}
+{26}{Cosa fai qui?}{}{5}{qu1064 0}{44}{lf2 1}
+{27}{Puoi dirmi del mio futuro?}{}{5}{lf2 1, qu1064 0}{71}{}
+{28}{Sono venuto a parlare della tua offerta per trovare la sfera di cristallo...}{}{5}{qu1064 1}{81}{}
+{29}{Potrei aver bisogno del tuo aiuto per trovare quella sfera di cristallo...}{}{5}{lf3 1, lf4 0, qu1064 2, ni 5628}{95}{}
+{30}{Sto ancora cercando la sfera di cristallo...}{}{5}{qu1064 2, ni 5628}{120}{}
+{31}{Sono tornato con la sfera di cristallo...}{}{5}{qu1064 2, in 5628, qb1065 1}{125}{}
+{32}{Sono tornato con la sfera di cristallo...}{}{5}{in 5628, qu1065 2, qa 1064 1, qb1064 2}{175}{}
+{33}{Ho qualcosa per te, Delores...}{}{5}{qu1064 0, qu1065 2, in 5628}{178}{}
+{34}{Cosa fai qui, signora?}{}{-4}{qu1064 0}{44}{lf2 1}
+{35}{Tu dire a me mio futuro, signora?}{}{-4}{lf2 1, qu1064 0}{71}{}
+{36}{Forse ti aiuto a trovare sfera di cristallo?}{}{-4}{qu1064 1}{81}{}
+{37}{Mi serve aiuto a trovare palla!}{}{-4}{lf3 1, lf4 0, qu1064 2, ni 5628}{95}{}
+{38}{Ancora cerco palla!}{}{-4}{qu1064 2, ni 5628}{120}{}
+{39}{Trovato palla, signora!}{}{-4}{qu1064 2, in 5628, qb1065 1}{125}{}
+{40}{Trovato palla, signora!}{}{-4}{in 5628, qa1064 1, qb1064 2, qu1065 2}{175}{}
+{41}{Ho qualcosa per te, signora!}{}{-4}{qu1064 0, qu1065 2, in 5628}{178}{}
+{42}{E:}{}{1}{}{0}{}
+{44}{Parlo con gli spiriti, guardo nel futuro più remoto per vedere cosa riserva a coloro che osano guardare! Sono una guida nei regni inferiori, una maestra nel medium del misterioso!}{Parlo con gli spiriti, guardo nel futuro più remoto per vedere cosa riserva a coloro che osano guardare! Sono una guida nei regni inferiori, una maestra nel medium del misterioso!}{}{}{}{}
+{45}{Chi sono alcuni dei vostri clienti?}{}{5}{}{67}{}
+{46}{Potresti leggere il MIO futuro?}{}{5}{qu1064 0}{71}{}
+{47}{Mi dispiace dirlo, ma penso che l'intera faccenda sia una spazzatura...}{}{5}{}{54}{re -5}
+{48}{Ancora qualche domanda...}{}{5}{}{25}{}
+{50}{Uh... tu vedi mio futuro, signora?}{}{-4}{qu1064 0}{71}{}
+{51}{Altre domande!}{}{-4}{}{25}{}
+{52}{E:}{}{1}{}{0}{}
+{54}{[Sembra un po' contrariata con voi.] Suppongo sia naturale provare un po' di scetticismo verso la nostra professione, ma non c'è bisogno di essere scortesi...}{[Sembra un po' contrariata con voi.] Suppongo sia naturale provare un po' di scetticismo verso la nostra professione, ma non c'è bisogno di essere scortesi...}{}{}{}{}
+{55}{Non sono uno scettico... penso solo che TU sia un falso...}{}{5}{}{59}{re -5}
+{56}{Perdonami. Ti prego, parlami di alcuni dei tuoi clienti...}{}{5}{}{67}{re +5}
+{57}{Ancora qualche domanda...}{}{5}{}{25}{}
+{58}{E:}{}{5}{}{0}{}
+{59}{Beh... non ho mai... come ti osi! Servo alcune delle signore più influenti di tutta Tarant! Non sai nulla di me!}{Beh... non ho mai... come ti osi! Servo alcune delle signore più influenti di tutta Tarant! Non sai nulla di me!}{}{}{}{}
+{60}{Preferirei consultare un pasticcio di carne. Sei una truffa.}{}{5}{}{}{lf3 1, fl 64}
+{61}{Mi dispiace. Chi hai detto che fossero i tuoi clienti?}{}{5}{}{67}{}
+{62}{Ancora qualche domanda...}{}{5}{}{25}{}
+{63}{E:}{}{5}{}{0}{}
+{64}{Non ti dirò un'altra parola! Non ho bisogno di questo genere di abusi!}{Non ti dirò un'altra parola! Non ho bisogno di questo genere di abusi!}{}{}{}{}
+{65}{Avete abusato della mia ospitalità, signore. Cercate compagnia altrove, per favore.}{Avete abusato della mia ospitalità, signora. Cercate compagnia altrove, per favore.}{}{}{}{}
+{67}{Oh, servo la maggior parte delle famiglie facoltose qui a Tarant... i Willoughbys, i Garringsburgs... le signore si fidano tutte di me, e io faccio ciò che posso per allontanarle da acque turbolente...}{Oh, servo la maggior parte delle famiglie facoltose qui a Tarant... i Willoughbys, i Garringsburgs... le signore si fidano tutte di me, e io faccio ciò che posso per allontanarle da acque turbolente...}{}{}{}{}
+{68}{Potresti leggere il MIO futuro?}{}{5}{qu1064 0}{71}{}
+{69}{Ancora qualche domanda...}{}{5}{}{25}{}
+{70}{E:}{}{5}{}{0}{}
+{71}{Mi dispiace molto, ma al momento ho un problema con la mia sfera di cristallo. L'ho fatta cadere l'altro giorno e le mie visioni sono state nebbiose e poco chiare da allora. Ho cercato di trovarne un'altra ma, come puoi immaginare, una sfera di cristallo è una merce rara...}{Mi dispiace molto, ma al momento ho un problema con la mia sfera di cristallo. L'ho fatta cadere l'altro giorno e le mie visioni sono state nebbiose e poco chiare da allora. Ho cercato di trovarne un'altra ma, come puoi immaginare, una sfera di cristallo è una merce rara...}{}{}{}{}
+{72}{Immagino di sì. Forse potrei aiutarti a trovarne un'altra?}{}{5}{}{81}{}
+{73}{Ancora qualche domanda...}{}{5}{}{25}{}
+{75}{Forse trovo una per te!}{}{-4}{}{81}{}
+{76}{Altre domande!}{}{-4}{}{25}{}
+{77}{E:}{}{1}{}{0}{}
+{81}{[Sorride misteriosamente.] Sì, immaginavo che l'avreste detto. Ho un certo fiuto per queste cose, sapete. Dal momento in cui avete varcato questa soglia, ho capito che eravate una persona speciale...}{[Sorride misteriosamente.] Sì, immaginavo che l'avreste detto. Ho un certo fiuto per queste cose, sapete. Dal momento in cui avete varcato questa soglia, ho capito che eravate una persona speciale...}{}{}{}{}
+{82}{Non facciamoci trasportare, signora...}{}{5}{}{85}{}
+{83}{Uh... come dici tu...}{}{-4}{}{85}{}
+{85}{Capisco... non tutti sono credenti. In ogni caso... apprezzerei molto il tuo aiuto. Se mi trovassi una nuova sfera di cristallo, ti pagherò 200 pezzi d'oro. Che ne dici?}{Capisco... non tutti sono credenti. In ogni caso... apprezzerei molto il tuo aiuto. Se mi trovassi una nuova sfera di cristallo, ti pagherò 200 pezzi d'oro. Che ne dici?}{}{}{}{qu1064 1, gf2716 1}
+{86}{Interessante. Dà il caso che io abbia una sfera di cristallo proprio qui...}{}{5}{in 5628}{125}{}
+{87}{Naturalmente... sarei felice di aiutarvi.}{}{5}{}{95}{qu1064 2, gf2716 1}
+{88}{Ci penserò. Qualche altra domanda...?}{}{5}{}{25}{}
+{90}{Io ho sfera di cristallo!}{}{-4}{in 5628}{125}{}
+{91}{Sì! Io aiuta te, signora!}{}{-4}{}{95}{qu1064 2, gf2716 1}
+{92}{Ci penso. Altre domande!}{}{-4}{}{25}{}
+{93}{E:}{}{1}{}{0}{}
+{95}{Splendido! Ora... potrei essere in grado di aiutarti a trovarne una. Come ti ho detto, la mia sfera di cristallo non funziona correttamente, ma a volte un pezzo fisico della persona che sto osservando aiuta a chiarire la visione. Potrei avere una ciocca dei tuoi capelli?}{Splendido! Ora... potrei essere in grado di aiutarti a trovarne una. Come ti ho detto, la mia sfera di cristallo non funziona correttamente, ma a volte un pezzo fisico della persona che sto osservando aiuta a chiarire la visione. Potrei avere una ciocca dei tuoi capelli?}{}{}{}{}
+{96}{Certamente.}{}{5}{}{105}{}
+{97}{Non credo che sia necessario. Mi affiderò al mio ingegno. Buona giornata...}{}{5}{}{101}{}
+{98}{Certo!}{}{-4}{}{105}{}
+{99}{A me non serve magia! Trovo palla da solo! Ciao ciao!}{}{-4}{}{101}{}
+{101}{[Ride.] Ancora scettici? Oh, beh... vi auguro buona fortuna nella vostra ricerca. Tornate qui se doveste avere bisogno di una guida...}{[Ride.] Ancora scettici? Oh, beh... vi auguro buona fortuna nella vostra ricerca. Tornate qui se doveste avere bisogno di una guida...}{}{}{}{}
+{102}{E:}{}{1}{}{0}{}
+{105}{Meraviglioso! [Estrae delle forbici e vi taglia una piccola ciocca di capelli.] Ora... guardiamo nella sfera, vediamo cosa c'è da vedere. [Fissa intensamente la sfera, agitando la ciocca davanti al viso.] È torbida, ma qualcosa si fa più chiaro... sì! Vedo dove potreste procurarvi una sfera...!}{Meraviglioso! [Estrae delle forbici e vi taglia una piccola ciocca di capelli.] Ora... guardiamo nella sfera, vediamo cosa c'è da vedere. [Fissa intensamente la sfera, agitando la ciocca davanti al viso.] È torbida, ma qualcosa si fa più chiaro... sì! Vedo dove potreste procurarvi una sfera...!}{}{}{}{lf4 1}
+{106}{Dove?}{}{5}{}{109}{}
+{107}{Dove palla?}{}{-4}{}{109}{}
+{109}{Nel distretto dei magazzini... vedo il bordello... lì! Un piccolo negozio proprio accanto... vedo un'insegna... Madame Toussaude! All'interno di quel negozio c'è una sfera di cristallo! Trova Madame Toussaude e troverai una sfera di cristallo!}{Nel distretto dei magazzini... vedo il bordello... lì! Un piccolo negozio proprio accanto... vedo un'insegna... Madame Toussaude! All'interno di quel negozio c'è una sfera di cristallo! Trova Madame Toussaude e troverai una sfera di cristallo!}{}{}{}{}
+{110}{Madame Toussaude? Sai qualcosa di lei?}{}{5}{}{114}{}
+{111}{Chi Ma-d-da-a-me To-o-sow-w-de?}{}{-4}{}{114}{}
+{114}{Non posso dire di aver mai sentito parlare di lei... ci sono così tanti indovini autoproclamati a Tarant. Più che probabile che sia una zingara mordi e fuggi, pronta a fare soldi facili. MA! Stai attento... non sai mai cosa aspettarti da questi nomadi...}{Non posso dire di aver mai sentito parlare di lei... ci sono così tanti indovini autoproclamati a Tarant. Più che probabile che sia una zingara mordi e fuggi, pronta a fare soldi facili. MA! Stai attento... non sai mai cosa aspettarti da questi nomadi...}{}{}{}{}
+{115}{I miei ringraziamenti. Qualche altra domanda...}{}{5}{}{25}{}
+{116}{Certamente, cara signora. Grazie per il consiglio. Tornerò più tardi...}{}{5}{}{0}{}
+{117}{Va bene! Altre domande!}{}{-4}{}{25}{}
+{118}{Sì signora! Torno più tardi!}{}{-4}{}{0}{}
+{120}{Beh, spero che tu la trovi presto... gli affari sono andati male da quando la vecchia si è rotta. C'è nient'altro con cui posso aiutarti?}{Beh, spero che tu la trovi presto... gli affari sono andati male da quando la vecchia si è rotta. C'è nient'altro con cui posso aiutarti?}{}{}{}{}
+{121}{Sì... Ancora qualche domanda...}{}{5}{}{25}{}
+{123}{Altre domande!}{}{-4}{}{25}{}
+{124}{E:}{}{1}{}{0}{}
+{125}{[Sembra sorpresa.] È... beh, è semplicemente magnifico! Ecco il pagamento. [Vi porge 200 monete d'oro.] Dove l'avete presa?}{[Sembra sorpresa.] È... beh, è semplicemente magnifico! Ecco il pagamento. [Vi porge 200 monete d'oro.] Dove l'avete presa?}{}{}{}{qu1064 4, $$200}
+{126}{Madame Toussaude, una medium nel distretto dei magazzini...}{}{5}{}{129}{}
+{127}{Uh... qualche strana signora... To-os-s-ow-wde...?}{}{-4}{}{129}{}
+{129}{Hahahahahaha! La vecchia megera! Sapeva assolutamente nulla di nulla! Sapevo che era un imbroglio fin dall'inizio...!}{Hahahahahaha! La vecchia megera! Sapeva assolutamente nulla di nulla! Sapevo che era un imbroglio fin dall'inizio...!}{}{}{}{}
+{130}{Mi dispiace... che intendi?}{}{5}{}{133}{}
+{131}{Uh... cosa?}{}{-4}{}{133}{}
+{133}{Oh, se proprio lo vuoi sapere... avevo sentito voci su di lei in giro per la città... gente che diceva che poteva davvero vedere il futuro! Spazzatura! Nessuno può REALMENTE vedere nulla... è tutta una farsa! Mento a quelle vecchie signore tutto il giorno... dico loro esattamente quello che vogliono sentir dire! Così sono andata da questa Madame Toussaude e le ho detto che volevo che vedesse il MIO futuro...}{Oh, se proprio lo vuoi sapere... avevo sentito voci su di lei in giro per la città... gente che diceva che poteva davvero vedere il futuro! Spazzatura! Nessuno può REALMENTE vedere nulla... è tutta una farsa! Mento a quelle vecchie signore tutto il giorno... dico loro esattamente quello che vogliono sentir dire! Così sono andata da questa Madame Toussaude e le ho detto che volevo che vedesse il MIO futuro...}{}{}{}{}
+{134}{E cosa ha detto?}{}{5}{}{137}{}
+{135}{Cosa lei dice a te?}{}{-4}{}{137}{}
+{137}{Mi disse che un giorno uno straniero sarebbe entrato nel mio negozio e che sarebbe stata la mia morte. Ci credi? La mia morte! Quindi, quando ti ho visto entrare qui, puoi immaginare la mia sorpresa... e le mie paure...}{Mi disse che un giorno una straniera sarebbe entrata nel mio negozio e che sarebbe stata la mia morte. Ci credi? La mia morte! Quindi, quando ti ho visto entrare qui, puoi immaginare la mia sorpresa... e le mie paure...}{}{}{}{}
+{138}{Naturalmente...}{}{5}{}{141}{}
+{139}{Uh-huh...}{}{-4}{}{141}{}
+{141}{Ma non vedi l'ironia? Sei andato ad ucciderla! LEI era quella che aveva bisogno di aver paura di te... non io! Ho rotto la mia stessa sfera di cristallo, nel caso in cui qualcuno si fosse fatto vivo... e alla fine, tu uccidi LEI, e io ci guadagno la sua sfera di cristallo buttata dentro per buona misura! HA! Alla faccia della vecchia Madame Toussaude...}{Ma non vedi l'ironia? Sei andato ad ucciderla! LEI era quella che aveva bisogno di aver paura di te... non io! Ho rotto la mia stessa sfera di cristallo, nel caso in cui qualcuno si fosse fatto vivo... e alla fine, tu uccidi LEI, e io ci guadagno la sua sfera di cristallo buttata dentro per buona misura! HA! Alla faccia della vecchia Madame Toussaude...}{}{}{}{}
+{142}{Sì... beh, mi fa piacere che per voi si sia risolto tutto per il meglio. Buona giornata.}{}{5}{gf2120 1}{0}{}
+{143}{Uh... va bene! Ciao ciao!}{}{-4}{gf2120 1}{0}{}
+{144}{Sì... ma in punto di morte mi ha lanciato una maledizione! Ed è colpa VOSTRA!}{}{5}{gf2120 1}{159}{}
+{145}{Uh... lei ha dato a me maledizione! Per colpa tua!}{}{-4}{gf2120 1}{159}{}
+{146}{Non ho mai detto che fosse morta, Delores...}{}{5}{gf2120 0}{149}{}
+{147}{Uh... chi ha detto che è morta, signora?}{}{-4}{gf2120 0}{149}{}
+{149}{Ch-h-i? Come hai fatto a prendere la palla...?}{Ch-h-i? Come hai fatto a prendere la palla...?}{}{}{}{}
+{150}{Me l'ha data lei. Da dare a te...}{}{5}{}{153}{}
+{151}{Lei dice che vuole che TU ce l'abbia...}{}{-4}{}{153}{}
+{153}{Non... no... ti prego... allontanalo da me...!}{Non... no... ti prego... allontanalo da me...!}{}{}{}{}
+{154}{È un regalo, Delores. Solo per te... [Gliela porgi.]}{}{5}{}{-3}{in 5628}
+{155}{No... lei VUOLE DAVVERO che tu ce l'abbia... [Gliela porgi.]}{}{-4}{}{-3}{in 5628}
+{156}{[Delores rabbrividisce al contatto con la sfera. Poi le sue membra si irrigidiscono, mentre le mani stringono la sfera fino a far sbiancare le nocche. I suoi occhi si spalancano, poi un'espressione vitrea e spenta li vela: che sia per la paura o per altro, cade a terra morta.]}{[Delores rabbrividisce al contatto con la sfera. Poi le sue membra si irrigidiscono, mentre le mani stringono la sfera fino a far sbiancare le nocche. I suoi occhi si spalancano, poi un'espressione vitrea e spenta li vela: che sia per la paura o per altro, cade a terra morta.]}{}{}{}{}
+{157}{Oh dio! No... NOOOOOOOO!!!!!!!!I}{Oh dio! No... NOOOOOOOO!!!!!!!!I}{}{}{}{}
+{159}{[Arretra.] Lanciato una maledizione? Mi dispiace moltissimo... davvero, se ci fosse qualcosa che potessi fare...}{[Arretra.] Lanciato una maledizione? Mi dispiace moltissimo... davvero, se ci fosse qualcosa che potessi fare...}{}{}{}{}
+{160}{Sono sicuro che non ci sia. E questo è il problema...}{}{5}{}{165}{}
+{161}{Pensavo solo che dovessi saperlo. Buona giornata...}{}{5}{}{0}{}
+{162}{Tu PENTIRSI di questo...}{}{-4}{}{165}{}
+{163}{Uh, va bene. Ciao ciao...}{}{-4}{}{0}{}
+{165}{Vattene da me! Non c'entro niente con tutto questo... stavo solo badando alla mia pelle! Non è colpa mia!}{Vattene da me! Non c'entro niente con tutto questo... stavo solo badando alla mia pelle! Non è colpa mia!}{}{}{}{}
+{166}{Madame Toussaude aveva ragione fin dall'inizio. Ti ammazzerò...}{}{5}{}{}{co, fl 171}
+{167}{Forse avete ragione. Buona giornata.}{}{5}{}{0}{}
+{168}{Ti ammazzo adesso, signora.}{}{-4}{}{}{co, fl 171}
+{169}{To-o-sowd-de giusta... ti ammazzo...}{}{-4}{}{0}{}
+{171}{Aiuto! Aiuto! Mi stanno attaccando!}{Aiuto! Aiuto! Mi stanno attaccando!}{}{}{}{}
+{175}{[Sembra sorpresa.] È... beh, è semplicemente magnifico. Dove l'avete presa?}{[Sembra sorpresa.] È... beh, è semplicemente magnifico. Dove l'avete presa?}{}{}{}{}
+{176}{Madame Toussaude, una medium nel distretto dei magazzini...}{}{5}{}{129}{}
+{177}{Uh... qualche strana signora... To-os-s-ow-wde...?}{}{-4}{}{129}{}
+{178}{[Sembra sbalordita.] Una sfera di cristallo? Beh, è semplicemente magnifico! Ne ho proprio bisogno! Dove l'avete presa?}{[Sembra sbalordita.] Una sfera di cristallo? Beh, è semplicemente magnifico! Ne ho proprio bisogno! Dove l'avete presa?}{}{}{}{}
+{179}{Madame Toussaude, una medium nel distretto dei magazzini...}{}{5}{}{129}{}
+{180}{Uh... qualche strana signora... To-os-s-ow-wde...?}{}{-4}{}{129}{}

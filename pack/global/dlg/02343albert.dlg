@@ -1,0 +1,83 @@
+{1}{Siete qui per farmi entrare? Non capisco perché quell'imbecille di una guardia non mi faccia passare.}{Siete qui per farmi entrare? Non capisco perché quell'imbecille di una guardia non mi faccia passare.}{}{}{}{ }
+{2}{Ehm, non esattamente.}{}{5}{}{10}{ }
+{3}{Ehm... no?}{}{-4}{}{250}{ }
+{8}{}{}{}{}{}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Che cosa intendi dire? Sono stato qui fuori per mesi a cercare questa maledetta gemma! I mostri che ho dovuto affrontare e le cose assurde che la gente mi ha fatto fare pur di strappargli la minima informazione! Non ci crederesti mai!}{Che cosa intendi dire? Sono stato qui fuori per mesi a cercare questa maledetta gemma! I mostri che ho dovuto affrontare e le cose assurde che la gente mi ha fatto fare pur di strappargli la minima informazione! Non ci crederesti mai!}{}{}{}{ }
+{11}{In verità sì. Ma perché volete tornare là dentro?}{}{5}{}{20}{ }
+{20}{Questa è la mia casa, desidero tornare ai miei studi. Ho la gemma, [si volta e urla alla guardia] FATEMI ENTRARE!}{Questa è la mia casa, desidero tornare ai miei studi. Ho la gemma, [si volta e urla alla guardia] FATEMI ENTRARE!}{}{}{}{ }
+{21}{Ma che ne è della vostra armatura? Vi state orientando verso la tecnologia.}{}{5}{}{30}{ }
+{30}{Ascoltate, ho fatto quello che dovevo per cavarmela là fuori! Basta chiacchiere, perché non mi fanno entrare?}{Ascoltate, ho fatto quello che dovevo per cavarmela là fuori! Basta chiacchiere, perché non mi fanno entrare?}{}{}{}{ }
+{31}{Ritengono che sareste un'influenza corruttrice per la scuola.}{}{5}{ps15}{40}{ }
+{32}{Ritengono che sareste un'influenza corruttrice per la scuola.}{}{5}{ps-14, ps12,  ta50}{150}{ }
+{33}{Ritengono che sareste un'influenza corruttrice per la scuola.}{}{5}{ps-11}{240}{ }
+{39}{Non saprei proprio. Buona giornata.}{}{5}{}{0}{ }
+{40}{Influenza corruttrice? Ho rischiato la vita per recuperare questa gemma per loro!}{Influenza corruttrice? Ho rischiato la vita per recuperare questa gemma per loro!}{}{}{}{ }
+{41}{Il Maestro Eckes mi ha detto che vi siete offerto volontario.}{}{5}{gf2396 1}{50}{ }
+{42}{Esatto! Perché mai vorreste vivere con degli ingrati simili?}{}{5}{gf2396 0}{90}{ }
+{43}{Ovviamente, pensavate che sapessero il fatto loro quando vi hanno mandato via.}{}{5}{gf2396 0}{60}{ }
+{50}{Offertomi volontario?! È stato lui a chiedermi di farlo al posto suo! Come avrei potuto rifiutare, essendo lui il mio maestro?}{Offertomi volontario?! È stato lui a chiedermi di farlo al posto suo! Come avrei potuto rifiutare, essendo lui il mio maestro?}{}{}{}{ }
+{51}{Esatto! Perché mai vorreste vivere con degli ingrati simili?}{}{5}{}{90}{ }
+{52}{Eppure ti fidavi ancora abbastanza di loro da starli a sentire.}{}{5}{}{60}{ }
+{60}{Dove vuoi arrivare?}{Dove vuoi arrivare?}{}{}{}{ }
+{61}{Vi hanno mandato via perché sapevano che non appartenevate a quel luogo.}{}{5}{}{70}{ }
+{62}{Vi hanno ingannato. Vi hanno mandato a morire, non hanno alcun onore!}{}{5}{}{90}{ }
+{70}{Mi sono sempre sentito irrequieto qui, come se non vi appartenessi.}{Mi sono sempre sentito irrequieto qui, come se non vi appartenessi.}{}{}{}{ }
+{71}{Esatto! Datemi la gemma e potrete andarvene.}{}{5}{}{120}{ }
+{72}{Tulla è troppo limitante per qualcuno con la vostra esperienza, ormai.}{}{5}{}{80}{ }
+{80}{Hai ragione! Ecco la gemma. Ti prego di consegnarla al Maestro Eckes da parte mia. Grazie per avermi mostrato che questo posto mi stava ormai stretto. Buona fortuna, amico.}{Hai ragione! Ecco la gemma. Ti prego di consegnarla al Maestro Eckes da parte mia. Grazie per avermi mostrato che questo posto mi stava ormai stretto. Buona fortuna, amico.}{}{}{}{in-5680, lf2 1 }
+{81}{Buona fortuna anche a voi.}{}{5}{}{-6}{ }
+{90}{Come vi permettete! Ho rischiato la vita per questa gente! Insultando loro, insultate me!}{Come vi permettete! Ho rischiato la vita per questa gente! Insultando loro, insultate me!}{}{}{}{ }
+{91}{Le mie scuse. Pensavo solo che avrebbero dovuto trattarvi meglio.}{}{5}{}{100}{ }
+{92}{Non vi ho insultato io, lo hanno fatto loro respingendovi.}{}{5}{}{130}{re-5 }
+{100}{Che intendi?}{Che intendi?}{}{}{}{ }
+{101}{Vi hanno spedito fuori per farvi corrompere di proposito, per liberarvi di voi!}{}{5}{}{130}{re-5 }
+{102}{Non hanno nemmeno avuto la cortesia di dirvelo di persona.}{}{5}{}{110}{ }
+{110}{Hai ragione. Sono troppo in gamba per questo posto, sì che lo sono. Che ne sanno loro di cortesia o rispetto? Ecco la maledetta gemma. Spero che Eckes ci si strozzi. Grazie per avermi aperto gli occhi. Buona giornata.}{Hai ragione. Sono troppo in gamba per questo posto, sì che lo sono. Che ne sanno loro di cortesia o rispetto? Ecco la maledetta gemma. Spero che Eckes ci si strozzi. Grazie per avermi aperto gli occhi. Buona giornata.}{}{}{}{in-5680, lf2 1 }
+{111}{Buona fortuna anche a voi.}{}{5}{}{-6}{ }
+{120}{Mi prendete per un fesso? Questa gemma potrebbe essere l'unico modo per essere riammesso a Tulla!}{Mi prendete per un fesso? Questa gemma potrebbe essere l'unico modo per essere riammesso a Tulla!}{}{}{}{ }
+{121}{Non vi lasceranno mai tornare. Non rispettano il vostro sacrificio.}{}{5}{lf5 0}{100}{ }
+{122}{Siete ottuso, compare? Non vi vogliono.}{}{5}{}{130}{re-10 }
+{130}{Non voglio più parlarvi. Non voglio parlare con nessuno tranne che con il Maestro Eckes. Buona giornata, signore!}{Non voglio più parlarvi. Non voglio parlare con nessuno tranne che con il Maestro Eckes. Buona giornata, signora!}{}{}{}{ }
+{131}{Devo riprendermi la gemma prima di andarmene.}{}{5}{}{140}{re-5 }
+{132}{Non me ne vado senza la gemma!}{}{5}{}{140}{re-10 }
+{140}{Dovrai strapparla dalle mie dita senza vita, sciocco!}{Dovrai strapparla dalle mie dita senza vita, sciocco!}{}{}{}{lf10 1 }
+{141}{Chiedo scusa. Vi lascerò solo, ora.}{}{5}{}{0}{ }
+{142}{Sarò felice di provare, cane!}{}{5}{}{0}{co }
+{150}{Influenza corruttrice? Ho rischiato la vita per recuperare questa gemma per loro!}{Influenza corruttrice? Ho rischiato la vita per recuperare questa gemma per loro!}{}{}{}{ }
+{151}{Il Maestro Eckes mi ha detto che vi siete offerto volontario.}{}{5}{gf2396 1}{160}{ }
+{152}{Al posto vostro non permetterei che mi trattassero così.}{}{5}{}{170}{ }
+{153}{Ovviamente, pensavate che sapessero il fatto loro quando vi hanno mandato via.}{}{5}{}{210}{ }
+{160}{Offertomi volontario?! È stato lui a chiedermi di farlo al posto suo! Come avrei potuto rifiutare, essendo lui il mio maestro?}{Offertomi volontario?! È stato lui a chiedermi di farlo al posto suo! Come avrei potuto rifiutare, essendo lui il mio maestro?}{}{}{}{ }
+{161}{Al posto vostro non permetterei che mi trattassero così.}{}{5}{}{170}{ }
+{162}{Quindi lo hanno fatto apposta?}{}{5}{}{170}{ }
+{170}{Che intendi?}{Che intendi?}{}{}{}{ }
+{171}{Ci hanno ripudiato perché abbracciamo la tecnologia!}{}{5}{}{180}{ }
+{172}{Ho la sensazione che non abbiamo dove andare.}{}{5}{}{180}{ }
+{180}{Hanno ripudiato anche voi?}{Hanno ripudiato anche voi?}{}{}{}{ }
+{181}{Sì. Se mi dessi la gemma, potrei rientrare.}{}{5}{}{120}{lf5 1, re-5 }
+{182}{Eccome! Sto pianificando la mia vendetta proprio ora.}{}{5}{}{190}{ }
+{190}{[Si guarda intorno con aria colpevole.] Che cosa hai intenzione di fare?}{[Si guarda intorno con aria colpevole.] Che cosa hai intenzione di fare?}{}{}{}{ }
+{191}{Ridurrò questo posto in cenere. Siete con me?}{}{5}{ps-15}{130}{ }
+{192}{Ridurrò questo posto in cenere. Siete con me?}{}{5}{ps16}{200}{ }
+{199}{Non lo so. Devo rifletterci. Posso avere la gemma?}{}{5}{}{120}{lf5 1, re-5 }
+{200}{Sarà un dolce piacere dare a questi antichi stolti una lezione di rispetto. Appenderò quel bastardo di Eckes per i pollici!}{Sarà un dolce piacere dare a questi antichi stolti una lezione di rispetto. Appenderò quel bastardo di Eckes per i pollici!}{}{}{}{rp1045 }
+{201}{Uccideteli tutti!}{}{5}{}{-8}{gf2395 1 }
+{210}{Perché dite questo?}{Perché dite questo?}{}{}{}{ }
+{211}{Sapevano che avreste respinto i loro metodi.}{}{5}{}{220}{ }
+{212}{Anch'io sono stato respinto a causa della tecnologia.}{}{5}{}{180}{ }
+{220}{Ve l'ho già detto, l'ho fatto per sopravvivere.}{Ve l'ho già detto, l'ho fatto per sopravvivere.}{}{}{}{ }
+{221}{Potrei convincerli della vostra sincerità, se mi foste a dare la gemma.}{}{5}{}{120}{lf5 1, re-5 }
+{222}{La tua magia non è bastata?}{}{5}{}{230}{ }
+{230}{Naturalmente no! Mi hanno mandato fuori impreparato, nel migliore dei casi! Basta con tutto questo, devo entrare.}{Naturalmente no! Mi hanno mandato fuori impreparato, nel migliore dei casi! Basta con tutto questo, devo entrare.}{}{}{}{ }
+{231}{Non capite? Hanno fatto lo stesso con me.}{}{5}{}{180}{ }
+{232}{Forse, se mi deste la gemma, potrei negoziare il vostro ingresso.}{}{5}{}{120}{lf5 1, re-5 }
+{240}{Se la pensano così, possono dirmi di persona. Non mi farò cacciare da un, da un semplice mercenario!}{Se la pensano così, possono dirmi di persona. Non mi farò cacciare da un, da un semplice mercenario!}{}{}{}{ }
+{241}{Devo riprendermi la gemma prima di andarmene.}{}{5}{}{140}{re-5 }
+{242}{Non me ne vado senza la gemma! Vi ucciderò se necessario.}{}{5}{}{140}{re-10 }
+{250}{Allora che ci fate qui, se non siete venuto a farmi entrare?}{Allora che ci fate qui, se non siete venuto a farmi entrare?}{}{}{}{ }
+{251}{Io qui per gemma.}{}{-4}{}{260}{ }
+{260}{Ascoltate, imbecille, se Eckes vuole la gemma, o mi fa entrare o viene a prendersela.}{Ascoltate, imbecille, se Eckes vuole la gemma, o mi fa entrare o viene a prendersela.}{}{}{}{ }
+{261}{Io no imbu seal?}{}{-4}{}{0}{fl 270}
+{270}{Lasciatemi in pace, sciocco.}{Lasciatemi in pace, sciocco.}{}{}{}{ }
+{280}{Ben incontrato, viandante.}{Ben incontrato, viandante.}{}{}{}{ }

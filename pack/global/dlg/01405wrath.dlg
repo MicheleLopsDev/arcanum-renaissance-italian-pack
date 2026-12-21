@@ -1,0 +1,46 @@
+{1}{Fuori da casa mia, sciocco.}{Fuori da casa mia, sciocco.}{}{}{}{}
+{2}{Hai qualche tipo di problema con cui potrei aiutarti?}{}{5}{re41}{10}{re35}
+{3}{Hai qualche tipo di problema con cui potrei aiutarti?}{}{5}{re-40}{10}{re-5}
+{9}{Va bene, me ne vado.}{}{5}{}{0}{}
+{10}{Oh, una di quelle, eh? Wrath non ha bisogno di qualche imbecille "avventuriero" che ficchi il naso nei suoi affari! Stammi alla larga, prima che sia costretto a fulminarti, sciocco!}{Oh, una di quelle, eh? Wrath non ha bisogno di qualche imbecille "avventuriero" che ficchi il naso nei suoi affari! Stammi alla larga, prima che sia costretto a fulminarti, sciocco!}{}{}{}{gf2160 1}
+{11}{Il tuo nome è Wrath? In qualche modo ti calza a pennello.}{}{5}{ra-2}{20}{}
+{12}{Il tuo nome è Wrath? In qualche modo ti calza a pennello.}{}{5}{ra2}{30}{}
+{17}{Ci "pasticcerò" un po' io con la tua testa, se non stai attento.}{}{5}{}{40}{re-15}
+{18}{"Fulminarmi"? Non puoi fare sul serio.}{}{5}{}{40}{re-10}
+{19}{Addio, e a mai più rivederci.}{}{5}{}{0}{}
+{20}{Quante volte devo chiederti di lasciarmi in pace?}{Quante volte devo chiederti di lasciarmi in pace?}{}{}{}{}
+{21}{Dovete controllarvi, signore.}{}{5}{}{40}{re-10}
+{28}{Quattro.}{}{5}{}{40}{re-15}
+{29}{Me ne vado.}{}{5}{}{0}{}
+{30}{Senti, nano, sei per caso amico di Jormund? Avrebbe dovuto dirti di non disturbarmi. Dovrò aumentare il suo carico di lavoro per questo.}{Senti, nano, sei per caso amico di Jormund? Avrebbe dovuto dirti di non disturbarmi. Dovrò aumentare il suo carico di lavoro per questo.}{}{}{}{}
+{31}{Non conosco Jormund. Non punirlo per colpa mia.}{}{5}{}{50}{}
+{32}{Mi ha detto di tormentarti. Al tuo posto, gli raddoppierei il carico di lavoro.}{}{5}{}{60}{al-10}
+{39}{Me ne vado.}{}{5}{}{0}{}
+{40}{[Il suo volto comincia a farsi rosso.] FILA VIA DA CASA MIA! SUBITO!}{[Il suo volto comincia a farsi rosso.] FILA VIA DA CASA MIA! SUBITO!}{}{}{}{}
+{41}{Va bene, me ne vado.}{}{5}{}{-4}{}
+{42}{No.}{}{5}{}{0}{fl 71 ,co}
+{50}{Lo punirò se ne avrò voglia! Non sono affari tuoi, cane! ESCI DA CASA MIA! ORA!}{Lo punirò se ne avrò voglia! Non sono affari tuoi, cane! ESCI DA CASA MIA! ORA!}{}{}{}{}
+{51}{Va bene, me ne vado.}{}{5}{}{-4}{}
+{52}{No.}{}{5}{}{0}{fl 71 ,co}
+{60}{Non dirmi cosa fare, cane! ESCI DA CASA MIA! ORA!}{Non dirmi cosa fare, cane! ESCI DA CASA MIA! ORA!}{}{}{}{}
+{61}{Va bene, me ne vado.}{}{5}{}{-4}{}
+{62}{No.}{}{5}{}{0}{fl 71 ,co}
+{70}{TI HO DETTO DI ANDARTENE! SE SEI ANCORA QUI TRA 5 SECONDI, TI UCCIDO!}{TI HO DETTO DI ANDARTENE! SE SEI ANCORA QUI TRA 5 SECONDI, TI UCCIDO!}{}{}{}{}
+{71}{Mi godrò il piacere di strapparti la carne dalle ossa!}{Mi godrò il piacere di strapparti la carne dalle ossa!}{}{}{}{}
+{80}{Aaagh! Fa più male di quanto potessi immaginare! Ti prego, liberami...}{Aaagh! Fa più male di quanto potessi immaginare! Ti prego, liberami...}{}{}{}{}
+{81}{Prima devi rispondere alle mie domande.}{}{5}{}{90}{}
+{82}{Molto bene. Ti libererò.}{}{5}{}{0}{}
+{90}{Qualsiasi cosa! Purché tu mi liberi!}{Qualsiasi cosa! Purché tu mi liberi!}{}{}{}{}
+{91}{Chi ti ha ucciso?}{}{5}{gf2166 0}{100}{}
+{92}{Volevo farti sapere che so che ti sei ucciso da solo.}{}{5}{gf2166 1}{120}{}
+{99}{Il tuo dolore mi ha annoiato. Me ne vado.}{}{5}{}{0}{}
+{100}{Non lo so. Sono stato avvelenato. Qualcuno deve essersi introdotto in casa mia e aver avvelenato il mio vino.}{Non lo so. Sono stato avvelenato. Qualcuno deve essersi introdotto in casa mia e aver avvelenato il mio vino.}{}{}{}{gf2161 1, ru2133}
+{101}{Avevi dei nemici?}{}{5}{}{110}{}
+{108}{Il tuo dolore mi ha annoiato. Me ne vado.}{}{5}{gf2160 0}{0}{}
+{109}{Non poteva capitare a una persona più gradevole. Buona giornata.}{}{5}{gf2160 1}{0}{}
+{110}{Qualcuno della mia età ha molti nemici... sia dentro che fuori da Qintarra.}{Qualcuno della mia età ha molti nemici... sia dentro che fuori da Qintarra.}{}{}{}{gf2162 1}
+{119}{Me ne andrò per la mia strada. Buona giornata.}{}{5}{}{0}{}
+{120}{AAAAGH! No! Non è vero! È opera di Sharpe! Deve pagare!}{AAAAGH! No! Non è vero! È opera di Sharpe! Deve pagare!}{}{}{}{}
+{121}{Puoi meditare sul tuo nome disonorato per l'eternità.}{}{5}{}{0}{fl 130}
+{122}{Riposa in pace, Wrath.}{}{5}{}{0}{}
+{130}{NOOOOOOOOOOOO! NON PUOI FARE QUESTO!!!!!}{NOOOOOOOOOOOO! NON PUOI FARE QUESTO!!!!!}{}{}{}{}

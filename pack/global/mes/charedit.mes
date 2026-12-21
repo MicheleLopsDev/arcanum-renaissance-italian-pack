@@ -1,0 +1,127 @@
+{0}{Punti}
+{1}{Livello}
+{2}{PE Pross.}
+{3}{}
+{4}{Razza}
+{5}{Sesso}
+{6}{Età}
+{7}{Statistiche derivate}
+{8}{Resistenza}
+{9}{Base}
+{10}{Mod.}
+{11}{Totale}
+{12}{Danni}
+{13}{Magia}
+{14}{Fuoco}
+{15}{Veleno}
+{16}{Elettricità}
+{17}{La statistica ha raggiunto il valore massimo.}
+{18}{Non hai abbastanza punti personaggio.}
+{19}{Non puoi ridurre questa statistica al di sotto dell'ultimo livello confermato.}
+{20}{La statistica ha raggiunto il valore minimo.}
+{21}{L'abilità ha raggiunto il valore massimo.}
+{22}{Devi prima aumentare le tue statistiche.}
+{23}{Non puoi ridurre questa abilità al di sotto dell'ultimo livello confermato.}
+{24}{Non hai punti in questa abilità.}
+{25}{L'abilità ha raggiunto il valore minimo.}
+{26}{Devi prima aumentare la tua Intelligenza.}
+{27}{Non puoi annullare l'acquisto di un incantesimo già confermato.}
+{28}{La statistica non può essere ridotta perché il livello attuale è un prerequisito per un'abilità.}
+{29}{La tua Intelligenza non può essere ridotta perché il livello attuale è un prerequisito per un incantesimo.}
+{30}{Non hai un livello abbastanza alto per acquisire questo incantesimo.}
+{31}{La tua Intelligenza non può essere ridotta perché il livello attuale è un prerequisito per una disciplina tecnologica.}
+{32}{Devi prima aumentare la tua Forza.}
+{33}{Devi prima aumentare la tua Destrezza.}
+{34}{Devi prima aumentare la tua Costituzione.}
+{35}{Devi prima aumentare la tua Bellezza.}
+{36}{Devi prima aumentare la tua Volontà.}
+{37}{Devi prima aumentare la tua Percezione.}
+{38}{Devi prima aumentare il tuo Carisma.}
+{39}{La tua Volontà non può essere ridotta perché il livello attuale è un prerequisito per un incantesimo.}
+{40}{Fatica}
+{41}{Missione}
+{42}{secondo}
+{43}{secondi}
+{44}{Livello minimo}
+{100}{Ritratto
+Questo è l'aspetto del personaggio.}
+{101}{Informazioni personaggio
+Queste sono alcune informazioni personali di base.}
+{102}{Indicatore di Allineamento
+Questo è l'allineamento del personaggio, una misura del bene e del male.}
+{103}{Punti disponibili
+Questi sono i punti disponibili da spendere per migliorare il personaggio. Si riceve un punto ogni volta che il personaggio sale di livello.}
+{104}{Livello
+Questo è il livello attuale del personaggio. I punti esperienza ottenuti nel gioco aumenteranno il livello e forniranno altri punti da spendere.}
+{105}{Esperienza necessaria
+Questo è il numero di punti esperienza necessari per salire al livello successivo.}
+{106}{Salute
+I danni riducono i punti ferita e, quando raggiungono 0, sopraggiunge la morte. La Salute si basa su Forza e Volontà.}
+{107}{Fatica
+Lanciare incantesimi, l'ingombro e alcuni danni riducono i punti fatica e, quando raggiungono 0, si perde conoscenza. La Fatica si basa su Costituzione e Volontà.}
+{108}{Indicatore Magia-Tecnologia
+Questa scala mostra l'attitudine magico-tecnologica. Più l'ago è in alto, più è magica; più è in basso, più è tecnologica.}
+{109}{Forza
+Come potenza muscolare fisica, la Forza determina quanti danni possono essere inflitti e assorbiti. Le armi richiedono una forza minima per essere usate efficacemente.}
+{110}{Costituzione
+Limite di resistenza del corpo, la Costituzione determina la fatica e la resistenza al veleno e ad alcuni incantesimi.}
+{111}{Destrezza
+Come coordinazione corporea generale, la Destrezza influisce sul valore base di più abilità rispetto a qualsiasi altra statistica.}
+{112}{Bellezza
+Come aspetto fisico, la Bellezza influisce sulla reazione iniziale delle persone verso questo personaggio.}
+{113}{Intelligenza
+Come potere mentale, l'Intelligenza influisce su diverse abilità ed è il fattore limitante nell'apprendimento di incantesimi e discipline tecnologiche.}
+{114}{Volontà
+La capacità di resistere alle influenze mentali; la Volontà limita il lancio di incantesimi, influisce su Mercanteggiare e contribuisce ai punti ferita, alla fatica e ad alcune resistenze agli incantesimi.}
+{115}{Percezione
+La capacità di notare ciò che ci circonda; la Percezione influisce anche sulla capacità di usare efficacemente le armi a distanza.}
+{116}{Carisma
+La somma di personalità e fascino; il Carisma influisce sulla capacità di persuadere gli altri e cambiare la loro reazione iniziale.}
+{117}{Statistiche derivate
+Queste sono statistiche basate sulle statistiche di base sopra elencate. Anche incantesimi e oggetti possono modificarle.}
+{118}{Capacità di carico
+Questa è la quantità totale di equipaggiamento che può essere trasportata e si basa sulla Forza.}
+{119}{Bonus ai danni
+Questi sono i danni extra inflitti da qualsiasi attacco in mischia e si basano sulla Forza.}
+{120}{Modificatore Classe Armatura
+Questo è un miglioramento alla CA che rende il personaggio più difficile da colpire. Si basa sulla Destrezza.}
+{121}{Velocità
+Con una Velocità maggiore, il personaggio si muove più rapidamente ed effettua più attacchi. La Velocità può essere modificata dall'ingombro e dalla scelta dell'arma. Si basa sulla Destrezza.}
+{122}{Tasso di guarigione
+Questa è la velocità con cui vengono recuperati i punti ferita e si basa sulla Costituzione.}
+{123}{Recupero dal veleno
+Questa è la velocità con cui il veleno viene metabolizzato, riducendo i danni subiti da esso. Si basa sulla Costituzione.}
+{124}{Modificatore di reazione
+Questo è l'aggiustamento alla reazione iniziale che gli altri hanno verso il personaggio. Si basa sulla Bellezza.}
+{125}{Seguaci massimi
+Questo è il numero massimo di persone che possono seguire questo personaggio grazie alla sua autorità. Si basa sul Carisma.}
+{126}{Resistenza
+Ci sono cinque resistenze di base che possono variare da 0 a 95%. Oggetti, background, razza e magia possono modificare tutte le resistenze.}
+{127}{Resistenza ai danni
+Questa è una resistenza generale ai danni causati da armi e attacchi fisici.}
+{128}{Resistenza alla magia
+Questa è la resistenza agli incantesimi e agli effetti magici. A differenza dell'Attitudine Tecnologica, la resistenza alla magia non influisce sull'uso di oggetti o incantesimi.}
+{129}{Resistenza al fuoco
+Questa è la resistenza ai danni causati dal fuoco e dagli incantesimi che producono fuoco.}
+{130}{Resistenza al veleno
+Questa è la resistenza ai danni causati da qualsiasi tipo di avvelenamento, naturale, artificiale o soprannaturale. È influenzata dalla Costituzione.}
+{131}{Resistenza elettrica
+Questa è la resistenza ai danni causati dall'elettricità e dai fulmini generati da incantesimi o dispositivi tecnologici.}
+{132}{Abilità
+Questo pulsante attiverà la visualizzazione delle abilità qui sotto. Le abilità si dividono in quattro gruppi: Combattimento, Furto, Sociali e Tecnologiche.}
+{133}{Discipline Tecnologiche
+Questo pulsante attiverà la visualizzazione delle discipline tecnologiche qui sotto. Ci sono otto discipline, ciascuna con 7 gradi disponibili.}
+{134}{Collegi di Magia
+Questo pulsante attiverà la visualizzazione dei collegi di magia qui sotto. Ci sono 16 collegi, ciascuno con 5 incantesimi disponibili.}
+{135}{Abilità di combattimento
+Queste sono le abilità usate principalmente per attaccare e difendersi durante il combattimento.}
+{136}{Abilità di furto
+Queste sono le abilità usate principalmente dai ladri, sebbene abbiano anche altri usi non criminali.}
+{137}{Abilità sociali
+Queste sono le abilità usate con le altre persone o nelle situazioni sociali.}
+{138}{Abilità tecnologiche
+Queste sono abilità che si avvicinano alla tecnologia. Acquistare queste abilità aumenterà l'Attitudine Tecnologica.}
+{139}{Grado attuale
+Questo è il grado attuale nella disciplina tecnologica selezionata. Il numero a destra è la Competenza e determina quali tipi di schemi possono essere usati.}
+{140}{Schemi di avanzamento automatico
+Questo pulsante attiverà la visualizzazione degli schemi di avanzamento automatico disponibili. Questi schemi spendono i punti personaggio automaticamente.}

@@ -1,0 +1,179 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Sto cercando Sharpe.}{}{5}{re41, lf1 0}{12}{lf1 1 }
+{3}{Ho fatto qualcosa per offenderti, signora?}{}{5}{re-40, ch14}{172}{re+15 }
+{4}{Mi dispiace di averti offesa.}{}{5}{re-40, ch-13}{182}{re+10 }
+{5}{B:}{}{5}{re41}{190}{ }
+{6}{Devo chiederti di un veleno. [Le mostri il bicchiere.]}{}{5}{in5639, re41, lf1 1, lf10 0}{22}{lf10 1 }
+{7}{Devo chiederti di un veleno che vendete.}{}{5}{ni5639, gf2151 1, re41, lf1 1, lf11 0}{142}{lf11 1 }
+{8}{Devo chiederti di questa fiala. [Le mostri la fiala].}{}{5}{in5641, re41, lf1 1}{200}{ }
+{9}{Devo chiederti di una fiala di veleno vuota che ho trovato.}{}{5}{ni5641, gf2164 1, re41, lf1 1}{360}{ }
+{10}{Non è strano che Sharpe abbia lasciato il villaggio proprio dopo l'omicidio?}{}{5}{ni5641, gf2164 0, ni5639, gf2151 0, lf6 1}{380}{re-5 }
+{11}{E:}{}{5}{}{0}{ }
+{12}{Sharpe è stato richiamato improvvisamente fuori dal villaggio. Sono sua moglie. Posso aiutarti in qualcosa?}{Sharpe è stato richiamato improvvisamente fuori dal villaggio. Sono sua moglie. Posso aiutarti in qualcosa?}{}{}{}{ }
+{13}{Avevo bisogno di chiedergli di un veleno. [Le mostri il bicchiere.]}{}{5}{in5639, lf10 0}{22}{lf10 1 }
+{14}{Avevo bisogno di chiedergli di un veleno che vendete.}{}{5}{ni5639, gf2151 1, lf11 0}{142}{lf11 1 }
+{15}{Avevo bisogno di chiedergli di questa fiala. [Le mostri la fiala].}{}{5}{in5641}{200}{ }
+{16}{Avevo bisogno di chiedergli di una fiala di veleno vuota che ho trovato.}{}{5}{ni5641, gf2164 1}{360}{ }
+{17}{Non è strano che se ne sia andato dal villaggio proprio dopo l'omicidio?}{}{5}{ni5641, gf2164 0, ni5639, gf2151 0}{380}{re-5 }
+{21}{Non al momento. Buona giornata.}{}{5}{}{0}{lf6 1 }
+{22}{Sì, lo riconosco. Un odore molto caratteristico.}{Sì, lo riconosco. Un odore molto caratteristico.}{}{}{}{ }
+{23}{Vendete quel tipo di veleno qui?}{}{5}{}{32}{ }
+{24}{Il veleno in quel bicchiere ha ucciso Wrath. Lo conoscevi?}{}{5}{}{42}{ }
+{32}{Sì, ne abbiamo. Tuttavia, non so se ne abbiamo ancora al momento.}{Sì, ne abbiamo. Tuttavia, non so se ne abbiamo ancora al momento.}{}{}{}{ }
+{33}{Il veleno in quel bicchiere ha ucciso Wrath. Lo conoscevi?}{}{5}{}{42}{ }
+{42}{Wrath è morto? Per gli dèi!}{Wrath è morto? Per gli dèi!}{}{}{}{lf10 1 }
+{43}{Cosa potete dirmi di lui?}{}{5}{}{52}{ }
+{52}{Avevamo un... trascorso. Noi tre eravamo amici, molto tempo fa, ma lui si adirò quando io e Sharpe andammo a vivere insieme. Chi l'ha ucciso, quel suo apprendista nano?}{Avevamo un... trascorso. Noi tre eravamo amici, molto tempo fa, ma lui si adirò quando io e Sharpe andammo a vivere insieme. Chi l'ha ucciso, quel suo apprendista nano?}{}{}{}{ }
+{53}{Perché si è adirato quando avete iniziato a vivere insieme?}{}{5}{}{62}{ }
+{54}{Perché voi elfi date subito per scontato che sia stato un nano?}{}{5}{ra-3}{390}{ }
+{55}{Solo perché non è uno di noi non significa che sia colpevole.}{}{5}{ra3}{390}{ }
+{62}{Diceva che era offensivo e dannoso per il villaggio che ci comportassimo "come umani", come diceva lui.}{Diceva che era offensivo e dannoso per il villaggio che ci comportassimo "come umani", come diceva lui. Credo però che fosse geloso.}{}{}{}{ }
+{63}{Riteneva che steste violando le usanze elfiche?}{}{5}{}{72}{ }
+{64}{È comprensibile che tu abbia iniziato a odiare Wrath.}{}{5}{ps8}{82}{ }
+{65}{Quindi tu e Sharpe lo odiavate per questo, non è vero?}{}{5}{ps-7}{112}{re-5 }
+{69}{Ha ragione. Sei davvero oltraggiosa. E di sicuro lo è anche Sharpe.}{}{5}{}{410}{re-10 }
+{72}{Credo che in realtà fosse geloso. Negli ultimi anni lui e Sharpe litigavano spesso.}{Credo che in realtà fosse geloso. Negli ultimi anni lui e Sharpe litigavano spesso.}{}{}{}{ }
+{73}{Sharpe odiava Wrath abbastanza da ucciderlo?}{}{5}{}{82}{ }
+{82}{A dire il vero, era il contrario. Credo che Wrath sia diventato un po' squilibrato. Naturalmente sappiamo tutti che gli elfi non hanno nell'animo la capacità di uccidersi gratuitamente per cose come la gelosia.}{A dire il vero, era il contrario. Credo che Wrath sia diventato un po' squilibrato. Naturalmente sappiamo tutti che gli elfi non hanno nell'animo la capacità di uccidersi gratuitamente per cose come la gelosia.}{}{}{}{ }
+{83}{Sharpe potrebbe aver avvelenato Wrath per proteggerti?}{}{5}{}{92}{ }
+{84}{Chiunque può essere spinto all'omicidio, date le giuste circostanze.}{}{5}{ra-3}{470}{lf25 1, re-5 }
+{85}{Chiunque può essere spinto all'omicidio, date le giuste circostanze.}{}{5}{ra3}{480}{lf25 1, re-5 }
+{92}{Se avesse sentito che ero in pericolo, credo che avrebbe fatto qualsiasi cosa per proteggermi, persino sacrificare se stesso. Ma come ho detto, gli elfi non penserebbero mai di uccidersi l'un l'altro. Abbiamo una visione più ampia delle cose, come ben sai. Questa vita è solo una delle esistenze che gli elfi attraversano. Quando moriamo, passiamo a un altro piano. A quale scopo mai servirebbe l'omicidio?}{Se avesse sentito che ero in pericolo, credo che avrebbe fatto qualsiasi cosa per proteggermi, persino sacrificare se stesso. Ma come ho detto, gli elfi non penserebbero mai di uccidersi l'un l'altro. Abbiamo una visione più ampia delle cose, come ben sai. Questa vita è solo una delle esistenze che gli elfi attraversano. Quando moriamo, passiamo a un altro piano. A quale scopo mai servirebbe l'omicidio?}{}{}{}{ }
+{93}{Ma tu stessa hai detto che Wrath era squilibrato.}{}{5}{}{102}{ }
+{94}{L'omicidio non è un atto logico, di solito è guidato da emozioni violente.}{}{5}{ra-3, lf25 0}{470}{lf25 1, re-5 }
+{95}{L'omicidio non è un atto logico, di solito è guidato da emozioni violente.}{}{5}{ra3, lf25 0}{480}{lf25 1, re-5 }
+{96}{Forse dovresti chiederlo al tuo compagno omicida.}{}{5}{lf25 1}{122}{ }
+{101}{}{}{}{}{}{ }
+{102}{Tutto questo mi turba. Non desidero più parlarne.}{Tutto questo mi turba. Non desidero più parlarne.}{}{}{}{gf2698 1 }
+{103}{Il tuo turbamento è dovuto al fatto che sai che Sharpe è colpevole?}{}{5}{}{122}{re-10 }
+{104}{Avrei solo qualche altra domanda, se posso?}{}{5}{}{132}{re-5 }
+{105}{Bene. Questa fiala è sufficiente a dimostrare che Sharpe è colpevole.}{}{5}{lf11 1}{230}{ }
+{111}{Grazie per il vostro tempo. Buona giornata.}{}{5}{}{0}{lf4 1, lf3 0, lf2 0 }
+{112}{Come osi! Siamo ben più civilizzati di così! Wrath era diventato un po' squilibrato, sì, ma l'intero concetto dell'omicidio ci è estraneo! Questa vita è solo una delle esistenze che gli elfi attraversano. Quando moriamo, passiamo a un altro piano. A quale scopo mai servirebbe l'omicidio?}{Come osi! Siamo ben più civilizzati di così! Wrath era diventato un po' squilibrato, sì, ma l'intero concetto dell'omicidio ci è estraneo! Questa vita è solo una delle esistenze che gli elfi attraversano. Quando moriamo, passiamo a un altro piano. A quale scopo mai servirebbe l'omicidio?}{}{}{}{ }
+{113}{Sharpe potrebbe aver avvelenato Wrath per proteggerti?}{}{5}{}{92}{ }
+{120}{Non ne posso più di voi elfi spocchiosi che vi vantate continuamente di quanto siate superiori.}{}{5}{ra-3}{122}{re-10 }
+{121}{Capisco. Grazie per aver risposto alle mie domande. Buona giornata.}{}{5}{}{0}{ }
+{122}{Ti sarei grata se lasciassi subito il mio negozio. Ho finito di parlare con te.}{Ti sarei grata se lasciassi subito il mio negozio. Ho finito di parlare con te.}{}{}{}{gf2698 1 }
+{123}{Hai finito di parlare con me quando lo dico io, sgualdrina!}{}{5}{}{0}{fl 420 ,co}
+{131}{E:}{}{5}{}{0}{lf5 1 }
+{132}{Non ho altro da aggiungere. Ora scusami.}{Non ho altro da aggiungere. Ora scusami.}{}{}{}{ }
+{134}{Hai finito di parlare con me quando lo dico io, baldracca!}{}{5}{}{0}{fl 420 ,co}
+{141}{E:}{}{5}{}{0}{lf5 1 }
+{142}{Che tipo di veleno?}{Che tipo di veleno?}{}{}{}{ }
+{143}{Ha un odore pungente.}{}{5}{}{152}{ }
+{152}{Abbiamo molte pozioni dall'odore forte. Potreste scendere più nel dettaglio?}{Abbiamo molte pozioni dall'odore forte. Potreste scendere più nel dettaglio?}{}{}{}{ }
+{153}{È stato usato per uccidere qualcuno mescolandolo al suo vino.}{}{5}{}{162}{ }
+{162}{Che disgrazia! Ti assicuro che vendiamo veleni solo a persone che conosciamo bene. Cosa ti porta a credere che si trattasse di una delle nostre pozioni?}{Che disgrazia! Ti assicuro che vendiamo veleni solo a persone che conosciamo bene. Cosa ti porta a credere che si trattasse di una delle nostre pozioni?}{}{}{}{ }
+{163}{Perché la vittima, Wrath, viveva qui vicino.}{}{5}{}{42}{ }
+{172}{Dovrete perdonare i miei modi bruschi, signore. Non avevo alcun diritto di rispondervi in maniera così sgarbata.}{Dovrete perdonare i miei modi bruschi, signora. Non avevo alcun diritto di rispondervi in maniera così sgarbata.}{}{}{}{ }
+{173}{Non importa. Sto cercando Sharpe...}{}{5}{re41, lf1 0}{12}{lf1 1 }
+{174}{B:}{}{5}{re41}{190}{ }
+{175}{Non ci penso proprio, sgualdrina! Voi elfi arroganti mi fate schifo!}{}{5}{ra-3}{122}{re-15 }
+{176}{Non ci penso proprio, sgualdrina! Mi fai schifo!}{}{5}{ra3}{122}{re-15 }
+{181}{E:}{}{5}{}{0}{ }
+{182}{Se riuscirai a trattenerti dal cedere ad alcune delle tue tendenze più ripugnanti, forse riuscirò a tollerare la tua presenza.}{Se riuscirai a trattenerti dal cedere ad alcune delle tue tendenze più ripugnanti, forse riuscirò a tollerare la tua presenza.}{}{}{}{ }
+{183}{Farò del mio meglio. Sapresti dirmi dove potrei trovare Sharpe?}{}{5}{}{12}{ }
+{184}{B:}{}{5}{}{190}{ }
+{185}{Non riesco... a controllare l'impulso... di... infliggerti gravi... ferite...}{}{5}{}{0}{fl 420 ,co}
+{189}{E:}{}{5}{}{0}{ }
+{190}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{ }
+{191}{Sto cercando Sharpe.}{}{5}{re41, lf1 0}{12}{lf1 1 }
+{192}{Devo chiederti di un veleno. [Le mostri il bicchiere.]}{}{5}{in5639, re41, lf1 1, lf10 0}{22}{lf10 1 }
+{193}{Devo chiederti di un veleno che vendete.}{}{5}{ni5639, gf2151 1, re41, lf1 1, lf11 0}{142}{lf11 1 }
+{194}{Devo chiederti di questa fiala. [Le mostri la fiala].}{}{5}{in5641, re41, lf1 1}{200}{ }
+{195}{Devo chiederti di una fiala di veleno vuota che ho trovato.}{}{5}{ni5641, gf2164 1, re41, lf1 1}{360}{ }
+{196}{B:}{}{5}{re41}{0}{ }
+{199}{E:}{}{5}{}{0}{ }
+{200}{Sembra una delle nostre fiale. Dove l'hai presa?}{Sembra una delle nostre fiale. Dove l'hai presa?}{}{}{}{ }
+{201}{Non ha importanza. Ciò che conta è quello che conteneva.}{}{5}{}{210}{ }
+{210}{E di cosa si tratterebbe?}{E di cosa si tratterebbe?}{}{}{}{ }
+{211}{Era piena di veleno, lo stesso veleno usato per uccidere Wrath.}{}{5}{lf10 0}{42}{lf11 1 }
+{212}{Era piena di veleno, lo stesso veleno usato per uccidere Wrath.}{}{5}{lf10 1, lf2 0}{220}{ }
+{220}{E allora? Ciò non dimostra nulla!}{E allora? Ciò non dimostra nulla!}{}{}{}{ }
+{221}{Puoi parlarmi del tuo rapporto con Wrath?}{}{5}{lf2 1}{52}{lf11 1 }
+{222}{Prima mi avete detto che si era offeso per il vostro comportamento?}{}{5}{lf3 1}{72}{lf11 1 }
+{223}{Questo, unito a tutto ciò che mi hai detto prima, punta il dito contro Sharpe.}{}{5}{lf4 1}{230}{ }
+{229}{Staremo a vedere, suppongo. Buona giornata.}{}{5}{}{0}{ }
+{230}{Ma non può averlo ucciso! È un brav'uomo, non è come Wrath!}{Ma non può averlo ucciso! È un brav'uomo, non è come Wrath!}{}{}{}{gf2698 1 }
+{231}{Cosa intendete dire esattamente?}{}{5}{ps8}{240}{ }
+{232}{Quindi Wrath era malvagio... e Sharpe l'ha ucciso per proteggerti!}{}{5}{lf25 1}{122}{re-10 }
+{233}{Cosa intendete dire esattamente?}{}{5}{ps-7}{490}{ }
+{234}{Quindi Wrath era malvagio... e Sharpe l'ha ucciso per proteggerti!}{}{5}{lf25 0}{500}{lf25 1 }
+{240}{Wrath aveva un cuore nero! Non posso credere che un tempo fossimo suoi amici. Cambiò quando scoprì che non lo amavo.}{Wrath aveva un cuore nero! Non posso credere che un tempo fossimo suoi amici. Cambiò quando scoprì che non lo amavo.}{}{}{}{ }
+{241}{La gelosia di Wrath è comprensibile. Siete molto bella.}{}{5}{ch14}{510}{ }
+{242}{Era innamorato di te?}{}{5}{}{250}{ }
+{243}{Quindi sei stata tu a spingerlo oltre il limite, nella follia?}{}{5}{lf25 1}{520}{ }
+{250}{Fu lui a suggerire che vivessi con LUI. L'idea mi piacque, per quanto potesse sembrare strana, ma non ho mai provato altro che amicizia per Wrath. Era Sharpe colui che amavo.}{Fu lui a suggerire che vivessi con LUI. L'idea mi piacque, per quanto potesse sembrare strana, ma non ho mai provato altro che amicizia per Wrath. Era Sharpe colui che amavo.}{}{}{}{ }
+{251}{E poi cos'è successo?}{}{5}{}{260}{ }
+{252}{Perché era un'idea così strana?}{}{5}{ra-3}{330}{ }
+{253}{Perché era un'idea così strana?}{}{5}{ra3}{350}{ }
+{260}{Fu allora che Wrath divenne una persona davvero meschina. Veniva qui quando Sharpe non c'era e cercava di convincermi che avrei dovuto amare lui, o che in qualche modo Sharpe non fosse degno di me. Quando alla fine gli dissi di smetterla di importunarmi, cominciò a minacciarmi.}{Fu allora che Wrath divenne una persona davvero meschina. Veniva qui quando Sharpe non c'era e cercava di convincermi che avrei dovuto amare lui, o che in qualche modo Sharpe non fosse degno di me. Quando alla fine gli dissi di smetterla di importunarmi, cominciò a minacciarmi.}{}{}{}{ }
+{262}{Un momento... vi ha minacciata?}{}{5}{}{270}{ }
+{270}{E le minacce si fecero sempre più gravi. A un certo punto minacciò persino di uccidere Sharpe. L'ultima cosa che mi disse fu che non avrebbe lasciato che Sharpe mi avesse, se non poteva avermi lui.}{E le minacce si fecero sempre più gravi. A un certo punto minacciò persino di uccidere Sharpe. L'ultima cosa che mi disse fu che non avrebbe lasciato che Sharpe mi avesse, se non poteva avermi lui.}{}{}{}{ }
+{271}{Capisco. Penso che si sia suicidato e abbia incastrato Sharpe.}{}{13}{}{310}{gf2166 1, xp10 }
+{272}{Allora tu pensato che lui era pericolo per te.}{}{-12}{}{280}{ }
+{280}{Accadde cento anni fa, da allora non ci aveva nemmeno più rivolto la parola. So che noi elfi siamo un popolo paziente, ma fatico a credere che abbia serbato rancore per tutto quel tempo.}{Accadde cento anni fa, da allora non ci aveva nemmeno più rivolto la parola. So che noi elfi siamo un popolo paziente, ma fatico a credere che abbia serbato rancore per tutto quel tempo.}{}{}{}{ }
+{281}{Quindi stai dicendo che Sharpe non aveva alcun motivo per uccidere Wrath?}{}{5}{}{290}{ }
+{290}{Ma Wrath aveva ottime ragioni per voler fare del male a Sharpe.}{Ma Wrath aveva ottime ragioni per voler fare del male a Sharpe.}{}{}{}{ }
+{291}{Se però Wrath lo avesse ucciso, lo avresti odiato.}{}{5}{}{300}{ }
+{300}{Ma se fosse riuscito a spingere Sharpe a ucciderlo, l'intero villaggio, me compresa, si sarebbe rivoltato contro Sharpe.}{Ma se fosse riuscito a spingere Sharpe a ucciderlo, l'intero villaggio, me compresa, si sarebbe rivoltato contro Sharpe.}{}{}{}{ }
+{302}{O se si fosse ucciso e avesse incastrato Sharpe.}{}{5}{}{310}{ }
+{310}{[Un lampo di comprensione le attraversa il volto.] Per gli dèi! Quel bastardo l'ha fatto davvero! Non posso credere che fosse così pieno di rancore... da uccidersi! Che sciocco!}{[Un lampo di comprensione le attraversa il volto.] Per gli dèi! Quel bastardo l'ha fatto davvero! Non posso credere che fosse così pieno di rancore... da uccidersi! Che sciocco!}{}{}{}{gf2166 1, xp10 }
+{311}{Sarà meglio che vada ad avvertire le guardie affinché rilascino Jormund.}{}{5}{}{320}{gf2165 0 }
+{320}{Se dovessi mai avere bisogno di noi, non esitare a venirci a trovare.}{Se dovessi mai avere bisogno di noi, non esitare a venirci a trovare.}{}{}{}{ }
+{321}{A:}{}{5}{re-80}{0}{re81 }
+{322}{A:}{}{5}{re 81}{0}{ }
+{330}{Gli elfi semplicemente non convivono. Siamo un popolo comunitario, eppure solitario. Viviamo insieme come un intero villaggio, ma conduciamo un'intensa vita spirituale che si coltiva al meglio individualmente.}{Gli elfi semplicemente non convivono. Siamo un popolo comunitario, eppure solitario. Viviamo insieme come un intero villaggio, ma conduciamo un'intensa vita spirituale che si coltiva al meglio individualmente.}{}{}{}{ }
+{331}{E allora perché AVETE deciso di vivere insieme?}{}{5}{}{340}{ }
+{332}{Cos'è successo dopo che avete iniziato a vivere insieme?}{}{5}{}{260}{ }
+{340}{Sentivamo che il nostro amore era importante quanto la nostra comunità, se non di più. Ricevemmo molto disprezzo per la nostra decisione; la gente riteneva che stessimo lacerando il tessuto della nostra società. Ci chiamavano egoisti.}{Sentivamo che il nostro amore era importante quanto la nostra comunità, se non di più. Ricevemmo molto disprezzo per la nostra decisione; la gente riteneva che stessimo lacerando il tessuto della nostra società. Ci chiamavano egoisti.}{}{}{}{ }
+{341}{Wrath deve essersi scagliato contro di voi per il vostro "tradimento".}{}{5}{}{270}{ }
+{350}{Sentivamo che il nostro amore era importante quanto la nostra comunità, se non di più. Essendo voi un elfo, potete immaginare il disprezzo che abbiamo ricevuto per la nostra decisione. Il villaggio riteneva che stessimo lacerando il tessuto della nostra società. Ci chiamavano egoisti.}{Sentivamo che il nostro amore era importante quanto la nostra comunità, se non di più. Essendo voi un elfo, potete immaginare il disprezzo che abbiamo ricevuto per la nostra decisione. Il villaggio riteneva che stessimo lacerando il tessuto della nostra società. Ci chiamavano egoisti.}{}{}{}{ }
+{351}{E allora perché AVETE deciso di vivere insieme?}{}{5}{}{340}{ }
+{352}{Cos'è successo dopo che avete iniziato a vivere insieme?}{}{5}{}{260}{ }
+{360}{Una fiala di veleno vuota? Perché lo chiedi a me?}{Una fiala di veleno vuota? Perché lo chiedi a me?}{}{}{}{ }
+{361}{Era una delle vostre.}{}{5}{}{370}{ }
+{370}{Bene, cosa ti preoccupa riguardo a questa fiala?}{Bene, cosa ti preoccupa riguardo a questa fiala?}{}{}{}{ }
+{371}{Era piena di veleno, lo stesso veleno usato per uccidere Wrath.}{}{5}{lf10 0}{42}{lf11 1 }
+{372}{Era piena di veleno, lo stesso veleno usato per uccidere Wrath.}{}{5}{lf10 1, lf2 0}{220}{ }
+{380}{Non ho la minima idea di cosa tu stia parlando, ma mi risento ugualmente per la tua insinuazione.}{Non ho la minima idea di cosa tu stia parlando, ma mi risento ugualmente per la tua insinuazione.}{}{}{}{ }
+{381}{Wrath è stato assassinato.}{}{5}{}{42}{ }
+{390}{Avete ragione. Non dovrei dare nulla per scontato. Non conoscevo nemmeno il ragazzo. Anche se stare sotto il giogo di Wrath avrebbe spinto chiunque all'omicidio.}{Avete ragione. Non dovrei dare nulla per scontato. Non conoscevo nemmeno il ragazzo. Anche se stare sotto il giogo di Wrath avrebbe spinto chiunque all'omicidio.}{}{}{}{ }
+{391}{Cos'ha fatto Wrath per rendervisi tanto sgradito?}{}{5}{}{400}{ }
+{400}{Iniziò a diffondere odio e menzogne su me e Sharpe. Diceva che era offensivo e dannoso per il villaggio che ci comportassimo "come umani", come diceva lui.}{Iniziò a diffondere odio e menzogne su me e Sharpe. Diceva che era offensivo e dannoso per il villaggio che ci comportassimo "come umani", come diceva lui.}{}{}{}{ }
+{401}{Riteneva che steste violando le usanze elfiche?}{}{5}{}{72}{ }
+{402}{È comprensibile che tu abbia iniziato a odiare Wrath.}{}{5}{ch14}{82}{ }
+{403}{Quindi tu e Sharpe lo odiavate per questo, non è vero?}{}{5}{ch-13}{112}{re-5 }
+{407}{Ha ragione. Sei davvero oltraggiosa. E di sicuro lo è anche Sharpe.}{}{5}{}{410}{ }
+{410}{Non avevo bisogno degli insulti di Wrath allora, così come non ho bisogno dei tuoi adesso.}{Non avevo bisogno degli insulti di Wrath allora, così come non ho bisogno dei tuoi adesso.}{}{}{}{ }
+{411}{È difficile guardare in faccia la verità, non è vero, sgualdrina?}{}{5}{}{0}{fl 420 ,co}
+{419}{Allora vado per la mia strada.}{}{5}{}{0}{ }
+{420}{Sei un uomo morto!}{Sei morta, donna!}{}{}{}{ }
+{430}{Siete voi! Avete accusato Sharpe di aver ucciso Wrath! Come avete potuto?!}{Siete voi! Avete accusato Sharpe di aver ucciso Wrath! Come avete potuto?!}{}{}{}{ }
+{431}{Nel vaso di Sharpe c'era una fiala vuota del veleno usato per uccidere Wrath.}{}{5}{}{230}{ }
+{440}{Ti ho detto di lasciarmi in pace. Non ho nulla da dirti, vattene per favore.}{Ti ho detto di lasciarmi in pace. Non ho nulla da dirti, vattene per favore.}{}{}{}{ }
+{450}{Salve, @pcname@. Come posso aiutarti?}{Salve, @pcname@. Come posso aiutarti?}{}{}{}{ }
+{451}{B:}{}{5}{}{460}{ }
+{452}{Nulla, passavo solo per salutare.}{}{5}{}{0}{ }
+{460}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{ }
+{461}{No. Buona giornata.}{}{5}{}{0}{ }
+{470}{Forse quelli della tua razza possono essere spinti all'omicidio, ma gli elfi sono al di sopra di simili bassezze!}{Forse quelli della tua razza possono essere spinti all'omicidio, ma gli elfi sono al di sopra di simili bassezze!}{}{}{}{ }
+{471}{Nessuno è al di sopra di certe cose, nemmeno gli elfi.}{}{5}{}{122}{ }
+{473}{La fiala di veleno indica la colpevolezza di Sharpe...}{}{5}{lf11 1}{230}{ }
+{480}{Non so da quale tribù degenerata tu provenga, ma gli elfi della mia tribù sono al di sopra di simili bassezze!}{Non so da quale tribù degenerata tu provenga, ma gli elfi della mia tribù sono al di sopra di simili bassezze!}{}{}{}{ }
+{481}{Nessuno è al di sopra di certe cose! Nemmeno gli elfi!}{}{5}{}{122}{ }
+{482}{Persino per proteggere le persone amate?}{}{5}{}{92}{ }
+{483}{La fiala di veleno indica la colpevolezza di Sharpe...}{}{5}{lf11 1}{230}{ }
+{490}{Ehm... niente, niente. Preferirei che te ne andassi ora. Non desidero più parlare con te.}{Ehm... niente, niente. Preferirei che te ne andassi ora. Non desidero più parlare con te.}{}{}{}{ }
+{491}{Hai finito di parlare con me quando lo dico io, sgualdrina!}{}{5}{}{0}{fl 420 ,co}
+{499}{E:}{}{5}{}{0}{lf5 1 }
+{500}{Cosa?! No, certo che no!}{Cosa?! No, certo che no!}{}{}{}{ }
+{501}{Ma hai pur detto che Wrath non era una brava persona...}{}{5}{}{240}{ }
+{502}{Non potete negare la verità! Sharpe è un assassino, e lo sapete!}{}{5}{}{122}{re-10 }
+{510}{[Arrossisce e sorride con modestia.] È davvero molto gentile da parte vostra dirlo. La mia bellezza è la mia maledizione; è ciò che ha fatto impazzire Wrath, credo.}{[Arrossisce e sorride con modestia.] È davvero molto gentile da parte vostra dirlo. La mia bellezza è la mia maledizione; è ciò che ha fatto impazzire Wrath, credo.}{}{}{}{ }
+{511}{Perché dite questo?}{}{5}{}{250}{ }
+{512}{Penso che la vostra sfrenata arroganza sia la vostra vera maledizione, a dire il vero.}{}{5}{}{122}{re-10, lf25 1 }
+{520}{Come osi insinuare una cosa simile! Ti sarei grata se lasciassi subito il mio negozio. Non ho più nulla da dirti.}{Come osi insinuare una cosa simile! Ti sarei grata se lasciassi subito il mio negozio. Non ho più nulla da dirti.}{}{}{}{ }
+{521}{Hai finito di parlare con me quando lo dico io, sgualdrina!}{}{5}{}{0}{fl 420 ,co}
+{529}{E:}{}{5}{}{0}{lf5 1 }
+{530}{[Quest'elfa è chiaramente assorta in una sorta di rituale. Non vi degna neppure di uno sguardo.] Sto compiendo le mie meditazioni notturne. Vi prego di non disturbarmi fino a domattina.}{[Quest'elfa è chiaramente assorta in una sorta di rituale. Non vi degna neppure di uno sguardo.] Sto compiendo le mie meditazioni notturne. Vi prego di non disturbarmi fino a domattina.}{}{}{}{ }

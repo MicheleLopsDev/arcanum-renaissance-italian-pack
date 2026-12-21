@@ -1,0 +1,66 @@
+{1}{Salute, fratello.}{Salute, sorella.}{}{}{}{ }
+{2}{Fratello?}{1}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{3}{Sorella?}{0}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{4}{Io no tuo fratello!}{1}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 158}
+{5}{Io no tua sorella!}{0}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 158}
+{6}{Saluti. Posso chiedere il vostro nome?}{}{5}{rp-1001, lf1 0}{160}{lf1 1 }
+{7}{Chi tu?}{}{-4}{rp-1001, lf1 0}{0}{lf1 1, fl 158}
+{8}{È fatto. Ho consegnato Frederik per te.}{}{5}{gf2638 1}{100}{qu1157 4 }
+{9}{Non ho ancora finito il tuo compito.}{}{5}{gf2638 0, qu1157 2}{0}{lf1 1, fl 159}
+{10}{Cosa dovrei piazzare addosso al tuo amico?}{}{5}{qu1157 1, gf2638 0}{90}{qu1157 2 }
+{11}{C'erano alcune complicazioni con quello che volevi che facessi.}{}{5}{qu1157 6}{140}{ }
+{12}{L'ultima volta che abbiamo parlato, sembravi turbato. C'è qualcosa che non va?}{}{5}{lf2 1, qu1157 0}{40}{ }
+{13}{Posso aiutarvi a pareggiare i conti con il tizio che vi ha tradito?}{}{5}{lf3 1, qu1157 0}{70}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Certamente! Siamo tutti della Sotterranea dei Ladri! Come procedono i tuoi viaggi, amico?}{Certamente! Siamo tutti della Sotterranea dei Ladri! Come procedono i tuoi viaggi, amico?}{}{}{}{ }
+{21}{Avventuroso, a dir poco. E voi?}{}{5}{}{30}{ }
+{30}{Purtroppo, non molto bene. Le nostre fortune hanno subito una svolta in peggio. [Allarga le braccia.] È questo mondo. Temo di non riuscire più a comprenderlo. C'era un tempo in cui l'onore vigeva tra i ladri, e uno poteva usare i propri talenti naturali per il bene... non più, a quanto pare. In un modo o nell'altro i ladri sono diventati nient'affatto migliori dei comuni banditi agli occhi del mondo.}{Purtroppo, non molto bene. Le nostre fortune hanno subito una svolta in peggio. [Allarga le braccia.] È questo mondo. Temo di non riuscire più a comprenderlo. C'era un tempo in cui l'onore vigeva tra i ladri, e uno poteva usare i propri talenti naturali per il bene... non più, a quanto pare. In un modo o nell'altro i ladri sono diventati nient'affatto migliori dei comuni banditi agli occhi del mondo.}{}{}{}{ }
+{31}{Sembri turbato. Qual è il problema?}{}{5}{}{40}{ }
+{39}{È triste. Devo rimettermi in cammino, comunque. Addio.}{}{5}{}{0}{lf2 1 }
+{40}{Come ho detto, ricordo quando c'era onore tra ladri... siamo stati traditi, fratello mio. Stavamo facendo un lavoro per qualcuno di cui ci fidavamo... non solo ci è stato mentito su cosa stavamo facendo, ma quando le guardie ne hanno avuto sentore, siamo stati offerti come modo per salvare la miserabile pelle del nostro amico!}{Come ho detto, ricordo quando c'era onore tra ladri... siamo stati traditi, sorella mia. Stavamo facendo un lavoro per qualcuno di cui ci fidavamo... non solo ci è stato mentito su cosa stavamo facendo, ma quando le guardie ne hanno avuto sentore, siamo stati offerti come modo per salvare la miserabile pelle del nostro amico!}{}{}{}{ }
+{41}{Ti prego, continua.}{}{5}{}{50}{ }
+{50}{Ci fu detto che stavamo recuperando dei tesori per un museo, precedentemente trafugati da un miserabile di Tarant. Abbiamo rubato gli oggetti dalla sua stanza alla locanda di Tristi Colline, facendissimo. L'unico problema era che non ci trovavamo coinvolti in intrighi internazionali, bensì in un meschino furto ai danni di qualche turista ricco.}{Ci fu detto che stavamo recuperando dei tesori per un museo, precedentemente trafugati da un miserabile di Tarant. Abbiamo rubato gli oggetti dalla sua stanza alla locanda di Tristi Colline, facendissimo. L'unico problema era che non ci trovavamo coinvolti in intrighi internazionali, bensì in un meschino furto ai danni di qualche turista ricco.}{}{}{}{ }
+{51}{E il vostro amico?}{}{5}{}{60}{ }
+{60}{Il colmo è che fu proprio lui ad assumerci per primi. Vive a Tristi Colline, tuttavia, e immagino che il Capitano della Guardia lo consideri un indesiderato, come la legge ha iniziato a definire quelli della nostra risma. Quando fu denunciato il furto, fu il primo a essere interrogato. Ci ha consegnato senza pensarci due volte. Così lui se ne va libero, e noi ce ne stiamo rinchiusi in questa caverna.}{Il colmo è che fu proprio lui ad assumerci per primi. Vive a Tristi Colline, tuttavia, e immagino che il Capitano della Guardia lo consideri un indesiderato, come la legge ha iniziato a definire quelli della nostra risma. Quando fu denunciato il furto, fu il primo a essere interrogato. Ci ha consegnato senza pensarci due volte. Così lui se ne va libero, e noi ce ne stiamo rinchiusi in questa caverna.}{}{}{}{ }
+{61}{C'è un modo in cui potrei aiutarti a pareggiare i conti, forse?}{}{5}{}{70}{ }
+{69}{Questo è affascinante, ma devo andare. Addio.}{}{5}{}{0}{lf3 1 }
+{70}{Sarebbe molto apprezzato, amico. [Ci pensa per un momento.] C'è un modo... se potessi piazzargli qualcosa addosso e poi denunciarlo al Capitano della Guardia a Tristi Colline, pulirebbe il nostro nome. Senza contare il dargli la ricompensa che merita. Ti pagherei 500 monete per il disturbo.}{Sarebbe molto apprezzato, amico. [Ci pensa per un momento.] C'è un modo... se potessi piazzargli qualcosa addosso e poi denunciarlo al Capitano della Guardia a Tristi Colline, pulirebbe il nostro nome. Senza contare il dargli la ricompensa che merita. Ti pagherei 500 monete per il disturbo.}{}{}{}{qu1157 1 }
+{71}{D'accordo, lo farò. Cosa vorresti che gli piantassi addosso?}{}{5}{}{90}{qu1157 2 }
+{72}{Non sono molto pratico di furti, che ne dici se semplicemente lo uccido?}{}{5}{}{80}{ }
+{79}{Al momento non mi interessa. Ci penserò. Addio.}{}{5}{}{0}{ }
+{80}{No, no, non andrebbe affatto bene. Sarebbe estremamente disonorevole, anche se lui non ha alcun onore.}{No, no, non andrebbe affatto bene. Sarebbe estremamente disonorevole, anche se lui non ha alcun onore.}{}{}{}{ }
+{81}{D'accordo, lo farò. Cosa vorresti che gli piantassi addosso?}{}{5}{}{90}{qu1157 2 }
+{89}{Beh, allora i miei talenti andrebbero sprecati qui. Addio.}{}{5}{}{0}{ }
+{90}{Ecco. [Vi mostra una vecchia statua.] Questa non solo farebbe al caso nostro, sarebbe giustizia poetica. Frederik non solo ci ha consegnato, ma è riuscito a scappare con la maggior parte degli oggetti di valore della rapina. Questa statua è un vecchio cimelio di famiglia dei turisti che abbiamo derubato. È praticamente senza valore, ma bastante a convincere la legge locale che Frederik era coinvolto. [Ve la porge.]}{Ecco. [Vi mostra una vecchia statua.] Questa non solo farebbe al caso nostro, sarebbe giustizia poetica. Frederik non solo ci ha consegnato, ma è riuscito a scappare con la maggior parte degli oggetti di valore della rapina. Questa statua è un vecchio cimelio di famiglia dei turisti che abbiamo derubato. È praticamente senza valore, ma bastante a convincere la legge locale che Frederik era coinvolto. [Ve la porge.]}{}{}{}{in-5696 }
+{91}{Dove posso trovare questo Frederik?}{}{5}{gf2636 0}{0}{fl 95}
+{92}{Frederik? Di Roseborough? Io, uh, l'ho ucciso...}{}{5}{gf2636 1}{110}{ }
+{93}{Dove posso trovare questo Frederik?}{}{5}{gf2636 1}{0}{qu1157 6, fl 95}
+{95}{Vive a Roseborough. La maggior parte delle volte potete trovarlo a bere dentro la locanda, al banco.}{Vive a Roseborough. La maggior parte delle volte potete trovarlo a bere dentro la locanda, al banco.}{}{}{}{ }
+{100}{Meraviglioso! Gli insegnerà a disonorare i suoi soci in affari! Ecco il pagamento che ti avevo promesso.}{Meraviglioso! Gli insegnerà a disonorare i suoi soci in affari! Ecco il pagamento che ti avevo promesso.}{}{}{}{$$500 }
+{101}{A:}{}{5}{}{0}{ }
+{110}{Oh, è molto sconvolgente. Com'è successo?}{Oh, è molto sconvolgente. Com'è successo?}{}{}{}{ }
+{111}{È stato un incidente sfortunato. Non mi ha lasciato scelta.}{}{5}{}{120}{ }
+{112}{Non mi stava simpatico, quindi l'ho ucciso per il puro gusto di farlo.}{}{5}{}{0}{lf5 1, re-20, qu1157 6, fl 130}
+{120}{Beh, suppongo che abbia avuto ciò che si meritava. Ecco comunque del denaro per la tua offerta di aiutarci.}{Beh, suppongo che abbia avuto ciò che si meritava. Ecco comunque del denaro per la tua offerta di aiutarci.}{}{}{}{$$300, qu1157 6, lf6 1 }
+{121}{A:}{}{5}{}{0}{ }
+{130}{Brutto cane! Non sei migliore di lui! Non ho altro da dirti!}{Brutta sgualdrina! Non sei migliore di lei! Non ho altro da dirti!}{}{}{}{ }
+{140}{Complicazioni? Che volete dire?}{Complicazioni? Che volete dire?}{}{}{}{ }
+{141}{Io, ehm, ho ucciso Frederik...}{}{5}{gf2636 1}{110}{ }
+{142}{C'è stata, ehm, della morte di mezzo... preferirei non parlarne.}{}{5}{}{150}{ }
+{150}{Capito. Beh, ti ringrazio per il tuo tentativo d'aiuto, quantomeno. Ecco qualche moneta per il disturbo.}{Capito. Beh, ti ringrazio per il tuo tentativo d'aiuto, quantomeno. Ecco qualche moneta per il disturbo.}{}{}{}{$$150, lf6 1 }
+{151}{A:}{}{5}{}{0}{ }
+{158}{Oh, che tristezza. Un sempliciotto. Vattene, qui non c'è nulla per te.}{Oh, che tristezza. Un sempliciotto. Vattene, qui non c'è nulla per te.}{}{}{}{ }
+{159}{Beh, fammi sapere quando lo farai.}{Beh, fammi sapere quando lo farai.}{}{}{}{ }
+{160}{Mi chiamo Renzo. E tu?}{Mi chiamo Renzo. E tu?}{}{}{}{ }
+{161}{Mi chiamo @pcname@.}{}{5}{}{170}{ }
+{170}{Come vanno i vostri viaggi, amico?}{Come vanno i vostri viaggi, amico?}{}{}{}{ }
+{171}{Avventuroso, a dir poco. E voi?}{}{5}{}{30}{ }
+{178}{Spero tu stia bene, amico.}{Spero tu stia bene, amico.}{}{}{}{ }
+{180}{[Questo halfling è sopraffatto dalle risate mentre ti saluta.] Saluti, mio rimpicciolito fratello.}{[Questo halfling è sopraffatto dalle risate mentre ti saluta.] Saluti, mia rimpicciolita sorella.}{}{}{}{ }
+{181}{Fratello?}{1}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{182}{Sorella?}{0}{5}{rp1001, lf1 0}{20}{lf1 1 }
+{183}{Io no tuo fratello!}{1}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 337}
+{184}{Io no tua sorella!}{0}{-4}{rp1001, lf1 0}{0}{lf1 1, fl 337}
+{185}{Saluti. Posso chiedere il vostro nome?}{}{5}{rp-1001, lf1 0}{160}{lf1 1 }
+{186}{Chi tu?}{}{-4}{rp-1001, lf1 0}{0}{lf1 1, fl 337}
+{189}{E:}{}{1}{}{0}{ }

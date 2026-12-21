@@ -1,0 +1,72 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Devo averti sentito male...}{}{5}{re-40, ch10}{120}{re50 }
+{4}{La prego, perdoni la mia presenza, signore. Non intendo offenderla.}{}{5}{re-40, ch-9}{130}{ }
+{5}{Parlatemi ancora così e vi ammazzerò.}{}{5}{re-40, sk2 12}{160}{re45 }
+{6}{W:}{}{-4}{lf1 0}{110}{re45 }
+{7}{Vorrei parlarvi della villa dei Bates.}{}{5}{lf1 1, re41}{90}{ }
+{8}{Me vuole parlare con te di casa!}{}{-4}{lf1 1}{90}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Il mio nome è W. Thomas Moreau. Sono qui in questa città maledetta da Dio per vendere quell'orrore di casa, la Villa dei Bates. Temo tuttavia che sarò qui per sempre, poiché chi mai vorrebbe comprare quella mostruosità?}{Il mio nome è W. Thomas Moreau. Sono qui in questa città maledetta da Dio per vendere quell'orrore di casa, la Villa dei Bates. Temo tuttavia che sarò qui per sempre, poiché chi mai vorrebbe comprare quella mostruosità?}{}{}{}{ }
+{21}{Potrei essere interessato. A quanto la vendete?}{}{5}{}{30}{ }
+{29}{E:}{}{1}{}{0}{ }
+{30}{[Vi sorride largamente.] Quel magnifico pezzo di proprietà può essere vostro alla misera somma di 100.000 monete!}{[Vi sorride largamente.] Quel magnifico pezzo di proprietà può essere vostro alla misera somma di 100.000 monete!}{}{}{}{lf4 1 }
+{31}{100.000 sembrano un po' esorbitanti. Che ne dite di 75.000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{32}{100.000 sembrano un po' esorbitanti. Che ne dite di 50.000?}{}{5}{tr9 3}{50}{ }
+{33}{Affare fatto.}{}{5}{$$100000}{60}{$$-100000 }
+{34}{Non ho abbastanza monete. Forse possiamo trovare un accordo?}{}{5}{}{70}{ }
+{36}{Troppi soldi!}{}{-4}{}{70}{ }
+{37}{Capito!}{}{-4}{$$100000}{60}{$$-100000 }
+{38}{Io va via.}{}{-4}{}{0}{ }
+{39}{È ridicolo! Buona giornata, signore!}{}{5}{}{0}{ }
+{40}{Mmm. Non so nemmeno perché ci stia pensando, ma sembrate un tipo onesto! [Ci pensa un attimo.] D'accordo! Siano 75.000!}{Mmm. Non so nemmeno perché ci stia pensando, ma sembrate una donna di buon gusto! [Ci pensa un attimo.] D'accordo! Siano 75.000!}{}{}{}{ }
+{41}{Affare fatto.}{}{5}{$$75000}{60}{$$-75000 }
+{42}{Non ho abbastanza monete al momento. Tornerò.}{}{5}{}{0}{lf2 1 }
+{50}{Mmm. Non so nemmeno perché ci stia pensando, ma sembrate un tipo onesto! [Ci pensa un attimo.] D'accordo! Siano 50.000!}{Mmm. Non so nemmeno perché ci stia pensando, ma sembrate una donna di buon gusto! [Ci pensa un attimo.] D'accordo! Siano 50.000!}{}{}{}{ }
+{51}{Affare fatto.}{}{5}{$$50000}{60}{$$-50000 }
+{52}{Non ho abbastanza monete al momento. Tornerò.}{}{5}{}{0}{lf3 1 }
+{60}{Eccellente! È vostra! Ecco la chiave del cancello principale.}{Eccellente! È vostra! Ecco la chiave del cancello principale.}{}{}{}{gf2676 1, re+25, in-4423, rp1069 }
+{61}{A:}{}{1}{}{0}{ }
+{70}{Non ho voce in capitolo sul prezzo. Sono semplicemente un agente che lavora per la banca. 100.000 è il prezzo, e questo è quanto.}{Non ho voce in capitolo sul prezzo. Sono semplicemente un agente che lavora per la banca. 100.000 è il prezzo, e questo è quanto.}{}{}{}{ }
+{71}{Siete sicuro? Sembrano un po' esorbitanti. Che ne dite di 75.000?}{}{5}{sk9 20, tr9 -2}{40}{ }
+{72}{Siete sicuro? Sembrano un po' esorbitanti. Che ne dite di 50.000?}{}{5}{tr9 3}{50}{ }
+{73}{D'accordo, affare fatto.}{}{5}{$$100000}{60}{$$-100000 }
+{74}{Capito!}{}{-4}{$$100000}{60}{$$-100000 }
+{78}{E:}{}{-4}{}{0}{ }
+{79}{Capisco. Addio allora.}{}{5}{}{0}{ }
+{90}{Sì?}{Sì?}{}{}{}{ }
+{91}{Ho portato il denaro per acquistarla.}{}{5}{lf2 1, $$75000}{60}{$$-75000 }
+{92}{Ho portato il denaro per acquistarla.}{}{5}{lf3 1, $$50000}{60}{$$-50000 }
+{93}{Volevo farvi una controfferta.}{}{5}{lf4 1, lf3 0, lf2 0, tr9 3}{100}{ }
+{94}{Volevo farvi una controfferta.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 20, tr9 -2}{100}{ }
+{95}{Ho portato il denaro per acquistarla.}{}{5}{lf4 1, lf3 0, lf2 0, sk9 -19, $$100000}{60}{$$-100000 }
+{96}{Me tenuto soldi per casa!}{}{-4}{$$100000}{60}{$$-100000 }
+{97}{Quanto costa la villa dei Bates?}{}{5}{lf4 0, lf3 0, lf2 0}{30}{ }
+{98}{Quant'è per casa?}{}{-4}{lf4 0, lf3 0, lf2 0}{30}{ }
+{99}{Niente. Addio.}{}{5}{}{0}{ }
+{100}{E di cosa si tratterebbe?}{E di cosa si tratterebbe?}{}{}{}{ }
+{101}{Sarebbero 75.000.}{}{5}{sk9 20, tr9 -2}{40}{ }
+{102}{Sarebbero 50.000.}{}{5}{tr9 3}{50}{ }
+{110}{Oh cielo, un imbecille. SONO QUI PER VENDERE LA CASA DEI BATES. COSA VOLETE?}{Oh cielo, un imbecille. SONO QUI PER VENDERE LA CASA DEI BATES. COSA VOLETE?}{}{}{}{ }
+{111}{Casa? Me vuole comprare!!!!}{}{-4}{}{30}{ }
+{119}{E:}{}{1}{}{0}{ }
+{120}{Scusate, dove ho la testa? Non so proprio a cosa potessi stare pensando... in cosa posso esservi utile?}{Scusate, dove ho la testa? Non so proprio a cosa potessi stare pensando... in cosa posso esservi utile?}{}{}{}{ }
+{121}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{122}{Desidero parlarvi della villa dei Bates.}{}{5}{lf1 1}{90}{lf4 1, fl }
+{129}{E:}{}{1}{}{0}{ }
+{130}{Sì, beh, di solito non frequento persone di così... bassa lega.}{Sì, beh, di solito non frequento persone di così... bassa lega.}{}{}{}{ }
+{131}{Ho bisogno solo di un momento del vostro tempo, signore...}{}{5}{}{140}{re41 }
+{132}{Ogni quanto vi picchiano, maiale?}{}{5}{}{0}{co }
+{139}{E:}{}{1}{}{0}{ }
+{140}{Oh, d'accordo. Di che si tratta?}{Oh, d'accordo. Di che si tratta?}{}{}{}{ }
+{141}{Posso chiedere chi siete, buon signore?}{}{5}{lf1 0}{150}{lf1 1 }
+{142}{Vorrei parlarvi della villa dei Bates.}{}{5}{lf1 1}{90}{re45 }
+{149}{E:}{}{1}{}{0}{ }
+{150}{Il mio nome è W. Thomas Moreau. Sono qui in questa città maledetta da Dio per vendere quell'orrore di casa, la Villa dei Bates. Ora, se non c'è altro...}{Il mio nome è W. Thomas Moreau. Sono qui in questa città maledetta da Dio per vendere quell'orrore di casa, la Villa dei Bates. Ora, se non c'è altro...}{}{}{}{ }
+{151}{Potrei essere interessato. A quanto la vendete?}{}{5}{}{30}{re50 }
+{159}{E:}{}{1}{}{0}{ }
+{160}{[Sembra un po' turbato dalla vostra minaccia.] Oh, oh! È stata davvero una bella battuta. Eh, eh... vi prego, devo scusarmi per qualsiasi offesa possa aver recato. Cosa posso fare per voi?}{[Sembra un po' turbato dalla vostra minaccia.] Oh, oh! È stata davvero una bella battuta. Eh, eh... vi prego, devo scusarmi per qualsiasi offesa possa aver recato. Cosa posso fare per voi?}{}{}{}{ }
+{161}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{162}{Vorrei parlarvi della villa dei Bates.}{}{5}{lf1 1}{90}{ }
+{163}{Potete morire!!!!}{}{5}{}{0}{co }
+{169}{E:}{}{1}{}{0}{ }

@@ -1,0 +1,132 @@
+{1}{[Questa donna di una bellezza devastante sembra divorarvi con gli occhi.] Che meraviglia! Un viaggiatore! Benvenuto ad Acquachiara, è una giornata stupenda, non è vero?}{[Questa donna di una bellezza devastante sembra divorarvi con gli occhi.] Che meraviglia! Un viaggiatore! Benvenuto ad Acquachiara, è una giornata stupenda, non è vero?}{}{}{}{ }
+{2}{Siete di piuttosto buon umore, vero?}{}{5}{ra-7}{10}{lf6 1, lf0 0 }
+{3}{Perché siete così gentile con me?}{}{5}{ra7, ch-13}{80}{lf6 1, lf0 0 }
+{4}{Cosa potete dirmi di Acquachiara?}{}{5}{}{70}{lf2 1, lf0 0 }
+{5}{Tu chi sei?}{}{-4}{lf10 0}{300}{lf10 1 }
+{9}{E:}{}{5}{}{0}{lf0 1 }
+{10}{È molto gentile da parte vostra dirlo, ma so di non essere amorevole quanto la nostra dea desidera. Devo scusarmi per essere così giù di morale oggi, qualcuno è venuto a rubare l idolo della nostra amata dea Geshtianna, la signora della vite. E con il festival così vicino...}{È molto gentile da parte vostra dirlo, ma so di non essere amorevole quanto la nostra dea desidera. Devo scusarmi per essere così giù di morale oggi, qualcuno è venuto a rubare l idolo della nostra amata dea Geshtianna, la signora della vite. E con il festival così vicino...}{}{}{}{ }
+{11}{È terribile.}{}{5}{}{20}{ }
+{12}{Potrei provare a cercarlo per voi. Quale sarebbe la ricompensa?}{}{5}{}{30}{ }
+{19}{Mi spiace per la vostra perdita. Buona giornata.}{}{5}{}{0}{lf1 1 }
+{20}{Il festival di Geshtianna è il momento più importante dell anno per noi, e semplicemente non potremmo celebrarlo senza l idolo. La sua assenza getterebbe un ombra su tutti i festeggiamenti.}{Il festival di Geshtianna è il momento più importante dell anno per noi, e semplicemente non potremmo celebrarlo senza l idolo. La sua assenza getterebbe un ombra su tutti i festeggiamenti.}{}{}{}{qu1095 1 }
+{21}{Potrei provare a cercarlo per voi.}{}{5}{lf3 0}{30}{lf3 1 }
+{22}{Cosa celebra questo festival?}{}{5}{lf4 0}{60}{ }
+{23}{Per fortuna ho già trovato il vostro idolo. [Glielo date.]}{}{5}{in5657}{190}{gf2478 1 }
+{24}{So dove si trova il vostro idolo.}{}{5}{gf2200 1, gf2201 0, lf9 0, lf11 0}{251}{lf11 1 }
+{30}{Se ci restituisciste il nostro idolo, la nostra dea vi concederebbe la sua benedizione.}{Se ci restituisciste il nostro idolo, la nostra dea vi concederebbe la sua benedizione.}{}{}{}{lf10 1 }
+{31}{E questa benedizione cosa farebbe per me?}{}{5}{}{40}{ }
+{34}{Per fortuna ho già trovato il vostro idolo. [Glielo date.]}{}{5}{in5657}{190}{gf2478 1 }
+{35}{So dove si trova il vostro idolo.}{}{5}{gf2200 1, gf2201 0, lf9 0, lf11 0}{251}{lf11 1 }
+{39}{Non credo proprio. Buona giornata.}{}{5}{}{0}{ }
+{40}{Una benedizione della nostra dea riempirebbe il vostro cuore di tale gioia da apparire più bello a chi vi circonda. Io sono stata ampiamente benedetta dalla dea, come potete vedere. La nostra dea è potente. Il semplice possesso dell idolo vi renderà più attraenti per gli altri...}{Una benedizione della nostra dea riempirebbe il vostro cuore di tale gioia da apparire più bello a chi vi circonda. Io sono stata ampiamente benedetta dalla dea, come potete vedere. La nostra dea è potente. Il semplice possesso dell idolo vi renderà più attraenti per gli altri...}{}{}{}{gf2205 1 }
+{41}{Capisco. Affare fatto.}{}{5}{}{50}{qu1095 2 }
+{42}{So dove si trova il vostro idolo.}{}{5}{gf2200 1, gf2201 0, lf9 0, lf11 0}{251}{ }
+{47}{Dovrò riflettere ulteriormente su questo. Buona giornata.}{}{5}{lf2 1}{0}{ }
+{48}{Dovrò riflettere su questo. Cosa potete dirmi di Acquachiara?}{}{5}{lf2 0}{70}{lf2 1 }
+{49}{Non credo proprio. Buona giornata.}{}{5}{}{0}{lf5 1 }
+{50}{Che la dea vi benedica, fratello. [Vi accarezza dolcemente il viso per un brevissimo istante.]}{Che la dea vi benedica, sorella. [Vi accarezza dolcemente il viso per un brevissimo istante.]}{}{}{}{ }
+{51}{Potete parlarmi di Acquachiara?}{}{5}{lf2 0}{70}{lf2 1 }
+{59}{E:}{}{5}{}{0}{ }
+{60}{È una celebrazione di tutto ciò che vale la pena nella vita. Gioia. Fertilità. Amare il prossimo.}{È una celebrazione di tutto ciò che vale la pena nella vita. Gioia. Fertilità. Amare il prossimo.}{}{}{}{lf4 1 }
+{61}{Potrei provare a cercarlo per voi.}{}{5}{lf3 0}{30}{lf3 1 }
+{69}{Dovrò riflettere ulteriormente su questo. Buona giornata.}{}{5}{}{0}{ }
+{70}{Acquachiara è amore e armonia. Tutti sono i benvenuti.}{Acquachiara è amore e armonia. Tutti sono i benvenuti.}{}{}{}{ }
+{71}{Amore e armonia? Ma Acquachiara è famosa per le sue spade.}{}{5}{gf2197 1}{90}{ }
+{72}{Capisco. Sembrate di piuttosto buon umore.}{}{5}{lf6 0}{10}{lf6 1 }
+{73}{Perché siete così gentile con me?}{}{5}{ra7, ch-13, lf6 0}{80}{lf6 1 }
+{79}{E:}{}{5}{}{0}{lf8 1 }
+{80}{Oh, volete dire perché siete di discendenza orchesca? Perché dovrebbe importare? Ognuno ha la sua bellezza interiore.}{Oh, volete dire perché siete di discendenza orchesca? Perché dovrebbe importare? Ognuno ha la sua bellezza interiore.}{}{}{}{ }
+{81}{Siete di piuttosto buon umore, vero?}{}{5}{}{10}{ }
+{82}{Ho una bruttezza interiore e il desiderio di uccidervi.}{}{5}{}{100}{re-20 }
+{90}{E le nostre spade sono fatte con amore, per essere usate contro i malvagi e i feroci del mondo.}{E le nostre spade sono fatte con amore, per essere usate contro i malvagi e i feroci del mondo.}{}{}{}{ }
+{91}{Nulla vi turba, vero?}{}{5}{lf6 0}{10}{ }
+{92}{La mia spada va usata contro idioti spensierati come voi.}{}{5}{}{100}{re-20 }
+{100}{Il vostro spirito tormentato mi addolora. Non desidero più parlare con voi, anche se sono sinceramente dispiaciuta per il vostro dolore.}{Il vostro spirito tormentato mi addolora. Non desidero più parlare con voi, anche se sono sinceramente dispiaciuta per il vostro dolore.}{}{}{}{ }
+{101}{Mi dispiace. Sto cercando di diventare una persona amorevole.}{}{5}{}{110}{re+15 }
+{102}{Non mi dispiace per il dolore che proverete adesso.}{}{5}{}{0}{fl 109 ,co}
+{108}{Allora me ne vado.}{}{5}{}{0}{lf7 1 }
+{109}{Per favore, non fatemi del male! Volevo solo amarvi!}{Per favore, non fatemi del male! Volevo solo amarvi!}{}{}{}{ }
+{110}{Apprezzo i vostri sforzi in tal senso. Visto che volete davvero cambiare, Acquachiara vi accoglie a braccia aperte.}{Apprezzo i vostri sforzi in tal senso. Visto che volete davvero cambiare, Acquachiara vi accoglie a braccia aperte.}{}{}{}{ }
+{111}{Sono sbalordito dal vostro atteggiamento.}{}{5}{lf6 0}{10}{ }
+{112}{Mi fate vomitare. Ho cambiato idea, dovete morire!}{}{5}{}{0}{fl 109 ,co}
+{113}{Ho portato il vostro idolo. [Glielo date.]}{}{5}{in5657, qa1095 1}{190}{gf2478 1 }
+{119}{Grazie. Devo andare.}{}{5}{}{0}{ }
+{120}{È così piacevole rivedervi, viaggiatore.}{È così piacevole rivedervi, viaggiatore.}{}{}{}{ }
+{122}{So dove si trova il vostro idolo.}{}{5}{gf2200 1, gf2201 0, lf9 0}{140}{ }
+{123}{Cosa potete dirmi di Acquachiara?}{}{5}{lf2 0}{130}{lf2 1 }
+{124}{Ho deciso di recuperare il vostro idolo.}{}{5}{qu1095 1, gf2201 0, gf2200 0}{160}{qu1095 2 }
+{125}{Perché siete sempre di così buon umore?}{}{5}{qu1095 0}{10}{ }
+{126}{So chi ha il vostro idolo.}{}{5}{gf2201 1, ni 5657, gf2202 0}{170}{ }
+{129}{E:}{}{5}{}{0}{ }
+{130}{Acquachiara è amore e armonia. Tutti sono i benvenuti.}{Acquachiara è amore e armonia. Tutti sono i benvenuti.}{}{}{}{ }
+{131}{Amore e armonia? Ma Acquachiara è famosa per le sue spade.}{}{5}{gf2197 1}{90}{ }
+{133}{So dove si trova il vostro idolo.}{}{5}{gf2200 1, gf2201 0, lf9 0}{140}{ }
+{134}{Ho deciso di recuperare il vostro idolo.}{}{5}{qu1095 1, gf2201 0, gf2200 0}{160}{qu1095 2 }
+{135}{Perché siete sempre di così buon umore?}{}{5}{qu1095 0}{10}{ }
+{136}{So chi ha il vostro idolo.}{}{5}{gf2201 1, ni 5657, gf2202 0}{170}{ }
+{139}{E:}{}{5}{}{0}{ }
+{140}{È una notizia meravigliosa. Vi prego di riportarcelo il prima possibile.}{È una notizia meravigliosa. Vi prego di riportarcelo il prima possibile.}{}{}{}{ }
+{141}{Ma potete andarvelo a prendere da soli, si trova a...}{}{5}{}{150}{ }
+{142}{Tornerò con il vostro idolo.}{}{5}{}{0}{ }
+{150}{[Vi interrompe rapidamente.] Per favore, non ditelo, non voglio saperlo. Non voglio pensare male di nessuno dei nostri cittadini. Se poteste semplicemente restituirlo, tutto sarebbe meraviglioso.}{[Vi interrompe rapidamente.] Per favore, non ditelo, non voglio saperlo. Non voglio pensare male di nessuno dei nostri cittadini. Se poteste semplicemente restituirlo, tutto sarebbe meraviglioso.}{}{}{}{lf9 1 }
+{151}{Tornerò con il vostro idolo.}{}{5}{}{0}{ }
+{152}{La vostra visione del mondo eccessivamente zuccherina mi dà la nausea.}{}{5}{}{100}{re-20 }
+{153}{Ci sarebbe una sorta di ricompensa, forse?}{}{5}{lf3 0}{30}{lf3 1 }
+{160}{È una notizia meravigliosa. Vi prego di riportarcelo non appena lo troverete.}{È una notizia meravigliosa. Vi prego di riportarcelo non appena lo troverete.}{}{}{}{ }
+{161}{Quale sarebbe la ricompensa?}{}{5}{lf3 0}{30}{lf3 1 }
+{169}{E:}{}{5}{}{0}{ }
+{170}{[Vi interrompe rapidamente.] Per favore, non ditelo, non voglio saperlo. Non voglio pensare male di nessuno dei nostri cittadini. Se poteste semplicemente restituirlo, tutto sarebbe meraviglioso.}{[Vi interrompe rapidamente.] Per favore, non ditelo, non voglio saperlo. Non voglio pensare male di nessuno dei nostri cittadini. Se poteste semplicemente restituirlo, tutto sarebbe meraviglioso.}{}{}{}{ }
+{171}{Ma gli sta permettendo di provare amore e accettazione per la prima volta.}{}{5}{}{180}{ }
+{172}{Tornerò con il vostro idolo.}{}{5}{}{0}{ }
+{180}{Questo tizio di cui parlate deve semplicemente rendersi conto che tutto è amore.}{Questo tizio di cui parlate deve semplicemente rendersi conto che tutto è amore.}{}{}{}{gf2206 1 }
+{181}{Ma il vostro culto lo ha respinto.}{}{5}{}{260}{ }
+{182}{Capisco il vostro punto di vista. Tornerò con l idolo.}{}{5}{}{0}{ }
+{183}{Non sono d accordo. Tutto è odio e violenza.}{}{5}{}{100}{re-20 }
+{190}{Mille grazie, vi benedico nel nome della dea.}{Mille grazie, vi benedico nel nome della dea.}{}{}{}{qu1095 4, in5657 }
+{191}{Prego.}{}{5}{gf2203 0}{-20}{ }
+{192}{In realtà l ha trovato Marley. Penso che dovreste benedire anche lui.}{}{5}{gf2203 1}{-23}{ }
+{200}{Per favore, unitevi ai festeggiamenti del nostro festival. Bevete un po di vin brulé per festeggiare.}{Per favore, unitevi ai festeggiamenti del nostro festival. Bevete un po di vin brulé per festeggiare.}{}{}{}{ }
+{201}{Non mi dispiace affatto.}{}{5}{}{-39}{ }
+{202}{Forse un altra volta. Devo andare.}{}{5}{}{0}{ }
+{210}{[Vi guarda con lusinghiero desiderio negli occhi.] Oh, viaggiatore, siete voi. Siete diverso, in qualche modo. Forse potreste concedermi un momento per... ehm... istruirvi sulle vie della nostra dea?}{[Vi guarda con lusinghiero desiderio negli occhi.] Oh, viaggiatore, siete voi. Siete diverso, in qualche modo. Forse potreste concedermi un momento per... ehm... istruirvi sulle vie della nostra dea?}{}{}{}{ }
+{211}{Certamente.}{}{5}{}{-34}{ }
+{212}{No grazie. Vi ho portato l idolo. [Le date l idolo.]}{}{5}{in5657}{190}{gf2478 1 }
+{219}{Non in questo momento, devo partire. Buona giornata.}{}{5}{}{0}{ }
+{220}{Gli insegnamenti della dea sono piuttosto rinvigorenti, non trovate?}{Gli insegnamenti della dea sono piuttosto rinvigorenti, non trovate?}{}{}{}{ }
+{221}{Esatto. Vi ho portato l idolo. [Le date l idolo.]}{}{5}{in5657}{190}{gf2478 1 }
+{222}{Sì. Devo mettermi in cammino.}{}{5}{}{0}{ }
+{223}{A dire il vero, è stata piuttosto una delusione.}{}{5}{}{100}{re-20 }
+{230}{Oh, è lo straniero dallo spirito tormentato. Cosa volete da me?}{Oh, è lo straniero dallo spirito tormentato. Cosa volete da me?}{}{}{}{ }
+{231}{Mi dispiace. Sto cercando di diventare una persona amorevole.}{}{5}{}{240}{ }
+{232}{Per morire di una morte dolorosa.}{}{5}{}{0}{fl 109 ,co}
+{239}{E:}{}{5}{}{0}{ }
+{240}{Apprezzo i vostri sforzi in tal senso. Visto che volete davvero cambiare, Acquachiara vi accoglie a braccia aperte.}{Apprezzo i vostri sforzi in tal senso. Visto che volete davvero cambiare, Acquachiara vi accoglie a braccia aperte.}{}{}{}{ }
+{241}{Sono sbalordito dal vostro atteggiamento.}{}{5}{lf6 0}{10}{ }
+{242}{Mi fate vomitare. Ho cambiato idea, dovete morire!}{}{5}{}{0}{fl 109 ,co}
+{243}{Ho portato il vostro idolo.}{}{5}{in5657, qa1095 1}{190}{gf2478 1 }
+{244}{Cosa potete dirmi di Acquachiara?}{}{5}{lf2 0}{130}{lf2 1 }
+{245}{Ho deciso di recuperare il vostro idolo.}{}{5}{qu1095 1, gf2201 0, gf2200 0}{160}{qu1095 2 }
+{246}{Perché siete sempre di buon umore?}{}{5}{qu1095 0}{10}{ }
+{247}{So chi ha il vostro idolo.}{}{5}{gf2201 1, ni 5657, gf2202 0}{170}{ }
+{248}{So dove si trova il vostro idolo.}{}{5}{gf2200 1, gf2201 0, lf9 0}{140}{ }
+{249}{Grazie. Devo andare.}{}{5}{}{0}{ }
+{250}{Viaggiatore, è bello vedere di nuovo qualcuno benedetto dalla dea.}{Viaggiatore, è bello vedere di nuovo qualcuno benedetto dalla dea.}{}{}{}{ }
+{251}{[Vi interrompe rapidamente.] Per favore, non ditelo, non voglio saperlo. Non voglio pensare male di nessuno dei nostri cittadini. Se poteste semplicemente restituirlo, tutto sarebbe meraviglioso.}{[Vi interrompe rapidamente.] Per favore, non ditelo, non voglio saperlo. Non voglio pensare male di nessuno dei nostri cittadini. Se poteste semplicemente restituirlo, tutto sarebbe meraviglioso.}{}{}{}{lf9 1 }
+{252}{Come desiderate.}{}{5}{}{0}{qu1095 2 }
+{253}{Quale sarebbe la ricompensa?}{}{5}{lf10 0, lf3 0}{30}{lf3 1 }
+{259}{Ci rifletterò sopra. Buona giornata.}{}{5}{}{0}{ }
+{260}{Come può essere? Noi accettiamo chiunque.}{Come può essere? Noi accettiamo chiunque.}{}{}{}{ }
+{261}{Nessuno vuole stare con lui, però.}{}{5}{}{270}{ }
+{270}{Oh. [Un espressione di profonda tristezza le incupisce il volto.] Mi dispiace davvero per lui, ma la via della dea è questa. Nessuno può essere costretto a fare ciò che non ha nel cuore. Quanto all idolo, deve appartenere all intera comunità, dove andrà a beneficio di tutti e non di uno solo.}{Oh. [Un espressione di profonda tristezza le incupisce il volto.] Mi dispiace davvero per lui, ma la via della dea è questa. Nessuno può essere costretto a fare ciò che non ha nel cuore. Quanto all idolo, deve appartenere all intera comunità, dove andrà a beneficio di tutti e non di uno solo.}{}{}{}{ }
+{271}{Suppongo che abbiate ragione. Lo recupererò per voi.}{}{5}{}{0}{ }
+{272}{Non sono d accordo. Ne ha bisogno più di tutti voi messi insieme.}{}{5}{}{280}{ }
+{273}{Deve essere così facile per voi essere così bella, insensibile porca.}{}{5}{}{100}{re-20 }
+{279}{Devo riflettere ulteriormente su questo. Buona giornata.}{}{5}{}{0}{ }
+{280}{Avete diritto alla vostra opinione, ma resta il fatto che lo ha rubato. Appartiene alla cittadina.}{Avete diritto alla vostra opinione, ma resta il fatto che lo ha rubato. Appartiene alla cittadina.}{}{}{}{ }
+{281}{Non posso prendere parte a tutto questo in buona coscienza.}{}{5}{}{0}{ }
+{282}{Avete ragione. Andrò a recuperarlo.}{}{5}{}{0}{ }
+{289}{Dovrò riflettere ancora un po' su questa faccenda.}{}{5}{}{0}{ }
+{290}{Oh, che idea eccellente! Vorrei averci pensato prima. Sarà fatto.}{Oh, che idea eccellente! Vorrei averci pensato prima. Sarà fatto.}{}{}{}{gf2204 1 }
+{291}{Allora vado per la mia strada.}{}{5}{}{200}{ }
+{300}{Oh cielo, un imbecille. [Vi accarezza delicatamente il viso.] Sono la sacerdotessa Brigitte, della dea Geshtianna. È un piacere fare la vostra conoscenza.}{Oh cielo, un imbecille. [Vi accarezza delicatamente il viso.] Sono la sacerdotessa Brigitte, della dea Geshtianna. È un piacere fare la vostra conoscenza.}{}{}{}{ }
+{301}{E:}{}{1}{}{0}{ }

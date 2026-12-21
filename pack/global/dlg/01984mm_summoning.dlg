@@ -1,0 +1,125 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve, Maestro. Posso chiedervi quale collegio padroneggiate?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Di quale collegio siete Maestro, grande mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{E di cosa sareste Maestro, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonate la mia eventuale offesa grande maga. Posso chiedere il vostro nome?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh... posso chiedere il vostro nome, signore?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Piuttosto scortese per un "Maestro". Chi siete, comunque?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Ho una domanda.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Maestro Sumner? Posso farvi una domanda?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Posso avere un momento del vostro tempo, Mr. Sumner?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Umpf! ...Ho una domanda... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Perdonate la mia intrusione, Mr. Sumner. Posso farvi una domanda?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Posso avere un momento del vostro tempo, Mr. Sumner?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Ehm... Quale tuo nome?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Ehm... quale tuo nome, cattiva?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Ehm... Io chiede cosa, cattiva?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Ho migliorato le mie abilità di evocazione, Maestro Sumner.}{}{5}{lf4 1, sc14 5, lf5 0}{78}{}
+{19}{Ho accresciuto la mia aura magica, Maestro Sumner.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{94}{}
+{20}{Sono interessato a diventare un Maestro dell'Evocazione.}{}{5}{gf2411 0, ma30, lf1 1, sc14 5}{100}{}
+{21}{Non ho ancora completato la prova di maestria, Mr. Sumner.}{}{5}{LF7 1, gf2426 0}{114}{}
+{22}{Ho completato la prova di maestria per l'evocazione!}{}{5}{gf2426 1, lf9 0}{118}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Io sono Mr. Harold Sumner, Maestro della Scuola di Evocazione.}{Io sono Mr. Harold Sumner, Maestro della Scuola di Evocazione.}{}{}{}{lf1 1}
+{29}{Sono onorato di conoscervi, signore.}{}{5}{sc14 1, sc14 -4, lf4 0}{73}{}
+{30}{Sono onorato di conoscervi, signore.}{}{5}{sc14 5, lf5 0}{78}{}
+{31}{Sumner! Non può essere il vostro vero nome! O... forse sì?}{}{5}{sc14 0, lf3 0}{65}{}
+{32}{Vi prego, spiegatemi l'evocazione.}{}{5}{sc14 0, lf2 0}{57}{}
+{33}{Cos'è 'vocazione?}{}{-4}{sc14 0, lf2 0}{57}{}
+{34}{"Dat" tu nome?}{}{-4}{sc14 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc14 0}{0}{}
+{36}{Come posso aiutarvi, @pcname@?}{Come posso aiutarvi, @pcname@?}{}{}{}{}
+{37}{Ho migliorato le mie abilità di evocazione, Maestro Sumner.}{}{5}{lf4 1, sc14 5, lf5 0}{78}{}
+{38}{Ho accresciuto la mia aura magica, Maestro Sumner.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{94}{}
+{39}{Sono interessato a diventare un Maestro dell'Evocazione.}{}{5}{gf2411 0, ma30, sc14 5}{100}{}
+{40}{Sumner! Non può essere il vostro vero nome! O... forse sì?}{}{5}{lf3 0}{65}{}
+{41}{Vi prego, spiegatemi l'evocazione.}{}{5}{lf2 0}{57}{}
+{42}{Cos'è 'vocazione?}{}{-4}{lf2 0}{57}{}
+{43}{"Dat" tu nome?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{C'è altro che posso fare per voi?}{C'è altro che posso fare per voi?}{}{}{}{}
+{47}{Ho migliorato le mie abilità di evocazione, Maestro Sumner.}{}{5}{lf4 1, sc14 5, lf5 0}{78}{}
+{48}{Ho accresciuto la mia aura magica, Maestro Sumner.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{94}{}
+{49}{Sono interessato a diventare un Maestro dell'Evocazione.}{}{5}{gf2411 0, ma30, sc14 5}{100}{}
+{50}{Sumner! Non può essere il vostro vero nome! O... forse sì?}{}{5}{lf3 0}{65}{}
+{51}{Vi prego, spiegatemi l'evocazione.}{}{5}{lf2 0}{57}{}
+{52}{No. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{53}{Cos'è 'vocazione?}{}{-4}{lf2 0}{57}{}
+{54}{"Dat" tu nome?}{}{-4}{lf3 0}{65}{}
+{55}{No. Grazie.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Ah... L'Evocazione è la più grande delle magie! Acquisire la capacità di evocare la materia dove prima non esisteva nulla! Non c'è niente di simile in tutto il mondo... Se avete intenzione di studiare una scuola di magia, ve la consiglio vivamente. Può essere estremamente divertente!}{Ah... L'Evocazione è la più grande delle magie! Acquisire la capacità di evocare la materia dove prima non esisteva nulla! Non c'è niente di simile in tutto il mondo... Se avete intenzione di studiare una scuola di magia, ve la consiglio vivamente. Può essere estremamente divertente!}{}{}{}{lf2 1}
+{58}{Concordo pienamente con voi, signore!}{}{5}{}{46}{re+2}
+{59}{Molto interessante...}{}{5}{}{46}{}
+{60}{Divertimento... È "questo" il motivo per cui studio le cose, mh?}{}{5}{ma-29}{}{re-3, fl 122}
+{61}{Sumner! Non può essere il vostro vero nome! O... forse sì?}{}{5}{lf3 0}{65}{}
+{62}{"Dat" tu nome?}{}{-4}{lf3 0}{65}{}
+{63}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{[ridacchiando] No... no, certo che no! Tuttavia, un Maestro Mago può farsi chiamare come preferisce, non trova? Inoltre, mi diverte molto di più la reazione che suscita ora il mio nome, rispetto a quando pronunciavo il mio nome di battesimo, Tom Smith.}{[ridacchiando] No... no, certo che no! Tuttavia, un Maestro Mago può farsi chiamare come preferisce, non trova? Inoltre, mi diverte molto di più la reazione che suscita ora il mio nome, rispetto a quando pronunciavo il mio nome di battesimo, Tom Smith.}{}{}{}{lf3 1}
+{66}{Colgo il vostro punto! Penso che abbiate fatto una scelta eccellente, Mr. Sumner.}{}{5}{}{46}{re+3}
+{67}{Ugh... un gioco di parole. ...quanto spirito.}{}{5}{ma-29}{}{re-3, fl 122}
+{68}{Hmm... Che interessante. Posso chiedervi qualcos'altro?}{}{5}{}{46}{}
+{69}{Vi prego, spiegatemi l'evocazione.}{}{5}{lf2 0}{57}{}
+{70}{Cos'è 'vocazione?}{}{-4}{lf2 0}{57}{}
+{71}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Sento uno studente di evocazione davanti a me! Vi applaudo per la vostra scelta di studi, signore! Oh!... e anch'io sono onorato di fare la vostra conoscenza @pcname@.}{Sento una studentessa di evocazione davanti a me! Vi applaudo per la vostra scelta di studi, signora! Oh!... e anch'io sono onorato di fare la vostra conoscenza @pcname@.}{}{}{}{lf4 1}
+{74}{Grazie. Ehm... Sumner non è il suo vero nome, vero?}{}{5}{lf3 0}{65}{}
+{75}{Grazie, signore. Può spiegarmi meglio l'evocazione?}{}{5}{lf2 0}{57}{}
+{76}{Grazie, Maestro.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Vedo che siete diventato pienamente esperto nella Scuola di Evocazione. Ottimo lavoro! Le mie congratulazioni. Ditemi... avete trovato difficile padroneggiare l'incantesimo Famiglio?}{Vedo che siete diventato pienamente esperto nella Scuola di Evocazione. Ottimo lavoro! Le mie congratulazioni. Ditemi... avete trovato difficile padroneggiare l'incantesimo Famiglio?}{}{}{}{lf5 1}
+{79}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma 30}{94}{}
+{80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{94}{}
+{81}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma 30}{94}{}
+{82}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{È stato naturale per me, signore.}{}{5}{gf2411 1}{46}{}
+{86}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Conosce tutti gli incantesimi del Collegio dell'Evocazione, eppure la sua aura magica è debole. È sconcertante. Se si impegnerà, sono certo che riuscirà a portarla a un livello accettabile. In tal caso, potrei insegnarle dell'altro, @pcname@.}{Conosce tutti gli incantesimi del Collegio dell'Evocazione, eppure la sua aura magica è debole. È sconcertante. Se si impegnerà, sono certo che riuscirà a portarla a un livello accettabile. In tal caso, potrei insegnarle dell'altro, @pcname@.}{}{}{}{lf8 1}
+{90}{Sto cercando di rimanere in equilibrio con la tecnologia.}{}{5}{}{123}{re-2}
+{91}{Ho deciso di perseguire la tecnologia come mio focus principale.}{}{5}{}{123}{re-5}
+{92}{Sto lavorando per migliorare le mie capacità magiche, signore.}{}{5}{}{46}{re+5}
+{93}{E:}{}{1}{}{0}{}
+{94}{Hmm... Avete davvero una forte aura di magia attorno a voi... Mi chiedo se potreste essere interessato a diventare un Maestro nell'Evocazione.}{Hmm... Avete davvero una forte aura di magia attorno a voi... Mi chiedo se potreste essere interessato a diventare un Maestro nell'Evocazione.}{}{}{}{lf6 1}
+{95}{Un Maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{100}{}
+{96}{Cosa devo fare?}{}{5}{}{100}{}
+{97}{Per il momento no, grazie.}{}{5}{}{46}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{La Maestria richiede che voi superiate una prova difficile e pericolosa. Per coloro che hanno successo, si ottiene il titolo di Maestro, così come la capacità di lanciare qualsiasi incantesimo di Evocazione usando solo la metà dello sforzo che impiegate ora. Questo vi interessa, @pcname@?}{La Maestria richiede che voi superiate una prova difficile e pericolosa. Per coloro che hanno successo, si ottiene il titolo di Maestro, così come la capacità di lanciare qualsiasi incantesimo di Evocazione usando solo la metà dello sforzo che impiegate ora. Questo vi interessa, @pcname@?}{}{}{}{}
+{101}{Sì, signore.}{}{5}{}{105}{}
+{102}{Sì.}{}{5}{}{105}{}
+{103}{Per il momento no, grazie.}{}{5}{}{46}{}
+{104}{E:}{}{1}{}{0}{}
+{105}{Tuttavia devo avvertirvi... Potete ottenere la maestria in una sola scuola di magia. Desiderate padroneggiare la Scuola di Evocazione, sopra ogni altra?}{Tuttavia devo avvertirvi... Potete ottenere la maestria in una sola scuola di magia. Desiderate padroneggiare la Scuola di Evocazione, sopra ogni altra?}{}{}{}{}
+{106}{Sì, lo vorrei.}{}{5}{}{110}{}
+{107}{Ci rifletterò.}{}{5}{}{46}{}
+{108}{Per il momento no, grazie.}{}{5}{}{46}{}
+{109}{E:}{}{1}{}{0}{}
+{110}{Una scelta eccellente. Ecco. [Si toglie il medaglione dal collo.] Prendete questo medaglione. Quando sarete pronti ad affrontare la vostra prova, indossatelo e attraversate il portale al centro di questa sala. Questo darà inizio alla vostra prova. Vi auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si toglie il medaglione dal collo.] Prendete questo medaglione. Quando sarete pronti ad affrontare la vostra prova, indossatelo e attraversate il portale al centro di questa sala. Questo darà inizio alla vostra prova. Vi auguro il meglio, @pcname@.}{}{}{}{in-2846, lf7 1, gf2411 1}
+{111}{Grazie.}{}{5}{}{0}{}
+{112}{A:}{}{5}{}{0}{}
+{113}{E:}{}{5}{}{0}{}
+{114}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{}{}{}{}
+{115}{Completerò i miei preparativi ed eseguirò la prova. Addio.}{}{5}{}{0}{}
+{116}{Vado a diventare un Maestro! Arrivederci.}{}{5}{}{0}{}
+{117}{E:}{}{5}{}{0}{}
+{118}{Ben fatto! Davvero ben fatto, @pcname@! Scoprirà che il suo potere nel nostro collegio è raddoppiato. Pertanto, ora che ha raggiunto la Maestria, avvertirà la metà della fatica nel lanciare un incantesimo. Ancora complimenti.}{Ben fatto! Davvero ben fatto, @pcname@! Scoprirà che il suo potere nel nostro collegio è raddoppiato. Pertanto, ora che ha raggiunto la Maestria, avvertirà la metà della fatica nel lanciare un incantesimo. Ancora complimenti.}{}{}{}{lf9 1}
+{119}{Grazie, Maestro.}{}{5}{}{0}{}
+{120}{Grazie, signor Sumner. Posso chiederle qualcos'altro?}{}{5}{}{46}{}
+{121}{E:}{}{5}{}{0}{}
+{122}{[con aria seccata] Ebbene! Vedo che certa gente è priva di senso dell'umorismo. Posso senz'altro fare a meno di una compagnia come la sua! Addio!}{[con aria seccata] Ebbene! Vedo che certa gente è priva di senso dell'umorismo. Posso senz'altro fare a meno di una compagnia come la sua! Addio!}{}{}{}{}
+{123}{Oh... Capisco. Mi dispiace sapere che abbiamo perso qualcuno evidentemente molto dotato. C'è nient'altro che possa fare per voi finché siete qui, @pcname@?}{Oh... Capisco. Mi dispiace sapere che abbiamo perso qualcuno evidentemente molto dotato. C'è nient'altro che possa fare per voi finché siete qui, @pcname@?}{}{}{}{}
+{124}{Ho migliorato le mie abilità di evocazione, Maestro Sumner.}{}{5}{lf4 1, sc14 5, ma 30}{78}{}
+{125}{Ho accresciuto la mia aura magica, Maestro Sumner.}{}{5}{lf5 1, lf6 0, ma 30, gf2411 0}{94}{}
+{126}{Sono interessato a diventare un Maestro dell'Evocazione.}{}{5}{lf6 1, gf2411 0, ma30}{100}{}
+{127}{Sumner! Non può essere il vostro vero nome! O... forse sì?}{}{5}{lf3 0}{65}{}
+{128}{Vi prego, spiegatemi l'evocazione.}{}{5}{lf2 0}{57}{}
+{129}{No. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{130}{E:}{}{1}{}{0}{}

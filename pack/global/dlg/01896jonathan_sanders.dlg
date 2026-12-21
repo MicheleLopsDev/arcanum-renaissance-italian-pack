@@ -1,0 +1,113 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve. Siete il signor Sanders? Il signor Jonathan Sanders?}{}{5}{me0}{19}{}
+{3}{Ehm... Ciao. Tu sei Signor Sandurs?}{}{-4}{me0}{19}{}
+{4}{Signor Sanders?}{}{5}{me1}{25}{}
+{5}{Uh... Signor Sandurs?}{}{-4}{me1}{25}{}
+{18}{Tor! Flog! Aiutatemi! Distruggete questo maniaco!}{Tor! Flog! Aiutatemi!}{}{}{}{}
+{19}{Sì... Sì, sono io. In cosa posso esserle utile, signore?}{Sì... Sì, sono io. In cosa posso esserle utile, signorina?}{}{}{}{}
+{20}{Volevo solo assicurarmi di aver trovato la persona giusta... Avanti! La morte vi attende!}{}{5}{}{}{co, fl 18}
+{21}{Temo di avere notizie piuttosto inquietanti riguardo a vostro figlio...}{}{5}{}{31}{}
+{22}{Okay... Io avere te. Avanti... io uccidere te adesso!}{}{-4}{}{}{co, fl 18}
+{23}{Io dovere parlare di tuo figlio. Qualcosa brutto succedere...}{}{-4}{}{31}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Sì? Cosa posso fare per te, @pcname@?}{Sì? Cosa posso fare per te, @pcname@?}{}{}{}{}
+{26}{Volevo solo assicurarmi di aver trovato la persona giusta... Avanti! La morte vi attende!}{}{5}{}{}{co, fl 18}
+{27}{Temo di avere notizie piuttosto inquietanti riguardo a vostro figlio...}{}{5}{}{31}{}
+{28}{Okay... Io avere te. Avanti... io uccidere te adesso!}{}{-4}{}{}{co, fl 18}
+{29}{Io dovere parlare di tuo figlio. Qualcosa brutto succedere...}{}{-4}{}{31}{}
+{30}{E:}{}{1}{}{0}{}
+{31}{[impallidendo] Ryan? Cos'è successo! Sta bene?}{[impallidendo] Ryan? Cos'è successo! Sta bene?}{}{}{}{}
+{32}{Oh! Niente del genere. È in ottima salute.}{}{5}{}{35}{}
+{33}{Oh! No, niente male con lui. Lui stare bene.}{}{-4}{}{35}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Allora di che si tratta? Ryan ha fatto qualcosa di male? Quel ragazzo! Non so cosa farci... si caccia sempre nei guai. Vorrei solo che capisse quanto le cose potrebbero andare meglio se passassimo più tempo insieme... [sospira]}{Allora di che si tratta? Ryan ha fatto qualcosa di male? Quel ragazzo! Non so cosa farci... si caccia sempre nei guai. Vorrei solo che capisse quanto le cose potrebbero andare meglio se passassimo più tempo insieme... [sospira]}{}{}{}{}
+{36}{Mi dispiace informarvi, ma ha messo una taglia sulla vostra testa.}{}{5}{}{39}{}
+{37}{Io dispiace. Lui fatto contratto. Lui volere te morto.}{}{-4}{}{39}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{[sembra scioccato... poi indignato] È assurdo! Lui e io avremo pure le nostre divergenze... ma ci vogliamo bene. Siamo della stessa famiglia, dannazione! Come osate venire qui a raccontarmi simili menzogne!}{[sembra scioccato... poi indignato] È assurdo! Lui e io avremo pure le nostre divergenze... ma ci vogliamo bene. Siamo della stessa famiglia, dannazione! Come osate venire qui a raccontarmi simili menzogne!}{}{}{}{re-10, qu1136 6}
+{40}{Ma è la verità! Devo uccidervi... per suo ordine!}{}{5}{}{}{re-5, co, fl 42}
+{41}{Ma quello che lui chiedere a me! Ryan volere che io uccidere te!}{}{-4}{}{}{re-5, co, fl 42}
+{42}{Non ascolterò simili nefandezze! Tor! Flog! Occupatevi di questo cane calunniatore! Fate in modo che non racconti mai più simili menzogne!}{Non ascolterò simili nefandezze! Tor! Flog! Occupatevi di questo cane calunniatore! Fate in modo che non racconti mai più simili menzogne!}{}{}{}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{}{}{}{}{}{}
+{46}{}{}{}{}{}{}
+{47}{}{}{}{}{}{}
+{48}{}{}{}{}{}{}
+{49}{}{}{}{}{}{}
+{50}{G:}{G:}{}{}{}{}
+{51}{Salve. Posso farvi una domanda?}{}{5}{me 0, re41, lf13 1}{68}{}
+{52}{È stato piuttosto scortese. Vorrei farvi una domanda...}{}{5}{me 0, re -40, lf13 1}{73}{}
+{53}{Salve. Posso farvi una domanda?}{}{5}{me0, re41, ss2, ss-13, lf13 0}{91}{}
+{54}{È stato piuttosto scortese. Vorrei farvi una domanda...}{}{5}{me0, re-40, ss13, ss-13, lf13 0}{97}{}
+{55}{Salve. Posso farvi una domanda?}{}{5}{me 1, re41, lf13 1}{81}{}
+{56}{È stato piuttosto scortese. Vorrei farvi una domanda...}{}{5}{me 1, re-40, lf13 1}{86}{}
+{57}{Salve. Posso farvi una domanda?}{}{5}{me1, re41, ss13, ss-13, lf13 0}{109}{}
+{58}{È stato piuttosto scortese. Vorrei farvi una domanda...}{}{5}{me1, re-40, ss13, ss-13, lf13 0}{103}{}
+{59}{Uh... Ciao. Io chiede cosa?}{}{-4}{me 0, re41, lf13 1}{68}{}
+{60}{Uh... Io chiede cosa?}{}{-4}{me 0, re -40, lf13 1}{73}{}
+{61}{Uh... Ciao. Io chiede cosa?}{}{-4}{me0, re41, ss13, ss-13, lf13 0}{91}{}
+{62}{Uh... Io chiede cosa?}{}{-4}{me0, re-40, ss13, ss-13, lf13 0}{97}{}
+{63}{Uh... Ciao. Io chiede cosa?}{}{-4}{me 1, re41, lf13 1}{81}{}
+{64}{Uh... Io chiede cosa?}{}{-4}{me 1, re-40, lf13 1}{86}{}
+{65}{Uh... Ciao. Io chiede cosa?}{}{-4}{me1, re41, ss13, ss-13, lf13 0}{109}{}
+{66}{Uh... Io chiede cosa?}{}{-4}{me1, re-40, ss13, ss-13, lf13 0}{103}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{Cosa posso fare per voi, signore?}{Cosa posso fare per voi, signora?}{}{}{}{}
+{69}{R:$0, 1155-1165}{}{1}{}{78}{}
+{70}{A:}{}{1}{}{78}{re+2}
+{71}{C:}{}{1}{}{78}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Che c'è?}{Che c'è?}{}{}{}{}
+{74}{R:$0, 1155-1165}{}{1}{}{78}{}
+{75}{C:}{}{1}{}{78}{}
+{76}{I:}{}{1}{}{0}{re-2}
+{77}{E:}{}{1}{}{0}{}
+{78}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{}
+{79}{C:}{}{1}{}{78}{}
+{80}{E:}{}{1}{}{0}{}
+{81}{Ma guarda, salve di nuovo, @pcname@. Spero stiate bene. Di cosa avete bisogno?}{Ma guarda, salve di nuovo, @pcname@. Spero stiate bene. Di cosa avete bisogno?}{}{}{}{}
+{82}{R:$0, 1155-1165}{}{1}{}{78}{}
+{83}{A:}{}{1}{}{78}{re+2}
+{84}{C:}{}{1}{}{78}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Cosa c'è, @pcname@?}{Cosa c'è, @pcname@?}{}{}{}{}
+{87}{R:$0, 1155-1165}{}{1}{}{78}{}
+{88}{I:}{}{1}{}{0}{re-2}
+{89}{C:}{}{1}{}{78}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{Cosa posso fare per voi, signore?}{Cosa posso fare per voi, signora?}{}{}{}{}
+{92}{R:$0, 1155-1165}{}{1}{}{119}{}
+{93}{A:}{}{1}{}{119}{re+2}
+{94}{Potete indicarmi la casa di Victor Misk?}{}{5}{}{115}{}
+{95}{Io cerca casa Misk?}{}{-4}{}{115}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{Che c'è?}{Che c'è?}{}{}{}{}
+{98}{R:$0, 1155-1165}{}{1}{}{119}{}
+{99}{I:}{}{1}{}{0}{re-2}
+{100}{Potete indicarmi la casa di Victor Misk?}{}{5}{}{115}{}
+{101}{Io cerca casa Misk?}{}{-4}{}{115}{}
+{102}{E:}{}{1}{}{0}{}
+{103}{Cosa c'è, @pcname@?}{Cosa c'è, @pcname@?}{}{}{}{}
+{104}{R:$0, 1155-1165}{}{1}{}{119}{}
+{105}{I:}{}{1}{}{0}{re-2}
+{106}{Potete indicarmi la casa di Victor Misk?}{}{5}{}{115}{}
+{107}{Io cerca casa Misk?}{}{-4}{}{115}{}
+{108}{E:}{}{1}{}{0}{}
+{109}{Ma guarda, salve di nuovo, @pcname@. Spero stiate bene. Di cosa avete bisogno?}{Ma guarda, salve di nuovo, @pcname@. Spero stiate bene. Di cosa avete bisogno?}{}{}{}{}
+{110}{R:$0, 1155-1165}{}{1}{}{78}{}
+{111}{A:}{}{1}{}{78}{re+2}
+{112}{Potete indicarmi la casa di Victor Misk?}{}{5}{}{115}{}
+{113}{Io cerca casa Misk?}{}{-4}{}{115}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{La residenza Misk si trova al numero 9 di Terrazza del Lupo Grigio.}{La residenza Misk si trova al numero 9 di Terrazza del Lupo Grigio.}{}{}{}{lf13 1}
+{116}{A:}{}{1}{}{78}{re+2}
+{117}{C:}{}{1}{}{78}{}
+{118}{E:}{}{1}{}{0}{}
+{119}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{}
+{120}{Potete indicarmi la casa di Victor Misk?}{}{5}{lf13 0}{115}{}
+{121}{Io cerca casa Misk?}{}{-4}{lf13 0}{115}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{}{}{}{}{}{}
+{124}{}{}{}{}{}{}
+{125}{}{}{}{}{}{}

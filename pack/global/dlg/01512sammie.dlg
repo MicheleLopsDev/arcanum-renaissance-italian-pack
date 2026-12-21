@@ -1,0 +1,232 @@
+{1}{I:}{I:}{}{}{}{lf 1 0, lf2 0, lf3 0, lf5 0, lf11 0, lf 7 0, lf 12 0, lf 19 0, re 35}
+{2}{Salve, uh... è un piacere...}{}{5}{lf 15 0, qb1094 0}{25}{lf 15 1}
+{3}{Scusami, ma non vorresti riconsiderare quell'osservazione?}{}{5}{ps 15, lf0 0}{18}{lf0 1}
+{4}{Scusami, ma non vorresti riconsiderare quell'osservazione?}{}{5}{ps -14, lf0 0}{25}{lf0 1}
+{5}{Oggi siete in splendida forma, Sammie.}{}{5}{lf 9 1, qb1094 1}{103}{}
+{6}{Come puoi vedere, ho fatto ciò che hai chiesto.}{}{5}{qu 1094 2, lf14 0}{-2}{lf14 1}
+{7}{Sei soddisfatto adesso?}{}{5}{qu 1094 2, lf 14 1}{-2}{}
+{8}{Ho riflettuto su ciò di cui abbiamo parlato.}{}{5}{qu 1094 1}{165}{}
+{9}{Un piacere, come sempre, Sammie...}{}{5}{qa 1094 4}{103}{}
+{10}{Uh huh signore... io dire ciao!}{}{-4}{lf 15 0, qb1094 0}{25}{lf 15 1}
+{11}{He he he Sammie. Tu omino buffo.}{}{-4}{lf 9 1, qb1094 1}{103}{}
+{12}{Io fare quello che tu dire.}{}{-4}{qu 1094 2, lf14 0}{-2}{lf14 1}
+{13}{Io fare quello che tu dire di più. Tu felice adesso?}{}{-4}{qu 1094 2, lf 14 1}{-2}{}
+{14}{Io volere dire a te di quello che tu dire a me.}{}{-4}{qu 1094 1}{165}{}
+{15}{Un piacere, come sempre, Sammie...}{}{-4}{qa 1094 4}{103}{}
+{16}{I:}{}{1}{}{25}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{No che non lo farei! La gente come voi mi fa vomitare. Siete sempre lì a darvi arie come se foste migliore degli altri! Per quel che mi importa, potete andare a gettarvi nel fiume!}{No che non lo farei! La gente come voi mi fa vomitare. Siete sempre lì a darvi arie come se foste migliore degli altri! Per quel che mi importa, potete andare a gettarvi nel fiume!}{}{}{}{}
+{19}{E saresti tu l'esempio che tutti dovremmo aspirare a imitare?}{}{5}{}{22}{}
+{20}{I:}{}{5}{}{25}{}
+{21}{E:}{}{5}{}{0}{}
+{22}{Ohhh, che rapidità nel giudicare, poi! Ahhh, che vergogna! Pretenzioso, saccente, ottuso e testa di rapa!}{Ohhh, che rapidità nel giudicare, poi! Ahhh, che vergogna! Pretenzioso, saccente, ottuso e testa di rapa!}{}{}{}{}
+{23}{I:}{}{5}{}{25}{}
+{24}{E:}{}{5}{}{0}{}
+{25}{I:}{I:}{}{}{}{re 40}
+{26}{I:}{}{1}{}{34}{}
+{27}{Manteniamo un minimo di civiltà!}{}{5}{}{34}{}
+{28}{A:}{}{1}{}{0}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Ho riflettuto su ciò di cui abbiamo parlato.}{}{5}{qu 1094 1}{165}{}
+{31}{Io volere parlare a te di quello che tu dire a me.}{}{-4}{qu 1094 1}{165}{}
+{32}{}{}{}{}{}{}
+{33}{}{}{}{}{}{}
+{34}{I:}{I:}{}{}{}{re 45}
+{35}{I:}{}{1}{}{43}{}
+{36}{Ti prego di smetterla.}{}{5}{}{43}{}
+{37}{A:}{}{1}{}{0}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{}{}{}{}{}{}
+{40}{}{}{}{}{}{}
+{41}{}{}{}{}{}{}
+{42}{}{}{}{}{}{}
+{43}{I:}{I:}{}{}{}{re 50}
+{44}{Vi prego, adesso basta.}{}{5}{}{25}{}
+{45}{I:}{}{1}{}{51}{}
+{46}{A:}{}{1}{}{0}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{}{}{}{}{}{}
+{49}{}{}{}{}{}{}
+{50}{}{}{}{}{}{}
+{51}{I:}{I:}{}{}{}{re 55}
+{52}{Ti imploro di desistere dall'insultarmi.}{}{5}{}{33}{}
+{53}{I:}{}{1}{}{59}{}
+{54}{A:}{}{1}{}{0}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{}{}{}{}{}{}
+{57}{}{}{}{}{}{}
+{58}{}{}{}{}{}{}
+{59}{I:}{I:}{}{}{}{re 60}
+{60}{I:}{}{1}{}{59}{}
+{61}{Sapete... credo che vi divertiate davvero a insultare la gente.}{}{5}{lf4 0}{67}{lf4 1}
+{62}{Io pensare tu divertirti... prendere in giro la gente.}{}{-4}{lf4 0}{67}{lf4 1}
+{63}{Bene, ora basta!}{}{5}{lf4 1}{103}{}
+{64}{Va bene Sammie, io avere bisogno di parlare di qualcosa.}{}{-4}{lf4 1}{103}{}
+{65}{F:}{}{1}{}{0}{}
+{66}{E:}{}{1}{}{0}{}
+{67}{[Sorride da un orecchio all'altro.] Ah ah ah, così avete indovinato il mio segreto, amico mio! È proprio vero! Che gli dèi mi perdonino, ma non riesco a resistere a un po' di arguzia con la gente comune. Ma voi, sir, mi sembrate fuori dal comune. Il mio nome è Sammie White, ma la gente mi chiama semplicemente Sammie. Voi come vi chiamate?}{[Sorride da un orecchio all'altro.] Ah ah ah, così avete indovinato il mio segreto, amica mia! È proprio vero! Che gli dèi mi perdonino, ma non riesco a resistere a un po' di arguzia con la gente comune. Ma voi, madam, mi sembrate fuori dal comune. Il mio nome è Sammie White, ma la gente mi chiama semplicemente Sammie. Voi come vi chiamate?}{}{}{}{lf9 1, re 75}
+{68}{Io sono @pcname@.}{}{5}{}{80}{}
+{69}{Preferisco tenere per me il mio nome, per ora.}{}{5}{sk 5 18, lf6 0}{74}{lf6 1}
+{70}{Preferisco tenere per me il mio nome, per ora.}{}{5}{sk 5 -17, lf6 0}{77}{lf6 1}
+{71}{Io @pcname@.}{}{-4}{}{80}{}
+{72}{Io non dire a te mio nome.}{}{-4}{sk 5 18, lf6 0}{74}{lf6 1}
+{73}{Io non dire a te mio nome.}{}{-4}{sk 5 -17, lf6 0}{77}{lf6 1}
+{74}{Capisco perfettamente, amico mio. Nel nostro mestiere bisogna essere prudenti.}{Capisco perfettamente, amico mio. Nel nostro mestiere bisogna essere prudenti.}{}{}{}{}
+{75}{Sì, naturalmente.}{}{5}{}{80}{}
+{76}{Sì.}{}{-4}{}{80}{}
+{77}{Capisco perfettamente, amico mio.}{Capisco perfettamente, amico mio.}{}{}{}{}
+{78}{È un bene.}{}{5}{}{80}{}
+{79}{Questo essere buono!}{}{-4}{}{80}{}
+{80}{[Sbadiglia.] Mi annoio di questa conversazione. Che cosa volete?}{[Sbadiglia.] Mi annoio di questa conversazione. Che cosa volete?}{}{}{}{}
+{81}{Che cosa fate?}{}{5}{sk 5 -17, lf7 0, qb 1094 1}{93}{lf7 1}
+{82}{Che cosa fate?}{}{5}{sk 5 18, lf7 0,  qb 1094 1}{96}{lf7 1}
+{83}{Perché vi divertite a insultare la gente?}{}{5}{lf12 0, qb 1094 1}{115}{lf12 1}
+{84}{Mi addestrerete a diventare un borseggiatore migliore?}{}{5}{lf10 1, lf 11 0, qb 1094 1}{130}{}
+{85}{R:($0, 1040-1049)}{}{5}{lf13 0}{80}{lf13 1}
+{86}{Che tu fare piccolo compagno?}{}{-4}{sk 5 -17, lf7 0, qb 1094 1}{93}{lf7 1}
+{87}{Che tu fare piccolo compagno?}{}{-4}{sk 5 18, lf7 0,  qb 1094 1}{96}{lf7 1}
+{88}{Perché tu così cattivo con la gente?}{}{-4}{lf12 0, qb 1094 1}{115}{lf12 1}
+{89}{Per favore insegnare a me... io volere essere ladro più furtivo.}{}{-4}{lf10 1, lf 11 0, qb 1094 1}{130}{}
+{90}{R:($0, 1040-1049)}{}{-4}{lf13 0}{80}{lf13 1}
+{91}{C:}{}{1}{lf 19 0}{80}{lf 19 1}
+{92}{E:}{}{1}{}{0}{re 50}
+{93}{Beh, è difficile da dire con esattezza, e non sono nemmeno fatti vostri! Vi prego di sparire o vi sfiderò di nuovo!}{Beh, è difficile da dire con esattezza, e non sono nemmeno fatti vostri! Vi prego di sparire o vi sfiderò di nuovo!}{}{}{}{}
+{94}{I:}{}{1}{}{59}{re 50}
+{95}{E:}{}{1}{}{0}{re 50}
+{96}{Voi, sir, avete il privilegio di conversare con il più grande borseggiatore vivente di tutto Arcanum! Io sono il migliore! Non sono mai stato catturato e mai lo sarò. Cerco di essere modesto al riguardo, ma è difficile quando si è bravi quanto me.}{Voi, madam, avete il privilegio di conversare con il più grande borseggiatore vivente di tutto Arcanum! Io sono il migliore! Non sono mai stato catturato e mai lo sarò. Cerco di essere modesto al riguardo, ma è difficile quando si è bravi quanto me.}{}{}{}{lf10 1}
+{97}{Come sei diventato il Maestro?}{}{5}{}{188}{}
+{98}{Mi addestrerete a diventare un borseggiatore migliore?}{}{5}{lf10 1, lf 11 0, qb 1094 1}{130}{}
+{99}{Grazie, è stato un piacere parlare ma devo andare.}{}{5}{}{0}{re 50}
+{100}{Come tu impari ruba roba signore?}{}{-4}{}{188}{}
+{101}{Per favore insegnare a me... io volere essere ladro più furtivo.}{}{-4}{lf10 1, lf 11 0, qb 1094 1}{130}{}
+{102}{Io dire ciao ciao piccolo amico.}{}{-4}{}{0}{re 50}
+{103}{Beh, la nostra piccola conversazione è stata una piacevole boccata d'aria fresca rispetto alle circostanze banali che devo sopportare qui a Tarant. Che cosa volevate da me? Mi pare di averlo dimenticato. [Sbadiglia.]}{Beh, la nostra piccola conversazione è stata una piacevole boccata d'aria fresca rispetto alle circostanze banali che devo sopportare qui a Tarant. Che cosa volevate da me? Mi pare di averlo dimenticato. [Sbadiglia.]}{}{}{}{}
+{104}{Che cosa fate?}{}{5}{sk 5 -9, lf7 0}{93}{lf7 1}
+{105}{Che cosa fate?}{}{5}{sk 5 10, lf7 0, me 0}{96}{lf7 1}
+{106}{Perché vi divertite a insultare la gente?}{}{5}{lf12 0}{115}{lf12 1}
+{107}{Vorrei parlarti di nuovo dell'addestramento.}{}{5}{lf18 1, qb 1094 1}{130}{}
+{108}{Che tu fare piccolo compagno?}{}{-4}{sk 5 -9, lf7 0}{93}{lf7 1}
+{109}{Che tu fare piccolo compagno?}{}{-4}{sk 5 10, lf7 0, me 0}{96}{lf7 1}
+{110}{Perché tu così cattivo con la gente?}{}{-4}{lf12 0}{115}{lf12 1}
+{111}{Io volere dire a te di quello che tu dire a me su imparare.}{}{-4}{lf18 1, qb 1094 1}{130}{}
+{112}{R:($0, 1040-1049)}{}{1}{lf13 0}{80}{lf13 1}
+{113}{E:}{}{1}{}{0}{re 50}
+{114}{}{}{}{}{}{}
+{115}{Perché? Perché no?! Tarant dovrebbe essere il centro di tutto! Ebbene, Sammie vi dice che non è poi così grandiosa. Anzi, è decisamente deprimente una volta che si conosce il posto. E la gente qui è composta per lo più da arroganti teste di legno.}{Perché? Perché no?! Tarant dovrebbe essere il centro di tutto! Ebbene, Sammie vi dice che non è poi così grandiosa. Anzi, è decisamente deprimente una volta che si conosce il posto. E la gente qui è composta per lo più da arroganti teste di legno.}{}{}{}{}
+{116}{Sembrate avere forti tendenze antisociali.}{}{5}{}{80}{}
+{117}{Hmm... continua.}{}{5}{}{120}{}
+{118}{Tu avere testa malata. Tu avere bisogno dottore.}{}{-4}{}{80}{}
+{119}{Io vedere quello che tu dire.}{}{-4}{}{120}{}
+{120}{Guarda un po' tutti questi tipi azzimati e perbenino che vanno in giro. Tutti agghindati secondo l'ultima moda! A sentirsi superiori l'uno all'altro! C'è da sentirsi soffocare.}{Guarda un po' tutti questi tipi azzimati e perbenino che vanno in giro. Tutti agghindati secondo l'ultima moda! A sentirsi superiori l'uno all'altro! C'è da sentirsi soffocare.}{}{}{}{}
+{121}{Indossare abiti puliti non rende arroganti.}{}{5}{}{80}{}
+{122}{Capisco...}{}{5}{}{125}{}
+{123}{Io dire gente carina non gente cattiva... tu cattivo.}{}{-4}{}{80}{}
+{124}{Uh Huh...}{}{-4}{}{125}{}
+{125}{Questa gente è grassa e ricca. Inoltre, tutto ciò a cui pensano è come diventare ancora più grassi e ricchi! È disgustoso. [A questo punto sembra molto fiero di sé.] Perciò cerco di rimetterli al loro posto. Sapete, laggiù nel fango insieme al resto di noi!}{Questa gente è grassa e ricca. Inoltre, tutto ciò a cui pensano è come diventare ancora più grassi e ricchi! È disgustoso. [A questo punto sembra molto fiero di sé.] Perciò cerco di rimetterli al loro posto. Sapete, laggiù nel fango insieme al resto di noi!}{}{}{}{}
+{126}{Grazie, rifletterò su ciò che avete detto.}{}{5}{}{80}{}
+{127}{È un lavoro sporco, ma qualcuno deve pur farlo.}{}{5}{}{80}{}
+{128}{[Sbadiglio] Io assonnato.}{}{-4}{}{80}{}
+{129}{Tu intelligente piccoletto. Io pensare come tu pensare pure.}{}{-4}{}{80}{}
+{130}{[Sembra visibilmente disinteressato a voi.] L'addestramento è così noioso. Preferirei non scomodarmi con gli incompetenti, senza offesa. Quale abilità possedete già nel borseggio?}{[Sembra visibilmente disinteressato a voi.] L'addestramento è così noioso. Preferirei non scomodarmi con gli incompetenti, senza offesa. Quale abilità possedete già nel borseggio?}{}{}{}{lf 18 1}
+{131}{Ho una certa abilità, ma nessun addestramento formale.}{}{5}{sk 5 1, sk 5 -9, tr 5 -1}{140}{}
+{132}{Sono un apprendista.}{}{5}{tr 5 1, tr 5 -1}{140}{}
+{133}{Sono un esperto.}{}{5}{tr 5 2, tr 5 -2, sk 5 -17}{143}{}
+{134}{Sono un esperto.}{}{5}{tr 5 2, tr 5 -2, sk 5 18}{147}{}
+{135}{Ho una certa abilità, ma nessun addestramento formale.}{}{-4}{sk 5 1, sk 5 -9, tr 5 -1}{140}{}
+{136}{Io essere un principiante, sai.}{}{-4}{tr 5 1, tr 5 -1}{140}{}
+{137}{Io essere un esperto.}{}{-4}{tr 5 2, tr 5 -2, sk 5 -17}{143}{}
+{138}{Io essere un esperto.}{}{-4}{tr 5 2, tr 5 -2, sk 5 18}{147}{}
+{139}{E:}{}{1}{}{0}{re 50}
+{140}{Beh, come ho detto. Io non tratto con i dilettanti. Tornate dopo che sarete diventato un esperto e avrete abbastanza abilità per tentare di diventare un Maestro. Ne riparleremo allora.}{Beh, come ho detto. Io non tratto con i dilettanti. Tornate dopo che sarete diventato un esperto e avrete abbastanza abilità per tentare di diventare un Maestro. Ne riparleremo allora.}{}{}{}{lf11 1}
+{141}{A:}{}{1}{}{80}{}
+{142}{}{}{}{}{}{}
+{143}{Siete un esperto, ma dovete affinare ancora un po' le vostre abilità prima che io perda tempo con voi. Procuratevi altra esperienza e forse potremo combinare qualcosa.}{Siete un esperto, ma dovete affinare ancora un po' le vostre abilità prima che io perda tempo con voi. Procuratevi altra esperienza e forse potremo combinare qualcosa.}{}{}{}{lf11 1}
+{144}{A:}{}{1}{}{80}{}
+{145}{E:}{}{1}{}{0}{re 50}
+{146}{}{}{}{}{}{}
+{147}{Capisco... Be', hai senz'altro talento per questo, devo ammetterlo. Anche se non sarai mai bravo quanto me... [Sbadiglia.] Ma insegnare è una tale noia! È così terribilmente tedioso che mi stanca al solo pensiero!}{Capisco... Be', hai senz'altro talento per questo, devo ammetterlo. Anche se non sarai mai bravo quanto me... [Sbadiglia.] Ma insegnare è una tale noia! È così terribilmente tedioso che mi stanca al solo pensiero!}{}{}{}{}
+{148}{Quanto mi costerà tutto questo?}{}{5}{}{154}{}
+{149}{C'è qualcosa che potrei procurarti?}{}{5}{}{154}{}
+{150}{So bene come divertirmi.}{0}{5}{}{154}{}
+{151}{Che tu volere che io prendere a te? Io avere soldi}{}{-4}{$$ 500}{154}{}
+{152}{Che tu volere? Io prendere a te qualche monetina lucente?}{}{-4}{$$ -499}{154}{}
+{153}{}{}{}{}{}{}
+{154}{No, no, no, niente di tutto ciò! Non voglio niente. Vedete, io posso avere qualsiasi cosa desideri. Io SONO il maestro borseggiatore! Hmm, c'è qualcosa che potete fare... Qualcosa che deve essere fatta... e qualcosa che darà una bella lezione a tutti questi snob di Tarant. Ah! È perfetto!}{No, no, no, niente di tutto ciò! Non voglio niente. Vedete, io posso avere qualsiasi cosa desideri. Io SONO il maestro borseggiatore! Hmm, c'è qualcosa che potete fare... Qualcosa che deve essere fatta... e qualcosa che darà una bella lezione a tutti questi snob di Tarant. Ah! È perfetto!}{}{}{}{}
+{155}{Perché ho come l'impressione che la cosa non mi piacerà?}{}{5}{}{157}{}
+{156}{Uh. Io confuso? Io volere imparare.}{}{-4}{}{157}{}
+{157}{[Ride istericamente.] Vi spoglierete nudo e poi farete correre le vostre brutte terga in giro per la città affinché tutti le vedano! Questi arroganti tarantiani cadranno a terra scioccati. Ah! Posso già vedere le loro facce! Ah! La loro città civilizzata invasa da pervertiti! È perfetto!}{[Ride istericamente.] Vi spoglierete nudo e poi farete correre le vostre brutte terga in giro per la città affinché tutti le vedano! Questi arroganti tarantiani cadranno a terra scioccati. Ah! Posso già vedere le loro facce! Ah! La loro città civilizzata invasa da pervertiti! È perfetto!}{}{}{}{qu 1094 1}
+{158}{Se pensi che io faccia una cosa simile, sei impazzito!}{}{5}{}{165}{}
+{159}{Benché sia certa che me ne pentirò, accetto di fare questa cosa.}{}{5}{}{171}{}
+{160}{Devo pensarci su. Tornerò più tardi.}{}{5}{}{177}{}
+{161}{Io pensa che brutto, ma io dice va bene. Io fa cosa vuoi tu.}{}{-4}{}{171}{}
+{162}{Io dire no! io non essere quel tipo di uomo.}{1}{-4}{}{165}{}
+{163}{Io dire no! io non essere quel tipo di ragazza.}{0}{-4}{}{165}{}
+{164}{Forse, Io tornare dopo.}{}{-4}{}{177}{}
+{165}{Ascoltate, amico, o volete l'addestramento oppure no. Questo è il mio prezzo. O lo prendete o lo lasciate.}{Ascoltate, amico, o volete l'addestramento oppure no. Questo è il mio prezzo. O lo prendete o lo lasciate.}{}{}{}{}
+{166}{Niente vale una simile umiliazione. Lasciate stare, non lo farò.}{}{5}{}{177}{}
+{167}{Non mi lasciate altra scelta. Accetterò la vostra proposta.}{}{5}{}{171}{}
+{168}{Io dire no! io non essere quel tipo di uomo.}{1}{-4}{}{177}{}
+{169}{Io dire no! io non essere quel tipo di ragazza.}{0}{-4}{}{177}{}
+{170}{Io non piacere questo. Io pensare guai, ma io fare quello che tu volere.}{}{-4}{}{171}{}
+{171}{Queste sono le regole. Deve esserci luce. Dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte, e quando avrete finito tornate da me e vi addestrerò.}{Queste sono le regole. Deve esserci luce. Dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte, e quando avrete finito tornate da me e vi addestrerò.}{}{}{}{}
+{172}{Va bene, sono d'accordo.}{}{5}{}{0}{qu 1094 2 , re 50}
+{173}{Ripensandoci, non credo proprio.}{}{5}{}{177}{}
+{174}{Va bene, Io fare quello che tu dire.}{}{-4}{}{0}{qu 1094 2 , re 50}
+{175}{No. Io non essere quel tipo di uomo.}{1}{-4}{}{177}{}
+{176}{No. Io non essere quel tipo di ragazza.}{0}{-4}{}{177}{}
+{177}{[Sospira.] Ahimè, non apprezzate le virtù estetiche del genio comico. Ebbene, se cambiate idea sarò proprio qui ad aspettarvi. Buona giornata.}{[Sospira.] Ahimè, non apprezzate le virtù estetiche del genio comico. Ebbene, se cambiate idea sarò proprio qui ad aspettarvi. Buona giornata.}{}{}{}{re 50}
+{178}{Non posso accettare una simile proposta.}{}{5}{}{0}{}
+{179}{E:}{}{1}{}{0}{}
+{180}{}{}{}{}{}{}
+{181}{[Ride istericamente di voi.] Cccosa?! Non avete ancora finito! Neanche per sogno! State davvero dando spettacolo! Sono ancora molto divertito e non sono affatto pronto per farvi finire. Sammie dice di andare a farlo ancora un po'. [Vi fa cenno di allontanarvi con la mano.] Ah ah ah! Avanti... non siate timido.}{[Ride istericamente di voi.] Cccosa?! Non avete ancora finito! Neanche per sogno! State davvero dando spettacolo! Sono ancora molto divertito e non sono affatto pronto per farvi finire. Sammie dice di andare a farlo ancora un po'. [Vi fa cenno di allontanarvi con la mano.] Ah ah ah! Avanti... non siate timido.}{}{}{}{}
+{182}{E:}{}{1}{}{0}{re 50}
+{183}{}{}{}{}{}{}
+{184}{}{}{}{}{}{}
+{185}{}{}{}{}{}{}
+{186}{}{}{}{}{}{}
+{187}{}{}{}{}{}{}
+{188}{Il mio passato non è aperto alla discussione. Diciamo solo che la pratica rende perfetti, e ora che sono maestro della mia professione, posso avere qualsiasi cosa desideri. È mia a portata di mano. Solo che ora scopro che il mondo è un posto molto noioso e privo di sfide.}{Il mio passato non è aperto alla discussione. Diciamo solo che la pratica rende perfetti, e ora che sono maestro della mia professione, posso avere qualsiasi cosa desideri. È mia a portata di mano. Solo che ora scopro che il mondo è un posto molto noioso e privo di sfide.}{}{}{}{}
+{189}{Capisco...}{}{5}{}{96}{}
+{190}{E:}{}{5}{}{0}{re 50}
+{191}{Un Huh. Hmmm.}{}{-4}{}{96}{}
+{192}{E:}{}{-4}{}{0}{re 50}
+{193}{}{}{}{}{}{}
+{194}{Ebbene, ne avete avuto abbastanza?}{Ebbene, ne avete avuto abbastanza?}{}{}{}{}
+{195}{Certamente, sono più che pronto a porre fine a questa sciocchezza.}{}{5}{}{204}{}
+{196}{No, vorrei farlo ancora un po'.}{}{5}{lf23 0}{211}{lf23 1, fl  211}
+{197}{Sì, Io stanco. Io non piacere gente che prendere in giro me.}{}{-4}{}{204}{}
+{198}{No, Io volere ancora.}{}{-4}{lf23 0}{211}{lf23 1, fl  211}
+{199}{Non capisci? Ora che tutti a Tarant ti hanno deriso e sbeffeggiato, scoprirai che è molto più "piacevole" derubarli... grassi, compiaciuti e arroganti come sono. Ti chiamano il Pervertito di Tarant! Una reputazione da cui non ti libererai tanto facilmente. Non preoccuparti però: con la tua nuova abilità riuscirai a pareggiare i conti in modo squisito.}{Non capisci? Ora che tutti a Tarant ti hanno deriso e sbeffeggiato, scoprirai che è molto più "piacevole" derubarli... grassi, compiaciuti e arroganti come sono. Ti chiamano il Pervertito di Tarant! Una reputazione da cui non ti libererai tanto facilmente. Non preoccuparti però: con la tua nuova abilità riuscirai a pareggiare i conti in modo squisito.}{}{}{}{}
+{200}{Avete una logica contorta, signore. Addio.}{}{5}{lf23 0}{218}{fl 218}
+{201}{Avete una logica contorta, signore. Addio.}{}{5}{lf23 1}{215}{}
+{202}{D'accordo signore. Voi uomo sciocco. Io dire ciao.}{}{-4}{lf23 0}{218}{fl 218}
+{203}{D'accordo signore. Voi uomo sciocco. Io dire ciao.}{}{-4}{lf23 1}{215}{}
+{204}{[Ride fragorosamente di voi.] Congratulazioni, ora siete un Maestro Borseggiatore. L'addestramento non sarà più necessario... potete andare.}{[ride] Congratulazioni, ora siete un Maestro Borseggiatore. L'addestramento non sarà più necessario... Potete andare.}{}{}{}{tr 5 3, qu1094 4, rq2160}
+{205}{Cosa? State forse cercando di tirarvi indietro dal nostro accordo?}{}{5}{}{199}{}
+{206}{Non capisco. Che cosa intendi dire?}{}{5}{}{199}{}
+{207}{Smetterete di ridere dopo che vi avrò tagliato la gola! Muori, Halfling!}{}{5}{}{0}{co}
+{208}{Whaaa? Tu bugiardo. Tu bugiardo. Tu insegnare a me adesso!}{}{-4}{}{199}{}
+{209}{Io confuso. Io pensare tu dovere dire a me perché! Subito!}{}{-4}{}{199}{}
+{210}{Io adesso ammazzare te, piccoletto.}{}{-4}{}{0}{co}
+{211}{Non lasciare che ti trattenga. Avanti, va'! E divertiti!}{Non lasciare che ti trattenga. Avanti, va'! E divertiti!}{}{}{}{}
+{212}{Tornerò.}{}{5}{}{0}{re 50}
+{213}{Io tornare dopo.}{}{-4}{}{0}{re 50}
+{214}{}{}{}{}{}{}
+{215}{Aspettate, ve la siete cavata egregiamente in questa faccenda. Vi prego di accettare questa bella pistola come pegno della nostra amicizia, ne ho una scorta infinita di queste cose. Un rischio del mestiere, suppongo.}{Aspettate, ve la siete cavata egregiamente in questa faccenda. Vi prego di accettare questa bella pistola come pegno della nostra amicizia, ne ho una scorta infinita di queste cose. Un rischio del mestiere, suppongo.}{}{}{}{in -2032}
+{216}{A:}{}{1}{}{}{fl 218}
+{217}{}{}{}{}{}{}
+{218}{Prego. Tornate pure per un amichevole scambio di battute in qualsiasi momento! Buona giornata.}{Prego. Tornate pure per un amichevole scambio di battute in qualsiasi momento! Buona giornata.}{}{}{}{}
+{219}{}{}{}{}{}{}
+{220}{Mio caro fanciullo, non avete neanche incominciato! Volete che vi spieghi di nuovo le regole del nostro piccino gioco, troglodita mezzo scemo?}{Mio caro fanciullo, non avete neanche incominciato! Volete che vi spieghi di nuovo le regole del nostro piccino gioco, troglodita mezzo scemo?}{}{}{}{}
+{221}{I:}{}{1}{}{0}{re 50}
+{222}{F:}{}{1}{}{0}{re 50}
+{223}{Quali erano le regole, ricordatemelo?}{}{5}{}{227}{}
+{224}{Per favore dire a me le regole di nuovo piccoletto.}{}{-4}{}{227}{}
+{225}{E:}{}{1}{}{0}{re 50}
+{226}{}{}{}{}{}{}
+{227}{Queste sono le regole. Deve esserci luce, dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte. Quando avrete finito tornate da me, e vi addestrerò.}{Queste sono le regole. Deve esserci luce, dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte. Quando avrete finito tornate da me, e vi addestrerò.}{}{}{}{}
+{228}{Naturalmente, come ho potuto dimenticarlo?}{}{5}{}{0}{re 50}
+{229}{Io dire grazie piccoletto.}{}{-4}{}{0}{re 50}
+{230}{E:}{}{1}{}{0}{re 50}
+{231}{}{}{}{}{}{}
+{232}{}{}{}{}{}{}

@@ -1,0 +1,75 @@
+{1}{Ben incontrato, collega avventuriero!}{Ben incontrata, fanciulla!}{}{}{}{ }
+{2}{W:}{}{1}{lf1 0}{10}{lf1 1 }
+{3}{Volevo parlarti della Lama di Serse...}{}{5}{lf1 1, lf2 0, lf3 0}{160}{ }
+{4}{Dopotutto, ho bisogno che tu prenda la lama per me...}{}{5}{lf2 1, lf3 0}{180}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Io sono Jyheirad! Nobile guerriero di Rocca di Fiamme! Questi sono i miei coraggiosi compagni, Morrawynd, R'yn-Diak e Frondo! Voi chi sareste?}{Io sono Jyheirad! Nobile guerriero di Rocca di Fiamme! Questi sono i miei coraggiosi compagni, Morrawynd, R'yn-Diak e Frondo! Voi chi sareste?}{}{}{}{ }
+{11}{Mi chiamo @pcname@.}{}{5}{}{20}{ }
+{12}{Io essere @pcname@!}{}{-4}{}{0}{fl 190}
+{20}{Dimmi di grazia, qual è la tua impresa? Sei qui per recuperare la celebre Lama di Serse?}{Dimmi di grazia, qual è la tua impresa? Sei qui per recuperare la celebre Lama di Serse?}{}{}{}{ }
+{21}{Sì, in effetti è proprio così.}{}{5}{qa1103 1}{30}{ }
+{22}{Ehm... beh, sì, proprio così?}{}{5}{qu1103 0}{30}{ }
+{23}{Ehm, no. Perché lo chiedi?}{}{5}{}{200}{ }
+{30}{Anche noi siamo qui per lo stesso scopo! Siamo stati inviati dal Barone Sug in persona per recuperare la Lama! Una considerevole fortuna attende il nostro ritorno vittorioso!}{Anche noi siamo qui per lo stesso scopo! Siamo stati inviati dal Barone Sug in persona per recuperare la Lama! Una considerevole fortuna attende il nostro ritorno vittorioso!}{}{}{}{ }
+{31}{Sono qui per uno scopo molto più nobile del denaro...}{}{5}{ps12, qa1103 1}{40}{ }
+{32}{Beh, ho intenzione di recuperarla io... hai intenzione di provare a fermarmi?}{}{5}{}{0}{fl 170}
+{33}{Sono qui per uno scopo molto più nobile del denaro...}{}{5}{ps-11, qa1103 1}{0}{fl 191}
+{39}{E:}{}{1}{}{0}{ }
+{40}{[Sembra colpito.] Davvero? E di cosa si tratterebbe?}{[Sembra colpito.] Davvero? E di cosa si tratterebbe?}{}{}{}{ }
+{41}{Mi serve la lama per uccidere un demone efferato.}{}{5}{}{50}{ }
+{42}{Le forze demoniche consumeranno il mondo a meno che io non abbia la lama!}{}{5}{}{70}{ }
+{50}{Un umile demone?! Ah! Ci sono molti modi per uccidere i demoni, amico mio! La fortuna che rischiamo di guadagnare non viene facilmente scartata dal vostro bisogno di un modo rapido per sbarazzarsi di un demone!}{Un umile demone?! Ah! Ci sono molti modi per uccidere i demoni, amico mio! La fortuna che rischiamo di guadagnare non viene facilmente scartata dal vostro bisogno di un modo rapido per sbarazzarsi di un demone!}{}{}{}{ }
+{51}{Un'intera città è tenuta in ostaggio da questa malvagia bestia!}{}{5}{}{100}{ }
+{52}{La lama è l'unico modo sicuro per uccidere questo demone.}{}{5}{}{60}{ }
+{60}{Ho il sospetto che anche tu sia a caccia di un po' di fortuna! Qualsiasi mago conosce cinquanta modi sicuri per sbarazzarsi dei demoni! Ti auguro buona fortuna per la tua avventura, ma non darò quartiere!}{Ho il sospetto che anche tu sia a caccia di un po' di fortuna! Qualsiasi mago conosce cinquanta modi sicuri per sbarazzarsi dei demoni! Ti auguro buona fortuna per la tua avventura, ma non darò quartiere!}{}{}{}{ }
+{61}{Siete pazzo? Questo non è un mondo fantastico, questa è la realtà!}{}{5}{}{0}{re-5, fl 150}
+{69}{Buona fortuna anche a voi.}{}{5}{}{0}{ }
+{70}{Per il grande dio Bhuul! [Si batte il pugno nell'altra mano.] Qual è la natura di questa bestia?}{Per il grande dio Bhuul! [Si batte il pugno nell'altra mano.] Qual è la natura di questa bestia?}{}{}{}{ }
+{71}{Si aggira nella notte, nutrendosi dei cuori delle sue vittime!}{}{5}{lf4 0}{130}{ }
+{72}{Consuma la forza vitale delle sue vittime semplicemente fissandole!}{}{5}{}{80}{ }
+{73}{Si aggira nella notte, nutrendosi dei cuori delle sue vittime!}{}{5}{lf4 1}{120}{lf3 1 }
+{80}{[Si accarezza pensieroso il mento.] E cresce di potere dopo ogni uccisione?}{[Si accarezza pensieroso il mento.] E cresce di potere dopo ogni uccisione?}{}{}{}{ }
+{81}{Sì! È già grande quanto una piccola montagna!}{}{5}{lf4 1}{120}{lf3 1 }
+{82}{Sì! È già grande quanto una piccola montagna!}{}{5}{lf4 0}{140}{ }
+{83}{Il suo pasto preferito è la forza vitale dei bambini piccoli!}{}{5}{}{90}{ }
+{90}{Caspita! Dobbiamo fermare questa bestia, ora! Maledette siano le nostre magre fortune! Voi aspettate qui, torneremo con la lama!}{Caspita! Dobbiamo fermare questa bestia, ora! Maledette siano le nostre magre fortune! Voi aspettate qui, torneremo con la lama!}{}{}{}{ }
+{91}{Che gli dèi siano con te...}{}{5}{}{-4}{ }
+{92}{Mille grazie, ma credo di potermela cavare...}{}{5}{}{0}{lf2 1, fl 151}
+{100}{Solo una città? Credevo avessi detto che questo demone minacciava il mondo intero!}{Solo una città? Credevo avessi detto che questo demone minacciava il mondo intero!}{}{}{}{ }
+{101}{Una città non è abbastanza importante da essere salvata?}{}{5}{}{110}{lf3 1 }
+{102}{La città più grande del mondo! E ne ha già distrutte altre!}{}{5}{}{70}{lf4 1 }
+{110}{Certo che lo è... ma ci sono molti modi per uccidere un demone, amico mio. Ho il sospetto che anche tu sia a caccia di un po' di fortuna! Ti auguro buona fortuna per la tua avventura, ma non darò quartiere!}{Certo che lo è... ma ci sono molti modi per uccidere un demone, amico mio. Ho il sospetto che anche tu sia a caccia di un po' di fortuna! Ti auguro buona fortuna per la tua avventura, ma non darò quartiere!}{}{}{}{ }
+{111}{Siete pazzo? Questo non è un mondo fantastico, questa è la realtà!}{}{5}{}{0}{re-5, fl 150}
+{119}{Buona fortuna anche a voi.}{}{5}{}{0}{ }
+{120}{[Non sembra crederti.] Ah! Mi sembra un demone piuttosto mansueto, amico mio! "Le forze demoniache consumeranno il mondo"! Ma certo! Ho il sospetto che anche tu sia a caccia di un po' di fortuna! Ti auguro buona fortuna per la tua avventura, ma non darò quartiere!}{[Non sembra crederti.] Ah! Mi sembra un demone piuttosto mansueto, amico mio! "Le forze demoniache consumeranno il mondo"! Ma certo! Ho il sospetto che anche tu sia a caccia di un po' di fortuna! Ti auguro buona fortuna per la tua avventura, ma non darò quartiere!}{}{}{}{ }
+{121}{Siete pazzo? Questo non è un mondo fantastico, questa è la realtà!}{}{5}{}{0}{re-5, fl 150}
+{129}{Buona fortuna anche a voi.}{}{5}{}{0}{ }
+{130}{Uccide le sue vittime una per una? Non mi sembra una gran minaccia per il mondo!}{Uccide le sue vittime una per una? Non mi sembra una gran minaccia per il mondo!}{}{}{}{ }
+{131}{Cosa? Come puoi dirlo? Ogni vita è sacra!}{}{5}{}{110}{lf3 1 }
+{132}{Non ho mai detto che uccida una persona alla volta, ne uccide a migliaia!}{}{5}{}{90}{ }
+{140}{Una piccola montagna? Sembra un po'... assurdo.}{Una piccola montagna? Sembra un po'... assurdo.}{}{}{}{ }
+{141}{È forse assurdo quando succhia la vita ai neonati?!}{}{5}{}{90}{ }
+{142}{Forse somiglia più a una collina che a una montagna.}{}{5}{}{120}{ }
+{150}{Farò finta di non aver sentito le tue parole, amico mio. È evidente che l'entusiasmo dell'impresa ti ha preso la mano! Ti auguro buona fortuna, come sono certo che tu la auguri a me e ai miei compagni!}{Farò finta di non aver sentito le tue parole, amico mio. È evidente che l'entusiasmo dell'impresa ti ha preso la mano! Ti auguro buona fortuna, come sono certo che tu la auguri a me e ai miei compagni!}{}{}{}{ }
+{151}{Ti auguro buona fortuna, allora.}{Ti auguro buona fortuna, allora.}{}{}{}{ }
+{160}{Sì, cosa c'è? Proprio ora ci stiamo preparando a recuperare la Lama.}{Sì, cosa c'è? Proprio ora ci stiamo preparando a recuperare la Lama.}{}{}{}{ }
+{161}{Sono qui per uno scopo molto più nobile del denaro...}{}{5}{ps12, qa1103 1}{40}{ }
+{162}{Beh, ho intenzione di recuperarla io... hai intenzione di provare a fermarmi?}{}{5}{}{0}{fl 170}
+{163}{Sono qui per uno scopo molto più nobile del denaro...}{}{5}{ps-11, qa1103 1}{0}{fl 191}
+{169}{E:}{}{1}{}{0}{ }
+{170}{Certamente no! Ti auguro buona fortuna nella tua impresa, come sono certo che tu la auguri a noi!}{Certamente no! Ti auguro buona fortuna nella tua impresa, come sono certo che tu la auguri a noi!}{}{}{}{ }
+{180}{Certamente! Aspetta qui, e torneremo con la Lama!}{Certamente! Aspetta qui, e torneremo con la Lama!}{}{}{}{ }
+{181}{Resterò ad aspettare.}{}{5}{}{-4}{ }
+{190}{Oh, uno scemo del villaggio! Benvenuto, amico!}{Oh, uno scemo del villaggio! Benvenuto, amico!}{}{}{}{ }
+{191}{Ebbene, allora ti auguro buona fortuna nella tua impresa, come sono certo che tu la auguri a noi!}{Ebbene, allora ti auguro buona fortuna nella tua impresa, come sono certo che tu la auguri a noi!}{}{}{}{ }
+{200}{È per questo che siamo qui, amico mio! Siamo stati inviati dal Barone Sug in persona per recuperare la Lama! Una considerevole fortuna attende il nostro ritorno vittorioso!}{È per questo che siamo qui, amico mio! Siamo stati inviati dal Barone Sug in persona per recuperare la Lama! Una considerevole fortuna attende il nostro ritorno vittorioso!}{}{}{}{ }
+{201}{Io... ehm... ho parlato a sproposito. Sono qui per la Lama. Per una nobile causa...}{}{5}{ps12, qa1103 1}{40}{ }
+{202}{Io... ehm... ho parlato a sproposito. Sono qui per la Lama. Per una nobile causa...}{}{5}{ps-11, qa1103 1}{0}{fl 191}
+{209}{Buona fortuna a voi, allora.}{}{5}{}{0}{ }
+{210}{Ecco la Lama, amico mio! Che gli dei facilitino il vostro viaggio!}{Ecco la Lama, amico mio! Che gli dei facilitino il vostro viaggio!}{}{}{}{in -2021, gf2628 1, gf2630 1 }
+{211}{Grazie.}{}{5}{}{0}{lf3 1 }
+{220}{Grazie per il tuo aiuto, amico, ma temo che ormai sia troppo tardi...}{Grazie per il tuo aiuto, amico, ma temo che ormai sia troppo tardi...}{}{}{}{ }
+{221}{Che intendi?}{}{5}{}{225}{ }
+{225}{Sono morto...}{Sono morto...}{}{}{}{ }
+{230}{Grazie per avermi resuscitato, amico mio!}{Grazie per avermi resuscitato, amico mio!}{}{}{}{ }
+{231}{Non è davvero degno di menzione.}{}{5}{}{0}{lf5 1 }

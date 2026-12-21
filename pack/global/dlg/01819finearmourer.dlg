@@ -1,0 +1,60 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{29}{}
+{3}{T:2, 12}{}{1}{}{29}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{35}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{35}{}
+{6}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{7}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{8}{E:}{}{1}{}{0}{}
+{9}{Fermi lì... avete un enorme potere magico! Temo che dovrete andarvene. Non voglio che i miei pregiati lavori in metallo vadano distrutti.}{Fermi lì... avete un enorme potere magico! Temo che dovrete andarvene. Non voglio che i miei pregiati lavori in metallo vadano distrutti.}{}{}{}{}
+{10}{I:}{}{1}{}{0}{re -3}
+{11}{F:}{}{1}{}{0}{re -1}
+{12}{E:}{}{1}{}{0}{}
+{13}{}{}{}{}{}{}
+{14}{}{}{}{}{}{}
+{15}{Mi rallegra vedervi di ritorno. Come procedono i vostri esperimenti? Benissimo, confido. Vi serve qualcosa dal mio negozio?}{Mi rallegra vedervi di ritorno. Come procedono i vostri esperimenti? Benissimo, confido. Vi serve qualcosa dal mio negozio?}{}{}{}{}
+{16}{T:2, 12}{}{1}{}{29}{}
+{17}{B:}{}{1}{}{29}{}
+{18}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{19}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{20}{E:}{}{1}{}{0}{}
+{21}{Dico davvero, avete proprio l'aria di un grande tecnologo, signore. Sono lieto di fare la vostra conoscenza. C'è qualcosa che posso fare per voi?}{Dico davvero, avete proprio l'aria di una grande tecnologa, signora. Sono lieto di fare la vostra conoscenza. C'è qualcosa che posso fare per voi?}{}{}{}{}
+{22}{T:2, 12}{}{1}{}{29}{}
+{23}{Che genere di merce trattate qui?}{}{5}{}{35}{}
+{24}{Uh... Che c'hai 'qui?}{}{-4}{}{35}{}
+{25}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{26}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{27}{B:}{}{1}{}{29}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{30}{T:2, 12}{}{1}{}{29}{}
+{31}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{32}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{33}{B:}{}{1}{}{29}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Datti pure un'occhiata in giro, signore... Ho buoni prezzi su un sacco di roba comune. Un po' di tutto, si può dire. ...Fammi sapere se posso aiutarti in qualcosa.}{Datti pure un'occhiata in giro, signorina... Ho buoni prezzi su un sacco di roba comune. Un po' di tutto, si può dire. ...Fammi sapere se posso aiutarti in qualcosa.}{}{}{}{}
+{36}{T:2, 12}{}{1}{}{29}{}
+{37}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{38}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{39}{B:}{}{1}{}{29}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{}{}{}{}{}{}
+{42}{}{}{}{}{}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{}{}{}{}{}{}
+{46}{}{}{}{}{}{}
+{47}{Cosa vuoi adesso?}{Cosa vuoi adesso?}{}{}{}{}
+{48}{T:2, 12}{}{1}{}{29}{}
+{49}{B:}{}{1}{}{29}{}
+{50}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{51}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{52}{E:}{}{1}{}{0}{}
+{53}{Vi prego, signore, dovete andarvene. Ora vedo che siete un mago, e qui intorno ci sono congegni tecnologici!}{Vi prego, signora, dovete andarvene. Ora vedo che siete una maga, e qui intorno ci sono congegni tecnologici!}{}{}{}{}
+{54}{I:}{}{1}{}{0}{re -3}
+{55}{F:}{}{1}{}{0}{re -1}
+{56}{E:}{}{1}{}{0}{}
+{57}{Volete mandarmi in rovina? Fuori dal mio negozio!}{Volete mandarmi in rovina? Fuori dal mio negozio!}{}{}{}{}
+{58}{I:}{}{1}{}{0}{re -3}
+{59}{F:}{}{1}{}{0}{re -1}
+{60}{E:}{}{1}{}{0}{}

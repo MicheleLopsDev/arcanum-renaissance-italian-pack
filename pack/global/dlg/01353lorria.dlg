@@ -1,0 +1,60 @@
+{1}{Cosa ti porta alla nostra tribù, ragazzo? Dove hai preso la fascia?}{Cosa ti porta alla nostra tribù, sorella? Sei qui per unirti a noi?}{}{}{}{}
+{2}{Mi è stata data da una povera donna che desidera unirsi a voi.}{1}{5}{lf1 0}{10}{lf1 1}
+{3}{Sono qui per aiutare una povera donna che desidera unirsi a voi.}{0}{5}{lf1 0}{75}{lf1 1}
+{4}{Urgha?}{}{-4}{}{0}{fl 124}
+{10}{Perché non è qui di persona?}{Perché non è qui di persona?}{}{}{}{}
+{11}{Non è in grado di fuggire dall'accampamento meridionale.}{}{5}{}{20}{}
+{20}{Non abbiamo bisogno di chi non sa badare a se stesso.}{Sei riuscita a fuggire. Non abbiamo bisogno di chi non sa badare a se stesso.}{}{}{}{}
+{21}{Quindi la lasceresti semplicemente a marcire?}{}{5}{}{30}{}
+{22}{Quale messaggio vuoi che le porti, allora?}{}{5}{}{85}{}
+{23}{Allora vado per la mia strada.}{}{5}{}{105}{}
+{30}{Forse non ti rendi conto di dove ti trovi. Guardati intorno. Questa è una landa desolata che divora gli sprovveduti; almeno nell'accampamento è protetta. Non possiamo permetterci di avere qualcuno che ha bisogno di essere aiutato.}{Forse non ti rendi conto di dove ti trovi. Guardati intorno. Questa è una landa desolata che divora gli sprovveduti; almeno nell'accampamento è protetta. Non possiamo permetterci di avere qualcuno che ha bisogno di essere aiutato.}{}{}{}{}
+{31}{Cosa dovrei dirle? Che non ti importa che stia soffrendo?}{}{5}{}{40}{}
+{32}{Capisco il tuo punto di vista. Allora me ne vado.}{}{5}{}{105}{}
+{40}{Mi dispiace per lei, ma qui fuori i sentimenti non contano nulla. Posso darti questa vecchia pistola da portarle [ti porge una vecchia pistola arrugginita]. Dille di usarla per fuggire, se intende unirsi a noi.}{Mi dispiace per lei, ma qui fuori i sentimenti non contano nulla. Posso darti questa vecchia pistola da portarle [ti porge una vecchia pistola arrugginita]. Dille di usarla per fuggire, se intende unirsi a noi.}{}{}{}{in-2013}
+{41}{Caricare i cancelli con quella pistola sarebbe un suicidio.}{}{5}{}{50}{}
+{42}{Puoi scegliere se aiutarla o morire qui dove ti trovi, megera!}{}{5}{}{0}{fl 70 ,co}
+{49}{Grazie almeno per questo. Buona giornata.}{}{5}{}{0}{gf2136 1}
+{50}{Meglio morire combattendo che vivere una vita di tormenti.}{Meglio morire combattendo che vivere una vita di tormenti.}{}{}{}{}
+{51}{Non credo che sarà sollevata nel sentirlo.}{}{5}{}{60}{}
+{52}{Mi piacerebbe metterlo alla prova uccidendoti subito, razza di maiale senza cuore!}{}{5}{}{0}{fl 70 ,co}
+{60}{Così va la vita. C'è altro?}{Così va la vita. C'è altro?}{}{}{}{gf2136 1}
+{61}{Posso chiedere di te? Qual è la tua storia?}{}{5}{ch-13}{115}{}
+{62}{Posso chiedere di te? Qual è la tua storia?}{}{5}{ch14}{125}{}
+{69}{Immagino di no. Buona giornata.}{}{5}{}{0}{}
+{70}{Hai appena firmato la tua condanna a morte, sciocco!}{Hai appena firmato la tua condanna a morte, sciocco!}{}{}{}{}
+{75}{Perché ha mandato te? Perché non è venuta di persona?}{Perché ha mandato te? Perché non è venuta di persona?}{}{}{}{}
+{76}{Non è in grado di fuggire dall'accampamento meridionale.}{}{5}{}{20}{}
+{85}{Dille che è meglio morire combattendo che vivere in prigionia.}{Dille che è meglio morire combattendo che vivere in prigionia.}{}{}{}{}
+{86}{Non credo che sia questa la risposta che stava cercando.}{}{5}{}{95}{}
+{87}{Mi piacerebbe metterlo alla prova uccidendoti subito, razza di maiale senza cuore!}{}{5}{}{0}{fl 70 ,co}
+{95}{Mi dispiace per lei, ma qui fuori i sentimenti non contano nulla. Posso darti questa vecchia pistola da portarle [ti porge una vecchia pistola arrugginita]. Dille di usarla per fuggire, se intende unirsi a noi.}{Mi dispiace per lei, ma qui fuori i sentimenti non contano nulla. Posso darti questa vecchia pistola da portarle [ti porge una vecchia pistola arrugginita]. Dille di usarla per fuggire, se intende unirsi a noi.}{}{}{}{in-2013}
+{96}{Caricare i cancelli con quella pistola sarebbe un suicidio.}{}{5}{}{60}{}
+{97}{Puoi scegliere se aiutarla o morire qui dove ti trovi, megera!}{}{5}{}{0}{fl 70 ,co}
+{98}{Grazie almeno per questo. Buona giornata.}{}{5}{}{0}{gf2136 1}
+{105}{Non credere che io sia del tutto senza cuore. Le cose stanno così e non c'è nulla da fare al riguardo. Posso darti questa vecchia pistola da portarle [ti porge una vecchia pistola arrugginita]. Dille di usarla per fuggire, se intende unirsi a noi.}{Non credere che io sia del tutto senza cuore. Le cose stanno così e non c'è nulla da fare al riguardo. Posso darti questa vecchia pistola da portarle [ti porge una vecchia pistola arrugginita]. Dille di usarla per fuggire, se intende unirsi a noi.}{}{}{}{in-2013}
+{106}{Caricare i cancelli con quella pistola sarebbe un suicidio.}{}{5}{}{50}{}
+{107}{Puoi scegliere se aiutarla o morire qui dove ti trovi, megera!}{}{5}{}{0}{fl 70 ,co}
+{114}{Grazie almeno per questo. Buona giornata.}{}{5}{}{0}{gf2136 1}
+{115}{Non discuterò di cose simili con degli estranei.}{Non discuterò di cose simili con degli estranei.}{}{}{}{}
+{116}{E:}{}{5}{}{0}{}
+{124}{Un perfetto idiota! Vattene da qui, sciocco. Non sei il benvenuto.}{Un perfetto idiota! Vattene da qui, sciocco. Non sei il benvenuto.}{}{}{}{}
+{125}{Sono stata mandata qui per aver ucciso un uomo che mi picchiava e, quando sono arrivata, mi sono rifiutata di restare intrappolata nell'accampamento degli uomini. Le mie donne sono fuggite dall'accampamento o l'hanno evitato del tutto sin dal loro arrivo.}{Sono stata mandata qui per aver ucciso un uomo che mi picchiava e, quando sono arrivata, mi sono rifiutata di restare intrappolata nell'accampamento degli uomini. Le mie donne sono fuggite dall'accampamento o l'hanno evitato del tutto sin dal loro arrivo.}{}{}{}{}
+{126}{È davvero una bella storia. Ora mi rimetto in cammino. Buona giornata.}{}{5}{}{0}{}
+{127}{Avrebbero dovuto abbatterti come il cane che sei, sgualdrina!}{}{5}{}{0}{fl 70 ,co}
+{135}{Cosa vuoi adesso?}{Cosa vuoi adesso?}{}{}{}{}
+{136}{Questa è la donna di cui ti ho parlato. Desidera unirsi a voi.}{}{5}{pa6571}{145}{}
+{137}{Nulla, suppongo.}{}{5}{}{0}{}
+{145}{Grazie per averla aiutata, anche se non sono sicura che sia stato nel suo interesse. Come ho già detto, sarà morta se non saprà cavarsela da sola qui fuori.}{Grazie per averla aiutata, anche se non sono sicura che sia stato nel suo interesse. Come ho già detto, sarà morta se non saprà cavarsela da sola qui fuori.}{}{}{}{}
+{146}{Quindi le permetterai di unirsi a voi?}{}{5}{}{155}{}
+{147}{Sei piuttosto allegra, vero?}{}{5}{}{165}{}
+{155}{Può restare con noi, sì.}{Può restare con noi, sì.}{}{}{}{lf3 1}
+{156}{A:}{}{5}{}{-10}{}
+{165}{[Ti guarda torva.] Non è una cosa su cui ridere. Faresti meglio a iniziare a prendere la tua situazione con la serietà che merita, o morirai.}{[Ti guarda torva.] Non è una cosa su cui ridere. Faresti meglio a iniziare a prendere la tua situazione con la serietà che merita, o morirai.}{}{}{}{lf3 1}
+{166}{Mi stai minacciando?}{}{5}{}{175}{}
+{167}{Hai ragione. Non dovrei prendere alla leggera questa situazione.}{}{5}{}{185}{}
+{175}{Niente affatto, né ne ho bisogno. Questa terra maledetta si occuperà di te a tempo debito, se non le porterai il dovuto rispetto.}{Niente affatto, né ne ho bisogno. Questa terra maledetta si occuperà di te a tempo debito, se non le porterai il dovuto rispetto.}{}{}{}{}
+{176}{Quindi le permetterai di unirsi a voi?}{}{5}{}{155}{}
+{185}{Ricordatelo. Questa terra maledetta ti distruggerà se non le porterai il dovuto rispetto.}{Ricordatelo. Questa terra maledetta ti distruggerà se non le porterai il dovuto rispetto.}{}{}{}{}
+{186}{Quindi le permetterai di unirsi a voi?}{}{5}{}{155}{}
+{194}{Grazie per aver portato Cynthia qui.}{Grazie per aver portato Cynthia qui.}{}{}{}{}

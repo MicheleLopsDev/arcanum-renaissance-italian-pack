@@ -1,0 +1,60 @@
+{1}{È arrivato qualcuno dall'altro lato!}{È arrivato qualcuno dall'altro lato!}{}{}{}{ }
+{2}{Chi sei?}{}{5}{}{10}{ }
+{3}{Tu chi sei?}{}{-4}{}{10}{ }
+{8}{Io va via.}{}{-4}{}{0}{ }
+{9}{Tornerò più tardi.}{}{5}{}{0}{ }
+{10}{Sono Grenjar Martello d'Argento. Dimmi, Stennar è riuscito a raggiungerti?}{Sono Grenjar Martello d'Argento. Dimmi, Stennar è riuscito a raggiungerti?}{}{}{}{ }
+{11}{Sì, ma è morto prima che potesse dirmi cosa stesse succedendo.}{}{5}{}{20}{ }
+{12}{Lui morto.}{}{-4}{}{20}{ }
+{20}{Stennar. [China il capo per un istante.] Com'è morto?}{Stennar. [China il capo per un istante.] Com'è morto?}{}{}{}{ }
+{21}{È perito nel terribile schianto di uno zeppelin.}{}{5}{}{30}{ }
+{22}{Lui fatto uugghhhh. E poi lui smesso respirare.}{}{-4}{}{130}{ }
+{30}{Uno zeppelin? Che cos'è?}{Uno zeppelin? Che cos'è?}{}{}{}{ }
+{31}{È un'aeronave. Una nave che vola, sospesa sotto un grande pallone.}{}{5}{}{40}{ }
+{40}{Cosa? Non ho mai sentito una cosa simile! Com'è possibile?}{Cosa? Non ho mai sentito una cosa simile! Com'è possibile?}{}{}{}{ }
+{41}{Il mondo è cambiato molto da quando eravate lì.}{}{5}{}{50}{ }
+{50}{Senza dubbio spinto dall'ingegno nanico e dai progressi tecnologici!}{Senza dubbio spinto dall'ingegno nanico e dai progressi tecnologici!}{}{}{}{ }
+{51}{Dopo il motore di Bates, gli umani hanno iniziato a sviluppare delle macchine.}{}{5}{}{60}{ }
+{52}{Uh... sì, hai ragione.}{}{5}{}{140}{ }
+{60}{Così, la nostra stoltezza ci perseguita ancora una volta. Se solo avessimo sfruttato le idee di quel ragazzo, chissà cosa sarebbe stato... beh, ormai non ha più importanza. Se non avessimo commesso qualche errore di giudizio che gli elfi oscuri potessero sfruttare, l'avrebbe fatto un altro clan.}{Così, la nostra stoltezza ci perseguita ancora una volta. Se solo avessimo sfruttato le idee di quel ragazzo, chissà cosa sarebbe stato... beh, ormai non ha più importanza. Se non avessimo commesso qualche errore di giudizio che gli elfi oscuri potessero sfruttare, l'avrebbe fatto un altro clan.}{}{}{}{ }
+{61}{Puoi raccontarmi cos'è successo?}{}{5}{}{70}{ }
+{69}{Ho una faccenda di cui occuparmi prima di ascoltare la tua storia.}{}{5}{}{0}{lf1 1 }
+{70}{Gli elfi oscuri erano rimasti in agguato, cercando un modo per portare alcuni nani da questo lato. Sapevano che la tecnologia avrebbe finito per indebolire i sigilli fino a farli cedere, ma decisero di accelerare il processo. Avevano bisogno di una macchina per riaprire la fenditura distorcendo i sigilli già indeboliti. Un elfo non saprebbe costruire una macchina nemmeno per salvarsi la vita...}{Gli elfi oscuri erano rimasti in agguato, cercando un modo per portare alcuni nani da questo lato. Sapevano che la tecnologia avrebbe finito per indebolire i sigilli fino a farli cedere, ma decisero di accelerare il processo. Avevano bisogno di una macchina per riaprire la fenditura distorcendo i sigilli già indeboliti. Un elfo non saprebbe costruire una macchina nemmeno per salvarsi la vita...}{}{}{}{ }
+{71}{E poi Bates costruì la sua macchina a vapore...}{}{5}{pa-6557}{80}{ }
+{72}{Eh. Bates fatto motore e voi mandati via.}{}{-4}{pa-6557}{80}{ }
+{73}{E poi Bates costruì la sua macchina a vapore...}{}{5}{pa6557}{170}{ }
+{74}{Eh. Bates fatto motore e voi mandati via.}{}{-4}{pa6557}{170}{ }
+{80}{Esatto. In qualche modo, hanno convinto Re Loghaire a esiliarci. Siamo rimasti sconvolti, a dir poco... ma il nostro re aveva parlato. Ci fu detto che il nostro esilio sarebbe stato sull'Isola della Disperazione, ma è qui che siamo finiti. Possiamo solo presumere che il nostro re non sapesse nulla delle loro vere intenzioni.}{Esatto. In qualche modo, hanno convinto Re Loghaire a esiliarci. Siamo rimasti sconvolti, a dir poco... ma il nostro re aveva parlato. Ci fu detto che il nostro esilio sarebbe stato sull'Isola della Disperazione, ma è qui che siamo finiti. Possiamo solo presumere che il nostro re non sapesse nulla delle loro vere intenzioni.}{}{}{}{ }
+{82}{Non credo ci sia riuscito.}{}{5}{}{90}{ }
+{89}{Urgh.}{}{-4}{}{90}{ }
+{90}{Appena arrivati qui fummo picchiati senza pietà e gettati in catene. Man mano che il nostro lavoro al portale procedeva, Stennar elaborò un piano. Non appena il portale avesse mostrato una qualche funzionalità, lo avrebbe attraversato per tentare di avvertire l'altro lato. Sapevamo che la sua assenza sarebbe stata notata e che avrebbero cercato di fermarlo.}{Appena arrivati qui fummo picchiati senza pietà e gettati in catene. Man mano che il nostro lavoro al portale procedeva, Stennar elaborò un piano. Non appena il portale avesse mostrato una qualche funzionalità, lo avrebbe attraversato per tentare di avvertire l'altro lato. Sapevamo che la sua assenza sarebbe stata notata e che avrebbero cercato di fermarlo.}{}{}{}{ }
+{91}{Ti prego, continua.}{}{5}{}{100}{ }
+{92}{[gorgoglio]}{}{-4}{}{100}{ }
+{100}{Iniziò i preparativi per travestirsi da gnomo. Si lasciò morire di fame fino a stare male e, quando il portale fu quasi pronto, si... si rasò la barba. Credeva che tutta la responsabilità di ciò che ci era accaduto fosse sua... avrebbe fatto qualsiasi cosa ritenesse necessaria per rimettere le cose a posto. Persino quello.}{Iniziò i preparativi per travestirsi da gnomo. Si lasciò morire di fame fino a stare male e, quando il portale fu quasi pronto, si... si rasò la barba. Credeva che tutta la responsabilità di ciò che ci era accaduto fosse sua... avrebbe fatto qualsiasi cosa ritenesse necessaria per rimettere le cose a posto. Persino quello.}{}{}{}{ }
+{101}{Cos'è successo dopo che è passato?}{}{5}{}{110}{ }
+{102}{uh. Lui rasa barba.}{}{-4}{}{110}{ }
+{110}{Hanno torturato alcuni membri del clan per costringerci a rivelare i suoi piani, ma non abbiamo ceduto. Sapevamo che avevano bisogno di noi per finire il portale e, eh eh, per mesi avevamo sabotato il portale in vari modi. Per quanto ne sapessero, ci sarebbero voluti ancora mesi per finirlo, quando avremmo potuto completarlo mesi prima.}{Hanno torturato alcuni membri del clan per costringerci a rivelare i suoi piani, ma non abbiamo ceduto. Sapevamo che avevano bisogno di noi per finire il portale e, eh eh, per mesi avevamo sabotato il portale in vari modi. Per quanto ne sapessero, ci sarebbero voluti ancora mesi per finirlo, quando avremmo potuto completarlo mesi prima.}{}{}{}{ }
+{111}{E poi?}{}{5}{}{120}{ }
+{112}{Ih ih. Questo divertente.}{}{-4}{}{120}{ }
+{120}{Hanno ucciso metà del clan in un ultimo tentativo di costringerci a parlare. Non abbiamo comunque ceduto. E ora, siamo tutto ciò che resta del nostro un tempo grande clan.}{Hanno ucciso metà del clan in un ultimo tentativo di costringerci a parlare. Non abbiamo comunque ceduto. E ora, siamo tutto ciò che resta del nostro un tempo grande clan.}{}{}{}{lf2 1, lf1 0 }
+{121}{Tornerò a liberarvi quando avrò ucciso i responsabili.}{}{5}{}{0}{ }
+{122}{Te lo meriti, nano arrogante! Spero che tu marcisca qui dentro.}{}{5}{ra-2}{0}{re-15, lf3 1 }
+{129}{Uh, io vado uccidere gente ora.}{}{-4}{}{0}{lf1 1 }
+{130}{Per gli dèi, sei davvero un imbecille! Come hai fatto a sopravvivere?}{Per gli dèi, sei davvero un imbecille! Come hai fatto a sopravvivere?}{}{}{}{ }
+{131}{Io non so. Cosa successo voi?}{}{-4}{}{70}{ }
+{139}{E:}{}{1}{}{0}{ }
+{140}{Se solo fossimo stati lì a vederlo. Ma il destino aveva altri piani...}{Se solo fossimo stati lì a vederlo. Ma il destino aveva altri piani...}{}{}{}{ }
+{141}{Puoi raccontarmi cos'è successo?}{}{5}{}{70}{ }
+{149}{Ho una faccenda di cui occuparmi prima di ascoltare la tua storia.}{}{5}{}{0}{lf1 1 }
+{150}{Sei di ritorno.}{Sei di ritorno.}{}{}{}{ }
+{151}{Sì, sono pronto ad ascoltare la tua storia.}{}{5}{lf1 1}{70}{ }
+{152}{Puoi raccontarmi di nuovo cos'è successo?}{}{5}{lf2 1}{70}{ }
+{153}{Tu racconta me storia.}{}{-4}{lf1 1}{70}{ }
+{159}{E:}{}{1}{}{0}{ }
+{160}{Lasciaci in pace, cane!}{Lasciaci in pace, sgualdrina!}{}{}{}{ }
+{170}{Esatto. Re Loghaire dovrebbe poterti raccontare il resto [l'amarezza nella sua voce è a malapena celata]. È stato lui che hanno convinto a esiliarci! Siamo rimasti sconvolti, a dir poco... ma il nostro re aveva parlato [china il capo]. Ci fu detto che il nostro esilio sarebbe stato sull'Isola della Disperazione, ma è qui che siamo finiti.}{Esatto. Re Loghaire dovrebbe poterti raccontare il resto [l'amarezza nella sua voce è a malapena celata]. È stato lui che hanno convinto a esiliarci! Siamo rimasti sconvolti, a dir poco... ma il nostro re aveva parlato [china il capo]. Ci fu detto che il nostro esilio sarebbe stato sull'Isola della Disperazione, ma è qui che siamo finiti.}{}{}{}{ }
+{171}{Posso assicurarti che Re Loghaire non aveva idea delle loro vere intenzioni.}{}{5}{}{180}{ }
+{172}{Log Bare non no cosa loro fare a voialtri!}{}{-4}{}{180}{ }
+{180}{[Riflette per un istante prima di rispondere.] Certo, hai ragione. Il nostro Re non ci tradirebbe mai consapevolmente. [Loghaire annuisce, cupo, in silenzio.]}{[Riflette per un istante prima di rispondere.] Certo, hai ragione. Il nostro Re non ci tradirebbe mai consapevolmente. [Loghaire annuisce, cupo, in silenzio.]}{}{}{}{ }
+{181}{Continua pure con il tuo racconto, se vuoi.}{}{5}{}{90}{ }
+{182}{Dimmi di piùse!}{}{-4}{}{90}{ }

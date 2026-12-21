@@ -1,0 +1,14 @@
+{1}{Ehm... Kraka-tur ti ringrazia per... beh... avergli salvato la vita...}{Ehm... Kraka-tur ti ringrazia per... beh... avergli salvato la vita...}{}{}{}{re 60}
+{2}{Prego, Kraka-tur. Ti piacerebbe unirti di nuovo a me?}{}{5}{}{11}{lf30 1, jo 0 5}
+{3}{Tu vuoi unirti?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{4}{E:}{}{1}{}{0}{}
+{5}{Certo! Il potente Kraka-tur non è un codardo! C'è molta morte e distruzione da abbattere sui nostri nemici! Perché io sono...!}{Certo! Il potente Kraka-tur non è un codardo! C'è molta morte e distruzione da abbattere sui nostri nemici! Perché io sono...!}{}{}{}{}
+{6}{E:}{}{1}{}{-10}{}
+{7}{Sì? Che bisogno hai del potente Kraka-tur?}{Sì? Che bisogno hai del potente Kraka-tur?}{}{}{}{}
+{8}{Mi chiedevo se volessi unirti di nuovo a me, Kraka-tur...}{}{5}{}{11}{lf30 1, jo 0 5}
+{9}{Tu vuoi unirti?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{10}{E:}{}{1}{}{0}{}
+{11}{C'è altro?}{C'è altro?}{}{}{}{}
+{12}{N:}{}{1}{}{0}{}
+{16}{Cosa? Oh no! Sono morto! No... fa così paura qui! Ehm... uh... t-ti ordino di r-resuscitarmi! Perché io sono il potente Kraka-tur! T-ti colpirò d-dall'oltretomba! Io... ehm... per favore?}{Cosa? Oh no! Sono morto! No... fa così paura qui! Ehm... uh... t-ti ordino di r-resuscitarmi! Perché io sono il potente Kraka-tur! T-ti colpirò d-dall'oltretomba! Io... ehm... per favore?}{}{}{}{}
+{17}{Ah... sì... suppongo che persino il potente Kraka-tur abbia bisogno d'aiuto ogni tanto...}{Ah... sì... suppongo che persino il potente Kraka-tur abbia bisogno d'aiuto ogni tanto...}{}{}{}{}

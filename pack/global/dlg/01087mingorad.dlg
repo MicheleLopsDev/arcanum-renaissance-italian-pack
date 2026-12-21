@@ -1,0 +1,385 @@
+{1}{G: 1 20, 2 20, 3 20, 5 20, 6 20, 7 30, 8 30, 9 2}{G: 1 20, 2 20, 3 20, 5 20, 6 20, 7 30, 8 30, 9 2}{}{1}{}{ }
+{2}{Quando le mie guardie mi hanno informato che un semplice gregario della Mano Molochea era qui per vedermi, non riuscivo proprio a immaginare di cosa potessi voler parlare con me.}{Quando le mie guardie mi hanno informato che un semplice gregario della Mano Molochea era qui per vedermi, non riuscivo proprio a immaginare di cosa potessi voler parlare con me.}{}{2}{}{gf2001 1 }
+{3}{Sono venuto a fare rapporto sulle ricerche del sopravvissuto allo schianto del dirigibile.}{}{5}{lf5 0, lf4 0, lf16 0}{55}{ }
+{4}{Sono venuto a parlare della tua bando dei nani.}{}{5}{ra -2, gf1096 0, lf13 0, lf4 0, lf16 0}{146}{lf13 1 }
+{5}{Sono venuto a parlare della tua bando dei nani.}{}{5}{ra 2, gf1096 0, lf13 0, lf4 0, lf16 0}{131}{lf13 1 }
+{8}{Tu bandito nani, vero?}{}{-4}{ra -2, gf1096 0, lf13 0, lf4 0, lf16 0}{146}{lf13 1 }
+{9}{Tu bandito nani, vero?}{}{-4}{ra 2, gf1096 0, lf13 0, lf4 0, lf16 0}{131}{lf13 1 }
+{10}{Io qui per parlare di me... ehm, io dire persona di dirigibile caduto.}{}{-4}{}{55}{ }
+{11}{Non sono con la Mano Molocheana. Sono qui per unormi alla vostra causa.}{}{5}{na -100, gf1096 0}{216}{ }
+{12}{Io no mano. Io qui unisco.}{}{-4}{na -100, gf1096 0}{216}{ }
+{14}{E:}{}{-4}{}{0}{ }
+{15}{Molte scuse. Devo congedarmi.}{}{5}{}{0}{ }
+{20}{Perché un semplice gregario della Mano Molochea sta nelle mie stanze a sfoggiare la sua magia?}{Perché una semplice gregaria della Mano Molochea sta nelle mie stanze a sfoggiare la sua magia?}{}{3}{}{gf2001 1 }
+{21}{Chiedo perdono. Sono qui perché ho bisogno di alcune informazioni.}{}{5}{}{40}{ }
+{29}{Molte scuse. Devo congedarmi.}{}{5}{}{0}{ }
+{30}{È consuetudine per gli assassini della Mano Molocheana attirare l'attenzione su di sé con un modo di vestire inappropriato?}{È consuetudine per gli assassini della Mano Molocheana attirare l'attenzione su di sé con un modo di vestire inappropriato?}{}{4}{}{gf2001 1 }
+{31}{Chiedo perdono. Sono qui perché ho bisogno di alcune informazioni.}{}{5}{}{40}{ }
+{32}{Mi dispiace, ma devo fare domanda.}{}{-4}{}{40}{ }
+{38}{E:}{}{-4}{}{0}{ }
+{39}{Molte scuse. Devo congedarmi.}{}{5}{}{0}{ }
+{40}{Sì, che c'è? Sputa il rospo, sono occupata. Ho poco tempo da perdere con mercenari della tua risma.}{Sì, che c'è? Sputa il rospo, sono occupata. Ho poco tempo da perdere con mercenari della tua risma.}{}{5}{}{ }
+{41}{Sono venuto a fare rapporto sulle ricerche del sopravvissuto allo schianto del dirigibile.}{}{5}{lf5 0, lf4 0, lf16 0}{55}{ }
+{42}{Sono venuto a parlare della tua bando dei nani.}{}{5}{ra -2, gf1096 0, lf13 0, lf4 0, lf16 0}{146}{lf13 1 }
+{43}{Sono venuto a parlare della tua bando dei nani.}{}{5}{ra 2, gf1096 0, lf13 0, lf4 0, lf16 0}{131}{lf13 1 }
+{46}{Tu bandito nani, vero?}{}{-4}{ra -2, gf1096 0, lf13 0, lf4 0, lf16 0}{146}{lf13 1 }
+{47}{Tu bandito nani, vero?}{}{-4}{ra 2, gf1096 0, lf13 0, lf4 0, lf16 0}{131}{lf13 1 }
+{48}{Io qui per parlare di me... ehm, io dire persona di dirigibile caduto.}{}{-4}{}{55}{ }
+{49}{Non sono con la Mano Molocheana. Sono qui per unormi alla vostra causa.}{}{5}{na -100, gf1096 0}{216}{ }
+{50}{Io no mano. Io qui unisco.}{}{-4}{na -100, gf1096 0}{216}{ }
+{52}{E:}{}{-4}{}{0}{ }
+{53}{Molte scuse. Devo congedarmi.}{}{5}{}{0}{ }
+{55}{A giudicare dalla famosa reputazione della Mano, suppongo che tu sia qui per dirmi che il sopravvissuto è stato localizzato ed eliminato?}{A giudicare dalla famosa reputazione della Mano, suppongo che tu sia qui per dirmi che il sopravvissuto è stato localizzato ed eliminato?}{}{6}{}{lf10 1 }
+{56}{Non esattamente. I Panarii sono rimasti coinvolti.}{}{12}{gf2004 1, lf9 0}{66}{ }
+{57}{Esatto. Ho completato l'incarico io stesso.}{}{5}{ps12, lf1 0}{151}{lf5 1 }
+{58}{Esatto. Ho completato l'incarico io stesso.}{}{5}{ps-11}{295}{re-5, lf5 1 }
+{59}{Abbiamo problemi a localizzare il sopravvissuto.}{}{5}{}{265}{lf5 1 }
+{60}{Sono io il superstite. Perché stai cercando di uccidermi?}{}{10}{ch15}{247}{lf5 1 }
+{62}{Io uh ammazzato persona schianto dirigibile.}{}{-4}{}{295}{ }
+{63}{Stupido Pan-areeee pensa che tizio del dirigibile sia Natzrdeeen?}{}{-4}{lf9 0}{71}{ }
+{64}{E:}{}{-4}{}{0}{lf10 0 }
+{65}{Devo fare ulteriori ricerche al riguardo. Buona giornata.}{}{5}{}{0}{lf10 0 }
+{66}{Coinvolto? In che modo? [Sorride tra sé, come se tu avessi detto qualcosa di divertente. Non ne sei sicuro, ma pensi che stia giocando con te.]}{Coinvolto? In che modo? [Sorride tra sé, come se tu avessi detto qualcosa di divertente. Non ne sei sicuro, ma pensi che stia giocando con te.]}{}{7}{}{ }
+{67}{Credono che lui sia l'adempimento di qualche profezia.}{1}{5}{}{71}{ }
+{68}{Credono che lei sia l'adempimento di qualche profezia.}{0}{5}{}{71}{ }
+{71}{Non credo che dobbiamo preoccuparci dei Panarii. Sono innocui.}{Non credo che dobbiamo preoccuparci dei Panarii. Sono innocui.}{}{8}{}{lf9 1 }
+{72}{Come puoi averne la certezza? Credo che ce l'abbiano nascosto.}{1}{5}{}{78}{ }
+{73}{Come puoi averne la certezza? Credo che ce l'abbiano nascosta.}{0}{5}{}{78}{ }
+{74}{Ok. Uhhh... dove stare nani Montagna Nera?}{}{-4}{}{328}{ }
+{77}{E:}{}{1}{}{0}{ }
+{78}{Penso che tu stia cercando qualsiasi cosa per scusare l'incapacità della Mano di localizzare il sopravvissuto.}{Penso che tu stia cercando qualsiasi cosa per scusare l'incapacità della Mano di localizzare il sopravvissuto.}{}{9}{}{lf16 1 }
+{79}{Come osi accusare la Mano Molocheana di sotterfugi!}{}{5}{}{347}{re -10 }
+{80}{Siamo più efficaci quando ci vengono fornite tutte le informazioni necessarie.}{}{5}{ps12, lf1 0}{86}{ }
+{81}{Siamo più efficaci quando ci vengono fornite tutte le informazioni necessarie.}{}{5}{ps-11}{211}{re -5 }
+{85}{Faccio meglio a riprendere la ricerca del sopravvissuto, allora. Buona giornata.}{}{5}{}{0}{lf5 1 }
+{86}{[Ti lancia un lungo sguardo calcolato prima di rispondere.] E che cosa credi esattamente che ti stiamo nascondendo?}{[Ti lancia un lungo sguardo calcolato prima di rispondere.] E che cosa credi esattamente che ti stiamo nascondendo?}{}{10}{}{ }
+{87}{C'è qualche legame tra l'esilio del CDM e il sopravvissuto.}{}{5}{}{93}{ }
+{88}{Dobbiamo sapere dove è stato esiliato il Clan della Montagna Nera.}{}{5}{ra -2}{191}{lf3 1 }
+{89}{Dobbiamo sapere dove è stato esiliato il Clan della Montagna Nera.}{}{5}{ra2}{305}{lf3 1 }
+{93}{Che cosa potrebbe mai c'entrare un eventuale legame con il trovare ed eliminare il sopravvissuto?}{Che cosa potrebbe mai c'entrare un eventuale legame con il trovare ed eliminare il sopravvissuto?}{}{11}{}{ }
+{94}{Dobbiamo comprendere la mente della nostra preda per prevedere le sue azioni.}{1}{5}{}{101}{ }
+{95}{Non presumere di comprendere come opera la Mano.}{}{5}{}{338}{re -10 }
+{96}{Dobbiamo comprendere la mente della nostra preda per prevedere le sue azioni.}{0}{5}{}{101}{ }
+{101}{L'unico "legame" tra di essi sarebbero le informazioni che il nano fuggito ha passato al sopravvissuto. Non crediamo che avessero alcuna conoscenza l'uno dell'altro prima di salire sul dirigibile.}{L'unico "legame" tra di essi sarebbero le informazioni che il nano fuggito ha passato al sopravvissuto. Non crediamo che avessero alcuna conoscenza l'uno dell'altro prima di salire sul dirigibile.}{}{12}{}{ }
+{102}{Molto interessante. Da dove è fuggito esattamente il nano?}{}{5}{lf3 1}{200}{lf4 1, re -5 }
+{103}{Qual è la natura delle informazioni scambiate tra loro?}{}{5}{}{107}{ }
+{104}{Molto interessante. Da dove è fuggito esattamente il nano?}{}{5}{lf3 0}{191}{lf3 1 }
+{107}{Non possiamo esserne certi, ovviamente, ma presumiamo abbia a che fare con il motivo per cui i nani furono esiliati nel Vuoto. Purtroppo Stennar, il nano del dirigibile, era uno degli ingegneri più abili. La sua perdita ha ritardato non poco i nostri piani.}{Non possiamo esserne certi, ovviamente, ma presumiamo abbia a che fare con il motivo per cui i nani furono esiliati nel Vuoto. Purtroppo Stennar, il nano del dirigibile, era uno degli ingegneri più abili. La sua perdita ha ritardato non poco i nostri piani.}{}{13}{}{qu1016 4 }
+{108}{Perché i nani sono stati esiliati nel Vuoto?}{}{5}{lf3 1}{200}{lf4 1, re -5 }
+{109}{Usare Bates nel tuo piano è stato un colpo di genio.}{}{5}{}{116}{ }
+{110}{Perché i nani sono stati esiliati nel Vuoto?}{}{5}{lf3 0}{310}{lf3 1 }
+{111}{L'attacco al dirigibile era quindi un tentativo di uccidere Stennar.}{}{5}{lf17 0, gf1009 0}{540}{lf17 1 }
+{112}{L'attacco al dirigibile era quindi un tentativo di uccidere Stennar.}{}{5}{lf17 0, gf1009 1}{545}{lf17 1 }
+{116}{[Ride.] Dopo tutti quegli anni passati a cercare di architettare una scusa plausibile per esiliare un gruppo di nani, quel giovane sciocco ci inciampa dentro e se ne va con la loro adorata tecnologia! Nemmeno Arronax in persona avrebbe potuto immaginare uno scenario migliore.}{[Ride.] Dopo tutti quegli anni passati a cercare di architettare una scusa plausibile per esiliare un gruppo di nani, quel giovane sciocco ci inciampa dentro e se ne va con la loro adorata tecnologia! Nemmeno Arronax in persona avrebbe potuto immaginare uno scenario migliore.}{}{14}{}{ }
+{117}{Arronax dev'essere stato furioso per la fuga di Stennar.}{}{5}{}{121}{ }
+{121}{Che cosa si aspettava? Li fa costruire un portale tecnologico per indebolire le barriere e poter rientrare in questo reame, e poi si sorprende se uno di loro riesce a fuggire attraverso di esso?}{Che cosa si aspettava? Li fa costruire un portale tecnologico per indebolire le barriere e poter rientrare in questo reame, e poi si sorprende se uno di loro riesce a fuggire attraverso di esso?}{}{15}{}{ }
+{122}{Perché Arronax non è ancora tornato? Stennar ce l'ha fatta ad attraversare.}{}{5}{}{126}{ }
+{126}{Stennar non aveva alcuna attitudine magica. Poteva scivolare attraverso la più piccola apertura senza alcun pericolo per sé. Se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe... stata una morte atroce, per usare un eufemismo.}{Stennar non aveva alcuna attitudine magica. Poteva scivolare attraverso la più piccola apertura senza alcun pericolo per sé. Se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe... stata una morte atroce, per usare un eufemismo.}{}{16}{}{lf2 1, gf1096 1, ss 15, ru2104, ru2105, gf2000 1 }
+{127}{Penso di avere abbastanza informazioni per procedere, ora. Buona giornata.}{}{5}{ra 3, ch16}{315}{ }
+{128}{Penso di avere abbastanza informazioni per procedere, ora. Buona giornata.}{}{5}{ra 3, ch-15}{0}{ }
+{129}{Penso di avere abbastanza informazioni per procedere, ora. Buona giornata.}{}{5}{ra -3}{0}{ }
+{131}{Non ho tempo per i piagnistei nanici. Credevo che, una volta entrati nella Mano Molocheana, si rinunciasse a ogni altra fedeltà. Ciò che ho fatto o non ho fatto a qualche tuo cugino degenerato non dovrebbe più riguardarti. [Fa una pausa e ti fissa dall'alto in basso, prima di sibilare l'ultima parola...] Nano.}{Non ho tempo per i piagnistei nanici. Credevo che, una volta entrati nella Mano Molocheana, si rinunciasse a ogni altra fedeltà. Ciò che ho fatto o non ho fatto a qualche tuo cugino degenerato non dovrebbe più riguardarti. [Fa una pausa e ti fissa dall'alto in basso, prima di sibilare l'ultima parola...] Nano.}{}{17}{}{ }
+{132}{Il CDM è direttamente collegato alla nostra ricerca del sopravvissuto del dirigibile.}{}{5}{}{78}{ }
+{141}{Cooosa? Io serve trovare nani sbanditi.}{}{-4}{}{328}{ }
+{146}{Che te ne importa di un branco di nani degenerati? Dovresti essere là fuori a dare la caccia a quel sopravvissuto del dirigibile invece di farmi perdere tempo, assassino.}{Che te ne importa di un branco di nani degenerati? Dovresti essere là fuori a dare la caccia a quel sopravvissuto del dirigibile invece di farmi perdere tempo, assassino.}{}{18}{}{ }
+{147}{Il CDM è direttamente collegato alla nostra ricerca del sopravvissuto del dirigibile.}{}{5}{}{78}{ }
+{148}{Cooosa? Io serve trovare nani sbanditi.}{}{-4}{}{328}{ }
+{151}{Meraviglioso! Immagino che tu sia qui per riscuotere il compenso?}{Meraviglioso! Immagino che tu sia qui per riscuotere il compenso?}{}{19}{}{ }
+{152}{Esattamente.}{}{5}{ps12}{158}{ }
+{154}{No, sono qui per raccogliere altre informazioni.}{}{5}{}{166}{ }
+{158}{Ecco la somma pattuita. [Ti porge alcune monete.]}{Ecco la somma pattuita. [Ti porge alcune monete.]}{}{20}{}{$$2000, lf1 1 }
+{159}{Sono qui anche per raccogliere ulteriori informazioni per la Mano.}{}{5}{}{166}{ }
+{165}{E:}{}{5}{}{0}{ }
+{166}{Perché la Mano è interessata ai nostri affari?}{Perché la Mano è interessata ai nostri affari?}{}{21}{}{ }
+{167}{È diventata una nostra questione. Il sopravvissuto ha ucciso diversi membri della Mano.}{}{5}{ps12}{171}{ }
+{168}{È diventata una nostra questione. Il sopravvissuto ha ucciso diversi membri della Mano.}{}{5}{ps-11}{176}{ }
+{171}{Va bene. Che informazioni stai cercando?}{Va bene. Che informazioni stai cercando?}{}{22}{}{ }
+{172}{Dove è stato esiliato il Clan della Montagna Nera?}{}{5}{}{191}{lf3 1 }
+{173}{Stiamo cercando il legame tra il Clan della Montagna Nera e il sopravvissuto.}{}{5}{}{101}{ }
+{175}{Questo dovrà aspettare. Buona giornata.}{}{5}{}{0}{ }
+{176}{[Ti squadra con sospetto.] Da quando quelli della Mano Molochea prendono sul personale le perdite subite nell'adempimento del loro sacro dovere?}{[Ti squadra con sospetto.] Da quando quelli della Mano Molochea prendono sul personale le perdite subite nell'adempimento del loro sacro dovere?}{}{23}{}{ }
+{177}{In genere l'Ordine non se ne cura, ma mio fratello è tra i morti!}{}{5}{}{181}{ }
+{178}{Da quando sei diventato un esperto della Mano Molocheana?}{}{5}{}{338}{re -10 }
+{181}{Non ho alcun bisogno dei tuoi sfoghi emotivi. Sono certa che anche i tuoi superiori apprezzerebbero sapere della tua instabilità.}{Non ho alcun bisogno dei tuoi sfoghi emotivi. Sono certa che anche i tuoi superiori apprezzerebbero sapere della tua instabilità.}{}{24}{}{ }
+{182}{Pensavo che, visto che ho ucciso il sopravvissuto, avresti potuto darmi una mano.}{}{5}{}{187}{ }
+{183}{Bastarda senza cuore! Mio fratello è morto e tu mi deridi!}{}{5}{}{352}{re -10 }
+{185}{Non ce n'è bisogno. Ora me ne vado.}{}{5}{}{0}{ }
+{187}{Ti sbagliavi di grosso, patetica nullità. Ora vattene, prima che chiami le mie guardie.}{Ti sbagliavi di grosso, patetica nullità. Ora vattene, prima che chiami le mie guardie.}{}{25}{}{ }
+{188}{Hai invocato l'ira della Mano Molochea. Ora muori.}{}{5}{}{0}{co }
+{190}{E:}{}{5}{}{0}{ }
+{191}{La Mano Molocheana non dovrebbe preoccuparsi della posizione di pochi miseri nani.}{La Mano Molocheana non dovrebbe preoccuparsi della posizione di pochi miseri nani.}{}{26}{}{ }
+{192}{Pensiamo che il sopravvissuto stesse cercando di contattarli.}{}{5}{}{196}{ }
+{194}{Usiamo le informazioni in modi che... non puoi nemmeno iniziare a comprendere.}{}{5}{lf3 1}{338}{lf4 1 }
+{196}{Questo sarebbe un compito impossibile per qualcuno con le sue... risorse limitate. Non imparerai nulla da questa linea d'indagine.}{Questo sarebbe un compito impossibile per qualcuno con le sue... risorse limitate. Non imparerai nulla da questa linea d'indagine.}{}{27}{}{ }
+{197}{Secondo te, cosa ha detto il nano al sopravvissuto?}{}{5}{}{107}{ }
+{200}{Dimmi, perché sei così ansioso di avere informazioni riguardanti il Clan della Montagna Nera? Ti ho già detto che non avevano avuto alcun contatto prima di imbarcarsi sul dirigibile. Mi sembra che tu stia cercando risposte che non dovrebbero riguardarti.}{Dimmi, perché sei così ansioso di avere informazioni riguardanti il Clan della Montagna Nera? Ti ho già detto che non avevano avuto alcun contatto prima di imbarcarsi sul dirigibile. Mi sembra che tu stia cercando risposte che non dovrebbero riguardarti.}{}{28}{}{ }
+{201}{Io, uh... mi è stato detto di raccogliere queste informazioni per i miei superiori.}{}{5}{}{206}{ }
+{202}{Non osare presumere di sapere ciò che interessa alla Mano Molocheana!}{}{5}{}{338}{re -10 }
+{205}{Manderò qualcun altro per queste risposte, allora. Buona giornata.}{}{5}{}{0}{ }
+{206}{[Si sporge verso di te mentre intorno a lei sembra crescere un'aura di ostilità.] Chi hai detto che ti manda qui? Le tue domande cominciano a turbarmi.}{[Si sporge verso di te mentre intorno a lei sembra crescere un'aura di ostilità.] Chi hai detto che ti manda qui? Le tue domande cominciano a turbarmi.}{}{29}{}{ }
+{207}{È la mia presenza che ti turba. Vedo la bramosia nei tuoi occhi.}{}{5}{}{344}{re -10 }
+{208}{Hai colto nel segno. Sono qui per unirmi alla vostra causa.}{}{5}{al -10}{216}{ }
+{210}{Manderò qualcun altro per queste risposte, allora. Buona giornata.}{}{5}{}{0}{ }
+{211}{[Si sporge verso di te mentre intorno a lei sembra crescere un'aura di ostilità.] Il tuo atteggiamento mi turba. Abbiamo condiviso apertamente le nostre informazioni con la Mano Molochea, e poi vieni qui ad accusarci di agire con l'inganno nei vostri confronti.}{[Si sporge verso di te mentre intorno a lei sembra crescere un'aura di ostilità.] Il tuo atteggiamento mi turba. Abbiamo condiviso apertamente le nostre informazioni con la Mano Molochea, e poi vieni qui ad accusarci di agire con l'inganno nei vostri confronti.}{}{30}{}{ }
+{212}{È la mia presenza che ti turba. Vedo la bramosia nei tuoi occhi.}{}{5}{}{344}{re -10 }
+{213}{Faccio solo ciò che mi viene ordinato. Preferirei lavorare direttamente per te.}{}{5}{al -10}{216}{ }
+{215}{Manderò qualcun altro per queste risposte, allora. Buona giornata.}{}{5}{}{0}{ }
+{216}{Credi forse che questo sia una sorta di circolo mondano a cui puoi unirti per puro capriccio?}{Credi forse che questo sia una sorta di circolo mondano a cui puoi unirti per puro capriccio?}{}{31}{}{ }
+{217}{So che non disdegni la violenza pur di portare avanti il tuo piano.}{}{5}{}{220}{ }
+{218}{Ihih. Io volere entrare in circolo. Sembrare divertente.}{}{-4}{}{251}{ }
+{220}{E quale sarebbe questo piano?}{E quale sarebbe questo piano?}{}{32}{}{ }
+{221}{Perché non me lo dici tu?}{}{5}{}{226}{ }
+{226}{Non è così semplice. Devi prima dimostrare il tuo valore.}{Non è così semplice. Devi prima dimostrare il tuo valore.}{}{33}{}{ }
+{227}{Come potrei riuscirci?}{}{5}{}{231}{ }
+{230}{Non mi interessa dimostrarti nulla. Buona giornata.}{}{5}{}{0}{lf7 1 }
+{231}{Massacra semplicemente ogni singolo abitante di Acquachiara, e allora risponderò a qualsiasi domanda tu possa avere.}{Massacra semplicemente ogni singolo abitante di Acquachiara, e allora risponderò a qualsiasi domanda tu possa avere.}{}{34}{}{qu1025 1 }
+{232}{Perché mai vorresti che uccidessi un'intera cittadina piena di innocenti?}{}{5}{}{528}{re -5 }
+{233}{Consideralo già fatto. [Verità]}{}{5}{gf2010 0}{239}{gf2003 1, qu1025 2 }
+{234}{Consideralo già fatto. [Menzogna]}{}{5}{gf2010 0}{239}{ }
+{235}{Ho già ripulito quella patetica cittadina!}{}{5}{gf2010 1}{478}{qu1025 4 }
+{236}{Non massacrerò persone innocenti senza alcun motivo!}{}{5}{}{242}{ }
+{239}{Non vedo l'ora di ascoltare tutti i dettagli gloriosi. Quando avrai completato il tuo "test", risponderò alle tue domande.}{Non vedo l'ora di ascoltare tutti i dettagli gloriosi. Quando avrai completato il tuo "test", risponderò alle tue domande.}{}{35}{}{ }
+{240}{E:}{}{1}{}{0}{ }
+{242}{Quindi non sei realmente interessato ad unirti a noi, stai solo cercando di salvare la pelle, eh? Chi sei?}{Quindi non sei realmente interessato ad unirti a noi, stai solo cercando di salvare la pelle, eh? Chi sei?}{}{36}{}{lf7 1 }
+{243}{Sono io il superstite del dirigibile. Perché stai cercando di uccidermi?}{}{14}{ch15}{247}{ }
+{244}{Sono io il superstite del dirigibile. Perché stai cercando di uccidermi?}{}{5}{ch -14}{0}{fl 365 ,co}
+{245}{Uh... nessuno. Devo andare. Buona giornata.}{}{5}{}{356}{re -5 }
+{247}{Ahhhh, ecco dunque chi è sopravvissuto al dirigibile. Devo dire che ammiro il tuo coraggio, nell'entrare così nella tana del leone. Immagino che non ci sia nulla di male a raccontarti tutto, visto che tra pochi minuti morirai comunque. Che cosa vorresti sapere prima di morire?}{Ahhhh, ecco dunque chi è sopravvissuto al dirigibile. Devo dire che ammiro il tuo coraggio, nell'entrare così nella tana del leone. Immagino che non ci sia nulla di male a raccontarti tutto, visto che tra pochi minuti morirai comunque. Che cosa vorresti sapere prima di morire?}{}{37}{}{ }
+{248}{Dove diavolo sono finiti quei maledetti nani, in nome di tutti gli dèi?!}{}{5}{}{270}{ }
+{249}{Potrò anche morire tra pochi minuti, ma tu morirai adesso!}{}{5}{}{0}{co }
+{251}{Divertente? Imbecille! Immagino che tu consideri divertenti la violenza gratuita e l'omicidio.}{Divertente? Imbecille! Immagino che tu consideri divertenti la violenza gratuita e l'omicidio.}{}{38}{}{ }
+{252}{Uccidere divertente! Violini divertenti!}{}{-4}{}{255}{ }
+{253}{No. Uccidere male.}{}{-4}{}{356}{ }
+{255}{Mmm. Possiamo sempre servirci di un altro sicario senza cervello per le nostre imprese più sgradevoli. Accetti di compiere un'impresa per me, così da dimostrare il tuo valore?}{Mmm. Possiamo sempre servirci di un altro sicario senza cervello per le nostre imprese più sgradevoli. Accetti di compiere un'impresa per me, così da dimostrare il tuo valore?}{}{39}{}{ }
+{256}{Degno! Degno! Io uccide ora!}{}{-4}{}{258}{ }
+{258}{Mi piace il tuo entusiasmo. Ora, quello che devi fare è andare ad Acquachiara... mi senti? ACQUACHIARA. E uccidere tutti quelli che ci sono. Capito?}{Mi piace il tuo entusiasmo. Ora, quello che devi fare è andare ad Acquachiara... mi senti? ACQUACHIARA. E uccidere tutti quelli che ci sono. Capito?}{}{40}{}{qu1025 1 }
+{259}{Uccidi tutti. Acquachiara. Io vado uccidere ora. Ciao.}{}{-4}{}{0}{qu1025 2, gf2003 1 }
+{260}{Io già ammazzato Acquachiara. Rispondi a domanda.}{}{-4}{gf2010 1}{478}{qu1025 4 }
+{261}{No. Uccidere solo persone cattive.}{}{-4}{}{262}{ }
+{262}{È un vero peccato. Immagino di doverti uccidere ora.}{È un vero peccato. Immagino di doverti uccidere ora.}{}{41}{}{ }
+{263}{Io ammazza te per prima. Tu cattiva.}{}{-4}{}{0}{co }
+{265}{Sei qui per farmi perdere tempo con la notizia della tua incompetenza?}{Sei qui per farmi perdere tempo con la notizia della tua incompetenza?}{}{42}{}{ }
+{266}{Ci state nascondendo delle informazioni.}{}{5}{}{78}{ }
+{269}{Scusa per aver perso il tuo tempo. Buona giornata.}{}{5}{}{0}{ }
+{270}{Il Clan della Montagna Nera fu esiliato nel Vuoto per costruire un portale tecnologico per indebolire le difese che separano il nostro mondo dal Vuoto. Quando avranno finito, Arronax farà il suo trionfale ritorno e rimetterà a posto questo mondo.}{Il Clan della Montagna Nera fu esiliato nel Vuoto per costruire un portale tecnologico per indebolire le difese che separano il nostro mondo dal Vuoto. Quando avranno finito, Arronax farà il suo trionfale ritorno e rimetterà a posto questo mondo.}{}{43}{}{gf2000 1, qu1016 4, ss 15, ru2104 }
+{271}{Usare Bates nel tuo piano è stato un colpo di genio.}{}{5}{}{273}{ }
+{273}{[Ride.] Dopo tutti quegli anni passati a cercare di architettare una scusa plausibile per esiliare un gruppo di nani, quel giovane sciocco ci inciampa dentro e se ne va con la loro adorata tecnologia! Nemmeno Arronax in persona avrebbe potuto immaginare uno scenario migliore.}{[Ride.] Dopo tutti quegli anni passati a cercare di architettare una scusa plausibile per esiliare un gruppo di nani, quel giovane sciocco ci inciampa dentro e se ne va con la loro adorata tecnologia! Nemmeno Arronax in persona avrebbe potuto immaginare uno scenario migliore.}{}{44}{}{gf1096 1, ru2104 }
+{274}{Grazie per le informazioni, devo andare.}{}{5}{ra -3}{278}{ }
+{275}{Suppongo sia ora che tu mi uccida, adesso?}{}{5}{ra3, ch17}{280}{ }
+{276}{La fuga di Stennar avrebbe potuto compromettere seriamente i vostri piani.}{}{5}{lf17 0}{560}{lf17 1 }
+{277}{Grazie per le informazioni, devo andare.}{}{5}{ra3, ch -16}{278}{ }
+{278}{Se intendi andare incontro al tuo creatore, hai ragione. È ora che tu muoia.}{Se intendi andare incontro al tuo creatore, hai ragione. È ora che tu muoia.}{}{45}{}{ }
+{279}{Prima tu.}{}{5}{}{0}{co }
+{280}{Non così in fretta, ci potrebbe essere un modo in cui potrei essere... persuasa a risparmiarti la vita. [Ti trafigge con uno sguardo ardente.]}{Non così in fretta, ci potrebbe essere un modo in cui potrei essere... persuasa a risparmiarti la vita. [Ti trafigge con uno sguardo ardente.]}{}{46}{}{ }
+{281}{Che intendi?}{}{5}{}{283}{ }
+{283}{[Si avvicina a te finché non è così vicina che puoi sentirle il respiro sul volto.] Ho... bisogno... di qualcosa da te.}{[Si avvicina a te finché non è così vicina che puoi sentirle il respiro sul volto.] Ho... bisogno... di qualcosa da te.}{}{47}{}{ }
+{284}{Stai forse insinuando ciò che penso?}{}{5}{}{287}{ }
+{287}{Un piacere squisito sembra un prezzo accettabile per la tua libertà, non trovi? Dimmi, qual è la tua decisione?}{Un piacere squisito sembra un prezzo accettabile per la tua libertà, non trovi? Dimmi, qual è la tua decisione?}{}{48}{}{ }
+{288}{Sarebbe un piacere "meritarmi" la mia libertà.}{}{5}{}{-25}{re +25 }
+{289}{Non toccherei una lurida sgualdrina come te per salvarmi la vita, svergognata.}{}{5}{}{0}{fl 366 ,co}
+{290}{La bellezza del mio Corvo ti fa vergognare, povero disgraziato.}{}{5}{gf2007 1}{0}{fl 366 ,co}
+{292}{Puoi andare. Per quanto personalmente mi farebbe piacere, non devi tornare. A prescindere dai miei sentimenti personali, sarei costretta a ucciderti.}{Puoi andare. Per quanto personalmente mi farebbe piacere, non devi tornare. A prescindere dai miei sentimenti personali, sarei costretta a ucciderti.}{}{49}{}{gf2008 1 }
+{293}{Ricorderò il nostro incontro. Ti auguro buon viaggio.}{}{5}{}{0}{ }
+{294}{La morte sarebbe stata preferibile a quell'esperienza.}{}{5}{}{0}{fl 366 ,co}
+{295}{Non menti in modo molto convincente. Cosa ti ha fatto credere di potermi ingannare su questa faccenda? Sei qui per mettere alla prova la nostra intelligenza, o desideri semplicemente morire?}{Non menti in modo molto convincente. Cosa ti ha fatto credere di potermi ingannare su questa faccenda? Sei qui per mettere alla prova la nostra intelligenza, o desideri semplicemente morire?}{}{50}{}{ }
+{296}{Sono qui per assicurarmi che non abbiamo a che fare con degli stolti.}{}{5}{}{300}{re -5 }
+{297}{Io qui per capire se tu scema o no.}{}{-4}{}{328}{ }
+{300}{Spero di aver placato i tuoi sciocchi dubbi. Ora sparisci, prima che ti offra una dimostrazione pratica di come un assassino dovrebbe svolgere il proprio lavoro.}{Spero di aver placato i tuoi sciocchi dubbi. Ora sparisci, prima che ti offra una dimostrazione pratica di come un assassino dovrebbe svolgere il proprio lavoro.}{}{51}{}{ }
+{301}{Sono qui per avere informazioni che ci hai tenuto nascoste.}{}{5}{ps-11}{211}{ }
+{302}{Accomodati pure. Ma sarai morta prima ancora di riuscire a toccarmi.}{}{5}{}{0}{co }
+{303}{Sono qui per avere informazioni che ci hai tenuto nascoste.}{}{5}{ps12}{86}{ }
+{304}{Me ne andrò, allora. Buona giornata.}{}{5}{}{0}{ }
+{305}{Non ho tempo per i piagnistei nanici. Credevo che, una volta entrati nella Mano Molocheana, si rinunciasse a ogni altra fedeltà, e alla Mano non dovrebbe importare nulla di dove si trovino quattro miseri nani.}{Non ho tempo per i piagnistei nanici. Credevo che, una volta entrati nella Mano Molocheana, si rinunciasse a ogni altra fedeltà, e alla Mano non dovrebbe importare nulla di dove si trovino quattro miseri nani.}{}{52}{}{ }
+{306}{Pensiamo che il sopravvissuto possa stare cercando di contattarli.}{}{5}{}{196}{ }
+{308}{Usiamo le informazioni in modi che... non puoi nemmeno iniziare a comprendere.}{}{5}{lf3 1}{338}{lf4 1 }
+{310}{Tutto ciò che devi sapere è che facevano parte di un piano più grande che abbiamo messo in moto.}{Tutto ciò che devi sapere è che facevano parte di un piano più grande che abbiamo messo in moto.}{}{53}{}{ }
+{311}{Usare Bates nel tuo piano è stato un colpo di genio.}{}{5}{ps12}{116}{ }
+{312}{Ho bisogno di informazioni più precise di così.}{}{5}{ps-11}{206}{ }
+{315}{[Fa una pausa e ti squadra da capo a piedi, come se ti notasse per la prima volta.] Se posso avere un momento, vorrei parlarti di un'altra faccenda. [Ti trafigge con uno sguardo ardente.]}{[Fa una pausa e ti squadra da capo a piedi, come se ti notasse per la prima volta.] Se posso avere un momento, vorrei parlarti di un'altra faccenda. [Ti trafigge con uno sguardo ardente.]}{}{54}{}{ }
+{316}{Cosa sarebbe?}{}{5}{}{318}{ }
+{318}{Gli uomini con il vero spirito elfico sono così rari di questi tempi... [si avvicina a te finché è così vicina da farti sentire il suo respiro sul viso] Io... ho bisogno... di qualcosa da te.}{Le donne con il vero spirito elfico sono così rare al giorno d'oggi... [si avvicina a te finché non è così vicina che puoi sentirle il respiro sul volto] Ho... bisogno... di qualcosa da te.}{}{55}{}{ }
+{319}{Stai forse insinuando ciò che penso?}{}{5}{}{321}{ }
+{321}{[Inizia ad accarezzarti il braccio in modo seducente.] Non disdegni qualche istante di squisito piacere, vero?}{[Inizia ad accarezzarti il braccio in modo seducente.] Non disdegni qualche istante di squisito piacere, vero?}{}{56}{}{ }
+{322}{Affatto. Sarebbe un piacere accontentarti.}{}{5}{}{-30}{gf2009 1 }
+{323}{Non toccherei una lurida sgualdrina come te per salvarmi la vita, svergognata.}{}{5}{}{366}{fl 366 ,co}
+{324}{La bellezza del mio Corvo ti fa vergognare, povero disgraziato.}{}{5}{gf2007 1}{366}{fl 366 ,co}
+{325}{No, non lo sono. Ma i miei doveri premono, devo rimettermi in cammino.}{}{5}{}{511}{lf8 1, re -10 }
+{328}{[Ti fissa con uno sguardo fulminante.] Che cosa mai ci fa, se posso chiedere, un perfetto idiota a rivolgermi la parola?}{[Ti fissa con uno sguardo fulminante.] Che cosa mai ci fa, se posso chiedere, un perfetto idiota a rivolgermi la parola?}{}{57}{}{ }
+{329}{Uhh... devo trovare nani della Montagna.}{}{-4}{}{331}{ }
+{331}{Vattene subito di qui, idiota. Questa informazione non ti riguarda.}{Vattene subito di qui, idiota. Questa informazione non ti riguarda.}{}{58}{}{ }
+{332}{Ma io dovere trovare Nani di Montagna.}{}{-4}{}{334}{ }
+{333}{E:}{}{1}{}{0}{ }
+{334}{Non te lo ripeterò di lasciare le mie stanze, stolto.}{Non te lo ripeterò di lasciare le mie stanze, stolto.}{}{59}{}{ }
+{335}{Ma io dovere trovare Nani di Montagna.}{}{-4}{}{0}{co }
+{336}{Uh,... io no volevo essere molocheano. Io qui unisco con elfi.}{}{-4}{na -100, gf1096 0}{216}{ }
+{337}{E:}{}{1}{}{0}{ }
+{338}{[Si sporge verso di te mentre intorno a lei sembra crescere un'aura di ostilità.] Il tuo atteggiamento mi turba. Abbiamo trattato con voi in modo aperto e leale, e tu vieni qui a pretendere informazioni superflue e a insultare la mia intelligenza!}{[Si sporge verso di te mentre intorno a lei sembra crescere un'aura di ostilità.] Il tuo atteggiamento mi turba. Abbiamo trattato con voi in modo aperto e leale, e tu vieni qui a pretendere informazioni superflue e a insultare la mia intelligenza!}{}{60}{}{ }
+{339}{È la mia presenza che ti turba. Vedo la bramosia nei tuoi occhi.}{}{5}{}{344}{re -10 }
+{340}{Faccio solo ciò che mi viene ordinato. Preferirei lavorare direttamente per te.}{}{5}{al -10}{216}{ }
+{342}{Manderò qualcun altro per queste risposte, allora. Buona giornata.}{}{5}{}{0}{ }
+{344}{Faresti bene a sparire dalla mia vista prima che ti cavi gli occhi, feccia buona a nulla!}{Faresti bene a sparire dalla mia vista prima che ti cavi gli occhi, feccia buona a nulla!}{}{61}{}{lf11 1 }
+{345}{Non puoi negare i tuoi veri sentimenti.}{}{5}{}{0}{fl 366 ,co}
+{346}{Se la metti così, partirò.}{}{5}{}{0}{ }
+{347}{Ascolta, feccia molocheana, non tollero la tua sciocca boria. Chiedimi quello che ti serve e sparisci di qui.}{Ascolta, feccia molocheana, non tollero la tua sciocca boria. Chiedimi quello che ti serve e sparisci di qui.}{}{62}{}{ }
+{348}{Ho bisogno di tutte le informazioni che ci hai tenuto nascoste.}{}{5}{ps12}{86}{ }
+{349}{Ho bisogno di tutte le informazioni che ci hai tenuto nascoste.}{}{5}{ps-11}{211}{re -5 }
+{350}{Nessuno insulta la Mano Molocheana e campa! Muori, feccia di pagano!}{}{5}{}{0}{co }
+{352}{Farò peggio che prenderti in giro se non te ne vai immediatamente dalla mia presenza, feccia molocheana!}{Farò peggio che prenderti in giro se non te ne vai immediatamente dalla mia presenza, feccia molocheana!}{}{63}{}{ }
+{353}{È difficile essere così altezzosi senza lingua, sgualdrina!}{}{5}{}{0}{co }
+{354}{Partirò, allora.}{}{5}{}{0}{lf11 1 }
+{356}{Non credo che tu comprenda la situazione in cui ti trovi. Dimostra il tuo valore massacrando gli abitanti di Acquachiara, oppure ti abbatterò su due piedi!}{Non credo che tu comprenda la situazione in cui ti trovi. Dimostra il tuo valore massacrando gli abitanti di Acquachiara, oppure ti abbatterò su due piedi!}{}{64}{}{ }
+{357}{Consideralo già fatto. [Verità]}{}{5}{}{239}{gf2003 1, qu1025 2 }
+{358}{Consideralo già fatto. [Menzogna]}{}{5}{}{239}{ }
+{359}{va bene. Io fa. [Menzogna]}{}{-4}{}{239}{ }
+{360}{Non ucciderò mai un innocente. Per fortuna, tu sei ben lontana dall'essere innocente.}{}{5}{}{0}{co }
+{363}{va bene. Io fa. [Verità]}{}{-4}{}{239}{gf2003 1, qu1025 2 }
+{364}{Io uccido te invece.}{}{-4}{}{0}{co }
+{365}{Purtroppo non lo saprai mai, visto che stai per morire!}{Purtroppo non lo saprai mai, visto che stai per morire!}{}{65}{}{ }
+{366}{La tua morte sarà lenta e dolorosa per avermi derisa!}{La tua morte sarà lenta e dolorosa per avermi derisa!}{}{66}{}{ }
+{369}{Spero che la tua visita sia stata proficua e che tu abbia potuto ottenere tutte le informazioni di cui avevi bisogno. [Ti fa l'occhiolino.]}{Spero che la tua visita sia stata proficua e che tu abbia potuto ottenere tutte le informazioni di cui avevi bisogno. [Ti fa l'occhiolino.]}{}{67}{}{ }
+{370}{Sì, sì. È stato alquanto... memorabile. Mi duole dovermi congedare.}{}{5}{}{0}{fl 373}
+{371}{In verità, è stata una totale perdita di tempo, esattamente come te.}{}{5}{}{0}{fl 366 ,co}
+{373}{Addio.}{Addio.}{}{68}{}{ }
+{374}{Credevi forse che stessi scherzando quando ti ho ordinato di non tornare mai più? Ora devo ucciderti!}{Credevi forse che stessi scherzando quando ti ho ordinato di non tornare mai più? Ora devo ucciderti!}{}{69}{}{ }
+{375}{Suppongo che, dal momento che sei qui, la cittadina di Acquachiara non esista più?}{Suppongo che, dal momento che sei qui, la cittadina di Acquachiara non esista più?}{}{70}{}{ }
+{376}{Esatto. Ora, dov'è il Clan della Montagna Nera?}{}{5}{gf2010 1}{385}{qu1025 4 }
+{377}{Uhm, non ancora.}{}{5}{gf2010 0}{380}{lf12 1 }
+{378}{già. Informazioni?}{}{-4}{gf2010 1}{385}{qu1025 4 }
+{379}{uh, no.}{}{-4}{gf2010 0}{380}{lf12 1 }
+{380}{Se torni qui senza aver ucciso tutti in quella maledetta cittadina, morirai. Buona giornata.}{Se torni qui senza aver ucciso tutti in quella maledetta cittadina, morirai. Buona giornata.}{}{71}{}{ }
+{381}{In realtà, sono qui per portarti un messaggio da parte di Raven. Muori, meretrice!}{}{5}{gf2002 1}{0}{co }
+{382}{Ho deciso che sarebbe molto più semplice limitarmi a ucciderti.}{}{5}{}{0}{co }
+{383}{Io ammazza te invece.}{}{-4}{}{0}{ }
+{384}{E:}{}{1}{}{0}{ }
+{385}{Furono esiliati nel Vuoto per costruire un portale tecnologico per indebolire le difese che separano il nostro mondo dal Vuoto. Quando avranno finito, Arronax farà il suo trionfale ritorno e rimetterà a posto questo mondo.}{Furono esiliati nel Vuoto per costruire un portale tecnologico per indebolire le difese che separano il nostro mondo dal Vuoto. Quando avranno finito, Arronax farà il suo trionfale ritorno e rimetterà a posto questo mondo.}{}{72}{}{ss 15, qu1016 4, gf2000 1 }
+{386}{Tu furba. Tu usa Bates.}{}{-4}{}{388}{ }
+{387}{Usare Bates nel tuo piano è stato un colpo di genio.}{}{5}{}{388}{ }
+{388}{[Ride.] Dopo tutti quegli anni passati a cercare di architettare una scusa plausibile per esiliare un gruppo di nani, quel giovane sciocco ci inciampa dentro e se ne va con la loro adorata tecnologia! Nemmeno Arronax in persona avrebbe potuto immaginare uno scenario migliore.}{[Ride.] Dopo tutti quegli anni passati a cercare di architettare una scusa plausibile per esiliare un gruppo di nani, quel giovane sciocco ci inciampa dentro e se ne va con la loro adorata tecnologia! Nemmeno Arronax in persona avrebbe potuto immaginare uno scenario migliore.}{}{73}{}{gf1096 1, ru2104 }
+{389}{Ora che mi hai detto questo, posso sventrarti e guardarti contorcere!}{}{5}{}{0}{fl 366 ,co}
+{390}{C'è nient'altro?}{}{5}{}{488}{ }
+{391}{Che fare ora?}{}{-4}{}{488}{ }
+{392}{La fuga di Stennar avrebbe potuto compromettere seriamente i vostri piani.}{}{5}{lf17 0}{550}{lf17 1 }
+{393}{E:}{}{-4}{}{506}{ }
+{394}{Bene, ora mi metto in cammino.}{}{5}{}{506}{ }
+{395}{G: 1 414, 2 414, 3 414, 5 414, 6 414, 7 424, 8 424, 9 396}{G: 1 414, 2 414, 3 414, 5 414, 6 414, 7 424, 8 424, 9 396}{}{74}{}{ }
+{396}{Che c'è adesso?}{Che c'è adesso?}{}{75}{}{gf2001 1 }
+{397}{Sono venuto a fare rapporto sulle ricerche del sopravvissuto allo schianto del dirigibile.}{}{5}{lf5 0, lf4 0, lf16 0}{55}{ }
+{398}{Sono venuto a parlare della tua bando dei nani.}{}{5}{ra -2, lf13 0, gf1096 0, lf4 0, lf16 0}{146}{lf13 1 }
+{399}{Sono venuto a parlare della tua bando dei nani.}{}{5}{ra 2, lf13 0, gf1096 0, lf4 0, lf16 0}{131}{lf13 1 }
+{402}{Tu bandito nani, vero?}{}{-4}{ra -2, lf13 0, gf1096 0, lf4 0, lf16 0}{146}{lf13 1 }
+{403}{Tu bandito nani, vero?}{}{-4}{ra 2, lf13 0, gf1096 0, lf4 0, lf16 0}{131}{lf13 1 }
+{404}{Io qui per parlare di me... ehm, io dire persona di dirigibile caduto.}{}{-4}{}{55}{ }
+{405}{Non sono con la Mano Molocheana. Sono qui per unormi alla vostra causa.}{}{5}{na -100, gf1096 0}{216}{ }
+{406}{Io no mano. Io qui unisco.}{}{-4}{na -100, gf1096 0}{216}{ }
+{408}{Ho altre domande per te.}{}{5}{qa1026 1}{570}{re-5 }
+{409}{Io avere altre robe da chiederti.}{}{-4}{qa1026 1}{570}{re-5 }
+{410}{State tenendo nascoste alla Mano informazioni vitali...}{}{5}{lf16 1, lf5 1, ps12, lf4 0}{86}{ }
+{412}{E:}{}{-4}{}{0}{ }
+{413}{Molte scuse. Devo congedarmi.}{}{5}{}{0}{ }
+{414}{Perché un semplice gregario della Mano Molochea sta nelle mie stanze a sfoggiare la sua magia?}{Perché una semplice gregaria della Mano Molochea sta nelle mie stanze a sfoggiare la sua magia?}{}{76}{}{gf2001 1 }
+{415}{Chiedo perdono. Sono qui perché ho bisogno di alcune informazioni.}{}{5}{}{40}{ }
+{423}{Molte scuse. Devo congedarmi.}{}{5}{}{0}{ }
+{424}{È consuetudine per gli assassini della Mano Molocheana attirare l'attenzione su di sé con un modo di vestire inappropriato?}{È consuetudine per gli assassini della Mano Molocheana attirare l'attenzione su di sé con un modo di vestire inappropriato?}{}{77}{}{gf2001 1 }
+{425}{Chiedo perdono. Sono qui perché ho bisogno di alcune informazioni.}{}{5}{}{40}{ }
+{426}{Mi dispiace, ma devo fare domanda.}{}{-4}{}{40}{ }
+{432}{E:}{}{-4}{}{0}{ }
+{433}{Molte scuse. Devo congedarmi.}{}{5}{}{0}{ }
+{434}{Sì, che c'è? Sputa il rospo, sono occupata. Ho poco tempo da perdere con mercenari della tua risma.}{Sì, che c'è? Sputa il rospo, sono occupata. Ho poco tempo da perdere con mercenari della tua risma.}{}{78}{}{ }
+{435}{Sono venuto a fare rapporto sulle ricerche del sopravvissuto allo schianto del dirigibile.}{}{5}{lf5 0, lf4 0, lf16 0}{55}{ }
+{436}{Sono venuto a parlare della tua bando dei nani.}{}{5}{ra -2, lf13 0, gf1096 0, lf4 0, lf16 0}{146}{lf13 1 }
+{437}{Sono venuto a parlare della tua bando dei nani.}{}{5}{ra 2, lf13 0, gf1096 0, lf4 0, lf16 0}{131}{lf13 1 }
+{440}{Tu bandito nani, vero?}{}{-4}{ra -2, lf13 0, gf1096 0, lf4 0, lf16 0}{146}{lf13 1 }
+{441}{Tu bandito nani, vero?}{}{-4}{ra 2, lf13 0, gf1096 0, lf4 0, lf16 0}{131}{lf13 1 }
+{442}{Io qui per parlare di me... ehm, io dire persona di dirigibile caduto.}{}{-4}{}{55}{ }
+{443}{Non sono con la Mano Molocheana. Sono qui per unormi alla vostra causa.}{}{5}{na -100, gf1096 0}{216}{ }
+{444}{Io no mano. Io qui unisco.}{}{-4}{na -100, gf1096 0}{216}{ }
+{446}{E:}{}{-4}{}{0}{ }
+{447}{Molte scuse. Devo congedarmi.}{}{5}{}{0}{ }
+{449}{Mi dispiace, tu chi sei?}{Mi dispiace, tu chi sei?}{}{79}{}{ }
+{450}{Non ti ricordi di me?}{}{5}{}{453}{ }
+{451}{Orrenda miserabile! Ti ricorderai di me quando ti strapperò il cuore!}{}{5}{}{0}{co }
+{453}{Oh, sì. Ti ricordo adesso. Abbiamo avuto un piccolo amplesso, non è vero? Qual è il tuo punto?}{Oh, sì. Ti ricordo adesso. Abbiamo avuto un piccolo amplesso, non è vero? Qual è il tuo punto?}{}{80}{}{ }
+{454}{Pensavo che tra noi ci fosse qualcosa di speciale.}{}{5}{}{456}{re -5 }
+{455}{Osi tentare di congedarmi? La pagherai con la vita!}{}{5}{}{0}{co }
+{456}{Non azzardarti mai a pensare che tra noi sia accaduto qualcosa di speciale. Ho fatto uso di te come di centinaia di altri prima di te, per il mio solo piacere e nient'altro. Ora sparisci, mi annoi. Se dovessi mai tornare, ti ucciderò per puro diletto.}{Non azzardarti mai a pensare che tra noi sia accaduto qualcosa di speciale. Ho fatto uso di te come di centinaia di altri prima di te, per il mio solo piacere e nient'altro. Ora sparisci, mi annoi. Se dovessi mai tornare, ti ucciderò per puro diletto.}{}{81}{}{lf14 1 }
+{457}{Mi dispiace, devo ucciderti adesso. Capisci, è una questione di orgoglio.}{}{5}{}{0}{fl 366 ,co}
+{458}{Se la metti così, me ne vado.}{}{5}{}{0}{ }
+{460}{Per favore, liberami... il dolore... ti maledico...}{Per favore, liberami... il dolore... ti maledico...}{}{82}{}{ }
+{461}{Taci. Devo sapere dove si trova il Clan della Montagna Nera.}{}{5}{}{465}{ }
+{463}{Sei libera.}{}{5}{}{0}{ }
+{465}{Il Clan della Montagna Nera è stato esiliato nel Vuoto per creare un cancello tecnologico per indebolire le protezioni che impediscono ad Arronax di tornare. Per favore, il dolore...}{Il Clan della Montagna Nera è stato esiliato nel Vuoto per creare un cancello tecnologico per indebolire le protezioni che impediscono ad Arronax di tornare. Per favore, il dolore...}{}{83}{}{gf2000 1, qu1016 4, ss 15, ru2104 }
+{466}{Rido del tuo dolore. Perché hai ingaggiato la Mano per uccidermi?}{}{5}{}{468}{ }
+{467}{Ti libererò da questo mondo.}{}{5}{}{0}{ }
+{468}{Stennar Tagliapietre è fuggito attraverso il portale per avvertire il mondo dell'imminente ritorno di Arronax. Ci ha trasmesso queste informazioni prima che potessimo fermarlo. Nulla può essere autorizzato a interferire con il ripristino dell'ordine mondiale elfico.}{Stennar Tagliapietre è fuggito attraverso il portale per avvertire il mondo dell'imminente ritorno di Arronax. Ci ha trasmesso queste informazioni prima che potessimo fermarlo. Nulla può essere autorizzato a interferire con il ripristino dell'ordine mondiale elfico.}{}{84}{}{gf2000 1, qu1016 4, ss 15, ru2104 }
+{469}{Sciocca! Stennar non mi ha detto nulla!}{}{5}{}{472}{ }
+{470}{Perché Arronax non è tornato come ha fatto Stennar?}{}{5}{}{475}{ }
+{471}{Libero la tua anima patetica.}{}{5}{}{0}{ }
+{472}{Non può essere... sei venuto a sconfiggerci, eppure non sai nulla?}{Non può essere... sei venuto a sconfiggerci, eppure non sai nulla?}{}{85}{}{ }
+{473}{Semplicemente non mi piaci. Perché Arronax non è tornato come ha fatto Stennar?}{}{5}{}{475}{ }
+{474}{Libero la tua anima patetica.}{}{5}{}{0}{ }
+{475}{Stennar non aveva assolutamente alcuna attitudine magica... era in grado di scivolare attraverso la più piccola apertura senza alcun pericolo per sé... se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe stata una morte atroce...}{Stennar non aveva assolutamente alcuna attitudine magica... era in grado di scivolare attraverso la più piccola apertura senza alcun pericolo per sé... se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe stata una morte atroce...}{}{86}{}{ }
+{476}{Mi piacerebbe restare e torturarti ancora, ma devo andare.}{}{5}{}{0}{ }
+{478}{Ebbene, allora, ti do il benvenuto nella nostra piccola organizzazione. C'è qualcosa che vuoi sapere?}{Ebbene, allora, ti do il benvenuto nella nostra piccola organizzazione. C'è qualcosa che vuoi sapere?}{}{87}{}{ }
+{479}{Dov'è il Clan della Montagna Nera, e perché li avete esiliati?}{}{5}{}{481}{ }
+{480}{Dove stare nani di Montagna Nera?}{}{-4}{}{481}{ }
+{481}{Furono esiliati nel Vuoto per costruire un portale tecnologico per indebolire le difese che separano il nostro mondo dal Vuoto. Quando avranno finito, Arronax farà il suo trionfale ritorno e rimetterà a posto questo mondo.}{Furono esiliati nel Vuoto per costruire un portale tecnologico per indebolire le difese che separano il nostro mondo dal Vuoto. Quando avranno finito, Arronax farà il suo trionfale ritorno e rimetterà a posto questo mondo.}{}{88}{}{qu1016 4, ss 15, ru2104, gf2000 1 }
+{482}{Tu furba. Tu usa Bates.}{}{-4}{}{388}{ }
+{483}{Usare Bates nel tuo piano è stato un colpo di genio.}{}{5}{}{388}{ }
+{488}{Ora che hai dimostrato dedizione alla nostra causa, devi recarti al tempio Panarii a Caladon e parlare con K'an Hua. Lì è conosciuto solo come l'alto sacerdote, ma potrai ottenere udienza da lui usando il suo vero nome. Avrà un incarico per te.}{Ora che hai dimostrato dedizione alla nostra causa, devi recarti al tempio Panarii a Caladon e parlare con K'an Hua. Lì è conosciuto solo come l'alto sacerdote, ma potrai ottenere udienza da lui usando il suo vero nome. Avrà un incarico per te.}{}{89}{}{qu1026 2, gf2029 1, ru2106 }
+{489}{I Panarii? Che cosa c'entrano con tutto questo?}{}{5}{}{496}{ }
+{490}{Pan rie? Che cosa fare loro con questo?}{}{-4}{}{496}{ }
+{496}{Riceverai le risposte alle tue domande da K'an Hua in persona.}{Riceverai le risposte alle tue domande da K'an Hua in persona.}{}{90}{}{ }
+{497}{Grazie per le informazioni. Buona giornata.}{}{5}{ra3, ch16}{315}{ }
+{498}{Grazie per le informazioni. Buona giornata.}{}{5}{ra3, ch-15}{0}{ }
+{499}{Grazie per le informazioni. Buona giornata.}{}{5}{ra -3}{0}{ }
+{500}{Uh, devo assicurarmi che Arronax non provi a uccidermi di nuovo.}{}{5}{}{520}{ }
+{501}{Ora io uccido te, ok?}{}{-4}{}{0}{fl 473 ,co}
+{502}{E:}{}{-4}{}{0}{ }
+{503}{Ormai non puoi più fermarlo! Arronax...}{Ormai non puoi più fermarlo! Arronax...}{}{91}{}{ }
+{506}{Non così in fretta. Ora che ti sei unito a noi, devi recarti al tempio Panarii a Caladon e parlare con K'an Hua. Lì è conosciuto solo come l'alto sacerdote, ma potrai ottenere udienza da lui usando il suo vero nome. Avrà un incarico per te.}{Non così in fretta. Ora che ti sei unito a noi, devi recarti al tempio Panarii a Caladon e parlare con K'an Hua. Lì è conosciuto solo come l'alto sacerdote, ma potrai ottenere udienza da lui usando il suo vero nome. Avrà un incarico per te.}{}{92}{}{qu1026 2, gf2029 1, ru2106 }
+{507}{I Panarii? Che cosa c'entrano con tutto questo?}{}{5}{}{496}{ }
+{508}{perani? Tipi religiosi?}{}{-4}{}{509}{ }
+{509}{Sì, i religiosi, idiota. Ora lasciami in pace.}{Sì, i religiosi, idiota. Ora lasciami in pace.}{}{93}{}{ }
+{510}{E:}{}{1}{}{0}{ }
+{511}{Se non puoi concedermi un po' del tuo 'prezioso' tempo, allora vattene.}{Se non puoi concedermi un po' del tuo 'prezioso' tempo, allora vattene.}{}{94}{}{ }
+{512}{Beh, forse posso dedicarti qualche istante.}{}{5}{ch19}{-30}{gf2009 1 }
+{513}{Beh, forse posso dedicarti qualche istante.}{}{5}{ch-18}{516}{ }
+{514}{Cercavo di risparmiare i tuoi sentimenti, sgualdrina.}{}{5}{}{0}{fl 366 ,co}
+{515}{Le mie più sincere scuse. Buona giornata.}{}{5}{}{0}{ }
+{516}{Non ho più alcun interesse per il tuo tempo, idiota. Vattene via.}{Non ho più alcun interesse per il tuo tempo, idiota. Vattene via.}{}{95}{}{ }
+{517}{Cercavo di risparmiare i tuoi sentimenti, sgualdrina.}{}{5}{}{0}{fl 366 ,co}
+{518}{Le mie più sincere scuse. Buona giornata.}{}{5}{}{0}{ }
+{520}{Non credo che tu debba più preoccuparti di questo, ora che hai giurato di contribuire al suo ritorno.}{Non credo che tu debba più preoccuparti di questo, ora che hai giurato di contribuire al suo ritorno.}{}{96}{}{ }
+{521}{Grazie per le informazioni. Buona giornata.}{}{5}{ra3, ch16}{315}{ }
+{522}{Grazie per le informazioni. Buona giornata.}{}{5}{ra3, ch-15}{0}{ }
+{523}{Grazie per le informazioni. Buona giornata.}{}{5}{ra -3}{0}{ }
+{528}{Unirsi a noi significa seguire gli ordini senza discutere. Tuttavia, per bontà d'animo, ti risponderò solo questa volta. Acquachiara è troppo vicina alle nostre terre, vendono provviste a chi potrebbe voler esplorare zone che non dovrebbe. Nessuno viola le terre degli elfi.}{Unirsi a noi significa seguire gli ordini senza discutere. Tuttavia, per bontà d'animo, ti risponderò solo questa volta. Acquachiara è troppo vicina alle nostre terre, vendono provviste a chi potrebbe voler esplorare zone che non dovrebbe. Nessuno viola le terre degli elfi.}{}{97}{}{ }
+{529}{Sono troppo vicini? Sono dall'altra parte di una catena montuosa!}{}{5}{}{533}{re -10 }
+{530}{Non posso uccidere gente innocente.}{}{5}{}{356}{re -5 }
+{531}{Mi sembra ragionevole. Consideralo fatto. [Verità]}{}{5}{}{239}{gf2003 1, qu1025 2 }
+{532}{Mi sembra ragionevole. Consideralo fatto. [Mentisci]}{}{5}{}{239}{ }
+{533}{[I suoi occhi bruciano d'odio mentre si scaglia contro di te con furia inaspettata.] Ti ho detto di non mettere mai in discussione gli ordini! [Fa un evidente sforzo per ricomporsi.] Se non uccidi tutti ad Acquachiara, ti farò torturare a morte. Lentamente.}{[I suoi occhi bruciano d'odio mentre si scaglia contro di te con furia inaspettata.] Ti ho detto di non mettere mai in discussione gli ordini! [Fa un evidente sforzo per ricomporsi.] Se non uccidi tutti ad Acquachiara, ti farò torturare a morte. Lentamente.}{}{98}{}{ }
+{534}{Mi sembra ragionevole. Consideralo fatto. [Verità]}{}{5}{}{239}{gf2003 1, qu1025 2 }
+{535}{Mi sembra ragionevole. Consideralo fatto. [Mentisci]}{}{5}{}{239}{ }
+{536}{Non ucciderò mai un innocente. Per fortuna, tu sei ben lontana dall'essere innocente.}{}{5}{}{0}{fl 366 ,co}
+{540}{Sapevamo che Stennar avrebbe cercato di contattare Bates, e Bates ha abbastanza ricchezza e potere da crearci problemi. Avrebbe persino potuto comprarsi abbastanza maghi da rinforzare le barriere per gli anni a venire.}{Sapevamo che Stennar avrebbe cercato di contattare Bates, e Bates ha abbastanza ricchezza e potere da crearci problemi. Avrebbe persino potuto comprarsi abbastanza maghi da rinforzare le barriere per gli anni a venire.}{}{99}{}{ }
+{541}{Perché i nani sono stati esiliati nel Vuoto?}{}{5}{lf3 1}{200}{lf4 1, re -5 }
+{542}{Usare Bates nel tuo piano è stato un colpo di genio.}{}{5}{}{116}{ }
+{543}{Perché i nani sono stati esiliati nel Vuoto?}{}{5}{lf3 0}{310}{lf3 1 }
+{545}{Sapevamo che Stennar avrebbe cercato di contattare Bates, e Bates ha abbastanza ricchezza e potere da crearci problemi. Avrebbe persino potuto comprarsi abbastanza maghi da rinforzare le barriere per gli anni a venire. Almeno prima che tu lo uccidessi.}{Sapevamo che Stennar avrebbe cercato di contattare Bates, e Bates ha abbastanza ricchezza e potere da crearci problemi. Avrebbe persino potuto comprarsi abbastanza maghi da rinforzare le barriere per gli anni a venire. Almeno prima che tu lo uccidessi.}{}{100}{}{ }
+{546}{Perché i nani sono stati esiliati nel Vuoto?}{}{5}{lf3 1}{200}{lf4 1, re -5 }
+{547}{Usare Bates nel tuo piano è stato un colpo di genio.}{}{5}{}{116}{ }
+{548}{Perché i nani sono stati esiliati nel Vuoto?}{}{5}{lf3 0}{310}{lf3 1 }
+{550}{Sapevamo che Stennar avrebbe cercato di contattare Bates, e Bates ha abbastanza ricchezza e potere da crearci problemi. Avrebbe persino potuto comprarsi abbastanza maghi da rinforzare le barriere per gli anni a venire.}{Sapevamo che Stennar avrebbe cercato di contattare Bates, e Bates ha abbastanza ricchezza e potere da crearci problemi. Avrebbe persino potuto comprarsi abbastanza maghi da rinforzare le barriere per gli anni a venire.}{}{101}{}{ }
+{551}{Perché Arronax non è ancora tornato? Stennar ce l'ha fatta ad attraversare.}{}{5}{}{554}{ }
+{554}{Stennar non aveva alcuna attitudine magica. Poteva scivolare attraverso la più piccola apertura senza alcun pericolo per sé. Se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe... stata una morte atroce, per usare un eufemismo.}{Stennar non aveva alcuna attitudine magica. Poteva scivolare attraverso la più piccola apertura senza alcun pericolo per sé. Se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe... stata una morte atroce, per usare un eufemismo.}{}{102}{}{ru2105, gf2000 1 }
+{555}{C'è nient'altro?}{}{5}{}{488}{ }
+{556}{Ora che mi hai detto questo, posso sventrarti e guardarti contorcere!}{}{5}{}{0}{fl 366 ,co}
+{557}{Bene, ora mi metto in cammino.}{}{5}{}{506}{ }
+{560}{Sapevamo che Stennar avrebbe cercato di contattare Bates, e Bates ha abbastanza ricchezza e potere da crearci problemi. Avrebbe persino potuto comprarsi abbastanza maghi da rinforzare le barriere per gli anni a venire.}{Sapevamo che Stennar avrebbe cercato di contattare Bates, e Bates ha abbastanza ricchezza e potere da crearci problemi. Avrebbe persino potuto comprarsi abbastanza maghi da rinforzare le barriere per gli anni a venire.}{}{103}{}{ }
+{561}{Perché Arronax non è ancora tornato? Stennar ce l'ha fatta ad attraversare.}{}{5}{}{564}{ }
+{564}{Stennar non aveva alcuna attitudine magica. Poteva scivolare attraverso la più piccola apertura senza alcun pericolo per sé. Se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe... stata una morte atroce, per usare un eufemismo.}{Stennar non aveva alcuna attitudine magica. Poteva scivolare attraverso la più piccola apertura senza alcun pericolo per sé. Se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe... stata una morte atroce, per usare un eufemismo.}{}{104}{}{ru2105, gf2000 1 }
+{565}{Grazie per le informazioni, devo andare.}{}{5}{ra -3}{278}{ }
+{566}{Suppongo sia ora che tu mi uccida, adesso?}{}{5}{ra3, ch17}{280}{ }
+{567}{Grazie per le informazioni, devo andare.}{}{5}{ra3, ch -16}{278}{ }
+{570}{Ti ho detto di andare a Caladon e parlare con K'an Hua. Non ho altro da discutere con te. Addio.}{Ti ho detto di andare a Caladon e parlare con K'an Hua. Non ho altro da discutere con te. Addio.}{}{105}{}{ }

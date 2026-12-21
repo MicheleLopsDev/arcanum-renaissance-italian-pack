@@ -1,0 +1,83 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, buon elfo. Posso chiedervi chi siete?}{}{5}{me 0, re 41}{27}{lf1 1}
+{3}{Salute, Ellumyn. Posso disturbarvi per un istante?}{}{5}{me 1, re 41}{70}{}
+{4}{Signore! Credo di non aver mai sentito un elfo usare un simile linguaggio!}{}{5}{me 0, re -40}{11}{lf1 1}
+{5}{Ellumyn! Ho forse fatto qualcosa per offendervi?}{}{5}{me 1, re -40}{11}{}
+{7}{Ciao! Chi essere tu?}{}{-4}{me 0}{27}{lf1 1}
+{8}{Ehi Luni! Tu parla con me...?}{}{-4}{me 1}{70}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Molti sono coloro che giungono tra gli alberi di Qintarra, ma nessuno la cui presenza mi disgusta a tal punto. Vattene!}{Molti sono coloro che giungono tra gli alberi di Qintarra, ma nessuno la cui presenza mi disgusta a tal punto. Vattene!}{}{}{}{}
+{12}{Nobile elfo! Non possiamo elevarci al di sopra di questi meschini rancori?}{}{5}{me 0}{23}{re +10}
+{13}{Ti prego, Ellumyn. Avrei pensato fossimo al di sopra di queste cose...}{}{5}{me 1}{23}{re +10}
+{14}{Ripetilo e verrai scagliato giù da questi alberi...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{Non credo di avervi sentito bene, signore. [Vi sovrasta, pericolosamente calmo.] Noi elfi amiamo la pace, ma non tollererò di essere trattato senza rispetto nella mia stessa casa. Ci siamo intesi?}{Non credo di avervi sentito bene, madama. [Vi sovrasta, pericolosamente calmo.] Noi elfi amiamo la pace, ma non tollererò di essere trattato senza rispetto nella mia stessa casa. Ci siamo intesi?}{}{}{}{}
+{17}{Certamente, signore. Non intendevo recare offesa. Le mie più UMILI scuse...}{}{5}{}{23}{re +10}
+{18}{Spero proprio che sappiate volare, elfo...}{}{5}{ra -3}{}{co, fl 21}
+{19}{Spero proprio che sappiate volare, "fratello" elfico...}{}{5}{ra 3}{}{co, fl 21}
+{20}{E:}{}{5}{}{0}{}
+{21}{Qintarra possiede bellezza, ma anche morte. Addio, sciocco...}{Qintarra possiede bellezza, ma anche morte. Addio, sciocco...}{}{}{}{}
+{23}{[L'elfo riflette sulle vostre parole, poi sorride.] Sì, la ragione è sempre la via migliore da seguire. Perdonate le mie parole, amico. Perfino noi elfi abbiamo i nostri momenti di debolezza...}{[L'elfo riflette sulle vostre parole, poi sorride.] Sì, la ragione è sempre la via migliore da seguire. Perdonate le mie parole, amico. Perfino noi elfi abbiamo i nostri momenti di debolezza...}{}{}{}{}
+{24}{Naturalmente. Tutto perdonato. Posso chiedere chi siete?}{}{5}{me 0}{27}{re +5}
+{25}{Non c'è bisogno di scuse, Ellumyn. Avete un momento?}{}{5}{me 1}{70}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Come la maggior parte degli elfi, porto un nome molto lungo. Ma nella vostra lingua, vengo chiamato Ellumyn...}{Come la maggior parte degli elfi, porto un nome molto lungo. Ma nella vostra lingua, vengo chiamato Ellumyn...}{}{}{}{}
+{28}{Un piacere, Ellumyn. Posso chiedervi di cosa vi occupate qui a Qintarra?}{}{5}{}{33}{}
+{30}{Ciao Luni! Tu che fa qui in città alberi?}{}{-4}{}{33}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Sono un artigiano, buon signore. Lavoro il legno e il metallo per creare oggetti di magia... armi e talismani, e di tanto in tanto qualche gioiello decorativo. Tutti noi facciamo la nostra parte qui a Qintarra, e questa è la mia...}{Sono un artigiano, signora. Lavoro il legno e il metallo per creare oggetti di magia... armi e talismani, e di tanto in tanto qualche gioiello decorativo. Tutti noi facciamo la nostra parte qui a Qintarra, e questa è la mia...}{}{}{}{}
+{34}{Vedo bene da dove prendete il legno, ma dove vi procurate il metallo?}{}{5}{}{40}{}
+{37}{Io vede tanto legno, ma tu dove prende metallo, Luni?}{}{-4}{}{40}{}
+{38}{B:}{}{1}{}{}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Beh... ho molti fornitori. Facciamo spesso affari ad Acquachiara quando se ne presenta la necessità. Ma, ultimamente, ho esaurito il mithril. Se sapete qualcosa di questo metallo, sapete che è raro. Ho difficoltà a trovare una nuova fonte e molti dei miei oggetti sono incompleti senza di esso...}{Beh... ho molti fornitori. Facciamo spesso affari ad Acquachiara quando se ne presenta la necessità. Ma, ultimamente, ho esaurito il mithril. Se sapete qualcosa di questo metallo, sapete che è raro. Ho difficoltà a trovare una nuova fonte e molti dei miei oggetti sono incompleti senza di esso...}{}{}{}{}
+{41}{Cos'è il mithril? Perché non potete usare metalli normali, come il ferro?}{}{5}{}{46}{}
+{42}{Uh... quale mi-t-t-ril...?}{}{-4}{}{46}{}
+{43}{Interessante... mi capita proprio di avere del mithril qui con me...}{}{5}{in 5638}{105}{}
+{44}{Io preso mithril! Io preso mithril!}{}{-4}{in 5638}{105}{}
+{46}{Il mithril è un tipo di metallo molto speciale. È molto leggero e molto resistente... ma le sue proprietà più interessanti riguardano la magia. Sebbene non sia intrinsecamente magico, il mithril è assai propizio alla magia e a trattenere gli incantesimi magici. Non c'è niente di simile...}{Il mithril è un tipo di metallo molto speciale. È molto leggero e molto resistente... ma le sue proprietà più interessanti riguardano la magia. Sebbene non sia intrinsecamente magico, il mithril è assai propizio alla magia e a trattenere gli incantesimi magici. Non c'è niente di simile...}{}{}{}{}
+{47}{Capisco. Forse potrei aiutarvi a ottenerne altro...?}{}{5}{}{60}{re +5}
+{48}{Dove potrei trovare un po' di questo mithril?}{}{5}{}{54}{}
+{50}{Forse io trovo te un po' di mi-t-t-ril!}{}{-4}{}{60}{re +5}
+{51}{Uh... dove sta mi-t-t-ril...?}{}{-4}{}{54}{}
+{52}{K:}{}{1}{}{70}{}
+{54}{L'unico posto in cui so che potreste trovare del mithril sono le grotte del Clan della Ruota. Solo lì lo estraggono ancora, e so che ne hanno in abbondanza.}{L'unico posto in cui so che potreste trovare del mithril sono le grotte del Clan della Ruota. Solo lì lo estraggono ancora, e so che ne hanno in abbondanza.}{}{}{}{}
+{55}{Capisco. Forse potrei aiutarvi a ottenerne altro...?}{}{5}{}{60}{}
+{56}{Dove si trovano le grotte del Clan della Ruota?}{}{5}{}{97}{}
+{57}{Forse io aiuto, Matto!}{}{-4}{}{60}{}
+{58}{Uh... a me non piace questo. Cia-ciao!}{}{-4}{}{0}{}
+{60}{Hmmm. Sì... vi sarei molto grato per il vostro aiuto. Se riusciste a trovare le caverne del Clan della Ruota e a portarmi del mithril, sarei disposto a darvi uno degli archi di mia fattura. Si dice che non ve ne siano di migliori a Qintarra...}{Hmmm. Sì... vi sarei molto grato per il vostro aiuto. Se riusciste a trovare le caverne del Clan della Ruota e a portarmi del mithril, sarei disposto a darvi uno degli archi di mia fattura. Si dice che non ve ne siano di migliori a Qintarra...}{}{}{}{qu1077 1}
+{61}{Lo farò e tornerò...}{}{5}{}{66}{qu1077 2}
+{62}{Forse. Ti auguro una buona giornata...}{}{5}{}{0}{}
+{63}{Uh... va bene! Io fa!}{}{-4}{}{66}{qu1077 2}
+{64}{Uh... noi parla dopo...}{}{-4}{}{0}{}
+{66}{Splendido, buon signore. Attenderò con ansia il vostro ritorno...}{Splendido, signora. Attenderò con ansia il vostro ritorno...}{}{}{}{}
+{67}{E:}{}{1}{}{0}{}
+{70}{Certo. Di cosa hai bisogno...?}{Certo. Di cosa hai bisogno...?}{}{}{}{}
+{71}{B:}{}{1}{}{}{}
+{72}{Cosa fate da queste parti, Ellumyn...?}{}{5}{qu1077 0, ni 5638}{33}{}
+{73}{Potrei riuscire a procurarvi un po' di mithril...}{}{5}{qu1077 1, ni 5638}{60}{}
+{74}{Dove si trovano le grotte del Clan della Ruota?}{}{5}{qu1077 1, ni 5638}{97}{}
+{75}{Non sono ancora riuscito a procurarvi del mithril...}{}{5}{qu1077 2, ni 5638}{85}{}
+{76}{Ho trovato del mithril... facciamo uno scambio per l'arco...}{}{5}{qa1077 1, qb1077 3,  in 5638}{90}{in 5638}
+{79}{Cosa tu fai qui, Matto?}{}{-4}{qu1077 0, ni 5638}{33}{}
+{80}{Forse io prendo te un po' di mi-t-r-r-al, Matto?}{}{-4}{qu1077 1, ni 5638}{60}{}
+{81}{Io ancora non preso niente mith-r-r-al...}{}{-4}{qu1077 2, ni 5638}{85}{}
+{82}{Io preso mithril! Io preso mithril! Io scambia con te per arco...}{}{-4}{qa1077 1, qb1077 3,  in 5638}{90}{in 5638}
+{83}{E:}{}{1}{}{0}{}
+{85}{Apprezzerei molto se ne trovassi un po' il prima possibile...}{Apprezzerei molto se ne trovassi un po' il prima possibile...}{}{}{}{}
+{86}{K:}{}{1}{}{70}{}
+{87}{E:}{}{1}{}{0}{}
+{90}{È notevole, amico mio. I nani del Clan della Ruota sono a dir poco solitari... dovete essere davvero una persona eccezionale per aver guadagnato la loro fiducia. Ecco, prendete questo arco come pagamento. Siete il benvenuto nella mia bottega in qualsiasi momento...}{È notevole, amico mio. I nani del Clan della Ruota sono a dir poco solitari... dovete essere davvero una persona eccezionale per aver guadagnato la loro fiducia. Ecco, prendete questo arco come pagamento. Siete il benvenuto nella mia bottega in qualsiasi momento...}{}{}{}{qu1077 4, in -2014}
+{91}{K:}{}{1}{}{70}{}
+{92}{E:}{}{1}{}{0}{}
+{97}{Se lo sapevo, non credi che ne avrei già comprato un po'? [L'elfo ride melodiosamente.] Ora vedi la mia situazione, signore. Non solo ho bisogno di mithril, ma devo anche scoprire dove trovarlo...}{Se lo sapevo, non credi che ne avrei già comprato un po'? [L'elfo ride melodiosamente.] Ora vedi la mia situazione, signora. Non solo ho bisogno di mithril, ma devo anche scoprire dove trovarlo...}{}{}{}{}
+{98}{Capisco. Forse potrei aiutarvi a ottenerne altro...?}{}{5}{}{60}{re +5}
+{101}{Forse io trovo te un po' di mi-t-t-ril!}{}{-4}{}{60}{re +5}
+{102}{K:}{}{1}{}{70}{}
+{103}{E:}{}{1}{}{0}{}
+{105}{Davvero? L'unico posto che conosco per procurarmi del mithril sono le grotte del Clan della Ruota. Ben fatto. Offro in cambio un arco magico, se siete disposto a privarvene...}{Davvero? L'unico posto che conosco per procurarmi del mithril sono le grotte del Clan della Ruota. Ben fatto. Offro in cambio un arco magico, se siete disposto a privarvene...}{}{}{}{qu1077 1}
+{106}{Certamente... ecco a voi...}{}{5}{}{90}{qu1077 2, in 5638}
+{107}{Forse... ne parleremo più tardi. Ho qualche altra domanda...}{}{5}{}{70}{}
+{108}{Sì! Scambio per arco!}{}{-4}{}{90}{qu1077 2, in 5638}
+{109}{Uh... forse. Altre domande!}{}{-4}{}{70}{}

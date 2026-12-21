@@ -1,0 +1,77 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saluti, signore. Posso chiedervi chi siete?}{}{5}{me 0, re 41}{36}{lf1 1}
+{3}{Salve, Kendrick. Posso abusare della tua cortesia per un momento?}{}{5}{me 1, re 41}{41}{}
+{4}{Signore! Ci siamo incontrati appena adesso! Dove sono le vostre buone maniere?}{}{5}{me 0, re -40}{12}{}
+{5}{Signor Wales! Perché mi trattate così?}{}{5}{me 1, re -40}{12}{}
+{7}{Ciao! Io chiede chi tu sei?}{}{-4}{me 0}{36}{}
+{8}{Salve Kennick! Posso farti qualche domanda?}{}{-4}{me 1}{41}{}
+{9}{E:}{}{1}{}{0}{}
+{12}{Semplicemente non riesco a sopportare la tua vista, signore. Per favore, lascia questa casa immediatamente!}{Semplicemente non riesco a sopportare la tua vista, signora. Per favore, lascia questa casa immediatamente!}{}{}{}{}
+{13}{Scusa? Sei del tutto sicuro di questa opinione, signore...?}{}{5}{ch 15}{31}{}
+{14}{Signore! Mi scuso per il disturbo. Non possiamo parlare per un momento...?}{}{5}{me 0}{26}{re +15}
+{15}{Signor Wales! Pensavo che io e lei fossimo amici!}{}{5}{me 1}{26}{re +15}
+{16}{Non parlerei in quel modo con me se fossi in te, amico...}{}{5}{}{19}{re -5}
+{17}{E:}{}{5}{}{0}{}
+{19}{Davvero? Come se me ne importasse qualcosa della tua opinione, signore! Sei uno spreco della mia stessa saliva!}{Davvero? Come se me ne importasse qualcosa della tua opinione, signora! Sei uno spreco della mia stessa saliva!}{}{}{}{}
+{20}{Hai ragione. Ti prego, abbi pietà di me...}{}{5}{}{26}{re +15}
+{21}{Capisco. Le tue viscere saranno uno spreco ancora maggiore, gnomo...}{}{5}{}{}{co, fl 24}
+{22}{E:}{}{5}{}{0}{}
+{24}{Ha! All'attacco allora, cretino!}{Ha! All'attacco allora, sgualdrina traditrice!}{}{}{}{}
+{26}{[Ti scruta con astuzia.] Suppongo di poter essere convinto a tollerarti per un momento o due. Purché tu sappia stare al tuo posto...}{[Ti scruta con astuzia.] Suppongo di poter essere convinto a tollerarti per un momento o due. Purché tu sappia stare al tuo posto...}{}{}{}{}
+{27}{Grazie infinite. Posso chiedere chi sei?}{}{5}{me 0}{36}{re +5}
+{28}{Sei così comprensivo, Kendrick. Hai un momento?}{}{5}{me 1}{41}{}
+{29}{E:}{}{1}{}{0}{}
+{31}{[Il gentiluomo sembra vederti sotto una nuova luce.] Ah! Le mie più sincere scuse, buon signore! Non avevo idea che foste un tale esordiente! Perdonatemi, vi prego!}{[Il gentiluomo sembra vederti sotto una nuova luce.] Ah! Le mie più sincere scuse, signora! Non avevo idea che foste una donna di così evidente buona educazione! Perdonatemi, vi prego!}{}{}{}{}
+{32}{Comprendo perfettamente. Posso chiedere chi sei?}{}{5}{me 0}{36}{}
+{33}{Dimentichiamo che sia successo, Kendrick. Posso parlarti un momento?}{}{5}{me 1}{41}{}
+{34}{E:}{}{1}{}{0}{}
+{36}{Il mio nome è, uh... Kendrick Wales, dotto studioso e autore. E tu chi sei?}{Il mio nome è, uh... Kendrick Wales, dotto studioso e autore. E tu chi sei?}{}{}{}{}
+{37}{Sono @PCNAME@. Potrei farvi qualche domanda?}{}{5}{}{41}{}
+{38}{Salve! Io @PCNAME@! Posso farti qualche domanda?}{}{-4}{}{41}{}
+{39}{E:}{}{1}{}{0}{}
+{41}{Certamente...}{Certamente...}{}{}{}{}
+{42}{Hai detto di essere uno studioso? Cosa studi, signore?}{}{5}{lf1 0}{50}{}
+{43}{Di cosa hai detto che parla il tuo libro, Kendrick?}{}{5}{lf1 1}{55}{}
+{44}{Kendrick, devo parlarti di T'sen-Ang...}{}{5}{ss 12}{70}{}
+{45}{Chi ti ha detto che Victor Misk aveva una copia di quel libro, Kendrick?}{}{5}{qa1052 1}{79}{}
+{46}{Uh... cosa fai, Kennick?}{}{-4}{}{50}{}
+{47}{Kennick! Mi serve aiuto per trovare Tenang!}{}{-4}{ss 12}{70}{}
+{48}{E:}{}{1}{}{0}{}
+{50}{Io? Oh, mi diletto qua e là nella storia elfica. Ho insegnato in varie università quando ero più giovane, ma negli ultimi 5 anni non ho lavorato ad altro che al mio primo libro. È appena andato in stampa!}{Io? Oh, mi diletto qua e là nella storia elfica. Ho insegnato in varie università quando ero più giovane, ma negli ultimi 5 anni non ho lavorato ad altro che al mio primo libro. È appena andato in stampa!}{}{}{}{}
+{51}{Davvero? Di cosa parla?}{}{5}{}{55}{lf1 1}
+{52}{Eh? Hai scritto un libro?}{}{-4}{}{55}{lf1 1}
+{53}{E:}{}{1}{}{0}{}
+{55}{Beh, non dovrei proprio parlarne. Ma posso dirti che s'intitola "La Maledizione di T'sen-Ang" e dovrebbe essere disponibile per l'acquisto da un giorno all'altro! Non sono tipo da vantarmi, ma devo ammettere che è un capolavoro! Un vero esempio di ricerca accademica!}{Beh, non dovrei proprio parlarne. Ma posso dirti che s'intitola "La Maledizione di T'sen-Ang" e dovrebbe essere disponibile per l'acquisto da un giorno all'altro! Non sono tipo da vantarmi, ma devo ammettere che è un capolavoro! Un vero esempio di ricerca accademica!}{}{}{}{}
+{56}{Non puoi dirmi nulla a riguardo, Kendrick?}{}{5}{ss -11}{62}{}
+{57}{È interessante... sto cercando T'sen-Ang...}{}{5}{ss 12}{70}{}
+{58}{Uh... eh?}{}{-4}{ss -11}{66}{}
+{59}{Ehi! Devo trovare Tenang!}{}{-4}{ss 12}{70}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{}{}{}{}{}{}
+{62}{Scusa, vecchio mio. Sono sotto contratto e non posso rivelare assolutamente nulla al riguardo. Sono sicuro che lo vedrai in tutte le migliori librerie da un giorno all'altro. Dovrai solo aspettare fino ad allora...}{Scusa, signora. Sono sotto contratto e non posso rivelare assolutamente nulla al riguardo. Sono sicuro che lo vedrai in tutte le migliori librerie da un giorno all'altro. Dovrai solo aspettare fino ad allora...}{}{}{}{}
+{63}{Capisco. Potrei farti qualche altra domanda?}{}{5}{}{41}{}
+{64}{E:}{}{1}{}{0}{}
+{66}{[Ride.] Non molto brillante, vero amico mio? Va bene... il libro sarà probabilmente un po' troppo pesante per te, comunque. Forse faresti meglio a preoccuparti delle cose più semplici...}{[Ride.] Non molto brillante, vero amico mio? Va bene... il libro sarà probabilmente un po' troppo pesante per te, comunque. Forse faresti meglio a preoccuparti delle cose più semplici...}{}{}{}{}
+{67}{Uh... altre domande?}{}{-4}{}{41}{}
+{68}{E:}{}{1}{}{0}{}
+{70}{Cosa potresti mai volere da quel luogo spaventoso? Ti consiglio di non fare troppe domande al riguardo... brutte cose tendono ad accadere a chi lo fa.}{Cosa potresti mai volere da quel luogo spaventoso? Ti consiglio di non fare troppe domande al riguardo... brutte cose tendono ad accadere a chi lo fa.}{}{}{}{}
+{71}{Devo proprio trovarlo. Sai dove si trova?}{}{5}{}{74}{}
+{72}{Devo ancora andare lì! Mi aiuti?}{}{-4}{}{74}{}
+{74}{Non hai letto il mio libro? Il punto è che NESSUNO sa dove si trovi! Si suppone ci sia una mappa del luogo in "Orrore tra gli Elfi Scuri", ma l'unica copia rimasta è in mano a Victor Misk, il collezionista di libri di Caladon! Se vuoi trovare T'sen-Ang, faresti meglio ad andare a parlare con lui...}{Non hai letto il mio libro? Il punto è che NESSUNO sa dove si trovi! Si suppone ci sia una mappa del luogo in "Orrore tra gli Elfi Scuri", ma l'unica copia rimasta è in mano a Victor Misk, il collezionista di libri di Caladon! Se vuoi trovare T'sen-Ang, faresti meglio ad andare a parlare con lui...}{}{}{}{}
+{75}{Capisco. Potrei farti qualche altra domanda?}{}{5}{}{41}{}
+{76}{Uh... d'accordo! Altre domande?}{}{-4}{}{41}{}
+{77}{E:}{}{1}{}{0}{}
+{79}{[Ti guarda con sospetto.] Perché vuoi saperlo?}{[Ti guarda con sospetto.] Perché vuoi saperlo?}{}{}{}{}
+{80}{Ho i miei motivi. Ora, chi era?}{}{5}{}{82}{}
+{82}{[Il suo volto si fa di pietra.] Non ti aspetti che io riveli le mie fonti, vero? Pensi che violerei la mia integrità giornalistica? Sono affari miei, e non ne parlerò oltre...}{[Il suo volto si fa di pietra.] Non ti aspetti che io riveli le mie fonti, vero? Pensi che violerei la mia integrità giornalistica? Sono affari miei, e non ne parlerò oltre...}{}{}{}{}
+{83}{Capisco. Qualche altra domanda...}{}{5}{}{41}{}
+{84}{Forse non capisci. Non sto chiedendo, Kendrick...}{}{5}{}{87}{re -5}
+{85}{E:}{}{1}{}{0}{}
+{87}{Non minacciarmi, signore! Farò arrivare le autorità qui in un batter d'occhio! Non lo dirò un'altra volta... nulla in questo mondo potrebbe indurmi a tradire quella fiducia. Siamo perfettamente d'accordo su questo, signore?}{Non minacciarmi, signora! Farò arrivare le autorità qui in un batter d'occhio! Non lo dirò un'altra volta... nulla in questo mondo potrebbe indurmi a tradire quella fiducia. Siamo perfettamente d'accordo su questo, signora?}{}{}{}{}
+{88}{Capisco. Allora ho qualche altra domanda...}{}{5}{}{41}{}
+{89}{Sono chiaro in questo... o me lo dici, o morirai rimpiangendo di non averlo fatto.}{}{5}{}{92}{re -10}
+{90}{E:}{}{1}{}{0}{}
+{92}{[Si alza, con risolutezza.] Non lo farò, signore. Fa' il tuo peggio!}{[Si alza, con risolutezza.] Non lo farò, signora. Fa' il tuo peggio!}{}{}{}{}
+{93}{Va bene. Qualche altra domanda...}{}{5}{}{41}{}
+{94}{Allora sarà morte, vecchio.}{}{5}{}{}{co, fl 24}
+{95}{E:}{}{5}{}{0}{}

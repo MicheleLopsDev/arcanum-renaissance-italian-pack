@@ -1,0 +1,84 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{B:}{}{1}{ta -69, ma -69}{69}{}
+{3}{T:9}{}{1}{ta -69, ma -69}{69}{}
+{4}{Che genere di merce trattate qui?}{}{5}{re 41}{78}{}
+{5}{Che c'hai?}{}{-4}{re 41}{78}{}
+{6}{Questo era fuori luogo.}{}{5}{re -40, ta -69, ma -69}{74}{}
+{7}{Possiamo fare affari?}{}{5}{re 41, me0, ma 70}{27}{}
+{8}{E stato scortese. ...Possiamo fare affari?}{}{5}{re -40, me0, ma 70}{38}{}
+{9}{Possiamo fare affari?}{}{5}{re 41, me1, ma 70}{33}{}
+{10}{E stato scortese. ...Possiamo fare affari?}{}{5}{re -40, me1, ma 70}{44}{}
+{11}{Possiamo fare affari?}{}{5}{re 41, me0, ta 70}{48}{}
+{12}{E stato scortese. ...Possiamo fare affari?}{}{5}{re -40, me0, ta 70}{54}{}
+{13}{Possiamo fare affari?}{}{5}{re 41, me1, ta 70}{59}{}
+{14}{E stato scortese. ...Possiamo fare affari?}{}{5}{re -40, me1, ta 70}{65}{}
+{15}{Che cattivo.}{}{-4}{re -40, ta -69, ma -69}{74}{}
+{16}{Noi scambiare cose.}{}{-4}{re 41, me0, ma 70}{27}{}
+{17}{Che cattivo. Uh... Noi scambiare roba.}{}{-4}{re -40, me0, ma 70}{38}{}
+{18}{Noi scambiare cose.}{}{-4}{re 41, me1, ma 70}{33}{}
+{19}{Che cattivo. Uh... Noi scambiare roba.}{}{-4}{re -40, me1, ma 70}{44}{}
+{20}{Noi scambiare cose.}{}{-4}{re 41, me0, ta 70}{48}{}
+{21}{Che cattivo. Uh... Noi scambiare roba.}{}{-4}{re -40, me0, ta 70}{54}{}
+{22}{Uh... Noi scambiare roba.}{}{-4}{re 41, me1, ta 70}{59}{}
+{23}{Che cattivo. Uh... Noi scambiare roba.}{}{-4}{re -40, me1, ta 70}{65}{}
+{24}{Sono qui per ritirare qualcosa per Jongle Dunne...}{}{1}{qu1058 2, lf1 0}{85}{lf1 1}
+{25}{E:}{}{1}{}{0}{}
+{27}{Ehi! Sei un vero prodigio della magia, vero? Non se ne vedono molti come te da queste parti. Piacere di conoscerti. Cosa posso fare per te?}{Ehi! Sei un vero prodigio della magia, vero? Non se ne vedono molti come te da queste parti. Piacere di conoscerti. Cosa posso fare per te?}{}{}{}{}
+{28}{T:9}{}{1}{}{69}{}
+{29}{Che genere di merce trattate qui?}{}{5}{}{78}{}
+{30}{Che c'hai?}{}{-4}{}{78}{}
+{31}{B:}{}{1}{}{69}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{È un piacere rivederti, @pcname@. Cosa posso darti?}{È un piacere rivederti, @pcname@. Cosa posso darti?}{}{}{}{}
+{34}{T:9}{}{1}{}{69}{}
+{35}{B:}{}{1}{}{69}{}
+{36}{C:}{}{1}{}{69}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{Ehi! Siete un grande mago, non e vero? Scusate per quel commento... Da queste parti non ne vediamo molti come voi. Cosa posso fare per voi?}{Ehi! Siete un grande mago, non e vero? Scusate per quel commento... Da queste parti non ne vediamo molti come voi. Cosa posso fare per voi?}{}{}{}{}
+{39}{T:9}{}{1}{}{69}{}
+{40}{Che genere di merce trattate qui?}{}{5}{}{78}{}
+{41}{Che c'hai?}{}{-4}{}{78}{}
+{42}{B:}{}{1}{}{69}{}
+{43}{E:}{}{1}{}{0}{}
+{44}{Oh! Scusate per quello @pcname@... Immagino che il pregiudizio sia radicato da queste parti, sapete? Cosa posso procurarvi?}{Oh! Scusate per quello @pcname@... Immagino che il pregiudizio sia radicato da queste parti, sapete? Cosa posso procurarvi?}{}{}{}{}
+{45}{T:9}{}{1}{}{69}{}
+{46}{B:}{}{1}{}{69}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Ehi! Sei uno di quei tipi svegli della tecnologia, vero? Non ne capitano molti come te da queste parti. Cosa posso fare per te?}{Ehi! Sei una di quelle tipe sveglie della tecnologia, vero signora? Non ne capitano molte come te da queste parti. Cosa posso fare per te?}{}{}{}{}
+{49}{T:9}{}{1}{}{69}{}
+{50}{Che genere di merce trattate qui?}{}{5}{}{78}{}
+{51}{Che c'hai?}{}{-4}{}{78}{}
+{52}{B:}{}{1}{}{69}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{È un piacere rivederti, @pcname@. Cosa posso darti?}{È un piacere rivederti, @pcname@. Cosa posso darti?}{}{}{}{}
+{55}{T:9}{}{1}{}{69}{}
+{56}{B:}{}{1}{}{69}{}
+{57}{C:}{}{1}{}{69}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{Ehi! Siete uno di quei tipi in gamba con la tecnologia, vero? Scusate per quel commento... Da queste parti non ne vediamo molti come voi. Cosa posso fare per voi?}{Ehi! Siete una di quelle tipe in gamba con la tecnologia, non e vero signora? Scusate per quel commento... Da queste parti non ne vediamo molte come voi. Cosa posso fare per voi?}{}{}{}{}
+{60}{T:9}{}{1}{}{69}{}
+{61}{Che genere di merce trattate qui?}{}{5}{}{78}{}
+{62}{Che c'hai?}{}{-4}{}{78}{}
+{63}{B:}{}{1}{}{69}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Oh! Scusate per quello @pcname@... Immagino che il pregiudizio sia radicato da queste parti, sapete? Cosa posso procurarvi?}{Oh! Scusate per quello @pcname@... Immagino che il pregiudizio sia radicato da queste parti, sapete? Cosa posso procurarvi?}{}{}{}{}
+{66}{T:9}{}{1}{}{69}{}
+{67}{B:}{}{1}{}{69}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Volete qualcos'altro?}{Volete qualcos'altro?}{}{}{}{}
+{70}{T:9}{}{1}{}{69}{}
+{71}{C:}{}{1}{}{69}{}
+{72}{B:}{}{1}{}{69}{}
+{73}{E:}{}{1}{}{0}{}
+{74}{Che volete?}{Che volete?}{}{}{}{}
+{75}{T:9}{}{1}{}{69}{}
+{76}{B:}{}{1}{}{69}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Guardate pure attorno Signore... La nostra specialita qui sono articoli a prezzi ragionevoli, di eccellente valore. Teniamo oggetti comuni, un po' di tutto ciò di cui potreste aver bisogno. Fatemi sapere se posso aiutarvi.}{Guardate pure attorno Signora... La nostra specialita qui sono articoli a prezzi ragionevoli, di eccellente valore. Teniamo oggetti comuni, un po' di tutto ciò di cui potreste aver bisogno. Fatemi sapere se posso aiutarvi.}{}{}{}{}
+{79}{T:9}{}{1}{}{69}{}
+{80}{C:}{}{1}{}{69}{}
+{81}{B:}{}{1}{}{69}{}
+{82}{E:}{}{1}{}{0}{}
+{85}{Ah. Il vecchio Jongle ha mandato word che vi sareste fatto vivo, amico. Ho il suo pacco proprio qui. [Ve lo consegna.] Quel mago e solo un vecchio pazzo...}{Ah. Il vecchio Jongle ha mandato word che vi sareste fatto vivo, amico. Ho il suo pacco proprio qui. [Ve lo consegna.] Quel mago e solo un vecchio pazzo...}{}{}{}{in -5623}
+{86}{Grazie. Che genere di merce trattate qui?}{}{1}{}{78}{}
+{87}{E:}{}{1}{}{0}{}

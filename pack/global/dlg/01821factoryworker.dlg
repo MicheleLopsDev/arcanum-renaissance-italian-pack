@@ -1,0 +1,283 @@
+{1}{Ugh!}{Ugh!}{}{}{}{}
+{2}{Cosa stai facendo, orco?}{}{5}{ra3}{11}{}
+{3}{Cosa stai facendo?}{}{5}{ra7}{65}{}
+{4}{Cosa stai facendo, orco?}{}{5}{re 41, ra-3, ra-7}{59}{}
+{5}{Cosa stai facendo, orco?}{}{5}{re -40, ra-3, ra-7}{35}{}
+{6}{Cosa orco fare?}{}{-4}{ra3}{11}{}
+{7}{Cosa tu fare, orco?}{}{-4}{ra7}{65}{}
+{8}{Cosa orco fare?}{}{-4}{re 41, ra-3, ra-7}{59}{}
+{9}{Cosa orco fare?}{}{-4}{re -40, ra-3, ra-7}{35}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Cosa io fare? Io lavorare, stupido orecchio a punta. Cosa sembrare che io fare?}{Cosa io fare? Io lavorare, stupido orecchio a punta. Cosa sembrare che io fare?}{}{}{}{}
+{12}{Scortese come il resto della tua razza, vedo...}{}{5}{}{17}{}
+{13}{Lavorare? Pagano davvero gli orchi?}{}{5}{}{21}{}
+{14}{Tu non gentile... proprio come tutti gli orchi.}{}{-4}{}{17}{}
+{15}{Loro pagano orchi?}{}{-4}{}{21}{}
+{16}{F:}{}{1}{}{0}{}
+{17}{Bah! Non bisogno parlare tu. Io avere lavoro. Io andare.}{Bah! Non bisogno parlare tu. Io avere lavoro. Io andare.}{}{}{}{}
+{18}{Vi pagano davvero voi orchi per lavorare?}{}{5}{}{21}{}
+{19}{Tu prendere paga per lavorare?}{}{-4}{}{21}{}
+{20}{E:}{}{1}{}{0}{}
+{21}{[Ringhio arrabbiato] Ancora salario da schiavo... monete così poche.}{[Ringhio arrabbiato] Ancora salario da schiavo... monete così poche.}{}{}{}{}
+{22}{Spero proprio di sì! Odio vedere monete sprecate per simili pigritoni.}{}{5}{}{}{re-2, fl 27}
+{23}{Non ti viene pagato un salario equo?}{}{5}{}{29}{}
+{24}{Ehi... quello buono. Non sprecare monete. Orchi pigri.}{}{-4}{}{}{re-2, fl 27}
+{25}{Loro non pagano bene per lavoro?}{}{-4}{}{29}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{Elfo senza valore! Lasciare stare! Io lavoro.}{Elfo senza valore! Lasciare stare! Io lavoro.}{}{}{}{}
+{28}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{}{}{}{}
+{29}{No. Non pagare bene. Trattare male. Come schiavo... non potere andare. [ringhio] È brutto posto.}{No. Non pagare bene. Trattare male. Come schiavo... non potere andare. [ringhio] È brutto posto.}{}{}{}{}
+{30}{È orribile! Ti meriti un trattamento equo. Mi dispiace così tanto.}{}{5}{}{}{re +3, fl 28}
+{31}{Bene. Questo è proprio il trattamento che gli orchi dovrebbero ricevere.}{}{5}{}{}{re-3, fl 27}
+{32}{Questo male! Loro dovere essere buoni con te. Io dispiaciuto.}{}{-4}{}{}{re +3, fl 28}
+{33}{Bene. Giusto modo di essere con orco.}{}{-4}{}{}{re-3, fl 27}
+{34}{E:}{}{1}{}{0}{}
+{35}{Cosa io fare? Io lavorare... Cosa sembrare che io fare? ...Tu stupido?}{Cosa io fare? Io lavorare... Cosa sembrare che io fare? ...Tu stupido?}{}{}{}{}
+{36}{Sembra che tu stia lì a non fare niente, orco pigro.}{}{5}{}{41}{}
+{37}{Lavorare? Pagano davvero gli orchi?}{}{5}{}{45}{}
+{38}{Ehi... sembrare fare niente. Orco pigro.}{}{-4}{}{41}{}
+{39}{Loro pagano orchi?}{}{-4}{}{45}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Bah! Non bisogno parlare tu. Io avere lavoro. Io andare.}{Bah! Non bisogno parlare tu. Io avere lavoro. Io andare.}{}{}{}{}
+{42}{Vi pagano davvero voi orchi per lavorare?}{}{5}{}{45}{}
+{43}{Tu prendere paga per lavorare?}{}{-4}{}{45}{}
+{44}{E:}{}{1}{}{0}{}
+{45}{[Ringhio arrabbiato] Ancora salario da schiavo... monete così poche.}{[Ringhio arrabbiato] Ancora salario da schiavo... monete così poche.}{}{}{}{}
+{46}{Spero proprio di sì! Odio vedere monete sprecate per simili pigri.}{}{5}{}{}{re-3, fl 52}
+{47}{Non ti viene pagato un salario equo?}{}{5}{}{53}{}
+{48}{Ehi... quello buono. Non sprecare monete. Orchi pigri.}{}{-4}{}{}{re-3, fl 52}
+{49}{Loro non pagano bene per lavoro?}{}{-4}{}{53}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{[Ruggito] Non bisogno pietà! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non bisogno pietà! Lasciare stare! Io lavorare adesso!}{}{}{}{}
+{52}{Lasciare stare! Io lavoro.}{Lasciare stare! Io lavoro.}{}{}{}{}
+{53}{No. Non pagare bene. Trattare male. Come schiavo... non potere andare. [ringhio] È brutto posto.}{No. Non pagare bene. Trattare male. Come schiavo... non potere andare. [ringhio] È brutto posto.}{}{}{}{}
+{54}{È orribile! Ti meriti un trattamento equo. Mi dispiace così tanto.}{}{5}{}{}{re +3, fl 51}
+{55}{Bene. Questo è proprio il trattamento che gli orchi dovrebbero ricevere.}{}{5}{}{}{re-3, fl 52}
+{56}{Questo male! Loro dovere essere buoni con te. Io dispiaciuto.}{}{-4}{}{}{re +3, fl 51}
+{57}{Bene. Giusto modo di essere con orco.}{}{-4}{}{}{re-3, fl 52}
+{58}{E:}{}{1}{}{0}{}
+{59}{Orco lavorare... Lavorare sodo.}{Orco lavorare... Lavorare sodo.}{}{}{}{}
+{60}{Sei un operaio di fabbrica? Ti pagano per lavorare qui?}{}{5}{}{45}{}
+{61}{Lavorare? Pagano davvero gli orchi per la manodopera?}{}{5}{}{45}{}
+{62}{Tu lavorare qui? Prendere molte monete?}{}{-4}{}{45}{}
+{63}{Loro pagano orchi?}{}{-4}{}{45}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Orco lavorare... Lavorare sodo. ...Fiero di lavorare sodo.}{Orco lavorare... Lavorare sodo. ...Fiero di lavorare sodo.}{}{}{}{}
+{66}{Sei un operaio di fabbrica? Ti pagano per lavorare qui?}{}{5}{}{77}{}
+{67}{Lavorare? Pagano davvero gli orchi per la manodopera?}{}{5}{}{71}{}
+{68}{Tu lavorare qui?}{}{-4}{}{77}{}
+{69}{Loro pagano orchi?}{}{-4}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{[Ringhio arrabbiato] Ancora salario da schiavo... monete così poche.}{[Ringhio arrabbiato] Ancora salario da schiavo... monete così poche.}{}{}{}{}
+{72}{Gli orchi puri sono pigri. Lo so. Non ti meriti molte monete.}{}{5}{}{}{re-3, fl 84}
+{73}{Non ti viene pagato un salario equo?}{}{5}{}{85}{}
+{74}{Orchi pigri. Io sapere. È bene che tu non prendere monete.}{}{-4}{}{}{re-3, fl 84}
+{75}{Loro non pagano bene per lavoro?}{}{-4}{}{85}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Posto non buono. Poche monete. Molto lavoro. Molto duro. Uomo trattare male. Pensare orco stupido. ...Tu sapere. Avere sangue orco. Sapere orco forte. Orco intelligente.}{Posto non buono. Poche monete. Molto lavoro. Molto duro. Uomo trattare male. Pensare orco stupido. ...Tu sapere. Avere sangue orco. Sapere orco forte. Orco intelligente.}{}{}{}{}
+{78}{Non ti viene pagato un salario equo perché sei un orco?}{}{5}{}{85}{}
+{79}{Ho sangue di orco... ma per mia esperienza gli orchi sono stupidi.}{}{5}{}{}{re-3, fl 84}
+{80}{Loro non pagano bene orco per lavoro?}{}{-4}{}{85}{}
+{81}{Io sangue orco, ma io non conoscere orchi... Forse loro avere ragione.}{}{-4}{}{}{re-3, fl 84}
+{82}{E:}{}{1}{}{0}{}
+{83}{Tu non essere triste. Noi avere piano. Prendere loro presto! Allora loro non essere cattivi con noi orchi. Sapere noi forti... sapere noi intelligenti! Lasciare stare adesso! Io lavorare... Capo arrivare.}{Tu non essere triste. Noi avere piano. Prendere loro presto! Allora loro non essere cattivi con noi orchi. Sapere noi forti... sapere noi intelligenti! Lasciare stare adesso! Io lavorare... Capo arrivare.}{}{}{}{}
+{84}{Va'! Tu vergogna per noi! Io lavoro adesso. Non bisogno di te, mezzosangue.}{Va'! Tu vergogna per noi! Io lavoro adesso. Non bisogno di te, mezzosangue.}{}{}{}{}
+{85}{No. Non pagare bene. Trattare male. Come schiavo... non potere andare. [ringhio] È brutto posto. Non dire a orchi di venire qui.}{No. Non pagare bene. Trattare male. Come schiavo... non potere andare. [ringhio] È brutto posto. Non dire a orchi di venire qui.}{}{}{}{}
+{86}{È orribile! Ti meriti un trattamento equo. Mi dispiace così tanto.}{}{5}{}{}{re +3, fl 83}
+{87}{Bene. Questo è proprio il trattamento che gli orchi feroci dovrebbero ricevere.}{}{5}{}{}{re-3, fl 84}
+{88}{Questo male! Loro dovere essere buoni con te. Io dispiaciuto.}{}{-4}{}{}{re +3, fl 83}
+{89}{Bene. Giusto modo di essere con orchi selvatici.}{}{-4}{}{}{re-3, fl 84}
+{90}{E:}{}{1}{}{0}{}
+{91}{Ugh!}{Ugh!}{}{}{}{}
+{92}{Perché sei qui, orco?}{}{5}{ra3}{101}{}
+{93}{Perché sei qui?}{}{5}{ra7}{142}{}
+{94}{Perché sei qui, orco?}{}{5}{re 41, ra-3, ra-7}{138}{}
+{95}{Perché sei qui, orco?}{}{5}{re -40, ra-3, ra-7}{114}{}
+{96}{Perché orco qui?}{}{-4}{ra3}{101}{}
+{97}{Perché tu qui, orco?}{}{-4}{ra7}{142}{}
+{98}{Perché orco qui?}{}{-4}{re 41, ra-3, ra-7}{138}{}
+{99}{Perché orco qui?}{}{-4}{re -40, ra-3, ra-7}{114}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Perché orecchio a punta disturbare me? Io lavorare. [ringhio] Vattene!}{Perché orecchio a punta disturbare me? Io lavorare. [ringhio] Vattene!}{}{}{}{}
+{102}{Devo ancora incontrare un orco con delle maniere. Tu non fai eccezione.}{}{5}{}{107}{}
+{103}{Lavorare? Che tipo di lavoro si adatterebbe a un orco?}{}{5}{}{111}{}
+{104}{Tutti voi orchi siete scortesi.}{}{-4}{}{107}{}
+{105}{Lavorare? Che specie di lavoro orco fare?}{}{-4}{}{111}{}
+{106}{F:}{}{1}{}{0}{}
+{107}{[Ringhio!] Io non parlare con elfo!}{[Ringhio!] Io non parlare con elfo!}{}{}{}{}
+{108}{I:}{}{5}{}{}{re-3, fl 110}
+{109}{E:}{}{1}{}{0}{}
+{110}{Elfo senza valore! Lasciare stare! Io lavoro.}{Elfo senza valore! Lasciare stare! Io lavoro.}{}{}{}{}
+{111}{Bah! Qualcosa che elfo mai fare! Troppo tech per stupido orecchio a punta!}{Bah! Qualcosa che elfo mai fare! Troppo tech per stupido orecchio a punta!}{}{}{}{}
+{112}{I:}{}{1}{}{}{re-3, fl 110}
+{113}{E:}{}{1}{}{0}{}
+{114}{Tu non potere vedere? Io lavorare.}{Tu non potere vedere? Io lavorare.}{}{}{}{}
+{115}{Tu? Lavorare? Ha! È uno spasso. Sei troppo stupido per farlo.}{}{5}{}{}{re-3, fl 130}
+{116}{Sì. Scusa. Cosa stai facendo?}{}{5}{}{120}{}
+{117}{Lavorare? Tu troppo stupido per lavoro, orco.}{}{-4}{}{}{re-3, fl 130}
+{118}{Ehi... sì. Scusa. Cosa tu fare?}{}{-4}{}{120}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Lavoro tech. Lavorare sodo. Prendere monete.}{Lavoro tech. Lavorare sodo. Prendere monete.}{}{}{}{}
+{121}{Ti pagano?}{}{5}{}{124}{}
+{122}{Tu prendere paga?}{}{-4}{}{124}{}
+{123}{E:}{}{1}{}{0}{}
+{124}{[ringhio!] Sì. Ma non molti. Lavorare sodo, lavorare a lungo, poche monete.}{[ringhio!] Sì. Ma non molti. Lavorare sodo, lavorare a lungo, poche monete.}{}{}{}{}
+{125}{Bene. Piacere di vedere che tenete voi orchi al vostro posto.}{}{5}{}{}{re-3, fl 130}
+{126}{Non ti viene pagato un salario equo? Che orrore!}{}{5}{}{132}{}
+{127}{Bene. Giusto modo di trattare orco.}{}{-4}{}{}{re-3, fl 130}
+{128}{Tu non pagare bene? Quello non giusto.}{}{-4}{}{132}{}
+{129}{E:}{}{1}{}{0}{}
+{130}{I:}{I:}{}{}{}{}
+{131}{[ringhio] Forse. Tu andare. Io lavorare adesso.}{[ringhio] Forse. Tu andare. Io lavorare adesso.}{}{}{}{}
+{132}{Sì. Loro cattivi con orchi. Orchi non felici.}{Sì. Loro cattivi con orchi. Orchi non felici.}{}{}{}{}
+{133}{Forse dovresti organizzare un sindacato o qualcosa del genere?}{}{5}{}{}{re +3, fl 131}
+{134}{Bene. Gli orchi non dovrebbero essere felici.}{}{5}{}{}{re-3, fl 130}
+{135}{Forse orco parlare a capo, fare meglio.}{}{-4}{}{}{re +3, fl 131}
+{136}{Bene. Giusto modo di trattare orco.}{}{-4}{}{}{re-3, fl 130}
+{137}{E:}{}{1}{}{0}{}
+{138}{Orco qui lavorare. Fare buona tecnologia. Prendere monete.}{Orco qui lavorare. Fare buona tecnologia. Prendere monete.}{}{}{}{}
+{139}{Ti pagano per il tuo lavoro?}{}{5}{}{124}{}
+{140}{Tu prendere paga?}{}{-4}{}{124}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{Orco qui lavorare. Fare buona tecnologia. Prendere monete.}{Orco qui lavorare. Fare buona tecnologia. Prendere monete.}{}{}{}{}
+{143}{Ti danno monete per lavorare?}{}{5}{}{146}{}
+{144}{Dare moneta a orco?}{}{-4}{}{146}{}
+{145}{E:}{}{1}{}{0}{}
+{146}{[ringhio!] Sì. Ma non molti. Lavorare sodo, lavorare a lungo, poche monete.}{[ringhio!] Sì. Ma non molti. Lavorare sodo, lavorare a lungo, poche monete.}{}{}{}{}
+{147}{Bene. Piacere di vedere che tenete voi orchi al vostro posto.}{}{5}{}{}{re-3, fl 153}
+{148}{Non ti viene pagato un salario equo? Che orrore!}{}{5}{}{154}{}
+{149}{Bene. Giusto modo di trattare orco.}{}{-4}{}{}{re-3, fl 153}
+{150}{Tu non pagare bene? Quello non giusto.}{}{-4}{}{154}{}
+{151}{E:}{}{1}{}{0}{}
+{152}{[gunt] Forse quello buono. Un giorno... Tu intelligente. Buon sangue di orco in te. Io avere lavoro adesso. Ciao.}{[gunt] Forse quello buono. Un giorno... Tu intelligente. Buon sangue di orco in te. Io avere lavoro adesso. Ciao.}{}{}{}{}
+{153}{[Ruggito!] Lurido mezzosangue! Tu portare vergogna a sangue di orco! Vattene... tu senza valore.}{[Ruggito!] Lurido mezzosangue! Tu portare vergogna a sangue di orco! Vattene... tu senza valore.}{}{}{}{}
+{154}{Sì. Loro cattivi con orchi. Orchi non felici.}{Sì. Loro cattivi con orchi. Orchi non felici.}{}{}{}{}
+{155}{Forse dovresti organizzare un sindacato o qualcosa del genere?}{}{5}{}{}{re +3, fl 152}
+{156}{Bene. Gli orchi non dovrebbero essere felici.}{}{5}{}{}{re-3, fl 153}
+{157}{Forse orco parlare a capo, fare meglio.}{}{-4}{}{}{re +3, fl 152}
+{158}{Bene. Giusto modo di trattare orco.}{}{-4}{}{}{re-3, fl 153}
+{159}{E:}{}{1}{}{0}{}
+{160}{Ugh!}{Ugh!}{}{}{}{}
+{161}{Ho qualche domanda, orco.}{}{5}{ra3}{168}{}
+{162}{Salve orco. Ho alcune domande.}{}{5}{ra7}{204}{}
+{163}{Ho qualche domanda, orco.}{}{5}{ra-3, ra-7}{186}{}
+{164}{Io chiedere qualcosa a orco scortese!}{}{-4}{ra3}{168}{}
+{165}{Io chiedere qualcosa, orco?}{}{-4}{ra7}{204}{}
+{166}{Io chiedere qualcosa a orco scortese!}{}{-4}{ra-3, ra-7}{186}{}
+{167}{E:}{}{1}{}{0}{}
+{168}{No! Stupido elfo cacciare orco in guai! Vattene!}{No! Stupido elfo cacciare orco in guai! Vattene!}{}{}{}{}
+{169}{Guai? Come posso cacciarti nei guai?}{}{5}{}{174}{}
+{170}{Potrebbe essere divertente cacciare un orco nei guai...}{}{5}{}{178}{}
+{171}{Guai? Come io cacciare orco in guai?}{}{-4}{}{174}{}
+{172}{Ha! Mi piace cacciare orco in guai...}{}{-4}{}{178}{}
+{173}{F:}{}{1}{}{0}{}
+{174}{Lasciami in pace, elfo malvagio!}{Lasciami in pace, elfo malvagio!}{}{}{}{}
+{175}{Faw! In che tipo di guai potrei mai cacciarti?}{}{5}{}{178}{}
+{176}{Faw! Che guai io cacciare orco dentro?}{}{-4}{}{178}{}
+{177}{I:}{}{1}{}{}{re-2, fl 184}
+{178}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a elfo!}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a elfo!}{}{}{}{}
+{179}{Hmm... Sto iniziando a farmi piacere questo posto...}{}{5}{}{}{re-2, fl 184}
+{180}{È terribile! Non posso credere che possano trattarti in quel modo!}{}{5}{}{}{fl 185}
+{181}{Hmm... A me piacere questo posto...}{}{-4}{}{}{re-2, fl 184}
+{182}{Questo male! Loro non dovere essere così con orco!}{}{-4}{}{}{fl 185}
+{183}{E:}{}{1}{}{0}{}
+{184}{Vattene, elfo lurido! Io avere lavoro da fare!}{Vattene, elfo lurido! Io avere lavoro da fare!}{}{}{}{}
+{185}{Questo è così. Lavoro qui... non vado via più. Bisogno monete. È brutto posto per orco. Ora va'! Caposquadra arrivare!}{Questo è così. Lavoro qui... non vado via più. Bisogno monete. È brutto posto per orco. Ora va'! Caposquadra arrivare!}{}{}{}{}
+{186}{No! Non parlare. Cacciare orco in guai! Vattene!}{No! Non parlare. Cacciare orco in guai! Vattene!}{}{}{}{}
+{187}{Guai? Come posso cacciarti nei guai?}{}{5}{}{192}{}
+{188}{Potrebbe essere divertente cacciare un orco nei guai...}{}{5}{}{196}{}
+{189}{Guai? Come io cacciare orco in guai?}{}{-4}{}{192}{}
+{190}{Ha! Mi piace cacciare orco in guai...}{}{-4}{}{196}{}
+{191}{F:}{}{1}{}{0}{}
+{192}{Lasciami in pace! Tu cattivo!}{Lasciami in pace! Tu cattivo!}{}{}{}{}
+{193}{Faw! In che tipo di guai potrei mai cacciarti?}{}{5}{}{196}{}
+{194}{Faw! Che guai io cacciare orco dentro?}{}{-4}{}{196}{}
+{195}{I:}{}{1}{}{}{re-2, fl 202}
+{196}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a te!}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a te!}{}{}{}{}
+{197}{Hmm... Sto iniziando a farmi piacere questo posto...}{}{5}{}{}{re-2, fl 202}
+{198}{È terribile! Non posso credere che possano trattarti in quel modo!}{}{5}{}{}{fl 203}
+{199}{Hmm... A me piacere questo posto...}{}{-4}{}{}{re-2, fl 202}
+{200}{Questo male! Loro non dovere essere così con orco!}{}{-4}{}{}{fl 203}
+{201}{E:}{}{1}{}{0}{}
+{202}{Vattene! Io avere lavoro da fare!}{Vattene! Io avere lavoro da fare!}{}{}{}{}
+{203}{Questo è così. Lavoro qui... non vado via più. Bisogno monete. È brutto posto per orco. Ora va'! Caposquadra arrivare!}{Questo è così. Lavoro qui... non vado via più. Bisogno monete. È brutto posto per orco. Ora va'! Caposquadra arrivare!}{}{}{}{}
+{204}{No! Non parlare. Cacciare orco in guai! Vattene!}{No! Non parlare. Cacciare orco in guai! Vattene!}{}{}{}{}
+{205}{Guai? Come posso cacciarti nei guai?}{}{5}{}{210}{}
+{206}{Potrebbe essere divertente cacciare un orco nei guai...}{}{5}{}{214}{}
+{207}{Guai? Come io cacciare orco in guai?}{}{-4}{}{210}{}
+{208}{Ha! Mi piace cacciare orco in guai...}{}{-4}{}{214}{}
+{209}{F:}{}{1}{}{0}{}
+{210}{Lasciami in pace! Mezzosangue bastardo!}{Lasciami in pace! Mezzosangue bastardo!}{}{}{}{}
+{211}{Faw! In che tipo di guai potrei mai cacciarti?}{}{5}{}{214}{}
+{212}{Faw! Che guai io cacciare orco dentro?}{}{-4}{}{214}{}
+{213}{I:}{}{1}{}{}{re-2, fl 220}
+{214}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a te, mezzosangue!}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a te, mezzosangue!}{}{}{}{}
+{215}{Hmm... Sto iniziando a farmi piacere questo posto...}{}{5}{}{}{re-2, fl 220}
+{216}{È terribile! Non posso credere che possano trattarti in quel modo!}{}{5}{}{}{fl 221}
+{217}{Hmm... A me piacere questo posto...}{}{-4}{}{}{re-2, fl 220}
+{218}{Questo male! Loro non dovere essere così con orco!}{}{-4}{}{}{fl 221}
+{219}{E:}{}{1}{}{0}{}
+{220}{Vattene! Sei vergogna per il tuo sangue! Io non parlare a tale feccia. Io avere lavoro da fare!}{Vattene! Sei vergogna per il tuo sangue! Io non parlare a tale feccia. Io avere lavoro da fare!}{}{}{}{}
+{221}{Questo è così. Lavoro qui... non vado via più. Bisogno monete. È brutto posto per orco. Di' ad altro orco di non venire qui. Ora va'! Caposquadra arrivare!}{Questo è così. Lavoro qui... non vado via più. Bisogno monete. È brutto posto per orco. Di' ad altro orco di non venire qui. Ora va'! Caposquadra arrivare!}{}{}{}{}
+{222}{Ugh!}{Ugh!}{}{}{}{}
+{223}{Cosa fai qui, orco?}{}{5}{ra3}{230}{}
+{224}{Cosa fai qui, orco?}{}{5}{ra7}{266}{}
+{225}{Cosa fai qui, orco?}{}{5}{ra-3, ra-7}{248}{}
+{226}{Cosa orco fare qui?}{}{-4}{ra3}{230}{}
+{227}{Cosa orco fare qui?}{}{-4}{ra7}{266}{}
+{228}{Cosa orco fare qui?}{}{-4}{ra-3, ra-7}{248}{}
+{229}{E:}{}{1}{}{0}{}
+{230}{[Ringhio] Vattene! Non parlare me. Dovere lavorare! Caposquadra arrabbiarsi se non lavoro!}{[Ringhio] Vattene! Non parlare me. Dovere lavorare! Caposquadra arrabbiarsi se non lavoro!}{}{}{}{}
+{231}{Non vi è concessa alcuna pausa?}{}{5}{}{236}{}
+{232}{Voi orchi pigri sarete sicuramente nei guai tutto il tempo!}{}{5}{}{}{re-2, fl 246}
+{233}{È brutto che tu prenda pausa?}{}{-4}{}{236}{}
+{234}{Orchi pigri cacciare in guai spesso, io pensare...}{}{-4}{}{}{re-2, fl 246}
+{235}{F:}{}{1}{}{0}{}
+{236}{Pausa? Cos'è quello?}{Pausa? Cos'è quello?}{}{}{}{}
+{237}{Un periodo di riposo. Per rinfrescarti prima di lavorare di nuovo.}{}{5}{}{240}{}
+{238}{Riposo. Riposo prima di lavorare ancora.}{}{-4}{}{240}{}
+{239}{E:}{}{1}{}{0}{}
+{240}{[ringhio] Non sentire quello prima. Essere buono avere... Caposquadra lavorare noi duramente... lavorare a lungo... poche monete.}{[ringhio] Non sentire quello prima. Essere buono avere... Caposquadra lavorare noi duramente... lavorare a lungo... poche monete.}{}{}{}{}
+{241}{Meno male che ti tengono al tuo posto, orco.}{}{5}{}{}{re-2, fl 246}
+{242}{Non è giusto. Mi dispiace tanto.}{}{5}{}{}{re-2, fl 247}
+{243}{Bene. Tu nel tuo posto orco.}{}{-4}{}{}{re-2, fl 246}
+{244}{Questo non buono.}{}{-4}{}{}{re-2, fl 247}
+{245}{E:}{}{1}{}{0}{}
+{246}{Bah! Parole taglienti... orecchie taglienti... ingegno ottuso. [ringhio] Vattene!}{Bah! Parole taglienti... orecchie taglienti... ingegno ottuso. [ringhio] Vattene!}{}{}{}{}
+{247}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{}{}{}{}
+{248}{[Ringhio] Vattene! Non parlare me. Dovere lavorare! Caposquadra arrabbiarsi se non lavoro!}{[Ringhio] Vattene! Non parlare me. Dovere lavorare! Caposquadra arrabbiarsi se non lavoro!}{}{}{}{}
+{249}{Non vi è concessa alcuna pausa?}{}{5}{}{254}{}
+{250}{Voi orchi pigri sarete sicuramente nei guai tutto il tempo!}{}{5}{}{}{re-2, fl 265}
+{251}{È brutto che tu prenda pausa?}{}{-4}{}{254}{}
+{252}{Orchi pigri cacciare in guai spesso, io pensare...}{}{-4}{}{}{re-2, fl 265}
+{253}{E:}{}{1}{}{0}{}
+{254}{Pausa? Cos'è quello?}{Pausa? Cos'è quello?}{}{}{}{}
+{255}{Un periodo di riposo. Per rinfrescarti prima di lavorare di nuovo.}{}{5}{}{258}{}
+{256}{Riposo. Riposo prima di lavorare ancora.}{}{-4}{}{258}{}
+{257}{E:}{}{1}{}{0}{}
+{258}{[ringhio] Non sentire quello prima. Essere buono avere... Caposquadra lavorare noi duramente... lavorare a lungo... poche monete.}{[ringhio] Non sentire quello prima. Essere buono avere... Caposquadra lavorare noi duramente... lavorare a lungo... poche monete.}{}{}{}{}
+{259}{Meno male che ti tengono al tuo posto, orco.}{}{5}{}{}{re-3, fl 265}
+{260}{Non è giusto. Mi dispiace tanto.}{}{5}{}{}{re-3, fl 264}
+{261}{Bene. Tu nel tuo posto orco.}{}{-4}{}{}{re-3, fl 265}
+{262}{Questo non buono.}{}{-4}{}{}{re-3, fl 264}
+{263}{E:}{}{1}{}{0}{}
+{264}{[Ruggito] Non volere pietà! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non volere pietà! Lasciare stare! Io lavorare adesso!}{}{}{}{}
+{265}{I:}{I:}{}{}{}{}
+{266}{[Ringhio] Vattene! Non parlare me. Dovere lavorare! Caposquadra arrabbiarsi se non lavoro!}{[Ringhio] Vattene! Non parlare me. Dovere lavorare! Caposquadra arrabbiarsi se non lavoro!}{}{}{}{}
+{267}{Non vi è concessa alcuna pausa?}{}{5}{}{272}{}
+{268}{Voi orchi pigri sarete sicuramente nei guai tutto il tempo!}{}{5}{}{}{re-2, fl 283}
+{269}{È brutto che tu prenda pausa?}{}{-4}{}{272}{}
+{270}{Orchi pigri cacciare in guai spesso, io pensare...}{}{-4}{}{}{re-2, fl 283}
+{271}{E:}{}{1}{}{0}{}
+{272}{Pausa? Cos'è quello?}{Pausa? Cos'è quello?}{}{}{}{}
+{273}{Un periodo di riposo. Per rinfrescarti prima di lavorare di nuovo.}{}{5}{}{276}{}
+{274}{Riposo. Riposo prima di lavorare ancora.}{}{-4}{}{276}{}
+{275}{E:}{}{1}{}{0}{}
+{276}{[ringhio] Non sentire quello prima. Essere buono avere... Caposquadra lavorare noi duramente... lavorare a lungo... poche monete.}{[ringhio] Non sentire quello prima. Essere buono avere... Caposquadra lavorare noi duramente... lavorare a lungo... poche monete.}{}{}{}{}
+{277}{Meno male che ti tengono al tuo posto, orco.}{}{5}{}{}{re-3, fl 283}
+{278}{Non è giusto. Mi dispiace tanto.}{}{5}{}{}{re-3, fl 282}
+{279}{Bene. Tu nel tuo posto orco.}{}{-4}{}{}{re-3, fl 283}
+{280}{Questo non buono.}{}{-4}{}{}{re-3, fl 282}
+{281}{E:}{}{1}{}{0}{}
+{282}{[Ruggito] Non volere pietà da mezzosangue! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non volere pietà da mezzosangue! Lasciare stare! Io lavorare adesso!}{}{}{}{}
+{283}{[Ruggito!] Sudicio mezzosangue! Tu vergogna me! Se noi non qui... tu essere morto! Allontanarti da me!}{[Ruggito!] Sudicio mezzosangue! Tu vergogna me! Se noi non qui... tu essere morto! Allontanarti da me!}{}{}{}{}

@@ -1,0 +1,78 @@
+{1}{Sì... se poteste parlare alla folla, sapete, farli uscire allo scoperto mentre io prendo appunti. Essendo una persona estranea, potreste suggerire cose che io non oserei mai proporre. Se funziona e riuscite a farli accordare su qualcosa, beh, allora io sono il Sindaco... e voi lavoravate per me. Se invece non dovesse funzionare, beh, potrò sempre dire che avevate ricevuto informazioni palesemente errate.}{Sì... se poteste parlare alla folla, sapete, farli uscire allo scoperto mentre io prendo appunti. Essendo una persona estranea, potreste suggerire cose che io non oserei mai proporre. Se funziona e riuscite a farli accordare su qualcosa, beh, allora io sono il Sindaco... e voi lavoravate per me. Se invece non dovesse funzionare, beh, potrò sempre dire che avevate ricevuto informazioni palesemente errate.}{}{}{}{qu 1076 1 }
+{2}{Sembra una proposta davvero intrigante. Lo farò!}{}{1}{}{20}{qu 1076 2}
+{9}{Parlare in pubblico non fa per me, vecchio mio. Dovrò declinare.}{}{1}{}{96}{}
+{10}{Sapete, parlare con voi poco fa mi ha dato un'idea.}{Sapete, parlare con voi poco fa mi ha dato un'idea.}{}{}{}{}
+{11}{Davvero?}{}{1}{}{1}{}
+{14}{Apprezzo l'offerta, davvero, ma è una faccenda che devo gestire personalmente in qualità di sindaco.}{Apprezzo l'offerta, davvero, ma è una faccenda che devo gestire personalmente in qualità di sindaco.}{}{}{}{}
+{15}{Vi prego, vorrei dare una mano se me ne deste l'opportunità.}{}{5}{}{35}{}
+{19}{Buona fortuna a voi, allora.}{}{1}{}{-14}{}
+{20}{Eccellente! Seguitemi nel municipio. Una volta là, salite direttamente sul podio e iniziate a rispondere alle domande della folla. A riunione conclusa, potremo parlare di nuovo.}{Eccellente! Seguitemi nel municipio. Una volta là, salite direttamente sul podio e iniziate a rispondere alle domande della folla. A riunione conclusa, potremo parlare di nuovo.}{}{}{}{}
+{21}{Quando volete, procediamo pure verso la riunione.}{}{1}{}{-47}{}
+{25}{Beh, avete combinato un bel pasticcio, ora non costruiranno mai il monumento. E io sono diventato lo zimbello della mia stessa città! Non mi riprenderò mai da questo fiasco! Buongiorno a voi, signore!}{Beh, avete combinato un bel pasticcio, ora non costruiranno mai il monumento. E io sono diventato lo zimbello della mia stessa città! Non mi riprenderò mai da questo fiasco! Buongiorno a voi, signora!}{}{}{}{re -10, lf0 1, qu 1076 6, rq 1071}
+{26}{E:}{}{1}{}{0}{}
+{29}{Signore, devo ringraziarvi per i vostri sforzi! Dubito che avrei potuto fare molto di meglio. Il vostro intervento ha fatto emergere alla perfezione le posizioni dei miei avversari! Resta ancora molto da fare, tuttavia, quindi devo rimettermi in cammino. Buongiorno a voi, signore.}{Signora, devo ringraziarvi per i vostri sforzi! Dubito che avrei potuto fare molto di meglio. Il vostro intervento ha fatto emergere alla perfezione le posizioni dei miei avversari! Resta ancora molto da fare, tuttavia, quindi devo rimettermi in cammino. Buongiorno a voi, signora.}{}{}{}{ re +20 , lf0 1, qu 1076 4, rq 1071, rp1056}
+{30}{E:}{}{1}{}{0}{}
+{32}{Congratulazioni, vecchio mio, avete superato di gran lunga le mie aspettative! Non ho mai visto nessuno possedere un dono oratorio pari al vostro. Grazie al vostro lodevole intervento, i bravi cittadini di Ashbury sostengono con entusiasmo la costruzione del monumento. C'è ancora molto lavoro da fare, quindi credo che mi avvierò. Buongiorno, signore.}{Congratulazioni, mia cara signora, avete superato di gran lunga le mie aspettative! Non ho mai visto nessuno possedere un dono oratorio pari al vostro. Grazie al vostro lodevole intervento, i bravi cittadini di Ashbury sostengono con entusiasmo la costruzione del monumento. C'è ancora molto lavoro da fare, quindi credo che mi avvierò. Buongiorno, signora.}{}{}{}{re +40 , lf0 1 , xp 1, qu 1076 4, rq 1071, rp1056}
+{33}{Non è stato che un'inezia, signore. È stato un piacere esservi utile.}{}{1}{}{0}{}
+{34}{}{}{}{}{}{}
+{35}{Mi dispiace, signore, ma qui è in gioco la mia reputazione. Ora devo proprio andare.}{Mi dispiace, signora, ma qui è in gioco la mia reputazione. Ora devo proprio andare.}{}{}{}{}
+{36}{E:}{}{1}{}{-14}{}
+{40}{Dovete essere nuovo in città, non credo di aver avuto il piacere delle presentazioni.}{Dovete essere nuovo in città, non credo di aver avuto il piacere delle presentazioni.}{}{}{}{gf2191 1}
+{41}{Salve, sono @pcname@. Piacere di conoscervi.}{}{5}{}{48}{}
+{42}{Io @pcname@! Io dice ciao!}{}{-4}{}{52}{}
+{43}{Avete ragione, non ci siamo ancora presentati...}{}{5}{}{56}{re -5}
+{47}{E:}{}{1}{}{-14}{gv1015  12}
+{48}{[Sembra distratto per un momento prima di rispondere.] È un piacere conoscervi, @pcname@! Sono Chester Miller, il sindaco di Ashbury.}{[Sembra distratto per un momento prima di rispondere.] È un piacere conoscervi, @pcname@! Sono Chester Miller, il sindaco di Ashbury.}{}{}{}{}
+{49}{Cosa succede di bello in città?}{}{5}{}{76}{}
+{50}{Sembrate turbato, signore. Posso chiedere cosa vi affligga?}{}{5}{ps 4}{63}{}
+{51}{E:}{}{1}{}{0}{}
+{52}{Non riesco a capire una sola parola di ciò che dite... mi spiace tanto. [Fa per allontanarsi, poi si ferma e si volta verso di voi.] Oh, e un'altra cosa: qui non è tollerato alcun vagabondaggio, specialmente da parte della vostra specie. Buongiorno.}{Non riesco a capire una sola parola di ciò che dite... mi spiace tanto. [Fa per allontanarsi, poi si ferma e si volta verso di voi.] Oh, e un'altra cosa: qui non è tollerato alcun vagabondaggio, specialmente da parte della vostra specie. Buongiorno.}{}{}{}{}
+{53}{E:}{}{1}{}{-14}{gv1015  12}
+{56}{Ehm... uh... non siete un gran chiacchierone, vedo. Posso indicarvi qualcosa... o siete solo di passaggio?}{Ehm... uh... non siete una gran chiacchierona, vedo. Posso indicarvi qualcosa... o siete solo di passaggio?}{}{}{}{}
+{57}{Chi sono e dove sto andando non sono affari vostri.}{}{1}{}{96}{re -10}
+{58}{Il mio nome è @pcname@, e parlo quando ho qualcosa da dire.}{}{1}{}{76}{re 5}
+{59}{E:}{}{1}{}{-14}{gv1015  12}
+{63}{Si sta tenendo una riunione organizzativa per discutere la costruzione di un monumento a Lord Bettington, l'uomo più illustre mai uscito da Ashbury. Qui siamo gente molto esigente: se facciamo qualcosa, cerchiamo di farla per bene.}{Si sta tenendo una riunione organizzativa per discutere la costruzione di un monumento a Lord Bettington, l'uomo più illustre mai uscito da Ashbury. Qui siamo gente molto esigente: se facciamo qualcosa, cerchiamo di farla per bene.}{}{}{}{}
+{64}{Vi prego, ditemene di più.}{}{1}{}{67}{}
+{65}{Non ho davvero tempo per questo. Buongiorno.}{}{1}{}{-14}{gv1015  12}
+{66}{}{}{}{}{}{}
+{67}{Il problema è che tutti litigano tra loro sul da farsi. Come Sindaco, devo trovare una soluzione che accontenti tutti. [Scuote la testa.] È impossibile!}{Il problema è che tutti litigano tra loro sul da farsi. Come Sindaco, devo trovare una soluzione che accontenti tutti. [Scuote la testa.] È impossibile!}{}{}{}{}
+{68}{Continuate pure, la politica locale mi affascina sempre.}{}{1}{}{71}{}
+{69}{Vi auguro buona fortuna, allora. Buongiorno.}{}{1}{}{-14}{gv1015  12}
+{71}{Alcuni vogliono il monumento nel centro della città, altri lo vogliono vicino all'ingresso, e nessuno sa come riusciremo a pagarlo! Inoltre, non ci sono artigiani locali all'altezza del compito di costruire quel maledetto monumento, anche se potessimo permettercelo!}{Alcuni vogliono il monumento nel centro della città, altri lo vogliono vicino all'ingresso, e nessuno sa come riusciremo a pagarlo! Inoltre, non ci sono artigiani locali all'altezza del compito di costruire quel maledetto monumento, anche se potessimo permettercelo!}{}{}{}{}
+{72}{C'è qualcosa che io possa fare per aiutare?}{}{1}{ps4}{10}{}
+{73}{C'è qualcosa che io possa fare per aiutare?}{}{1}{ps-3}{14}{}
+{75}{Buona fortuna a voi, signore.}{}{1}{}{-14}{gv1015  12}
+{76}{Mi piacerebbe fare due chiacchiere, davvero, signore, ma sto andando a una cerimonia civica. Dopotutto, sono il Sindaco.}{Mi piacerebbe fare due chiacchiere, davvero, signora, ma sto andando a una cerimonia civica. Dopotutto, sono il Sindaco.}{}{}{}{}
+{77}{Di che riunione si tratta?}{}{1}{}{63}{}
+{78}{Grazie per il vostro tempo.}{}{1}{}{-14}{gv1015  12}
+{96}{Devo proprio congedarmi, signore. Sono in ritardo sulla mia tabella di marcia.}{Devo congedarmi, signora. Sono in ritardo sulla mia tabella di marcia.}{}{}{}{}
+{97}{E:}{}{1}{}{-14}{gv1015  12}
+{100}{G:}{G:}{}{}{}{}
+{101}{R:($0, 1070-1075)}{}{5}{re41}{100}{}
+{102}{Non credo di aver capito bene, signore.}{}{5}{re-40, ch10}{130}{re50}
+{103}{Vi prego, non intendo offendervi, signore.}{}{5}{re-40, ch-9}{140}{re41}
+{104}{Ciao! A me piace conoscere gggente!}{}{-4}{}{150}{re50}
+{109}{E:}{}{1}{}{0}{}
+{110}{Non riesco a credere che abbiate ancora la sfrontatezza di rivolgermi la parola. A mai più rivederci!}{Non riesco a credere che abbiate ancora la sfrontatezza di rivolgermi la parola. A mai più rivederci!}{}{}{}{re -5}
+{119}{Vi prego, raggiungete il podio... la folla è irrequieta!}{Vi prego, raggiungete il podio... la folla è irrequieta!}{}{}{}{}
+{120}{Grazie... Grazie... Vi prego... Vi prego... dobbiamo fare tutti silenzio, così da poterci sentire... So bene che il Monumento a Bettington è il pensiero principale di tutti i presenti, quindi non appena vi sarete calmati potremo dare inizio alla riunione...}{Grazie... Grazie... Vi prego... Vi prego... dobbiamo fare tutti silenzio, così da poterci sentire... So bene che il Monumento a Bettington è il pensiero principale di tutti i presenti, quindi non appena vi sarete calmati potremo dare inizio alla riunione...}{}{}{}{}
+{121}{Come al solito abbiamo un ordine del giorno molto fitto e mi scuso per il leggero ritardo di questa sera, quindi proporrei di passare subito ai lavori il più rapidamente possibile. Cominciamo dando la parola a chiunque abbia delle domande. Chi desidera intervenire per primo? Ah, sì, signora Fiddlemarsh? Parli pure ad alta voce.}{Come al solito abbiamo un ordine del giorno molto fitto e mi scuso per il leggero ritardo di questa sera, quindi proporrei di passare subito ai lavori il più rapidamente possibile. Cominciamo dando la parola a chiunque abbia delle domande. Chi desidera intervenire per primo? Ah, sì, signora Fiddlemarsh? Parli pure ad alta voce.}{}{}{}{}
+{122}{È giusto e doveroso che Ashbury renda onore ai propri eroi.}{È giusto e doveroso che Ashbury renda onore ai propri eroi.}{}{}{}{}
+{123}{Indite un concorso di design e votate il miglior progetto.}{Indite un concorso di design e votate il miglior progetto.}{}{}{}{}
+{124}{Certamente, ad Ashbury si potrebbe trovare un generoso benefattore.}{Certamente, ad Ashbury si potrebbe trovare un generoso benefattore.}{}{}{}{}
+{125}{Se dipendesse da me, i migliori artigiani di Tarant, ovviamente!}{Se dipendesse da me, i migliori artigiani di Tarant, ovviamente!}{}{}{}{}
+{126}{Una statua di bronzo durevole, trattata contro le intemperie, su base di granito.}{Una statua di bronzo durevole, trattata contro le intemperie, su base di granito.}{}{}{}{}
+{127}{"Prendi un pollice e avrai un miglio."}{"Prendi un pollice e avrai un miglio."}{}{}{}{}
+{128}{Bene, questo conclude la riunione. Grazie a tutti per essere intervenuti.}{Bene, questo conclude la riunione. Grazie a tutti per essere intervenuti.}{}{}{}{lf 0 1}
+{130}{Oh, vi prego di scusarmi, buon signore. Non intendevo offendervi, devo avervi scambiato per uno dei... ceti inferiori. Cosa posso fare per voi?}{Oh, vi prego di scusarmi, signora. Non intendevo offendervi, devo avervi scambiata per una persona dei... ceti inferiori. Cosa posso fare per voi?}{}{}{}{}
+{131}{R:($0, 1070-1075)}{}{5}{}{100}{}
+{139}{E:}{}{1}{}{0}{}
+{140}{Beh, immagino di poter concedere un momento, persino a qualcuno come voi. Cosa posso fare per voi?}{Beh, immagino di poter concedere un momento, persino a qualcuno come voi. Cosa posso fare per voi?}{}{}{}{}
+{141}{R:($0, 1070-1075)}{}{5}{}{100}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{Oh, cielo, un imbecille. In cosa posso aiutarvi, povero ragazzo sventurato?}{Oh, cielo, un imbecille. In cosa posso aiutarvi, povera ragazza sventurata?}{}{}{}{}
+{151}{R:($0, 1070-1075)}{}{5}{}{100}{}
+{159}{E:}{}{1}{}{0}{}
+{160}{}{}{}{}{}{}
+{161}{}{}{}{}{}{}

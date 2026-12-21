@@ -1,0 +1,18 @@
+{1}{Sì?}{Sì?}{}{}{}{}
+{2}{Sono solo di passaggio.}{}{5}{}{5}{}
+{3}{Ehm... devo essere in posto sbagliato.}{}{-4}{}{5}{}
+{5}{Buona giornata, allora.}{Buona giornata, allora.}{}{}{}{}
+{6}{E:}{}{5}{}{0}{}
+{7}{E:}{}{-4}{}{0}{}
+{10}{Sei il corriere. Dammi quel biglietto e facciamola finita...}{Sei il corriere. Dammi quel biglietto e facciamola finita...}{}{}{}{}
+{11}{Eccolo qui...}{}{5}{in 5219, gf2112 0}{18}{in 5219}
+{12}{Eccolo qui...}{}{5}{in 5219, gf2112 1}{}{in 5219, co, fl 24}
+{13}{Ehm... temo di averlo smarrito...}{}{5}{in -5219}{}{co, fl 22}
+{14}{Okidoki... prendi!}{}{-4}{in 5219, gf2112 0}{18}{in 5219}
+{15}{Okidoki... prendi!}{}{-4}{in 5219, gf2112 1}{}{in 5219, co, fl 24}
+{16}{Ehm... io perso...}{}{-4}{in -5219}{}{co, fl 22}
+{18}{[L'uomo lo prende dalle tue mani, esaminandolo e controllando il sigillo. Sembra soddisfatto.] Ecco. Prendi i soldi e dimentica questo posto. [Ti porge 100 monete d'oro.]}{[L'uomo lo prende dalle tue mani, esaminandolo e controllando il sigillo. Sembra soddisfatto.] Ecco. Prendi i soldi e dimentica questo posto. [Ti porge 100 monete d'oro.]}{}{}{}{qu1061 4, $$100}
+{19}{E:}{}{5}{}{0}{}
+{20}{E:}{}{-4}{}{0}{}
+{22}{È un vero peccato. Uccidetelo, ragazzi.}{È un vero peccato. Uccidetelo, ragazzi.}{}{}{}{}
+{24}{Ti avevamo detto di non aprirlo. Questo ti costerà la vita...}{Ti avevamo detto di non aprirlo. Questo ti costerà la vita...}{}{}{}{}

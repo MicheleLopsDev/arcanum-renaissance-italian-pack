@@ -1,0 +1,12 @@
+{1}{[Davanti a te giace uno gnomo ferito, dal corpo contorto e ustionato. La sua mano si protende verso di te: tra le dita stringe un anello d'argento.] Ti prego... non ho molto tempo [tosse]... devi trovarlo, riportaglielo... [Ti porge l'anello.]}{[Davanti a te giace uno gnomo ferito, dal corpo contorto e ustionato. La sua mano si protende verso di te: tra le dita stringe un anello d'argento.] Ti prego... non ho molto tempo [tosse]... devi trovarlo, riportaglielo... [Ti porge l'anello.]}{}{}{}{in -2804, re85 }
+{2}{Portarlo dove? Di che cosa stai parlando?}{}{5}{}{4}{ }
+{3}{Cosa tizio basso buffo dice a me?}{}{-4}{}{4}{ }
+{4}{Niente domande... ascolta e basta... hanno quasi finito, e poi... [Porta la mano alla bocca mentre il suo corpo è scosso da una serie di violenti colpi di tosse; quando la ritrae, è coperta di sangue.] Ti prego... trova il ragazzo e dagli l'anello... lui saprà cosa fare...}{Niente domande... ascolta e basta... hanno quasi finito, e poi... [Porta la mano alla bocca mentre il suo corpo è scosso da una serie di violenti colpi di tosse; quando la ritrae, è coperta di sangue.] Ti prego... trova il ragazzo e dagli l'anello... lui saprà cosa fare...}{}{}{}{ }
+{5}{Quale ragazzo? Dove potrei trovarlo?}{}{5}{}{7}{ }
+{6}{Chi ragazzo?}{}{-4}{}{7}{ }
+{7}{[I suoi occhi si velano, rossi e vitrei.] Digli che io... sono fuggito... sono tornato per... avvertire. Il male... oh, dio... non puoi immaginare... lui... sta tornando per distruggere tutto... tu... dipende tutto da te... [Il respiro gli rantola nel petto e cerca di sollevarsi, ma ricade indietro chiudendo gli occhi. Esala un ultimo respiro e muore.]}{[I suoi occhi si velano, rossi e vitrei.] Digli che io... sono fuggito... sono tornato per... avvertire. Il male... oh, dio... non puoi immaginare... lui... sta tornando per distruggere tutto... tu... dipende tutto da te... [Il respiro gli rantola nel petto e cerca di sollevarsi, ma ricade indietro chiudendo gli occhi. Esala un ultimo respiro e muore.]}{}{}{}{gf2129 1, qu1010 2, ru2013 }
+{8}{Riposa in pace, mio amico gnomo.}{}{5}{ra -5}{-1}{al +25, nk }
+{9}{Riposa in pace, fratello mio.}{}{5}{ra 5}{-1}{al +25, nk }
+{10}{Tizio buffo morto.}{}{-4}{}{-1}{nk }
+{11}{Buon viaggio, gnomo buono a nulla.}{}{5}{ra -5}{-1}{al -25, nk }
+{12}{[Esci]}{}{5}{}{-1}{nk }

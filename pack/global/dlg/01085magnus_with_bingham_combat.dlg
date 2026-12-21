@@ -1,0 +1,14 @@
+{1}{Aspetta!}{Aspetta!}{}{1}{}{}
+{2}{Cos'è, Malcolm... voglio dire, Magnus?}{}{5}{}{4}{}
+{3}{}{}{}{}{}{}
+{4}{Uh... ascolta, lascia stare il vecchio folle. Non ha cattive intenzioni... sono sicuro che possiamo trovare un modo per risolvere la faccenda...}{Uh... ascolta, lascia stare il vecchio folle. Non ha cattive intenzioni... sono sicuro che possiamo trovare un modo per risolvere la faccenda...}{}{2}{}{}
+{5}{Fuori dai giochi, Magnus. Questi tempi richiedono misure drastiche.}{}{5}{}{7}{}
+{6}{}{}{}{}{}{}
+{7}{[Facendosi più vicino a te.] Ti sto avvertendo, @PCNAME@. Non permetterti di spargere sangue nanico... anche se fosse solo il sangue di... uh... un vecchio nano pazzo che non sa di cosa parla...}{[Facendosi più vicino a te.] Ti sto avvertendo, @PCNAME@. Non permetterti di spargere sangue nanico... anche se fosse solo il sangue di... uh... un vecchio nano pazzo che non sa di cosa parla...}{}{3}{}{}
+{8}{Capisco, Magnus. Stai dicendo che andresti contro di me in questa faccenda?}{}{5}{}{10}{}
+{9}{}{}{}{}{}{}
+{10}{[Deciso.] Sì.}{[Deciso.] Sì.}{}{4}{}{}
+{11}{È un peccato, allora. Muoiono due nani invece di uno.}{}{5}{}{}{lv, co, fl 14}
+{12}{Va bene Magnus. Bingham, sei SICURO di non potermi semplicemente aiutare...?}{}{5}{}{-4}{}
+{13}{}{}{}{}{}{}
+{14}{Bene allora! Come se potessi permetterti di uccidere un fratello nano! Muori!}{Bene allora! Come se potessi permetterti di uccidere un fratello nano! Muori!}{}{5}{}{}

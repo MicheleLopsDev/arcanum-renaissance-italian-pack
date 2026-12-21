@@ -1,0 +1,317 @@
+{1}{Che cosa porta uno straniero nelle mie stanze?}{Ah, una fanciulla giunta da oltre le mura cittadine. Che cosa posso fare per voi, mia signora?}{}{}{}{}
+{2}{Come avete capito che vengo da oltre le mura della città?}{}{5}{}{6}{}
+{3}{Re Praetor? Vostro fratello vi manda i suoi saluti.}{}{5}{gf2282 1}{330}{}
+{4}{Sono venuto a vedere se c'è qualche lavoro disponibile.}{}{5}{}{37}{}
+{5}{E:}{}{5}{}{0}{}
+{6}{Non avete l'... "aspetto" di un cittadino di Cumbria.}{Milady non ha l'aspetto... "da cittadina" di Cumbria.}{}{}{}{}
+{7}{E quale aspetto avrebbe mai un suddito di Cumbria?}{1}{5}{}{11}{}
+{8}{Mio signore mi lusinga, non sono diverso dalla vostra gente.}{0}{5}{}{11}{}
+{9}{Uh... grazie. In verità, sto cercando lavoro.}{}{5}{}{37}{}
+{10}{I vostri cittadini sembrano avere un aspetto macilento.}{}{5}{pe 13}{11}{}
+{11}{Ora siamo un popolo povero, con risorse limitate, e temo che i miei cittadini stiano lentamente morendo di fame. La maledetta tecnologia ha fatto cadere la mia cara Cumbria dall'antica gloria.}{Ora siamo un popolo povero, con risorse limitate, e temo che i miei cittadini stiano lentamente morendo di fame. La maledetta tecnologia ha fatto cadere la mia cara Cumbria dall'antica gloria.}{}{}{}{ru2217}
+{12}{Sì, sì, è tutto un ricco arazzo.}{}{5}{ch 13}{32}{re +10}
+{13}{La tecnologia è la piaga della nostra epoca, buon signore.}{}{5}{ma 30}{20}{}
+{14}{Mi permetto di dissentire, signore. La tecnologia potrebbe salvare le vostre terre.}{}{5}{ta 30, ch13}{79}{}
+{15}{Mi permetto di dissentire, signore. La tecnologia potrebbe salvare le vostre terre.}{}{5}{ta 30, ch -12, re -75}{74}{re -15}
+{16}{Mi permetto di dissentire, signore. La tecnologia potrebbe salvare le vostre terre.}{}{5}{ta 30, ch -12, re 76}{79}{re -15}
+{17}{Potrei essere in qualche modo utile al regno?}{}{5}{}{37}{}
+{18}{Com'è successo tutto questo?}{}{5}{}{20}{}
+{19}{E:}{}{5}{}{0}{}
+{20}{Ho cercato il favore dei maghi di Tulla nel tentativo di sconfiggere la follia tecnologica di Arland. Giuravano che la tecnologia fosse debole rispetto alle arti magiche da loro padroneggiate, eppure è stata abbastanza forte da mettere in ginocchio la nostra economia.}{Ho cercato il favore dei maghi di Tulla nel tentativo di sconfiggere la follia tecnologica di Arland. Giuravano che la tecnologia fosse debole rispetto alle arti magiche da loro padroneggiate, eppure è stata abbastanza forte da mettere in ginocchio la nostra economia.}{}{}{}{gv 1000 1, ru2218}
+{21}{C'è un modo in cui potrei aiutarvi a risollevare le vostre sorti?}{}{5}{}{37}{}
+{22}{Perché i maghi non hanno aiutato?}{}{5}{}{26}{}
+{23}{Perché non usare la tecnologia per migliorare la vostra sorte?}{}{5}{ch 13}{79}{}
+{24}{Perché non usare la tecnologia per migliorare la vostra sorte?}{}{5}{ch -12}{74}{re -15}
+{25}{E:}{}{5}{}{0}{}
+{26}{Non hanno potuto affrontare la verità dopo che la loro ignoranza mi ha condannato. Alla fine, sono fuggiti tutti.}{Non hanno potuto affrontare la verità dopo che la loro ignoranza mi ha condannato. Alla fine, sono fuggiti tutti.}{}{}{}{}
+{27}{Non posso credere che i maghi vi abbiano voltato le spalle.}{}{5}{ma 30}{170}{}
+{28}{Non c'è alcun onore nella magia.}{}{5}{ta 30}{83}{}
+{29}{Forse potrei rendermi utile.}{}{5}{}{37}{}
+{30}{Stanco di ascoltarvi, scommetto.}{}{5}{ch 15}{32}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{Ah! Una lingua svelta! Utile, se si sa come adoperarla.}{Ah! Una lingua svelta! Utile, se si sa come adoperarla.}{}{}{}{}
+{33}{Quindi vi sarei utile?}{}{5}{}{37}{}
+{34}{Il vostro è inutile, allora, eh?}{}{5}{ch 15}{68}{}
+{35}{Il vostro è inutile, allora, eh?}{}{5}{ch -14}{54}{}
+{36}{E:}{}{5}{}{0}{}
+{37}{Avrei bisogno di un messaggero. Sembra esserci qualche sorta di problema a Radice Nera, una delle nostre province periferiche. Mi farebbe comodo qualcuno che indaghi sulla faccenda.}{Avrei bisogno di un messaggero. Sembra esserci qualche sorta di problema a Radice Nera, una delle nostre province periferiche. Mi farebbe comodo qualcuno che indaghi sulla faccenda.}{}{}{}{ qu1000 1, mm 3}
+{38}{Qual è la natura di questo problema?}{}{5}{}{41}{}
+{39}{Qual è la paga?}{}{5}{}{50}{}
+{40}{Non mi interessa, grazie comunque.}{}{5}{}{0}{}
+{41}{Due anni fa, Radice Nera mandò notizia di non poter pagare le tasse, i raccolti erano falliti. Da allora non ho più avuto loro notizie. Ho bisogno che qualcuno indaghi e raccolga ciò che mi è dovuto: 5 lingotti d'oro, credo.}{Due anni fa, Radice Nera mandò notizia di non poter pagare le tasse, i raccolti erano falliti. Da allora non ho più avuto loro notizie. Ho bisogno che qualcuno indaghi e raccolga ciò che mi è dovuto: 5 lingotti d'oro, credo.}{}{}{}{}
+{42}{O forse hanno solo deciso di non pagare.}{}{5}{ch 15}{46}{}
+{43}{Potrebbero forse aver tradito Vostra Maestà?}{}{5}{}{46}{}
+{44}{Quanto vale questo incarico?}{}{5}{}{50}{}
+{45}{Non mi interessa, addio.}{}{5}{}{0}{}
+{46}{Mai! Sono miei sudditi leali. Vi interesserebbe una simile impresa?}{Mai! Sono miei sudditi leali. Vi interesserebbe una simile impresa?}{}{}{}{}
+{47}{Che cosa posso aspettarmi per il disturbo?}{}{5}{}{50}{}
+{48}{Farò un tentativo.}{}{5}{}{0}{qu1000 2}
+{49}{N:}{}{5}{}{0}{}
+{50}{Se riuscirete a recuperare le mie tasse, avrete diritto a 200 monete e, naturalmente, alla mia eterna gratitudine.}{Se riuscirete a recuperare le mie tasse, avrete diritto a 200 monete e, naturalmente, alla mia eterna gratitudine.}{}{}{}{}
+{51}{E se invece mi tenessi i lingotti d'oro?}{}{5}{ch 15}{65}{}
+{52}{Consideratelo già fatto.}{}{5}{}{0}{qu1000 2}
+{53}{Non mi interessa, grazie comunque.}{}{5}{}{0}{}
+{54}{La vostra insolenza mi offende! Sparite, cretino.}{La vostra insolenza mi offende! Sparite, sgualdrina.}{}{}{}{}
+{55}{Imploro il vostro perdono, Vostra Maestà.}{}{5}{}{59}{re +10}
+{56}{Allora tolgo il disturbo.}{}{5}{}{0}{}
+{57}{Fareste meglio a chiamare le guardie per proteggere la vostra misera pelle.}{}{5}{}{0}{fl 173, co}
+{59}{Accetterete l'incarico, dunque?}{Accetterete l'incarico, dunque?}{}{}{}{}
+{60}{Al vostro comando, sire.}{}{5}{}{0}{ qu1000 2, re +10}
+{61}{Purtroppo non posso.}{}{5}{}{63}{re +5}
+{62}{Se vostra figlia non fosse così orribile da guardare, forse lo farei.}{}{5}{}{0}{fl 173, co}
+{63}{Tornate se cambiate idea.}{Tornate se cambiate idea.}{}{}{}{}
+{64}{E:}{}{5}{}{0}{}
+{65}{Ah! Una replica tagliente!! Posso assicurarvi che sarebbe assai... doloroso.}{Ah! Una replica tagliente!! Posso assicurarvi che sarebbe assai... doloroso.}{}{}{}{}
+{66}{Accetto le vostre condizioni, allora.}{}{5}{}{0}{qu1000 2}
+{67}{Devo declinare la vostra offerta.}{}{5}{}{63}{}
+{68}{Mi farebbe proprio comodo un uomo dal vostro ingegno, signore.}{Mi farebbe proprio comodo una dama come voi.}{}{}{}{}
+{69}{Vi ascolto.}{}{5}{}{37}{}
+{70}{Non mi interessa, mi spiace.}{}{5}{}{63}{}
+{71}{La vostra insolenza mi offende! Sparite, cretino.}{La vostra insolenza mi offende! Sparite, sgualdrina.}{}{}{}{}
+{72}{Sia così.}{}{5}{}{0}{}
+{73}{Come posso rimediare al mio passo falso?}{}{5}{}{37}{}
+{74}{Non intendo parlare di tecnologia con uno come voi! Sparite, forestiero!}{Non intendo parlare di tecnologia con uno come voi! Sparite, forestiero!}{}{}{}{}
+{75}{Come posso rimediare al mio passo falso?}{}{5}{}{37}{}
+{76}{Ne avete parlato per primo, maestà.}{}{5}{ch 15}{32}{re +10}
+{77}{Sia così.}{}{5}{}{0}{}
+{78}{Vi piacerebbe dare un'occhiata da vicino alla mia pistola, signore?}{}{5}{}{0}{fl 173, co}
+{79}{Vi prego, non parlate delle opere del diavolo. La tecnologia non troverà mai posto in Cumbria.}{Vi prego, non parlate delle opere del diavolo. La tecnologia non troverà mai posto in Cumbria.}{}{}{}{}
+{80}{Forse potrei rendermi utile.}{}{5}{}{37}{}
+{81}{Allora continuerete a soffrire.}{}{5}{}{74}{re -10}
+{82}{E:}{}{5}{}{0}{}
+{83}{Sì, e la tecnologia ancor meno!}{Sì, e la tecnologia ancor meno!}{}{}{}{}
+{84}{Potrei esservi d'aiuto?}{}{5}{}{37}{}
+{85}{La tecnologia è la salvezza dell'umanità!}{}{5}{ta 30}{79}{}
+{86}{Che cos'è meno di niente?}{}{5}{ch 15 }{32}{}
+{87}{Che cos'è meno di niente?}{}{5}{ch -14}{71}{re -10 }
+{88}{E:}{}{5}{}{0}{}
+{89}{Vi dobbiamo dei ringraziamenti, amico. La nostra economia mostra segni di ripresa da quando Xavier Silonus è arrivato da Tulla.}{Vi dobbiamo dei ringraziamenti, amico. La nostra economia mostra segni di ripresa da quando Xavier Silonus è arrivato da Tulla.}{}{}{}{}
+{90}{Non c'è di che.}{}{5}{}{91}{}
+{91}{Considerate le arti magiche di Xavier a vostra disposizione; sarò io a pagare il compenso.}{Considerate le arti magiche di Xavier a vostra disposizione; sarò io a pagare il compenso.}{}{}{}{}
+{92}{Grazie.}{}{5}{}{0}{}
+{93}{Ah! Ecco che fa ritorno lo straniero!}{Ah! Ecco che fa ritorno lo straniero!}{}{}{}{}
+{94}{Q:1000}{}{1}{}{1}{}
+{95}{Vostro fratello vi manda i suoi saluti.}{}{5}{gf2282 1}{330}{}
+{108}{Scusatemi.}{}{5}{}{0}{}
+{109}{Eccellente!! Grazie per aver recuperato le tasse, ecco la vostra parte.}{Eccellente!! Grazie per aver recuperato le tasse, ecco la vostra parte.}{}{}{}{qu 1000 4, $$ 200}
+{110}{Valigeva più di 200 monete.}{}{5}{pa-6408, ps 8}{114}{$$ 75}
+{111}{Dante è stato fondamentale per recuperare le tasse.}{}{5}{pa6408}{380}{}
+{112}{Altro, mio signore?}{}{5}{pa-6408}{410}{}
+{113}{Valigeva più di 200 monete.}{}{5}{pa6408, ps 8}{390}{$$ 75}
+{114}{Di solito non rinegozierei mai una paga pattuita. Nel vostro caso, però, mi sento inclinato a fare un'eccezione. Ecco altre 75 per il vostro disturbo.}{Di solito non rinegozierei mai una paga pattuita. Nel vostro caso, però, mi sento inclinato a fare un'eccezione. Ecco altre 75 per il vostro disturbo.}{}{}{}{}
+{115}{Avete altri incarichi per un umile servitore?}{}{5}{}{410}{}
+{116}{Grazie. Addio.}{}{5}{}{0}{}
+{120}{Mia figlia ha scelto di mettersi con Auguste Farad, principe di Arland, contro la mia volontà.}{Mia figlia ha scelto di mettersi con Auguste Farad, principe di Arland, contro la mia volontà.}{}{}{}{qu1001 1}
+{121}{Vi prego, ditemi di più.}{}{5}{}{123}{}
+{122}{Devo andare, sire.}{}{5}{}{0}{}
+{123}{Temo che la mia durezza l'abbia allontanata. Si rifiuta di comunicare con me.}{Temo che la mia durezza l'abbia allontanata. Si rifiuta di comunicare con me.}{}{}{}{}
+{124}{Vorreste che le facessi avere un messaggio?}{}{5}{}{126}{}
+{125}{Scusate, devo andare.}{}{5}{}{0}{}
+{126}{Sì, credo che viva a Caladon, capitale di Arland, insieme al principe. Mi aiuterete?}{Sì, credo che viva a Caladon, capitale di Arland, insieme al principe. Mi aiuterete?}{}{}{}{ mm 4}
+{127}{Naturalmente, come potrei non farlo?}{}{5}{}{130}{re +10, qu1001 2}
+{128}{Quanto vale in monete?}{}{5}{ch 15 }{134}{}
+{129}{Me ne rammarico, ma non posso.}{}{5}{}{0}{re -5}
+{130}{Che gli dèi benedicano voi, figlio mio. [Ci pensa un istante.] Credo proprio che debba aver preso una delle mie navi per raggiungere Caladon. Forse dovreste iniziare parlando con uno dei miei scaricatori di porto, potrebbero avere qualche informazione per voi.}{Che gli dèi benedicano mia signora. [Ci pensa un istante.] Credo proprio che debba aver preso una delle mie navi per raggiungere Caladon. Forse dovreste iniziare parlando con uno dei miei scaricatori di porto, potrebbero avere qualche informazione per voi.}{}{}{}{}
+{131}{Tornerò presto con notizie da parte sua.}{}{5}{}{0}{}
+{132}{Uh, quanto vale questo?}{}{5}{ch 15 }{134}{}
+{133}{Uh, quanto vale questo?}{}{5}{ch -14 }{137}{re -10 }
+{134}{Mi rincresce di avere ben poco da offrirvi oltre alla mia gratitudine, e forse qualche modesto gingillo.}{Mi rincresce di avere ben poco da offrirvi oltre alla mia gratitudine, e forse qualche modesto gingillo.}{}{}{}{}
+{135}{Scusate, non è abbastanza.}{}{5}{}{0}{fl  188, co}
+{136}{La vostra gratitudine è sufficiente.}{}{5}{}{0}{}
+{137}{Ah, cane traditore! Dovrei farti gettare in catene!}{Sgualdrina! Dovrei farvi gettare in catene!}{}{}{}{}
+{138}{Mille scuse, tornerò presto con notizie da parte sua.}{}{5}{}{0}{qu1001 2}
+{139}{Ho sentito dire che i suoi "servigi" siano piuttosto costosi.}{}{5}{}{0}{fl 173, co}
+{140}{Scusate per l'offesa. Addio.}{}{5}{}{0}{}
+{141}{Che cosa intendete esattamente per difficoltà?}{Che cosa intendete esattamente per difficoltà?}{}{}{}{}
+{142}{Ho ucciso i traditori di Radice Nera.}{}{5}{ch -14 }{145}{re -20}
+{143}{Radice Nera vi ha tradito, perciò ho dovuto dar loro una lezione.}{}{5}{ch 15}{151}{}
+{144}{E:}{}{5}{}{0}{}
+{145}{Consegnatemi le tasse: non otterrete nulla per il vostro tradimento, se non che vi risparmi la vita!}{Consegnatemi le tasse: non otterrete nulla per il vostro tradimento, se non che vi risparmi la vita!}{}{}{}{}
+{146}{Vista la vostra scortesia, me lo terrò.}{}{5}{}{0}{fl 173, co}
+{147}{Eccolo qui, ma non crediate che sia finita.}{}{5}{in 5601}{0}{in 5601, re -10}
+{148}{Non ce l'ho.}{}{5}{}{149}{}
+{149}{Andatevene e non fate mai più ritorno, o vi toglierò la vita!}{Andatevene e non fate mai più ritorno, o vi toglierò la vita!}{}{}{}{}
+{150}{E:}{}{5}{}{0}{}
+{151}{Non posso dire di approvare i vostri metodi, ma era necessario farlo. Le tasse, prego.}{Non posso dire di approvare i vostri metodi, ma era necessario farlo. Le tasse, prego.}{}{}{}{}
+{152}{Ecco le vostre tasse. Avete altro bisogno dei miei "metodi"?}{}{5}{in 5601}{410}{in 5601}
+{153}{Ecco le vostre tasse. Buona giornata.}{}{5}{in 5601}{0}{in 5601}
+{154}{Sfortunatamente, non ce l'ho.}{}{5}{ch 15}{157}{}
+{155}{Sfortunatamente, non ce l'ho.}{}{5}{ch -14}{287}{re -15}
+{156}{Cane!! T'insegnerò io a mentire al re! Guardie!}{Cane!! T'insegnerò io a mentire al re! Guardie!}{}{}{}{}
+{157}{Mi dispiace sentirlo, forse potreste rimediare in qualche modo.}{Mi dispiace sentirlo, forse potreste rimediare in qualche modo.}{}{}{}{}
+{158}{Non mi interessa, mi spiace.}{}{5}{}{0}{}
+{159}{Che cosa suggerireste?}{}{5}{}{410}{}
+{160}{Mi dispiace sentirlo, forse potreste essermi utile in un'altra faccenda.}{Mi dispiace sentirlo, forse potreste essermi utile in un'altra faccenda.}{}{}{}{}
+{161}{E sarebbe a dire?}{}{5}{}{410}{}
+{162}{E:}{}{5}{}{0}{}
+{163}{Via di qui, voi e le vostre empie mostruosità!}{Via di qui, voi e le vostre empie mostruosità!}{}{}{}{}
+{164}{I contadini dovrebbero sorvegliare meglio le loro pecore.}{I contadini dovrebbero sorvegliare meglio le loro pecore.}{}{}{}{}
+{165}{Portate i vostri trucchetti da strapazzo altrove, mago.}{Portate i vostri trucchetti da strapazzo altrove, mago.}{}{}{}{}
+{166}{Come osate rivolgervi al re in un simile stato!}{Come osate rivolgervi al re in un simile stato!}{}{}{}{}
+{167}{Come osate voltare le spalle al re!}{Come osate voltare le spalle al re!}{}{}{}{}
+{168}{Molte grazie per il vostro aiuto.}{Molte grazie per il vostro aiuto.}{}{}{}{}
+{169}{È un piacere vedervi, amico.}{È un piacere vedervi, amico.}{}{}{}{}
+{170}{Beh, può anche darsi, ma avrei bisogno di qualcuno della vostra... natura per aiutarmi adesso.}{Beh, può anche darsi, ma avrei bisogno di qualcuno della vostra... natura per aiutarmi adesso.}{}{}{}{}
+{171}{Al vostro servizio, Vostra Maestà.}{}{5}{}{37}{}
+{172}{E:}{}{5}{}{0}{}
+{173}{Guardie!!}{Guardie!!}{}{}{}{}
+{174}{Uscite di qui prima che chiami le mie guardie.}{Uscite di qui prima che chiami le mie guardie.}{}{}{}{}
+{175}{Come osate attaccare i miei sudditi! Guardie!}{Come osate attaccare i miei sudditi! Guardie!}{}{}{}{}
+{176}{Cane bugiardo! Guardie!}{Cane bugiardo! Guardie!}{}{}{}{}
+{177}{Fate presto, vi prego, sono ansioso di risolvere questa faccenda.}{Fate presto, vi prego, sono ansioso di risolvere questa faccenda.}{}{}{}{}
+{178}{E:}{}{5}{}{0}{}
+{179}{Fate presto, vi prego, sono ansioso di risolvere questa faccenda.}{Fate presto, vi prego, sono ansioso di risolvere questa faccenda.}{}{}{}{}
+{180}{Oh, potrebbe interessarvi sapere che Radice Nera si è unita a Tarant.}{}{5}{}{182}{}
+{181}{E:}{}{5}{}{0}{}
+{182}{Ho udito anch'io tali dicerie. Fortunatamente, i miei sudditi non mi sarebbero mai sleali.}{Ho udito anch'io tali dicerie. Fortunatamente, i miei sudditi non mi sarebbero mai sleali.}{}{}{}{}
+{183}{Ci sono guardie tarantiane di stanza lì.}{}{5}{}{185}{re -10}
+{184}{Naturalmente, buona giornata allora.}{}{5}{}{0}{}
+{185}{Forse non mi avete sentito. I miei sudditi non farebbero mai una cosa simile. Non ne parlate mai più.}{Forse non mi avete sentito. I miei sudditi non farebbero mai una cosa simile. Non ne parlate mai più.}{}{}{}{}
+{186}{Siete forse impazzito?}{}{5}{}{0}{fl 188, co}
+{187}{Naturalmente, buona giornata allora.}{}{5}{}{0}{}
+{188}{Uscite di qui prima che chiami le mie guardie.}{Uscite di qui prima che chiami le mie guardie.}{}{}{}{}
+{189}{La morte di mia figlia pesa come un macigno su di me.}{La morte di mia figlia pesa come un macigno su di me.}{}{}{}{}
+{190}{Mi dispiace sentirlo.}{}{5}{}{0}{}
+{191}{L'avete spinta voi verso la sua macabra fine.}{}{5}{}{0}{fl 176, co}
+{192}{Sputiamo il rospo, allora.}{Sputiamo il rospo, allora.}{}{}{}{}
+{193}{Vostra figlia è morta lungo il cammino per incontrare il principe. Ho trovato il suo... amuleto.}{}{5}{}{197}{al +100, qu1001 4}
+{194}{Il principe l'ha uccisa.}{}{5}{}{204}{al -100, qu1001 4}
+{195}{Dov'è lei?}{Dov'è lei?}{}{}{}{}
+{196}{Mi dispiace, è morta mentre andava a incontrare il principe.}{}{5}{}{197}{al +100, qu1001 4}
+{197}{Tenete il suo amuleto, non lo voglio. Mia figlia, la mia unica erede, come è potuto accadere?}{Tenete il suo amuleto, non lo voglio. Mia figlia, la mia unica erede, come è potuto accadere?}{}{}{}{}
+{198}{La nave è naufragata, tutti i membri dell'equipaggio sono persi.}{}{5}{}{199}{}
+{199}{Ecco qualche moneta. Vi sarei grato se mi lasciaste solo con il mio dolore, signore.}{Ecco qualche moneta. Vi sarei grato se mi lasciaste solo con il mio dolore, mia buona signora.}{}{}{}{$$250}
+{200}{E:}{}{5}{}{0}{}
+{201}{Dov'è lei?}{Dov'è lei?}{}{}{}{}
+{202}{Mi dispiace, è morta mentre andava a incontrare il principe.}{}{5}{}{197}{al +100, qu1001 4}
+{204}{Quel bastardo! Vi darò 500 monete per ucciderlo!}{Quel bastardo! Vi darò 500 monete per ucciderlo!}{}{}{}{}
+{205}{Consideratelo già fatto.}{}{5}{}{0}{qu1002 2}
+{206}{Mi spiace, non posso.}{}{5}{}{211}{}
+{207}{È fatto? È fatto?}{È fatto? È fatto?}{}{}{}{}
+{208}{Non ancora.}{}{5}{}{177}{}
+{209}{Ho cambiato idea. Non posso ucciderlo.}{}{5}{}{0}{fl 211, qu1002 6}
+{210}{Mi sono sbagliato, è perita in un naufragio.}{}{5}{}{0}{fl 211, qu1002 6}
+{211}{Non ne parleremo mai più.}{Non ne parleremo mai più.}{}{}{}{}
+{212}{Bene? La mia perdita è stata vendicata?}{Bene? La mia perdita è stata vendicata?}{}{}{}{}
+{213}{Sì, e piuttosto dolorosamente, aggiungerei.}{}{5}{}{214}{}
+{214}{Splendido. Ecco i vostri soldi. Non parlatene mai più.}{Splendido. Ecco i vostri soldi. Non parlatene mai più.}{}{}{}{qu1002 4, $$ 500}
+{215}{Naturalmente, buona giornata.}{}{5}{}{0}{}
+{216}{A proposito, il principe non ha ucciso vostra figlia.}{}{5}{}{0}{fl 176, co}
+{217}{Che cosa porta uno straniero nelle mie stanze?}{Ah, una fanciulla giunta da oltre le mura cittadine. Che cosa posso fare per voi, mia signora?}{}{}{}{}
+{218}{uhhh...}{}{1}{}{220}{}
+{219}{ciao.}{}{1}{}{0}{}
+{220}{Mio stolto amico, potrei avere un incarico per uno che possiede le vostre limitate capacità.}{Mio stolto amico, potrei avere un incarico per uno che possiede le vostre limitate capacità.}{}{}{}{}
+{221}{Eh?}{}{1}{}{223}{}
+{222}{Buon... giorno?}{}{1}{}{0}{}
+{223}{Sì, capisco. Lavorate dunque per me?}{Sì, capisco. Lavorate dunque per me?}{}{}{}{}
+{224}{akk.}{}{1}{}{226}{qu1000 1}
+{225}{No.}{}{1}{}{0}{}
+{226}{Lo prenderò per un sì. Andate a Radice Nera, recuperate i soldi delle tasse. Portatemi 5 lingotti d'oro.}{Lo prenderò per un sì. Andate a Radice Nera, recuperate i soldi delle tasse. Portatemi 5 lingotti d'oro.}{}{}{}{}
+{227}{Dove radice?}{}{1}{}{0}{qu1000 2, mm 3, fl 229}
+{228}{No, signora.}{}{1}{}{0}{}
+{229}{Ecco, ho segnato la vostra mappa. Addio.}{Ecco, ho segnato la vostra mappa. Addio.}{}{}{}{}
+{230}{Ah, l'idiota è tornato!}{Ah, l'idiota è tornato!}{}{}{}{}
+{231}{D'oh.}{}{1}{qu 1000 0}{220}{}
+{232}{D'oh.}{}{1}{qu 1000 1}{223}{}
+{233}{Umpf.}{}{1}{qu 1000 2}{0}{fl 243}
+{234}{whooah.}{}{1}{qu 1000 3}{238}{}
+{235}{Umpf.}{}{1}{qu1000 4}{0}{fl 243}
+{236}{grumph.}{}{1}{}{0}{}
+{237}{Prendere soldi. Bravo ragazzo.}{Prendere soldi. Brava ragazza.}{}{}{}{}
+{238}{Non ci posso credere, l'avete fatto davvero.}{Non ci posso credere, l'avete fatto davvero.}{}{}{}{}
+{239}{Ecco tasse.}{}{1}{in 5601}{0}{qu 1000 4, in 5601, fl 241}
+{240}{L'ho dimenticato.}{}{1}{}{0}{}
+{241}{Ecco 100 monete per il disturbo. Addio.}{Ecco 100 monete per il disturbo. Addio.}{}{}{}{}
+{242}{Zotico stupido! Fuori di qui.}{Zotico stupido! Fuori di qui.}{}{}{}{}
+{243}{Non ho più tempo per le vostre idiozie. Addio.}{Non ho più tempo per le vostre idiozie. Addio.}{}{}{}{}
+{244}{Come osa una persona della vostra... della vostra risma rivolgersi a un mio pari.}{Come osa una persona della vostra... della vostra risma rivolgersi a un mio pari.}{}{}{}{}
+{245}{Chiedo perdono, desidero soltanto servire.}{}{5}{}{248}{}
+{246}{Suppongo che avrei dovuto sputarvi in un occhio, invece.}{}{5}{}{0}{fl 173, co}
+{247}{E:}{}{5}{}{0}{}
+{248}{Non credo proprio, andatevene.}{Non credo proprio, andatevene.}{}{}{}{}
+{249}{Vi prego di onorarmi con un incarico per dimostrare il mio valore.}{}{5}{}{252}{re +5}
+{250}{Vi prego, lasciate che affili la mia lama sul vostro ingegno ottuso.}{}{5}{}{0}{fl 173, co}
+{251}{E:}{}{5}{}{0}{}
+{252}{Avrei bisogno di un messaggero, ma suppongo che dovrete bastare. Radice Nera mi deve il denaro delle tasse: 5 lingotti d'oro. Portatemeli.}{Avrei bisogno di un messaggero, ma suppongo che dovrete bastare. Radice Nera mi deve il denaro delle tasse: 5 lingotti d'oro. Portatemeli.}{}{}{}{qu 1000 1, mm 3}
+{253}{Quanto mi pagherete?}{}{5}{}{256}{re -10}
+{254}{Consideratelo già fatto.}{}{5}{}{0}{qu1000 2}
+{255}{E:}{}{5}{}{0}{}
+{256}{Osate chiedermi un compenso! Porco, la vostra paga sarà la tolleranza anziché la tortura!}{Osate chiedermi un compenso! Porco, la vostra paga sarà la tolleranza anziché la tortura!}{}{}{}{}
+{257}{Non mi piacciono le vostre condizioni.}{}{5}{}{0}{fl 174, co}
+{258}{Capisco il vostro punto di vista. Sarà fatto.}{}{5}{}{0}{qu 1000 2, fl 188}
+{259}{E:}{}{5}{}{0}{}
+{260}{Fareste meglio ad avere qualcosa di buono da dirmi, cretino.}{Fareste meglio ad avere qualcosa di buono da dirmi, sgualdrina.}{}{}{}{}
+{261}{La regina non è poi così male dopo una pinta di birra, eh?}{}{5}{}{0}{fl 173, co}
+{262}{Q:1000}{}{5}{}{0}{}
+{263}{Vostro fratello vi manda i suoi saluti.}{}{5}{}{330}{}
+{269}{E:}{}{5}{}{0}{}
+{270}{Pare che mi sia sbagliato sul vostro conto. Vi prego, prendete 100 monete per il disturbo.}{Pare che mi sia sbagliato sul vostro conto. Vi prego, prendete 100 monete per il disturbo.}{}{}{}{$$ 100}
+{271}{Altro, Vostra Maestà?}{}{5}{}{410}{}
+{272}{100 monete! Per chi mi avete preso?}{}{5}{}{0}{fl 188, co}
+{273}{A:}{}{5}{}{0}{}
+{274}{Va bene, contadino. Sbrigatevi.}{Va bene, contadino. Sbrigatevi.}{}{}{}{}
+{275}{E:}{}{5}{}{0}{}
+{276}{Non per gente come voi. Sparite prima che faccia cacciare via dalle guardie.}{Non per gente come voi. Sparite prima che faccia cacciare via dalle guardie.}{}{}{}{}
+{277}{Mi trascineranno via dal vostro cadavere senza vita, sciocco.}{}{5}{}{0}{fl 173, co}
+{278}{E:}{}{5}{}{0}{}
+{279}{Sono onorato che qualcuno della vostra nobile stirpe ci delizi con la sua presenza!}{Sono onorato che qualcuno della vostra nobile stirpe ci delizi con la sua presenza!}{}{}{}{}
+{280}{Che cos'è successo alle vostre terre?}{}{5}{}{11}{}
+{281}{Potrei esservi utile?}{}{5}{}{37}{}
+{282}{E:}{}{5}{}{0}{}
+{283}{Splendido! Siete tornato!}{Splendido! Siete tornato!}{}{}{}{}
+{284}{Q:1000}{}{5}{}{0}{}
+{285}{Pare che non abbiate il denaro per le tasse. Un errore in buona fede, ne sono certo.}{Pare che non abbiate il denaro per le tasse. Un errore in buona fede, ne sono certo.}{}{}{}{}
+{286}{Com'è potuto accadere? Tornerò.}{}{5}{}{0}{}
+{287}{Sono molto contrariato. Fareste meglio a rimediare in qualche modo.}{Sono molto contrariato. Fareste meglio a rimediare in qualche modo.}{}{}{}{}
+{288}{Non mi interessa, mi spiace.}{}{5}{}{0}{re -15}
+{289}{Che cosa suggerireste?}{}{5}{}{410}{}
+{300}{Linee di missione}{Linee di missione}{}{}{}{}
+{301}{Sono venuto a vedere se c'è qualche lavoro disponibile.}{}{5}{}{37}{}
+{302}{La vostra offerta mi interessa.}{}{5}{}{41}{}
+{303}{L'incarico non è del tutto completato.}{}{5}{}{-58}{}
+{304}{Vi ho portato le tasse.}{}{5}{}{430}{}
+{305}{Q:1001}{}{5}{}{1}{}
+{306}{Avete altri incarichi per un umile forestiero?}{}{5}{}{410}{}
+{307}{C'è stata qualche difficoltà...}{}{5}{}{141}{}
+{309}{Vorrei saperne di più sul vostro problema.}{}{5}{}{120}{}
+{310}{Non ho ancora parlato con vostra figlia.}{}{5}{}{177}{}
+{311}{Porto notizie sgradevoli.}{}{5}{}{192}{}
+{312}{Come state?}{}{5}{}{189}{}
+{314}{Vi prego di onorarmi con un incarico per dimostrare il mio valore.}{}{5}{}{252}{re +10}
+{315}{Vi prego di lasciarmi accettare il vostro incarico.}{}{5}{}{274}{re +10}
+{316}{Scusate, niente da riferire.}{}{5}{}{0}{re -15, fl  188}
+{317}{Vi ho portato le vostre tasse.}{}{5}{}{-75}{}
+{318}{Potrei esservi utile in qualcos'altro?}{}{5}{}{276}{}
+{319}{Ho ucciso i traditori di Radice Nera.}{}{5}{}{0}{fl 175, co}
+{330}{[Appare visibilmente sconvolto per un istante, prima che un'espressione di pura furia lo consumi.] Avete parlato con mio fratello?! Avete segnato il vostro destino, signore! Avete qualcosa da dire prima di morire?}{[Appare visibilmente sconvolto per un istante, prima che un'espressione di pura furia lo consumi.] Avete parlato con mio fratello?! Avete segnato il vostro destino, signora! Avete qualcosa da dire prima di morire?}{}{}{}{}
+{331}{Vi pregherei di riconsiderare questa decisione avventata.}{}{5}{}{0}{fl 340, co}
+{332}{Non vedo l'ora di porre fine alla vostra miserabile vita.}{}{5}{}{-83}{}
+{340}{Me ne dolgo sinceramente, ma dovete morire. Guardie!}{Me ne dolgo sinceramente, ma dovete morire. Guardie!}{}{}{}{}
+{350}{Come osate riportare questo, questo "rivoluzionario" nelle mie terre! [Indica Dante.] Guardie, arrestate quest'uomo!}{Come osate riportare questo, questo "rivoluzionario" nelle mie terre! [Indica Dante.] Guardie, arrestate quest'uomo!}{}{}{}{gv1004 1}
+{351}{Desidera soltanto tornare al vostro servizio, Vostra Maestà.}{}{5}{}{-89}{}
+{352}{Toccate lui e morirete.}{}{5}{}{0}{fl 176, co}
+{360}{Dice il vero, mio signore. Sono qui solo in qualità di umile servitore di @pcname@. Vogliate scusare la mia presenza; il mio unico desiderio è dimostrare la mia devozione, affinché un giorno io possa tornare a servirvi.}{Dice il vero, mio signore. Sono qui solo in qualità di umile servitore di @pcname@. Vogliate scusare la mia presenza; il mio unico desiderio è dimostrare la mia devozione, affinché un giorno io possa tornare a servirvi.}{}{}{}{}
+{370}{Cane senza spina dorsale! Tolcererò la vostra presenza solo fintanto che il vostro "padrone" sarà qui a parlare per voi. [Si volta verso di voi.] Ora, cos'avete da dirmi?}{Cane senza spina dorsale! Tolcererò la vostra presenza solo fintanto che il vostro "padrone" sarà qui a parlare per voi. [Si volta verso di voi.] Ora, cos'avete da dirmi?}{}{}{}{}
+{371}{Q:1000}{}{1}{}{1}{}
+{372}{Nulla al momento. Tornerò.}{}{5}{}{0}{}
+{380}{Davvero, dunque? Mmm. Suppongo di essermi sbagliato sul tuo conto, Dante. Sei libero di tornare al mio servizio, se ne hai ancora intenzione.}{Davvero, dunque? Mmm. Suppongo di essermi sbagliato sul tuo conto, Dante. Sei libero di tornare al mio servizio, se ne hai ancora intenzione.}{}{}{}{}
+{381}{Dante? Era questo ciò che desideravate, non è vero?}{}{5}{}{-99}{}
+{390}{Di solito non rinegozierei mai una paga pattuita. Nel vostro caso, però, mi sento inclinato a fare un'eccezione. Ecco altre 75 per il vostro disturbo.}{Di solito non rinegozierei mai una paga pattuita. Nel vostro caso, però, mi sento inclinato a fare un'eccezione. Ecco altre 75 per il vostro disturbo.}{}{}{}{}
+{391}{Dante è stato fondamentale per recuperare le tasse.}{}{5}{}{380}{}
+{400}{Se questo è tutto, devo tornare alle mie occupazioni. Dopotutto, ho un regno da governare.}{Se questo è tutto, devo tornare alle mie occupazioni. Dopotutto, ho un regno da governare.}{}{}{}{}
+{401}{Non ci saranno senz'altro altri compiti per un umile servitore?}{}{5}{}{410}{}
+{402}{E:}{}{5}{}{0}{}
+{410}{C'è qualcosa di... natura personale. [Si perde via, apparentemente assorto nei suoi pensieri.]}{C'è qualcosa di... natura personale. [Si perde via, apparentemente assorto nei suoi pensieri.]}{}{}{}{}
+{411}{Tipo?}{}{5}{ss-11}{420}{}
+{412}{Tipo?}{}{5}{ss12}{120}{}
+{420}{[Scuote lentamente il capo.] No, no. È una faccenda interna. Troverò un altro modo. [Riflette per un attimo.] Tuttavia, forse potrei avvalermi dei vostri servigi in futuro.}{[Scuote lentamente il capo.] No, no. È una faccenda interna. Troverò un altro modo. [Riflette per un attimo.] Tuttavia, forse potrei avvalermi dei vostri servigi in futuro.}{}{}{}{}
+{421}{A più tardi, allora.}{}{5}{}{0}{}
+{430}{Vi prego, datemeli.}{Vi prego, datemeli.}{}{}{}{}
+{431}{Ecco a voi.}{}{5}{in5601, re-49}{109}{re50, in5601}
+{432}{Ecco a voi.}{}{5}{in5601, re50}{109}{re+10, in5601}
+{433}{Capito!}{}{-4}{in5601, re-49}{109}{re50, in5601}
+{434}{Capito!}{}{-4}{in5601, re50}{109}{re+10, in5601}
+{435}{Eh, eh, io, ehm, devo averli smarriti da qualche parte.}{}{5}{ni5601, re-41}{0}{co, fl 156}
+{436}{Io no averlo!}{}{-4}{ni5601, re-41}{0}{co, fl 156}
+{437}{Eh, eh, io, ehm...}{}{5}{ni5601, re50}{285}{re-10}
+{438}{Urgh?}{}{-4}{ni5601, re50}{285}{re-10}

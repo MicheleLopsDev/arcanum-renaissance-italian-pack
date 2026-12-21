@@ -1,0 +1,53 @@
+{1}{Fermati lì. Qual è il tuo affare qui?}{Fermati lì. Qual è il tuo affare qui?}{}{}{}{}
+{2}{Sono qui per Arronax. Levati di torno.}{}{5}{gf2029 0}{10}{}
+{3}{Vengo per Arrow-nacks...}{}{-4}{gf2029 0}{10}{}
+{4}{Sono qui per vedere Arronax. Mi ha mandato a chiamare...}{}{5}{gf2029 1}{}{}
+{5}{Sono qui per vedere Arrow-nacks. Mi ha chiamato...}{}{-4}{gf2029 1}{}{}
+{6}{Nessun motivo particolare. Vado per la mia strada.}{}{5}{}{0}{}
+{7}{Io va ora...}{}{-4}{}{0}{}
+{10}{[La guardiano sembra colta alla sprovvista, sorpresa dalla tua aggressività.] Uh... s-sì, certo. Ci era stato detto di aspettare visitatori. Arronax è dentro. Sentiti libero di entrare e parlare con lui...}{[La guardiano sembra colta alla sprovvista, sorpresa dalla tua aggressività.] Uh... s-sì, certo. Ci era stato detto di aspettare visitatori. Arronax è dentro. Sentiti libero di entrare e parlare con lui...}{}{}{}{}
+{11}{Vi ringrazio, buona giornata.}{}{5}{}{0}{lf1 1}
+{12}{Ochei-dochei.}{}{-4}{}{0}{lf1 1}
+{15}{Sì? Cosa vuoi?}{Sì? Cosa vuoi?}{}{}{}{}
+{16}{Ti è stato ordinato di darmi la chiave della prigione di Arronax...}{}{5}{ps 16}{25}{}
+{17}{Ti è stato ordinato di darmi la chiave della prigione di Arronax...}{}{5}{ps -15}{70}{lf2 1}
+{18}{So che hai la chiave della prigione di Arronax. Tirala fuori...}{}{5}{}{70}{lf2 1}
+{19}{Niente. Scusa se ti ho disturbato...}{}{5}{}{0}{}
+{25}{[La guardiano ti guarda, il dubbio adombra i suoi lineamenti.] Non ho ricevuto alcun ordine di questo tipo da Kerghan. Il mio dovere qui è specifico: in nessuna circostanza devo permettere ad Arronax di andarsene. Se Kerghan ha cambiato quegli ordini, allora dovrà venire qui di persona a dirvelo.}{[La guardiano ti guarda, il dubbio adombra i suoi lineamenti.] Non ho ricevuto alcun ordine di questo tipo da Kerghan. Il mio dovere qui è specifico: in nessuna circostanza devo permettere ad Arronax di andarsene. Se Kerghan ha cambiato quegli ordini, allora dovrà venire qui di persona a dirvelo.}{}{}{}{}
+{26}{Sì... beh, ti sollevo dall'incarico...}{}{5}{}{55}{}
+{27}{Forse non capisci. Hai la benché minima idea di chi io sia?}{}{5}{}{30}{}
+{28}{Ti lascio...}{}{5}{}{0}{}
+{30}{[La guardiano si guarda intorno, visibilmente confuso.] Sì, certo... mi era stato detto di aspettarti e di farti entrare. Ma Kerghan non ha detto nulla riguardo al darti la chiave. Che motivo mai potrebbe avere per farlo?}{[La guardiano si guarda intorno, visibilmente confuso.] Sì, certo... mi era stato detto di aspettarti e di farti entrare. Ma Kerghan non ha detto nulla riguardo al darti la chiave. Che motivo mai potrebbe avere per farlo?}{}{}{}{}
+{31}{Non lo chiederò di nuovo. A Kerghan non piacerà dover venire qui...}{}{5}{}{35}{}
+{32}{Vuole parlare direttamente con Arronax...}{}{5}{}{60}{}
+{33}{Devo proprio andare...}{}{5}{}{0}{}
+{35}{T-Tu devi comprendere la mia posizione qui non so... voglio dire... perché...?}{T-Tu devi comprendere la mia posizione qui non so... voglio dire... perché...?}{}{}{}{}
+{36}{Sembra che Kerghan abbia cambiato idea...}{}{5}{}{65}{}
+{37}{Non dirlo a me. Potrai affrontare Kerghan quando arriverà...}{}{5}{}{40}{}
+{38}{Dimentica che ho chiesto. Ti lascio.}{}{5}{}{0}{}
+{40}{Aspetta! Sono un servitore leale! Sto cercando di fare il mio dovere...}{Aspetta! Sono un servitore leale! Sto cercando di fare il mio dovere...}{}{}{}{}
+{41}{E tu hai decisamente esagerato. Ti auguro buona fortuna...}{}{5}{}{45}{}
+{45}{No! Ecco... prendilo. [Ti dà un amuleto di cristallo.] Certo, stavo solo attento. Possiamo mantenere la cosa tra di noi? Odierei che Kerghan pensasse che ho dubitato del suo giudizio...}{No! Ecco... prendilo. [Ti dà un amuleto di cristallo.] Certo, stavo solo attento. Possiamo mantenere la cosa tra di noi? Odierei che Kerghan pensasse che ho dubitato del suo giudizio...}{}{}{}{}
+{46}{Naturalmente. Applaudo la tua discrezione...}{}{5}{}{48}{}
+{48}{Ovviamente sai come funziona. Fai molta attenzione... con il Warven non si scherza. E ancora, grazie per la tua pazienza...}{Ovviamente sai come funziona. Fai molta attenzione... con il Warven non si scherza. E ancora, grazie per la tua pazienza...}{}{}{}{}
+{49}{Nessun problema. Buona giornata...}{}{5}{}{0}{lf3 1}
+{55}{Di cosa stai parlando? Mi sollevi dall'incarico? Questo è il mio posto da cinquecento anni. Qual è il motivo di ciò?}{Mi sollevi dall'incarico? Questo è il mio posto da cinquecento anni. Qual è il motivo di ciò?}{}{}{}{}
+{56}{Aspetta. Mi stai mettendo in discussione? Hai la minima idea di chi io sia?}{}{5}{}{30}{}
+{57}{Kerghan ha pensato di premiarti per... uh... la buona condotta...}{}{5}{}{70}{lf2 1}
+{58}{Forse mi sbagliavo. Buona giornata.}{}{5}{}{0}{}
+{60}{Direttamente? Può farlo proprio qui, e non c'è il pericolo che quel maledetto elfo si metta in testa di diventare ostile. Non ha alcun senso...}{Direttamente? Può farlo proprio qui, e non c'è il pericolo che quel maledetto elfo si metta in testa di diventare ostile. Non ha alcun senso...}{}{}{}{}
+{61}{Non lo chiederò di nuovo. A Kerghan non piacerà dover venire qui...}{}{5}{}{35}{}
+{62}{Uh... sembra che tutto sia perdonato...}{}{5}{}{70}{lf2 1}
+{63}{Forse hai ragione... ti lascio al tuo dovere...}{}{5}{}{0}{}
+{65}{Un cambio di rotta? Il padrone? Pianifica la sua conquista di Arcanum da duemila anni. Perché mai dovrebbe comprometterla, così vicino alla fine?}{Un cambio di rotta? Il padrone? Pianifica la sua conquista di Arcanum da duemila anni. Perché mai dovrebbe comprometterla, così vicino alla fine?}{}{}{}{}
+{66}{Glielo potrai chiedere tu quando verrà ad affrontare TE...}{}{5}{}{40}{}
+{67}{Forse ha capito l'errore dei suoi modi?}{}{5}{}{70}{lf2 1}
+{68}{Non ho più tempo per questo. Me ne vado...}{}{5}{}{0}{}
+{70}{Non credo che tu debba essere qui. Non tornare. La prossima volta che mi rivolgerai la parola, sarò costretto a distruggerti...}{Non credo che tu debba essere qui. Non tornare. La prossima volta che mi rivolgerai la parola, sarò costretto a distruggerti...}{}{}{}{}
+{71}{Capisco. Temo di non apprezzare le tue minacce a vuoto...}{}{5}{}{}{co, fl 76}
+{72}{Certamente. Allora vi lascio...}{}{5}{}{0}{}
+{73}{Fai versi sciocchi. Ti spacco la testa per farli smettere.}{}{-4}{}{}{co, fl 76}
+{74}{Uh... okey-dokey. Ciao ciao...}{}{-4}{}{0}{}
+{76}{Ti avevo avvertito. Ora morirai. Affronta l'ira del Warven...}{Ti avevo avvertito. Ora morirai. Affronta l'ira del Warven...}{}{}{}{}
+{80}{Sentiti libero di parlare con Arronax... è proprio attraverso queste porte...}{Sentiti libero di parlare con Arronax... è proprio attraverso queste porte...}{}{}{}{}
+{83}{Grazie ancora per la pazienza in questa faccenda...}{Grazie ancora per la pazienza in questa faccenda...}{}{}{}{}

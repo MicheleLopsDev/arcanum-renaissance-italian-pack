@@ -1,0 +1,733 @@
+{100}{Per dove ti servono indicazioni?}
+{101}{Dove stai cercando di andare?}
+{102}{Quale luogo stai cercando?}
+{200}{È a due passi verso nord.}
+{201}{Non è a gran distanza da qui. Vai semplicemente a nord.}
+{202}{Ci sei quasi. Prosegui ancora un po' verso nord.}
+{203}{È abbastanza vicino, vai semplicemente verso nord.}
+{210}{È proprio a nord-est. Sei quasi arrivata.}
+{211}{Non è a gran distanza da qui. Vai semplicemente a nord-est.}
+{212}{Prosegui ancora un po' a nord-est. Ci sei quasi.}
+{213}{È davvero vicino. Laggiù verso nord-est.}
+{220}{È a un tiro di schioppo verso est.}
+{221}{Vai semplicemente a est. Non è a gran distanza da qui.}
+{222}{Ci sei quasi. Prosegui ancora un po' verso est.}
+{223}{Laggiù verso est. È davvero vicino.}
+{230}{È a un tiro di schioppo verso sud-est.}
+{231}{Non è a gran distanza da qui. Vai semplicemente a sud-est.}
+{232}{Prosegui ancora un po' a sud-est. Ci sei quasi.}
+{233}{È davvero vicino. Laggiù verso sud-est.}
+{240}{Vai semplicemente verso sud-est. È vicinissimo.}
+{241}{Vai semplicemente a sud-est. Non è a gran distanza da qui.}
+{242}{Ci sei quasi. Prosegui ancora un po' verso sud-est.}
+{243}{È davvero vicino. Laggiù verso sud-est.}
+{250}{È vicinissimo, vai semplicemente verso sud-est.}
+{251}{Non è a gran distanza da qui. Vai semplicemente a sud-est.}
+{252}{Ci sei quasi. Prosegui ancora un po' verso sud-est.}
+{253}{È davvero vicino. Laggiù verso sud-est.}
+{254}{È una breve passeggiata verso sud-est. Sei ormai alle porte.}
+{260}{È a un tiro di schioppo verso ovest.}
+{261}{Vai semplicemente a ovest. Non è a gran distanza da qui.}
+{262}{Ci sei quasi. Prosegui ancora un po' verso ovest.}
+{263}{È davvero vicino. Laggiù verso est.}
+{270}{È molto vicino. Proprio là, a nord-ovest.}
+{271}{Non è a gran distanza da qui. Vai semplicemente a nord-ovest.}
+{272}{Ci sei quasi. Prosegui ancora un po' verso nord-ovest.}
+{273}{È proprio laggiù, a nord-ovest.}
+{300}{È un po' più a nord.}
+{301}{Mmm. Potrebbero volerci ancora diversi giorni di viaggio verso nord.}
+{302}{È un bel pezzo verso nord.}
+{303}{Mmm. È a una certa distanza verso nord.}
+{310}{È un po' più a nord-est.}
+{311}{Vai a nord-est. Direi che sono alcuni giorni di viaggio.}
+{312}{È un bel pezzo verso nord-est.}
+{313}{Mmm. È a una certa distanza verso nord-est.}
+{320}{È un po' più a est.}
+{321}{Vai a est. Penso che siano diversi giorni di viaggio.}
+{322}{È un bel pezzo verso est.}
+{323}{Mmm. Laggiù, un po' verso est.}
+{330}{È un po' più a sud-est.}
+{331}{Vai a sud-est. Ci vogliono diversi giorni di viaggio, eccome.}
+{332}{È un bel pezzo verso sud-est.}
+{333}{Mmm. È a una certa distanza verso sud-est.}
+{340}{È un po' più a sud.}
+{341}{Dista diversi giorni di viaggio. Vai a sud}
+{342}{È un bel pezzo verso sud.}
+{343}{Mmm. È a una certa distanza verso sud.}
+{350}{È a sud-ovest. Non troppo lontano. Ma nemmeno troppo vicino.}
+{351}{Vai a sud-ovest. Sono diversi giorni di viaggio.}
+{352}{È un bel pezzo verso sud-ovest.}
+{353}{Ho dei parenti lì. È a una certa distanza verso sud-ovest.}
+{360}{È un po' più a ovest.}
+{361}{Vai a ovest. Sono diversi giorni di viaggio.}
+{362}{È un bel pezzo verso ovest.}
+{363}{Mmm. È a una certa distanza verso ovest.}
+{370}{È un po' più a nord-ovest.}
+{371}{Dritto a nord-ovest, credo. Sono diversi giorni di viaggio.}
+{372}{È parecchio distante verso nord-ovest.}
+{373}{Hmm. È a una certa distanza verso nord-ovest.}
+{400}{È una bella tirata verso nord. Davvero lunga.}
+{401}{Sei molto lontana, davvero molto. Vai a nord.}
+{402}{È una gran bella scarpinata verso nord.}
+{403}{Senza dubbio è oltre le colline e molto lontano, a nord.}
+{410}{È una bella tirata verso nord-est. Davvero lunga.}
+{411}{È a molte, molte leghe di distanza verso nord-est.}
+{412}{È una gran bella scarpinata verso nord-est.}
+{413}{Senza dubbio è oltre le colline e molto lontano, a nord-est.}
+{420}{Sei piuttosto lontana. Vai a est. È spaventosamente lontano.}
+{421}{È a molte, molte leghe di distanza verso est.}
+{422}{È una gran bella scarpinata verso est.}
+{423}{Senza dubbio è oltre le colline e molto lontano, a est.}
+{430}{Vai a sud-est. Sei piuttosto lontana. È spaventosamente lontano.}
+{431}{È a molte, molte leghe di distanza verso sud-est.}
+{432}{È una gran bella scarpinata verso sud-est.}
+{433}{Senza dubbio è oltre le colline e molto lontano, a sud-est.}
+{440}{Vai a sud. È molto lontano da qui.}
+{441}{È a molte, molte leghe di distanza verso sud.}
+{442}{È una gran bella scarpinata verso sud.}
+{443}{Senza dubbio è oltre le colline e molto lontano, a sud.}
+{450}{Sono più leghe verso sud-ovest di quante abbia voglia di contarne.}
+{451}{È a molte, molte leghe di distanza verso sud-ovest.}
+{452}{È una gran bella scarpinata verso sud-ovest.}
+{453}{Senza dubbio è oltre le colline e molto lontano, a sud-ovest.}
+{460}{Sono più leghe verso ovest di quante abbia voglia di contarne.}
+{461}{È a molte, molte leghe di distanza verso ovest.}
+{462}{È una gran bella scarpinata verso ovest.}
+{463}{Senza dubbio è oltre le colline e molto lontano, a ovest.}
+{470}{Sono più leghe verso nord-ovest di quante abbia voglia di contarne.}
+{471}{È a molte, molte leghe di distanza verso nord-ovest.}
+{472}{Sono contento di non dover viaggiare così lontano! Vai a nord-ovest.}
+{473}{Senza dubbio è oltre le colline e molto lontano, a nord-ovest.}
+{500}{Quale luogo vuoi che segni sulla tua mappa?}
+{501}{Quale punto vuoi che tracci sulla tua carta geografica?}
+{502}{Dove dovrei segnare la mappa?}
+{503}{Quale luogo dovrei segnare sulla mappa?}
+{504}{Posso segnare la tua mappa per te.}
+{600}{È molto vicino. L'ho segnato proprio a nord.}
+{601}{Sei vicina. Vai a nord. È segnato sulla tua mappa.}
+{602}{Ci sei quasi arrivata. Prosegui ancora un po' a nord fino a questo segno.}
+{603}{È a due passi verso nord, come segnato.}
+{610}{È davvero vicinissimo. L'ho segnato proprio a nord-est.}
+{611}{Sei vicina. Vai a nord-est. È segnato.}
+{612}{Ci sei quasi arrivata. Prosegui ancora un po' a nord-est. Fino a questo segno.}
+{613}{È particolarmente vicino. Laggiù a nord-est. Vedi il segno?}
+{620}{È senz'altro vicino. L'ho segnato proprio a est.}
+{621}{Sei vicina. Vai a est. È segnato.}
+{622}{Ci sei quasi arrivata. Prosegui ancora un po' a est fino a questo segno.}
+{623}{Non è molto distante da qui. Vai semplicemente a est. L'ho segnato.}
+{630}{È qui vicino. L'ho segnato proprio a sud-est.}
+{631}{Sei vicina. Vai a sud-est. È segnato.}
+{632}{Ci sei quasi arrivata. Te l'ho segnato. Prosegui ancora un po' a sud-est.}
+{633}{È particolarmente vicino. Vedi il mio segno? Laggiù a sud-est.}
+{640}{È molto vicino. L'ho segnato proprio a sud.}
+{641}{Sei vicina. Vai a sud. È segnato.}
+{642}{Non è molto distante da qui. Vai semplicemente a sud-est fino al mio segno.}
+{643}{È particolarmente vicino. Ci ho messo un segno. Laggiù a sud-est.}
+{644}{Ci sei ormai sopra. È a un salto verso sud-est. Vedi il segno?}
+{650}{È davvero vicinissimo, vai semplicemente a sud-est. L'ho segnato.}
+{651}{Non è molto distante da qui. Andate semplicemente a sud-est, dove ho messo questo segno.}
+{652}{Ci siete quasi. Ho messo un segno sulla vostra mappa. Proseguite un altro po' verso sud-est.}
+{653}{È davvero vicino. Laggiù verso sud-est. Vedete il segno sulla vostra mappa?}
+{660}{È abbastanza vicino. L'ho segnato proprio a ovest.}
+{661}{Siete vicina. Andate a ovest. È segnato.}
+{662}{Ci siete quasi. Andate un altro po' a ovest, proprio come ho segnato.}
+{663}{È davvero vicino. Laggiù verso est. Vedete il segno?}
+{670}{È molto vicino. L'ho segnato proprio là, a nord-ovest.}
+{671}{Ve l'ho segnato. Non è molto distante da qui. Andate semplicemente a nord-ovest.}
+{672}{Siete quasi arrivata. Vedete questo segno? Proseguite un altro po' verso nord-ovest.}
+{673}{È davvero vicino. Laggiù verso nord-ovest. Ho messo un segno sulla mappa.}
+{700}{È segnato sulla vostra mappa. Non più di %d leghe a nord.}
+{701}{È a sole &d leghe da quella parte, a nord. L'ho segnato sulla vostra mappa.}
+{702}{Oh, si trova a circa %d leghe a nord. Vedete dove ho segnato la vostra mappa?}
+{703}{Di sicuro, dista %d leghe verso nord. L'ho segnato sulla vostra mappa.}
+{710}{È a %d leghe a nord-est. È segnato sulla vostra mappa.}
+{711}{È a sole &d leghe da quella parte, a nord-est. L'ho segnato sulla vostra mappa.}
+{712}{Oh, si trova a circa %d leghe a nord-est. Vedete dove ho segnato la vostra mappa?}
+{720}{È a %d leghe a est. È segnato sulla vostra mappa.}
+{721}{Molto vicino, a &d leghe da quella parte, a est. L'ho segnato sulla vostra mappa.}
+{722}{Oh, si trova a circa %d leghe a est. Vedete dove ho segnato la vostra mappa?}
+{723}{Sì! Dista %d leghe verso est. L'ho segnato sulla vostra mappa.}
+{730}{Mmm. Direi %d leghe a sud-est. Ho segnato la vostra mappa, sì.}
+{731}{Molto vicino, a circa &d leghe verso sud-est. L'ho segnato sulla vostra mappa.}
+{732}{Vedete dove ho segnato la vostra mappa? Si trova a circa %d leghe a sud-est.}
+{733}{È a %d leghe a sud-est, ragazza mia. L'ho segnato sulla tua mappa.}
+{734}{Direi a circa %d leghe a sud-est. Ho messo un segno sulla vostra mappa.}
+{740}{Mmm. Direi %d leghe a sud. Ho segnato la vostra mappa, sì.}
+{741}{Direi che si trova a &d leghe a sud. L'ho segnato sulla vostra mappa.}
+{742}{Sì, si trova a circa %d leghe a sud. Vedete dove ho segnato la vostra mappa?}
+{743}{È a %d leghe a sud. L'ho segnato sulla vostra mappa.}
+{750}{Vi ho segnato la mappa. Direi %d leghe a sud-ovest.}
+{751}{L'ho segnato sulla vostra mappa. Direi che è a &d leghe a sud-ovest.}
+{752}{Si trova a circa %d leghe a sud-ovest. Vedete dove ho segnato la vostra mappa?}
+{753}{È a %d leghe a sud-ovest. L'ho segnato sulla vostra mappa.}
+{760}{Vi ho segnato la mappa. Direi %d leghe a ovest.}
+{761}{L'ho segnato sulla vostra mappa. Direi che è a &d leghe a ovest.}
+{762}{Si trova a circa %d leghe a ovest. Vedete dove ho segnato la vostra mappa?}
+{763}{L'ho segnato sulla tua mappa. Vai da quella parte, ragazza mia, circa %d leghe a ovest.}
+{764}{Ho messo un segno sulla vostra mappa. Direi %d leghe a ovest.}
+{770}{Vi ho segnato la mappa. Direi %d leghe a nord-ovest.}
+{771}{L'ho segnato sulla vostra mappa. Direi che è a &d leghe a nord-ovest.}
+{772}{Vedete dove ho segnato la vostra mappa? Si trova a circa %d leghe a nord-ovest.}
+{773}{L'ho segnato sulla vostra mappa. Andate da quella parte, circa %d leghe a nord-ovest.}
+{774}{Ho messo un segno sulla vostra mappa. Direi %d leghe a nord-ovest.}
+{800}{Lo venderò per %d monete.}
+{801}{Lo vendo per %d monete.}
+{802}{Il prezzo di vendita è %d monete.}
+{803}{Posso lasciarlo andare per %d monete.}
+{804}{È vostro per sole %d monete!}
+{805}{Consideratelo vostro per appena %d monete.}
+{806}{Chiedo solo la misera somma di %d monete per quello.}
+{807}{Per la modica cifra di %d monete, sarà vostro.}
+{808}{Per voi, tutto ciò che chiedo sono %d monete.}
+{809}{Per %d monete, un'inezia, potete considerarlo vostro.}
+{810}{Per questo? Vi chiederò soltanto %d monete.}
+{811}{Questo oggetto vi costerà soltanto %d monete.}
+{812}{Per la sciocchezza di %d monete, è vostro.}
+{813}{Appena %d misere monete è tutto ciò che chiedo per quello.}
+{814}{Potrei lasciarmi convincere a vendere per %d monete.}
+{900}{Non voglio vendere quello.}
+{901}{Mi spiace. Non voglio vendere quello.}
+{902}{Quello non è in vendita.}
+{903}{Quello non è in vendita, signora.}
+{904}{Non lo vendo.}
+{905}{Non lo vendo, signora.}
+{906}{Non venderò quello.}
+{907}{Non venderò quello, signora.}
+{908}{No. Voglio tenerlo.}
+{909}{No, signora. Voglio tenerlo.}
+{910}{No. Ci tengo troppo per venderlo.}
+{911}{Ci tengo troppo per venderlo.}
+{912}{Quello non è in vendita.}
+{1000}{Di solito non lo vendo.}
+{1001}{Di norma non è in vendita.}
+{1002}{Di solito non lo venderei, ma per te lo farò.}
+{1003}{Te lo venderò, ma solo perché sei tu.}
+{1004}{Quasi sempre direi "No". Ma per te lo venderò.}
+{1005}{Di solito non lo venderei. Ma mi sei simpatica.}
+{1006}{Mmm. Visto che sei tu, sì. Lo venderò.}
+{1007}{Per chiunque altro, no. Ma per te? Sarà un piacere.}
+{1008}{Nessun'altra oltre a te potrebbe convincermi a venderlo.}
+{1009}{A chiunque altro, no. Ma per te, sì.}
+{1010}{Non lo venderei a nessuno . . . tranne che a te, s'intende.}
+{1011}{Questo non sarebbe in vendita per nessuno tranne che per te.}
+{1012}{Di solito non lo vendo. Tuttavia . . .}
+{1013}{Non è in vendita . . . di solito. Ma a te lo venderò.}
+{1014}{Di solito non lo vendo. Ma per te farò un'eccezione.}
+{1015}{Provo una certa simpatia per te, altrimenti non lo venderei.}
+{1016}{Nessun altro riuscirebbe a convincermi a separarmene.}
+{1100}{Lo comprerò per %d monete.}
+{1101}{Ti darò %d monete.}
+{1102}{Accetteresti %d monete in cambio?}
+{1103}{Prenderesti %d monete in cambio?}
+{1104}{Che ne dici se ti do %d monete per quello?}
+{1105}{%d monete, e l'affare è fatto.}
+{1106}{Per me vale %d monete, senz'altro.}
+{1107}{Oh, per me non vale più di %d monete.}
+{1108}{Te lo tolgo io dalle mani per %d monete.}
+{1109}{La mia offerta è di %d monete.}
+{1110}{Posso offrirti %d monete in cambio.}
+{1111}{Direi . . . %d monete. Questa è la mia offerta.}
+{1112}{%d monete, e non una di più.}
+{1113}{Posso permettermi di darti %d monete in cambio.}
+{1114}{Sì, vale %d monete. Affare fatto?}
+{1115}{Ti darò %d monete per quello.}
+{1116}{Lo comprerò per %d monete.}
+{1117}{Lo comprerò per %d monete.}
+{1200}{Non lo voglio.}
+{1201}{Non lo comprerò.}
+{1202}{Non lo comprerò da te.}
+{1203}{Non sono interessato.}
+{1204}{No. Non sono interessato.}
+{1205}{Non ho alcun interesse per quello.}
+{1206}{No. Non mi serve.}
+{1207}{No. Non ne ho bisogno.}
+{1208}{Non me ne faccio nulla.}
+{1209}{Non lo comprerò.}
+{1210}{Spiacente. Non me ne faccio nulla.}
+{1211}{Spiacente. Non vedo come potrebbe servirmi.}
+{1212}{Decisamente un oggetto di classe, ma non lo voglio.}
+{1213}{Davvero un bell'oggetto, non c'è dubbio. Ma non ne ho bisogno.}
+{1214}{Probabilmente vale qualcosa per qualcun altro. Ma non per me.}
+{1300}{Di solito non lo compro, ma per te . . .}
+{1301}{Di solito non lo compro. Tuttavia, sei molto persuasiva.}
+{1302}{Non sono tipo da comprare simili cose, di solito.}
+{1303}{Queste cose di solito non attirano la mia attenzione, ma . . .}
+{1304}{Strano. Di solito non bado a simili oggetti. Ma questo lo voglio.}
+{1305}{Non è mia usanza comprare tali cose. Non di solito, quantomeno.}
+{1306}{Non è mia abitudine acquistare simili articoli, ma stavolta . . .}
+{1307}{Non ho l'abitudine di comprare certe cose, capisci. Ma . . .}
+{1308}{So di potermi fidare di te, altrimenti non lo comprerei.}
+{1309}{Non ho bisogno di simile roba, ma per darti una mano la comprerò.}
+{1310}{Direi proprio che non ne ho bisogno, ma per te lo comprerò.}
+{1311}{Perché stia per comprarlo, non lo so. Ma lo comprerò eccome.}
+{1312}{Non è mia abitudine acquistare simili articoli, ma stavolta . . .}
+{1313}{Sì, lo comprerò. Ma solo per darti una mano, capisci.}
+{1314}{Come favore nei tuoi confronti, lo comprerò.}
+{1315}{Lo comprerò, ma solo per farti un favore.}
+{1316}{Di solito, no. Ma per te lo comprerò.}
+{1317}{Di solito non lo comprerei, ma per te lo farò.}
+{1400}{Vale %d, ma posso permettermi solo %d.}
+{1401}{Forse vale %d, ma posso permettermi solo %d.}
+{1402}{Vale %d. Accetti %d?}
+{1403}{Vale %d. Ma posso permettermi soltanto %d.}
+{1404}{Sì, vale %d. Pagherò %d.}
+{1405}{Vedo che vale circa %d. Ho solo %d.}
+{1406}{Vale senz'altro %d. Ma ho solo %d.}
+{1407}{Vale probabilmente %d. Posso sborsare solo %d.}
+{1408}{Oh, sì. Vale decisamente %d. Ma ho soltanto %d.}
+{1409}{Qualcuno potrebbe pagare fino a %d. Ma io posso darti solo %d.}
+{1410}{Altrove potresti ottenere %d. Non posso pagare più di %d.}
+{1411}{Potresti ottenere %d cercando un po' in giro. Ma io ti pago %d proprio adesso.}
+{1412}{Altrove potresti ricavarne %d, forse. Io ti darò %d.}
+{1413}{Da altri potresti ottenere %d, forse. Io posso pagarti %d.}
+{1414}{Potresti trovare qualcuno disposto a pagarti %d. Io ho %d per questo, ora.}
+{1415}{Forse per alcuni vale %d, ma non ne ho così bisogno. %d monete?}
+{1416}{Puoi ottenere %d se cerchi in giro. Accetti %d?}
+{1417}{Probabilmente puoi ottenere %d, se cerchi in giro. Accetti %d?}
+{1418}{Potresti ottenere %d da qualcuno, se sei fortunata. Accetti %d?}
+{1500}{Dea del cielo! Sono morta!}
+{1501}{Me misero.}
+{1502}{Perché disturbi il mio riposo eterno?}
+{1503}{Questo non va bene.}
+{1504}{Dove sono?}
+{1505}{Cosa mi è successo?}
+{1506}{Sono . . . morta?}
+{1507}{Non lasciarmi qui!}
+{1508}{No! No! No!}
+{1509}{Aieee!}
+{1510}{Arrrgggh!}
+{1511}{Uaaaaaaah!}
+{1512}{Così. Questa è la Morte.}
+{1513}{Che dolore! Ti prego, liberami!}
+{1514}{Aiutami.}
+{1515}{Aiutami, ti prego.}
+{1516}{Ti prego, aiutami.}
+{1517}{Cosa sta succedendo?}
+{1518}{Non riesco a vedere nulla.}
+{1519}{Vedo tutto!}
+{1520}{È orribile!}
+{1521}{Vattene.}
+{1522}{Lasciami in pace.}
+{1523}{Non vedo . . . nulla.}
+{1524}{Vedo . . . la morte.}
+{1525}{Ti prego.}
+{1526}{Perché?}
+{1527}{Perché proprio io?}
+{1528}{No!}
+{1529}{Lasciami stare!}
+{1530}{Mi dispiace.}
+{1531}{Non lo sapevo!}
+{1532}{Ti prego, perdonami!}
+{1533}{Perdonami.}
+{1534}{Ti prego, credimi. Mi dispiace.}
+{1535}{Non ti farò del male.}
+{1536}{No! Demoni!}
+{1537}{Aaaagh! Il dolore! Ti prego, liberami!}
+{1538}{Perché mi disturbi?}
+{1600}{La tua rettitudine è troppo inquietante perché io possa seguirti.}
+{1601}{Ti sembro forse una bigotta vaneggiante? Sei troppo tenera per i miei gusti.}
+{1602}{Non hai la stoffa per comandare. Sei troppo educata e garbata.}
+{1603}{Non abbiamo nulla in comune. A me piace divertirmi un po', capisci cosa intendo?}
+{1604}{Io? Seguire la santa @pcname@? Ma che ridere!}
+{1605}{Non sono il tipo che corre a salvare damigelle in pericolo e cose del genere.}
+{1606}{Scambiare il mio covo d'iniquità per il tuo santuario di santità? Neanche per sogno.}
+{1607}{Cosa dovremmo fare? Rischiare la vita per salvare la gente? Non io, dico.}
+{1608}{C'è proprio da ridere. Io che seguo l'angelica @pcname@?}
+{1609}{Senti, ragazza. Non ho nulla contro di te, ma non sei, ehm, abbastanza pepata.}
+{1610}{E cosa dovremmo fare? Fare tutte le sante e le buone? No, grazie.}
+{1611}{Stai scherzando, vero? Una vecchia canaglia malvagia come me? Con una giovane e pura angioletta come te?}
+{1612}{Cosa? E rinunciare alla mia vita criminale? Neanche per sogno.}
+{1613}{Senti. Ho messo su un bel giretto d'affari. Portare un'aureola come la tua non ne fa parte.}
+{1614}{Non potremmo fidarci l'una dell'altra.}
+{1615}{No. Io e te siamo su fronti opposti. Sono braccata da quelli come te.}
+{1616}{No. Ho bisogno di più libertà di quanta me ne concederesti. Non seguo il tuo sentiero di alta moralità.}
+{1617}{Ah! Questa sì che è bella. Io, il furfante, insieme a te, la santa?}
+{1618}{Lasciami con i miei simili. E io ti lascerò alla tua rettitudine e alle tue leggi.}
+{1619}{Non ho bisogno della tua morale, né dei tuoi sogni di rettitudine.}
+{1700}{Sei malvagità pura. Non ne farò parte.}
+{1701}{Sputo su di te e su tutta la tua risma.}
+{1702}{Non disonorarmi chiedendomelo di nuovo.}
+{1703}{Macchi il mio onore dando per scontato che ti seguirei.}
+{1704}{Sei fortunata che non abbia prove per condannarti per le tue malefatte.}
+{1705}{Cosa ti fa pensare che voglia seguire una degenerata come te?}
+{1706}{No. Io credo nella Legge e nella Rettitudine... cose da cui tu fuggi.}
+{1707}{No. Io aiuto la gente. Non sono malvagia come te.}
+{1708}{No. Sei marcia fino al midollo! Non lo tollererò.}
+{1709}{No. Sei una volgare vandala. Non ti seguirò.}
+{1710}{No. Sei una bruta selvaggia! Non mi unirò a te.}
+{1711}{No. Ti compiaci nel seminare il terrore. Non ne sarò complice.}
+{1712}{No. Sei una volgare delinquente. Non mi assocerò a te.}
+{1713}{No. Sei una teppista feroce! Non ti seguirò.}
+{1714}{No. Sei una canaglia e una mascalzona! Non verrò con te.}
+{1715}{No. Sei una truffatrice, e anche peggio. Non ti darò retta.}
+{1716}{No. Sei una diavolessa libertina! Non mi unirò a te.}
+{1717}{No. Sei un'infernale anarchica! Non ne sarò complice.}
+{1718}{No. Sei una spietata tiranna! Non mi accompagnerò a te.}
+{1719}{No. Sei una meschina furfante e una volgare megera!}
+{1720}{No. Sei una diabolica voltagabbana! Non mi fido di te.}
+{1721}{No. Non mi abbasserò al tuo livello.}
+{1722}{No. Sei una patetica, squallida mezza calzetta!}
+{1723}{No. Sei uno squallido, pietoso rifiuto di fogna!}
+{1724}{No. Sei un'incorreggibile parassita!}
+{1725}{No. Sei una meschina delinquente senza speranza!}
+{1726}{No. Sei malvagia fino a un abisso oltre ogni redenzione!}
+{1727}{No. Getti una maledizione incurabile su chiunque incontri.}
+{1728}{No. Sei priva di tatto, sconsiderata e indelicata!}
+{1729}{No. Sei un'ingrata infida, ipocrita e spilorcia!}
+{1800}{Non mi piaci.}
+{1801}{Penso che potrei davvero odiarti.}
+{1802}{Non gradisco il tuo modo di fare le cose.}
+{1803}{Non sono interessato ad associarmi a te.}
+{1804}{Non ho alcun interesse a essere associata a te.}
+{1805}{Non mi fai alcuna impressione.}
+{1806}{Ma per favore! Cosa mai ti ha fatto pensare che mi sarei unito a te?}
+{1807}{No. Non sono minimamente interessato a lavorare con te.}
+{1808}{Non ho alcun desiderio di essere amichevole con te.}
+{1809}{No. Non c'è alcun legame comune tra noi.}
+{1810}{Diciamo solo che non mi vai a genio, e chiudiamola qui.}
+{1811}{No. Disapprovo i tuoi metodi.}
+{1812}{Certamente no! La tua reputazione sarebbe una macchia sul mio onore.}
+{1813}{Non ho alcuna voglia di starti attorno per un lungo periodo.}
+{1814}{Non metterei la mia vita nelle tue mani.}
+{1815}{Non mi fido che tu mantenga il tuo giuramento di cameratismo nei miei confronti.}
+{1816}{Cosa ti fa pensare che tu mi piaccia abbastanza da unirmi a te?}
+{1900}{Arrivederci.}
+{1901}{Spero di rivederti.}
+{1902}{Non esitare a chiamarmi.}
+{1903}{Sai dove trovarmi se hai bisogno di me.}
+{1904}{Ricorda dove trovarmi.}
+{1905}{Guardati le spalle, ora.}
+{1906}{Tieni gli occhi aperti.}
+{1907}{Ora me ne vado.}
+{1908}{Ricordati di @npcname@ quando avrai bisogno di una mano.}
+{1909}{Mi ricorderò di te, @pcname@.}
+{1910}{Se potrò esserti d'aiuto in futuro, sai dove trovarmi.}
+{1911}{Sarebbe davvero un piacere continuare con te, ma il Destino suona una musica diversa.}
+{1912}{Hai uno spirito davvero inimitabile! Mi mancherai.}
+{1913}{La tua prontezza di spirito mi mancherà moltissimo, amica mia.}
+{1914}{Sii prudente, anima buona, e non correre rischi inutili.}
+{1915}{Abbi cura di te.}
+{1916}{Ti ricorderò con affetto.}
+{2000}{Finalmente fuori dai piedi!}
+{2001}{Spero di non dover mai più posare gli occhi su di te.}
+{2002}{Quando mi sono unito a te, non avrei mai immaginato quanto sarei stato felice di andarmene.}
+{2003}{Finalmente! Liberarmi di te.}
+{2004}{Credo che tu ti dia un po' troppe arie.}
+{2005}{Il tempo trascorso con te è stato oltremodo spiacevole.}
+{2006}{È stata davvero una faccenda miserabile. Sono lieto che sia finita.}
+{2007}{Mi libero di te fin troppo tardi.}
+{2008}{Le tue azioni sono spregevoli e la tua morale è abominevole. È una liberazione.}
+{2009}{Non c'è limite alle funeste conseguenze che ti auguro.}
+{2010}{Sono felice di essermi liberato di te.}
+{2011}{Mai più, @pcname@. Mai più.}
+{2012}{Sarà meglio che me ne vada ora, prima che si venga alle mani.}
+{2013}{Me ne andrò prima che finiamo per incrociare le spade.}
+{2014}{Non so come abbia resistito così a lungo con te. Sono felice di andarmene.}
+{2015}{È stata una vera sfortuna essermi messo con te sin dal principio.}
+{2016}{Sei sempre stata una spina nel fianco. Sono lieto di essermi liberato di te.}
+{2017}{Maledizione a te e alla tua casata per come mi hai trattata.}
+{2018}{La prossima volta che avrai bisogno d'aiuto, chiedi a qualcun altro. Non ti sopporterò una seconda volta.}
+{2019}{Sono già felice di uscirne vivo. Stai lontana da me, in futuro.}
+{2020}{Bah! Via di qui!}
+{2021}{Sì, beh, anch'io ne ho abbastanza di te.}
+{2022}{È stato un periodo terribile stare con te. Credevo non finisse mai.}
+{2023}{Faresti meglio ad andartene in fretta, prima che ceda volgarmente al bruto che è in me e ti dia una lezione.}
+{2024}{Se fossi in voi, signora, me ne andrei finché sono ancora di buon umore.}
+{2025}{Sarebbe davvero una gioia lasciarti, una volta per tutte.}
+{2026}{Ho chiuso con te, e ne sono ben felice.}
+{2027}{Sei una donna bizzarra, e sarò ben lieto di liberarmi di te.}
+{2028}{Questa è una condotta a dir poco assurda! È così che mi ricompensi? Bah!}
+{2029}{Dopo che ho rischiato la vita per te, è così che mi tratti? Bah!}
+{2100}{D'accordo.}
+{2101}{D'accordo, @pcname@.}
+{2102}{Sarà fatto.}
+{2103}{Sarà fatto, @pcname@.}
+{2104}{Consideralo già fatto.}
+{2105}{Consideralo già fatto, @pcname@.}
+{2106}{Va bene.}
+{2107}{Va bene, @pcname@.}
+{2108}{Certamente.}
+{2109}{Certamente, @pcname@.}
+{2110}{Sì.}
+{2111}{Già fatto.}
+{2112}{Altro?}
+{2113}{È tutto?}
+{2200}{Non posso farlo.}
+{2201}{Starai scherzando di certo, non lo farò.}
+{2202}{Non credo proprio.}
+{2203}{Certamente no.}
+{2204}{Temo di no.}
+{2205}{In nessun caso.}
+{2206}{Direi di no.}
+{2207}{Non ho alcuna intenzione di farlo.}
+{2208}{Fallo tu.}
+{2209}{Non voglio farlo.}
+{2210}{No.}
+{2211}{Ho un brutto presentimento al riguardo.}
+{2212}{Ci sono cose che proprio non farò.}
+{2213}{Non è per questo che mi sono unito al gruppo.}
+{2214}{Non è il mio lavoro.}
+{2215}{Devo dirti di no.}
+{2216}{Non puoi ordinarmi di farlo.}
+{2217}{Trova qualcun altro per fare il tuo lavoro sporco.}
+{2218}{Non puoi costringermi a farlo.}
+{2300}{Ehi! Attenta!}
+{2301}{Mi hai colpita!}
+{2302}{Guarda dove miri!}
+{2303}{Che non succeda mai più!}
+{2304}{Contro chi stiamo combattendo qui, scusa?}
+{2305}{Scusate, signora, ma il nemico è LAGGIÙ!}
+{2306}{Dovevi PROPRIO farlo?}
+{2307}{Se questo è il tuo meglio, ho un BRUTTO presentimento.}
+{2308}{Meno male che mi stai simpatica, amica mia.}
+{2309}{Ahi!}
+{2310}{Ehi! Ferma! Sono dalla tua parte, ricordi?}
+{2311}{Ehi!!! Controlla la mira!}
+{2312}{Sei sicura di sapere cosa stai facendo?}
+{2400}{Bel colpo!}
+{2401}{Questo li farà riflettere!}
+{2402}{Impressionante!}
+{2403}{Gran colpo!}
+{2404}{Ti sei messo in qualcosa più grande di te, stolto!}
+{2405}{È ora di morire!}
+{2406}{Questo insegnerà loro le buone maniere, @pcname@!}
+{2407}{Hai davvero un bel modo di infliggere danni, @pcname@!}
+{2408}{Così sì che gli si fa male.}
+{2409}{È stato un colpo davvero doloroso, @pcname@. Davvero impressionante!}
+{2410}{Davvero impressionante, signora!}
+{2411}{Le vostre abilità di combattimento sono davvero efficaci, signora.}
+{2500}{Sicura di sapere cosa stai facendo?}
+{2501}{È stato dannatamente pietoso, se posso dirlo.}
+{2502}{Sei pronta a fare sul serio ora, @pcname@?}
+{2503}{La situazione è seria, signora, non è il momento per i vostri scherzi.}
+{2504}{Non credo funzioni così, capo.}
+{2505}{Non è così che si fa, @pcname@.}
+{2506}{Prego che tu non stia dando il meglio di te, in questo momento.}
+{2600}{A dire il vero, preferisco il mio gruppo attuale.}
+{2601}{Resterò con il mio gruppo attuale.}
+{2602}{Ho dato la mia parola e non sono libera di andarmene.}
+{2603}{Nulla di personale, ma sono piuttosto soddisfatta della mia situazione attuale.}
+{2604}{Non posso abbandonare il mio gruppo per te.}
+{2605}{Hmm. Non credo proprio. Mi trovo bene qui con questo gruppo.}
+{2606}{Sto bene dove sono, signora.}
+{2607}{Sto meglio dove sono ora, amica mia.}
+{2608}{Lo terrò a mente, ma al momento non ho motivo di cambiare.}
+{2609}{Un'offerta allettante, davvero. Ma ho dato la mia parola al mio gruppo attuale.}
+{2610}{Non posso lasciare i miei compagni adesso.}
+{2611}{Fa piacere sapere che apprezzi le mie doti, ma al momento non sono libera di andarmene.}
+{2700}{Il tuo gruppo mi sembra troppo affollato.}
+{2701}{Preferisco andare all'avventura con meno persone.}
+{2702}{Non sono sicuro che mi piaccia l'aspetto del tuo gruppo.}
+{2703}{Mi sembra che tu abbia già abbastanza persone.}
+{2704}{Penso che tu abbia già abbastanza a cui badare con quelli che hai.}
+{2705}{No. C'è già un po' troppa folla intorno a te.}
+{2706}{Mi stai simpatica. Ma voglio stare in un gruppo più piccolo del tuo.}
+{2707}{Hai qualcuno di troppo con te. Se ne perdi uno, vienimi a cercare.}
+{2708}{Mi sembra che tu abbia già abbastanza aiuto. Se uno di loro se ne va, torna a cercarmi.}
+{2709}{No. Penso che tu abbia già tutta la gente che riesci a gestire.}
+{2710}{Mi piacerebbe, ma al momento siete già in troppi.}
+{2711}{Lo farei, se avessi meno persone con te.}
+{2712}{Se, ehm, dovessi perdere qualcuno di quelli che sono con te, cercami di nuovo.}
+{2800}{Preferirei di no.}
+{2801}{Nessuno sano di mente ti seguirebbe!}
+{2802}{Non affiderei la mia vita a una persona come te.}
+{2803}{Ti prego! Riderei, se non fosse così assurdo.}
+{2804}{Non riesco proprio a trovare una ragione per dire "Sì".}
+{2805}{Non hai ciò che serve per comandare, signora.}
+{2806}{Non ti hanno già respinta abbastanza volte?}
+{2807}{Non credo che tu abbia ciò che cerco in un capo.}
+{2808}{Semplicemente non mi stai abbastanza simpatica da seguirti da nessuna parte.}
+{2809}{Non vedo proprio alcun motivo per cui dovrei unirmi a te.}
+{2900}{Sei troppo inesperta per me.}
+{2901}{Torna quando avrai più esperienza.}
+{2902}{Sei ancora troppo acerba per i miei gusti.}
+{2903}{Sei un brutto rischio. Devi farti prima un po' le ossa.}
+{2904}{Forse più tardi, quando avrai dimostrato il tuo valore.}
+{2905}{Ti manca quella tempra che pretendo da chi viaggia con me.}
+{2906}{Spiacente. Mi rallenteresti soltanto.}
+{2907}{Chiedimelo di nuovo dopo che ti sarai fatta un nome.}
+{2908}{Me la cavo meglio senza di te. Forse più tardi.}
+{2909}{Al contrario, dovrei essere io a chiederlo a te.}
+{2910}{Chiedo scusa, signorina, ma la tua inesperienza rischia di farmi uccidere.}
+{2911}{Non sei mia pari, figuriamoci mia superiore.}
+{3000}{Aiuto!}
+{3001}{Aiuto! Aiuto! Aiuto!}
+{3002}{Devo fuggire!}
+{3003}{Oh no!}
+{3004}{Guardie! Guardie!}
+{3005}{Ti prego, che dolore! Abbi pietà!}
+{3006}{Mi arrendo!}
+{3007}{AAAAAGH!}
+{3008}{Ne ho abbastanza.}
+{3009}{Ti prego, non uccidermi!}
+{3010}{Ahi!}
+{3011}{Hai vinto!}
+{3012}{Per gli dei, abbi pietà di me!}
+{3013}{Ti prego, abbi pietà di me!}
+{3014}{Ritirata! Ritirata!}
+{3015}{Lasciami andare! Ti prego!}
+{3016}{Ti prego, non farmi più male!}
+{3017}{Lasciami in pace!}
+{3018}{Lasciami stare!}
+{3019}{Non ti darò più fastidio! Lasciami solo andare!}
+{3100}{Hai vinto. Prendilo.}
+{3101}{Hai vinto!}
+{3102}{Maledizione! Ho perso! Avanti, prendilo.}
+{3103}{No! Oggi non ho fortuna. L'hai vinto tu.}
+{3104}{Sei proprio fortunata. Avanti, l'hai vinto tu.}
+{3105}{Hai vinto. Avrei dovuto pensarci due volte prima di scommettere con te!}
+{3106}{Ah! Hai vinto. Sembra che la Dea Bendata sia tua amica personale.}
+{3107}{<brontolio> Tu vinci, io perdo.}
+{3108}{Hai vinto.}
+{3109}{Hai vinto.}
+{3110}{Hai vinto.}
+{3111}{Hai vinto.}
+{3112}{Hai vinto.}
+{3113}{Ho perso.}
+{3114}{Ho perso.}
+{3115}{Ho perso.}
+{3116}{Ho perso.}
+{3117}{Ho perso.}
+{3200}{Hai perso! Prendo %d monete.}
+{3201}{Hai perso. Prendo %d monete.}
+{3202}{Ho vinto! Prendo %d monete.}
+{3203}{Ho vinto. Prendo %d monete.}
+{3204}{La mia fortuna sta migliorando, eh? Prendo %d monete.}
+{3205}{La Dea Bendata mi ha sorriso, per una volta! Prendo %d monete.}
+{3206}{Bene, ho vinto. Grazie mille. Prendo %d monete.}
+{3207}{Bene, hai perso. Prendo %d monete.}
+{3208}{Ho vinto. %d monete.}
+{3209}{Guarda un po'! Ho vinto! %d monete, per favore.}
+{3210}{Vinco %d monete.}
+{3211}{Vinco %d monete.}
+{3212}{Vinco %d monete.}
+{3213}{Vinco %d monete.}
+{3214}{Vinco %d monete.}
+{3215}{Perdi %d monete.}
+{3216}{Perdi %d monete.}
+{3217}{Perdi %d monete.}
+{3218}{Perdi %d monete.}
+{3219}{Perdi %d monete.}
+{3300}{Non voglio scommettere per la tua roba.}
+{3301}{Preferirei non scommettere per la tua roba.}
+{3302}{Non ritengo necessario scommettere per le tue cose.}
+{3303}{Non credo sia consigliabile scommettere per le tue cose.}
+{3304}{Non voglio scommettere per quello che hai.}
+{3305}{Preferirei non scommettere per quello che hai.}
+{3306}{No. Non voglio scommettere per le tue cose.}
+{3307}{Mmm. No. Non voglio scommettere per nulla di ciò che hai.}
+{3308}{Nulla di ciò che hai mi interessa abbastanza da scommetterci sopra.}
+{3309}{Una scelta piuttosto misera. Non hai niente per cui valga la pena scommettere.}
+{3310}{No. Non hai niente da mettere in palio.}
+{3311}{No. Non hai nulla da puntare che mi interessi.}
+{3312}{No. Non voglio nulla di ciò che hai. Trova qualcun altro con cui scommettere.}
+{3400}{Non credo che tu sia abbastanza esperta nel gioco d'azzardo per questo.}
+{3401}{Mmm. Credo che questa posta sia un po' troppo alta per te.}
+{3402}{Ti stai spingendo troppo oltre per il tuo bene.}
+{3403}{Questa posta è troppo alta per te.}
+{3404}{Hai fegato, questo te lo concedo, ma non hai l'abilità per farlo.}
+{3405}{Questo è troppo per te.}
+{3406}{Non hai l'abilità per una posta simile.}
+{3407}{Non sei abbastanza abile perché sia una partita equa.}
+{3408}{Sarebbe come rubare le caramelle a un bambino. Ti manca l'abilità.}
+{3409}{Torna più tardi, quando sarai più esperta nel gioco d'azzardo.}
+{3500}{Non hai abbastanza denaro. Voglio %d monete se perdi.}
+{3501}{Non hai abbastanza monete. Voglio %d monete se perdi.}
+{3502}{Sei un po' a corto. Ti costerebbe %d monete se perdessi.}
+{3503}{Non hai abbastanza denaro sonante. Voglio %d monete se perdi.}
+{3504}{Non hai abbastanza monete. Ne voglio %d se perdi.}
+{3505}{La tua borsa è leggera. Voglio %d monete se perdi.}
+{3506}{Non hai abbastanza per coprire la puntata. Voglio %d monete se perdi.}
+{3600}{Ce l'ho addosso. Non me lo gioco.}
+{3601}{Se perdo, cosa mi metto? No, signora. Non me lo gioco.}
+{3602}{Ti piace, eh? Anche a me. Non lo metto in palio.}
+{3603}{Penso proprio che lo terrò al sicuro dalla tua mania del gioco.}
+{3604}{Sarebbe un gran bel premio. Ed è proprio per questo che me lo tengo.}
+{3605}{Non mi gioco i miei vestiti con te.}
+{3606}{Non mi gioco i miei vestiti con te.}
+{3607}{Mi prendi per uno sciocco? Non mi gioco i vestiti con te.}
+{3608}{Non mi gioco i miei vestiti con te.}
+{3609}{Ma sei matta? Non mi giocherò di certo i vestiti che ho addosso, tante grazie.}
+{3700}{Non voglio giocarmelo.}
+{3701}{Ho deciso di tenermi questo, se non ti dispiace.}
+{3702}{Non voglio rischiare di perderlo.}
+{3703}{Ho faticato molto per ottenerlo e non voglio perderlo.}
+{3704}{No. È speciale per me. Non vorrei perderlo.}
+{3705}{Sarebbe un giorno triste per me se dovessi perderlo.}
+{3706}{Sarebbe piuttosto sciocco da parte mia perderlo in un gioco d'azzardo.}
+{3707}{Ci tengo molto a tenerlo, grazie.}
+{3708}{Non penso che sarebbe saggio da parte mia mettere in palio questo in un gioco d'azzardo.}
+{3709}{Non me lo giocherò d'azzardo.}
+{3710}{Preferirei non giocarmi questo d'azzardo, per favore.}
+{3711}{Preferirei di no. È importante per me.}
+{3712}{Ho deciso. Questo lo tengo io. Niente scommessa.}
+{3800}{Di solito non me li gioco d'azzardo.}
+{3801}{Hmm. Odierei perdere questa scommessa, ma . . . va bene.}
+{3802}{Normalmente non lo farei, capisci? Ma in questo caso particolare lo farò.}
+{3803}{Mi hai convinta a tentare la sorte!}
+{3804}{Di solito non rischio i miei averi . . . ma mi sento fortunata.}
+{3805}{Farò un'eccezione in questo caso e giocherò d'azzardo con te.}
+{3806}{Farò un'eccezione stavolta e giocherò d'azzardo con te.}
+{3807}{Farò un'eccezione per questa volta e giocherò d'azzardo con te.}
+{3808}{Farò un'eccezione per te e giocherò d'azzardo per questa volta.}
+{3809}{Farò un'eccezione in questa circostanza e giocherò d'azzardo con te.}
+{3900}{Me lo giocherò per %d monete.}
+{3901}{Va bene. Me lo giocherò per %d monete.}
+{3902}{Per %d monete, me lo gioco.}
+{3903}{Metti sul piatto %d monete e abbiamo una scommessa.}
+{3904}{Ce lo giochiamo per diciamo . . . %d monete?}
+{3905}{Sei disposta a rischiare %d monete? Se sì, mettile sul piatto e abbiamo una scommessa.}
+{3906}{Metti sul piatto %d monete e la scommessa è fatta.}
+{3907}{Alle parole fai seguire i fatti, dico io. %d monete ed è una scommessa}
+{3908}{Di certo, %d monete da parte tua renderanno la scommessa equa.}
+{3909}{Metterò in palio questo per un gioco d'azzardo se tu punti %d monete.}
+{4000}{Smettila!}
+{4001}{Lascialo stare!}
+{4002}{Allontanati da lì!}
+{4003}{Ti avverto, smettila!}
+{4100}{Leggete tutto!}
+{4101}{Leggetelo qui!}
+{4102}{Prendete qui il vostro giornale!}
+{4200}{Che giornale stai cercando?}
+{4201}{Cosa stai cercando esattamente?}
+{4300}{Vuoi comprare questo giornale?}
+{4301}{Vuoi comprare questo?}
+{4400}{Mi dispiace. Non ho giornali più vecchi.}
+{4401}{Al momento non ho giornali più vecchi in magazzino.}
+{4500}{Ho questi vecchi giornali in vendita.}
+{4501}{Questi sono i vecchi giornali che ho disponibili.}
+{4600}{Non lo comprerò! È palesemente rubato!}
+{4601}{Non compro merce rubata, signora.}
+{4602}{Ti sembro una ricettatrice? Non lo comprerò!}
+{4700}{Me ne occuperò io.}
+{4701}{Ecco, lascia fare a me.}
+{4800}{Smetti di attaccare i membri del gruppo!}
+{4801}{Cessa i tuoi attacchi! È un nostro amico!}
+{4900}{Smetti di attaccare le creature dall'animo buono!}
+{4901}{Mi turba che tu attacchi esseri dall'animo buono.}
+{5000}{Smetti di attaccare questa gente! Sono cresciuta con loro!}
+{5001}{Cessa i tuoi attacchi! Questa è casa mia!}
+{5100}{Smetti di attaccare i miei vecchi compagni!}
+{5101}{Non attaccare i miei amici!}
+{5200}{Penso che tu stia diventando troppo virtuosa.}
+{5201}{Sei troppo buona. Lo odio.}
+{5300}{Le tue azioni stanno diventando discutibili.}
+{5301}{La tua morale si sta corrompendo.}
+{5400}{Comincio a non sopportarti.}
+{5401}{Le tue azioni mi fanno dubitare di questa impresa.}
+{5500}{Non si mette bene.}
+{5501}{Dovremmo scappare!}
+{5502}{Sto per morire!}
+{5503}{Sono gravemente ferita!}
+{5504}{Aiutami!}
+{5505}{Mi sono cacciato in un guaio troppo grosso!}
+{5600}{Non sono un uomo che ama scommettere.}
+{5601}{Non mi piace giocare d'azzardo.}
+{5602}{No, non voglio giocare d'azzardo.}
+{5700}{Quell'oggetto è già stato identificato.}
+{5800}{Identificherò quell'oggetto per %d monete.}
+{5900}{Non posso riparare gli oggetti che sono rotti.}
+{6000}{Quell'oggetto è integro e non ha bisogno di essere riparato.}
+{6100}{Riparerò quell'oggetto per %d monete.}
+{6200}{Non hai l'abilità necessaria per essere addestrata come esperta.}
+{6300}{Devi essere addestrata come apprendista prima di poter ricevere l'addestramento da esperta.}

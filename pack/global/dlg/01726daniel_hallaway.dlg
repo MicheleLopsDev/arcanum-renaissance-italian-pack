@@ -1,0 +1,194 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saluti, buon signore. Posso chiedervi quale sia la vostra carica?}{}{5}{lf1 0, re 41}{54}{}
+{3}{Signore! Accogliete sempre i nuovi clienti in questo modo?!}{}{5}{lf1 0, re -40, ch -10}{29}{}
+{4}{Signore! Accogliete sempre i nuovi clienti in questo modo?!}{}{5}{lf1 0, re -40, ch 11}{46}{}
+{5}{Saluti, signor Hallaway. Posso disturbarvi per un momento?}{}{5}{lf1 1, lf2 0, Re 41}{74}{}
+{6}{Non c'è alcun bisogno di essere scortesi, signor Hallaway.}{}{5}{lf1 1, lf2 0, Re -40}{80}{}
+{7}{Non c'è alcun bisogno di essere scortesi, signor Hallaway.}{}{5}{lf2 1, re -40, re 25}{}{re -5, fl 45}
+{8}{Non c'è alcun bisogno di essere scortesi, signor Hallaway.}{}{5}{lf2 1, re -24}{}{co, fl 44}
+{9}{Potrei essere in grado di recuperare quello scrigno per voi...}{}{5}{qu1083 1, ni 5645}{103}{}
+{10}{Devo ancora recuperare lo scrigno per voi...}{}{5}{qu1083 2, ni 5645}{110}{}
+{11}{Ho recuperato lo scrigno.}{}{5}{qa1083 1, qb1083 3,  in 5645}{144}{}
+{15}{Tu chi sei?}{}{-4}{lf1 0, re 41}{54}{}
+{16}{Ehi! Non è gentile!}{}{-4}{lf1 0, re -40, ch -10}{29}{}
+{17}{Ehi! Non è gentile!}{}{-4}{lf1 0, re -40, ch 11}{46}{}
+{18}{Io chiedere qualcosa a signor Hallaway?}{}{-4}{lf1 1, lf2 0, Re 41}{74}{}
+{19}{Io chiedere qualcosa a cattivone?}{}{-4}{lf1 1, lf2 0, Re -40}{80}{}
+{20}{Io chiedere qualcosa a cattivone?}{}{-4}{lf2 1, re -40, re 25}{}{re -5, fl 45}
+{21}{Io chiedere qualcosa a cattivone?}{}{-4}{lf2 1, re -24}{}{co, fl 44}
+{22}{Va bene. Io andare a prendere scatola per te...}{}{-4}{qu1083 1, ni 5645}{103}{}
+{23}{Io ancora non preso scatola...}{}{-4}{qu1083 2, ni 5645}{110}{}
+{24}{Io preso scatola! Io preso scatola!}{}{-4}{qa1083 1, qb1083 3,  in 5645}{144}{}
+{25}{E:}{}{-4}{}{0}{}
+{29}{Non serviamo la vostra specie qui. Allontanatevi dai locali o sarò costretto a chiamare le guardie.}{Non serviamo la vostra specie qui. Allontanatevi dai locali o sarò costretto a chiamare le guardie.}{}{}{}{}
+{30}{Vi prego, buon gnomo, ho solo alcune domande da porvi.}{}{5}{}{50}{}
+{31}{Fareste meglio a badare al tono quando vi rivolgete a me.}{}{5}{sk2 -11}{37}{re -5}
+{32}{Fareste meglio a badare al tono quando vi rivolgete a me.}{}{5}{sk2 12}{46}{}
+{33}{Uh... Io fare il bravo. Io volere solo chiedere qualcosa...}{}{-4}{}{50}{}
+{34}{[minaccioso]  Io penza tu deve ezere gentile adezzo.}{}{-4}{sk2 -11}{37}{re -5}
+{35}{[minaccioso]  Io penza tu deve ezere gentile adezzo.}{}{-4}{sk2 12}{46}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{È una minaccia, signore?}{È una minaccia, signora?}{}{}{}{}
+{38}{No, no... Non volevo offendere. Vi prego di accettare le mie scuse.}{}{5}{}{50}{}
+{39}{[Squadrandolo torvo]  Sì che lo era, arrogante buffone.}{}{5}{}{}{re -5, lf2 1, fl 43}
+{40}{Oh! No... No... Io fare il bravo. Io dispiaciuto. Io chiedere qualcosa pees?}{}{-4}{}{50}{}
+{41}{[Squadrandolo torvo]  Già...  Forse tu più furbo di quello che sembra...}{}{-4}{}{}{re -5, lf2 1, fl 43}
+{42}{E:}{}{1}{}{0}{}
+{43}{Levatevi dal mio locale. Nessuno parla al signor Hallaway in quel modo! Se mi rivolgerete di nuovo la parola, contatterò immediatamente le autorità!}{Levatevi dal mio locale. Nessuno parla al signor Hallaway in quel modo! Se mi rivolgerete di nuovo la parola, contatterò immediatamente le autorità!}{}{}{}{}
+{44}{Guardie! Guardie!!}{Guardie! Guardie!!}{}{}{}{}
+{45}{Non era una minaccia vuota. Se continuerete a molestarmi, sarò costretto a prendere provvedimenti contro di voi!}{Non era una minaccia vuota. Se continuerete a molestarmi, sarò costretto a prendere provvedimenti contro di voi!}{}{}{}{}
+{46}{Oh!... Io, uh non ho, uh, cioè, vi prego di accettare le mie scuse signore! Vi avevo scambiato per qualcun altro. Come posso esservi utile?}{Oh!... Io, uh non ho, uh, cioè, vi prego di accettare le mie scuse signora! Vi avevo scambiata per qualcun altro. Come posso esservi utile?}{}{}{}{re+10}
+{47}{Posso chiedere chi siete?}{}{5}{}{54}{}
+{48}{Come tu chiama?}{}{-4}{}{54}{}
+{49}{E:}{}{1}{}{0}{}
+{50}{[Vi guarda con sdegno]  Che c'è?  Sbrigatevi.  Non ho tempo da perdere con voi.}{[Vi guarda con sdegno]  Che c'è?  Sbrigatevi.  Non ho tempo da perdere con voi.}{}{}{}{}
+{51}{Posso chiedere chi siete?}{}{5}{}{54}{}
+{52}{Come tu chiama?}{}{-4}{}{54}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{Sono il signor Hallaway, il locandiere di questo nobile stabilimento.}{Sono il signor Hallaway, il locandiere di questo nobile stabilimento.}{}{}{}{lf1 1}
+{55}{Un piacere, signor Hallaway. Cos'ha da offrire a un viaggiatore?}{}{5}{re 41}{60}{}
+{56}{È uno stabilimento di alta qualità, signor Hallaway?}{}{5}{re-40}{68}{}
+{57}{Signor Hallaway? Uhhh...... Io volere bel posto... questo bel posto?}{}{-4}{re 41}{60}{}
+{58}{Signor Hallaway? Uhhh...... Io volere bel posto... questo bel posto?}{}{-4}{re-40}{68}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Oh certo signore! Offriamo solo camere di altissima qualità con comfort eccellenti. Ogni stanza è arredata secondo l'ultima moda, completa di bauli per riporre i vostri oggetti di valore. Inoltre, impieghiamo guardie per garantire la sicurezza dei nostri ospiti, il tutto per la modica cifra di 25 monete a notte.}{Oh certo signora! Offriamo solo camere di altissima qualità con comfort eccellenti. Ogni stanza è arredata secondo l'ultima moda, completa di bauli per riporre i vostri oggetti di valore. Inoltre, impieghiamo guardie per garantire la sicurezza dei nostri ospiti, il tutto per la modica cifra di 25 monete a notte.}{}{}{}{lf3 1}
+{61}{Sembra molto bello, ma è più di quanto possa permettermi.}{}{5}{lf 10 0, gf 2400 0}{86}{}
+{62}{Sembra molto moderno. Forse un'altra volta. Grazie.}{}{5}{lf 10 0, gf 2400 0}{0}{}
+{63}{Vorrei una stanza per una notte.}{}{5}{$$25, lf 10 0, gf 2400 0}{118}{}
+{64}{oh, bello!  Ummm.... troppo monete.}{}{-4}{lf 10 0, gf 2400 0}{86}{}
+{65}{Io volere stanza per notte.}{}{-4}{$$25, lf 10 0, gf 2400 0}{118}{}
+{66}{K:}{}{1}{}{74}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{Bah! Cosa ne "sapete" voi della qualità? Vi dirò una cosa... Non alloggerete in questo nobile stabilimento per meno di 35 monete a notte. Questo è certo! ...A giudicare dall'aspetto dubito che abbiate persino una cifra così misera. Sparite dai miei locali, vagabondo!}{Bah! Cosa ne "sapete" voi della qualità? Vi dirò una cosa... Non alloggerete in questo nobile stabilimento per meno di 35 monete a notte. Questo è certo! ...A giudicare dall'aspetto dubito che abbiate persino una cifra così misera. Sparite dai miei locali, vagabondo!}{}{}{}{lf3 1}
+{69}{Forse un'altra volta. Addio.}{}{5}{lf 10 0, gf 2400 0}{0}{}
+{70}{Ho le monete! Ecco!}{}{5}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1 , lf 10 1, gf 2326 0}
+{71}{Uh... troppe monete. Io vado via.}{}{-4}{lf 10 0, gf 2400 0}{0}{}
+{72}{Io avere monete! Visto? (Gli mostri le monete) Ecco 35 per notte.}{}{-4}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
+{73}{F:}{}{1}{}{0}{re-1}
+{74}{Ma certo. Di cosa avete bisogno...?}{Certo. Di cosa hai bisogno...?}{}{}{}{}
+{75}{T:9, 11}{}{1}{}{74}{}
+{76}{Vorrei una stanza per una notte.}{}{5}{lf 10 0, gf 2400 0}{118}{}
+{77}{Io stare qui 'notte?}{}{-4}{lf 10 0, gf 2400 0}{118}{}
+{78}{R:$0, 1175-1184}{}{1}{}{74}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{[Sembra molto irritato]  Che cosa c'è "adesso"?}{[Sembra molto irritato]  Che cosa c'è "adesso"?}{}{}{}{}
+{81}{T:9, 11}{}{1}{}{80}{}
+{82}{Quanto costa una stanza per una notte?}{}{5}{lf 10 0, gf 2400 0}{125}{}
+{83}{Io voler stare qui 'notte. Quanto costa?}{}{-4}{lf 10 0, gf 2400 0}{125}{}
+{84}{R:$0, 1175-1184}{}{1}{}{80}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{[Ti squadra da capo a piedi, come per valutare le tue capacità]  Beh, gli affari vanno piuttosto a rilento al momento.  Le interesserebbe portare a termine un incarico in cambio di una stanza?}{[Ti squadra da capo a piedi, come per valutare le tue capacità]  Beh, gli affari vanno piuttosto a rilento al momento.  Le interesserebbe portare a termine un incarico in cambio di una stanza?}{}{}{}{}
+{87}{Immagino dipenda dall'incarico...}{}{5}{}{91}{}
+{88}{Che volere io fare?}{}{-4}{}{91}{}
+{89}{K:}{}{1}{}{74}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{Tempo fa, portai il mio scrigno dal fabbro locale, Garret, perché lo riparasse. Disse che l'avrebbe sistemato per 50 monete, e io accettai. Quando sono tornato a riprenderlo, ha preteso 137 monete. Mi sono rifiutato di pagare, non mi farò truffare da quella carogna! Tuttavia è un vecchio cimelio di famiglia, e lo voglio indietro.}{Tempo fa, portai il mio scrigno dal fabbro locale, Garret, perché lo riparasse. Disse che l'avrebbe sistemato per 50 monete, e io accettai. Quando sono tornato a riprenderlo, ha preteso 137 monete. Mi sono rifiutato di pagare, non mi farò truffare da quella carogna! Tuttavia è un vecchio cimelio di famiglia, e lo voglio indietro.}{}{}{}{}
+{92}{Quindi necessitate del mio aiuto per recuperarlo?}{}{5}{}{103}{}
+{93}{Non vi ha dato alcuna spiegazione per l'aumento?}{}{5}{}{99}{}
+{94}{Credo di essere in possesso dello scrigno di cui parlate.}{}{5}{in 5645}{113}{re -10}
+{95}{Io riprendere scatola?}{}{-4}{}{103}{}
+{96}{Oh, altre monete.... Questo non è buono.}{}{-4}{}{99}{}
+{97}{Io preso scatola! Io preso scatola!}{}{-4}{in 5645}{113}{re -10}
+{98}{E:}{}{1}{}{0}{}
+{99}{Ha cercato di dirmi che avevo chiesto del lavoro aggiuntivo, cosa non vera, che ci è voluto molto più tempo del previsto, e che ha perso altro lavoro a causa del tempo speso sul mio progetto. Ho cercato di trattare, ma non c'è modo di ragionare con quel bruto!}{Ha cercato di dirmi che avevo chiesto del lavoro aggiuntivo, cosa non vera, che ci è voluto molto più tempo del previsto, e che ha perso altro lavoro a causa del tempo speso sul mio progetto. Ho cercato di trattare, ma non c'è modo di ragionare con quel bruto!}{}{}{}{}
+{100}{Vi occorre la mia assistenza per recuperarlo?}{}{5}{}{103}{}
+{101}{Forse io aiutare signor Hallaway?}{}{-4}{}{103}{}
+{102}{E:}{}{1}{}{0}{}
+{103}{Sì... Vi sarei molto grato per il vostro aiuto. Se riusciste a riprendermi lo scrigno, vi ricompenserei offrendovi una stanza gratuitamente. Anzi, se me lo riportate... potrete avere una stanza per tutto il tempo che vi occorre.}{Sì... Vi sarei molto grato per il vostro aiuto. Se riusciste a riprendermi lo scrigno, vi ricompenserei offrendovi una stanza gratuitamente. Anzi, se me lo riportate... potrete avere una stanza per tutto il tempo che vi occorre.}{}{}{}{qu1083 1}
+{104}{È molto ragionevole. Consideratelo fatto!}{}{5}{}{108}{qu1083 2}
+{105}{Ci rifletterò. Buona giornata...}{}{5}{}{0}{}
+{106}{Wow! Io fatto!}{}{-4}{}{108}{qu1083 2}
+{107}{Non so, ne parliamo dopo...}{}{-4}{}{0}{}
+{108}{Un accordo eccellente, signore. Attendo il vostro ritorno.}{Un accordo eccellente, signora. Attenderò con ansia il vostro ritorno.}{}{}{}{}
+{109}{E:}{}{1}{}{0}{}
+{110}{Apprezzerei se poteste recuperarlo il prima possibile...}{Apprezzerei se poteste recuperarlo il prima possibile...}{}{}{}{}
+{111}{K:}{}{1}{}{74}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{Siete in possesso del mio forziere?  ...Cosa?  ...Come?  [sul suo volto affiora la consapevolezza]   Ladro!  [vi strappa il forziere di mano]  Siete un ladro!  Guardie!}{Siete in possesso del mio forziere?  ...Cosa?  ...Come?  [sul suo volto affiora la consapevolezza]   Ladro!  [vi strappa il forziere di mano]  Siete un ladro!  Guardie!}{}{}{}{qu1083 6, in 5645 }
+{114}{Pensavo sareste stato felici di riavere il vostro scrigno...}{}{5}{}{}{co, fl 44}
+{115}{Uh oh..... Non contento di riavere scatola?}{}{-4}{}{}{co, fl 44}
+{116}{Non ce n'era alcun bisogno.}{}{5}{}{}{co, fl 44}
+{117}{Brutto signor Hallaway... Non chiamare le guardie...}{}{-4}{}{}{co, fl 44}
+{118}{Oh, ma certo, signore. Saranno 25 monete, prego.}{Oh, ma certo, signora. Saranno 25 monete, prego.}{}{}{}{}
+{119}{Ecco a voi.}{}{5}{lf 10 0, gf 2400 0}{-2}{$$ -25, lf 11 0, lf 10 1, gf 2326 1}
+{120}{Oh! È un po' caro... È il vostro prezzo finale?}{}{5}{qu1083 0, lf 10 0, gf 2400 0}{86}{}
+{121}{ummmm, ecco.}{}{-4}{lf 10 0, gf 2400 0}{-2}{$$ -25, lf 11 0, lf 10 1, gf 2326 1}
+{122}{Oh! Moltissime! Tu fare sconto per stanza?}{}{-4}{qu1083 0, lf 10 0, gf 2400 0}{86}{}
+{123}{K:}{}{1}{}{74}{re -5}
+{124}{E:}{}{1}{}{0}{}
+{125}{35 monete. E non una moneta di meno! Dubito che un farabutto come te ne possieda persino così tante!}{35 monete. E non una moneta di meno! Dubito che un farabutto come te ne possieda persino così tante!}{}{}{}{}
+{126}{Ho le monete! Ecco!}{}{5}{$$35 , lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
+{127}{Dubito che ne sarebbe valsa la pena comunque. Addio.}{}{5}{lf 10 0, gf 2400 0}{0}{0}
+{128}{Io avere monete! Visto? (Gli mostri le monete) Ecco 35 per notte.}{}{-4}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1, lf 10 1, gf 2326 0}
+{129}{Questo posto non va bene per 35! Ce l'ho adesso! Huh!}{}{-4}{lf 10 0, gf 2400 0}{0}{0}
+{130}{K:}{}{1}{}{80}{re -5}
+{131}{F:}{}{1}{}{0}{}
+{132}{Come concordato, vi darò una stanza da usare a vostro piacimento. Troverete una suite eccellente proprio in fondo al corridoio. Spero proprio che il vostro soggiorno sia piacevole, e grazie ancora.}{Come concordato, vi darò una stanza da usare a vostro piacimento. Troverete una suite eccellente proprio in fondo al corridoio. Spero proprio che il vostro soggiorno sia piacevole, e grazie ancora.}{}{}{}{GF2400 1, gf2326 1}
+{133}{Piacere di fare affari con voi.}{}{5}{}{0}{}
+{134}{Grazie. Avrei qualche altra domanda...}{}{5}{}{74}{}
+{135}{Grazie.}{}{-4}{}{0}{}
+{136}{Grazie. Posso chiedere qualcos'altro?}{}{-4}{}{74}{}
+{137}{Grazie signore! Troverete la vostra stanza proprio sulla destra. Spero proprio che il vostro soggiorno sia piacevole.}{Grazie signora! Troverete la vostra stanza proprio sulla destra. Spero proprio che il vostro soggiorno sia piacevole.}{}{}{}{}
+{138}{Grazie.}{}{5}{}{0}{}
+{139}{uh ....grazzie.}{}{-4}{}{0}{}
+{140}{K:}{}{1}{}{74}{}
+{141}{Bene! È stata proprio una sorpresa... Credo che possiate prendere la stanza alla vostra sinistra. [Mormora: "Dubito che possiate farla puzzare più di quanto già faccia."] Badate alle vostre maniere finché siete qui. Vi terrò d'occhio...}{Bene! È stata proprio una sorpresa... Credo che possiate prendere la stanza alla vostra sinistra. [Mormora: "Dubito che possiate farla puzzare più di quanto già faccia."] Badate alle vostre maniere finché siete qui. Vi terrò d'occhio...}{}{}{}{re +3}
+{142}{K:}{}{1}{}{80}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{Oh, ben fatto! Ecco. [Lo prende da voi] Sono certo che sia stato difficile trattare con quel buzzurro. Ditemi... come avete fatto a recuperarlo da un simile barbaro?}{Oh, ben fatto! Ecco. [Lo prende da voi] Sono certo che sia stato difficile trattare con quel buzzurro. Ditemi... come avete fatto a recuperarlo da un simile barbaro?}{}{}{}{in 5645}
+{145}{È stato un osso duro, ma credo di aver negoziato un prezzo equo.}{}{5}{}{155}{qu1083 4}
+{146}{Sospetto che lo sciocco non si sia ancora reso conto che manca...}{}{5}{}{161}{re -5}
+{147}{Ci ha ripensato prima di truffare qualcuno delle mie capacità.}{}{5}{}{155}{qu1083 4}
+{148}{Diciamo solo che non vi darà mai più fastidio...}{}{5}{}{176}{re -5}
+{149}{Garret porge le sue scuse, e ve lo ha restituito gratuitamente.}{}{5}{}{158}{qu1083 4, re +10}
+{150}{Sì. È stato difficile. Ma penso di aver ottenuto un buon prezzo.}{}{-4}{}{155}{qu1083 4}
+{151}{Scommetto che non sa che è sparito.}{}{-4}{}{161}{re -5}
+{152}{Ha dato un'occhiata, e ci ha ripensato sul truffarmi.}{}{-4}{}{155}{qu1083 4}
+{153}{Non vi darà più fastidio... mai più.}{}{-4}{}{176}{re -5}
+{154}{È dispiaciuto di avervi fatto arrabbiare. Ha restituito la scatola senza chiedere monete.}{}{-4}{}{158}{qu1083 4, re +10}
+{155}{Molto bene! Sono così felice che mi sia stato restituito!}{Molto bene! Sono così felice che mi sia stato restituito!}{}{}{}{}
+{156}{Riguardo al nostro accordo?}{}{5}{}{132}{}
+{157}{Io avere stanza adesso?}{}{-4}{}{132}{}
+{158}{Me l'ha "restituito"?!? È incredibile! Dovete proprio saperci fare con le parole. Sono piuttosto colpito. Forse Garret non è lo zuccone che credevo...}{Me l'ha "restituito"?!? È incredibile! Dovete proprio saperci fare con le parole. Sono piuttosto colpito. Forse Garret non è lo zuccone che credevo...}{}{}{}{}
+{159}{Sono contento di esservi stato utile. Riguardo al nostro accordo?}{}{5}{}{132}{}
+{160}{Io felice di aiutare. Io avere stanza adesso?}{}{-4}{}{132}{}
+{161}{L'avete rubato!?!}{L'avete rubato!?!}{}{}{}{}
+{162}{L'ho fatto.}{}{5}{}{166}{re -5}
+{163}{Suona decisamente male. L'ho semplicemente restituito al suo proprietario.}{}{5}{}{166}{re -5}
+{164}{Sì. Io prendo.}{}{-4}{}{166}{re -5}
+{165}{A me non piace quella parola. Io solo restituito a chi appartiene.}{}{-4}{}{166}{re -5}
+{166}{Non sapevo foste un uomo dai simili metodi! Non so come gestire la cosa. Non avete risolto il mio problema! Lo avete aggravato! ...Non capite che verrà dritto da me, quando si accorgerà che manca?!?}{Non sapevo foste una donna dai simili metodi! Non so come gestire la cosa. Non avete risolto il mio problema! Lo avete aggravato! ...Non capite che verrà dritto da me, quando si accorgerà che manca?!?}{}{}{}{}
+{167}{Perché mai dovrebbe farlo? Non sa che lo avete voi.}{}{5}{}{171}{}
+{168}{Non ha idea di dove sia finito. Perché dovrebbe rivolgersi a voi?}{}{5}{}{171}{}
+{169}{Perché lui fare così? Lui non sapere che tu preso scatola.}{}{-4}{}{171}{}
+{170}{Non sa che la scatola è qui. Siete l'ultima persona con cui vorrebbe parlare!}{}{-4}{}{171}{}
+{171}{[riflette un istante] ...Suppongo che abbia ragione.  Non collegherebbe me alla sua scomparsa, dico bene?  [Assumendo d'un tratto un'aria divertita]  Inoltre, quando glielo chiederò...  Dovrà ammettere che è sparito.  E allora gliene farò pagare l'intero valore!  Oh, questa sì che è un'ottima piega degli eventi!}{[riflette un istante] ...Suppongo che abbia ragione.  Non collegherebbe me alla sua scomparsa, dico bene?  [Assumendo d'un tratto un'aria divertita]  Inoltre, quando glielo chiederò...  Dovrà ammettere che è sparito.  E allora gliene farò pagare l'intero valore!  Oh, questa sì che è un'ottima piega degli eventi!}{}{}{}{re +15}
+{172}{Sì. Sapevo che ne sareste stati felici. Ora, riguardo al nostro accordo?}{}{5}{}{132}{qu1083 4}
+{173}{Riguardo al nostro accordo?}{}{5}{}{132}{qu1083 4}
+{174}{Sì. So che sarai felice. Io avere stanza adesso?}{}{-4}{}{132}{qu1083 4}
+{175}{Io avere stanza adesso?}{}{-4}{}{132}{qu1083 4}
+{176}{Voi...  L'avete ucciso!?!  [totalmente sconvolto]  Volevo soltanto riavere il forziere a un prezzo onesto...  Non volevo che venisse assassinato!  Ma cosa vi saltava in mente!?!}{Voi...  L'avete ucciso!?!  [totalmente sconvolto]  Volevo soltanto riavere il forziere a un prezzo onesto...  Non volevo che venisse assassinato!  Ma cosa vi saltava in mente!?!}{}{}{}{}
+{177}{È stato un incidente. Mi dispiace che sia andata così.}{}{5}{}{183}{}
+{178}{Quella specie di maiale meritava di morire! Non era altro che un ladro!}{}{5}{}{183}{}
+{179}{Avete il vostro forziere.  Il mio metodo non dovrebbe importarvi.}{}{5}{}{183}{}
+{180}{Io dispiaciuto. È stato incidente.}{}{-4}{}{183}{}
+{181}{È un cattivo! Doveva morire!}{}{-4}{}{183}{}
+{182}{Tu avere cassa.  Non importa come io presa.}{}{-4}{}{183}{}
+{183}{Dovrò segnalare la cosa alle autorità. Non potete andarvene in giro a uccidere la gente!}{Dovrò segnalare la cosa alle autorità. Non potete andarvene in giro a uccidere la gente!}{}{}{}{}
+{184}{[intimidatorio]  Io non lo farei, fossi in lei...  Avevamo un accordo.}{}{5}{}{195}{}
+{185}{Non vorrete mica che trovino 2 cadaveri, vero?  Riguardo al nostro accordo...}{}{5}{}{195}{}
+{186}{No. No. Me ne vado. Non c'è bisogno di arrivare a tanto...}{}{5}{}{190}{}
+{187}{[intimidatorio]  Meglio tu no fare quello...  Noi aveva patto...}{}{-4}{}{195}{}
+{188}{Tu non volere che loro trova 2 morti, vero?   Io volere quella stanza...}{}{-4}{}{195}{}
+{189}{No. Non prenderle. Io vado.}{}{-4}{}{190}{}
+{190}{Levatevi dal mio locale. La vostra specie non è benvenuta qui. Se mi rivolgerete di nuovo la parola, contatterò immediatamente le autorità!}{Levatevi dal mio locale. La vostra specie non è benvenuta qui. Se mi rivolgerete di nuovo la parola, contatterò immediatamente le autorità!}{}{}{}{}
+{191}{Me ne vado.}{}{5}{}{0}{lf2 1, qu1083 4}
+{192}{[intimidatorio]  Io non lo farei, fossi in lei...  Avevamo un accordo.}{}{5}{}{195}{}
+{193}{Io va ora.}{}{-4}{}{0}{lf2 1, qu1083 4}
+{194}{[intimidatorio]  Meglio tu no fare quello...  Noi aveva patto...}{}{-4}{}{195}{}
+{195}{[Impallidisce di colpo]  Ehm...  Sì...  Sì, avevamo un accordo.  Ehm...  La sua [colpo di tosse]  La sua stanza è proprio lì a destra...  La usi pure per tutto il tempo che le serve.  Sono...  ehm...  davvero [colpo di tosse] lieto di averla qui.}{[Impallidisce di colpo]  Ehm...  Sì...  Sì, avevamo un accordo.  Ehm...  La sua [colpo di tosse]  La sua stanza è proprio lì a destra...  La usi pure per tutto il tempo che le serve.  Sono...  ehm...  davvero [colpo di tosse] lieto di averla qui.}{}{}{}{GF2400 1, gf 2326 1}
+{196}{Così va meglio. Addio.}{}{5}{}{0}{qu1083 4}
+{197}{Così va meglio. Ciao ciao.}{}{-4}{}{0}{qu1083 4}
+{198}{}{}{}{}{}{}
+{199}{}{}{}{}{}{}
+{200}{}{}{}{}{}{}

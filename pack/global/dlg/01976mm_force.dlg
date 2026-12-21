@@ -1,0 +1,121 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve, Maestro. Posso chiedervi quale collegio padroneggiate?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Di quale collegio siete maestra, grande maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Quindi di cosa sei la maestra, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonate la mia eventuale offesa grande maga. Posso chiedere il vostro nome?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh... posso chiedere il vostro nome, signore?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Abbastanza scortese per una "maestra". Voi chi siete, comunque?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Ho una domanda.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Maestro Rys'Ard? Posso farvi una domanda?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Posso avere un momento del vostro tempo, Rys'Ard?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Uff! ...ho una domanda... "maestra".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Perdonate la mia intrusione, Rys'Ard. Posso fare una domanda?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Posso avere un momento del vostro tempo, Rys'Ard?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Ehm... Quale tuo nome?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Ehm... quale tuo nome, cattiva?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Ehm... Io chiede cosa, cattiva?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Ho migliorato le mie abilità nella forza, Maestro Rys'Ard.}{}{5}{lf4 1, sc6 5, lf5 0}{78}{}
+{19}{Ho potenziato la mia aura magica, Maestro Rys'Ard.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Sono interessato a diventare maestro della forza.}{}{5}{gf2411 0, ma30, lf1 1, sc6 5}{101}{}
+{21}{Non ho ancora completato la prova per la maestria, Rys'Ard.}{}{5}{LF7 1, gf2418 0}{115}{}
+{22}{Ho completato la prova e sono diventato maestro della forza!}{}{5}{gf2418 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Io sono Rys'Ard, Maestro della Forza.}{Io sono Rys'Ard, Maestro della Forza.}{}{}{}{lf1 1}
+{29}{Sono onorato di conoscervi, signore.}{}{5}{sc6 1, sc6 -4, lf4 0}{73}{}
+{30}{Sono onorato di conoscervi, signore.}{}{5}{sc6 5, lf5 0}{78}{}
+{31}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{sc6 0, lf3 0}{65}{}
+{32}{Vi prego, spiegatemi la forza.}{}{5}{sc6 0, lf2 0}{57}{}
+{33}{Che forsa?}{}{-4}{sc6 0, lf2 0}{57}{}
+{34}{Tu pensa tecnulogia fa male a te?}{}{-4}{sc6 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc6 0}{0}{}
+{36}{Sì... Di che si tratta?}{Sì... Di che si tratta?}{}{}{}{}
+{37}{Ho migliorato le mie abilità nella forza, Maestro Rys'Ard.}{}{5}{lf4 1, sc6 5, lf5 0}{78}{}
+{38}{Ho potenziato la mia aura magica, Maestro Rys'Ard.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Sono interessato a diventare maestro della forza.}{}{5}{gf2411 0, ma30, sc6 5}{101}{}
+{40}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{41}{Vi prego, spiegatemi la forza.}{}{5}{lf2 0}{57}{}
+{42}{Che forsa?}{}{-4}{lf2 0}{57}{}
+{43}{Tu pensa tecnulogia fa male a te?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Mmm... Vi serve altro?}{Mmm... Vi serve altro?}{}{}{}{}
+{47}{Ho migliorato le mie abilità nella forza, Maestro Rys'Ard.}{}{5}{lf4 1, sc6 5, lf5 0}{78}{}
+{48}{Ho potenziato la mia aura magica, Maestro Rys'Ard.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Sono interessato a diventare maestro della forza.}{}{5}{gf2411 0, ma30, sc6 5}{101}{}
+{50}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{51}{Vi prego, spiegatemi la forza.}{}{5}{lf2 0}{57}{}
+{52}{No. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{53}{Che forsa?}{}{-4}{lf2 0}{57}{}
+{54}{Tu pensa tecnulogia fa male a te?}{}{-4}{lf3 0}{65}{}
+{55}{No. Grazie.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Il college magico della forza si occupa di attingere alle energie naturali che ci circondano. Tramite un'estrema concentrazione e la pura volontà, impari ad attirare questa energia dentro di te, a plasmarla secondo la tua volontà e infine a liberarla per compiere i tuoi ordini. È una magia estremamente potente.}{Il college magico della forza si occupa di attingere alle energie naturali che ci circondano. Tramite un'estrema concentrazione e la pura volontà, impari ad attirare questa energia dentro di te, a plasmarla secondo la tua volontà e infine a liberarla per compiere i tuoi ordini. È una magia estremamente potente.}{}{}{}{lf2 1}
+{58}{Una delle migliori abilità magiche disponibili, a mio parere signore.}{}{5}{}{46}{re+2}
+{59}{Molto interessante...}{}{5}{}{46}{}
+{60}{Avete sentito parlare dell'elettrotecnica? L'opposto tecnologico della forza?}{}{5}{ma-29}{123}{}
+{61}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{62}{Tu pensa tecnulogia fa male a te?}{}{-4}{lf3 0}{65}{}
+{63}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Dalla tecnologia? Difficilmente dovrei sentirmi minacciato da una questione così futile. In verità ho discusso di questa nuova moda con diversi visitatori che abbiamo avuto di recente. Sembra uno strumento assai limitato, completamente inflexibile alla volontà. Non tratterrà a lungo la fantasia della gente.}{Dalla tecnologia? Difficilmente dovrei sentirmi minacciato da una questione così futile. In verità ho discusso di questa nuova moda con diversi visitatori che abbiamo avuto di recente. Sembra uno strumento assai limitato, completamente inflexibile alla volontà. Non tratterrà a lungo la fantasia della gente.}{}{}{}{lf3 1}
+{66}{Sì. Siete molto saggio, Maestro Rys'Ard, a cogliere tale verità.}{}{5}{}{46}{re+3}
+{67}{Sono completamente in disaccordo con voi, signore.}{}{5}{ma-29}{46}{re-3}
+{68}{Hmm... Un'opinione interessante. Grazie per averla condivisa con me.}{}{5}{}{46}{}
+{69}{Vi prego, spiegatemi la forza.}{}{5}{lf2 0}{57}{}
+{70}{Che forsa?}{}{-4}{lf2 0}{57}{}
+{71}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ah... Sento che hai studiato la magia della forza. Una potente scelta di studi, signore. Anch'io sono onorato di incontrarti, @pcname@.}{Ah... Sento che hai studiato la magia della forza. Una potente scelta di studi, signora. Anch'io sono onorato di incontrarti, @pcname@.}{}{}{}{lf4 1}
+{74}{Grazie. L'avanzamento della tecnologia vi minaccia?}{}{5}{lf3 0}{65}{}
+{75}{Grazie, signore. Potete spiegarmi un po' meglio la forza?}{}{5}{lf2 0}{57}{}
+{76}{Grazie, maestra.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Vedo che sei diventato esperto in tutti i rami della forza. Ti faccio le mie congratulazioni. Sono certo che tu sia alquanto orgoglioso del potere al tuo comando. Hai trovato difficile padroneggiare l'incantesimo disintegrazione?}{Vedo che sei diventato esperto in tutti i rami della forza. Ti faccio le mie congratulazioni. Sono certo che tu sia alquanto orgoglioso del potere al tuo comando. Hai trovato difficile padroneggiare l'incantesimo disintegrazione?}{}{}{}{lf5 1}
+{79}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{È stato naturale per me, signore.}{}{5}{gf2411 1}{46}{}
+{86}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Perplesso... Hai imparato con successo tutti e cinque gli incantesimi della forza, eppure la tua aura magica è debole. Se mai desideri diventare un grande mago, o forse persino un maestro, dovrai correggere questo problema.}{Perplesso... Hai imparato con successo tutti e cinque gli incantesimi della forza, eppure la tua aura magica è debole. Se mai desideri diventare un grande mago, o forse persino un maestro, dovrai correggere questo problema.}{}{}{}{lf8 1}
+{90}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{91}{Non è debolezza, sono semplicemente in equilibrio tra magia e tecnologia.}{}{5}{}{46}{re-2}
+{92}{Non è un problema. Credo che la tecnologia sia superiore. Tutto qui.}{}{5}{}{46}{re-4}
+{93}{Sto lavorando per migliorare le mie abilità magiche, signore.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Mmm... Hai davvero una forte aura di magia attorno a te... Mi chiedevo se potessi essere interessato a diventare maestro nel college della forza?}{Mmm... Hai davvero una forte aura di magia attorno a te... Mi chiedevo se potessi essere interessato a diventare maestro nel college della forza?}{}{}{}{lf6 1}
+{96}{Un maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{101}{}
+{97}{Cosa devo fare?}{}{5}{}{101}{}
+{98}{Per il momento no, grazie.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Per diventare maestro, devi prima superare una prova difficile e pericolosa. Coloro che hanno successo vengono ricompensati con un grande dono... la conoscenza di lanciare ogni incantesimo del college dominato usando metà dello sforzo normale! Ti piacerebbe diventare un maestro?}{Per diventare maestro, devi prima superare una prova difficile e pericolosa. Coloro che hanno successo vengono ricompensati con un grande dono... la conoscenza di lanciare ogni incantesimo del college dominato usando metà dello sforzo normale! Ti piacerebbe diventare un maestro?}{}{}{}{}
+{102}{Sì, vorrei farlo, signore.}{}{5}{}{106}{}
+{103}{Sì.}{}{5}{}{106}{}
+{104}{Per il momento no, grazie.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Devo però avvertirti... Puoi acquisire la maestria in un solo college di magia. Desideri padroneggiare il college della forza, sopra ogni altro?}{Devo però avvertirti... Puoi acquisire la maestria in un solo college di magia. Desideri padroneggiare il college della forza, sopra ogni altro?}{}{}{}{}
+{107}{Sì, lo vorrei.}{}{5}{}{111}{}
+{108}{Ci rifletterò.}{}{5}{}{46}{}
+{109}{Per il momento no, grazie.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Un'ottima scelta. Ecco. [Si toglie il medaglione dal collo.] Prendete questo medaglione. Quando riterrete di aver raggiunto la preparazione necessaria per affrontare la prova, indossatelo e passate sopra il portale situato al centro della nostra sala. Così avrà inizio la prova. Vi auguro buona fortuna, @pcname@.}{Un'ottima scelta. Ecco. [Si toglie il medaglione dal collo.] Prendete questo medaglione. Quando riterrete di aver raggiunto la preparazione necessaria per affrontare la prova, indossatelo e passate sopra il portale situato al centro della nostra sala. Così avrà inizio la prova. Vi auguro buona fortuna, @pcname@.}{}{}{}{in-2838, lf7 1, gf2411 1}
+{112}{Grazie.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{}{}{}{}
+{116}{Completerò i miei preparativi ed eseguirò la prova. Addio.}{}{5}{}{0}{}
+{117}{Vado a diventare un maestro! Addio.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Ottimo lavoro! Davvero ottimo lavoro, @pcname@! Sono in pochi quelli a cui ho fatto i complimenti per un simile traguardo. Scoprirai che la tua resistenza nel nostro college è raddoppiata. Di conseguenza sentirai metà dello sforzo per ogni incantesimo di forza che lanci. Ancora una volta, ti congratulo.}{Ottimo lavoro! Davvero ottimo lavoro, @pcname@! Sono in pochi quelli a cui ho fatto i complimenti per un simile traguardo. Scoprirai che la tua resistenza nel nostro college è raddoppiata. Di conseguenza sentirai metà dello sforzo per ogni incantesimo di forza che lanci. Ancora una volta, ti congratulo.}{}{}{}{lf9 1}
+{120}{Grazie, maestra.}{}{5}{}{0}{}
+{121}{Grazie, Rys'Ard. Posso chiedervi qualcos'altro?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Non l'ho fatto. Dubito fortemente che questa tecnologia sia anche solo lontanamente equivalente alla mia magia. Da quello che ho sentito... non è affatto possibile plasmare questi oggetti tecnologici secondo la propria volontà, e ciascuno serve a un unico scopo. Che spreco.}{Non l'ho fatto. Dubito fortemente che questa tecnologia sia anche solo lontanamente equivalente alla mia magia. Da quello che ho sentito... non è affatto possibile plasmare questi oggetti secondo la propria volontà, e ciascuno serve a un unico scopo. Che spreco.}{}{}{}{}
+{124}{Mmm... Capisco il vostro punto di vista.}{}{5}{}{46}{}
+{125}{Se approfondite la questione, credo che la disciplina elettrica vi sorprenderà.}{}{5}{}{46}{}
+{126}{E:}{}{5}{}{0}{}

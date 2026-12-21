@@ -1,0 +1,20 @@
+{1}{Saluti, buon signore. Potrei rubarvi qualche istante del vostro tempo?}{Saluti, madam. Potrei rubarvi qualche istante del vostro tempo?}{}{}{}{}
+{2}{Naturalmente...}{}{5}{}{5}{}
+{3}{No... devo andare immediatamente nelle stanze dei consiglieri...}{}{5}{}{9}{}
+{5}{Grazie. Vi ringrazio infinitamente. Comprendo la vostra posizione e non vi tratterrò a lungo. Sono un rappresentante del Ministero del Tesoro qui a Caladon...}{Grazie. Vi ringrazio infinitamente. Comprendo la vostra posizione e non vi tratterrò a lungo. Sono un rappresentante del Ministero del Tesoro qui a Caladon...}{}{}{}{}
+{6}{Saluti, madam. Come posso aiutarvi?}{}{5}{}{-12}{}
+{9}{Vi prego, signore! Solo pochi istanti! Sono certo che sarete molto felice di ascoltare ciò che ho da dirvi...}{Vi prego, madam! Solo pochi istanti! Sono certo che sarete molto felice di ascoltare ciò che ho da dirvi...}{}{}{}{}
+{10}{Oh, forse avete ragione. Ancora pochi istanti, allora...}{}{5}{}{5}{}
+{11}{Te l'ho detto... non ho tempo per cose del genere...}{}{5}{}{13}{}
+{13}{Non volevo essere un disturbo, signore! Ma sentitevi libero di tornare qui in qualsiasi momento prima di entrare nelle stanze dei consiglieri!}{Non volevo essere un disturbo, madam! Ma sentitevi libera di tornare qui in qualsiasi momento prima di entrare nelle stanze dei consiglieri!}{}{}{}{}
+{16}{[Sembra pronta a dire qualcosa, poi si blocca.] Oh, siete VOI. Mi avevano informato che avevano scelto quell'altro tizio. [Sembra perdere interesse.] Le vostre... abilità... nella definizione dei prezzi non sono ciò che consideriamo favorevole a questi negoziati. Temo che non abbiamo altro di cui discutere...}{[Sembra pronta a dire qualcosa, poi si blocca.] Oh, siete VOI. Mi avevano informato che avevano scelto quell'altro tizio. [Sembra perdere interesse.] Le vostre... abilità... nella definizione dei prezzi non sono ciò che consideriamo favorevole a questi negoziati. Temo che non abbiamo altro di cui discutere...}{}{}{}{}
+{17}{E:}{}{5}{}{0}{lf2 1}
+{19}{Abbiamo sentito grandi cose sulla vostra abilità nella definizione dei prezzi e abbiamo bisogno di qualcuno con tale competenza per rappresentarci equamente nei negoziati...}{Abbiamo sentito grandi cose sulla vostra abilità nella definizione dei prezzi e abbiamo bisogno di qualcuno con tale competenza per rappresentarci equamente nei negoziati...}{}{}{}{}
+{20}{Certamente. Come posso aiutare?}{}{5}{}{22}{}
+{22}{Beh, i membri del Regno Unificato pagano una tassa considerevole per farne parte. Ai nuovi membri viene solitamente chiesto un contributo più gravoso. Caladon ha bisogno di tempo per prosperare in questa nuova era, e la tassa ci ostacolerà. Naturalmente vorremmo nessuna tassa, ma se riusciste a procurarci una moratoria di cinque anni e poi una tariffa ridotta, sarei autorizzato a 'donarvi' mille monete d'oro...}{Beh, i membri del Regno Unificato pagano una tassa considerevole per farne parte. Ai nuovi membri viene solitamente chiesto un contributo più gravoso. Caladon ha bisogno di tempo per prosperare in questa nuova era, e la tassa ci ostacolerà. Naturalmente vorremmo nessuna tassa, ma se riusciste a procurarci una moratoria di cinque anni e poi una tariffa ridotta, sarei autorizzato a 'donarvi' mille monete d'oro...}{}{}{}{gf2237 1}
+{23}{Interessante. Lasciate che ci rifletta...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Tornate qui se avrete successo, e vi consegnerò la nostra 'donazione'...}{Tornate qui se avrete successo, e vi consegnerò la nostra 'donazione'...}{}{}{}{}
+{27}{Congratulazioni, signore! Siete un vero genio e avete reso a Caladon un immenso servizio finanziario. [Vi porge mille monete d'oro.] Buona fortuna, signore!}{Congratulazioni, madam! Siete un vero genio e avete reso a Caladon un immenso servizio finanziario. [Vi porge mille monete d'oro.] Buona fortuna, madam!}{}{}{}{$$1000}
+{28}{Grazie, e buona giornata...}{}{5}{}{0}{lf3 1}
+{30}{Caladon vi sarà per sempre grata, signore!}{Caladon vi sarà per sempre grata, madam!}{}{}{}{}
+{32}{[La donna sembra non accorgersi della vostra presenza.]}{[La donna sembra non accorgersi della vostra presenza.]}{}{}{}{}

@@ -1,0 +1,147 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Mi è stato detto di parlare con Ogdin.}{}{5}{me 0,gf1058 1,gf1061 0}{23}{}
+{3}{Mi chiedevo se potreste aiutarmi.}{}{5}{me 0,gf1058 0,lf2 0,gf1061 0}{20}{}
+{4}{Sai dove potrei trovare il Clan della Montagna Nera?}{}{5}{lf2 0,me 0,gf1061 0}{26}{lf 2 1}
+{5}{Vi ho portato il libro che desideravate leggere.}{}{5}{qu1044 2,in 5251,gf1061 0}{113}{}
+{6}{Ho trovato questo libro sulla nave, vi andrebbe di leggerlo?}{}{5}{qu1044 1,in 5251,gf1061 0}{113}{}
+{7}{Ciao. Io cerca omini con barba.}{}{-4}{gf1060 0,gf1061 0}{122}{}
+{8}{Ciao, Og.}{}{-4}{gf1060 1,gf1061 0}{139}{}
+{9}{Ho trionfato nella fossa. Posso entrare ora?}{}{5}{gf1038 1,gf1036 0,gf1061 0}{145}{re 39}
+{10}{Ho trionfato nella fossa. Posso entrare ora?}{}{5}{gf1059 1,gf1036 0,gf1061 0}{18}{}
+{11}{Salve Ogdin, posso farvi qualche domanda?}{}{5}{me 1,gf1061 0}{105}{}
+{12}{Posso farti alcune domande?}{}{5}{gf1061 1}{13}{}
+{13}{Sei proprio tu, eh? Immagino che tu creda di avermi fatto fare la figura dello stolto con le tue manfrine furtive, mh?}{Sei proprio tu, eh? Immagino che tu creda di avermi fatto fare la figura dello stolto con le tue manfrine furtive, mh?}{}{}{}{re 30}
+{14}{Non avevo scelta. Era indispensabile che parlassi con Thorvald.}{}{5}{}{15}{}
+{15}{Fareste meglio a muovervi con cautela in mia presenza, mascalzone.}{Fareste meglio a muovervi con cautela in mia presenza, mascalzone.}{}{}{}{}
+{16}{Vi poserò delicatamente lo stivale sulla faccia, sciocco!}{}{5}{}{0}{co}
+{17}{E:}{}{5}{}{0}{}
+{18}{Le vostre abilità sono davvero notevoli. Nessuno aveva mai sconfitto Borag.}{Le vostre abilità sono davvero notevoli. Nessuno aveva mai sconfitto Borag.}{}{}{}{re +5}
+{19}{Grazie. Posso vedere Thorvald adesso?}{}{5}{}{145}{}
+{20}{Certamente, cosa posso fare per te?}{Certamente, cosa posso fare per te?}{}{}{}{}
+{21}{Sai dove potrei trovare il Clan della Montagna Nera?}{}{5}{}{26}{}
+{22}{Sto cercando dei nani, potete aiutarmi?}{}{5}{}{33}{}
+{23}{Sono Ogdin. Di che cosa desiderate parlarmi?}{Sono Ogdin. Di che cosa desiderate parlarmi?}{}{}{}{}
+{24}{È imperativo che io trovi il nano Thorvald per parlargli.}{}{5}{}{40}{}
+{25}{Sai dove potrei trovare il Clan della Montagna Nera?}{}{5}{lf2 0}{26}{}
+{26}{Si tratta di un clan nanico, non è vero?}{Si tratta di un clan nanico, non è vero?}{}{}{}{}
+{27}{Sì.}{}{5}{}{28}{}
+{28}{Non li troverete qui, buon signore. Fareste meglio a impiegare il vostro tempo cercando sulle montagne della terraferma.}{Non li troverete qui, signora. Fareste meglio a impiegare il vostro tempo cercando sulle montagne della terraferma.}{}{}{}{}
+{29}{Non avete visto nessun Nano?}{}{5}{}{33}{}
+{30}{Non sono lì. Mi è stato detto che li avrei trovati qui.}{}{5}{}{31}{}
+{31}{Non sono a conoscenza di alcun nano su quest'isola oltre a Thorvald.}{Non sono a conoscenza di alcun nano su quest'isola oltre a Thorvald.}{}{}{}{gf1058 1}
+{32}{Cosa puoi dirmi di Thorvald?}{}{5}{}{35}{}
+{33}{C'è un solo nano che risiede qui in questo luogo spaventoso: Thorvald. Alcuni direbbero che sia il leader delle povere anime di quest'isola.}{C'è un solo nano che risiede qui in questo luogo spaventoso: Thorvald. Alcuni direbbero che sia il leader delle povere anime di quest'isola.}{}{}{}{ru2025, lf5 1}
+{34}{Parlami di più di questo tizio.}{}{5}{}{35}{}
+{35}{Thorvald? È qui da molto tempo, più di chiunque altro. Forse potrà fornirti le risposte che cerchi.}{Thorvald? È qui da molto tempo, più di chiunque altro. Forse potrà fornirti le risposte che cerchi.}{}{}{}{}
+{36}{Dove posso trovarlo?}{}{5}{}{40}{}
+{37}{Che intendi con "alcuni" lo considerano un leader?}{}{5}{lf5 1}{38}{}
+{38}{Non abbiamo una vera e propria forma di governo, né abbiamo titoli. Thorvald è semplicemente qualcuno a cui molta gente qui si rivolge per avere una guida. D'altronde, altri non lo fanno.}{Non abbiamo una vera e propria forma di governo, né abbiamo titoli. Thorvald è semplicemente qualcuno a cui molta gente qui si rivolge per avere una guida. D'altronde, altri non lo fanno.}{}{}{}{}
+{39}{Dove posso trovarlo?}{}{5}{}{40}{}
+{40}{Thorvald risiede dietro queste porte. Solo a pochi eletti è concessa un'udienza. È mio compito filtrare coloro che non sono degni di tale onore.}{Thorvald risiede dietro queste porte. Solo a pochi eletti è concessa un'udienza. È mio compito filtrare coloro che non sono degni di tale onore.}{}{}{}{}
+{41}{Potrebbe essere in grado di aiutarmi. Devo parlargli.}{}{5}{}{66}{}
+{42}{Senza offesa, ma ti esprimi molto bene per essere un ogre.}{}{5}{lf3 0}{43}{}
+{43}{Nessun'offesa, signore. In realtà sono solo un mezzogre. Non avendo mai avuto contatti con nessuno dei miei genitori, non possiedo alcuna informazione sulla natura specifica della mia discendenza.}{Nessun'offesa. In realtà sono solo un mezzogre. Non avendo mai avuto contatti con nessuno dei miei genitori, non possiedo alcuna informazione sulla natura specifica della mia discendenza.}{}{}{}{}
+{44}{Non avete mai conosciuto i vostri genitori?}{}{5}{}{45}{}
+{45}{No. Ho un vago ricordo dell'orfanotrofio, tuttavia c'è qualcosa in quel ricordo che mi pare alquanto insolito.}{No. Ho un vago ricordo dell'orfanotrofio, tuttavia c'è qualcosa in quel ricordo che mi pare alquanto insolito.}{}{}{}{}
+{46}{Cosa ci sarebbe di insolito?}{}{5}{}{47}{}
+{47}{È una cosa davvero singolare. Per quanto ricordo, tutti gli altri bambini erano mezzogre come me.}{È una cosa davvero singolare. Per quanto ricordo, tutti gli altri bambini erano mezzogre come me.}{}{}{}{}
+{48}{Cos'è che non va in questo?}{}{5}{}{49}{}
+{49}{È molto raro che un umano e un ogre si accoppino, e il più delle volte tali unioni sono frutto della forza. Se gli ogre commettessero un numero considerevole di stupri, credo che i giornali traboccherebbero di appelli per sterminare gli ogre.}{È molto raro che un umano e un ogre si accoppino, e il più delle volte tali unioni sono frutto della forza. Se gli ogre commettessero un numero considerevole di stupri, credo che i giornali traboccherebbero di appelli per sterminare gli ogre.}{}{}{}{}
+{50}{Sei mai stato mandato in un istituto?}{}{5}{}{54}{}
+{51}{Ho notato che molti gnomi di città si servono di domestici mezzogre.}{}{5}{}{52}{}
+{52}{Ora che me lo fai notare, sembra alquanto bizzarro. Persino io ho trascorso del tempo come servitore di uno gnomo di piuttosto alto rango.}{Ora che me lo fai notare, sembra alquanto bizzarro. Persino io ho trascorso del tempo come servitore di uno gnomo di piuttosto alto rango.}{}{}{}{}
+{53}{Avete lavorato per gli gnomi per tutta la vita, prima di venire qui?}{}{5}{}{54}{}
+{54}{No. Fin dalla tenera età ricordo di aver lavorato in una stamperia, dalle prime ore del mattino fino a notte fonda. Poi mi ritiravo nel ripostiglio dove mi era permesso riposare per poche ore. Il giorno dopo mi svegliavo prima dell'alba per ricominciare.}{No. Fin dalla tenera età ricordo di aver lavorato in una stamperia, dalle prime ore del mattino fino a notte fonda. Poi mi ritiravo nel ripostiglio dove mi era permesso riposare per poche ore. Il giorno dopo mi svegliavo prima dell'alba per ricominciare.}{}{}{}{}
+{55}{Sembra davvero doloroso. Per quanto tempo ci hai lavorato?}{}{5}{}{56}{}
+{56}{Non ho modo di stimare quanto tempo abbia trascorso in quella misera bottega. Alla fine fui "salvato" da uno gnomo facoltoso che fece una gran scena nel pagare al mastro tipografo una somma di denaro per il "disturbo". Oggi riconosco che quello è il modo comunemente accettato per comprare e vendere individui. Ho lavorato per il signor Chaplaine fino a quando sono stato mandato qui.}{Non ho modo di stimare quanto tempo abbia trascorso in quella misera bottega. Alla fine fui "salvato" da uno gnomo facoltoso che fece una gran scena nel pagare al mastro tipografo una somma di denaro per il "disturbo". Oggi riconosco che quello è il modo comunemente accettato per comprare e vendere individui. Ho lavorato per il signor Chaplaine fino a quando sono stato mandato qui.}{}{}{}{}
+{57}{Perché siete stato mandato qui?}{}{5}{}{58}{}
+{58}{Il signor Chaplaine non voleva un "selvaggio" a servire i suoi ospiti, così mi assunse un tutore. Miriam era il suo nome. Non sapevo che gli esseri umani potessero essere gentili, né cosa fosse la gentilezza finché non la conobbi. Mi istruì per tre anni, finché non cominciai a fare troppe domande.}{Il signor Chaplaine non voleva un "selvaggio" a servire i suoi ospiti, così mi assunse un tutore. Miriam era il suo nome. Non sapevo che gli esseri umani potessero essere gentili, né cosa fosse la gentilezza finché non la conobbi. Mi istruì per tre anni, finché non cominciai a fare troppe domande.}{}{}{}{}
+{59}{Cosa accadde allora?}{}{5}{}{60}{}
+{60}{Più facevo domande e più il signor Chaplaine si agitava. Una mattina presto il conestabile venne a casa e mi portò via. Non vidi nemmeno il signor Chaplaine. Il mio destino mi fu chiaro solo quando fui sulla nave che mi portava qui.}{Più facevo domande e più il signor Chaplaine si agitava. Una mattina presto il conestabile venne a casa e mi portò via. Non vidi nemmeno il signor Chaplaine. Il mio destino mi fu chiaro solo quando fui sulla nave che mi portava qui.}{}{}{}{lf3 1}
+{61}{Perché vi hanno mandato qui?}{}{5}{}{62}{}
+{62}{Alla gente non piace che la propria proprietà faccia troppe domande difficili. Essendo uno gnomo influente, per lui fu un gioco da ragazzi farmi spedire qui. Credo che fossi considerato un potenziale "agitatore di lavoratori".}{Alla gente non piace che la propria proprietà faccia troppe domande difficili. Essendo uno gnomo influente, per lui fu un gioco da ragazzi farmi spedire qui. Credo che fossi considerato un potenziale "agitatore di lavoratori".}{}{}{}{}
+{63}{Mi dispiace per voi. Potreste permettermi di vedere Thorvald?}{}{5}{lf1 0,gf1036 0}{66}{}
+{64}{Quindi l'Arena è l'unico modo per ottenere un'udienza con Thorvald?}{}{9}{lf1 1,gf1036 0}{92}{lf4 1}
+{65}{Posso farti un'altra domanda?}{}{5}{gf1036 1}{105}{}
+{66}{Ho una regola molto precisa che ho giurato di rispettare. Nessuno entra senza aver prima dato prova del proprio valore sul campo di battaglia, per così dire.}{Ho una regola molto precisa che ho giurato di rispettare. Nessuno entra senza aver prima dato prova del proprio valore sul campo di battaglia, per così dire.}{}{}{}{}
+{67}{Il "campo di battaglia"?}{}{5}{}{68}{}
+{68}{In questo caso, il campo di battaglia sarebbe "L'Arena". Barbarico, ma efficace per tenere alla larga gli elementi indesiderati.}{In questo caso, il campo di battaglia sarebbe "L'Arena". Barbarico, ma efficace per tenere alla larga gli elementi indesiderati.}{}{}{}{gf1060 1, lf4 1}
+{69}{L'Arena?}{}{5}{}{70}{}
+{70}{Quest'isola manca totalmente di qualsivoglia intrattenimento, così gli uomini ne hanno inventato una forma barbarica: i combattimenti nell'arena.}{Quest'isola manca totalmente di qualsivoglia intrattenimento, così gli uomini ne hanno inventato una forma barbarica: i combattimenti nell'arena.}{}{}{}{lf1 1}
+{71}{Devo dare prova di me nella Fossa? Vincere un combattimento?}{}{5}{}{89}{}
+{72}{Sembra che tu non approvi poi molto i Combattimenti nell'Arena.}{}{5}{}{73}{}
+{73}{Non mi dispiacciono, rendono il mio lavoro più semplice. Semplicemente non sono il mio genere di svago preferito. Preferirei passare il tempo con un buon libro.}{Non mi dispiacciono, rendono il mio lavoro più semplice. Semplicemente non sono il mio genere di svago preferito. Preferirei passare il tempo con un buon libro.}{}{}{}{}
+{74}{Con chi devo parlare per un combattimento?}{}{5}{}{86}{}
+{75}{Senza offesa, ma ti esprimi molto bene per essere un ogre.}{}{5}{lf3 0}{43}{}
+{76}{Apprezzate un buon libro, vero?}{}{5}{qu1044 0}{77}{}
+{77}{Purtroppo sì.}{Purtroppo sì.}{}{}{}{}
+{78}{Perché purtroppo?}{}{5}{}{79}{}
+{79}{Non ci sono molti libri sull'isola. A che serve amare la lettura quando non ce ne sono a disposizione?}{Non ci sono molti libri sull'isola. A che serve amare la lettura quando non ce ne sono a disposizione?}{}{}{}{qu1044 1}
+{80}{Ho visto di recente un libro, di . Vi interesserebbe?}{}{5}{gf1062 1}{83}{}
+{81}{Ho trovato questo libro, "La Mano", vi interesserebbe?}{}{5}{in 5251}{113}{}
+{82}{Un vero peccato. Combattere nell'arena è l'unico modo per vedere Thorvald?}{}{5}{}{92}{}
+{83}{Ma certo! Sarebbe davvero splendido. Vi sarei oltremodo grato se poteste recuperarlo per me.}{Ma certo! Sarebbe davvero splendido. Vi sarei oltremodo grato se poteste recuperarlo per me.}{}{}{}{}
+{84}{Sarà un piacere.}{}{5}{}{0}{qu1044 2}
+{85}{Non ho tempo. Devo parlare con Thorvald.}{}{5}{}{86}{}
+{86}{Andate a parlare con Gorrin, il maestro della fossa. Se lo desiderate, organizzerà un incontro.}{Andate a parlare con Gorrin, il maestro della fossa. Se lo desiderate, organizzerà un incontro.}{}{}{}{gf1060 1, ru2024}
+{87}{Lo farò. Buona giornata.}{}{5}{}{0}{}
+{88}{Posso farti un'altra domanda?}{}{5}{}{105}{}
+{89}{Sì. Se la cosa vi interessa, andate a parlare con Gorrin, il maestro della Fossa. Organizzerà un combattimento per voi, se lo desiderate.}{Sì. Se la cosa vi interessa, andate a parlare con Gorrin, il maestro della Fossa. Organizzerà un combattimento per voi, se lo desiderate.}{}{}{}{ru2024}
+{90}{Vincere nella Fossa è l'unico modo per entrare a vedere Thorvald?}{}{5}{}{92}{}
+{91}{Troverò un altro modo. Buona giornata.}{}{5}{}{0}{}
+{92}{Temo di sì.}{Temo di sì.}{}{}{}{}
+{93}{Siete una persona istruita, dovete pur vedere che non appartengo al volgo.}{}{8}{lf4 1,ps 8}{97}{lf 4 0}
+{94}{Con chi devo parlare per un combattimento?}{}{5}{}{86}{lf 4 0}
+{95}{Posso farti un'altra domanda?}{}{5}{lf4 0}{105}{}
+{96}{E:}{}{5}{}{0}{lf4 0}
+{97}{Sì, è stato molto piacevole parlare con voi. È un gradito cambiamento.}{Sì, è stato molto piacevole parlare con voi. È un gradito cambiamento.}{}{}{}{}
+{98}{Devo davvero immischiarmi in quel combattimento barbarico? È violenza gratuita.}{}{5}{}{100}{}
+{99}{Molto bene, combatterò. Chi devo vedere?}{}{5}{}{86}{}
+{100}{Sembrate un brav'uomo e non scorgo alcun sotterfugio da parte vostra. Thorvald si adirerà con me, ma entrate pure. [Vi porge una chiave.]}{Sembrate una brava signora e non scorgo alcun sotterfugio da parte vostra. Thorvald si adirerà con me, ma entrate pure. [Vi porge una chiave.]}{}{}{}{gf1036 1,gf1037 1, in -4419}
+{101}{A:}{}{5}{}{102}{}
+{102}{È stato un mio piacere.}{È un piacere, nobile dama.}{}{}{}{}
+{103}{Posso farti un'altra domanda?}{}{5}{}{105}{}
+{104}{E:}{}{5}{}{0}{}
+{105}{Naturalmente. Cosa desideri sapere?}{Naturalmente. Cosa desideri sapere?}{}{}{}{}
+{106}{È imperativo che io trovi il nano Thorvald per parlargli.}{}{5}{lf1 0,gf1036 0}{40}{}
+{107}{Senza offesa, ma ti esprimi molto bene per essere un ogre.}{}{5}{lf3 0}{43}{}
+{108}{Avete visto altri nani qui, oltre a Thorvald?}{}{5}{lf1 1,lf2 0}{111}{}
+{109}{A chi devo rivolgermi per organizzare un combattimento nella Fossa?}{}{5}{lf1 1,gf1036 0}{86}{}
+{110}{E:}{}{5}{}{0}{}
+{111}{No, non l'ho fatto.}{No, non l'ho fatto.}{}{}{}{}
+{112}{Posso farti un'altra domanda?}{}{5}{}{105}{}
+{113}{Molte grazie.}{Molte grazie.}{}{}{}{re 80,qu1044 4,in 5251}
+{114}{Potreste farmi un favore in cambio?}{}{5}{lf1 1,gf1036 0}{116}{}
+{115}{Prego. Posso farvi qualche domanda?}{}{5}{}{105}{}
+{116}{Chiedi e ti sarà dato.}{Chiedi e ti sarà dato.}{}{}{}{}
+{117}{Potreste lasciarmi entrare per parlare con Thorvald?}{}{5}{ps 4}{100}{}
+{118}{Potreste lasciarmi entrare per parlare con Thorvald?}{}{5}{ps -4}{119}{}
+{119}{Tutt'altro, direi.}{Tutt'altro, direi.}{}{}{}{}
+{120}{K:}{}{5}{}{105}{}
+{121}{Grazie di niente. Buona giornata.}{}{5}{}{0}{re -5}
+{122}{Cosa? Di che stai parlando?}{Cosa? Di che stai parlando?}{}{}{}{}
+{123}{Ometti scava scava.}{}{-4}{}{124}{}
+{124}{Ah. Cercate dei nani?}{Ah. Cercate dei nani?}{}{}{}{}
+{125}{Sì! Sì!}{}{-4}{}{126}{}
+{126}{L'unico nano che conosco è Thorvald, il mio capo.}{L'unico nano che conosco è Thorvald, il mio capo.}{}{}{}{ru2025}
+{128}{Io vuole vedere Thorvaldmiocapo.}{}{-4}{}{129}{}
+{129}{Non chiunque può vedere il capo, prima devi superare una prova.}{Non chiunque può vedere il capo, prima devi superare una prova.}{}{}{}{}
+{130}{Niente prove buone.}{}{-4}{}{131}{}
+{131}{Questo potrebbe proprio fare al caso tuo.}{Questo potrebbe proprio fare al caso tuo.}{}{}{}{}
+{132}{Urgh?}{}{-4}{}{133}{}
+{133}{Andate a trovare Gorrin alla fossa. Vi organizzerà un combattimento; se vincerete, potrete vedere Thorvald.}{Andate a trovare Gorrin alla fossa. Vi organizzerà un combattimento; se vincerete, potrete vedere Thorvald.}{}{}{}{gf1060 1, ru2024}
+{134}{Va bene.}{}{-4}{}{0}{}
+{135}{THORVALD ORA!!!}{}{-4}{}{136}{}
+{136}{Urlare non ti porterà da nessuna parte. Ora vatti a fare un giro.}{Urlare non ti porterà da nessuna parte. Ora vatti a fare un giro.}{}{}{}{}
+{137}{Va bene.}{}{-4}{}{0}{}
+{138}{NO!!! NO!!! THORVALD ORA!!!}{}{-4}{}{0}{co}
+{139}{Salve, mia semplice amica.}{Salve, mia semplice amica.}{}{}{}{}
+{140}{Io può andare vede Thor ora?}{}{-4}{gf1038 1,gf1036 0}{145}{}
+{141}{Io può andare vede Thor ora?}{}{-4}{gf1059 1,gf1036 0,gf1038 1}{145}{}
+{142}{Io può andare vede Thor ora?}{}{-4}{gf1038 0,gf1036 0}{147}{}
+{143}{Io può andare vede Thor ora?}{}{-4}{gf1059 0,gf1036 0, gf1038 0}{147}{}
+{144}{Ciao... uh, no aspetta, io intendeva addio.}{}{-4}{,gf1036 1}{0}{re -5}
+{145}{Entrate pure. [Vi porge una chiave]}{Entrate pure. [Vi porge una chiave]}{}{}{}{gf1036 1, in -4419}
+{146}{Va bene.}{}{-4}{}{0}{}
+{147}{Dovete prima vincere un combattimento nella Fossa.}{Dovete prima vincere un combattimento nella Fossa.}{}{}{}{}
+{148}{Va bene.}{}{-4}{}{0}{}

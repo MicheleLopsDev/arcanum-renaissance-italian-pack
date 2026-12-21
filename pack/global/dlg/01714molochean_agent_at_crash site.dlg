@@ -1,0 +1,76 @@
+{1}{Fermati... cosa ci fai qui sopra?}{Fermati... cosa ci fai qui sopra?}{}{}{}{gf2322 1}
+{2}{Mio Dio, amico! Sono appena sopravvissuto a un inferno di fuoco!}{}{5}{pa -6409, lf1 0}{11}{lf1 1, lf2 1}
+{3}{Mio Dio, amico! Sono appena sopravvissuto a un inferno di fuoco!}{}{5}{pa 6409}{-2}{lf1 1, lf2 1}
+{4}{Chi è lei per fare domande? Cosa ci fa LEI qui?}{}{5}{pa -6409}{23}{lf1 1}
+{5}{Chi è lei per fare domande? Cosa ci fa LEI qui?}{}{5}{pa 6409}{-2}{lf1 1}
+{6}{Ho appena visto l'incidente e sono corso qui più in fretta che potevo...}{}{5}{pa -6409}{35}{lf1 1}
+{7}{Ho appena visto l'incidente e sono corso qui più in fretta che potevo...}{}{5}{pa 6409}{-2}{lf1 1}
+{8}{Ehm... io uscito da dirigibile! Esso schiantato!}{}{-4}{pa -6409}{11}{lf1 1, lf2 1}
+{9}{Ehm... io uscito da dirigibile! Esso schiantato!}{}{-4}{pa 6409}{-2}{lf1 1, lf2 1}
+{11}{Quindi lei era sull'IFS Zephyr ed è sopravvissuto? Ha visto per caso uno gnomo... il suo nome era Preston Radcliffe?}{Quindi lei era sull'IFS Zephyr ed è sopravvissuto? Ha visto per caso uno gnomo... il suo nome era Preston Radcliffe?}{}{}{}{lf3 1}
+{12}{Sì... giace proprio laggiù. Gli ho parlato prima che morisse...}{}{5}{}{17}{}
+{13}{Perché è così curioso di tutta questa faccenda?}{}{5}{}{23}{}
+{14}{Non ho voglia di parlarne... lasciatemi in pace...}{}{5}{}{57}{}
+{15}{Pestone? Lui sciocco piccoletto morto? Lui là.}{}{-4}{}{17}{}
+{17}{Ti ha detto qualcosa prima di morire?}{Ti ha detto qualcosa prima di morire?}{}{}{}{}
+{18}{Sì, e mi ha dato un anello... [Riferiscigli quello che ha detto.]}{}{5}{}{62}{}
+{19}{Perché è così curioso di tutta questa faccenda?}{}{5}{}{68}{}
+{20}{Non ho voglia di parlarne... lasciatemi in pace...}{}{5}{}{57}{}
+{21}{Sì! Lui dire aiuto anello! Ragazzo? [Mostraglielo.]}{}{-4}{}{62}{}
+{23}{Vengo dalle Tristi Colline... una cittadina non lontana da qui. Ho visto lo schianto e sono venuto qui il più velocemente possibile...}{Vengo dalle Tristi Colline... una cittadina non lontana da qui. Ho visto lo schianto e sono venuto qui il più velocemente possibile...}{}{}{}{}
+{24}{Capisco. Beh, sono sopravvissuto allo schianto...}{}{5}{lf2 0}{11}{lf2 1}
+{25}{Ho appena visto l'incidente e sono corso qui più in fretta che potevo...}{}{5}{lf2 0}{35}{}
+{26}{Ho visto uno gnomo. È sdraiato proprio lì vicino...}{}{5}{lf3 1}{17}{}
+{27}{Non ho voglia di parlarne... lasciatemi in pace...}{}{5}{}{57}{}
+{29}{[L'uomo lancia a Virgil un'occhiata dura, poi si volta verso di te annuendo.] Sì, è più ragionevole. Ora, perché è qui?}{[L'uomo lancia a Virgil un'occhiata dura, poi si volta verso di te annuendo.] Sì, è più ragionevole. Ora, perché è qui?}{}{}{}{}
+{30}{Come ho detto, sono appena sopravvissuto allo schianto del dirigibile...}{}{5}{lf2 1}{11}{lf2 1}
+{31}{Sembra che io sia l'unico superstite dello schianto dell'IFS Zephyr...}{}{5}{}{11}{lf2 1}
+{32}{Forse dovrebbe dirmi cosa ci fa LEI qui...}{}{5}{}{23}{}
+{33}{Ho visto che c'era trambusto e sono venuto a investigare...}{}{5}{}{35}{}
+{34}{Ehm... io uscito da dirigibile! Esso schiantato!}{}{-4}{}{11}{}
+{35}{Oh, davvero? Quindi non era sul dirigibile? E cosa ci faceva quassù, in primo luogo?}{Oh, davvero? Quindi non era sul dirigibile? E cosa ci faceva quassù, in primo luogo?}{}{}{}{}
+{36}{Ero accampato nei dintorni. Ho visto lo schianto da lontano e sono venuto a indagare...}{}{5}{}{40}{}
+{37}{Dubitate della mia parola, signore? Non ve lo consiglierei...}{}{5}{}{40}{}
+{38}{Non siete pieno di domande? Perché volete saperlo?}{}{5}{}{68}{}
+{39}{Credo di averne parlato abbastanza. Buona giornata...}{}{5}{}{57}{}
+{40}{[L'uomo ti squadra con sospetto.] Un bel po' fuori mano nelle terre selvagge, non crede? Strano posto per accamparsi... è a caccia, o c'è dell'altro?}{[L'uomo ti squadra con sospetto.] Un bel po' fuori mano nelle terre selvagge, non crede? Strano posto per accamparsi... è a caccia, o c'è dell'altro?}{}{}{}{}
+{41}{Ehm... sì, a caccia...}{}{5}{}{45}{}
+{42}{Cosa ci fa LEI qui, straniero?}{}{5}{}{68}{}
+{43}{Ne ho abbastanza delle sue domande. Buona giornata...}{}{5}{}{57}{}
+{45}{Mh. Che genere di preda state cacciando?}{Mh. Dove sono le vostre armi? Che genere di preda cacciate senza armi?}{}{}{}{}
+{46}{Oh, sa com'è, quello che capita a tiro...}{}{5}{}{50}{}
+{47}{Cominci lei a rispondere a qualche domanda. Perché è QUI?}{}{5}{}{68}{}
+{48}{Ne ho abbastanza delle sue domande. Buona giornata...}{}{5}{}{57}{}
+{50}{[Fa un passo avanti.] La sua storia non mi convince, straniero. Credo che lei sia sopravvissuto allo schianto di quel dirigibile.}{[Fa un passo avanti.] La sua storia non mi convince, straniero. Credo che lei sia sopravvissuto allo schianto di quel dirigibile.}{}{}{}{}
+{51}{No, non sto mentendo! Sono davvero a caccia!}{}{5}{}{}{ru 2176, gf1045 1, co, fl 55}
+{52}{Non mi piacciono il vostro tono né le vostre domande...}{}{5}{}{}{ru 2176, gf1045 1, co, fl 55}
+{53}{Penso che sia ora per me di andare...}{}{5}{}{}{ru 2176, gf1045 1, co, fl 55}
+{55}{E mi assicuro CHE non ci siano sopravvissuti. Ora tu muori...}{E mi assicuro CHE non ci siano sopravvissuti. Ora tu muori...}{}{}{}{}
+{57}{Temo che non sia un'opzione qui. Vedete, sono qui per verificare se ci siano sopravvissuti...}{Temo che non sia un'opzione qui. Vedete, sono qui per verificare se ci siano sopravvissuti...}{}{}{}{}
+{58}{Come vi ho detto... IO sono un sopravvissuto...}{}{5}{lf2 1}{}{ru 2176, gf1045 1, co, fl 55}
+{59}{Sono qui solo per vedere cosa è successo...}{}{5}{}{}{ru 2176, gf1045 1, co, fl 55}
+{60}{Non mi piace il vostro tono, signore. Toglietevi di mezzo...}{}{5}{}{}{ru 2176, gf1045 1, co, fl 55}
+{62}{Ah. Capisco. Mi dispiace davvero molto...}{Ah. Capisco. Mi dispiace davvero molto...}{}{}{}{}
+{63}{Per cosa? Non lo conoscevo nemmeno...}{}{5}{}{}{ru 2176, gf1045 1, co, fl 66}
+{64}{Perché tu dispiaciuto? Tu conoscere sciocco tipo morto?}{}{-4}{}{}{ru 2176, gf1045 1, co, fl 66}
+{66}{No. Mi dispiace doverlo fare...}{No. Mi dispiace doverlo fare...}{}{}{}{}
+{68}{Io? Ho solo visto lo schianto e volevo vedere se ci fossero superstiti...}{Io? Ho solo visto lo schianto e volevo vedere se ci fossero superstiti...}{}{}{}{}
+{69}{Come vi ho detto... IO sono un sopravvissuto...}{}{5}{lf2 1}{}{ru 2176, gf1045 1, co, fl 55}
+{70}{Beh, anch'io sono qui solo per vedere cosa è successo...}{}{5}{lf2 0}{}{ru 2176, gf1045 1, co, fl 55}
+{71}{Non mi piace il vostro tono, signore. Toglietevi di mezzo...}{}{5}{}{}{ru 2176, gf1045 1, co, fl 55}
+{100}{Sto solo facendo una semplice domanda... cosa ci fate voi due quassù? Vengo da Tristi Colline, un villaggio non lontano da qui, e ho assistito a questo terribile incidente! È forse un crimine chiedersi cosa stia succedendo esattamente?}{Sto solo facendo una semplice domanda... cosa ci fate voi due quassù? Vengo da Tristi Colline, un villaggio non lontano da qui, e ho assistito a questo terribile incidente! È forse un crimine chiedersi cosa stia succedendo esattamente?}{}{}{}{}
+{101}{[Lascia parlare Virgil.]}{}{1}{}{-5}{}
+{102}{Virgil... me ne occupo io da qui...}{}{5}{}{-26}{}
+{103}{Ehm... io parlare adesso, Vigrol.}{}{-4}{}{-26}{}
+{105}{Io... ehm... non sono venuto da Tristi Colline proprio adesso. Ero accampato non lontano da qui e ho visto le fiamme. Perché mi interroga? Non le ho fatto alcun male...}{Io... ehm... non sono venuto da Tristi Colline proprio adesso. Ero accampato non lontano da qui e ho visto le fiamme. Perché mi interroga? Non le ho fatto alcun male...}{}{}{}{}
+{106}{[Lascia parlare Virgil.]}{}{1}{}{-10}{}
+{107}{Virgil... me ne occupo io da qui...}{}{5}{}{-26}{}
+{108}{Ehm... io parlare adesso, Vigrol.}{}{-4}{}{-26}{}
+{110}{[Un'espressione gelida cala sul volto dell'uomo.] Non le consiglio di parlarmi in questo modo, amico. Ho appena fatto una domanda e mi aspetto una risposta. [Ti guarda, poi volge di nuovo lo sguardo verso Virgil.] Possiamo farla semplice, oppure più difficile...}{[Un'espressione gelida cala sul volto dell'uomo.] Non le consiglio di parlarmi in questo modo, amico. Ho appena fatto una domanda e mi aspetto una risposta. [Ti guarda, poi volge di nuovo lo sguardo verso Virgil.] Possiamo farla semplice, oppure più difficile...}{}{}{}{}
+{111}{[Lascia parlare Virgil.]}{}{1}{}{-17}{}
+{112}{Ehm, Virgil... forse è meglio che prenda io la parola...}{}{5}{}{-26}{}
+{113}{Ehm... io parlare adesso, Vigrol.}{}{-4}{}{-26}{}
+{115}{[L'uomo sembra incerto sul da farsi. Vedi la paura nei suoi occhi.] Forse è una discussione che affronteremo più tardi, amico mio. Sono certo che la questione si risolverà col tempo. [Ti guarda, annuendo. Nei suoi occhi arde un odio profondo.] Buona giornata, signore.}{[L'uomo sembra incerto sul da farsi. C'è paura nei suoi occhi.] Forse è una discussione che affronteremo più tardi, amica mia. Sono certo che la questione si risolverà in men che non si dica. [Ti guarda, annuendo. Nei suoi occhi arde un odio profondo.] Buona giornata, signora.}{}{}{}{ru 2177}
+{116}{Ehm... sì. Buona giornata allora...}{}{5}{}{-22}{lf4 1}
+{117}{Urgh.}{}{-4}{}{-22}{lf4 1}
+{119}{[Con odio.] Buona giornata, signore...}{[Con odio.] Buona giornata, signora...}{}{}{}{}

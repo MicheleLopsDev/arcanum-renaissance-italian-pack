@@ -1,0 +1,456 @@
+{1}{Salute a te. A lungo ho atteso il tuo arrivo, e infine questo momento è giunto. Sono Kerghan, il primo dei negromanti, viaggiatore nelle terre dei morti.}{Salute a te. A lungo ho atteso il tuo arrivo, e infine questo momento è giunto. Sono Kerghan, il primo dei negromanti, viaggiatore nelle terre dei morti.}{}{1}{}{gf2060 1}
+{2}{Capisco. Non esattamente la persona che mi aspettavo all'inizio...}{}{5}{pa 6436, gf2029 0}{63}{gf2660 1}
+{3}{Capisco. Non esattamente la persona che mi aspettavo all'inizio...}{}{5}{pa 6436, gf2029 1}{57}{gf2660 1}
+{4}{Capisco. Non esattamente la persona che mi aspettavo all'inizio...}{}{5}{gf2042 1, gf2043 0, gf2029 0, pa -6436}{45}{gf2661 1}
+{5}{Uh... io non capisce cosa succede qui...}{}{-4}{gf2042 1, gf2043 0, gf2029 0, pa -6436}{45}{gf2661 1}
+{6}{Capisco. Non esattamente la persona che mi aspettavo all'inizio...}{}{5}{gf2042 1, gf2043 1, gf2029 0, pa -6436}{51}{gf2662 1}
+{7}{Uh... io non capisce cosa succede qui...}{}{-4}{gf2042 1, gf2043 1, gf2029 0, pa -6436}{51}{gf2662 1}
+{8}{Capisco. Non esattamente la persona che mi aspettavo all'inizio...}{}{5}{gf2042 1, gf2043 0, gf2029 1, pa -6436}{39}{gf2661 1}
+{9}{Uh... io non capisce cosa succede qui...}{}{-4}{gf2042 1, gf2043 0, gf2029 1, pa -6436}{39}{gf2661 1}
+{10}{Capisco. Non esattamente la persona che mi aspettavo all'inizio...}{}{5}{gf2042 1, gf2043 1, gf2029 1, pa -6436}{33}{gf2662 1}
+{11}{Uh... io non capisce cosa succede qui...}{}{-4}{gf2042 1, gf2043 1, gf2029 1, pa -6436}{33}{gf2662 1}
+{12}{Capisco. Non esattamente la persona che mi aspettavo all'inizio...}{}{5}{gf2042 0, gf2029 0, pa -6436}{28}{gf2661 1}
+{13}{Uh... io non capisce cosa succede qui...}{}{-4}{gf2042 0, gf2029 0, pa -6436}{28}{gf2661 1}
+{14}{Capisco. Non esattamente la persona che mi aspettavo all'inizio...}{}{5}{gf 2042 0, gf2029 1, pa -6436}{23}{gf2661 1}
+{15}{Uh... io non capisce cosa succede qui...}{}{-4}{gf 2042 0, gf2029 1, pa -6436}{23}{gf2661 1}
+{16}{Uh... io non capisce cosa succede qui! Ma io ammazza te...}{}{-4}{pa 6436, gf2029 0}{72}{gf2660 1}
+{17}{Uh... io non capisce cosa succede qui! Ma io ammazza te...}{}{-4}{pa 6436, gf2029 1}{51}{gf2660 1}
+{23}{E non mi aspettavo che giungessi qui così presto... Ti ho fatto bandire davanti alla prigione di Arronax per metterti alla prova. So che hai percorso quello che credi sia il sentiero del male, e mi congratulo con te. Ma sei potente, viaggiatore... troppo potente perché io possa ignorare da che parte stai...}{E non mi aspettavo che giungessi qui così presto... Ti ho fatta bandire davanti al castello di Arronax per metterti alla prova. So che hai percorso quello che credi sia il sentiero del male, e mi congratulo con te. Ma sei potente, viaggiatrice... troppo potente perché io possa ignorare da che parte stai...}{}{2}{}{}
+{24}{Ho fatto quelle scelte in passato... credo di aver cambiato idea...}{}{5}{}{456}{gf2663 1}
+{25}{Ho scelto di percorrere la via oscura... e continuerò a farlo...}{}{5}{}{456}{gf2664 1}
+{26}{Conosco la tua vita su Arcanum, Kerghan. Che cosa vuoi TU?}{}{5}{}{78}{gf2664 1}
+{27}{Io ancora confuso... spiega...}{}{-4}{}{456}{}
+{28}{E non mi aspettavo che giungessi qui così presto... Ti ho fatto bandire davanti alla prigione di Arronax per metterti alla prova. Sei potente, viaggiatore... troppo potente perché io possa ignorare da che parte stai...}{E non mi aspettavo che giungessi qui così presto... Ti ho fatta bandire davanti al castello di Arronax per metterti alla prova. Sei potente, viaggiatrice... troppo potente perché io possa ignorare da che parte stai...}{}{3}{}{}
+{29}{Una prova? Da che parte? Sono qui per riparare a questo torto...}{}{5}{}{456}{gf2663 1}
+{30}{Mi spiace disturbare, ma potresti dirmi cosa sta succedendo qui?}{}{5}{}{456}{gf2664 1}
+{31}{Conosco la tua vita su Arcanum, Kerghan. Che cosa vuoi TU?}{}{5}{}{78}{gf2664 1}
+{32}{Io ancora confuso... spiega...}{}{-4}{}{456}{}
+{33}{Non direi proprio, sebbene sappia che probabilmente conosci gran parte della mia storia, anima malvagia. E pare che tu sia stato all'altezza di ogni mia aspettativa... hai sconfitto e ucciso Arronax. Magnifico. Sapevo che eri forte, era un nemico potente. Mi congratulo con te...}{Non direi proprio, sebbene sappia che probabilmente conosci gran parte della mia storia, anima malvagia. E pare che tu sia stato all'altezza di ogni mia aspettativa... hai sconfitto e ucciso Arronax. Magnifico. Sapevo che eri forte, era un nemico potente. Mi congratulo con te...}{}{4}{}{}
+{34}{Grazie. Sarai il mio prossimo trofeo...}{}{5}{}{69}{gf2663 1}
+{35}{Non era niente. Mi interessa sentire il resto della tua storia...}{}{5}{}{78}{gf2664 1}
+{36}{Mi spiace disturbare, ma potresti dirmi cosa sta succedendo qui?}{}{5}{}{456}{gf2663 1}
+{37}{Non so cosa stia succedendo qui, ma so che non mi piace affatto...}{}{5}{}{456}{gf2664 1}
+{38}{Io ancora confuso... spiega...}{}{-4}{}{456}{}
+{39}{Non direi proprio, sebbene sappia che hai già parlato con Arronax, quindi probabilmente conosci gran parte della mia storia. E insomma, anima malvagia, importa davvero chi ha tirato le fila? Dimmi... cosa pensi di ciò che è accaduto?}{Non direi proprio, sebbene sappia che hai già parlato con Arronax, quindi probabilmente conosci gran parte della mia storia. E insomma, anima malvagia, importa davvero chi ha tirato le fila? Dimmi... cosa pensi di ciò che è accaduto?}{}{5}{}{}
+{40}{Penso che tu sia un folle. Sono qui per porre fine alla tua esistenza...}{}{5}{}{69}{gf2663 1}
+{41}{È stata una piccola sorpresa, ma mi piacerebbe ascoltare la tua storia...}{}{5}{}{78}{gf2664 1}
+{42}{Mi spiace disturbare, ma potresti dirmi cosa sta succedendo qui?}{}{5}{}{456}{gf2663 1}
+{43}{Non so cosa stia succedendo qui, ma so che non mi piace affatto...}{}{5}{}{456}{gf2664 1}
+{44}{Io ancora confuso... spiega...}{}{-4}{}{456}{}
+{45}{Non direi proprio, sebbene sappia che hai già parlato con Arronax, quindi probabilmente conosci gran parte della mia storia. Dimmi... cosa pensi di ciò che è accaduto?}{Non direi proprio, sebbene sappia che hai già parlato con Arronax, quindi probabilmente conosci gran parte della mia storia. Dimmi... cosa pensi di ciò che è accaduto?}{}{6}{}{}
+{46}{Penso che tu sia un folle. Sono qui per porre fine alla tua esistenza...}{}{5}{}{69}{gf2663 1}
+{47}{Devo ammettere che sono rimasto spiazzato. Dimmi la tua versione dei fatti...}{}{5}{}{78}{gf2664 1}
+{48}{Mi spiace disturbare, ma potresti dirmi cosa sta succedendo qui?}{}{5}{}{456}{gf2663 1}
+{49}{Non so cosa stia succedendo qui, ma so che non mi piace affatto...}{}{5}{}{456}{gf2664 1}
+{50}{Io ancora confuso... spiega...}{}{-4}{}{456}{}
+{51}{Non direi proprio, sebbene sappia che hai già parlato con Arronax, quindi probabilmente conosci gran parte della mia storia. E lo hai anche ucciso? Magnifico. Sapevo che eri forte, ma Arronax è un nemico potente. Mi congratulo con te...}{Non direi proprio, sebbene sappia che hai già parlato con Arronax, quindi probabilmente conosci gran parte della mia storia. E lo hai anche ucciso? Magnifico. Sapevo che eri forte, ma Arronax è un nemico potente. Mi congratulo con te...}{}{7}{}{}
+{52}{Grazie. Sarai il mio prossimo trofeo...}{}{5}{}{69}{gf2663 1}
+{53}{Non era niente. Mi interessa sentire altro sulla tua storia...}{}{5}{}{78}{gf2664 1}
+{54}{Mi spiace disturbare, ma potresti dirmi cosa sta succedendo qui?}{}{5}{}{456}{gf2663 1}
+{55}{Non so cosa stia succedendo qui, ma so che non mi piace affatto...}{}{5}{}{456}{gf2664 1}
+{56}{Io ancora confuso... spiega...}{}{-4}{}{456}{}
+{57}{No, non direi. Ma tu, anima malvagia, sembri aver cambiato idea... altrimenti, perché saresti qui con Arronax? Sono sicuro che ti abbia raccontato molto della mia storia... Almeno quanto ha ritenuto necessario per guadagnarsi la tua fiducia.}{No, non direi. Ma tu, anima malvagia, sembri aver cambiato idea... altrimenti, perché saresti qui con Arronax? Sono sicuro che ti abbia raccontato molto della mia storia... Almeno quanto ha ritenuto necessario per guadagnarsi la tua fiducia.}{}{8}{}{}
+{58}{Ho cambiato strada. Sono venuto a porre fine alla tua esistenza...}{}{5}{}{69}{gf2663 1}
+{59}{Ho ascoltato la sua versione dei fatti. Dimmi la tua...}{}{5}{}{78}{gf2664 1}
+{60}{Mi spiace disturbare, ma potresti dirmi cosa sta succedendo qui?}{}{5}{}{456}{gf2663 1}
+{61}{Non so cosa stia succedendo qui, ma so che non mi piace affatto...}{}{5}{}{456}{gf2664 1}
+{62}{Io ancora confuso... spiega...}{}{-4}{}{456}{}
+{63}{Non direi proprio, sebbene la presenza di Arronax mi dica che conosci già gran parte della mia storia. Almeno quanto lui ha ritenuto necessario per guadagnarsi la tua fiducia...}{Non direi proprio, sebbene la presenza di Arronax mi dica che conosci già gran parte della mia storia. Almeno quanto lui ha ritenuto necessario per guadagnarsi la tua fiducia...}{}{9}{}{}
+{64}{Mi ha detto abbastanza. Sono qui per porre fine alla tua follia...}{}{5}{}{69}{gf2663 1}
+{65}{Ho ascoltato la sua versione dei fatti. Dimmi la tua...}{}{5}{}{78}{gf2664 1}
+{66}{Mi spiace disturbare, ma potresti dirmi cosa sta succedendo qui?}{}{5}{}{456}{gf2663 1}
+{67}{Non so cosa stia succedendo qui, ma so che non mi piace affatto...}{}{5}{}{456}{gf2664 1}
+{68}{Io ancora confuso... spiega...}{}{-4}{}{456}{}
+{69}{[Ride, un suono inquietante, intessuto delle grida tormentate dei semimorti, degli echi di luoghi empi e profani.] Sei potente, molto potente. Ma ricorda la lezione che un tempo ti impartii. Ricordalo, e ascolta le parole che ho da dire...}{[Ride, un suono inquietante, intessuto delle grida tormentate dei semimorti, degli echi di luoghi empi e profani.] Sei potente, molto potente. Ma ricorda la lezione che un tempo ti impartii. Ricordalo, e ascolta le parole che ho da dire...}{}{10}{}{}
+{70}{Ebbene... il tuo tempo è agli sgoccioli. Queste parole saranno la tua elegia...}{}{5}{}{78}{}
+{72}{[Ride, un suono inquietante, intessuto delle grida tormentate dei semimorti, degli echi di luoghi empi e profani.] Sei potente, molto potente, ma non molto intelligente... la tua piccola mente ha dimenticato la lezione che un tempo ti impartii? Ricordalo, e ascolta le parole che ho da dire...}{[Ride, un suono inquietante, intessuto delle grida tormentate dei semimorti, degli echi di luoghi empi e profani.] Sei potente, molto potente, ma non molto intelligente... la tua piccola mente ha dimenticato la lezione che un tempo ti impartii? Ricordalo, e ascolta le parole che ho da dire...}{}{11}{}{}
+{73}{Uh... va bene... ma poi io ammazza te...}{}{-4}{}{78}{}
+{75}{[Ride, un suono inquietante, intessuto delle grida tormentate dei semimorti, degli echi di luoghi empi e profani.] È un bel cambio di rotta... non molto tempo fa calcavi il sentiero più oscuro. Sei potente, ma non molto intelligente... la tua piccola mente ha dimenticato la lezione che un tempo ti impartii? Ricordalo, e ascolta le parole che ho da dire...}{[Ride, un suono inquietante, intessuto delle grida tormentate dei semimorti, degli echi di luoghi empi e profani.] È un bel cambio di rotta... non molto tempo fa calcavi il sentiero più oscuro. Sei potente, ma non molto intelligente... la tua piccola mente ha dimenticato la lezione che un tempo ti impartii? Ricordalo, e ascolta le parole che ho da dire...}{}{12}{}{}
+{76}{Uh... io cambiato idea. Arronax amico adesso... ma io ascolta te...}{}{-4}{}{78}{}
+{78}{La mia vita, nel mondo che chiami Arcanum, mi appare così lontana... i ricordi annebbiati come quelli di un bambino. Ed ero un bambino, allora... intento a sondare le magie più oscure, a scorgere barlumi delle verità che sarebbero venute...}{La mia vita, nel mondo che chiami Arcanum, mi appare così lontana... i ricordi annebbiati come quelli di un bambino. Ed ero un bambino, allora... intento a sondare le magie più oscure, a scorgere barlumi delle verità che sarebbero venute...}{}{13}{}{}
+{79}{Il Consiglio conosceva la malvagità di quelle arti magiche... guardati...}{}{5}{gf2663 1, gf2664 0}{83}{}
+{80}{Il Consiglio... aveva ragione riguardo alle arti magiche? Guardati...}{}{5}{gf2664 1, gf2663 0}{83}{}
+{81}{Guarda cosa brutta magia fatto! Tu brutto!}{}{-4}{}{83}{}
+{83}{Sì, guardami pure. E cosa vedi? Un mostro? Un abominio? Non hai idea di ciò che ho scoperto... tu guardi con occhi corrotti dalla vita e da tutto ciò che quello stato maledetto incarna. La mia visione è limpida PROPRIO grazie a quelle magie che tu disprezzi. E il Consiglio... è a loro che devo rendere grazie per questo...}{Sì, guardami pure. E cosa vedi? Un mostro? Un abominio? Non hai idea di ciò che ho scoperto... tu guardi con occhi corrotti dalla vita e da tutto ciò che quello stato maledetto incarna. La mia visione è limpida PROPRIO grazie a quelle magie che tu disprezzi. E il Consiglio... è a loro che devo rendere grazie per questo...}{}{14}{}{}
+{84}{Perché? Perché ti hanno punito? Hanno cercato di fermarti?}{}{5}{gf2663 1, gf2664 0}{88}{}
+{85}{Ma ti hanno punito. Perché mai dovresti ringraziarli?}{}{5}{gf2664 1, gf2663 0}{88}{}
+{86}{Loro mandato te via! Tu uomo cattivo! Perché tu ringrazi loro?}{}{-4}{}{88}{}
+{88}{[Ride di nuovo.] Nel tuo mondo, nella tua Arcanum, ero potente, forse il più potente mago umano che sia mai esistito. Ma per gli umani... maledetti dalla brevità della nostra esistenza, dalla nostra fugacità... cos'è mai questo potere? Cosa si può apprendere in quella scintilla effimera che è la nostra vita? Nulla. Ma qui, in questa cosiddetta prigione, non vi sono limiti, non vi è fine...}{[Ride di nuovo.] Nel tuo mondo, nella tua Arcanum, ero potente, forse il più potente mago umano che sia mai esistito. Ma per gli umani... maledetti dalla brevità della nostra esistenza, dalla nostra fugacità... cos'è mai questo potere? Cosa si può apprendere in quella scintilla effimera che è la nostra vita? Nulla. Ma qui, in questa cosiddetta prigione, non vi sono limiti, non vi è fine...}{}{15}{}{}
+{89}{Non capisco...}{}{5}{}{92}{}
+{90}{Eh?}{}{-4}{}{92}{}
+{92}{Questo luogo... questo VUOTO... non conosce il tempo come lo intendi tu... Sono qui da più di 2000 dei vostri anni, eppure non sono invecchiato affatto... mi sento come nel momento in cui mi mandarono qui, o quando gli Elfi Oscuri mi invocarono per la prima volta. Capisci ora? Qui posso fare tutto ciò che facevo nel tuo mondo, ma sono sciolto dalle catene della mortalità che il tempo ci impone...}{Questo luogo... questo VUOTO... non conosce il tempo come lo intendi tu... Sono qui da più di 2000 dei vostri anni, eppure non sono invecchiato affatto... mi sento come nel momento in cui mi mandarono qui, o quando gli Elfi Oscuri mi invocarono per la prima volta. Capisci ora? Qui posso fare tutto ciò che facevo nel tuo mondo, ma sono sciolto dalle catene della mortalità che il tempo ci impone...}{}{16}{}{ru 2089}
+{93}{Bene. Allora resta qui e lascia in pace il nostro mondo...}{}{5}{}{97}{}
+{94}{Ma gli Elfi Oscuri credevano di invocare Arronax...}{}{5}{}{100}{}
+{95}{Bene! Allora tu resti qui... io torno indietro...}{}{-4}{}{97}{}
+{96}{Ma elfi cattivi pensavano che chiamavano Arro-naks...}{}{-4}{}{100}{}
+{97}{Vorrei davvero poterlo fare. Le mie ragioni per tornare non sono quelle che credi... non nutro aspirazioni di potere o dominio come il tuo compagno Arronax... aspirazioni di cui sono stato vittima. No, quelle sono le motivazioni dei vivi, e io non mi annovero più tra loro...}{Vorrei davvero poterlo fare. Le mie ragioni per tornare non sono quelle che credi... non nutro aspirazioni di potere o dominio come il tuo compagno Arronax... aspirazioni di cui sono stato vittima. No, quelle sono le motivazioni dei vivi, e io non mi annovero più tra loro...}{}{17}{}{}
+{98}{E allora cosa? Cos'è che vuoi?}{}{5}{}{-100}{}
+{99}{Cosa tu vuole?}{}{-4}{}{-100}{}
+{100}{Sì, lo so. Ironico, non è vero? È alle mie orecchie che giunsero le loro flebili e patetiche grida. A me, Kerghan, che avevo sconfitto il loro padrone e lo avevo gettato in catene. Kerghan, che li aveva manipolati affinché sovvertissero i Panarii e indebolissero i sigilli. Kerghan, che si era servito di loro per farsi inviare i nani del Clan della Montagna Nera, i quali hanno ormai completato il ponte per tornare ad Arcanum...}{Sì, lo so. Ironico, non è vero? È alle mie orecchie che giunsero le loro flebili e patetiche grida. A me, Kerghan, che avevo sconfitto il loro padrone e lo avevo gettato in catene. Kerghan, che li aveva manipolati affinché sovvertissero i Panarii e indebolissero i sigilli. Kerghan, che si era servito di loro per farsi inviare i nani del Clan della Montagna Nera, i quali hanno ormai completato il ponte per tornare ad Arcanum...}{}{18}{}{}
+{101}{Ma perché? Se ti piace tanto stare qui, allora lasciaci in pace...}{}{5}{}{97}{}
+{102}{Tu resta qui! Lascia stare A-r-caa-nu-um!}{}{-4}{}{97}{}
+{103}{Se solo potessi mostrarti i luoghi che ho visto, potresti comprendere ciò che dico. Sono stato nelle terre desolate, ho vagato accanto a quelle anime che vedono ancora le terre dei viventi ma indossano il mantello dei morti. Cieche di fronte alla propria fine, piangono, passando l'una attraverso l'altra come ombre nella luce morente del giorno...}{Se solo potessi mostrarti i luoghi che ho visto, potresti comprendere ciò che dico. Sono stato nelle terre desolate, ho vagato accanto a quelle anime che vedono ancora le terre dei viventi ma indossano il mantello dei morti. Cieche di fronte alla propria fine, piangono, passando l'una attraverso l'altra come ombre nella luce morente del giorno...}{}{19}{}{}
+{104}{[altro...]}{}{1}{}{105}{}
+{105}{Ho viaggiato là dove le anime marciano nel tormento, trafitte dai frammenti aguzzi della vita e della vista, aggrappate al ricordo, ai rimpianti della carne. Ho visto che questa prigione se l'erano creata da sé, e la chiave era nell'inconsapevolezza, nella liberazione. E nondimeno ho continuato il mio viaggio.}{Ho viaggiato là dove le anime marciano nel tormento, trafitte dai frammenti aguzzi della vita e della vista, aggrappate al ricordo, ai rimpianti della carne. Ho visto che questa prigione se l'erano creata da sé, e la chiave era nell'inconsapevolezza, nella liberazione. E nondimeno ho continuato il mio viaggio.}{}{20}{}{}
+{106}{[altro...]}{}{1}{}{107}{}
+{107}{E, infine, giunsi nel luogo dove le anime vanno a morire, dove gli spiriti avvizziti e consunti precipitano in un mare infinito di vetro grigio e specchiato. E vi discesi dentro, giacqui tra loro, e per poco non feci più ritorno.}{E, infine, giunsi nel luogo dove le anime vanno a morire, dove gli spiriti avvizziti e consunti precipitano in un mare infinito di vetro grigio e specchiato. E vi discesi dentro, giacqui tra loro, e per poco non feci più ritorno.}{}{21}{}{}
+{108}{[altro...]}{}{1}{}{109}{}
+{109}{E sai che cosa ho trovato laggiù? Lì, tra gli involucri silenziosi e straziati degli innumerevoli? Pace. Illuminazione. Verità. Solo allora ho compreso che questo luogo, questa VITA, è un abominio, un'orribile distorsione dell'ordine naturale.}{E sai che cosa ho trovato laggiù? Lì, tra gli involucri silenziosi e straziati degli innumerevoli? Pace. Illuminazione. Verità. Solo allora ho compreso che questo luogo, questa VITA, è un abominio, un'orribile distorsione dell'ordine naturale.}{}{22}{}{}
+{110}{[altro...]}{}{1}{}{111}{}
+{111}{Questa VITA, che ha dato alla luce Dolore e Paura e Invidia... questi figli contorti che esistono solo perché siamo qui per nutrirli, per alimentarli.}{Questa VITA, che ha dato alla luce Dolore e Paura e Invidia... questi figli contorti che esistono solo perché siamo qui per nutrirli, per alimentarli.}{}{23}{}{}
+{112}{[altro...]}{}{1}{}{113}{}
+{113}{Questa VITA, un ripensamento, un turbamento, una mera increspatura in quel grande mare morto... nemmeno la causa, ma soltanto un effetto, che spinge queste anime verso l'alto, urlanti in cerca di liberazione sin dal giorno in cui vengono strappate alle sue acque. L'effetto di cosa? Non lo so, né me ne curo.}{Questa VITA, un ripensamento, un turbamento, una mera increspatura in quel grande mare morto... nemmeno la causa, ma soltanto un effetto, che spinge queste anime verso l'alto, urlanti in cerca di liberazione sin dal giorno in cui vengono strappate alle sue acque. L'effetto di cosa? Non lo so, né me ne curo.}{}{24}{}{}
+{114}{[altro...]}{}{1}{}{115}{}
+{115}{Hai mai parlato con i morti? Li hai mai invocati da questa parte, strappati al loro silenzioso riposo? Sai cosa provano? Dolore. Dolore, quando vengono trascinati in questa veglia, in questo ricordo del caos da cui erano fuggiti. Dolore, nel dover vivere. Non ci sarà più dolore. Non ci sarà più caos.}{Hai mai parlato con i morti? Li hai mai invocati da questa parte, strappati al loro silenzioso riposo? Sai cosa provano? Dolore. Dolore, quando vengono trascinati in questa veglia, in questo ricordo del caos da cui erano fuggiti. Dolore, nel dover vivere. Non ci sarà più dolore. Non ci sarà più caos.}{}{25}{}{}
+{116}{[altro...]}{}{1}{}{117}{}
+{117}{Vedo la tua anima, viaggiatore. Urla, lacera e stremata. Ne senti il richiamo? Ne odi il lamento? È in mio potere placare queste acque, ed è ciò che farò.}{Vedo la tua anima, viaggiatore. Urla, lacera e stremata. Ne senti il richiamo? Ne odi il lamento? È in mio potere placare queste acque, ed è ciò che farò.}{}{26}{}{}
+{118}{Cosa intendi con 'calmare queste acque'?}{}{5}{pa -6616, pa-6409}{129}{}
+{119}{Eh? Di che parli tu?}{}{-4}{pa -6616, pa-6409}{129}{}
+{120}{Suppongo sia un modo diverso di vedere le cose...}{}{5}{pa 6577, pa -6616, pa-6409}{-41}{}
+{121}{Suppongo sia un modo diverso di vedere le cose...}{}{5}{pa -6616, pa 6409}{-24}{}
+{122}{Suppongo sia un modo diverso di vedere le cose...}{}{5}{pa 6616, pa-6409}{-32}{}
+{123}{Suppongo sia un modo diverso di vedere le cose...}{}{5}{pa 6616, pa 6409}{-32}{}
+{124}{Uh... io non pensa che capisce...}{}{-4}{pa 6577, pa -6616, pa-6409}{-41}{}
+{125}{Uh... io non pensa che capisce...}{}{-4}{pa -6616, pa 6409, pa -6577}{-24}{}
+{126}{Uh... io non pensa che capisce...}{}{-4}{pa 6616, pa-6409}{-32}{}
+{127}{Uh... io non pensa che capisce...}{}{-4}{pa 6616, pa 6409}{-32}{}
+{129}{Non posso più tollerare le atrocità che questa cosa, questa VITA, ha generato. Ci sarà pace. Ci sarà quiete. La vita non esisterà più. Perciò torno su Arcanum per porvi fine, e poi mi unirò alle anime dei morti quando tutto sarà compiuto.}{Non posso più tollerare le atrocità che questa cosa, questa VITA, ha generato. Ci sarà pace. Ci sarà quiete. La vita non esisterà più. Perciò torno su Arcanum per porvi fine, e poi mi unirò alle anime dei morti quando tutto sarà compiuto.}{}{27}{}{ru 2090}
+{130}{Capisco. Sei davvero completamente pazzo, lo sai.}{}{5}{}{145}{}
+{131}{Un punto di vista interessante. Ne riconosco il valore...}{}{5}{gf2029 1}{192}{}
+{132}{Un punto di vista interessante. Ne riconosco il valore...}{}{5}{gf2029 0}{196}{}
+{133}{Ho qualche domanda prima di continuare...}{}{5}{}{528}{lc1 1}
+{134}{Forse potrei farti cambiare idea... potresti avere torto...}{}{5}{ch 20, ps 20, in 5616,  ni 2008}{145}{gf2668 1}
+{135}{Forse potrei farti cambiare idea... potresti avere torto...}{}{5}{ch 20, ps 20, in 2008, ni 5616}{145}{gf2668 1}
+{136}{Forse potrei farti cambiare idea... potresti avere torto...}{}{5}{ch 20, ps 20, in 2008, in 5616}{145}{gf2668 1}
+{137}{Uh... io pensa che ammazza te lo stesso...}{}{-4}{}{-72}{}
+{138}{Cosa tu dice ha senso... forse io aiuta te?}{}{-4}{}{-18}{}
+{139}{Mi dispiace molto, ma temo che non andrai da nessuna parte. Abbiamo molto di cui discutere...}{Mi dispiace molto, ma temo che non andrai da nessuna parte. Abbiamo molto di cui discutere...}{}{28}{}{}
+{140}{Bene. Parliamo pure di quanto sei folle...}{}{5}{}{145}{}
+{141}{Il tuo punto di vista... riconosco che ha un suo valore...}{}{5}{gf2029 1}{192}{}
+{142}{Il tuo punto di vista... riconosco che ha un suo valore...}{}{5}{gf2029 0}{196}{}
+{143}{Va bene. Ho qualche domanda prima di continuare...}{}{5}{}{528}{lc1 2}
+{144}{Il tempo delle parole è finito. Facciamola finita...}{}{5}{}{-72}{}
+{145}{Lo sono? Tutto dipende dal punto di vista. Prendi te come esempio... fin dall'inizio della tua avventura ti è stato detto che sei la seconda venuta di Nasrudin, il ritorno del Vivente... ci credi?}{Lo sono? Tutto dipende dal punto di vista. Prendi te come esempio... fin dall'inizio della tua avventura ti è stato detto che sei la seconda venuta di Nasrudin, il ritorno del Vivente... ci credi?}{}{29}{}{}
+{146}{No... Penso che siano tutte sciocchezze...}{}{5}{}{156}{}
+{147}{Certo, e ho intenzione di portarlo a termine...}{}{5}{}{171}{}
+{148}{Non è poi così importante... in un modo o nell'altro, morirai...}{}{5}{}{-72}{}
+{149}{Non sono uno che scarta nulla, ma sarei tentato di dire di no...}{}{5}{gf2668 1}{156}{}
+{150}{Forse è meglio che vada...}{}{5}{gf2665 0}{151}{}
+{151}{Mi dispiace molto, ma temo che non andrai da nessuna parte. Abbiamo molto di cui discutere. Ora, la profezia... ci credi o no?}{Mi dispiace molto, ma temo che non andrai da nessuna parte. Abbiamo molto di cui discutere. Ora, la profezia... ci credi o no?}{}{30}{}{}
+{152}{No... Penso che siano tutte sciocchezze...}{}{5}{}{156}{}
+{153}{Certo, e ho intenzione di portarlo a termine...}{}{5}{}{171}{}
+{154}{Non è poi così importante... in un modo o nell'altro, morirai...}{}{5}{}{-72}{}
+{156}{E fai bene... non esistono profezie, è soltanto nella natura dei viventi voler conformare la propria esistenza a uno schema prevedibile, nel tentativo di esercitare un controllo sul caos che li circonda. La vita, per sua stessa natura, non lo consente. La vita è un incidente, il frutto del puro caso. Pertanto la sua natura non può essere diversa...}{E fai bene... non esistono profezie, è soltanto nella natura dei viventi voler conformare la propria esistenza a uno schema prevedibile, nel tentativo di esercitare un controllo sul caos che li circonda. La vita, per sua stessa natura, non lo consente. La vita è un incidente, il frutto del puro caso. Pertanto la sua natura non può essere diversa...}{}{31}{}{}
+{157}{Arriva al punto... che cosa c'entra tutto questo con la tua follia?}{}{5}{}{159}{}
+{158}{Questa è la TUA opinione... puoi dimostrarla?}{}{5}{gf2668 1}{159}{}
+{159}{C'è chi guarderebbe a tutto ciò che ti è accaduto, poi guarderebbe te e darebbe a TE del folle per non credere nella profezia. La tua opinione si basa su ciò che hai visto, su ciò che sai. La mia percezione della natura della vita e della morte non è diversa...}{C'è chi guarderebbe a tutto ciò che ti è accaduto, poi guarderebbe te e darebbe a TE del folle per non credere nella profezia. La tua opinione si basa su ciò che hai visto, su ciò che sai. La mia percezione della natura della vita e della morte non è diversa...}{}{32}{}{}
+{160}{Forse, ma la MIA opinione non minaccia l'intera creazione...}{}{5}{}{165}{}
+{161}{Comprendo la validità della tua posizione...}{}{5}{gf2029 1}{192}{}
+{162}{Comprendo la validità della tua posizione...}{}{5}{gf2029 0}{196}{}
+{163}{Dovrei dire che hai ragione. Ora ho due parole da dire...}{}{5}{gf2668 1}{557}{}
+{164}{Potrei farti qualche domanda?}{}{5}{}{528}{lc1 3}
+{165}{Questo ti disturba solo perché vedi la tua 'creazione' come l'ordine naturale delle cose... ti ho già detto che è solo l'effetto di un intruso, gli scarabocchi incoerenti di un bambino. Non doveva essere...}{Questo ti disturba solo perché vedi la tua 'creazione' come l'ordine naturale delle cose... ti ho già detto che è solo l'effetto di un intruso, gli scarabocchi incoerenti di un bambino. Non doveva essere...}{}{33}{}{}
+{166}{Suppongo sia possibile che tu abbia ragione...}{}{5}{gf2029 1}{192}{}
+{167}{Suppongo sia possibile che tu abbia ragione...}{}{5}{gf2029 0}{196}{}
+{168}{Basta così. Sii felice, Kerghan. Finalmente stai per morire.}{}{5}{}{-72}{}
+{169}{Forse. Ho qualche domanda...}{}{5}{}{528}{lc1 4}
+{171}{No, ti sbagli di grosso. Non ci sono profezie, è solo nella natura degli esseri viventi cercare di conformare la propria esistenza a uno schema prevedibile, di tentare di esercitare un controllo sul caos che li circonda. La vita, per sua stessa natura, non lo permette. La vita è un incidente, il risultato del caso cieco. Perciò la sua struttura non può che essere diversa...}{No, ti sbagli di grosso. Non ci sono profezie, è solo nella natura degli esseri viventi cercare di conformare la propria esistenza a uno schema prevedibile, di tentare di esercitare un controllo sul caos che li circonda. La vita, per sua stessa natura, non lo permette. La vita è un incidente, il risultato del caso cieco. Perciò la sua struttura non può che essere diversa...}{}{34}{}{}
+{172}{Cosa stai dicendo, esattamente?}{}{5}{}{175}{}
+{173}{Ne ho abbastanza di queste chiacchiere. Finiamola qui...}{}{5}{}{-72}{}
+{175}{Ciò che voglio dire è che non devi obbedire a questo schema... a questa PROFEZIA... che la vita sembra averti posto davanti. È una falsità, una creazione di menti inferiori. Puoi compiere una scelta tua. Richiede soltanto un mutamento nel modo in cui percepisci le cose...}{Ciò che voglio dire è che non devi obbedire a questo schema... a questa PROFEZIA... che la vita sembra averti posto davanti. È una falsità, una creazione di menti inferiori. Puoi compiere una scelta tua. Richiede soltanto un mutamento nel modo in cui percepisci le cose...}{}{35}{}{}
+{176}{La mia scelta è fatta, pazzoide. Stai per morire...}{}{5}{}{-72}{}
+{177}{E qual è l'alternativa? Unirmi a te?}{}{5}{gf2029 1, gf2660 1, lf2 0}{192}{}
+{178}{E qual è l'alternativa? Unirmi a te?}{}{5}{gf2029 0, lf1 0, gf2661 1}{196}{}
+{179}{E qual è l'alternativa? Unirmi a te?}{}{5}{gf2029 1, lf1 0, gf2661 1}{183}{}
+{180}{E qual è l'alternativa? Unirmi a te?}{}{5}{gf2029 0, gf2660 1, lf2 0}{187}{}
+{181}{Qualche domanda prima di continuare...}{}{5}{}{528}{lc1 5}
+{183}{E perché no? Le tue azioni fin dall'inizio sono state ciò che i più definirebbero malvagie, ma che io considero valorose. Hai servito la morte, proprio come me. Perché abbandonare il sentiero proprio ora? Percorrilo con me, e ti mostrerò cose che non hai mai immaginato...}{E perché no? Le tue azioni fin dall'inizio sono state ciò che i più definirebbero malvagie, ma che io considero valorose. Hai servito la morte, proprio come me. Perché abbandonare il sentiero proprio ora? Percorrilo con me, e ti mostrerò cose che non hai mai immaginato...}{}{36}{}{}
+{184}{La tua offerta è allettante... forse...}{}{5}{pa 6436}{-18}{}
+{185}{Sì, ora vedo che la tua è la giusta via... stringiamo un'alleanza...}{}{5}{pa -6436}{-53}{gf2632 1, rp 1068, fp}
+{186}{Continuerò a essere il servitore della morte. Sei la mia prossima offerta...}{}{5}{}{-72}{}
+{187}{E perché no? Mi rendo conto che hai seguito la via dei giusti, o almeno questo è il ruolo che hai scelto di interpretare. Ma non hai ancora visto l'altro lato. Seguimi, e ti mostrerò cose che non hai mai immaginato...}{E perché no? Mi rendo conto che hai seguito la via dei giusti, o almeno questo è il ruolo che hai scelto di interpretare. Ma non hai ancora visto l'altro lato. Seguimi, e ti mostrerò cose che non hai mai immaginato...}{}{37}{}{}
+{188}{La tua offerta è allettante... forse...}{}{5}{pa 6436}{-18}{}
+{189}{Sì, ora vedo che la tua è la giusta via... stringiamo un'alleanza...}{}{5}{pa -6436}{-53}{gf2632 1, rp 1068, fp}
+{190}{Non tornerò sui miei passi ora. Stai per morire, Kerghan...}{}{5}{}{-72}{}
+{192}{E perché no? Le tue azioni fin dall'inizio sono state ciò che i più definirebbero malvagie, ma che io considero valorose. Hai servito la morte, proprio come me. Perché abbandonare il sentiero proprio ora? Percorrilo con me, e ti mostrerò cose che non hai mai immaginato...}{E perché no? Le tue azioni fin dall'inizio sono state ciò che i più definirebbero malvagie, ma che io considero valorose. Hai servito la morte, proprio come me. Perché abbandonare il sentiero proprio ora? Percorrilo con me, e ti mostrerò cose che non hai mai immaginato...}{}{38}{}{}
+{193}{La tua offerta è allettante... forse...}{}{5}{pa 6436}{-18}{}
+{194}{La tua offerta è allettante. Sì, mi unirò a te...}{}{5}{pa -6436}{-53}{gf2632 1, rp 1068, fp}
+{195}{Continuerò a essere il servitore della morte. Sei la mia prossima offerta...}{}{5}{}{-72}{}
+{196}{E perché no? Mi rendo conto che hai seguito la via dei giusti, o almeno questo è il ruolo che hai scelto di interpretare. Ma non hai ancora visto l'altro lato. Seguimi, e ti mostrerò cose che non hai mai immaginato...}{E perché no? Mi rendo conto che hai seguito la via dei giusti, o almeno questo è il ruolo che hai scelto di interpretare. Ma non hai ancora visto l'altro lato. Seguimi, e ti mostrerò cose che non hai mai immaginato...}{}{39}{}{}
+{197}{La tua offerta è allettante... forse...}{}{5}{pa 6436}{-18}{}
+{198}{La tua offerta è allettante. Sì, mi unirò a te...}{}{5}{pa -6436}{-53}{gf2632 1, rp 1068, fp}
+{199}{Non tornerò sui miei passi ora. Stai per morire, Kerghan...}{}{5}{}{-72}{}
+{200}{[Ti guarda, quasi con tristezza.] Molto bene. Ti manderò in quel grande mare morto, e allora capirai. Addio...}{[Ti guarda, quasi con tristezza.] Molto bene. Ti manderò in quel grande mare morto, e allora capirai. Addio...}{}{40}{}{}
+{324}{Molto bene. Sei davvero divenuto potente, e sarai un grande alleato nella lotta che verrà. Ma ho ancora un compito da affidarti. Riesci nell'impresa, e varcheremo la soglia insieme, portando la morte e la sua verità in tutta Arcanum...}{Molto bene. Sei davvero divenuto potente, e sarai un grande alleato nella lotta che verrà. Ma ho ancora un compito da affidarti. Riesci nell'impresa, e varcheremo la soglia insieme, portando la morte e la sua verità in tutta Arcanum...}{}{41}{}{}
+{325}{Certamente. Cosa vorresti che facessi?}{}{5}{gf2660 1}{336}{}
+{326}{Non credo proprio. Credo di aver cambiato idea...}{}{5}{gf2660 1}{420}{}
+{327}{Certamente. Cosa vorresti che facessi?}{}{5}{gf2661 1}{336}{}
+{328}{Non credo proprio. Credo di aver cambiato idea...}{}{5}{gf2661 1}{420}{}
+{329}{Certamente. Cosa vorresti che facessi?}{}{5}{gf2662 1}{350}{}
+{330}{Non credo proprio. Credo di aver cambiato idea...}{}{5}{gf2662 1}{420}{}
+{331}{Uh... va bene! Cosa tu serve che io fa?}{}{-4}{gf2660 1}{336}{}
+{332}{Uh... va bene! Cosa tu serve che io fa?}{}{-4}{gf2661 1}{336}{}
+{333}{Uh... va bene! Cosa tu serve che io fa?}{}{-4}{gf2662 1}{350}{}
+{334}{Qualche domanda prima di continuare...}{}{5}{}{528}{lc1 6}
+{336}{Vi sono quattro esseri di grande potere che vivono ancora qui nel Vuoto. Uno è Arronax, che già conosci... hai sentito parlare anche di Gorgoth, Kraka-tur e del Flagello di Kree?}{Vi sono quattro esseri di grande potere che vivono ancora qui nel Vuoto. Uno è Arronax, che già conosci... hai sentito parlare anche di Gorgoth, Kraka-tur e del Flagello di Kree?}{}{42}{}{}
+{337}{Sì, conosco le loro leggende...}{}{5}{gf2048 0, gf2043 0}{361}{}
+{338}{Non ne sono troppo sicuro... chi sono?}{}{5}{gf2048 0, gf2043 1}{502}{}
+{339}{Sì! Io sa!}{}{-4}{gf2048 0, gf2043 0}{361}{}
+{340}{Uh... forse... chi essere loro?}{}{-4}{gf2048 0, gf2043 1}{502}{}
+{345}{Sì... sono già morti...}{}{5}{gf2048 1, gf2043 1}{414}{}
+{346}{Sì! Loro morti!}{}{-4}{gf2048 1, gf2043 1}{414}{}
+{350}{Vi sono tre esseri di grande potere che vivono ancora qui nel Vuoto. Forse hai sentito parlare di Gorgoth, Kraka-tur e del Flagello di Kree?}{Vi sono tre esseri di grande potere che vivono ancora qui nel Vuoto. Forse hai sentito parlare di Gorgoth, Kraka-tur e del Flagello di Kree?}{}{43}{}{}
+{351}{Sì, conosco le loro leggende...}{}{5}{gf2048 0}{361}{}
+{352}{Non ne sono troppo sicuro... chi sono?}{}{5}{gf2048 0}{502}{}
+{353}{Sì! Io sa!}{}{-4}{gf2048 0}{361}{}
+{354}{Uh... forse... chi essere loro?}{}{-4}{gf2048 0}{502}{}
+{355}{Sì... sono già morti...}{}{5}{gf2048 1}{414}{}
+{356}{Sì! Loro morti!}{}{-4}{gf2048 1}{414}{}
+{361}{Le loro storie non hanno importanza, ma furono mandati qui proprio come me... per decreto del Consiglio Elfico. Non serbo alcun rancore verso di loro — non mi si sono mai opposti — ma sono molto potenti, gli ultimi abitanti del Vuoto che rappresentino ancora una minaccia per me...}{Le loro storie non hanno importanza, ma furono mandati qui proprio come me... per decreto del Consiglio Elfico. Non serbo alcun rancore verso di loro — non mi si sono mai opposti — ma sono molto potenti, gli ultimi abitanti del Vuoto che rappresentino ancora una minaccia per me...}{}{44}{}{}
+{362}{E dove posso trovarli?}{}{5}{}{-68}{}
+{363}{Dove stare questi tipi?}{}{-4}{}{-68}{}
+{364}{Hai già usato i dispositivi dei Portali... indossare questo anello mentre li adoperi ti aiuterà a orientarti più facilmente. [Ti porge un anello] Uccidili tutti e torna da me. Hai capito?}{Hai già usato i dispositivi dei Portali... indossare questo anello mentre li adoperi ti aiuterà a orientarti più facilmente. [Ti porge un anello] Uccidili tutti e torna da me. Hai capito?}{}{45}{}{}
+{365}{Sì.}{}{5}{}{382}{}
+{366}{Uh... sì!}{}{-4}{}{382}{}
+{367}{Aspetta... cosa sono esattamente le Pietre dei Portali?}{}{5}{}{369}{}
+{368}{Cosa P-pie-t-tre P-por-t-tali?}{}{-4}{}{369}{}
+{369}{I dispositivi dei Portali erano qui prima di chiunque di noi... una reliquia di un'antica civiltà scomparsa molto tempo fa. Ho imparato a usarli durante il tempo che ho trascorso qui...}{I dispositivi dei Portali erano qui prima di chiunque di noi... una reliquia di un'antica civiltà scomparsa molto tempo fa. Ho imparato a usarli durante il tempo che ho trascorso qui...}{}{46}{}{}
+{370}{Ci sono ancora abitanti di quella civiltà qui nel Vuoto?}{}{5}{}{375}{}
+{371}{Vecchi genti ancora qui?}{}{-4}{}{375}{}
+{372}{Capisco. Sono pronto a portare a termine l'incarico di cui abbiamo parlato...}{}{5}{}{382}{}
+{373}{Va bene! Io pronto ad andare!}{}{-4}{}{382}{}
+{375}{Non so nulla della civiltà che si trovava qui prima. Restavano solo rovine, persino quando vi fui mandato la prima volta...}{Non so nulla della civiltà che si trovava qui prima. Restavano solo rovine, persino quando vi fui mandato la prima volta...}{}{47}{}{}
+{376}{Capisco. Sono pronto a portare a termine l'incarico di cui abbiamo parlato...}{}{5}{}{382}{}
+{377}{Va bene! Io pronto ad andare!}{}{-4}{}{382}{}
+{382}{Allora distruggili e torna qui...}{Allora distruggili e torna qui...}{}{48}{}{qu1031 1}
+{383}{L'ho già fatto...}{}{5}{gf2048 1}{414}{}
+{384}{Farò così e tornerò. [Digli la verità.]}{}{5}{gf2660 1, gf2048 0}{0}{gf2666 1, qu1031 2, gf2057 1, gf2066 1}
+{385}{Farò così e tornerò. [Digli la verità.]}{}{5}{gf2661 1, gf2048 0}{0}{gf2667 1, qu1031 2, gf2057 1, gf2066 1}
+{386}{Farò così e tornerò. [Digli la verità.]}{}{5}{gf2662 1, gf2048 0}{0}{gf2666 1, qu1031 2, gf2057 1, gf2066 1}
+{387}{Farò così e tornerò. [Mentigli.]}{}{5}{gf2660 1, gf2048 0}{0}{gf2666 1, gf2058 1, gf2066 1}
+{388}{Farò così e tornerò. [Mentigli.]}{}{5}{gf2661 1, gf2048 0}{0}{gf2667 1, gf2058 1, gf2066 1}
+{389}{Farò così e tornerò. [Mentigli.]}{}{5}{gf2662 1, gf2048 0}{0}{gf2666 1, gf2058 1, gf2066 1}
+{390}{Io già fatto!}{}{-4}{gf2048 1}{414}{}
+{391}{Va bene! Io fa e torna!}{}{-4}{gf2660 1, gf2048 0}{0}{gf2666 1, qu1031 2, gf2066 1}
+{392}{Va bene! Io fa e torna!}{}{-4}{gf2661 1, gf2048 0}{0}{gf2667 1, qu1031 2, gf2066 1}
+{393}{Va bene! Io fa e torna!}{}{-4}{gf2662 1, gf2048 0}{0}{gf2666 1, qu1031 2, gf2066 1}
+{395}{Vedo che hai fatto ritorno... e hai portato a termine il compito che ti ho affidato?}{Vedo che hai fatto ritorno... e hai portato a termine il compito che ti ho affidato?}{}{49}{}{}
+{396}{Sì... sono tutti morti.}{}{5}{gf2666 1, gf2048 1}{414}{}
+{397}{Sì... sono tutti morti.}{}{5}{gf2667 1, gf2043 1, gf2048 1}{414}{}
+{398}{No, non ancora...}{}{5}{gf2043 0, gf2048 0}{}{fl 410}
+{399}{No, non ancora...}{}{5}{gf2043 1, gf2048 0}{}{fl 410}
+{400}{No, non ancora...}{}{5}{gf2043 0, gf2048 1}{}{fl 410}
+{401}{Sì! Tutti morti...}{}{-4}{gf2666 1, gf2048 1}{414}{}
+{402}{Sì! Tutti morti...}{}{-4}{gf2667 1, gf2043 1, gf2048 1}{414}{}
+{403}{Ehm... no...}{}{-4}{gf2043 0, gf2048 0}{}{fl 410}
+{404}{Ehm... no...}{}{-4}{gf2043 1, gf2048 0}{}{fl 410}
+{405}{Ehm... no...}{}{-4}{gf2043 0, gf2048 1}{}{fl 410}
+{406}{Scusa Kerghan, ma credo che ammazzerò TE invece...}{}{5}{}{420}{}
+{410}{Allora fallo e torna.}{Allora fallo e torna.}{}{50}{}{}
+{414}{Magnifico. Allora sei davvero pronto a camminare al mio fianco in questo viaggio. Resta solo da attraversare il ponte... sei pronto?}{Magnifico. Allora sei davvero pronto a camminare al mio fianco in questo viaggio. Resta solo da attraversare il ponte... sei pronto?}{}{51}{}{qu1031 4}
+{415}{Sì... andiamo e portiamo tutto a compimento insieme...}{}{5}{}{-98}{}
+{416}{Non credo proprio. Credo di aver cambiato idea...}{}{5}{}{429}{}
+{417}{Uh, va bene!}{}{-4}{}{-98}{}
+{418}{Questo non piace più a me... penso che picchia TE invece!}{}{-4}{}{429}{}
+{420}{Cosa? Ma pensavo ti fossi unito a me perché avevi visto la verità, perché condividevi la mia causa di liberare il mondo dalla vita e dai suoi abomini...}{Cosa? Ma pensavo ti fossi unito a me perché avevi visto la verità, perché condividevi la mia causa di liberare il mondo dalla vita e dai suoi abomini...}{}{52}{}{}
+{421}{E lo farò, ma non ho più bisogno di TE per riuscirci, Kerghan...}{}{5}{}{435}{gf2050 1}
+{422}{Ho ancora possibilità di scegliere, e scelgo il sentiero dei giusti...}{}{5}{}{438}{gf2051 1}
+{423}{Arcanum non avrà alcun pantheon. Ne sarò il solo dio...}{}{5}{}{441}{}
+{424}{Non ho alcuna causa. Non prendo ordini da te, né da nessun altro...}{}{5}{}{450}{gf2056 1}
+{425}{Perdona la distrazione. Ora, cos'è che dovevo fare?}{}{5}{gf2660 1, gf2666 0, gf2667 0}{336}{}
+{426}{Perdona la distrazione. Ora, cos'è che dovevo fare?}{}{5}{gf2661 1, gf2666 0, gf2667 0}{336}{}
+{427}{Perdona la distrazione. Ora, cos'è che dovevo fare?}{}{5}{gf2662 1, gf2666 0, gf2667 0}{336}{}
+{429}{[Kerghan si raddrizza di fronte a te, stringendo i pugni; puoi avvertire l'immenso potere che comanda.] Non ho più tempo per i tuoi giochi, viaggiatore. Devi scegliere, e adesso. Cammini con me, e con la morte? O devo mandarti in quel grande mare morto proprio ora...?}{[Kerghan si raddrizza di fronte a te, stringendo i pugni; puoi avvertire l'immenso potere che comanda.] Non ho più tempo per i tuoi giochi, viaggiatore. Devi scegliere, e adesso. Cammini con me, e con la morte? O devo mandarti in quel grande mare morto proprio ora...?}{}{53}{}{}
+{430}{Camminerò insieme alla morte. Sarò il suo campione DA SOLO...}{}{5}{}{435}{gf2050 1}
+{431}{Ho ancora possibilità di scegliere, e scelgo il sentiero dei giusti...}{}{5}{}{438}{gf2051 1}
+{432}{Né tu né la morte sarete dio. Soltanto io regnerò come meglio credo.}{}{5}{}{441}{}
+{433}{Non ho alcuna causa. Sei soltanto una seccatura di cui occuparsi.}{}{5}{}{450}{gf2056 1}
+{434}{Io detto che io ammazza te!}{}{-4}{}{438}{}
+{435}{[Ti guarda, quasi con tristezza.] Se davvero ti credessi... se pensassi che tu abbia il potere o la forza di volontà per fare ciò che va fatto, ti passerei volentieri il testimone e lascerei andare questa esistenza per sempre. Ma tu non ce l'hai, e quindi devo distruggerti.}{[Ti guarda, quasi con tristezza.] Se davvero ti credessi... se pensassi che tu abbia il potere o la forza di volontà per fare ciò che va fatto, ti passerei volentieri il testimone e lascerei andare questa esistenza per sempre. Ma tu non ce l'hai, e quindi devo distruggerti.}{}{54}{}{}
+{436}{E sia. Vediamo chi è più degno di cingere la corona della morte...}{}{5}{}{-71}{co}
+{438}{E sia. Ho scelto di seguire la morte fino alla fine di questo viaggio. Vediamo ora chi sceglierà in questo conflitto finale...}{E sia. Ho scelto di seguire la morte fino alla fine di questo viaggio. Vediamo ora chi sceglierà in questo conflitto finale...}{}{55}{}{}
+{439}{Sì... facciamola finita...}{}{5}{}{-71}{co}
+{440}{Lotta! Uccidi! Distruggi!}{}{-4}{}{-71}{co}
+{441}{[Kerghan ride.] La divinità, eh? E che sorta di dio credi che saresti?}{[Kerghan ride.] La divinità, eh? E che sorta di dio credi che saresti?}{}{56}{}{}
+{442}{Un dio giusto... non commetterò gli errori degli altri...}{}{5}{}{447}{gf2052 1}
+{443}{Un dio più oscuro... la paura, e solo la paura, li farà obbedire...}{}{5}{}{447}{gf2053 1}
+{444}{Un dio silenzioso... Li lascerò al loro destino...}{}{5}{}{447}{gf2054 1 }
+{445}{Non lo so... non è importante in questo momento...}{}{5}{}{447}{gf2055 1}
+{447}{Capisco. Molto bene... finiamola una volta per tutte. La morte deciderà quale dio farà ritorno su Arcanum...}{Capisco. Molto bene... finiamola una volta per tutte. La morte deciderà quale dio farà ritorno su Arcanum...}{}{57}{}{}
+{448}{Sì, il tempo per questo conflitto è ormai passato da un pezzo. Addio...}{}{5}{}{-71}{co}
+{450}{Capisco. [Kerghan ti guarda, quasi con tristezza.] Si dice che l'uomo senza causa muoia senza gloria. Non verrai ricordato quando la morte verrà a reclamarti... il tuo nome sarà dimenticato in quell'infinita distesa di grigio...}{Capisco. [Kerghan ti guarda, quasi con tristezza.] Si dice che l'uomo senza causa muoia senza gloria. Non verrai ricordato quando la morte verrà a reclamarti... il tuo nome sarà dimenticato in quell'infinita distesa di grigio...}{}{58}{}{}
+{451}{Non mi importa delle tue ciance. Finiamola qui e chiudiamo la faccenda...}{}{5}{}{453}{}
+{453}{Bene. Allora sia la morte a decidere se la causa più grande sia la sua, o nessuna causa affatto...}{Bene. Allora sia la morte a decidere se la causa più grande sia la sua, o nessuna causa affatto...}{}{59}{}{}
+{454}{Sì, il tempo per questo conflitto è ormai passato da un pezzo. Addio...}{}{5}{}{-71}{co}
+{456}{Ebbene. Ascolta la mia storia e decidi da te. So che il tuo cammino è stato lungo, proprio come il mio. Forse potremmo ancora trovarci d'accordo...}{Ebbene. Ascolta la mia storia e decidi da te. So che il tuo cammino è stato lungo, proprio come il mio. Forse potremmo ancora trovarci d'accordo...}{}{60}{}{}
+{457}{Goditi queste parole... saranno le tue ultime...}{}{5}{gf2663 1, gf2664 0}{460}{}
+{458}{Vi prego, continuate...}{}{5}{gf2664 1, gf2663 0}{460}{}
+{459}{Uh, va bene!}{}{-4}{}{460}{}
+{460}{In Arcanum ero un mago di grande potere, l'unico umano a sedere nel grande Consiglio Elfico. Per duecento anni ho studiato la magia della Negromanzia... le arti della guarigione fisica e spirituale, la resurrezione delle anime dei defunti...}{In Arcanum ero un mago di grande potere, l'unico umano a sedere nel grande Consiglio Elfico. Per duecento anni ho studiato la magia della Negromanzia... le arti della guarigione fisica e spirituale, la resurrezione delle anime dei defunti...}{}{61}{}{}
+{461}{E dunque? Cos'è successo?}{}{5}{}{463}{}
+{462}{Eh? E allora cosa?}{}{-4}{}{463}{}
+{463}{Forse è solo il modo di fare degli umani, ma ciò che avevo visto e imparato non bastava. Bramavo la conoscenza, sentivo l'ombra della mia stessa mortalità. E così ho scavato più a fondo, e mi sono stati mostrati i segreti della Negromanzia Nera, e ho gioito delle verità che avevo scoperto, e le ho condivise con il consiglio...}{Forse è solo il modo di fare degli umani, ma ciò che avevo visto e imparato non bastava. Bramavo la conoscenza, sentivo l'ombra della mia stessa mortalità. E così ho scavato più a fondo, e mi sono stati mostrati i segreti della Negromanzia Nera, e ho gioito delle verità che avevo scoperto, e le ho condivise con il consiglio...}{}{62}{}{}
+{464}{Solo un mostro come te potrebbe scambiare un tale male per verità...}{}{5}{gf2663 1, gf2664 0}{467}{}
+{465}{Eppure loro la vedevano diversamente da te...}{}{5}{gf2664 1, gf2663 0}{467}{}
+{466}{Consiglio non piace cosa tu fatto...}{}{-4}{}{467}{}
+{467}{[Kerghan ride tra sé.] Il Consiglio... quel triste Consiglio di burattini. Non sapevano cosa pensare, e come potevano? Erano scoperte nuove, non c'erano precedenti... e hanno dato ascolto ad Arronax anziché alla voce della propria ragione...}{[Kerghan ride tra sé.] Il Consiglio... quel triste Consiglio di burattini. Non sapevano cosa pensare, e come potevano? Erano scoperte nuove, non c'erano precedenti... e hanno dato ascolto ad Arronax anziché alla voce della propria ragione...}{}{63}{}{}
+{468}{Cosa intendi? Cosa c'entra Arronax con tutto questo?}{}{5}{}{471}{}
+{469}{Arro-naks? Che c'entra lui con questo?}{}{-4}{}{471}{}
+{471}{Arronax! Mi ha odiato fin dal principio. Figlio di Nasrudin, fiero erede elfico alla guida del Concilio... considerava la mia presenza nel Concilio una farsa, un disonore per le vie della magia. Attese un'occasione per diffamarmi e, quando si presentò, mi attaccò ferocemente...}{Arronax! Mi ha odiato fin dal principio. Figlio di Nasrudin, fiero erede elfico alla guida del Concilio... considerava la mia presenza nel Concilio una farsa, un disonore per le vie della magia. Attese un'occasione per diffamarmi e, quando si presentò, mi attaccò ferocemente...}{}{64}{}{}
+{472}{Perché? Cos'è successo?}{}{5}{}{474}{}
+{473}{Cosa lui fatto?}{}{-4}{}{474}{}
+{474}{I miei studi riguardavano le anime dei morti. Una volta visto il lato più oscuro della Negromanzia, ho iniziato a parlare con quelle anime, ad animare i corpi senz'anima, a spegnere la vita dei viventi...}{I miei studi riguardavano le anime dei morti. Una volta visto il lato più oscuro della Negromanzia, ho iniziato a parlare con quelle anime, ad animare i corpi senz'anima, a spegnere la vita dei viventi...}{}{65}{}{}
+{475}{Questo è innegabilmente malvagio, Kerghan! Come puoi pensarla diversamente?}{}{5}{}{478}{gf2663 1, gf2664 0}
+{476}{Ma non capisci come qualcuno possa considerare malvagie quelle azioni?}{}{5}{}{478}{gf2664 1, gf2663 0}
+{477}{Cose brutte! Cose cattive! Ecco perché Kon-cilio arrabbiato!}{}{-4}{}{478}{}
+{478}{I corpi su cui conducevo i miei esperimenti erano già morti! Se ne risvegliavo le anime per poi spegnerle di nuovo, chi può dire che non ne avessi il diritto? Non sono un mostro... so che il confine tra il bene e il male è sfumato e forse non tutte le mie azioni sono state pure, ma non ho mai ucciso un'anima viva...}{I corpi su cui conducevo i miei esperimenti erano già morti! Se ne risvegliavo le anime per poi spegnerle di nuovo, chi può dire che non ne avessi il diritto? Non sono un mostro... so che il confine tra il bene e il male è sfumato e forse non tutte le mie azioni sono state pure, ma non ho mai ucciso un'anima viva...}{}{66}{}{ru 2088}
+{479}{Quella tesi è debole... le giustificazioni di chi ha colpa...}{}{5}{gf2663 1, gf2664 0}{482}{}
+{480}{Hai un buon argomento, ma potrebbero esserci delle falle nella tua logica...}{}{5}{gf2664 1, gf2663 0}{482}{}
+{481}{Ma comunque non bene... sempre cose cattive...}{}{-4}{}{482}{}
+{482}{E chi sei tu, o chi sono loro, per giudicarmi? E il bando? Bandito per qualche esperimento discutibile? Il Concilio era pronto a esiliarmi, a escludermi dai suoi ranghi... ma no! La gelosia di Arronax li ha messi contro di me, ha forzato loro la mano. Le sue parole sono diventate le prove a mio carico, e mi hanno condannato al Vuoto.}{E chi sei tu, o chi sono loro, per giudicarmi? E il bando? Bandito per qualche esperimento discutibile? Il Concilio era pronto a esiliarmi, a escludermi dai suoi ranghi... ma no! La gelosia di Arronax li ha messi contro di me, ha forzato loro la mano. Le sue parole sono diventate le prove a mio carico, e mi hanno condannato al Vuoto.}{}{67}{}{}
+{483}{E alla fine anche Arronax fu inviato qui...}{}{5}{}{485}{}
+{484}{E Arro-naks... pure lui bandito, vero?}{}{-4}{}{485}{}
+{485}{Sì... per lo stesso crimine su scala ben più vasta. E quando ci incontrammo qui nel Vuoto, io ero divenuto assai più potente di lui, ed egli temette di nuovo le mie parole e mi mosse guerra. E ora giace in catene, e questo Vuoto è davvero divenuto la sua prigione. Non così per me...}{Sì... per lo stesso crimine su scala ben più vasta. E quando ci incontrammo qui nel Vuoto, io ero divenuto assai più potente di lui, ed egli temette di nuovo le mie parole e mi mosse guerra. E ora giace in catene, e questo Vuoto è davvero divenuto la sua prigione. Non così per me...}{}{68}{}{}
+{486}{Che intendi?}{}{5}{}{88}{}
+{487}{Perché non per te?}{}{-4}{}{88}{}
+{489}{Cosa? Arronax...? [Kerghan trema dalla furia.] Devo supporre che tu non l'abbia condotto qui come sacrificio, viaggiatore? Hai scelto la tua fazione una volta per tutte...?}{Cosa? Arronax...? [Kerghan trema dalla furia.] Devo supporre che tu non l'abbia condotto qui come sacrificio, viaggiatore? Hai scelto la tua fazione una volta per tutte...?}{}{69}{}{}
+{490}{Si potrebbe dire che ho visto la luce, Kerghan...}{}{5}{}{492}{}
+{491}{Uh... tu non piace più a me... adesso tu muore...}{}{-4}{}{492}{}
+{492}{E sia, dunque. Finiamola una volta per tutte... e la morte sarà il nostro giudice supremo. E forse è meglio così, forse questo è l'unico modo in cui posso mostrarti la verità delle mie parole. Ti manderò in quel grande mare morto, e allora capirai. Addio, a tutti e due...}{E sia, dunque. Finiamola una volta per tutte... e la morte sarà il nostro giudice supremo. E forse è meglio così, forse questo è l'unico modo in cui posso mostrarti la verità delle mie parole. Ti manderò in quel grande mare morto, e allora capirai. Addio, a tutti e due...}{}{70}{}{}
+{493}{Addio, Kerghan...}{}{5}{}{-71}{}
+{494}{Ciao-ciao, Kergi...}{}{-4}{}{-71}{}
+{495}{Cosa? Ah, il tradimento... [Kerghan trema dalla furia.] Devo supporre che tu non abbia condotto qui i tuoi compagni come sacrificio? Hai scelto la tua fazione una volta per tutte...?}{Cosa? Ah, il tradimento... [Kerghan trema dalla furia.] Devo supporre che tu non abbia condotto qui i tuoi compagni come sacrificio? Hai scelto la tua fazione una volta per tutte...?}{}{71}{}{}
+{496}{Si potrebbe dire che ho visto la luce, Kerghan...}{}{5}{}{498}{}
+{497}{Uh... tu non piace più a me... adesso tu muore...}{}{-4}{}{498}{}
+{498}{E sia, dunque. Finiamola una volta per tutte... e la morte sarà il nostro giudice supremo. E forse è meglio così, forse questo è l'unico modo in cui posso mostrarti la verità delle mie parole. Ti manderò in quel grande mare morto, e allora capirai. Addio, a tutti voi...}{E sia, dunque. Finiamola una volta per tutte... e la morte sarà il nostro giudice supremo. E forse è meglio così, forse questo è l'unico modo in cui posso mostrarti la verità delle mie parole. Ti manderò in quel grande mare morto, e allora capirai. Addio, a tutti voi...}{}{72}{}{}
+{499}{Addio, Kerghan...}{}{5}{}{-71}{}
+{500}{Ciao-ciao, Kergi...}{}{-4}{}{-71}{}
+{502}{Di quale di loro vorresti sapere?}{Di quale di loro vorresti sapere?}{}{73}{}{}
+{503}{Gorgoth.}{}{1}{}{509}{}
+{504}{Il Flagello di Kree.}{}{1}{}{515}{}
+{505}{Kraka-tur.}{}{1}{}{521}{}
+{506}{Dimmi solo cosa vuoi che faccia...}{}{5}{}{-68}{}
+{507}{Uh... cosa tu vuole che io fa?}{}{-4}{}{-68}{}
+{509}{Gorgoth era una bestia priva di senno che non pensava ad altro che alla morte e alla distruzione durante il suo tempo su Arcanum. Fu solo grazie alla forza congiunta di Nasrudin e del Concilio Elfico che venne bandito nel Vuoto.}{Gorgoth era una bestia priva di senno che non pensava ad altro che alla morte e alla distruzione durante il suo tempo su Arcanum. Fu solo grazie alla forza congiunta di Nasrudin e del Concilio Elfico che venne bandito nel Vuoto.}{}{74}{}{}
+{510}{Parlami degli altri...}{}{5}{}{502}{}
+{511}{Dimmi solo cosa vuoi che faccia...}{}{5}{}{-68}{}
+{512}{E gli altri tipi?}{}{-4}{}{502}{}
+{513}{Uh... cosa tu vuole che io fa?}{}{-4}{}{-68}{}
+{515}{Il Flagello di Kree era un conquistatore barbaro vissuto nell'Età delle Leggende. Mise a ferro e fuoco la città che porta il suo nome, senza lasciare un solo superstite...}{Il Flagello di Kree era un conquistatore barbaro vissuto nell'Età delle Leggende. Mise a ferro e fuoco la città che porta il suo nome, senza lasciare un solo superstite...}{}{75}{}{}
+{516}{Parlami degli altri...}{}{5}{}{502}{}
+{517}{Dimmi solo cosa vuoi che faccia...}{}{5}{}{-68}{}
+{518}{E gli altri tipi?}{}{-4}{}{502}{}
+{519}{Uh... cosa tu vuole che io fa?}{}{-4}{}{-68}{}
+{521}{Kraka-tur era una creatura spaventosa, metà uomo e metà drago, che terrorizzava la gente di Arcanum. Se non fosse stato una creatura così codarda, forse avrebbe potuto sconfiggere il Consiglio Elfico quando vennero a esiliarlo.}{Kraka-tur era una creatura spaventosa, metà uomo e metà drago, che terrorizzava la gente di Arcanum. Se non fosse stato una creatura così codarda, forse avrebbe potuto sconfiggere il Consiglio Elfico quando vennero a esiliarlo.}{}{76}{}{}
+{522}{Parlami degli altri...}{}{5}{}{502}{}
+{523}{Dimmi solo cosa vuoi che faccia...}{}{5}{}{-68}{}
+{524}{E gli altri tipi?}{}{-4}{}{502}{}
+{525}{Uh... cosa tu vuole che io fa?}{}{-4}{}{-68}{}
+{528}{Naturalmente...}{Naturalmente...}{}{77}{}{}
+{529}{Dimmi come sei arrivato fin qui...}{}{5}{}{541}{}
+{530}{Parlami di quello che è successo con Arronax...}{}{5}{}{544}{}
+{531}{Parlami degli Elfi Scuri e del Clan della Montagna Nera...}{}{5}{}{547}{}
+{532}{Cos'è che vuoi davvero, Kerghan?}{}{5}{}{554}{}
+{533}{Per ora niente. Ora, cosa vuoi fare, Kerghan?}{}{5}{lc1 1}{129}{}
+{534}{Non ho altre domande. Come ho detto, me ne vado...}{}{5}{lc1 2}{139}{}
+{535}{Nient'altro. Dicevo che pensavo fossi pazzo...}{}{5}{lc1 3}{159}{}
+{536}{Nient'altro. Dicevo che pensavo che la tua opinione fosse pericolosa...}{}{5}{lc1 4}{165}{}
+{537}{Basta domande. Ora, cosa stavi dicendo?}{}{5}{lc1 5}{175}{}
+{538}{Per ora niente. Sono pronto a continuare la nostra alleanza...}{}{5}{lc1 6}{324}{}
+{541}{Ero il primo dei Necromanti, e il consiglio elfico non vedeva di buon occhio i miei studi sul lato più oscuro di quella disciplina. Dopo un'inchiesta sulle mie attività, il consiglio decise di esiliarmi, ma Arronax, nel suo odio viscerale verso di me, li convinse che la bando fosse più appropriata per i miei cosiddetti "crimini". E così fui bandito poco dopo...}{Ero il primo dei Necromanti, e il consiglio elfico non vedeva di buon occhio i miei studi sul lato più oscuro di quella disciplina. Dopo un'inchiesta sulle mie attività, il consiglio decise di esiliarmi, ma Arronax, nel suo odio viscerale verso di me, li convinse che la bando fosse più appropriata per i miei cosiddetti "crimini". E così fui bandito poco dopo...}{}{78}{}{}
+{542}{Capisco. Ancora qualche domanda...}{}{5}{}{528}{}
+{544}{Arronax fu bandito qui solo pochi anni dopo di me. Dopo aver visto quanto fossi diventato potente, radunò un esercito sgangherato contro di me, ma i suoi sforzi furono vani. Distrussi la sua armata e lo gettai in catene. Una fine degna di lui, e la giusta ricompensa per la sua sconfinata arroganza...}{Arronax fu bandito qui solo pochi anni dopo di me. Dopo aver visto quanto fossi diventato potente, radunò un esercito sgangherato contro di me, ma i suoi sforzi furono vani. Distrussi la sua armata e lo gettai in catene. Una fine degna di lui, e la giusta ricompensa per la sua sconfinata arroganza...}{}{79}{}{}
+{545}{Capisco. Ancora qualche domanda...}{}{5}{}{528}{}
+{547}{Gli Elfi Oscuri iniziarono a lanciare il loro richiamo attraverso il Vuoto subito dopo il bando di Arronax. Quando le loro flebili grida furono udite, il loro padrone era già stato sconfitto e imprigionato. Fingendo di essere lui, orchestrai la manipolazione dei Panarii, costrinsi gli Elfi Oscuri a tradire la fiducia di Loghaire e del Clan della Ruota e feci sì che il Clan della Montagna Nera venisse mandato da me.}{Gli Elfi Oscuri iniziarono a lanciare il loro richiamo attraverso il Vuoto subito dopo il bando di Arronax. Quando le loro flebili grida furono udite, il loro padrone era già stato sconfitto e imprigionato. Fingendo di essere lui, orchestrai la manipolazione dei Panarii, costrinsi gli Elfi Oscuri a tradire la fiducia di Loghaire e del Clan della Ruota e feci sì che il Clan della Montagna Nera venisse mandato da me.}{}{80}{}{}
+{548}{E che cosa sta facendo il Clan della Montagna Nera?}{}{5}{}{551}{}
+{549}{Interessante. Qualche altra domanda...}{}{5}{}{528}{}
+{551}{Il Clan della Montagna Nera è stato portato qui a causa della natura della tecnologia e della magia... i vincoli che sigillano il portale di ritorno ad Arcanum si stanno indebolendo a causa dell'ascesa della tecnologia. Ho portato qui i nani per costruire un dispositivo in grado di infrangere i sigilli una volta per tutte...}{Il Clan della Montagna Nera è stato portato qui a causa della natura della tecnologia e della magia... i vincoli che sigillano il portale di ritorno ad Arcanum si stanno indebolendo a causa dell'ascesa della tecnologia. Ho portato qui i nani per costruire un dispositivo in grado di infrangere i sigilli una volta per tutte...}{}{81}{}{}
+{552}{Capisco. Ancora qualche domanda...}{}{5}{}{528}{}
+{554}{Voglio la fine di ogni vita. Ho sondato i misteri della morte e ne ho visto la verità. La morte è lo stato naturale delle cose, e la vita è una distorsione dell'ordine naturale. Vi porrò fine, una volta per tutte...}{Voglio la fine di ogni vita. Ho sondato i misteri della morte e ne ho visto la verità. La morte è lo stato naturale delle cose, e la vita è una distorsione dell'ordine naturale. Vi porrò fine, una volta per tutte...}{}{82}{}{}
+{555}{Capisco. Ancora qualche domanda...}{}{5}{}{528}{}
+{557}{Magnifico. Ho trascorso gli ultimi duemila anni a sviluppare la mia filosofia, ma sono sempre impaziente di ascoltare i pensieri altrui. Ti prego, procedi...}{Magnifico. Ho trascorso gli ultimi duemila anni a sviluppare la mia filosofia, ma sono sempre impaziente di ascoltare i pensieri altrui. Ti prego, procedi...}{}{83}{}{}
+{558}{Ebbene. Parliamo della natura della vita e della morte...}{}{5}{}{564}{re 5}
+{564}{Sì... parliamone pure. È mia opinione che la natura della vita sia accidentale, che questa realtà che sperimentiamo non sia altro che una distorsione della morte. Che ne dici, viaggiatore?}{Sì... parliamone pure. È mia opinione che la natura della vita sia accidentale, che questa realtà che sperimentiamo non sia altro che una distorsione della morte. Che ne dici, viaggiatore?}{}{84}{}{}
+{565}{Come hai detto tu, posso basarmi soltanto sulla mia esperienza...}{}{5}{gf2668 1}{570}{lc1 0}
+{566}{Penso che tu stia facendo delle generalizzazioni... apri gli occhi...}{}{5}{gf2668 1}{640}{}
+{567}{Come hai detto tu, posso basarmi soltanto sulla mia esperienza...}{}{5}{gf2669 1}{570}{}
+{568}{Penso che tu stia facendo delle generalizzazioni... apri gli occhi...}{}{5}{gf2669 1}{640}{}
+{570}{Sì... ma cosa ti ha insegnato quell'esperienza? Non conosco le strade che hai percorso, ma so per certo che ogni creatura vivente prova dolore e perdita... ed è mia opinione che li provino perché non sono MAI state destinate a ciò che noi conosciamo come vita... le loro anime non sono adatte a sostenerla...}{Sì... ma cosa ti ha insegnato quell'esperienza? Non conosco le strade che hai percorso, ma so per certo che ogni creatura vivente prova dolore e perdita... ed è mia opinione che li provino perché non sono MAI state destinate a ciò che noi conosciamo come vita... le loro anime non sono adatte a sostenerla...}{}{85}{}{}
+{571}{L'esperienza mi ha insegnato che il fanatismo è pericoloso...}{}{5}{}{646}{}
+{572}{Fermo, Kerghan. Questa supposizione si basa sulla TUA esperienza...}{}{5}{gf2668 1}{576}{                  }
+{573}{Non è presuntuoso da parte tua prendere questa decisione per tutti?}{}{5}{}{646}{}
+{576}{[Kerghan resta in silenzio per un momento, riflettendo.] Sì, hai ragione. Ti concedo questo punto. Ma! Io ho visto entrambi i lati, mentre tu conosci solo le terre dei viventi. Credimi quando dico che le anime richiamate a questa vita provano un dolore atroce... è contro natura...}{[Kerghan resta in silenzio per un momento, riflettendo.] Sì, hai ragione. Ti concedo questo punto. Ma! Io ho visto entrambi i lati, mentre tu conosci solo le terre dei viventi. Credimi quando dico che le anime richiamate a questa vita provano un dolore atroce... è contro natura...}{}{86}{}{}
+{577}{Forse le tue opinioni influenzano le tue osservazioni?}{}{5}{}{652}{}
+{578}{Penso che tu ti stia rifiutando di vedere la verità...}{}{5}{}{652}{}
+{579}{Sì, ma forse è proprio quella la natura di quelle particolari anime...}{}{5}{}{582}{}
+{582}{Cosa intendi dire? Stai forse incolpando le anime dei morti per l'intromissione dei vivi?}{Cosa intendi dire? Stai forse incolpando le anime dei morti per l'intromissione dei vivi?}{}{87}{}{}
+{583}{No. Alcune anime provano dolore perché si aggrappano con troppa forza...}{}{5}{}{588}{}
+{584}{No, ma è destino che alcuni soffrano e altri riposino in pace...}{}{5}{}{658}{}
+{585}{Non c'è né capo né coda. È semplicemente così che vanno le cose...}{}{5}{}{658}{}
+{588}{Ma parli come se quelle anime avessero scelta quando vengono richiamate indietro! È la sconsiderata spavalderia dei vivi a sottoporle ai capricci di questa esistenza...!}{Ma parli come se quelle anime avessero scelta quando vengono richiamate indietro! È la sconsiderata spavalderia dei vivi a sottoporle ai capricci di questa esistenza...!}{}{88}{}{}
+{589}{Persino i morti hanno una scelta... la colpa è loro...}{}{5}{}{663}{}
+{590}{No, ma il DOLORE se lo sono creato da soli...}{}{5}{}{594}{}
+{591}{Certo. Non dovrebbero tornare se non vogliono...}{}{5}{}{663}{}
+{594}{[Kerghan sembra pronto a replicare, ma poi tace.] Sono disposto a credere che tu possa aver ragione. Ma che prove hai?}{[Kerghan sembra pronto a replicare, ma poi tace.] Sono disposto a credere che tu possa aver ragione. Ma che prove hai?}{}{89}{}{}
+{595}{Di quale prova ho bisogno? Il tuo stato è l'unica prova necessaria...}{}{5}{}{669}{}
+{596}{Riflettici. Il dolore nasce dalla PERDITA della vita, non dalla vita stessa...}{}{5}{gf2070 0}{603}{}
+{597}{Ho parlato con anime che non provavano dolore...}{}{5}{gf2070 1}{600}{}
+{600}{Solo perché alcune anime hanno accettato la natura di questa distorsione non significa che la sua esistenza sia giustificata. Se quello che dici è corretto, allora qual è la natura della morte, della vita? Qual è lo stato naturale? Perché c'è dolore da un lato e incertezza dall'altro?}{Solo perché alcune anime hanno accettato la natura di questa distorsione non significa che la sua esistenza sia giustificata. Se quello che dici è corretto, allora qual è la natura della morte, della vita? Qual è lo stato naturale? Perché c'è dolore da un lato e incertezza dall'altro?}{}{90}{}{}
+{601}{La distorsione è causata dagli occhi con cui scegliamo di guardare...}{}{5}{}{606}{}
+{603}{Potrebbe esserci della verità nelle tue parole. Supponendo che tu abbia ragione, allora cosa causa questa distorsione? Qual è la natura della morte, della vita? Qual è lo stato naturale? Perché vi è dolore da una parte e incertezza dall'altra?}{Potrebbe esserci della verità nelle tue parole. Supponendo che tu abbia ragione, allora cosa causa questa distorsione? Qual è la natura della morte, della vita? Qual è lo stato naturale? Perché vi è dolore da una parte e incertezza dall'altra?}{}{91}{}{}
+{604}{La distorsione è causata dagli occhi con cui scegliamo di guardare...}{}{5}{}{606}{}
+{606}{[Sguardo rivolto altrove, visibilmente turbato.] Forse è la mia stessa arroganza, la mia stessa baldanza, che ci ha condotti qui, a questo bivio. La questione è... dove andare da qui? Abbiamo parlato di fato, di profezia. Ho percorso questa strada troppo a lungo per tornare indietro? Forse non ho altra scelta se non proseguire fino alla fine...}{[Sguardo rivolto altrove, visibilmente turbato.] Forse è la mia stessa arroganza, la mia stessa baldanza, che ci ha condotti qui, a questo bivio. La questione è... dove andare da qui? Abbiamo parlato di fato, di profezia. Ho percorso questa strada troppo a lungo per tornare indietro? Forse non ho altra scelta se non proseguire fino alla fine...}{}{92}{}{}
+{607}{Se scegli di farlo, allora sarò costretto a distruggerti...}{}{5}{}{675}{}
+{608}{No... Ho una soluzione. Posso liberarvi una volta per tutte...}{}{5}{}{612}{}
+{612}{[Ti guarda, quasi con tristezza.] Davvero, vorrei che ci fosse libertà per me. Ma non posso abbandonare questa vita, sapendo che potrei essere richiamato nel suo dolore. No, pare che non abbia altra scelta...}{[Ti guarda, quasi con tristezza.] Davvero, vorrei che ci fosse libertà per me. Ma non posso abbandonare questa vita, sapendo che potrei essere richiamato nel suo dolore. No, pare che non abbia altra scelta...}{}{93}{}{}
+{613}{Allora chiudiamo questa faccenda una volta per tutte...}{}{5}{}{-71}{}
+{614}{Il Dispositivo di Vendigroth... ti reciderà da questo mondo per sempre...}{}{5}{in 5616}{618}{gf2674 1}
+{615}{Quest'arma... ti reciderà da questo mondo per sempre...}{}{5}{in 2008}{618}{gf2675 1}
+{618}{[Qualcosa di simile alla speranza gli brilla negli occhi.] Davvero? Puoi recidere i legami che tengono la mia anima legata alle terre dei viventi? Questo oggetto può davvero fare una cosa simile?}{[Qualcosa di simile alla speranza gli brilla negli occhi.] Davvero? Puoi recidere i legami che tengono la mia anima legata alle terre dei viventi? Questo oggetto può davvero fare una cosa simile?}{}{94}{}{}
+{619}{Sì. Posso liberarti dal dolore che temi...}{}{5}{}{624}{}
+{620}{Potrei. Ma preferisco ucciderti con le mie stesse mani...}{}{5}{}{-71}{}
+{624}{[China il capo, le spalle afflosciate.] Per così tanti anni ho infuriato contro i vivi. Tutti quegli anni, e la distorsione era nella mia stessa anima. Nessun uomo può scorgere la natura delle proprie colpe con occhi malati... la contraddizione risiede in me stesso.}{[China il capo, le spalle afflosciate.] Per così tanti anni ho infuriato contro i vivi. Tutti quegli anni, e la distorsione era nella mia stessa anima. Nessun uomo può scorgere la natura delle proprie colpe con occhi malati... la contraddizione risiede in me stesso.}{}{95}{}{}
+{625}{Lascia che ponga fine al tuo viaggio, Kerghan. Va' a riposare.}{}{5}{}{630}{}
+{630}{Sì. Ti ringrazio... e mi dispiace. Davvero, immensamente. Forse alcune anime nascono già nella morte... non hanno mai saputo come vivere...}{Sì. Ti ringrazio... e mi dispiace. Davvero, immensamente. Forse alcune anime nascono già nella morte... non hanno mai saputo come vivere...}{}{96}{}{}
+{631}{Sì, credo che tu possa avere ragione...}{}{5}{}{636}{}
+{636}{Addio, viaggiatore. La mia strada finisce qui... ti auguro buona fortuna per la tua...}{Addio, viaggiatore. La mia strada finisce qui... ti auguro buona fortuna per la tua...}{}{97}{}{rp1073}
+{637}{Addio, Kerghan...}{}{5}{}{-80}{}
+{640}{Generalizzazioni? Dubiti che io conosca intimamente ciò di cui stiamo parlando? Forse non sei l'uomo che credevo...}{Generalizzazioni? Dubiti che io conosca intimamente ciò di cui stiamo parlando? Forse non sei la donna che credevo...}{}{98}{}{}
+{641}{Naturalmente no. Ma posso attingere solo alla mia esperienza...}{}{5}{gf2668 1}{570}{lc1 1}
+{642}{Naturalmente no. Ma posso attingere solo alla mia esperienza...}{}{5}{gf2669 1}{692}{}
+{646}{Cosa? Spetta ai forti prendere decisioni come queste! Ciò che taluni chiamano presunzione o fanatismo, io lo chiamo saldezza d'intenti. Non sono certo che tu abbia la forza di carattere per comprendere ciò che sto dicendo...}{Cosa? Spetta ai forti prendere decisioni come queste! Ciò che taluni chiamano presunzione o fanatismo, io lo chiamo saldezza d'intenti. Non sono certo che tu abbia la forza di carattere per comprendere ciò che sto dicendo...}{}{99}{}{}
+{647}{Sì... ma le tue decisioni si basano sulla TUA esperienza...}{}{5}{lc1 0, gf2668 1}{576}{lc1 1}
+{648}{Sì... ma le tue decisioni si basano sulla TUA esperienza...}{}{5}{lc1 1, gf2668 1}{680}{}
+{649}{Sono stanco di tutto questo. Il tempo delle parole è passato da un pezzo...}{}{5}{gf2668 1}{-71}{}
+{650}{Sì... ma le tue decisioni si basano sulla TUA esperienza...}{}{5}{gf2669 1}{692}{}
+{651}{Sono stanco di tutto questo. Il tempo delle parole è passato da un pezzo...}{}{5}{gf2669 1}{-71}{}
+{652}{Stai dicendo che non posso fidarmi di ciò che hanno visto i miei stessi occhi? Presumi troppo, viaggiatore... non hai ALCUNA idea di ciò che ho sopportato... di ciò che sopportano TUTTE le anime dei morti per via dell'incuria dei vivi...}{Stai dicendo che non posso fidarmi di ciò che hanno visto i miei stessi occhi? Presumi troppo, viaggiatore... non hai ALCUNA idea di ciò che ho sopportato... di ciò che sopportano TUTTE le anime dei morti per via dell'incuria dei vivi...}{}{100}{}{}
+{653}{Sì, ma forse è proprio quella la natura di quelle particolari anime...}{}{5}{lc1 0}{582}{lc1 1}
+{654}{Sì, ma forse è proprio quella la natura di quelle particolari anime...}{}{5}{lc1 1}{680}{}
+{655}{Combattiamo e facciamola finita...}{}{5}{}{-71}{}
+{658}{Temo di non essere d'accordo con te. E anche se lo fossi, la tua osservazione sulla casualità del destino, o della vita, non fa che dimostrare la mia tesi precedente... la natura della vita è il caos, a causa della sua esistenza innaturale. Semplicemente non dovrebbe essere qui...}{Temo di non essere d'accordo con te. E anche se lo fossi, la tua osservazione sulla casualità del destino, o della vita, non fa che dimostrare la mia tesi precedente... la natura della vita è il caos, a causa della sua esistenza innaturale. Semplicemente non dovrebbe essere qui...}{}{101}{}{}
+{659}{Ma credo che le anime soffrano perché si aggrappano troppo tenacemente...}{}{5}{lc1 0}{588}{lc1 1}
+{660}{Ma credo che le anime soffrano perché si aggrappano troppo tenacemente...}{}{5}{lc1 1}{680}{}
+{661}{Forse ti ammazzerò e basta...}{}{5}{}{-71}{}
+{663}{È ovvio per me che tu non abbia idea di cosa tu stia parlando. Pensi che io non sappia nulla dell'evocazione dei morti? Tutta la mia vita è stata dedicata a questi misteri. Forse ho sovrastimato di gran lunga le tue capacità...}{È ovvio per me che tu non abbia idea di cosa tu stia parlando. Pensi che io non sappia nulla dell'evocazione dei morti? Tutta la mia vita è stata dedicata a questi misteri. Forse ho sovrastimato di gran lunga le tue capacità...}{}{102}{}{}
+{664}{Forse quello che sto dicendo è che il dolore se lo sono creato da soli...}{}{5}{lc1 0}{594}{lc1 1}
+{665}{Forse quello che sto dicendo è che il dolore se lo sono creato da soli...}{}{5}{lc1 1}{680}{}
+{669}{Questo filo logico è debole... e del tutto inefficace. Forse la nostra conversazione volge al termine...}{Questo filo logico è debole... e del tutto inefficace. Forse la nostra conversazione volge al termine...}{}{103}{}{}
+{670}{Riflettici. Il dolore nasce dalla PERDITA della vita, non dalla vita stessa...}{}{5}{gf2070 0, lc1 0}{603}{lc1 1}
+{671}{Ho parlato con anime che non provavano dolore...}{}{5}{gf2070 1, lc1 0}{600}{lc1 1}
+{672}{Riflettici. Il dolore nasce dalla PERDITA della vita, non dalla vita stessa...}{}{5}{gf2070 0, lc1 1}{680}{}
+{673}{Ho parlato con anime che non provavano dolore...}{}{5}{gf2070 1, lc1 1}{680}{}
+{675}{Forse è la via migliore. La morte, come sempre, deciderà una volta per tutte...}{Forse è la via migliore. La morte, come sempre, deciderà una volta per tutte...}{}{104}{}{}
+{676}{Aspetta! Forse ho una soluzione...}{}{5}{lc1 0}{612}{lc1 1}
+{677}{Sì... conduciamo tutto questo fino alla fine...}{}{5}{lc1 1}{}{co, fl 685}
+{680}{No... ne ho abbastanza. Devi scegliere... o vedi la verità delle mie parole, o non la vedi. Dimmi da che parte stai... vita o morte...}{No... ne ho abbastanza. Devi scegliere... o vedi la verità delle mie parole, o non la vedi. Dimmi da che parte stai... vita o morte...}{}{105}{}{}
+{681}{Scelgo la morte. Sarò al tuo fianco...}{}{5}{}{-53}{gf2632 1, rp 1068, fp}
+{683}{Scelgo la vita. Ti distruggerò.}{}{5}{}{-71}{}
+{685}{Allora è giunto il momento. Preparati...}{Allora è giunto il momento. Preparati...}{}{106}{}{}
+{688}{Che ne dici, viaggiatore? Cogli la verità nelle mie parole?}{Che ne dici, viaggiatore? Cogli la verità nelle mie parole?}{}{107}{}{}
+{689}{È possibile. Forse potremmo parlarne ulteriormente?}{}{5}{ch 20, ps 20}{557}{gf2668 1}
+{690}{È possibile. Forse potremmo parlarne ulteriormente?}{}{5}{}{557}{gf2669 1}
+{692}{Basta! Le tue argomentazioni non sono affatto convincenti. È giunto il momento, viaggiatore! Devi scegliere! O scorgi la verità nelle mie parole, oppure no. Dimmi da che parte scegli di stare... la vita o la morte...}{Basta! Le tue argomentazioni non sono affatto convincenti. È giunto il momento, viaggiatore! Devi scegliere! O scorgi la verità nelle mie parole, oppure no. Dimmi da che parte scegli di stare... la vita o la morte...}{}{108}{}{}
+{693}{Scelgo la morte. Sarò al tuo fianco...}{}{5}{}{-53}{gf2632 1, rp 1068, fp}
+{695}{Scelgo la vita. Ti distruggerò.}{}{5}{}{-71}{}
+{700}{[Kerghan tace, in attesa che tu risolva le tue questioni personali.]}{[Kerghan tace, in attesa che tu risolva le tue questioni personali.]}{}{}{}{}

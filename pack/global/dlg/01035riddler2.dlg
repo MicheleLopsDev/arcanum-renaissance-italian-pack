@@ -1,0 +1,30 @@
+{1}{Ah... un vero giocatore.  Non ne vedevamo uno da molti anni, e nessuno così promettente.  Sei pronto per la prossima domanda, ragazzo?}{Ah... una vera giocatrice.  Non ne vedevamo una da molti anni, e nessuna così promettente.  Sei pronta per la prossima domanda, ragazza?}{}{}{}{}
+{2}{Sì.  Continua pure.}{}{5}{}{5}{}
+{3}{E:}{}{5}{}{0}{}
+{4}{}{}{}{}{}{}
+{5}{Questo è lo spirito giusto!  Ma prima di iniziare, sento di doverti avvertire... questo è un gioco antico e misterioso.  Sappi che la posta in gioco è sempre alta, così come le ricompense...}{Questo è lo spirito giusto!  Ma prima di iniziare, sento di doverti avvertire... questo è un gioco antico e misterioso.  Sappi che la posta in gioco è sempre alta, così come le ricompense...}{}{}{}{}
+{6}{Inteso.  E la domanda?}{}{5}{}{14}{}
+{7}{Qual è esattamente la posta in gioco?}{}{5}{}{10}{}
+{8}{Mmmm.  Forse aspetterò finché non ne saprò di più su questa faccenda...}{}{5}{}{0}{}
+{9}{}{}{}{}{}{}
+{10}{No!  Ho già detto troppo.  Ci sono cose che non vanno dette, e il prezzo da pagare per dirle è uno che non intendo versare... questo mondo ospita ben altre cose oltre a te e me...}{No!  Ho già detto troppo.  Ci sono cose che non vanno dette, e il prezzo da pagare per dirle è uno che non intendo versare... questo mondo ospita ben altre cose oltre a te e me...}{}{}{}{}
+{11}{Come vuoi, halfling.  Iniziamo.}{}{5}{}{14}{}
+{12}{Basta così.  Abbandono questo strano gioco.}{}{5}{}{0}{}
+{13}{}{}{}{}{}{}
+{14}{Sei un tipo coraggioso.  Ben fatto.  Potresti persino vincere, dopotutto.  La domanda è... Morte per uno, mentre dà vita a un altro... gli alberi tremano intorno alla sua nonna.  Cosa sono?}{Sei una donna coraggiosa.  Ben fatto.  Potresti persino vincere, dopotutto.  La domanda è... Morte per uno, mentre dà vita a un altro... gli alberi tremano intorno al suo fratellastro.  Cosa sono?}{}{}{}{}
+{15}{Il vento.}{}{5}{}{}{qu 1009 6, fl 20}
+{16}{Il sole.}{}{5}{}{}{qu 1009 6, fl 20}
+{17}{La primavera.}{}{5}{}{22}{qu 1009 3}
+{18}{Il crepuscolo.}{}{5}{}{}{qu 1009 6, fl 20}
+{19}{Ci penserò su e tornerò più tardi.}{}{5}{}{0}{}
+{20}{Spiacente, ma no.  E forse è meglio così... il più delle volte, chi partecipa a questo gioco non sa in cosa si è cacciato... (sospiro).  Addio.}{Spiacente, ma no.  E forse è meglio così... il più delle volte, chi partecipa a questo gioco non sa in cosa si è cacciato... (sospiro).  Addio.}{}{}{}{}
+{21}{}{}{}{}{}{}
+{22}{Bene, bene, bene.  Sembra passata una luna rubino da quando qualcuno ha giocato tanto bene.  Appena a nord di qui troverai il terreno pietroso.  Lì troverai l'ultimo di noi.  Pensaci bene, amico mio... puoi ancora smettere di giocare...}{Bene, bene, bene.  Sembra passata una luna rubino da quando qualcuno ha giocato tanto bene.  Appena a nord di qui troverai il terreno pietroso.  Lì troverai l'ultimo di noi.  Pensaci bene, amico mio... puoi ancora smettere di giocare...}{}{}{}{}
+{23}{Grazie per il consiglio.  Vado per la mia strada.}{}{5}{}{0}{}
+{24}{}{}{}{}{}{}
+{25}{Come stai?  Potrei parlarti più tardi.  Cerca uno come me appena a est di Radice Nera.  Fino ad allora, non posso dire nulla...}{Come stai?  Potrei parlarti più tardi.  Cerca uno come me appena a est di Radice Nera.  Fino ad allora, non posso dire nulla...}{}{}{}{}
+{26}{Qui non resta altro da fare, amico.  Attraversa il Bosco Avvizzito, fino al terreno pietroso.  Sii cauto, e sii saggio.}{Qui non resta altro da fare, amico.  Attraversa il Bosco Avvizzito, fino al terreno pietroso.  Sii cauto, e sii saggio.}{}{}{}{}
+{27}{Diventerai una leggenda, ragazzo mio.}{Diventerai una leggenda, ragazza.}{}{}{}{}
+{28}{Spiacente, ma il gioco si può fare una volta sola, e tu hai già perso.}{Spiacente, ma il gioco si può fare una volta sola, e tu hai già perso.}{}{}{}{}
+{29}{Hai il sangue dei miei confratelli sulle mani!  Muori!}{Hai il sangue dei miei confratelli sulle mani!  Muori!}{}{}{}{}
+{30}{}{}{}{}{}{}

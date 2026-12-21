@@ -1,0 +1,90 @@
+{1}{Sono lieto che siate qui. Lavoravate con Tyron, non è vero?}{Sono lieto che siate qui. Lavoravate con Tyron, non è vero?}{}{}{}{ }
+{2}{Chi sei? Dov'è Tyron?}{}{5}{}{15}{ }
+{3}{Non so di cosa stiate parlando.}{}{5}{}{65}{ }
+{4}{Io non ricordo.}{}{-4}{}{45}{ }
+{15}{Non lo so. Dovevo incontrarlo qui, avremmo dovuto scambiarci delle informazioni.}{Non lo so. Dovevo incontrarlo qui, avremmo dovuto scambiarci delle informazioni.}{}{}{}{ }
+{16}{Non vi credo. Cosa gli avete fatto?}{}{5}{}{55}{ }
+{17}{Ah, davvero? E quali informazioni sarebbero?}{}{5}{}{25}{ }
+{25}{Informazioni pericolose da possedere. Ho intrapreso le stesse ricerche di Tyron e dei suoi colleghi, ma credo di essendomi spinto molto più a fondo.}{Informazioni pericolose da possedere. Ho intrapreso le stesse ricerche di Tyron e dei suoi colleghi, ma credo di essendomi spinto molto più a fondo.}{}{}{}{ }
+{26}{Che cosa hai scoperto?}{}{5}{}{35}{ }
+{34}{Non mi fido di voi. Me ne vado.}{}{5}{}{225}{lf2 1, lf3 1 }
+{35}{Dovrei essere io a chiedertelo. Di recente hai acquisito qualcosa... che potrebbe rovinare certa gente, non è vero?}{Dovrei essere io a chiedertelo. Di recente hai acquisito qualcosa... che potrebbe rovinare certa gente, non è vero?}{}{}{}{ }
+{36}{Forse.}{}{5}{}{45}{ }
+{44}{No. Cosa ti fa pensare che io lo abbia fatto?}{}{5}{}{45}{ }
+{45}{Ah... vedo che siete diffidenti. È saggio da parte vostra, poiché la pista che stiamo seguendo è pericolosa. [Riflette per un momento.] Molto bene, condividerò con voi le informazioni che ho raccolto e potrete decidere da voi se credermi o no. Non sono certo di quanto io stesso ci creda, ma questo è ciò che ho scoperto.}{Ah... vedo che siete diffidenti. È saggio da parte vostra, poiché la pista che stiamo seguendo è pericolosa. [Riflette per un momento.] Molto bene, condividerò con voi le informazioni che ho raccolto e potrete decidere da voi se credermi o no. Non sono certo di quanto io stesso ci creda, ma questo è ciò che ho scoperto.}{}{}{}{ }
+{46}{Vi ascolto.}{}{5}{}{75}{ }
+{47}{Io ascolta.}{}{-4}{}{75}{ }
+{48}{Io andare. Ciao.}{}{-4}{}{225}{lf1 1, lf3 1 }
+{54}{Non ho alcun interesse per le tue storie. Buona giornata.}{}{5}{}{225}{lf1 1, lf3 1 }
+{55}{Potrei chiedervi la stessa cosa, visto che siete entrati in casa sua senza invito. Sono un suo collega da parecchio tempo e non vi ha mai menzionato... ma so chi siete e cosa avete ottenuto di recente. Qualcosa che potrebbe essere... compromettente per certe persone, non è così?}{Potrei chiedervi la stessa cosa, visto che siete entrati in casa sua senza invito. Sono un suo collega da parecchio tempo e non vi ha mai menzionato... ma so chi siete e cosa avete ottenuto di recente. Qualcosa che potrebbe essere... compromettente per certe persone, non è così?}{}{}{}{ }
+{56}{Forse.}{}{5}{}{45}{ }
+{57}{No. Cosa ti fa pensare che io lo abbia fatto?}{}{5}{}{45}{ }
+{65}{Quindi dovrei credere che sei entrato per caso in casa del signor Tyron? Via, andiamo, sappiamo entrambi che non è vero. Ti prego, dimmi dove si trova. Dovevo incontrarlo qui, dovevamo scambiarci... informazioni importanti.}{Quindi dovrei credere che sei entrato per caso in casa del signor Tyron? Via, andiamo, sappiamo entrambi che non è vero. Ti prego, dimmi dove si trova. Dovevo incontrarlo qui, dovevamo scambiarci... informazioni importanti.}{}{}{}{ }
+{66}{Non vi credo. Cosa gli avete fatto?}{}{5}{}{55}{ }
+{67}{Ah, davvero? E quali informazioni sarebbero?}{}{5}{}{25}{ }
+{75}{Circa cinquanta, cinquantacinque anni fa, un gruppo di gnomi provenienti da varie parti di Arcanum iniziò ad accumulare ingenti somme di denaro grazie agli investimenti nella nuova tecnologia. Man mano che la loro ricchezza e la loro presunta influenza crescevano, cominciarono a riaffiorare antichi pregiudizi. Gli gnomi erano ritenuti ladri avari. Le altre razze non si fidavano che ottenessero il potere.}{Circa cinquanta, cinquantacinque anni fa, un gruppo di gnomi provenienti da varie parti di Arcanum iniziò ad accumulare ingenti somme di denaro grazie agli investimenti nella nuova tecnologia. Man mano che la loro ricchezza e la loro presunta influenza crescevano, cominciarono a riaffiorare antichi pregiudizi. Gli gnomi erano ritenuti ladri avari. Le altre razze non si fidavano che ottenessero il potere.}{}{}{}{lf1 0, lf2 0 }
+{76}{Continuate.}{}{5}{}{85}{ }
+{77}{Dimmi altra storia.}{}{-4}{}{85}{ }
+{85}{Ci furono furti, percosse e minacce. Misteriose lettere nella notte che ammonivano i "piccoli gnomi" a stare al loro posto. Gli gnomi tentarono con guardie del corpo umane, senza successo. Qualsiasi umano che facesse da guardia del corpo a uno gnomo a quel tempo era, per definizione, un tipo inaffidabile e sfaticato. All'inizio tentarono, senza successo, di incrociare elfi e orchi per ottenere un bestiale ibrido magico che eseguisse i loro ordini...}{Ci furono furti, percosse e minacce. Misteriose lettere nella notte che ammonivano i "piccoli gnomi" a stare al loro posto. Gli gnomi tentarono con guardie del corpo umane, senza successo. Qualsiasi umano che facesse da guardia del corpo a uno gnomo a quel tempo era, per definizione, un tipo inaffidabile e sfaticato. All'inizio tentarono, senza successo, di incrociare elfi e orchi per ottenere un bestiale ibrido magico che eseguisse i loro ordini...}{}{}{}{ }
+{86}{I gemelli siamesi.}{}{5}{}{255}{ }
+{87}{Urghle.}{}{-4}{}{95}{ }
+{95}{La scelta successiva più ovvia sembrarono i mezzorchi. Stanchi di essere braccati, la promessa di grandi quantità di cibo procurò agli gnomi guardie del corpo estremamente fedeli. Ma c'era un problema. Un mezzorco era una creatura molto rara a quei tempi, e per validi motivi scientifici. E gli gnomi senza guardie del corpo venivano usati come merce di scambio contro quelli protetti.}{La scelta successiva più ovvia sembrarono i mezzorchi. Stanchi di essere braccati, la promessa di grandi quantità di cibo procurò agli gnomi guardie del corpo estremamente fedeli. Ma c'era un problema. Un mezzorco era una creatura molto rara a quei tempi, e per validi motivi scientifici. E gli gnomi senza guardie del corpo venivano usati come merce di scambio contro quelli protetti.}{}{}{}{ }
+{96}{Ti prego, continua.}{}{5}{}{105}{ }
+{97}{Tu racconti altra storia.}{}{-4}{}{105}{ }
+{105}{La più grande concentrazione di questi gnomi si trovava a Tarant, che all'epoca era ancora una monarchia. Implorarono l'aiuto del re, ma l'ultima cosa che il re voleva era un gruppo di ricchi gnomi banchieri con potere nel suo regno. Le percosse continuarono e il re e la sua corte chiusero un occhio sulla loro difficile situazione. Fu allora che, beh, diciamo il signor X, decise di agire.}{La più grande concentrazione di questi gnomi si trovava a Tarant, che all'epoca era ancora una monarchia. Implorarono l'aiuto del re, ma l'ultima cosa che il re voleva era un gruppo di ricchi gnomi banchieri con potere nel suo regno. Le percosse continuarono e il re e la sua corte chiusero un occhio sulla loro difficile situazione. Fu allora che, beh, diciamo il signor X, decise di agire.}{}{}{}{ }
+{106}{Il signor X?}{}{5}{}{115}{ }
+{107}{SigX?}{}{-4}{}{115}{ }
+{115}{Sì. Assunse una prostituta perché tornasse a casa con lui una sera, e la chiuse nel suo scantinato, dove per puro caso teneva anche un orgo di sangue puro. Puoi immaginare cosa accadde allora. Morì dando alla luce il figlio, com'era prevedibile, ma il signor X aveva ora la sua futura guardia del corpo. Reclutò altri gnomi e i rapimenti ebbero inizio sul serio.}{Sì. Assunse una prostituta perché tornasse a casa con lui una sera, e la chiuse nel suo scantinato, dove per puro caso teneva anche un orgo di sangue puro. Puoi immaginare cosa accadde allora. Morì dando alla luce il figlio, com'era prevedibile, ma il signor X aveva ora la sua futura guardia del corpo. Reclutò altri gnomi e i rapimenti ebbero inizio sul serio.}{}{}{}{ }
+{116}{Cosa accadde allora?}{}{5}{}{125}{ }
+{117}{Quale tana?}{}{-4}{}{125}{ }
+{125}{Per sicurezza, allestirono un "laboratorio di allevamento" sull'isola che avete visitato. Il loro piano non stava funzionando come avevano sperato, poiché le donne morivano tutte di parto. E più prostitute scomparivano, più le autorità indagavano sui loro affari. Decisero di tentare il parto chirurgico, ma le donne erano troppo cagionevoli per sopravvivere.}{Per sicurezza, allestirono un "laboratorio di allevamento" sull'isola che avete visitato. Il loro piano non stava funzionando come avevano sperato, poiché le donne morivano tutte di parto. E più prostitute scomparivano, più le autorità indagavano sui loro affari. Decisero di tentare il parto chirurgico, ma le donne erano troppo cagionevoli per sopravvivere.}{}{}{}{ }
+{126}{Continuate.}{}{5}{}{135}{ }
+{127}{Dimmi altra storia.}{}{-4}{}{135}{ }
+{135}{Fu allora che i sicari del re scoprirono cosa stava accadendo. Sfortunatamente per il re, tuttavia, gli gnomi erano diventati incredibilmente ricchi in quel periodo, abbastanza ricchi, infatti, da comprare l'omicidio del re e il rapimento della regina e del suo figlioletto. Iniziarono subito a circolare voci che indicavano la regina come l'assassina di suo marito.}{Fu allora che i sicari del re scoprirono cosa stava accadendo. Sfortunatamente per il re, tuttavia, gli gnomi erano diventati incredibilmente ricchi in quel periodo, abbastanza ricchi, infatti, da comprare l'omicidio del re e il rapimento della regina e del suo figlioletto. Iniziarono subito a circolare voci che indicavano la regina come l'assassina di suo marito.}{}{}{}{ }
+{136}{La regina è stata portata sull'isola, vero?}{}{5}{}{145}{ }
+{137}{La regina portata a isola?}{}{-4}{}{145}{ }
+{145}{Sì, fu la paziente della prima operazione riuscita. Diede alla luce tre figli prima di morire, credo. Poco dopo che il Consiglio Industriale prese il potere a Tarant, le sparizioni di prostitute cominciarono a diminuire, ma iniziò una misteriosa ondata di sparizioni di mogli e figlie dei nemici politici del consiglio.}{Sì, fu la paziente della prima operazione riuscita. Diede alla luce tre figli prima di morire, credo. Poco dopo che il Consiglio Industriale prese il potere a Tarant, le sparizioni di prostitute cominciarono a diminuire, ma iniziò una misteriosa ondata di sparizioni di mogli e figlie dei nemici politici del consiglio.}{}{}{}{ }
+{146}{È una cosa orribile!}{}{5}{}{155}{ }
+{147}{Questo davvero brutto.}{}{-4}{}{155}{ }
+{155}{Durarono tuttavia per poco tempo, poiché ormai avevano allevato abbastanza femmine mezzorche da non dover più fare affidamento su allevatori umani. Ne hanno a centinaia adesso, tenute in gabbie in una fattoria di allevamento, da qualche parte. Mantengono l'intera faccenda avvolta nel mistero diffondendo mezze verità, bugie e persino informazioni reali attraverso individui instabili come Tyron.}{Durarono tuttavia per poco tempo, poiché ormai avevano allevato abbastanza femmine mezzorche da non dover più fare affidamento su allevatori umani. Ne hanno a centinaia adesso, tenute in gabbie in una fattoria di allevamento, da qualche parte. Mantengono l'intera faccenda avvolta nel mistero diffondendo mezze verità, bugie e persino informazioni reali attraverso individui instabili come Tyron.}{}{}{}{ }
+{156}{Quindi nessuno crede a nulla di tutto ciò...}{}{5}{}{165}{ }
+{157}{Nessuno ci crede.}{}{-4}{}{165}{ }
+{165}{Esatto. Tutti credono che si tratti delle farneticazioni di folli e paranoici.}{Esatto. Tutti credono che si tratti delle farneticazioni di folli e paranoici.}{}{}{}{ }
+{166}{È tutto vero?}{}{5}{}{175}{ }
+{167}{Questo essere vero?}{}{-4}{}{175}{ }
+{175}{Questa è una buona domanda. Non dobbiamo essere troppo ansiosi di crederci solo perché vogliamo che sia vero, né troppo ansiosi di non crederci solo perché vogliamo che sia falso. Dobbiamo rimanere neutrali nel decidere se sia vero o meno.}{Questa è una buona domanda. Non dobbiamo essere troppo ansiosi di crederci solo perché vogliamo che sia vero, né troppo ansiosi di non crederci solo perché vogliamo che sia falso. Dobbiamo rimanere neutrali nel decidere se sia vero o meno.}{}{}{}{ }
+{176}{Cosa? È assurdo! O è vero o non lo è!}{}{5}{}{185}{ }
+{177}{Eh?}{}{-4}{}{185}{ }
+{185}{Hmmm. Allora non è vero niente. Beh, forse qualcosa sì.}{Hmmm. Allora non è vero niente. Beh, forse qualcosa sì.}{}{}{}{gf2446 1, lf3 1 }
+{186}{Porterò le prove alla stampa! Sbatterò tutta questa storia in prima pagina.}{}{5}{gf2408 0}{195}{ }
+{187}{Ho portato le prove alla stampa. Tutta questa faccenda verrà smascherata!}{}{5}{gf2408 1}{210}{ }
+{188}{Manco per niente. Lo dico a tutti!}{}{-4}{gf2408 0}{195}{ }
+{189}{Manco per niente. Lo dico al tizio del giornale!}{}{-4}{gf2408 1}{210}{ }
+{195}{Che cosa hai? Niente! Hai un "diario" che è stato lasciato affinché tu lo trovassi di proposito, che potrebbe essere stato scritto la settimana scorsa. Che cosa hai visto? Oh, credo che tu abbia visto un magazzino abbandonato, nient'altro, tranne ciò che la tua mente contorta vi ha visto.}{Che cosa hai? Niente! Hai un "diario" che è stato lasciato affinché tu lo trovassi di proposito, che potrebbe essere stato scritto la settimana scorsa. Che cosa hai visto? Oh, credo che tu abbia visto un magazzino abbandonato, nient'altro, tranne ciò che la tua mente contorta vi ha visto.}{}{}{}{ }
+{196}{Perché lo fai?}{}{5}{}{205}{ }
+{197}{Io confuso.}{}{-4}{}{205}{ }
+{198}{Ne ho abbastanza. Ora sfogherò la mia frustrazione uccidendoti.}{}{5}{}{0}{co }
+{199}{Io uccido stupido chiacchierone veloce.}{}{-4}{}{0}{co }
+{205}{Abbiamo sempre bisogno di altri "converti" per diffondere il verbo. Potevi avere informazioni reali, ma ora non sai più nulla. Cosa ti ho detto che sia reale? Sentiti libero di raccontare a chiunque tutto ciò che ti ho detto. Sono sicuro che la stampa aderebbe matta per la tua storia. Forse. Buona giornata a voi, messere, è stato un piacere.}{Abbiamo sempre bisogno di altri "converti" per diffondere il verbo. Potevi avere informazioni reali, ma ora non sai più nulla. Cosa ti ho detto che sia reale? Sentiti libera di raccontare a chiunque tutto ciò che ti ho detto. Sono sicuro che la stampa aderebbe matta per la tua storia. Forse. Buona giornata a voi, signora, è stato un piacere.}{}{}{}{ }
+{206}{Il mio divertimento non è ancora iniziato. Comprende la tua atroce sofferenza!}{}{5}{}{0}{co }
+{207}{Io uccido te!}{}{-4}{}{0}{co }
+{209}{E:}{}{1}{}{0}{ }
+{210}{Oh, davvero? Ne sei sicuro? Non credo proprio che tu l'abbia fatto, a prescindere da ciò che ricordi. La memoria è fatta così, ci gioca sempre brutti scherzi. Ad esempio, non credo nemmeno che il tipo con cui hai parlato lavorasse per il giornale, ma potrei sbagliarmi.}{Oh, davvero? Ne sei sicuro? Non credo proprio che tu l'abbia fatto, a prescindere da ciò che ricordi. La memoria è fatta così, ci gioca sempre brutti scherzi. Ad esempio, non credo nemmeno che il tipo con cui hai parlato lavorasse per il giornale, ma potrei sbagliarmi.}{}{}{}{ }
+{211}{Perché lo fai?}{}{5}{}{0}{fl 220}
+{212}{Io confuso.}{}{-4}{}{0}{fl 220}
+{213}{Ne ho abbastanza. Ora sfogherò la mia frustrazione uccidendoti.}{}{5}{}{0}{co }
+{214}{Io uccido stupido chiacchierone veloce.}{}{-4}{}{0}{co }
+{220}{Abbiamo sempre bisogno di altri "converti" per diffondere il verbo. Potevi avere informazioni reali, ma ora non hai più nulla. Cosa ti ho detto che sia reale? Sentiti libero di raccontare a chiunque tutto ciò che ti ho detto. Sono sicuro che nessuno ti penserà folle. Forse. Buona giornata a voi, messere, è stato un piacere.}{Abbiamo sempre bisogno di altri "converti" per diffondere il verbo. Potevi avere informazioni reali, ma ora non hai più nulla. Cosa ti ho detto che sia reale? Sentiti libera di raccontare a chiunque tutto ciò che ti ho detto. Sono sicura che nessuno ti penserà folle. Forse. Buona giornata a voi, signora, è stato un piacere.}{}{}{}{ }
+{225}{Certamente. Ma ti prego, fai attenzione. Come ho detto, siamo su una strada pericolosa.}{Certamente. Ma ti prego, fai attenzione. Come ho detto, siamo su una strada pericolosa.}{}{}{}{ }
+{226}{Hmm. D'accordo, qual è la vostra storia?}{}{5}{lf1 1}{75}{lf1 0 }
+{227}{Che cosa intendi dire con "una strada pericolosa"?}{}{5}{lf2 1}{35}{lf2 0 }
+{234}{Grazie per l'avvertimento. Buona giornata.}{}{5}{}{0}{ }
+{235}{E:}{}{-4}{}{0}{ }
+{245}{Sì, che c'è?}{Sì, che c'è?}{}{}{}{ }
+{246}{Cosa stavi dicendo a proposito di una strada pericolosa?}{}{5}{lf2 1}{35}{lf2 0 }
+{247}{Ti prego, dimmi quali informazioni hai scoperto.}{}{5}{lf1 1}{75}{lf1 0 }
+{250}{Sono tornato per ucciderti, cane traditore!}{}{5}{gf2446 1}{0}{co }
+{251}{Io uccido stupido chiacchierone veloce.}{}{-4}{gf2446 1}{0}{co }
+{254}{E:}{}{1}{}{0}{ }
+{255}{Esatto. Ma ormai sapete tutto ciò che è accaduto con loro, vero? Ad ogni modo, era un'idea sconsiderata fin dal principio. Gli orchi nutrono una naturale avversione per gli gnomi, e gli gnomi avevano bisogno di qualcosa di molto più docile.}{Esatto. Ma ormai sapete tutto ciò che è accaduto con loro, vero? Ad ogni modo, era un'idea sconsiderata fin dal principio. Gli orchi nutrono una naturale avversione per gli gnomi, e gli gnomi avevano bisogno di qualcosa di molto più docile.}{}{}{}{ }
+{256}{Vi ascolto.}{}{5}{}{95}{ }

@@ -1,0 +1,299 @@
+{1}{G: 1 10, 2 10, 3 10, 5 10, 6 10, 7 2, 8 2, 9 2}{G: 1 10, 2 10, 3 10, 5 10, 6 10, 7 2, 8 2, 9 2}{}{}{}{ }
+{2}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo.}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo.}{}{}{}{ }
+{3}{W:}{}{1}{}{20}{ }
+{4}{E:}{}{1}{}{0}{ }
+{10}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo, utilizzatore di magia. Sei venuto a sfidarmi?}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo, utilizzatore di magia. Sei venuto a sfidarmi?}{}{}{}{ }
+{11}{No. Chi sei?}{}{5}{}{20}{ }
+{12}{No. Tu chi essere?}{}{-4}{}{20}{ }
+{13}{Sì. Sono qui per scuoiarti e usare la tua pelle come trofeo.}{}{5}{}{0}{fl 229 ,co}
+{14}{Sì. Ti ammazzerò.}{}{-4}{}{0}{fl 229 ,co}
+{15}{E:}{}{1}{}{0}{ }
+{20}{Sono stato conosciuto con molti nomi, ma l'unico che conta ora è il Flagello di Kree. È questo il nome con cui ero noto quando esercitavo il mio potere sugli uomini.}{Sono stato conosciuto con molti nomi, ma l'unico che conta ora è il Flagello di Kree. È questo il nome con cui ero noto quando esercitavo il mio potere sugli uomini.}{}{}{}{ }
+{21}{Come ti sei guadagnato questo nome?}{}{5}{pa-6616}{40}{ }
+{22}{Quindi, ti chiamo semplicemente "Flagello"? O preferisci "Signor Kree"?}{}{5}{}{30}{re -10 }
+{23}{Ho bisogno di aiuto per uccidere Arronax.}{}{5}{gf2060 0, pa-6436}{120}{ }
+{24}{Ho bisogno di aiuto per uccidere Kerghan.}{}{5}{gf2060 1}{161}{ }
+{25}{Perché ti chiamano così?}{}{-4}{pa-6616}{40}{ }
+{26}{Perché ti chiamano così?}{}{-4}{pa6616}{550}{ }
+{27}{Io deve ammazzare Ronax.}{}{-4}{gf2060 0, pa-6436}{120}{ }
+{28}{Io deve ammazzare Koorgin.}{}{-4}{gf2060 1}{161}{ }
+{29}{Come ti sei guadagnato questo nome?}{}{5}{pa6616}{550}{ }
+{30}{[È addosso a te più velocemente di quanto tu possa immaginare, con la lama puntata alla tua gola.] Non prenderti gioco di me. Sarà il tuo ultimo errore.}{[È addosso a te più velocemente di quanto tu possa immaginare, con la lama puntata alla tua gola.] Non prenderti gioco di me. Sarà il tuo ultimo errore.}{}{}{}{ }
+{31}{Non intendevo offendere, signore. Accetta le mie scuse.}{}{5}{}{90}{re -5 }
+{32}{Minacciarmi è stato il tuo ultimo errore, selvaggio.}{}{5}{}{0}{fl 229 ,co}
+{33}{[Allontana la sua lama con una spinta.] Di cosa stavamo parlando?}{}{5}{ch19}{80}{re +10 }
+{34}{Me spiace.}{}{-4}{}{90}{ }
+{35}{Io uccide te ora, tipo stupido.}{}{-4}{}{0}{fl 229 ,co}
+{40}{Kree fu il luogo in cui costrinsi il mondo a rispettare il mio potere. Nessuno aveva mai violato le grandi mura di Kree, ma la mia orda le travolse come se fossero solo un miraggio! Tenevo in mano il destino di ogni uomo, donna e bambino, e non mostrava loro alcuna clemenza. [I suoi occhi si velano mentre guarda in lontananza, assaporando ancora una volta il suo momento di gloria.] Se solo potessi tornare ad Arcanum...}{Kree fu il luogo in cui costrinsi il mondo a rispettare il mio potere. Nessuno aveva mai violato le grandi mura di Kree, ma la mia orda le travolse come se fossero solo un miraggio! Tenevo in mano il destino di ogni uomo, donna e bambino, e non mostrava loro alcuna clemenza. [I suoi occhi si velano mentre guarda in lontananza, assaporando ancora una volta il suo momento di gloria.] Se solo potessi tornare ad Arcanum...}{}{}{}{lf1 1 }
+{41}{Vuoi dire che li hai massacrati selvaggiamente senza motivo, codardo.}{}{5}{}{30}{re -10 }
+{42}{Questa è una storia davvero impressionante. Potrei usare un uomo del tuo talento.}{}{5}{}{70}{ }
+{43}{È allora che usavi il flagello di Bangellian?}{}{5}{qa1056 1}{50}{ }
+{44}{Forse ci rivedremo. Buona giornata.}{}{5}{}{0}{ }
+{45}{A me serve aiuto di tipo cattivo coraggioso.}{}{-4}{}{70}{ }
+{46}{Io preso tua piaga bendelliana.}{}{-4}{in2007}{100}{ }
+{47}{Io rotto tua piaga bendelliana.}{}{-4}{qu1056 4, ni2007}{0}{fl 430 ,co}
+{48}{Ooooh. Tizio sciocco è coraggioso. Uccide bambini.}{}{-4}{qu1056 4}{30}{re -10 }
+{49}{E:}{}{-4}{}{0}{ }
+{50}{[Torna bruscamente alla realtà e ti guarda incredulo.] Conosci il flagello?}{[Torna bruscamente alla realtà e ti guarda incredulo.] Conosci il flagello?}{}{}{}{ }
+{51}{Ho sentito storie sul suo conto.}{}{5}{}{60}{ }
+{52}{Ce l'ho io.}{}{5}{in2007}{100}{ }
+{53}{L'ho distrutta.}{}{5}{qu1056 4, ni2007}{0}{fl 430 ,co}
+{60}{Era un'arma gloriosa, proprio così. Gloriosa! Sembrava fosse stata fatta apposta per me. Se solo non l'avessi persa quando ho cercato di abbattere Nasrudin.}{Era un'arma gloriosa, proprio così. Gloriosa! Sembrava fosse stata fatta apposta per me. Se solo non l'avessi persa quando ho cercato di abbattere Nasrudin.}{}{}{}{ }
+{61}{Ce l'ho io.}{}{5}{in2007}{100}{ }
+{62}{L'ho distrutta.}{}{5}{qu1056 4, ni2007}{0}{fl 430 ,co}
+{63}{Ho bisogno di aiuto per uccidere Arronax.}{}{5}{gf2060 0, pa-6436}{120}{ }
+{64}{Ho bisogno di aiuto per uccidere Kerghan.}{}{5}{gf2060 1}{161}{ }
+{70}{[ ghigna.] Cosa potrebbe volere da me uno come te?}{[ ghigna.] Cosa potrebbe volere da me uno come te?}{}{}{}{ }
+{71}{Ho bisogno di aiuto per uccidere Arronax.}{}{5}{gf2060 0, pa-6436}{120}{ }
+{72}{Ho bisogno di aiuto per uccidere Kerghan.}{}{5}{gf2060 1}{161}{ }
+{73}{Io deve ammazzare Ronax.}{}{-4}{gf2060 0, pa-6436}{120}{ }
+{74}{Io deve ammazzare Koorgin.}{}{-4}{gf2060 1}{161}{ }
+{80}{[Sorride leggermente e rinfodera la spada.] Mi piace un uomo coraggioso. Non molti saprebbero affrontare la mia spada senza implorare la mia pietà.}{[Sorride leggermente e rinfodera la spada.] Mi piace una donna coraggiosa. Non molti saprebbero affrontare la mia spada senza implorare la mia pietà.}{}{}{}{ }
+{81}{Dimmi, come hai fatto a guadagnarti il tuo nome?}{}{5}{lf1 0, pa-6616}{40}{ }
+{82}{Ho bisogno del tuo aiuto per uccidere Arronax.}{}{5}{gf2060 0, pa-6436}{120}{ }
+{83}{Ho bisogno del tuo aiuto per uccidere Kerghan.}{}{5}{gf2060 1}{161}{ }
+{84}{Dimmi, come hai fatto a guadagnarti il tuo nome?}{}{5}{lf1 0, pa6616}{550}{ }
+{90}{[Sembra sul punto di affondare la spada in te per un istante prima di voltarsi con disgusto.] Vattene via, piagnucoloso vigliacco. Non me ne faccio nulla di uomini che non sanno tenere testa al nemico.}{[Sembra sul punto di affondare la spada in te per un istante prima di voltarsi con disgusto.] Vattene via, piagnucolosa vigliacca. Speravo fossi una donna capace di tenere testa al nemico. Mi sbagliavo.}{}{}{}{ }
+{91}{Fammi dimostrare il mio valore, allora. Potrei uccidere Arronax, con il tuo aiuto.}{}{5}{gf2060 0, pa-6436}{120}{ }
+{92}{Fammi dimostrare il mio valore, allora. Potrei uccidere Kerghan, con il tuo aiuto.}{}{5}{gf2060 1}{161}{ }
+{93}{Nessun uomo mi dà del vigliacco e rimane vivo, porco.}{}{5}{}{0}{fl 229 ,co}
+{94}{Io no codardo. Io uccide Ronax, se tu aiuta.}{}{-4}{gf2060 0, pa-6436}{120}{ }
+{95}{Io no codardo. Io uccide Koorgin, se tu aiuta.}{}{-4}{gf2060 1}{161}{ }
+{96}{Io ammazza te!}{}{-4}{}{0}{fl 229 ,co}
+{100}{Ce l'hai? Dammelo!}{Ce l'hai? Dammelo!}{}{}{}{ }
+{101}{Te la darò affinché tu mi aiuti a uccidere Arronax.}{}{5}{gf2060 0, pa-6436}{110}{ }
+{102}{Te la darò affinché tu mi aiuti a uccidere Kerghan.}{}{5}{gf2060 1}{110}{ }
+{103}{Non credo proprio.}{}{5}{sk2 18}{432}{ }
+{104}{Bene. Devi aiutarmi a uccidere Ronax.}{}{-4}{gf2060 0, pa-6436}{110}{ }
+{105}{Bene. Devi aiutarmi a uccidere Koorigoon...}{}{-4}{gf2060 1}{110}{ }
+{106}{No.}{}{-4}{}{0}{fl 431 ,co}
+{107}{Non credo proprio.}{}{5}{sk2 -17}{440}{ }
+{110}{Intesi! Dammi la spada.}{Intesi! Dammi la spada.}{}{}{}{ }
+{111}{Eccolo qui.}{}{5}{}{0}{in2007, fl 119 ,co}
+{112}{Non credo di potermi fidare di te. Per ora la terrò io.}{}{5}{sk2 18}{432}{ }
+{113}{Bene. [Gli dai la spada.]}{}{-4}{}{0}{in2007, fl 119 ,co}
+{114}{No. Tu sei tizio cattivo che fa male alla gente.}{}{-4}{}{0}{fl 431 ,co}
+{115}{Non credo di potermi fidare di te. Per ora la terrò io.}{}{5}{sk2 -17}{440}{ }
+{119}{È troppo tempo che non impugno il flagello! Grida di voler essere nutrito con il sangue dei miei nemici! Tu potresti avere l'onore di essere il primo a sentirne il morso!}{È troppo tempo che non impugno il flagello! Grida di voler essere nutrito con il sangue dei miei nemici! Tu potresti avere l'onore di essere il primo a sentirne il morso!}{}{}{}{ }
+{120}{Ahhh... la battaglia! È passato fin troppo tempo dall'ultima volta che ho affrontato un avversario degno! Dimmi, questo... Arronax è un nemico degno?}{Ahhh... la battaglia! È passato fin troppo tempo dall'ultima volta che ho affrontato un avversario degno! Dimmi, questo... Arronax è un nemico degno?}{}{}{}{ }
+{121}{È uno dei maghi più potenti che Arcanum abbia mai visto.}{}{5}{}{125}{ }
+{122}{Lui grosso cattivo uomo magia.}{}{-4}{}{125}{ }
+{125}{Sarebbe un giorno glorioso se potessi affilare ancora la mia lama su un utilizzatore di magia...}{Sarebbe un giorno glorioso se potessi affilare ancora la mia lama su un utilizzatore di magia...}{}{}{}{ }
+{126}{Allora ti unirai a me, dunque?}{}{5}{}{230}{ }
+{128}{Forse ti andrebbe di provare ad affilare la tua lama su di me, allora.}{}{5}{ma60, ch15}{200}{re +10 }
+{129}{Prova ad affilarla su di me, allora, selvaggio!}{}{5}{ma 60, ch -14}{0}{fl 229 ,co}
+{130}{Mi aiuti?}{}{-4}{}{230}{ }
+{131}{Lo farò! Berremo il sangue di questo Arronax nella vittoria, eh?}{Lo farò! Berremo il sangue di questo Arronax nella vittoria, eh?}{}{}{}{ }
+{132}{Ehm... sembra fantastico. Andiamo.}{}{5}{}{0}{ }
+{133}{Va bene!}{}{-4}{}{0}{ }
+{140}{}{}{}{}{}{ }
+{141}{Sono stanco del tuo blaterare. Lasciami in pace.}{Sono stanco del tuo blaterare. Lasciami in pace.}{}{}{}{lf2 1, gf2098 0, gf2099 0 }
+{142}{Buona giornata, allora.}{}{5}{}{0}{ }
+{143}{Ti lascerò qui morto!}{}{5}{}{0}{fl 229 ,co}
+{144}{E:}{}{-4}{}{0}{ }
+{145}{Io ehm... uccide te ora!}{}{-4}{}{0}{fl 229 ,co}
+{151}{Qual è il tuo piano d'attacco? Non è un'impresa facile abbattere un mago potente.}{Qual è il tuo piano d'attacco? Non è un'impresa facile abbattere un mago potente.}{}{}{}{ }
+{152}{Speravo di riuscire semplicemente a sopraffarlo.}{}{5}{}{210}{ }
+{153}{Io mena lui e basta.}{}{-4}{}{210}{ }
+{161}{Kerghan!! [Sputa.] Accolgo con favore la possibilità di tagliargli la gola. [Esita.] Ma dopo quello che ha fatto...}{Kerghan!! [Sputa.] Accolgo con favore la possibilità di tagliargli la gola. [Esita.] Ma dopo quello che ha fatto...}{}{}{}{ }
+{162}{Cosa fece?}{}{5}{ch-14}{171}{ }
+{163}{Cosa fece?}{}{5}{ch15}{181}{ }
+{164}{Cosa lui fatto?}{}{-4}{}{171}{ }
+{171}{[Si volta altrove, apparentemente pieno di vergogna.] Niente. Non ha fatto niente!}{[Si volta altrove, apparentemente pieno di vergogna.] Niente. Non ha fatto niente!}{}{}{}{ }
+{172}{Quindi ti unirai a me, allora?}{}{5}{}{260}{ }
+{173}{Mi aiuti?}{}{-4}{}{260}{ }
+{181}{[Si volta altrove, apparentemente pieno di vergogna.] Mi ha sconfitto in battaglia poco dopo essere arrivato qui. Dopo aver sferrato il colpo di grazia, mi ha riportato in vita per prendersi gioco di me! Ho atteso lunghi anni la possibilità di fargliela pagare.}{[Si volta altrove, apparentemente pieno di vergogna.] Mi ha sconfitto in battaglia poco dopo essere arrivato qui. Dopo aver sferrato il colpo di grazia, mi ha riportato in vita per prendersi gioco di me! Ho atteso lunghi anni la possibilità di fargliela pagare.}{}{}{}{ }
+{182}{Conosco quella sensazione. Unisciti a me, così potremo sconfiggerlo.}{}{5}{}{260}{ }
+{183}{Sapevo che eri un codardo, selvaggio. Preparati a morire, di nuovo.}{}{5}{}{0}{fl 229 ,co}
+{191}{Lo farò! Berremo il sangue di questo Kerghan nella vittoria, eh?}{Lo farò! Berremo il sangue di questo Kerghan nella vittoria, eh?}{}{}{}{ }
+{192}{Ehm... sembra fantastico. Andiamo.}{}{5}{}{0}{ }
+{193}{Va bene!}{}{-4}{}{0}{ }
+{200}{Ah! Un utilizzatore di magia con dello spirito! Questa sì che è una cosa rara! Potrei persino cominciare ad apprezzarti, mago!}{Ah! Un utilizzatore di magia con dello spirito! Questa sì che è una cosa rara! Potrei persino cominciare ad apprezzarti, mago!}{}{}{}{ }
+{201}{Allora ti unirai a me, dunque?}{}{5}{}{260}{ }
+{210}{Ah! Vedo che sei un grande stratega militare, vero? Un attacco frontale potrebbe funzionare, ma il prezzo sarebbe alto senza qualcosa che faccia pendere l'ago della bilancia a nostro favore. [Fa una pausa e abbassa la voce.] So dell'esistenza di un'arma, qui. Nel mio vagare per questa terra maledetta, sono venuto a conoscenza di un'arma straordinaria che potrebbe essere usata in uno scontro contro un potente mago.}{Ah! Vedo che sei un grande stratega militare, vero? Un attacco frontale potrebbe funzionare, ma il prezzo sarebbe alto senza qualcosa che faccia pendere l'ago della bilancia a nostro favore. [Fa una pausa e abbassa la voce.] So dell'esistenza di un'arma, qui. Nel mio vagare per questa terra maledetta, sono venuto a conoscenza di un'arma straordinaria che potrebbe essere usata in uno scontro contro un potente mago.}{}{}{}{ }
+{211}{Cos'è quest'arma?}{}{5}{}{220}{ }
+{212}{Dov'è questa... cosa?}{}{-4}{}{220}{ }
+{220}{Ho trovato antiche pergamene che ne parlano, scritte con timore reverenziale per le sue capacità. So che giace da qualche parte nelle profondità delle viscere di una di queste isole, ma non sono mai riuscito a esplorarle a fondo. L'ultima volta che ci ho provato mi è quasi costata la vita. Laggiù si annida ogni sorta di malvagità.}{Ho trovato antiche pergamene che ne parlano, scritte con timore reverenziale per le sue capacità. So che giace da qualche parte nelle profondità delle viscere di una di queste isole, ma non sono mai riuscito a esplorarle a fondo. L'ultima volta che ci ho provato mi è quasi costata la vita. Laggiù si annida ogni sorta di malvagità.}{}{}{}{ }
+{221}{Eppure ritieni ancora consigliabile tentare di recuperarla?}{}{5}{ni2008}{250}{ }
+{222}{L'ho già recuperata.}{}{5}{in2008}{275}{ }
+{223}{Suona peri coloso.}{}{-4}{ni2008}{250}{ }
+{224}{Io già c'ho quella cosa.}{}{-4}{in2008}{275}{ }
+{227}{Che paura. Ciao.}{}{-4}{}{0}{lf3 1 }
+{228}{Allora non mi interessa. Buona giornata.}{}{5}{}{0}{lf3 1 }
+{229}{Per la barba di Guzarat, morirai per i tuoi scherni!}{Per la barba di Guzarat, morirai per i tuoi scherni!}{}{}{}{ }
+{230}{[Ti guarda con sospetto.] Perché dovrei unirmi a te? Cosa hai da offrirmi?}{[Ti guarda con sospetto.] Perché dovrei unirmi a te? Cosa hai da offrirmi?}{}{}{}{ }
+{231}{In seguito ti riporterò ad Arcanum con me. [Verità]}{}{5}{in5616}{141}{gf2099 1, jo 0 131}
+{232}{In seguito ti riporterò ad Arcanum con me. [Menti]}{}{5}{in5616}{141}{gf2098 1, jo 0 131}
+{233}{In seguito ti riporterò ad Arcanum con me. [Verità]}{}{5}{ni5616}{151}{gf2099 1 }
+{234}{In seguito ti riporterò ad Arcanum con me. [Menti]}{}{5}{ni5616}{151}{gf2098 1 }
+{235}{Il sapore della vittoria sul campo di battaglia, ancora una volta!}{}{5}{ch17, in5616}{141}{jo 0 131}
+{236}{Il sapore della vittoria sul campo di battaglia, ancora una volta!}{}{5}{ch17, ni5616}{151}{ }
+{237}{Io porta te indietro a Canum con me. [Verità]}{}{-4}{in5616}{141}{gf2099 1, jo 0 131}
+{238}{Io porta te indietro a Canum con me. [Menti]}{}{-4}{in5616}{141}{gf2098 1, jo 0 131}
+{239}{Io porta te indietro a Canum con me. [Verità]}{}{-4}{ni5616}{151}{gf2099 1 }
+{240}{Io porta te indietro a Canum con me. [Menti]}{}{-4}{ni5616}{151}{gf2098 1 }
+{248}{niente. Ciao.}{}{-4}{}{0}{lf4 1 }
+{249}{Niente, immagino. Buona giornata.}{}{5}{}{0}{lf4 1 }
+{250}{Avrei potuto recuperarla con l'aiuto di un uomo valoroso, o due. Sarebbe comunque una traversata ardua, ma sono certo che ne uscirei vittorioso.}{Avrei potuto recuperarla con l'aiuto di un uomo valoroso, o due. Sarebbe comunque una traversata ardua, ma sono certo che ne uscirei vittorioso.}{}{}{}{ }
+{251}{Unisciti a me, allora, e lo troveremo insieme.}{}{5}{gf2060 0}{141}{jo 0 131}
+{252}{Unisciti a me, allora, e lo troveremo insieme.}{}{5}{gf2060 1}{141}{jo 0 191}
+{253}{Io aiuta te a trovarla.}{}{-4}{gf2060 0}{141}{jo 0 131}
+{254}{Io aiuta te a trovarla.}{}{-4}{gf2060 1}{141}{jo 0 191}
+{260}{[Ti guarda con sospetto.] Perché dovrei unirmi a te? Cosa hai da offrirmi?}{[Ti guarda con sospetto.] Perché dovrei unirmi a te? Cosa hai da offrirmi?}{}{}{}{ }
+{261}{In seguito ti riporterò ad Arcanum con me. [Verità]}{}{5}{in5616}{141}{gf2099 1, jo 0 191}
+{262}{In seguito ti riporterò ad Arcanum con me. [Menti]}{}{5}{in5616}{141}{gf2098 1, jo 0 191}
+{263}{In seguito ti riporterò ad Arcanum con me. [Verità]}{}{5}{ni5616}{151}{gf2099 1 }
+{264}{In seguito ti riporterò ad Arcanum con me. [Menti]}{}{5}{ni5616}{151}{gf2098 1 }
+{265}{Il sapore della vittoria sul campo di battaglia, ancora una volta!}{}{5}{ch17, in5616}{141}{jo 0 191}
+{266}{Il sapore della vittoria sul campo di battaglia, ancora una volta!}{}{5}{ch17, ni5616}{151}{ }
+{267}{Io porta te indietro a Canum con me. [Verità]}{}{-4}{in5616}{141}{gf2099 1, jo 0 191}
+{268}{Io porta te indietro a Canum con me. [Menti]}{}{-4}{in5616}{141}{gf2098 1, jo 0 191}
+{269}{Io porta te indietro a Canum con me. [Verità]}{}{-4}{ni5616}{151}{gf2099 1 }
+{270}{Io porta te indietro a Canum con me. [Menti]}{}{-4}{ni5616}{151}{gf2098 1 }
+{273}{niente. Ciao.}{}{-4}{}{0}{lf4 1 }
+{274}{Niente, immagino. Buona giornata.}{}{5}{}{0}{lf4 1 }
+{275}{L'hai recuperato? Sono impressionato dalla tua abilità, allora.}{L'hai recuperato? Sono impressionato dalla tua abilità, allora.}{}{}{}{ }
+{276}{Ti unirai a me per sconfiggere Arronax?}{}{5}{gf2060 0, pa-6436}{290}{ }
+{277}{Ti unirai a me per sconfiggere Kerghan?}{}{5}{gf2060 1}{290}{ }
+{278}{Devi aiutarmi a uccidere Ronax.}{}{-4}{gf2060 0, pa-6436}{290}{ }
+{279}{Devi aiutarmi a uccidere Kurigoon.}{}{-4}{gf2060 1}{290}{ }
+{290}{Dammi l'arma, e mi unirò a te.}{Dammi l'arma, e mi unirò a te.}{}{}{}{ }
+{291}{Accetto le tue condizioni. [Dagli l'arma.]}{}{5}{}{141}{in2008, jo 0 300}
+{292}{Non credo proprio. Ho combattuto per averla, la terrò io.}{}{5}{}{310}{re -10 }
+{293}{E se ti riportassi ad Arcanum, invece? [Verità]}{}{5}{}{141}{gf2099 1, jo 0 300}
+{294}{E se ti riportassi ad Arcanum, invece? [Metti]}{}{5}{}{141}{gf2098 1, jo 0 300}
+{295}{Bene. [Gli dai l'arma.]}{}{-4}{}{141}{in2008, jo 0 300}
+{296}{N:}{}{-4}{}{310}{re -10 }
+{297}{Porto indietro a Canum invece. [Verità]}{}{-4}{}{141}{gf2099 1, jo 0 300}
+{298}{Porto indietro a Canum invece. [Menti]}{}{-4}{}{141}{gf2098 1, jo 0 300}
+{300}{Vieni, schiacciamo i nostri nemici in battaglia!}{Vieni, schiacciamo i nostri nemici in battaglia!}{}{}{}{in -2008 }
+{301}{D'accordo. Mettiamoci in cammino.}{}{5}{}{0}{ }
+{302}{Y:}{}{-4}{}{0}{ }
+{310}{Non hai capito. Mi darai l'arma.}{Non hai capito. Mi darai l'arma.}{}{}{}{ }
+{311}{Visto che la metti giù in modo così persuasivo, eccolo qui, se ti unisci a me.}{}{5}{}{141}{in2008, jo 0 300}
+{312}{Non hai capito. Ti sventrerò.}{}{5}{}{0}{fl 229 ,co}
+{313}{Bene. [Gli dai l'arma.]}{}{-4}{}{141}{in2008, jo 0 300}
+{314}{No! Ti ammazzo!}{}{-4}{}{0}{fl 229 ,co}
+{320}{Che c'è adesso, contadino?}{Che c'è adesso, contadino?}{}{}{}{ }
+{321}{Torno a chiederti di unirti di nuovo a me.}{}{5}{lf2 1}{330}{ }
+{322}{Volevo parlarti di quell'arma che hai menzionato.}{}{5}{lf3 1, lf2 0}{400}{ }
+{323}{Torno a chiederti di unirti di nuovo a me.}{}{5}{lf4 1, lf2 0}{370}{ }
+{324}{Sono qui per separarti la testa dal corpo, verme.}{}{5}{}{0}{fl 229 ,co}
+{325}{Io vuole che tu unisce a me.}{}{-4}{lf2 1}{330}{ }
+{326}{Che mi dici di quella storia dell'arma?}{}{-4}{lf3 1, lf2 0}{400}{ }
+{327}{Io vuole che tu unisce a me.}{}{-4}{lf4 1, lf2 0}{370}{ }
+{328}{Io accoppa te!}{}{-4}{}{0}{fl 229 ,co}
+{329}{E:}{}{1}{}{0}{ }
+{330}{[Ti guarda con sospetto.] Perché dovrei unirmi a te? Cosa hai da offrirmi?}{[Ti guarda con sospetto.] Perché dovrei unirmi a te? Cosa hai da offrirmi?}{}{}{}{ }
+{331}{In seguito ti riporterò ad Arcanum con me. [Verità]}{}{5}{}{141}{jo 0 360}
+{332}{In seguito ti riporterò ad Arcanum con me. [Menti]}{}{5}{}{141}{jo 0 360}
+{335}{Il sapore della vittoria sul campo di battaglia, ancora una volta!}{}{5}{}{141}{jo 0 360}
+{336}{Ho deciso di offrirti una morte lenta e dolorosa, verme!}{}{5}{}{0}{fl 229 ,co}
+{349}{Niente, immagino. Buona giornata.}{}{5}{}{0}{lf4 1 }
+{350}{Io porta te indietro a Canum con me. [Verità]}{}{-4}{}{141}{jo 0 360}
+{351}{Io porta te indietro a Canum con me. [Menti]}{}{-4}{}{141}{jo 0 360}
+{352}{Io accoppa te!}{}{-4}{}{0}{fl 229 ,co}
+{353}{E:}{}{-4}{}{0}{lf4 1 }
+{360}{Vieni, schiacciamo i nostri nemici in battaglia!}{Vieni, schiacciamo i nostri nemici in battaglia!}{}{}{}{ }
+{361}{D'accordo. Mettiamoci in cammino.}{}{5}{}{0}{ }
+{362}{Uccidi! Uccidi! Uccidi!}{}{-4}{}{0}{ }
+{370}{[Ti guarda con sospetto.] Perché dovrei unirmi a te? Cosa hai da offrirmi?}{[Ti guarda con sospetto.] Perché dovrei unirmi a te? Cosa hai da offrirmi?}{}{}{}{ }
+{371}{In seguito ti riporterò ad Arcanum con me. [Verità]}{}{5}{in5616}{141}{gf2099 1, jo 0 360}
+{372}{In seguito ti riporterò ad Arcanum con me. [Menti]}{}{5}{in5616}{141}{gf2098 1, jo 0 360}
+{373}{In seguito ti riporterò ad Arcanum con me. [Verità]}{}{5}{ni5616}{151}{gf2099 1 }
+{374}{In seguito ti riporterò ad Arcanum con me. [Menti]}{}{5}{ni5616}{151}{gf2098 1 }
+{375}{Il sapore della vittoria sul campo di battaglia, ancora una volta!}{}{5}{ch17, in5616}{141}{jo 0 360}
+{376}{Il sapore della vittoria sul campo di battaglia, ancora una volta!}{}{5}{ch17, ni5616}{151}{ }
+{389}{Niente, immagino. Buona giornata.}{}{5}{}{0}{ }
+{390}{Io porta te indietro a Canum con me. [Verità]}{}{-4}{in5616}{141}{gf2099 1, jo 0 360}
+{391}{Io porta te indietro a Canum con me. [Menti]}{}{-4}{in5616}{141}{gf2098 1, jo 0 360}
+{392}{Io porta te indietro a Canum con me. [Verità]}{}{-4}{ni5616}{151}{gf2099 1 }
+{393}{Io porta te indietro a Canum con me. [Menti]}{}{-4}{ni5616}{151}{gf2098 1 }
+{394}{E:}{}{-4}{}{0}{ }
+{400}{Quindi vorresti trovare quest'arma, adesso?}{Quindi vorresti trovare quest'arma, adesso?}{}{}{}{ }
+{401}{Sì. Dove hai detto che si può trovare?}{}{5}{}{410}{ }
+{402}{Sì. Ti unirai a me per trovarlo e uccidere i miei nemici?}{}{5}{}{330}{ }
+{403}{Mi piacerebbe trovarla conficcata nelle tue viscere, stolto.}{}{5}{}{0}{fl 229 ,co}
+{404}{Sì. Però devi aiutare.}{}{-4}{}{330}{ }
+{405}{Io vuole che accoppa te! Ehm... io detto questo ad alta voce?}{}{-4}{}{0}{fl 229 ,co}
+{408}{N:}{}{-4}{}{0}{ }
+{409}{No. Ho cambiato idea.}{}{5}{}{0}{ }
+{410}{È nascosto da qualche parte nelle profondità delle viscere di una di queste isole. Dubito però che tu sia abbastanza forte da recuperarlo senza il mio aiuto.}{È nascosto da qualche parte nelle profondità delle viscere di una di queste isole. Dubito però che tu sia abbastanza forte da recuperarlo senza il mio aiuto.}{}{}{}{ }
+{411}{Allora ti unirai a me?}{}{5}{}{330}{ }
+{412}{Sono abbastanza forte da infliggerti un dolore atroce, miserabile!}{}{5}{}{0}{fl 229 ,co}
+{419}{Grazie per l'informazione. Buona giornata.}{}{5}{}{0}{ }
+{430}{Nooooo! Non il mio amato flagello!! Muori, verme!}{Nooooo! Non il mio amato flagello!! Muori, verme!}{}{}{}{ }
+{431}{La strapperò dalle tue avide mani, stolto!!!!}{La strapperò dalle tue avide mani, stolto!!!!}{}{}{}{ }
+{432}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{}{}{}{lf5 1 }
+{433}{Saggia decisione. Ora, mi aiuterai ad uccidere Arronax?}{}{5}{gf2060 0, pa-6436}{120}{ }
+{434}{Saggia decisione. Ora, mi aiuterai ad uccidere Kerghan?}{}{5}{gf2060 1}{161}{ }
+{435}{Sei abbastanza stolto da farmi sapere cosa pensavi. Muori, stolto!}{}{5}{}{0}{ }
+{440}{Non sei affatto un avversario formidabile per me. Dammi il flagello o muori!}{Non sei affatto un avversario formidabile per me. Dammi il flagello o muori!}{}{}{}{ }
+{441}{D'accordo, eccolo qui.}{}{5}{}{0}{in2007, fl 119 ,co}
+{442}{La penserai diversamente con il flagello conficcato nelle viscere!}{}{5}{}{0}{fl 431 ,co}
+{450}{Dammi l'arma! Un'arma simile esige di essere impugnata da un guerriero del mio potere!}{Dammi l'arma! Un'arma simile esige di essere impugnata da un guerriero del mio potere!}{}{}{}{ }
+{451}{No. Penso che me lo terrò.}{}{5}{lf5 0, sk2 18}{460}{ }
+{452}{Non ti ho dato il Flagello, e non ti darò neppure questa.}{}{5}{lf5 1}{470}{re-10 }
+{453}{D'accordo, eccolo qui.}{}{5}{}{480}{in2008 }
+{454}{No. Penso che me lo terrò.}{}{5}{lf5 0, sk2 -17}{475}{ }
+{455}{Ne ho abbastanza delle tue vanterie. Taci o muori.}{}{5}{}{0}{fl 229 ,co}
+{456}{N:}{}{-4}{sk2 18}{460}{ }
+{457}{Va bene.}{}{-4}{}{480}{in2008 }
+{458}{N:}{}{-4}{sk2 -17}{475}{ }
+{459}{Io stufo di te. Tu muore ora.}{}{-4}{}{0}{fl 229 ,co}
+{460}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{}{}{}{lf5 1 }
+{461}{Sei più saggio di quanto sembri. Lasciamo questo posto, adesso.}{}{5}{}{0}{ }
+{462}{Tu non sei stupido. Andiamo.}{}{-4}{}{0}{ }
+{470}{[L'odio brucia nei suoi occhi.] Sia così.}{[L'odio brucia nei suoi occhi.] Sia così.}{}{}{}{ }
+{471}{Partiamo.}{}{5}{}{0}{ }
+{472}{Ne ho abbastanza della tua petulanza, sembri una ragazzina.}{}{5}{}{0}{fl 229 ,co}
+{475}{Non sei affatto un avversario formidabile per me. Dammi l'arma o muori!}{Non sei affatto un avversario formidabile per me. Dammi l'arma o muori!}{}{}{}{ }
+{476}{D'accordo, eccolo qui.}{}{5}{}{480}{in2008 }
+{477}{La penserai diversamente con la lama conficcata nelle viscere!}{}{5}{}{0}{fl 229 ,co}
+{478}{Va bene.}{}{-4}{}{480}{in2008 }
+{479}{Prendi in giro me. Tu muori.}{}{-4}{}{0}{fl 229 ,co}
+{480}{Ahhh! Ora i nostri avversari cadranno di sicuro, eh?}{Ahhh! Ora i nostri avversari cadranno di sicuro, eh?}{}{}{}{ }
+{481}{Li schiacceremo dove si trovano!}{}{5}{}{0}{ }
+{482}{Questa è l'intenzione, sì.}{}{5}{}{0}{ }
+{483}{Ehm... sì?}{}{-4}{}{0}{ }
+{490}{Cosa vuoi?}{Cosa vuoi?}{}{}{}{ }
+{492}{B:}{}{1}{}{500}{ }
+{493}{Dobbiamo modificare la nostra formazione.}{}{5}{}{510}{ }
+{494}{Tu non stai nel posto giusto.}{}{-4}{}{0}{ }
+{499}{E:}{}{1}{}{0}{ }
+{500}{Cos'altro?}{Cos'altro?}{}{}{}{ }
+{501}{B:}{}{1}{}{500}{ }
+{503}{Dobbiamo modificare la nostra formazione.}{}{5}{}{510}{ }
+{504}{Tu non stai nel posto giusto.}{}{-4}{}{0}{ }
+{509}{E:}{}{1}{}{0}{ }
+{510}{Che formazione assumiamo?}{Che formazione assumiamo?}{}{}{}{ }
+{511}{Spostati.}{}{1}{wa 0}{500}{so }
+{512}{Avvicinati.}{}{1}{wa 0}{500}{sc }
+{513}{Aspetta qui.}{}{1}{wa 0}{525}{wa }
+{514}{Unisciti.}{}{1}{wa 1}{141}{jo 0 521}
+{515}{Sciogliete le righe.}{}{1}{wa 0}{0}{re -10, lf6 1, lv, fl  520}
+{516}{[Indietro]}{}{1}{wa 0}{500}{ }
+{517}{E:}{}{1}{}{0}{ }
+{520}{Pensi di poterlo fare senza di me, eh? Il tuo cadavere marcirà al sole senza il mio aiuto.}{Pensi di poterlo fare senza di me, eh? Il tuo cadavere marcirà al sole senza il mio aiuto.}{}{}{}{ }
+{521}{Sapevo che avresti finito per tornare strisciando a chiedere il mio aiuto. Alla battaglia!}{Sapevo che avresti finito per tornare strisciando a chiedere il mio aiuto. Alla battaglia!}{}{}{}{ }
+{522}{B:}{}{1}{}{500}{ }
+{523}{[Impartisci istruzioni.]}{}{1}{}{510}{ }
+{524}{E:}{}{1}{}{0}{ }
+{525}{Non lasciarmi qui ad attendere troppo a lungo, ho sete di battaglia!}{Non lasciarmi qui ad attendere troppo a lungo, ho sete di battaglia!}{}{}{}{ }
+{526}{Cosa vuoi da me adesso?}{Cosa vuoi da me adesso?}{}{}{}{ }
+{527}{Unisciti di nuovo a me.}{}{5}{}{141}{jo 0 521}
+{528}{Tu vuoi aiutare me?}{}{-4}{}{141}{jo 0 521}
+{529}{No, sono tornato per farti implorare pietà come il cane che sei.}{}{5}{}{0}{fl 229 ,co}
+{530}{Io qui per accoppare te!}{}{-4}{}{0}{fl 229 ,co}
+{531}{N:}{}{1}{}{0}{ }
+{540}{Che c'è adesso, idiota?}{Che c'è adesso, idiota?}{}{}{}{ }
+{541}{Non starti così vicino.}{}{1}{}{500}{so }
+{542}{Sei troppo lontano.}{}{1}{}{500}{sc }
+{543}{Aspetta?}{}{1}{wa 0}{525}{wa }
+{544}{Segui di nuovo?}{}{1}{wa 1}{141}{jo 0 521}
+{545}{Vattene via. Adesso.}{}{1}{}{0}{re -10, lf6 1, lv, fl  550}
+{546}{[Indietro]}{}{1}{}{500}{ }
+{550}{Kree fu il luogo in cui costrinsi il mondo a rispettare il mio potere. Nessuno aveva mai violato le grandi mura di Kree, ma la mia orda le travolse come se fossero solo un miraggio! Tenevo in mano il destino di ogni uomo, donna e bambino, e non mostrava loro alcuna clemenza. [I suoi occhi si velano mentre guarda in lontananza, assaporando ancora una volta il suo momento di gloria.] Se solo potessi tornare ad Arcanum...}{Kree fu il luogo in cui costrinsi il mondo a rispettare il mio potere. Nessuno aveva mai violato le grandi mura di Kree, ma la mia orda le travolse come se fossero solo un miraggio! Tenevo in mano il destino di ogni uomo, donna e bambino, e non mostrava loro alcuna clemenza. [I suoi occhi si velano mentre guarda in lontananza, assaporando ancora una volta il suo momento di gloria.] Se solo potessi tornare ad Arcanum...}{}{}{}{ }
+{551}{Vuoi dire che li hai massacrati selvaggiamente senza motivo, codardo.}{}{5}{}{0}{fl 229 ,co}
+{552}{Questa è una storia davvero impressionante. Potrei usare un uomo del tuo talento.}{}{5}{}{-10}{ }
+{553}{Hi hi. Tu buffo. Tu venire. Combattere con me?}{}{-4}{}{-10}{ }

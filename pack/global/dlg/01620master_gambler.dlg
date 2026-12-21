@@ -1,0 +1,329 @@
+{1}{G:}{G:}{}{}{}{lf 14 0 }
+{2}{W:}{}{1}{lf 13 0, re41}{300}{}
+{3}{È un piacere rivederla, signor Rockharrow.}{}{5}{lf 15 0, lf 13 1, re41, tr 8 -2, tr 8 2}{463}{}
+{4}{È un piacere rivederla, signor Rockharrow.}{}{5}{lf 15 1, lf 13 1, re41, tr 8 -2, tr 8 2}{304}{}
+{5}{È un piacere rivederla.}{}{5}{lf 13 1, re41, tr 8 -1}{304}{}
+{6}{È un piacere rivederla.}{}{5}{lf 13 1, re41, tr 8 3}{304}{}
+{7}{Che cosa? Devo aver capito male...}{}{5}{re-40, ch9}{18}{re50}
+{8}{Perdonate, mastro mio. Non intendevo offendere.}{}{5}{re-40, ch-8}{22}{}
+{9}{Un'altra osservazione del genere e sarà l'ultima.}{}{5}{re-40, sk2 10}{14}{re41}
+{10}{Io dico ciao!}{}{-4}{lf 13 0}{457}{lf 13 1}
+{11}{Io dico ciao!}{}{-4}{lf 13 1}{304}{ }
+{12}{E:}{}{1}{}{0}{}
+{13}{Aiuto! Guardie! C'è un pazzo nel club!}{Aiuto! Guardie! C'è un pazzo nel club!}{}{}{}{ }
+{14}{[Sembra ripensarci per un momento.] Hmmm... beh, signore, ritratto le mie osservazioni alla luce della vostra minaccia di violenza. Ebbene, che cosa volete? Ho tutta la vostra attenzione adesso. [Vi fissa con sarcasmo.] Su, su, parlate, cos'è questa faccenda così dannatamente importante?}{[Sembra ripensarci per un momento.] Hmmm... beh, signore, ritratto le mie osservazioni alla luce della vostra minaccia di violenza. Ebbene, che cosa volete? Ho tutta la vostra attenzione adesso. [Vi fissa con sarcasmo.] Su, su, parlate, cos'è questa faccenda così dannatamente importante?}{}{}{}{}
+{15}{La vostra mancanza di rispetto vi è costata la vita.}{}{5}{}{}{co, fl 13}
+{16}{Le rubo solo un momento del suo tempo.}{}{5}{}{27}{}
+{17}{F:}{}{5}{}{0}{ }
+{18}{Mi scusi... Chiedo venia per il mio carattere irascibile, buon signore. Dopotutto questo è un Club dei Gentiluomini, avrei dovuto capire che non avrebbero fatto entrare... ehm, consideriamolo semplicemente un caso di scambio di persona e chiudiamola qui.}{Mi scusi... Chiedo venia per il mio carattere irascibile, mia buona signora. Dopotutto questo è un Club dei Gentiluomini, avrei dovuto capire che non avrebbero fatto entrare... ehm, consideriamolo semplicemente un caso di scambio di persona e chiudiamola qui.}{}{}{}{ }
+{20}{Signore, la vostra osservazione è già dimenticata.}{}{5}{}{27}{ }
+{21}{E:}{}{5}{}{0}{ }
+{22}{La vostra stessa presenza è un'offesa in sé, signore.}{La vostra stessa presenza è un'offesa in sé, donna.}{}{}{}{ }
+{23}{Per favor, signore, ho solo bisogno di un momento del vostro tempo.}{}{5}{}{27}{re41}
+{24}{Allora lasci che l'aiuti... ponendo fine alle sue sofferenze.}{}{5}{}{}{co, fl 13}
+{26}{E:}{}{5}{}{0}{ }
+{27}{Cos'è che vorreste da me?}{Cos'è che vorreste da me?}{}{}{}{ }
+{28}{W:}{}{1}{lf 13 0}{300}{}
+{29}{È lei Gurin Rockharrow?}{}{5}{lf 13 0,  tr 8 2,  rp -1009}{300}{}
+{30}{Le porgo i miei saluti, signor Rockharrow.}{}{5}{lf 13 1,  rp -1009}{304}{}
+{31}{Tu signor Rockharrow.}{}{-4}{lf 13 0,  tr 8 2,  rp -1009}{300}{}
+{32}{Vorrei parlarle del denaro che le devo.}{}{5}{rp 1009}{387}{ }
+{33}{E:}{}{1}{}{0}{ }
+{37}{Hai tirato un SEI e un SEI.}{Hai tirato un SEI e un SEI.}{}{}{}{ }
+{38}{Tira ancora.}{}{1}{lf1 1, lf12 0}{-6}{ }
+{39}{Un DODICI! Dannazione! Non lo farò mai.}{}{1}{lf1 0}{-6}{lf1 1, lf12 1 }
+{40}{Che sfortuna, signore. Sembra che oggi io sia imbattibile.}{}{1}{lf1 1,lf12 1}{-53}{ }
+{44}{Hai tirato un SEI e un CINQUE.}{Hai tirato un SEI e un CINQUE.}{}{}{}{ }
+{45}{Tira ancora.}{}{1}{lf 7 0, lf1 1}{-6}{ }
+{46}{UNDICI è vincente! Che dolce sensazione!}{}{1}{lf 7 0, lf1 0}{-53}{ }
+{47}{UN'ALTRA VINCITA!}{}{1}{lf 7 1}{-53}{ }
+{51}{Hai tirato un SEI e un QUATTRO.}{Hai tirato un SEI e un QUATTRO.}{}{}{}{ }
+{52}{Tira ancora.}{}{1}{lf1 1, lf10 0}{-6}{ }
+{53}{Un punto di DIECI. Bene, sento che oggi la fortuna è con me.}{}{1}{lf1 0}{-6}{lf1 1, lf10 1 }
+{54}{Temo che il mio stile sia impareggiabile, buon signore.}{}{1}{lf1 1,lf10 1}{-53}{ }
+{58}{Hai tirato un SEI e un TRE.}{Hai tirato un SEI e un TRE.}{}{}{}{ }
+{59}{Tira ancora.}{}{1}{lf1 1, lf9 0}{-6}{ }
+{60}{Maledizione! Un punto di NOVE è difficile da fare.}{}{1}{lf1 0}{-6}{lf1 1, lf9 1 }
+{61}{Per gli dèi! Un'altra vincita!}{}{1}{lf1 1,lf9 1}{-53}{ }
+{65}{Hai tirato un SEI e un DUE.}{Hai tirato un SEI e un DUE.}{}{}{}{ }
+{66}{Tira ancora.}{}{1}{lf1 1, lf8 0}{-6}{ }
+{67}{Un OTTO! Non dovrebbe essere troppo difficile da fare.}{}{1}{lf1 0}{-6}{lf1 1, lf8 1 }
+{68}{Dolce successo, ho vinto!}{}{1}{lf1 1,lf8 1}{-53}{ }
+{72}{Hai tirato un SEI e un UNO.}{Hai tirato un SEI e un UNO.}{}{}{}{ }
+{73}{Sembra che io abbia vinto questa mano.}{}{1}{lf 7 0, lf1 0}{-53}{ }
+{74}{Maledizione. Ho perso.}{}{1}{lf 7 0, lf1 1}{-56}{ }
+{75}{A quanto pare ho trovato la mia fortuna, signore.}{}{1}{lf 7 1}{-53}{ }
+{79}{Hai tirato un CINQUE e un CINQUE.}{Hai tirato un CINQUE e un CINQUE.}{}{}{}{ }
+{80}{Tira ancora.}{}{1}{lf1 1, lf10 0}{-6}{ }
+{81}{A quanto pare dovrò vincere questa mano nel modo più difficile.}{}{1}{lf1 0}{-6}{lf1 1, lf10 1 }
+{82}{Eccolo! Un vincitore!}{}{1}{lf1 1,lf10 1}{-53}{ }
+{86}{Hai tirato un CINQUE e un QUATTRO.}{Hai tirato un CINQUE e un QUATTRO.}{}{}{}{ }
+{87}{Tira ancora.}{}{1}{lf1 1, lf9 0}{-6}{ }
+{88}{Maledizione! Un punto di NOVE è difficile da fare.}{}{1}{lf1 0}{-6}{lf1 1, lf9 1 }
+{89}{Dolce successo, ho vinto!}{}{1}{lf1 1,lf9 1}{-53}{ }
+{93}{Hai tirato un CINQUE e un TRE.}{Hai tirato un CINQUE e un TRE.}{}{}{}{ }
+{94}{Tira ancora.}{}{1}{lf1 1, lf8 0}{-6}{ }
+{95}{OTTO! Un altro punto facile!}{}{1}{lf1 0}{-6}{lf1 1, lf8 1 }
+{96}{Spero che abbia il borsellino pieno, a quanto pare ho trovato un po' di fortuna.}{}{1}{lf1 1,lf8 1}{-53}{ }
+{100}{Hai tirato un CINQUE e un DUE.}{Hai tirato un CINQUE e un DUE.}{}{}{}{ }
+{101}{La Dea Fortuna oggi splende su di me! Ho vinto.}{}{1}{lf1 0, lf 7 0}{-53}{ }
+{102}{Sfortuna nera! Ho perso.}{}{1}{lf1 1, lf 7 0}{-56}{ }
+{103}{La vittoria è mia, ancora una volta!}{}{1}{lf 7 1}{-53}{ }
+{107}{Hai tirato un CINQUE e un UNO.}{Hai tirato un CINQUE e un UNO.}{}{}{}{ }
+{108}{Tira ancora.}{}{1}{lf1 1, lf6 0}{-6}{ }
+{109}{Preparatevi a separarvi da un altro po' delle vostre amate monete!}{}{1}{lf1 0}{-6}{lf1 1, lf6 1 }
+{110}{È l'ora di pagare il conto. È quasi doloroso vincere così, eh signore?}{}{1}{lf1 1,lf6 1}{-53}{ }
+{114}{Hai tirato un QUATTRO e un QUATTRO.}{Hai tirato un QUATTRO e un QUATTRO.}{}{}{}{ }
+{115}{Tira ancora.}{}{1}{lf1 1, lf8 0}{-6}{ }
+{116}{Un bell'OTTO facile. È praticamente vinta.}{}{1}{lf1 0}{-6}{lf1 1, lf8 1 }
+{117}{È stato abbastanza facile. Ho vinto.}{}{1}{lf1 1,lf8 1}{-53}{ }
+{121}{Hai tirato un QUATTRO e un TRE.}{Hai tirato un QUATTRO e un TRE.}{}{}{}{ }
+{122}{Numero fortunato SETTE! Sembra che la vittoria sia mia!}{}{1}{lf1 0, lf 7 0}{-53}{ }
+{123}{UN SETTE! Maledetti questi dadi! Ho perso!}{}{1}{lf1 1, lf 7 0}{-56}{ }
+{124}{CHI È IL MAESTRO ORA?!}{}{1}{lf 7 1}{-53}{qu1108 4, tr8 3, rq2168, rp1016}
+{128}{Hai tirato un QUATTRO e un DUE.}{Hai tirato un QUATTRO e un DUE.}{}{}{}{ }
+{129}{Tira ancora.}{}{1}{lf1 1, lf6 0}{-6}{ }
+{130}{Un SEI. Punto facile! Ecco che arriva...}{}{1}{lf1 0}{-6}{lf1 1, lf6 1 }
+{131}{SEI! Un altro vincitore!}{}{1}{lf1 1,lf6 1}{-53}{ }
+{135}{Hai tirato un QUATTRO e un UNO.}{Hai tirato un QUATTRO e un UNO.}{}{}{}{ }
+{136}{Tira ancora.}{}{1}{lf1 1, lf5 0}{-6}{ }
+{137}{Un CINQUE. Sembra che mi debba qualcosa.}{}{1}{lf1 0}{-6}{lf1 1, lf5 1 }
+{138}{Un CINQUE è una vincita fortunata!}{}{1}{lf1 1,lf5 1}{-53}{ }
+{142}{Hai tirato un TRE e un TRE.}{Hai tirato un TRE e un TRE.}{}{}{}{ }
+{143}{Tira ancora.}{}{1}{lf1 1, lf6 0}{-6}{ }
+{144}{Un SEI. Sento che la fortuna mi assiste.}{}{1}{lf1 0}{-6}{lf1 1, lf6 1 }
+{145}{UN SEI! Il mio sistema sta dando i suoi frutti...}{}{1}{lf1 1,lf6 1}{-53}{ }
+{149}{Hai tirato un TRE e un DUE.}{Hai tirato un TRE e un DUE.}{}{}{}{ }
+{150}{Tira ancora.}{}{1}{lf1 1, lf5 0}{-6}{ }
+{151}{Questo è un segno difficile da realizzare.}{}{1}{lf1 0}{-6}{lf1 1, lf5 1 }
+{152}{Un QUATTRO! Spiacente di prenderti i soldi di nuovo!}{}{1}{lf1 1,lf5 1}{-53}{ }
+{156}{Hai tirato un TRE e un UNO.}{Hai tirato un TRE e un UNO.}{}{}{}{ }
+{157}{Tira ancora.}{}{1}{lf1 1, lf4 0}{-6}{ }
+{158}{Non un QUATTRO! Sto prendendo la strada più difficile.}{}{1}{lf1 0}{-6}{lf1 1, lf4 1 }
+{159}{Un QUATTRO! Spiacente di prenderti i soldi di nuovo!}{}{1}{lf1 1,lf4 1}{-53}{ }
+{163}{Hai tirato un DUE e un DUE.}{Hai tirato un DUE e un DUE.}{}{}{}{ }
+{164}{Tira ancora.}{}{1}{lf1 1, lf4 0}{-6}{ }
+{165}{Questo sarà un segno difficile!}{}{1}{lf1 0}{-6}{lf1 1, lf4 1 }
+{166}{Meraviglioso! Quanto è dolce la vittoria!}{}{1}{lf1 1,lf4 1}{-53}{ }
+{170}{Hai tirato un DUE e un UNO.}{Hai tirato un DUE e un UNO.}{}{}{}{ }
+{171}{Tira ancora.}{}{1}{lf1 1, lf3 0}{-6}{ }
+{172}{Perbacco! Non un TRE! È un punto pessimo.}{}{1}{lf1 0}{-6}{lf1 1, lf3 1 }
+{173}{Un TRE! Era impossibile, ma ce l'ho fatta lo stesso!}{}{1}{lf1 1,lf3 1}{-53}{ }
+{177}{Occhi di serpente! Hai tirato un UNO e un UNO.}{Hai tirato un UNO e un UNO.}{}{}{}{ }
+{178}{Maledetti dadi!}{}{1}{lf2 0}{-56}{ }
+{179}{Maledetti dadi!}{}{1}{lf2 1}{-56}{ }
+{185}{Avete vinto, amico mio.}{Avete vinto, amico mio.}{}{}{}{re 50}
+{186}{È pronto a ricominciare?}{}{1}{gv1019 5}{-59}{$$ 1 }
+{187}{È pronto a ricominciare?}{}{1}{gv1019 10}{-59}{$$ 10 }
+{188}{È pronto a ricominciare?}{}{1}{gv1019 100}{-59}{$$ 100 }
+{189}{È pronto a ricominciare?}{}{1}{gv1019 1000}{-59}{$$ 1000 }
+{190}{È pronto a ricominciare?}{}{1}{gv1019 2000}{-59}{$$ 2000 }
+{196}{Avete perso, amico mio.}{Avete perso, amico mio.}{}{}{}{lf 19 1, re 50}
+{197}{È pronto a ricominciare?}{}{1}{gv1019 5, $$ 10}{-59}{$$ -5 }
+{198}{È pronto a ricominciare?}{}{1}{gv1019 10, $$ 20}{-59}{$$ -10 }
+{199}{È pronto a ricominciare?}{}{1}{gv1019 100, $$ 200}{-59}{$$ -100 }
+{200}{È pronto a ricominciare?}{}{1}{gv1019 1000, $$ 2000}{-59}{$$ -1000 }
+{201}{È pronto a ricominciare?}{}{1}{gv1019 1, $$ -9}{358}{$$ -5 }
+{202}{È pronto a ricominciare?}{}{1}{gv1019 10, $$ -19}{358}{$$ -10 }
+{203}{È pronto a ricominciare?}{}{1}{gv1019 100, $$ -199}{358}{$$ -100 }
+{204}{È pronto a ricominciare?}{}{1}{gv1019 1000, $$ -1999}{358}{$$ -1000 }
+{205}{È pronto a ricominciare?}{}{1}{gv1019 2000, $$ 4000}{-59}{$$ -2000 }
+{206}{È pronto a ricominciare?}{}{1}{gv1019 2000, $$ -3999}{358}{$$ -2000 }
+{209}{È d'accordo con queste quote?}{È d'accordo con queste quote?}{}{}{}{ }
+{210}{Accetto 1000 monete a partita.}{}{1}{$$ 5000}{216}{gv1019 1000 }
+{211}{Facciamo 2000 monete a partita.}{}{1}{$$ 5000}{216}{gv1019 2000 }
+{212}{Non dispongo della somma minima di 5000 monete per giocare.}{}{1}{$$ -4999, rp -1009}{387}{ }
+{213}{Non dispongo della somma minima di 5000 monete per giocare.}{}{1}{$$ -4999, rp 1009}{425}{ }
+{216}{Bene, questo è il suo primo lancio di dadi per fissare il punto.}{Bene, questo è il suo primo lancio di dadi per fissare il punto.}{}{}{}{ }
+{217}{Tira.}{}{1}{lf 7 0}{-8}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0 }
+{218}{Tira.}{}{1}{lf 7 1, lc 2 0}{177}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lf 7 0 }
+{219}{Tira.}{}{1}{lf 7 1, lc 2 6}{72}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 7 }
+{220}{Tira.}{}{1}{lf 7 1, lc 2 7}{100}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 8 }
+{221}{Tira.}{}{1}{lf 7 1, lc 2 8}{44}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 9 }
+{222}{Tira.}{}{1}{lf 7 1, lc 2 9}{121}{lf1 0, lf3 0, lf4 0, lf5 0, lf6 0, lf8 0, lf9 0, lf10 0, lf 12 0, lc 2 10 }
+{223}{Vorrei cambiare la posta in gioco.}{}{1}{lf 7 0}{209}{ }
+{224}{Vorrei cambiare la posta in gioco.}{}{1}{lf 7 1}{209}{ }
+{225}{Devo ritirarmi.}{}{1}{}{0}{ }
+{231}{Sarò lieto di concederle un piccolo prestito.}{Sarò lieto di concederle un piccolo prestito.}{}{}{}{ }
+{232}{Davvero sportivo da parte sua, signore. Sono in debito con lei.}{}{5}{rp -1009}{209}{$$ 5000 , rp 1009}
+{233}{Preferirei non indebitarmi.}{}{5}{}{237}{ }
+{237}{È stato un piacere lanciare i dadi con lei, signore. Spero che potremo ripeterlo molto presto. Ha stile e una certa abilità, attendo con piacere le nostre prossime partite.}{È stato un piacere lanciare i dadi con lei, signore. Spero che potremo ripeterlo molto presto. Ha stile e una certa abilità, attendo con piacere le nostre prossime partite.}{}{}{}{ }
+{238}{Non ne dubito affatto.}{}{5}{}{321}{ }
+{243}{Sono un giocatore d'azzardo, giovane, e questo non si impara a scuola. Ti permetterò di frequentarmi qui al club. Lanceremo i dadi insieme. Con un po' di acume, potresti persino imparare a diventare al mio livello, anche se non ho ancora incontrato nessuno capace di farlo. Se quel giorno dovesse mai arrivare, avrai raggiunto il rango di maestro giocatore d'azzardo.}{Sono un giocatore d'azzardo, giovane, e questo non si impara a scuola. Ti permetterò di frequentarmi qui al club. Lanceremo i dadi insieme. Con un po' di acume, potresti persino imparare a diventare al mio livello, anche se non ho ancora incontrato nessuno capace di farlo. Se quel giorno dovesse mai arrivare, avrai raggiunto il rango di maestro giocatore d'azzardo.}{}{}{}{qu 1108 1 }
+{244}{Sarebbe un grande onore per me avere una simile opportunità.}{}{5}{}{250}{qu 1108 2 }
+{245}{Non credo di potermi permettere un simile rapporto.}{}{5}{}{304}{ }
+{250}{Mi piace la tua sicurezza, giovane. Ma quanto vali davvero? Cos'hai di speciale?}{Mi piace la tua sicurezza, giovane. Ma quanto vali davvero? Cos'hai di speciale?}{}{}{}{ }
+{251}{Io solo avere fortuna, tutto qui. Tanta fortuna.}{}{-12}{}{258}{lc 1 1 }
+{252}{Sono imbattibile, vinco sempre.}{}{5}{}{258}{lc 1 2 }
+{253}{Ho ideato un sistema che garantisce la vittoria.}{}{5}{}{273}{lc 1 3 }
+{254}{Noto dettagli che agli altri sfuggono. Questo mi dà un vantaggio.}{}{5}{pe 15}{281}{lc 1 4 }
+{255}{Ho più ingegno di una persona comune.}{}{13}{}{258}{lc 1 5  }
+{256}{Sono veloce, e di solito basta.}{}{5}{sk 1 15}{268}{lc 1 6 }
+{258}{Ah! Se avessi una moneta per ogni volta che ho sentito questa frase. [Sospira.] Tornare giovani e ingenui. Lei è come un infante in culla, @pcname@, quasi mi dispiacerà prenderle i soldi.}{Ah! Se avessi una moneta per ogni volta che ho sentito questa frase. [Sospira.] Tornare giovani e ingenui. Lei è come un infante in culla, @pcname@, quasi mi dispiacerà prenderle i soldi.}{}{}{}{ }
+{259}{Quasi quanto dispiacerà a me prendere i suoi, non c'è dubbio.}{}{5}{}{278}{ }
+{260}{Smettiamola di chiacchierare e passiamo ai fatti, signore.}{}{5}{}{278}{ }
+{263}{Esatto, tutti si credono più astuti del prossimo. Potrai anche essere in gamba, ma questo è un gioco di fegato, non di cervello. Ho visto ogni genere di uomo crollare sotto la pressione. Non ha nulla a che fare con quanto tu possa essere intelligente o sciocco, @pcname@.}{Esatto, tutti si credono più astuti del prossimo. Potrai anche essere in gamba, ma questo è un gioco di fegato, non di cervello. Ho visto ogni genere di uomo crollare sotto la pressione. Non ha nulla a che fare con quanto tu possa essere intelligente o sciocco, @pcname@.}{}{}{}{ }
+{264}{Questo non mi accadrà mai.}{}{5}{}{278}{ }
+{265}{Prevarrà l'acume intellettuale, signore.}{}{5}{}{278}{ }
+{268}{Bene, insomma, se provi a fare il furbo qui dentro verrai ritrovato a galleggiare nelle fogne, deceduto per cause misteridiose. Sono stato chiaro?}{Bene, insomma, se provi a fare il furbo qui dentro verrai ritrovato a galleggiare nelle fogne, deceduto per cause misteridiose. Sono stato chiaro?}{}{}{}{ }
+{269}{Certamente, certamente. Tutto è perfettamente regolare.}{}{5}{}{278}{ }
+{270}{Farò finta di non aver sentito.}{}{5}{}{278}{ }
+{273}{Ne ho visti di tutti i colori di sistemi, giovane. Se credi di averne uno speciale, ripensaci. Nel gioco d'azzardo serve fegato. Se perdi la calma, perdi i tuoi soldi, semplice così. Un sistema non può darti i nervi saldi di cui hai bisogno: o ce li hai, o non ce li hai.}{Ne ho visti di tutti i colori di sistemi, giovane. Se credi di averne uno speciale, ripensaci. Nel gioco d'azzardo serve fegato. Se perdi la calma, perdi i tuoi soldi, semplice così. Un sistema non può darti i nervi saldi di cui hai bisogno: o ce li hai, o non ce li hai.}{}{}{}{ }
+{274}{Questo lo vedremo!}{}{5}{}{278}{ }
+{275}{Mettiamolo alla prova, allora, vogliamo?}{}{5}{}{278}{ }
+{278}{Senza dubbio avrà sentito parlare di un gioco chiamato Dadi del Gentiluomo. È l'unico gioco che pratico.}{Senza dubbio avrà sentito parlare di un gioco chiamato Dadi del Gentiluomo. È l'unico gioco che pratico.}{}{}{}{ }
+{279}{Le regole variano così tanto... come si gioca qui a Tarant?}{}{5}{}{474}{ }
+{281}{Hai più testa di quanto pensassi, giovane. Un occhio attento ti porterà lontano in questo ambiente, ma alla fine tutto si riduce ad avere il coraggio di affrontare il grande rischio quando si presenta. Allora, vuoi giocare?}{Hai più testa di quanto pensassi, giovane. Un occhio attento ti porterà lontano in questo ambiente, ma alla fine tutto si riduce ad avere il coraggio di affrontare il grande rischio quando si presenta. Allora, vuoi giocare?}{}{}{}{ }
+{282}{Sì.}{}{5}{}{278}{ }
+{285}{Senza dubbio avrà sentito parlare di un gioco chiamato Dadi del Gentiluomo. È l'unico gioco che pratico.}{Senza dubbio avrà sentito parlare di un gioco chiamato Dadi del Gentiluomo. È l'unico gioco che pratico.}{}{}{}{ }
+{286}{Le regole variano così tanto... come si gioca qui a Tarant?}{}{5}{}{474}{ }
+{288}{Io gioco puntate alte, signore. Giocare per meno di 1000 monete a partita è una perdita di tempo. A tal fine, richiedo una somma iniziale non inferiore a 5000 monete. Spero che non mi farà perdere tempo, @pcname@. Oppure sono solo chiacchiere senza nulla a sostenerle?}{Io gioco puntate alte, signore. Giocare per meno di 1000 monete a partita è una perdita di tempo. A tal fine, richiedo una somma iniziale non inferiore a 5000 monete. Spero che non mi farà perdere tempo, @pcname@. Oppure sono solo chiacchiere senza nulla a sostenerle?}{}{}{}{lf 27 1}
+{289}{Non porto con me tutto quel denaro contante.}{}{5}{$$ -4999}{387}{ }
+{290}{Tornerò. Arrivederci.}{}{5}{$$ -4999}{0}{ }
+{291}{Ho denaro a sufficienza per la sua partita, signore.}{}{5}{$$ 5000}{209}{ }
+{292}{Mi sembra che stiate facendo gran baccano voi.}{}{5}{$$ 5000}{209}{ }
+{300}{Sono Gurin Rockharrow. Non credo che ci siamo mai incontrati.}{Sono Gurin Rockharrow. Non credo che ci siamo mai incontrati.}{}{}{}{ lf 13 1}
+{301}{Sono @pcname@, piacere di fare la sua conoscenza.}{}{5}{tr 8 2}{463}{ }
+{302}{Sono @pcname@, piacere di fare la sua conoscenza.}{}{5}{ tr 8 -1}{304}{ }
+{303}{Io @pcname@, io felice stare qui.}{}{-4}{}{304}{ }
+{304}{Cosa posso fare per voi?}{Cosa posso fare per voi @pcname@?}{}{}{}{ }
+{305}{Cosa fate qui, signor Rockharrow?}{}{5}{lf 16 0}{350}{}
+{306}{Vogliate ricordarmi, qual è la vostra professione, buon signore?}{}{5}{lf 16 1}{350}{ }
+{307}{Parlami di più di questo circolo.}{}{5}{lf 17 0}{504}{ }
+{308}{R:$0, 1040-1049}{}{1}{ss -6 , lf 14 0}{321}{lf14 1 }
+{309}{R:$0, 1040-1049}{}{1}{ss 7 , ss -13 , lf 14 0}{321}{lf14 1 }
+{310}{R:$0, 1040-1049}{}{1}{ss 14, lf 14}{321}{lf14 1 }
+{311}{Gurin, ho i suoi soldi.}{}{5}{rp 1009, $$ 5000}{433}{rp -1009, $$ -5000 }
+{312}{Che ne dice di una partita a Dadi?}{}{5}{tr 8 -2 , qu 1108 0}{449}{ }
+{313}{Che ne dice di una partita a Dadi?}{}{5}{lf 19 0, rp -1009, $$ 5000, qu1108 2}{380}{ }
+{314}{Che ne dice di una partita a Dadi?}{}{5}{lf 19 1, rp -1009, $$ 5000, qu1108 2}{498}{ }
+{315}{Che ne dice di una partita a Dadi?}{}{5}{rp -1009, $$ -4999, qu1108 2}{492}{ }
+{316}{Che ne dice di una partita a Dadi?}{}{5}{rp 1009, $$ -4999}{404}{ }
+{317}{Ho riflettuto ulteriormente sulla sua offerta di addestrarmi.}{}{5}{qu 1108 1}{488}{ }
+{318}{Che tu fai?}{}{-4}{}{350}{}
+{319}{Che posto questo?}{}{-4}{lf 11 0}{344}{lf11 1 }
+{320}{E:}{}{1}{}{0}{ }
+{321}{Altro?}{Altro?}{}{}{}{ }
+{322}{Cosa fate qui, signor Rockharrow?}{}{5}{lf 16 0}{350}{ }
+{323}{Vogliate ricordarmi, qual è la vostra professione, buon signore?}{}{5}{lf 16 1}{350}{ }
+{324}{Parlami di più di questo circolo.}{}{5}{lf 17 0}{504}{ }
+{325}{R:$0, 1040-1049}{}{1}{ss -6 , lf 14 0}{321}{lf14 1 }
+{326}{R:$0, 1040-1049}{}{1}{ss 7 , ss -13 , lf 14 0}{321}{lf14 1 }
+{327}{R:$0, 1040-1049}{}{1}{ss 14, lf 14}{321}{lf14 1 }
+{328}{Che tu fai?}{}{-4}{}{350}{}
+{329}{Che posto questo?}{}{-4}{lf 11 0}{344}{lf11 1 }
+{330}{Gurin, ho i suoi soldi.}{}{5}{rp 1009, $$ 5000}{433}{rp -1009, $$ -5000 }
+{331}{Che ne dice di una partita a Dadi?}{}{5}{tr 8 -2 , qu 1108 0}{449}{ }
+{332}{Che ne dice di una partita a Dadi?}{}{5}{lf 19 0, rp -1009, $$ 5000, qu1108 2}{380}{ }
+{333}{Che ne dice di una partita a Dadi?}{}{5}{lf 19 1, rp -1009, $$ 5000, qu1108 2}{498}{ }
+{334}{Che ne dice di una partita a Dadi?}{}{5}{rp -1009, $$ -4999, qu1108 2}{492}{ }
+{335}{Che ne dice di una partita a Dadi?}{}{5}{rp 1009, $$ -4999}{404}{ }
+{336}{Ho riflettuto ulteriormente sulla sua offerta di addestrarmi.}{}{5}{qu 1108 1}{488}{ }
+{337}{E:}{}{1}{}{0}{ }
+{339}{I giornali sono uno dei vantaggi dell'essere membri qui. C'è un'ottima selezione nell'area relax. È una regola non scritta lasciare i giornali a disposizione degli altri membri.}{I giornali sono uno dei vantaggi dell'essere membri qui. C'è un'ottima selezione nell'area relax. È una regola non scritta lasciare i giornali a disposizione degli altri membri.}{}{}{}{lf 15 1}
+{340}{Grazie. Ci darò un'occhiata.}{}{5}{}{504}{ }
+{341}{Grazie, ma non perdo tempo con le notizie.}{}{5}{}{504}{ }
+{342}{K:}{}{5}{}{504}{ }
+{343}{E:}{}{1}{}{0}{ }
+{344}{Questo circolo è il migliore di Tarant. L'ambiente è confortevole e tranquillo. Il personale è eccellente, discreto e accomodante allo stesso tempo. È semplicemente meraviglioso!}{Questo circolo è il migliore di Tarant. L'ambiente è confortevole e tranquillo. Il personale è eccellente, discreto e accomodante allo stesso tempo. È semplicemente meraviglioso!}{}{}{}{lf 11 1}
+{345}{Sì, è bello.}{}{5}{}{504}{ }
+{346}{K:}{}{5}{}{504}{ }
+{347}{Ooooooh.}{}{-4}{}{504}{ }
+{348}{E:}{}{1}{}{0}{ }
+{350}{Sono un giocatore d'azzardo professionista. Passo gran parte del mio tempo qui al Club. Può trovarmi quasi sempre qui. Il mio gioco preferito sono i Dadi del Gentiluomo. Me la cavo piuttosto bene. A dire il vero, non ho mai incontrato nessuno più bravo di me.}{Sono un giocatore d'azzardo professionista. Passo gran parte del mio tempo qui al Club. Può trovarmi quasi sempre qui. Il mio gioco preferito sono i Dadi del Gentiluomo. Me la cavo piuttosto bene. A dire il vero, non ho mai incontrato nessuno più bravo di me.}{}{}{}{lf 16 1}
+{351}{[Alza un sopracciglio.] Affascinante. Che la vostra fortuna continua.}{}{5}{}{321}{ }
+{352}{Parla del circolo.}{}{5}{lf11 0}{344}{lf11 1 }
+{353}{Dove tenete i giornali?}{}{5}{lf15 0}{339}{lf15 1 }
+{354}{Volete insegnarmi a diventare un Maestro Giocatore?}{}{5}{tr 8 -2 , tr 8 2, qb 1108 0}{243}{}
+{355}{Ooooooh.}{}{-4}{}{321}{ }
+{356}{K:}{}{5}{}{321}{ }
+{357}{E:}{}{1}{}{0}{ }
+{358}{Sembrerebbe che lei sia a corto di fondi. Ha avuto una serie di colpi sfortunati, signore. Mi sento in dovere di offrirle una linea di credito affinché abbia un'equa possibilità di recuperare le perdite.}{A quanto pare non dispone dei fondi necessari per continuare con la posta attuale.}{}{}{}{ }
+{359}{Quali sono i termini del vostro credito?}{}{5}{rp -1009}{366}{ }
+{360}{Sono già in debito con lei, signore.}{}{5}{rp 1009}{425}{ }
+{361}{Accetto la sua offerta, signore. È davvero generoso.}{}{5}{rp -1009}{216}{lf7 1, $$ 5000, rp 1009 }
+{362}{La vostra offerta è generosissima, ma devo ritirarmi.}{}{5}{}{237}{ }
+{366}{Un semplice accordo tra gentiluomini: mi ripagherà quando ne avrà la possibilità. Non lanceremo più i dadi finché non avrà saldato il debito. Non sono una banca, non applico interessi, ma l'onore impone che io le dia la possibilità di recuperare le perdite. Suggerisco una somma di 5000 monete così da poter continuare.}{Un semplice accordo tra gentiluomini: mi ripagherà quando ne avrà la possibilità. Non lanceremo più i dadi finché non avrà saldato il debito. Non sono una banca, non applico interessi, ma l'onore impone che io le dia la possibilità di recuperare le perdite. Suggerisco una somma di 5000 monete così da poter continuare.}{}{}{}{ }
+{367}{Preferirei non contrarre debiti, buon signore.}{}{5}{}{373}{ }
+{368}{Accetto la sua offerta, signore. È davvero generoso.}{}{5}{rp -1009}{216}{lf7 1, $$ 5000, rp 1009 }
+{373}{Te l'avevo detto di questo momento, ragazzo mio. È qui che si scopre se hai i nervi per essere il migliore. O ce li hai, o non ce li hai.}{Te l'avevo detto di questo momento, ragazza mia. È qui che si scopre se hai il fegato per essere la migliore. O ce l'hai, o non ce l'hai.}{}{}{}{ }
+{374}{I vostri tentativi di influenzarmi sono trasparenti, signore.}{}{15}{}{237}{ }
+{375}{Capisco il suo punto di vista, quindi accetterò la sua offerta di prestito.}{}{5}{}{216}{lf7 1, $$ 5000, rp 1009 }
+{376}{Tuttavia, signore, preferirei non indebitarmi.}{}{5}{}{321}{ }
+{380}{Io sono pronto, se lo è anche lei.}{Io sono pronto, se lo è anche lei.}{}{}{}{ }
+{381}{Oggi sento che la fortuna mi sorride, signore. I suoi soldi stanno per diventare miei.}{}{5}{}{288}{ }
+{382}{Dovremo verificarlo.}{}{5}{}{288}{ }
+{383}{Tali speculazioni costano poco. Facciamo una partita a dadi.}{}{5}{}{288}{ }
+{384}{E:}{}{1}{}{0}{ }
+{387}{Torni quando avrà un po' più di denaro. Allora sarò lieto di lanciare qualche dado con lei.}{Torni quando avrà un po' più di denaro. Allora sarò lieto di lanciare qualche dado con lei.}{}{}{}{ }
+{388}{K:}{}{5}{}{321}{ }
+{389}{E:}{}{5}{}{0}{ }
+{392}{I nostri amichevoli giochi sono giunti al termine. Semplicemente non posso più permettermi questo piacere! Ti auguro buona fortuna @pcname@.}{I nostri amichevoli giochi sono giunti al termine. Semplicemente non posso più permettermi questo piacere! Ti auguro buona fortuna @pcname@.}{}{}{}{ }
+{393}{Grazie per avermi addestrato, Gurin.}{}{5}{}{0}{ }
+{394}{Spero che potremo giocare di nuovo qualche volta.}{}{5}{}{0}{ }
+{398}{Davvero, signore! Se non poteva permettersi di perdere, non avrebbe dovuto scommettere il suo denaro. Che ingratitudine! Buona giornata.}{Davvero, signora! Se non poteva permettersi di perdere, non avrebbe dovuto scommettere il suo denaro. Che ingratitudine! Buona giornata.}{}{}{}{ }
+{399}{Allora me lo prenderò con la forza. Muori, stolto!}{}{5}{}{}{co , fl  13}
+{400}{Che liberazione, signore!}{}{5}{}{0}{ }
+{404}{Credevo di essere stato chiaro sul NON lanciare i dadi con lei finché non avrà saldato il suo debito. Su questa regola sono irremovibile.}{Credevo di essere stato chiaro sul NON lanciare i dadi con lei finché non avrà saldato il suo debito. Su questa regola sono irremovibile.}{}{}{}{ }
+{405}{Beh, non ho intenzione di pagare questo debito.}{}{5}{}{411}{ }
+{406}{K:}{}{5}{}{321}{ }
+{407}{E:}{}{5}{}{0}{ }
+{411}{Davvero, signore, se sceglie di comportarsi da insolvente, non posso fermarla. Non mi abbasso a risse o duelli. Credevo che lei fosse un uomo di parola, ma ormai è evidente che non lo è! Non mi interessa affatto ciò che fa, signore, poiché tutta questa faccenda comincia a irritarmi. Sto valutando di annullare del tutto il nostro accordo.}{Davvero, signora, se sceglie di comportarsi da insolvente, non posso fermarla. Non mi abbasso a risse o duelli. Credevo che lei fosse una donna di parola, ma ormai è evidente che non lo è! Non mi interessa affatto ciò che fa, signora, poiché tutta questa faccenda comincia a irritarmi. Sto valutando di annullare del tutto il nostro accordo.}{}{}{}{ }
+{412}{Cercherò di procurarmi i suoi soldi. Arrivederci.}{}{5}{}{0}{ }
+{413}{Ho la certezza che abbia barato. Non pagherò.}{}{5}{}{0}{rp 1010, re -10 }
+{418}{Basta così, signore! È sbalorditivo! Di questo passo mi manderà in rovina in un attimo. Ha prosciugato i miei fondi e oggi ammetto di aver trovato un mio pari. Lei è un maestro del gioco d'azzardo. Congratulazioni.}{Basta così, signore! È sbalorditivo! Di questo passo mi manderà in rovina in un attimo. Ha prosciugato i miei fondi e oggi ammetto di aver trovato un mio pari. Lei è un maestro del gioco d'azzardo. Congratulazioni.}{}{}{}{lc 2 0 }
+{419}{Sapevo che sarebbe arrivato questo giorno.}{}{5}{}{392}{ }
+{420}{I vostri fondi? Denaro che avete vinto da me! Esigo soddisfazione!}{}{5}{}{392}{ }
+{425}{Avete già esaurito il vostro credito, signore, ed è davvero spiacevole che non siate riuscito a recuperare le vostre perdite. Fareste meglio a sistemare le vostre finanze e tornare con il denaro.}{Avete già esaurito il vostro credito, signore, ed è davvero spiacevole che non siate riuscito a recuperare le vostre perdite. Fareste meglio a sistemare le vostre finanze e tornare con il denaro.}{}{}{}{ }
+{426}{Cercherò di procurarmi i suoi soldi. Arrivederci.}{}{5}{}{0}{ }
+{427}{Avete barato e non ho intenzione di pagare!}{}{5}{}{411}{ }
+{433}{Sono lieto di aver sistemato questa faccenda. Ora che il suo debito è stato saldato, vogliamo tentare di nuovo la sorte ai dadi?}{Sono lieto di aver sistemato questa faccenda. Ora che il suo debito è stato saldato, vogliamo tentare di nuovo la sorte ai dadi?}{}{}{}{ }
+{434}{Io sono pronto, se lo è anche lei.}{}{5}{$$ 5000 , tr 8 -2}{492}{ }
+{435}{Non dispongo della somma minima di 5000 monete per giocare.}{}{5}{$$ -4999, tr 8 -2}{321}{ }
+{436}{Io sono pronto, se lo è anche lei.}{}{5}{tr 8 3}{392}{ }
+{437}{È mia regola non giocare d'azzardo con chi possiede minore abilità.}{}{5}{tr 8 3}{0}{ }
+{438}{E:}{}{5}{}{0}{ }
+{440}{Ottima proposta! Mi piace il suo stile, @pcname@.}{Ottima proposta! Mi piace il suo stile, @pcname@.}{}{}{}{ }
+{441}{Non puoi vincere grosso se non scommetti grosso.}{}{1}{re -60}{216}{re +10 }
+{442}{Mi piace rendere le cose interessanti.}{}{1}{re -60}{216}{re +5 }
+{443}{Facciamo qualche lancio di dadi.}{}{1}{}{216}{ }
+{449}{[Sorride ampiamente.] Hah! È molto divertente... Io gioco partite con posta elevata, e ho scoperto che è meglio non coinvolgere giocatori con abilità di gran lunga inferiori alla mia. Tornate quando avrete un po' più di esperienza, ne riparleremo allora.}{[Sorride ampiamente.] Hah! È molto divertente... Io gioco partite con posta elevata, e ho scoperto che è meglio non coinvolgere giocatori con abilità di gran lunga inferiori alla mia. Tornate quando avrete un po' più di esperienza, ne riparleremo allora.}{}{}{}{ }
+{450}{La vostra franchezza è apprezzata.}{}{1}{re -80}{304}{re +5 }
+{451}{Questo lo vedremo!}{}{1}{}{304}{ }
+{457}{Perbacco! Come abbia fatto a entrare qui dentro uno sciocco come te proprio non me lo spiego. Che posso fare per te, ragazzo? Ti serve la latrina?}{Perbacco! Come abbia fatto a entrare qui dentro una sciocca come te proprio non me lo spiego. Che posso fare per te, ragazzina? Ti serve la latrina?}{}{}{}{}
+{458}{Io volere sapere che posto è questo?}{}{-4}{}{344}{}
+{459}{Io volere sapere chi sei tu?}{}{-4}{}{350}{}
+{460}{E:}{}{1}{}{0}{}
+{463}{[Sembra ricordare qualcosa.] Siete voi @pcname@, il giocatore?}{[Sembra ricordare qualcosa.] Siete voi @pcname@, il giocatore?}{}{}{}{lf 15 1}
+{464}{Sì, sono io.}{}{5}{}{467}{ }
+{467}{Mi perdoni se sono stato sbrigativo. È un piacere fare la sua conoscenza, @pcname@! Ho sentito parlare bene di lei, si dice che abbia talento per le scommesse. Che cosa la porta al Club?}{Mi perdoni se sono stato sbrigativo. È un piacere fare la sua conoscenza, @pcname@! Ho sentito parlare bene di lei, si dice che abbia talento per le scommesse. Che cosa la porta al Club?}{}{}{}{re +20 }
+{468}{Voi siete il Maestro. Sono qui per imparare.}{}{5}{sk 8 20}{243}{re+ 5 }
+{469}{Proprio così! Sono qui per prendermi i suoi soldi!}{}{5}{sk 8 -19}{449}{re -5 }
+{470}{K:}{}{5}{}{321}{ }
+{474}{I Dadi del Gentiluomo sono un gioco di sorte. Si gioca con due dadi, effettuando una serie di lanci. Si fissa un punto e si cerca di ottenerlo nuovamente con un altro lancio.}{I Dadi del Gentiluomo sono un gioco di sorte. Si gioca con due dadi, effettuando una serie di lanci. Si fissa un punto e si cerca di ottenerlo nuovamente con un altro lancio.}{}{}{}{ }
+{475}{Mi farebbe comodo qualche informazione in più.}{}{5}{}{480}{ }
+{476}{Sì, sì... non troppo diverso da come gioco io.}{}{5}{tr 8 2}{288}{ }
+{480}{Il vostro primo tiro è speciale. Se il totale dei dadi somma a SETTE o UNDICI vincete all'istante. Se tirate un DUE perdete all'istante. Se non vincete o perdete al primo lancio, il numero ottenuto viene FISSATO come SEGNO.}{Il vostro primo tiro è speciale. Se il totale dei dadi somma a SETTE o UNDICI vincete all'istante. Se tirate un DUE perdete all'istante. Se non vincete o perdete al primo lancio, il numero ottenuto viene FISSATO come SEGNO.}{}{}{}{ }
+{481}{Ti prego, continua.}{}{1}{}{483}{ }
+{483}{Nei tiri successivi, cercherai di ottenere esattamente il totale del tuo SEGNO, ma se esce un SETTE o un DUE, occhi di serpente, perderai. Si gioca alla pari.}{Nei tiri successivi, cercherai di ottenere esattamente il totale del tuo segno, ma se esce un SETTE o un DUE, occhi di serpente, perderai. Si gioca alla pari. Hai capito?}{}{}{}{ }
+{484}{Qual è la posta in gioco?}{}{1}{}{288}{ }
+{488}{Oh, sì... quindi sta riconsiderando la mia offerta... lanciamo qualche dado insieme? Con il tempo, chissà, potrebbe imparare qualcosa.}{Oh, sì... quindi sta riconsiderando la mia offerta... lanciamo qualche dado insieme? Con il tempo, chissà, potrebbe imparare qualcosa.}{}{}{}{}
+{489}{Posso raccogliere la sua sfida. Giochiamo.}{}{5}{}{250}{qu 1108 2 }
+{490}{Non credo di potermi permettere un simile rapporto.}{}{5}{}{304}{ }
+{492}{A che quota volete giocare?}{A che quota volete giocare?}{}{}{}{ }
+{493}{Accetto 1000 monete a partita.}{}{1}{$$ 5000}{216}{gv1019 1000 }
+{494}{Facciamo 2000 monete a partita.}{}{1}{$$ 5000}{216}{gv1019 2000 }
+{495}{Non dispongo della somma minima di 5000 monete per giocare.}{}{1}{$$ -4999, rp -1009}{387}{ }
+{496}{Non dispongo della somma minima di 5000 monete per giocare.}{}{1}{$$ -4999, rp 1009}{425}{ }
+{498}{[Esulta palesemente.] Sapete, mi piange il cuore a prendervi i soldi in questo modo, davvero. Non mi diverte affatto. È solo affari, ve l'assicuro. [Ride sommessamente.] Sono pronto se lo siete voi.}{[Esulta palesemente.] Sapete, mi piange il cuore a prendervi i soldi in questo modo, davvero. Non mi diverte affatto. È solo affari, ve l'assicuro. [Ride sommessamente.] Sono pronto se lo siete voi.}{}{}{}{ }
+{499}{Oggi sento che la fortuna è dalla mia.}{}{5}{}{492}{ }
+{500}{Dovremo verificarlo.}{}{5}{}{492}{ }
+{501}{Tali speculazioni costano poco. Facciamo una partita a dadi.}{}{5}{}{492}{ }
+{502}{E:}{}{1}{}{0}{ }
+{504}{Cosa vorresti sapere?}{Cosa vorresti sapere?}{}{}{}{}
+{505}{Cosa sapete dirmi del servizio qui?}{}{5}{lf 15 0 , lf 11 0}{344}{lf11 1 }
+{506}{Cosa sapete dirmi del servizio qui?}{}{5}{lf11 0 , lf 15 1}{344}{lf11 1 , lf 17 1}
+{507}{Dove tenete i giornali?}{}{5}{lf 15 0 , lf 11 0}{339}{lf15 1 }
+{508}{Dove tenete i giornali?}{}{5}{lf15 0 , lf 11 1}{339}{lf15 1 , lf 17 1}
+{509}{C'è solo un'altra cosa che vorrei chiedere.}{}{5}{}{321}{}
+{510}{E:}{}{1}{}{0}{}

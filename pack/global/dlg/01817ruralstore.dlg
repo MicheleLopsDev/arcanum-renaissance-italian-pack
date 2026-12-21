@@ -1,0 +1,39 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:9}{}{1}{}{25}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Ehi! Sei un vero prodigio della magia, vero? Non se ne vedono molti come te da queste parti. Piacere di conoscerti. Cosa posso fare per te?}{Ehi! Sei un vero prodigio della magia, vero? Non se ne vedono molti come te da queste parti. Piacere di conoscerti. Cosa posso fare per te?}{}{}{}{re +10}
+{9}{T:9}{}{1}{}{25}{}
+{10}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{11}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{È un piacere rivederti, @pcname@. Cosa posso darti?}{È un piacere rivederti, @pcname@. Cosa posso darti?}{}{}{}{}
+{15}{T:9}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Ehi! Sei uno di quei tipi svegli della tecnologia, vero? Non ne capitano molti come te da queste parti. Cosa posso fare per te?}{Ehi! Sei una di quelle tipe sveglie della tecnologia, vero signora? Non ne capitano molte come te da queste parti. Cosa posso fare per te?}{}{}{}{re +10}
+{20}{T:9}{}{1}{}{25}{}
+{21}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{22}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Volete qualcos'altro?}{Volete qualcos'altro?}{}{}{}{}
+{26}{T:9}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Datti pure un'occhiata in giro, signore... Ho buoni prezzi su un sacco di roba comune. Un po' di tutto, si può dire. ...Fammi sapere se posso aiutarti in qualcosa.}{Datti pure un'occhiata in giro, signorina... Ho buoni prezzi su un sacco di roba comune. Un po' di tutto, si può dire. ...Fammi sapere se posso aiutarti in qualcosa.}{}{}{}{}
+{31}{T:9}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Cosa vuoi @pcname@?}{Cosa vuoi @pcname@?}{}{}{}{}
+{36}{T:9}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}

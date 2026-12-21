@@ -1,0 +1,418 @@
+{1}{Caricamento di Arcanum...}
+{5}{Caricamento partita salvata...}
+{10}{Giocatore singolo}
+{11}{Multigiocatore}
+{12}{Opzioni}
+{13}{Riconoscimenti}
+{14}{Esci dal gioco}
+{20}{S}
+{21}{M}
+{22}{O}
+{23}{C}
+{24}{E}
+{30}{Salva partita}
+{31}{Carica partita}
+{32}{Opzioni}
+{33}{Esci dal gioco}
+{34}{Continua}
+{40}{S}
+{41}{C}
+{42}{O}
+{43}{E}
+{44}{C}
+{50}{Nuova partita}
+{51}{Carica partita}
+{52}{Ultimo salvataggio}
+{53}{Vedi intro}
+{54}{Annulla}
+{60}{N}
+{61}{C}
+{62}{S}
+{63}{V}
+{64}{C}
+{70}{Opzioni}
+{71}{Esci dal gioco}
+{72}{Continua}
+{80}{O}
+{81}{E}
+{82}{C}
+{100}{Scegli personaggio}
+{101}{Crea pers.}
+{102}{Annulla}
+{110}{P}
+{111}{C}
+{112}{X}
+{200}{Rete}
+{201}{Internet}
+{202}{Configura}
+{203}{Annulla}
+{210}{N}
+{211}{I}
+{212}{S}
+{213}{C}
+{220}{Partecipa alla partita}
+{221}{Server}
+{230}{P}
+{231}{S}
+{240}{Menu principale}
+{241}{Trova partita}
+{242}{Ospita partita}
+{243}{Chat}
+{244}{Personaggio}
+{245}{Notizie}
+{246}{Comunità}
+{250}{M}
+{251}{T}
+{252}{O}
+{253}{C}
+{254}{S}
+{255}{N}
+{256}{O}
+{260}{Accetta}
+{261}{Nuovo personaggio}
+{270}{A}
+{271}{N}
+{280}{Partecipa}
+{281}{Annulla}
+{290}{P}
+{291}{C}
+{400}{Principale}
+{401}{Trova partita}
+{402}{Chat}
+{403}{Carica partita}
+{410}{M}
+{411}{T}
+{412}{C}
+{413}{C}
+{420}{Scegli personaggio}
+{421}{Nuovo personaggio}
+{422}{Annulla}
+{430}{P}
+{431}{N}
+{432}{X}
+{440}{Menu principale}
+{441}{Trova partita}
+{442}{Ospita partita}
+{450}{M}
+{451}{T}
+{452}{O}
+{460}{Giocatore singolo}
+{461}{Opzioni}
+{462}{Riconoscimenti}
+{463}{Esci dal gioco}
+{470}{S}
+{471}{O}
+{472}{C}
+{473}{E}
+{500}{Scegli nome}
+{505}{Devi scegliere un ritratto.}
+{506}{Devi scegliere un nome.}
+{550}{-1}
+{551}{2350}
+{552}{2351}
+{553}{2352}
+{554}{2353}
+{555}{2354}
+{556}{2355}
+{557}{2356}
+{558}{2357}
+{559}{2358}
+{560}{2359}
+{561}{2360}
+{562}{2361}
+{610}{Crea personaggio}
+{650}{\tCrea il tuo personaggio.}
+{700}{Umano/Maschio}
+{701}{Umano/Femmina}
+{702}{Elfo/Maschio}
+{703}{Elfo/Femmina}
+{704}{Nano/Maschio}
+{705}{Gnomo/Maschio}
+{706}{Halfling/Maschio}
+{707}{Mezzelfo/Maschio}
+{708}{Mezzelfo/Femmina}
+{709}{Mezzorco/Maschio}
+{710}{Mezzorco/Femmina}
+{711}{Mezzogre/Maschio}
+{720}{Umano}
+{721}{Nano}
+{722}{Elfo}
+{723}{Mezzelfo}
+{724}{Gnomo}
+{725}{Halfling}
+{726}{Mezzorco}
+{727}{Mezzogre}
+{728}{Elfo oscuro}
+{729}{Ogre}
+{730}{Orco}
+{739}{Statistiche iniziali}
+{740}{Femmina}
+{741}{Maschio}
+{742}{Appartieni al sesso femminile della tua razza. Sopporti il dolore, la fatica e le tossine meglio dei maschi e ricevi +1 a Costituzione, ma sei leggermente più debole e ricevi -1 a Forza. }
+{743}{Appartieni al sesso maschile della tua razza. Tendi a essere più forte di una femmina, sebbene con una Costituzione inferiore.}
+{745}{Razza}
+{750}{Gli umani non hanno modificatori speciali alle loro statistiche e abilità. Gli umani sono di gran lunga la razza più popolosa e diffusa, vantando numerose città e regni in tutto il mondo. Interagiscono con le altre razze tanto quanto gli gnomi e si incrociano con qualsiasi cosa (da qui mezzelfi, mezzorchi e mezzogri). Non sono intrinsecamente predisposti verso la magia o la tecnologia, ma sono in prima linea nell'ultima corsa tecnologica. Vivendo meno a lungo della maggior parte delle altre razze e dimostrandosi inventori piuttosto ingegnosi, sono probabilmente attratti dal rapido ritorno sugli investimenti promesso dalla tecnologia.}
+{751}{Gli umani non hanno modificatori speciali alle loro statistiche e abilità. Gli umani sono di gran lunga la razza più popolosa e diffusa, vantando numerose città e regni in tutto il mondo. Interagiscono con le altre razze tanto quanto gli gnomi e si incrociano con qualsiasi cosa (da qui mezzelfi, mezzorchi e mezzogri). Non sono intrinsecamente predisposti verso la magia o la tecnologia, ma sono in prima linea nell'ultima corsa tecnologica. Vivendo meno a lungo della maggior parte delle altre razze e dimostrandosi inventori piuttosto ingegnosi, sono probabilmente attratti dal rapido ritorno sugli investimenti promesso dalla tecnologia.}
+{752}{Il personaggio ottiene +1 a destrezza e bellezza. Subisce -2 gradi a tutte le abilità tecnologiche e ha una maggiore probabilità che gli oggetti tecnologici non funzionino. Gli elfi sono snelli e pallidi, dotati di una bellezza naturale ed esotica che è l'invidia delle altre razze. Gli elfi sono una razza filosofica, i sognatori e i poeti di Arcanum. Preferiscono vivere vicino a foreste e fiumi, trascorrendo il loro tempo banchettando, cantando e conversando. Gli elfi possono essere piuttosto arroganti con tutte le altre razze, ma disprezzano in particolare i nani.}
+{753}{Il personaggio ottiene +1 a destrezza e bellezza. Subisce -2 gradi a tutte le abilità tecnologiche e ha una maggiore probabilità che gli oggetti tecnologici non funzionino. Gli elfi sono snelli e pallidi, dotati di una bellezza naturale ed esotica che è l'invidia delle altre razze. Gli elfi sono una razza filosofica, i sognatori e i poeti di Arcanum. Preferiscono vivere vicino a foreste e fiumi, trascorrendo il loro tempo banchettando, cantando e conversando. Gli elfi possono essere piuttosto arroganti con tutte le altre razze, ma disprezzano in particolare i nani.}
+{754}{Il personaggio ottiene +2 a forza, +1 a costituzione e +2 gradi a tutte le abilità tecnologiche. Il personaggio è ostacolato nel lancio degli incantesimi, scoprendo che costano il doppio per essere lanciati, e ha una maggiore probabilità che gli oggetti magici non funzionino. I maschi nanici sono persone basse, tarchiate e barbute. Sebbene molto larghi e robusti per la loro altezza, i nani tendono a essere muscolosi e non grassi. Sono gran lavoratori, orgogliosi e concentrati quasi al punto da essere privi di umorismo, sebbene la maggior parte dei nani apprezzi un buon idromele. I nani tendono a giudicare rapidamente e ad arrabbiarsi facilmente. Ai nani non piacciono gli elfi ma sono rispettosi nei confronti di umani e gnomi.}
+{755}{Il personaggio ottiene +2 a forza di volontà, 2 gradi di Bargello e +10 a qualsiasi reazione negativa, ma subisce -2 punti di costituzione. Gli gnomi sono bassi con nasi molto grandi e, sebbene non siano solitamente in sovrappeso, tendono ad avere la pancia prominente in età avanzata. Gli gnomi tendono a essere un popolo gran lavoratore. Si trovano ugualmente a loro agio nelle città, sottoterra o nella foresta. Poiché vanno d'accordo con la maggior parte delle altre razze e poiché amano la ricchezza, tendono a essere mercanti e commercianti. Come gli umani, hanno scarsa predisposizione sia alla magia che alla tecnologia. Possono usare entrambe, ma il più delle volte scelgono di astenersi da entrambe.}
+{756}{Il personaggio ottiene +2 a destrezza, 2 gradi di Furtività, 1 grado di Schivata e +5% di probabilità di colpo critico, ma subisce -3 punti di forza. Gli halfling sono persone basse, più piccole persino di gnomi e nani. Amano cucinare e mangiare e tendono a essere in sovrappeso. Non indossano scarpe, affidandosi invece ai loro piedi pesantemente suolati e coperti di peli. Ciò significa anche che gli halfling possono essere molto silenziosi quando lo desiderano. Gli halfling sono un popolo tranquillo e rustico che tende a non dilettarsi né nella magia né nella tecnologia, sebbene nulla di intrinseco lo impedisca loro. Sono considerati pigri dalle altre razze, ma nonostante questa reputazione sono generalmente benvoluti.}
+{757}{Il personaggio ottiene +1 a destrezza ma perde 1 grado in tutte le abilità tecnologiche. Nella struttura e nell'aspetto assomigliano di più ai loro genitori umani, ma alcuni mezzelfi possiedono le orecchie a punta e i tratti delicati e pallidi associati ai loro genitori elfi. La personalità dei mezzelfi copre l'intera gamma disponibile a umani e elfi, sebbene la maggior parte di essi abbia una naturale inclinazione nella propria personalità e ami trascorrere del tempo all'aperto. I mezzelfi non risultano arroganti alle altre razze e sono generalmente benvoluti da tutti.}
+{758}{Il personaggio ottiene +1 a destrezza ma perde 1 grado in tutte le abilità tecnologiche. Nella struttura e nell'aspetto assomigliano di più ai loro genitori umani, ma alcuni mezzelfi possiedono le orecchie a punta e i tratti delicati e pallidi associati ai loro genitori elfi. La personalità dei mezzelfi copre l'intera gamma disponibile a umani e elfi, sebbene la maggior parte di essi abbia una naturale inclinazione nella propria personalità e ami trascorrere del tempo all'aperto. I mezzelfi non risultano arroganti alle altre razze e sono generalmente benvoluti da tutti.}
+{759}{Il personaggio ottiene +1 a costituzione, +1 a forza e un ulteriore 10% di resistenza al veleno, ma perde 2 punti di bellezza e 2 punti di carisma. I mezzorchi sono la progenie di genitori orchi e umani, solitamente un orco maschio e una femmina umana riluttante. Questa storia rende i mezzorchi un segmento disprezzato della popolazione umana. La maggior parte dei mezzorchi può passare per umani a tutti gli effetti (sebbene brutti), ma di solito hanno qualche tratto che identifica il loro sangue orchesco (naso all'insù, peluria, pessimo carattere) a un osservatore attento, e la gente di solito li discrimina quando scopre la loro razza. I mezzorchi sono irascibili e violenti come il loro genitore orchesco. Alcuni hanno imparato a controllare il proprio temperamento, ma di solito questo significa che invece di attaccare immediatamente, pianificheranno la vendetta.}
+{760}{Il personaggio ottiene +1 a costituzione, +1 a forza e un ulteriore 10% di resistenza al veleno, ma perde 2 punti di bellezza e 2 punti di carisma. I mezzorchi sono la progenie di genitori orchi e umani, solitamente un orco maschio e una femmina umana riluttante. Questa storia rende i mezzorchi un segmento disprezzato della popolazione umana. La maggior parte dei mezzorchi può passare per umani a tutti gli effetti (sebbene brutti), ma di solito hanno qualche tratto che identifica il loro sangue orchesco (naso all'insù, peluria, pessimo carattere) a un osservatore attento, e la gente di solito li discrimina quando scopre la loro razza. I mezzorchi sono irascibili e violenti come il loro genitore orchesco. Alcuni hanno imparato a controllare il proprio temperamento, ma di solito questo significa che invece di attaccare immediatamente, pianificheranno la vendetta.}
+{761}{Il personaggio ottiene +4 a forza e un ulteriore 10% di resistenza ai danni, ma perde 1 punto di bellezza, 4 punti di intelligenza e 2 gradi di Furtività. I mezzogri sono individui metà umani e metà ogri, una combinazione apparentemente rara. Tendono a essere grandi e pesanti e quindi non possono indossare la maggior parte delle armature o usare determinati oggetti tecnologici. Nell'aspetto assomigliano, ma non sono violenti quanto, i loro genitori ogri. Sono lenti ad arrabbiarsi e tendono a essere gentili con le persone più piccole e, se agiscono come guardie del corpo, difenderanno i loro protetti fino alla morte. A causa delle loro grandi dimensioni, raramente affrontano discriminazioni aperte nelle città umane.}
+{770}{Gli umani non hanno modificatori speciali alle loro statistiche e abilità. Gli umani sono di gran lunga la razza più popolosa e diffusa, vantando numerose città e regni in tutto il mondo. Interagiscono con le altre razze tanto quanto gli gnomi e si incrociano con qualsiasi cosa (da qui mezzelfi, mezzorchi e mezzogri). Non sono intrinsecamente predisposti verso la magia o la tecnologia, ma sono in prima linea nell'ultima corsa tecnologica. Vivendo meno a lungo della maggior parte delle altre razze e dimostrandosi inventori piuttosto ingegnosi, sono probabilmente attratti dal rapido ritorno sugli investimenti promesso dalla tecnologia.}
+{771}{Gli umani non hanno modificatori speciali alle loro statistiche e abilità. Gli umani sono di gran lunga la razza più popolosa e diffusa, vantando numerose città e regni in tutto il mondo. Interagiscono con le altre razze tanto quanto gli gnomi e si incrociano con qualsiasi cosa (da qui mezzelfi, mezzorchi e mezzogri). Non sono intrinsecamente predisposti verso la magia o la tecnologia, ma sono in prima linea nell'ultima corsa tecnologica. Vivendo meno a lungo della maggior parte delle altre razze e dimostrandosi inventori piuttosto ingegnosi, sono probabilmente attratti dal rapido ritorno sugli investimenti promesso dalla tecnologia.}
+{772}{}
+{773}{Il personaggio ottiene +1 a forza, +1 a costituzione, +15% all'Attitudine Tecnologica e +2 gradi a tutte le abilità tecnologiche. Il personaggio subisce -1 a carisma e destrezza ed è ostacolato nel lancio degli incantesimi, scoprendo che costano il doppio per essere lanciati. I maschi nanici sono persone basse, tarchiate e barbute. Sebbene molto larghi e robusti per la loro altezza, i nani tendono a essere muscolosi e non grassi. Sono gran lavoratori, orgogliosi e concentrati quasi al punto da essere privi di umorismo, sebbene la maggior parte dei nani apprezzi un buon idromele. I nani tendono a giudicare rapidamente e ad arrabbiarsi facilmente. Ai nani non piacciono gli elfi ma sono rispettosi nei confronti di umani e gnomi.}
+{774}{Il personaggio ottiene +1 a destrezza, forza di volontà e bellezza e +15% all'Attitudine Magica, ma subisce -2 a costituzione, -1 a forza e -2 gradi a tutte le abilità tecnologiche. Gli elfi sono snelli e pallidi, dotati di una bellezza naturale ed esotica che è l'invidia delle altre razze. Gli elfi sono una razza filosofica, i sognatori e i poeti di Arcanum. Preferiscono vivere vicino a foreste e fiumi, trascorrendo il loro tempo banchettando, cantando e conversando. Gli elfi possono essere piuttosto arroganti con tutte le altre razze, ma disprezzano in particolare i nani.}
+{775}{Il personaggio ottiene +1 a destrezza, forza di volontà e bellezza e +15% all'Attitudine Magica, ma subisce -2 a costituzione, -1 a forza e -2 gradi a tutte le abilità tecnologiche. Gli elfi sono snelli e pallidi, dotati di una bellezza naturale ed esotica che è l'invidia delle altre razze. Gli elfi sono una razza filosofica, i sognatori e i poeti di Arcanum. Preferiscono vivere vicino a foreste e fiumi, trascorrendo il loro tempo banchettando, cantando e conversando. Gli elfi possono essere piuttosto arroganti con tutte le altre razze, ma disprezzano in particolare i nani.}
+{776}{Il personaggio ottiene +1 a destrezza e bellezza e +5% all'Attitudine Magica, ma perde 1 punto di costituzione e 1 grado in tutte le abilità tecnologiche. Nella struttura e nell'aspetto assomigliano di più ai loro genitori umani, ma alcuni mezzelfi possiedono le orecchie a punta e i tratti delicati e pallidi associati ai loro genitori elfi. La personalità dei mezzelfi copre l'intera gamma disponibile a umani e elfi, sebbene la maggior parte di essi abbia una naturale inclinazione nella propria personalità e ami trascorrere del tempo all'aperto. I mezzelfi non risultano arroganti alle altre razze e sono generalmente benvoluti da tutti.}
+{777}{Il personaggio ottiene +1 a destrezza e bellezza e +5% all'Attitudine Magica, ma perde 1 punto di costituzione e 1 grado in tutte le abilità tecnologiche. Nella struttura e nell'aspetto assomigliano di più ai loro genitori umani, ma alcuni mezzelfi possiedono le orecchie a punta e i tratti delicati e pallidi associati ai loro genitori elfi. La personalità dei mezzelfi copre l'intera gamma disponibile a umani e elfi, sebbene la maggior parte di essi abbia una naturale inclinazione nella propria personalità e ami trascorrere del tempo all'aperto. I mezzelfi non risultano arroganti alle altre razze e sono generalmente benvoluti da tutti.}
+{778}{Il personaggio ottiene +2 a forza di volontà, 2 gradi di Bargello e +10 a qualsiasi reazione negativa, ma subisce -2 punti di costituzione. Gli gnomi sono bassi con nasi molto grandi e, sebbene non siano solitamente in sovrappeso, tendono ad avere la pancia prominente in età avanzata. Gli gnomi tendono a essere un popolo gran lavoratore. Si trovano ugualmente a loro agio nelle città, sottoterra o nella foresta. Poiché vanno d'accordo con la maggior parte delle altre razze e poiché amano la ricchezza, tendono a essere mercanti e commercianti. Come gli umani, hanno scarsa predisposizione sia alla magia che alla tecnologia. Possono usare entrambe, ma il più delle volte scelgono di astenersi da entrambe.}
+{779}{Il personaggio ottiene +2 a forza di volontà, 2 gradi di Bargello e +10 a qualsiasi reazione negativa, ma subisce -2 punti di costituzione. Gli gnomi sono bassi con nasi molto grandi e, sebbene non siano solitamente in sovrappeso, tendono ad avere la pancia prominente in età avanzata. Gli gnomi tendono a essere un popolo gran lavoratore. Si trovano ugualmente a loro agio nelle città, sottoterra o nella foresta. Poiché vanno d'accordo con la maggior parte delle altre razze e poiché amano la ricchezza, tendono a essere mercanti e commercianti. Come gli umani, hanno scarsa predisposizione sia alla magia che alla tecnologia. Possono usare entrambe, ma il più delle volte scelgono di astenersi da entrambe.}
+{780}{Il personaggio ottiene +2 a destrezza, 2 gradi di Furtività, 1 grado di Schivata e +5% di probabilità di colpo critico, ma subisce -3 punti di forza. Gli halfling sono persone basse, più piccole persino di gnomi e nani. Amano cucinare e mangiare e tendono a essere in sovrappeso. Non indossano scarpe, affidandosi invece ai loro piedi pesantemente suolati e coperti di peli. Ciò significa anche che gli halfling possono essere molto silenziosi quando lo desiderano. Gli halfling sono un popolo tranquillo e rustico che tende a non dilettarsi né nella magia né nella tecnologia, sebbene nulla di intrinseco lo impedisca loro. Sono considerati pigri dalle altre razze, ma nonostante questa reputazione sono generalmente benvoluti.}
+{781}{Il personaggio ottiene +2 a destrezza, 2 gradi di Furtività, 1 grado di Schivata e +5% di probabilità di colpo critico, ma subisce -3 punti di forza. Gli halfling sono persone basse, più piccole persino di gnomi e nani. Amano cucinare e mangiare e tendono a essere in sovrappeso. Non indossano scarpe, affidandosi invece ai loro piedi pesantemente suolati e coperti di peli. Ciò significa anche che gli halfling possono essere molto silenziosi quando lo desiderano. Gli halfling sono un popolo tranquillo e rustico che tende a non dilettarsi né nella magia né nella tecnologia, sebbene nulla di intrinseco lo impedisca loro. Sono considerati pigri dalle altre razze, ma nonostante questa reputazione sono generalmente benvoluti.}
+{782}{Il personaggio ottiene +1 a costituzione, +1 a forza, 2 gradi sia a Mischia che a Schivata, e un ulteriore 10% di resistenza al veleno, ma perde 2 punti in bellezza e 2 punti in carisma. I mezzorchi sono la progenie di genitori orchi e umani, solitamente un orco maschio e una donna umana riluttante. Questa storia rende i mezzorchi un segmento disprezzato della popolazione umana. La maggior parte dei mezzorchi riesce a passare per umani a tutti gli effetti (sebbene brutti), ma di solito hanno qualche tratto che identifica il loro sangue orchesco (naso all'insù, peluria, pessimo carattere) a un osservatore attento, e la gente tende a discriminarli quando scopre la loro razza. I mezzorchi sono irascibili e violenti come il genitore orchesco. Alcuni hanno imparato a controllare la propria collera, ma questo di solito significa che, invece di attaccare immediatamente, macineranno la loro vendetta.}
+{783}{Il personaggio ottiene +1 a costituzione, +1 a forza, 2 gradi sia a Mischia che a Schivata, e un ulteriore 10% di resistenza al veleno, ma perde 2 punti in bellezza e 2 punti in carisma. I mezzorchi sono la progenie di genitori orchi e umani, solitamente un orco maschio e una donna umana riluttante. Questa storia rende i mezzorchi un segmento disprezzato della popolazione umana. La maggior parte dei mezzorchi riesce a passare per umani a tutti gli effetti (sebbene brutti), ma di solito hanno qualche tratto che identifica il loro sangue orchesco (naso all'insù, peluria, pessimo carattere) a un osservatore attento, e la gente tende a discriminarli quando scopre la loro razza. I mezzorchi sono irascibili e violenti come il genitore orchesco. Alcuni hanno imparato a controllare la propria collera, ma questo di solito significa che, invece di attaccare immediatamente, macineranno la loro vendetta.}
+{784}{}
+{785}{Il personaggio ottiene +4 a forza e un ulteriore 10% di resistenza ai danni, ma perde 1 punto di bellezza, 4 punti di intelligenza e 2 gradi di Furtività. I mezzogri sono individui metà umani e metà ogri, una combinazione apparentemente rara. Tendono a essere grandi e pesanti e quindi non possono indossare la maggior parte delle armature o usare determinati oggetti tecnologici. Nell'aspetto assomigliano, ma non sono violenti quanto, i loro genitori ogri. Sono lenti ad arrabbiarsi e tendono a essere gentili con le persone più piccole e, se agiscono come guardie del corpo, difenderanno i loro protetti fino alla morte. A causa delle loro grandi dimensioni, raramente affrontano discriminazioni aperte nelle città umane.}
+{786}{Il personaggio ottiene +1 a destrezza, forza di volontà e bellezza e +15% all'Attitudine Magica, ma perde 2 gradi in tutte le abilità tecnologiche. Gli elfi oscuri sono gli elfi selvaggi di Arcanum. Vivono nelle profondità delle foreste elfiche e di rado ne escono per occuparsi delle faccende del mondo. Nell'aspetto e nella corporatura somigliano agli elfi comuni, ma non ne condividono le debolezze fisiche. A causa delle loro idee estreme, il loro allineamento non può mai superare -10.}
+{787}{Il personaggio ottiene +1 a destrezza, forza di volontà e bellezza e +15% all'Attitudine Magica, ma perde 2 gradi in tutte le abilità tecnologiche. Gli elfi oscuri sono gli elfi selvaggi di Arcanum. Vivono nelle profondità delle foreste elfiche e di rado ne escono per occuparsi delle faccende del mondo. Nell'aspetto e nella corporatura somigliano agli elfi comuni, ma non ne condividono le debolezze fisiche. A causa delle loro idee estreme, il loro allineamento non può mai superare -10.}
+{788}{}
+{789}{Il personaggio ottiene +6 a forza e +20% di resistenza ai danni, ma perde 6 punti di bellezza, 6 punti di intelligenza e 3 gradi di Furtività. Gli ogri sono umanoidi enormi e forti, discendenti degli antichi giganti. Non sono molto intelligenti né particolarmente civilizzati, anche se di solito parlano almeno qualche parola della lingua comune. La loro lentezza mentale impedisce loro di manifestare l'attitudine magica degli antenati giganti. Allo stato selvaggio sono creature solitarie. Preferiscono vivere tra le montagne e sono molto territoriali, cosa che spesso li mette in conflitto con i nani che vi abitano. Si sa di ogri rinnegati che hanno preso il comando di tribù di orchi grazie alla loro forza superiore.}
+{790}{}
+{791}{Il personaggio ottiene +2 a costituzione e forza, 2 gradi sia a Mischia che a Schivata e +20% di resistenza al veleno, ma perde 4 punti di bellezza, 4 punti di carisma e 1 punto di intelligenza. Gli orchi sono una razza bastarda, prolifica e malevola. Possono incrociarsi con qualsiasi razza tranne gli elfi, ma solo con gli umani producono ibridi riconoscibili: tutti gli altri sembrano orchi. Sono un po' più bassi degli umani, irsuti e dalla fronte bassa. Spesso hanno tratti porcini, come un grugno al posto del naso o zanne che sporgono dalla bocca. Sono nomadi per natura e si spostano di continuo. Amano la tecnologia, soprattutto le armi da fuoco, ma di rado hanno l'ingegno necessario per sfruttarla appieno.}
+{800}{Passato}
+{2000}{Nome utente}
+{2001}{Password}
+{2002}{Conferma password}
+{2003}{Inserisci qui sotto il tuo indirizzo e-mail se desideri ricevere informazioni e aggiornamenti su Arcanum e altri giochi (devi avere più di 13 anni per inviare un indirizzo e-mail).}
+{2004}{Connessione}
+{2005}{Nuovo account WON}
+{2006}{Livello}
+{2007}{Le password non corrispondono.}
+{2008}{Impossibile creare l'account, esiste già.}
+{2010}{Tutto OK}
+{2011}{Password non valida}
+{2012}{Account inesistente}
+{2020}{FO: %02d}
+{2021}{DE: %02d}
+{2022}{CO: %02d}
+{2023}{BE: %02d}
+{2024}{IN: %02d}
+{2025}{PE: %02d}
+{2026}{VO: %02d}
+{2027}{CA: %02d}
+{2028}{Livello: %d}
+{2029}{Allineamento: %d}
+{2030}{Attitudine: %s %d}
+{2031}{Attacco totale: %d}
+{2032}{Difesa totale: %d}
+{2033}{Magia}
+{2034}{Tecnologia}
+{2035}{ }
+{2040}{Messaggio del giorno}
+{2050}{Sei sicuro di voler eliminare %s?}
+{2051}{ERRORE! Le informazioni sul file per il personaggio selezionato non sono disponibili! Impossibile eliminare.}
+{2052}{Impossibile stabilire la connessione ai server Internet.}
+{2100}{Il server ha rifiutato la partecipazione. Potrebbe essere pieno.}
+{2110}{Principale}
+{2111}{Chat}
+{2112}{Ospita partita}
+{2120}{M}
+{2121}{C}
+{2122}{O}
+{2200}{Principale}
+{2201}{Chat}
+{2202}{Ospita partita}
+{2205}{Clicca per partecipare}
+{2206}{Modulo mancante}
+{2207}{Inserisci qui la password}
+{2208}{In attesa di partecipare}
+{2209}{Partecipazione fallita}
+{2210}{Nome}
+{2211}{Tipo}
+{2212}{Ping}
+{2213}{Giocatori}
+{2214}{Tempo di attività}
+{2220}{Tutti}
+{2221}{FFA}
+{2222}{Cooperativa}
+{2223}{Gioco di ruolo}
+{2224}{Preferiti}
+{2230}{Modulo: %s}
+{2231}{Livello: %d-%d}
+{2232}{Uccisione giocatori: %s}
+{2233}{Danni da fuoco amico: %s}
+{2234}{Chat privata: %s}
+{2235}{Giocatori: %d(%d)}
+{2236}{Altro...}
+{2237}{Tipo: %s}
+{2238}{ON}
+{2239}{OFF}
+{2240}{Connessione al server in corso...}
+{2241}{In attesa di accettazione dal server...}
+{2242}{Impossibile connettersi al server.
+Tentativo di connessione annullato.}
+{2250}{Password non valida}
+{2290}{La password fornita non è valida.}
+{2291}{Sei stato bandito da questo server, non ti è consentito partecipare.}
+{2292}{La tua versione del protocollo non corrisponde a quella del server.}
+{2293}{Non soddisfi i criteri necessari per partecipare alla partita oppure esiste già un giocatore duplicato.}
+{2300}{Nome partita}
+{2301}{Modulo}
+{2302}{Tipo}
+{2303}{Numero massimo giocatori}
+{2304}{Giocatori minimi}
+{2305}{Livello minimo}
+{2306}{Livello massimo}
+{2307}{Password}
+{2308}{Chat privata}
+{2309}{Max PG salvati}
+{2310}{Uccisione giocatori}
+{2311}{Danni da fuoco amico}
+{2312}{Partecipazione automatica}
+{2313}{Equipaggiamento automatico}
+{2314}{Condivisione chiavi}
+{2320}{Tutti contro tutti}
+{2321}{Cooperativa}
+{2322}{Gioco di ruolo}
+{2330}{OFF}
+{2331}{ON}
+{2332}{Nessun modulo trovato}
+{2333}{Clicca per avviare il server}
+{2334}{Vicinanza}
+{2350}{ON}
+{2351}{OFF}
+{2400}{Crea stanza}
+{2401}{Nome stanza}
+{2402}{Password}
+{4000}{Gioco}
+{4001}{Video}
+{4002}{Audio}
+{4003}{Fatto}
+{4010}{G}
+{4011}{V}
+{4012}{S}
+{4013}{D}
+{4100}{A turni}
+{4101}{Combattimento automatico}
+{4102}{Corri sempre}
+{4103}{Messaggi fluttuanti}
+{4104}{Combattimento a turni veloce}
+{4105}{Filtro violenza}
+{5000}{Partita caricata con successo.}
+{5001}{Salvataggio corrotto! Caricamento fallito!}
+{5002}{Partita salvata con successo.}
+{5003}{Salvataggio corrotto! Salvataggio fallito!}
+{5004}{Versione non corrispondente!}
+{5005}{Vuoto}
+{5010}{Crea nuovo salvataggio}
+{5050}{Luogo sconosciuto.}
+{5051}{Livello: %d}
+{5055}{Nuovo}
+{5056}{Salvataggio automatico}
+{5057}{Salvataggio rapido}
+{5058}{Slot}
+{5060}{Salvataggio in corso...}
+{5061}{Caricamento in corso...}
+{5062}{Salvataggio completato.}
+{5063}{Caricamento completato.}
+{5064}{Sei sicuro di voler sovrascrivere la partita salvata?}
+{5065}{Impossibile salvare durante il combattimento a turni quando non è il tuo turno.}
+{5100}{Sei sicuro di voler uscire?}
+{5150}{Sei sicuro di voler eliminare la partita salvata?}
+{6000}{Attendere prego}
+{6999}{Azione:}
+{7000}{Vedi immagine}
+{7001}{Vedi descrizione}
+{7002}{Schermata precedente}
+{7003}{Schermata successiva}
+{7010}{Background precedente}
+{7011}{Background successivo}
+{7012}{Immagini normali}
+{7013}{Immagini personalizzate}
+{7020}{Carica partita}
+{7021}{Salva partita}
+{7022}{Elimina salvataggio}
+{7025}{Mostra/nascondi info}
+{10000}{Guida alla CHAT di Arcanum e WON.net}
+{10001}{COMANDI CHAT:}
+{10002}{/AFK - Imposta lo stato Assente (Away From Keyboard).}
+{10003}{/BAN <nome> <durata> - Bandisce un utente; la durata può essere un numero positivo }
+{10004}{                       seguito da D per giorni, H per ore, M per minuti.}
+{10005}{/JOIN <nome o numero> - Entra nel canale specificato dal nome o dal numero.}
+{10006}{/HELP - Stampa questo messaggio.}
+{10007}{/I <nome> - Ignora o smette di ignorare un utente.}
+{10008}{/ME <messaggio> - Invia un'azione o emozione.}
+{10009}{: <messaggio> - Uguale al comando /ME.}
+{10010}{/MOD - Modifica lo stato di moderatore.}
+{10011}{/MUTE <nome> <durata> - Silenzia un utente. La durata usa lo stesso formato di /BAN.}
+{10012}{/UNMUTE <nome> - Toglie il silenzio a un utente.}
+{10013}{/W <nome> <messaggio> - Sussurra. Invia un messaggio privato a un solo destinatario.}
+{10014}{/WHO - Elenca tutti gli utenti attualmente nella stanza.}
+{10015}{Altrimenti tutto il testo viene inviato al canale in cui ti trovi.}
+{10050}{Impossibile entrare nella chatroom %d.}
+{10051}{Impossibile entrare nella chatroom %s.}
+{10052}{Chatroom sconosciuta %s.}
+{10053}{Comando sconosciuto. Prova /HELP.}
+{10054}{%s è entrato nella stanza.}
+{10055}{%s è uscito.}
+{10056}{Connesso al server chat %s (%s)}
+{10057}{Impossibile connettersi al server chat %s (%s)}
+{10058}{Nessun server chat disponibile, riprova a connetterti più tardi.}
+{10059}{Nessuna chatroom disponibile, riprova a connetterti più tardi.}
+{10060}{Entrato nella chatroom %s (%d)}
+{10061}{Impossibile entrare nella chatroom %s (%d)}
+{10062}{Non c'è nessuno in questa chatroom? Strano, e TU?!}
+{10063}{Impossibile ottenere l'elenco delle persone nella chatroom.}
+{10064}{Impossibile creare la chatroom.}
+{10100}{Partecipa}
+{10101}{AIUTO}
+{10102}{CHI}
+{10103}{}
+{10200}{*Moderatore*}
+{10201}{(Silenziato)}
+{10202}{}
+{10203}{(Assente)}
+{10204}{}
+{10205}{}
+{10206}{}
+{10207}{}
+{10208}{}
+{10209}{}
+{10210}{}
+{10211}{}
+{10212}{}
+{10213}{}
+{10214}{}
+{10215}{}
+{10216}{}
+{10217}{}
+{10218}{}
+{10219}{}
+{10220}{}
+{10221}{}
+{10222}{}
+{10223}{}
+{10224}{}
+{10225}{}
+{10226}{}
+{10227}{}
+{10228}{}
+{10229}{}
+{10230}{}
+{10231}{}
+{10232}{%s è ora moderatore del canale.}
+{10233}{%s non è più moderatore del canale.}
+{10234}{%s è stato silenziato.}
+{10235}{%s può parlare liberamente, non è più silenziato.}
+{10236}{}
+{10237}{}
+{10238}{%s risulta assente.}
+{10239}{%s è tornato.}
+{10240}{}
+{10241}{}

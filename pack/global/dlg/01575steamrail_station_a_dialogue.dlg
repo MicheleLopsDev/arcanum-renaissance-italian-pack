@@ -1,0 +1,16 @@
+{1}{Benvenuti alla Stazione A della Ferrovia a Vapore. Un biglietto per una corsa costa 5 monete d'oro. Per quale stazione desiderate acquistare un biglietto?}{Benvenuti alla Stazione A della Ferrovia a Vapore. Un biglietto per una corsa costa 5 monete d'oro. Per quale stazione desiderate acquistare un biglietto?}{}{}{}{}
+{2}{Stazione B: Stazione Vermillion}{}{1}{$$5, ma -40}{-8}{$$-5}
+{3}{Stazione C: Università di Tarant}{}{1}{$$5, ma -40}{-10}{$$-5}
+{4}{Stazione D: Quartiere dei Magazzini}{}{1}{$$5, ma -40}{-14}{$$-5}
+{5}{Stazione E: Quartiere Commerciale}{}{1}{$$5, ma -40}{-16}{$$-5}
+{6}{[Altro.]}{}{1}{$$5, ma -40}{10}{}
+{7}{Non ho il denaro. Tornerò più tardi...}{}{1}{$$-4, ma -40}{0}{}
+{8}{Quali sono le stazioni disponibili...?}{}{5}{ma 41}{15}{}
+{9}{Uh... quale stazioni...?}{}{-4}{ma 41}{15}{}
+{10}{Ecco le altre stazioni...}{Ecco le altre stazioni...}{}{}{}{}
+{11}{Stazione F: Moli di Tarant}{}{1}{$$5}{-2}{$$-5}
+{12}{Stazione G: Parco Kensington}{}{1}{$$5}{-12}{$$-5}
+{13}{Stazione H: Il Bubbone (Nessun servizio di ritorno.)}{}{1}{$$5}{-6}{$$-5}
+{14}{E:}{}{1}{}{0}{}
+{15}{[L'addetto agita un piccolo dispositivo davanti a te.] Ehm... mi dispiace, signore, ma temo che non possiate salire sulla Ferrovia a Vapore. Siete un po' troppo, ehm... incline alla magia...}{[L'addetto agita un piccolo dispositivo davanti a te.] Ehm... mi dispiace, signora, ma temo che non possiate salire sulla Ferrovia a Vapore. Siete un po' troppo, ehm... incline alla magia...}{}{}{}{}
+{16}{E:}{}{1}{}{0}{}

@@ -1,0 +1,17 @@
+{1}{Grazie per esservi fermato, signore. Potremmo parlare?}{Grazie per esservi fermata, signora. Potremmo parlare?}{}{}{}{}
+{2}{Naturalmente...}{}{5}{}{5}{}
+{3}{No... devo andare immediatamente nelle stanze dei consiglieri...}{}{5}{}{8}{}
+{5}{Sapevo di poter contare su di voi, signore. Sono il presidente della Zecca di Caladon...}{Sapevo di poter contare su di voi, signora. Sono il presidente della Zecca di Caladon...}{}{}{}{}
+{6}{Come posso aiutarti?}{}{5}{}{15}{}
+{8}{Vi prego, solo un momento, e dirò ciò che ho da dire...}{Vi prego, solo un momento, e dirò ciò che ho da dire...}{}{}{}{}
+{9}{D'accordo. Di cosa vorreste discutere?}{}{5}{}{5}{}
+{10}{Te l'ho detto... non ho tempo per cose del genere...}{}{5}{}{12}{}
+{12}{Non c'è bisogno di prendersela, signore! Non è mia intenzione essere molesto! Ma tornate qui se desiderate parlarne ancora...}{Non c'è bisogno di prendersela, signora! Non è mia intenzione essere molesto! Ma tornate qui se desiderate parlarne ancora...}{}{}{}{}
+{15}{Volevo solo ringraziarvi per essere qui, e dirvi che sarebbe nell'interesse di TUTTI, ma soprattutto vostro, se l'Oro di Caladon fosse sempre onorato alla pari dell'Oro Unificato. Sapete, ci sono interessi ben più profondi di quanto sembri... [Vi rivolge un lungo e solenne strizzar d'occhio.]}{Volevo solo ringraziarvi per essere qui, e dirvi che sarebbe nell'interesse di TUTTI, ma soprattutto vostro, se l'Oro di Caladon fosse sempre onorato alla pari dell'Oro Unificato. Sapete, ci sono interessi ben più profondi di quanto sembri... [Vi rivolge un lungo e solenne strizzar d'occhio.]}{}{}{}{gf2239 1}
+{16}{In che modo definireste i miei 'migliori interessi'?}{}{5}{}{18}{}
+{18}{Sareste interessato a 700 monete d'oro, signore?}{Sareste interessata a 700 monete d'oro, signora?}{}{}{}{}
+{19}{Potrebbe darsi. Ci penserò...}{}{5}{}{}{lf1 1, fl 21}
+{21}{Tornate qui se l'accordo è firmato e avete fatto quelle concessioni per la nostra amata valuta...}{Tornate qui se l'accordo è firmato e avete fatto quelle concessioni per la nostra amata valuta...}{}{}{}{}
+{23}{Bentornato! Ho sentito parlare dei vostri abili dibattiti... siete proprio una persona straordinaria! Ecco quanto pattuito. [Vi porge 700 monete d'oro.] Buona giornata, signore...}{Bentornata! Ho sentito parlare dei vostri abili dibattiti... siete proprio una persona straordinaria! Ecco quanto pattuito. [Vi porge 700 monete d'oro.] Buona giornata, signora...}{}{}{}{$$700}
+{24}{Grazie, e buona giornata...}{}{5}{}{0}{lf2 1}
+{26}{Vi penseremo ogni volta che sentiremo il peso dell'oro di Caladon!}{Vi penseremo ogni volta che sentiremo il peso dell'oro di Caladon!}{}{}{}{}

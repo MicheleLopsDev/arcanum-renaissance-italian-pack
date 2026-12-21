@@ -1,0 +1,30 @@
+{1}{Beh, guarda chi si vede, il lurido leccapiedi traditore! Hai fatto un errore a metterti contro Bates, "amico".}{Beh, guarda chi si vede, il lurido leccapiedi traditore! Hai fatto un errore a metterti contro Bates, "amico".}{}{}{}{}
+{2}{Non so di cosa stiate parlando.}{}{5}{ps9}{30}{}
+{3}{Cosa?! Io, ehm, non sono la persona che stai cercando.}{}{5}{ps-8}{40}{}
+{4}{Non fatemi ridere. Quel maiale borghese ha avuto ciò che si meritava!}{}{5}{}{0}{fl 60 ,co}
+{5}{Forse c'è un modo per farti dimenticare di avermi trovato?}{}{5}{}{20}{}
+{6}{Io no sa gnente.}{}{-4}{ps9}{30}{}
+{8}{Tu no mio amico! Io uccide te!!}{}{-4}{}{0}{fl 60 ,co}
+{9}{Io non essere tizio che tu vuoi.}{}{-4}{ps-8}{40}{}
+{19}{}{}{}{}{}{}
+{20}{Non credo proprio, "amico". Quando accetto un incarico, lo porto a termine. E poi dubito che tu possa offrire più dell'uomo più ricco di Tarant per i miei servigi. No, credo che sia giunta l'ora di pagare per il tuo tradimento!}{Non credo proprio, "amico". Quando accetto un incarico, lo porto a termine. E poi dubito che tu possa offrire più dell'uomo più ricco di Tarant per i miei servigi. No, credo che sia giunta l'ora di pagare per il tuo tradimento!}{}{}{}{}
+{21}{Ti prego, no!}{}{5}{}{0}{fl 61 ,co}
+{22}{Credo sia giunto il momento per voi di strillare come un maiale sgozzato!}{}{5}{}{0}{fl 60 ,co}
+{30}{Oh, davvero? Strano, avrei giurato che fossi proprio il tipo che stavo cercando. Corrispondi alla descrizione e tutto il resto...}{Oh, davvero? Strano, avrei giurato che fossi proprio il tipo che stavo cercando. Corrispondi alla descrizione e tutto il resto...}{}{}{}{}
+{31}{Non posso essere stato io, non ho mai nemmeno messo piede a Tarant.}{}{5}{}{40}{}
+{32}{Non è la prima volta che mi scambiano per qualcun altro.}{}{5}{}{50}{}
+{33}{Io mai stato a Tuhrunt!}{}{-4}{}{40}{}
+{34}{Tutti pensare io sempre qualcun altro!}{}{-4}{}{50}{}
+{40}{Sono stufo delle tue menzogne. Ti ho visto con i miei occhi gironzolare intorno alla casa del vecchio Appleby. No, credo che sia giunta l'ora di pagare per il tuo tradimento!}{Sono stufo delle tue menzogne. Ti ho visto con i miei occhi gironzolare intorno alla casa del vecchio Appleby. No, credo che sia giunta l'ora di pagare per il tuo tradimento!}{}{}{}{}
+{41}{Ti prego, no!}{}{5}{}{0}{fl 61 ,co}
+{42}{Credo sia giunto il momento per voi di strillare come un maiale sgozzato!}{}{5}{}{0}{fl 60 ,co}
+{43}{Prego no uccidere me!}{}{-4}{}{0}{fl 61 ,co}
+{44}{Credo ora tempo per me pesta te di brutto.}{}{-4}{}{0}{fl 60 ,co}
+{50}{[Ti osserva con sospetto.] Mmm. Non so perché ti credo, ma è così... va' pure per la tua strada, allora. Scusa per il disturbo.}{[Ti osserva con sospetto.] Mmm. Non so perché ti credo, ma è così... va' pure per la tua strada, allora. Scusa per il disturbo.}{}{}{}{}
+{51}{La ringrazio. Arrivederci.}{}{5}{}{0}{lf1 1}
+{52}{Esigo soddisfazione per aver infangato il mio nome! [Lo schiaffeggia.]}{}{5}{}{0}{fl 60 ,co}
+{53}{Va bene! Ciao!}{}{-4}{}{0}{lf1 1}
+{54}{Io ammazzo te lo stesso!}{}{-4}{}{0}{fl 60 ,co}
+{59}{Prosegui pure per la tua strada, allora, eh?}{Prosegui pure per la tua strada, allora, eh?}{}{}{}{}
+{60}{Muori, sciocco!}{Muori, sciocco!}{}{}{}{}
+{61}{Morirai come il codardo che sei!}{Morirai come il codardo che sei!}{}{}{}{}

@@ -1,0 +1,21 @@
+{1}{[Annunciando] I signori passeggeri sono pregati di prendere posto negli scompartimenti! Tutti a bordo, prego! Tutti a bordo!}{[Annunciando] I signori passeggeri sono pregati di prendere posto negli scompartimenti! Tutti a bordo, prego! Tutti a bordo!}{}{}{}{lf 10 0, lf 11 0, lf 12 0, lf 13 0 , lf 14 0}
+{2}{Salve. Siete voi il Capotreno?}{}{5}{me 0}{7}{}
+{3}{Potete indicarmi il mio treno?}{}{5}{me 1}{11}{}
+{4}{Uh, tu sei uomo ciuf ciuf?}{}{-4}{me 0}{7}{}
+{5}{Dov'è mio treno?}{}{-4}{me 1}{11}{}
+{6}{E:}{}{1}{}{0}{}
+{7}{Ebbene sì, signore, sono un conduttore, è vero. Ma a questa estremità del treno accogliamo i passeggeri magici, quindi vengo chiamato il Conduttore del Vagone Magico... Tanto per chiarire le cose. Posso esservi utile?}{Ebbene sì, signorina, sono un conduttore, è vero. Ma a questa estremità del treno accogliamo i passeggeri magici, quindi vengo chiamato il Conduttore del Vagone Magico... Tanto per chiarire le cose. Posso esservi utile?}{}{}{}{}
+{8}{Vorrei salire a bordo del treno.}{}{5}{}{11}{}
+{9}{io va ciuf ciuf}{}{-4}{}{11}{}
+{10}{}{}{}{}{}{}
+{11}{Certamente, quale treno state cercando?}{Certamente, quale treno state cercando?}{}{}{}{}
+{12}{Il treno per Ashbury.}{}{5}{lf 5 0}{-14}{}
+{13}{Il treno per Radice Nera.}{}{5}{lf 6 0}{-17}{}
+{14}{Il treno per Tarant.}{}{5}{lf 7 0}{-20}{}
+{15}{E:}{}{5}{}{0}{}
+{16}{Io vado ad Ashbury!}{}{-4}{lf 5 0}{-14}{}
+{17}{Io vado a Radicenera.}{}{-4}{lf 6 0}{-17}{}
+{18}{Io vado a Tarant.}{}{-4}{lf 7 0}{-20}{}
+{19}{E:}{}{-4}{}{0}{}
+{20}{G:}{}{}{}{}{}
+{21}{E:}{}{1}{}{0}{}

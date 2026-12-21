@@ -1,0 +1,53 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Sono qui per conto di Muggs. Dice che devi pagare o sei morto.}{}{5}{qu1084 2, re41}{21}{}
+{3}{Modera i termini. Sono qui a riscuotere per conto di Muggs.}{}{5}{qu1084 2, re-40}{21}{}
+{4}{W:}{}{5}{qu1084 0, re41}{61}{}
+{5}{Mi scusi, signore. Non intendevo disturbare.}{}{5}{qu1084 0, re-40, ch-14}{71}{}
+{6}{Che cosa hai detto?}{}{5}{qu1084 0, re-40, ch15}{81}{}
+{7}{Io qui prende soldi per tizio Muggy.}{}{-4}{qu1084 2}{21}{}
+{8}{Non mi piaci né tu né il tuo atteggiamento. Devo darti una bella lezione, adesso.}{}{5}{re-40}{0}{co}
+{9}{Io picchia te per divertimento.}{}{-4}{re-40}{0}{co}
+{10}{E:}{}{1}{}{0}{}
+{21}{Dei! La prego, abbia pietà di me! Sono malato e povero. Possiedo solo 25 monete d'oro e stiamo morendo di fame!}{Dei! La prego, abbia pietà di me! Sono malato e povero. Possiedo solo 25 monete d'oro e stiamo morendo di fame!}{}{}{}{}
+{22}{Che peccato. Dammi i soldi, o dovrò ucciderti.}{}{5}{}{31}{}
+{23}{Se mi dai le 25 monete, il resto lo pago io.}{}{5}{}{41}{re+10}
+{24}{Non preoccuparti, pagherò io il tuo debito al posto tuo.}{}{5}{}{51}{re+15, al+50}
+{25}{Dai soldi o io uccide te.}{}{-4}{}{31}{}
+{26}{Dammi 25. Io pago resto.}{}{-4}{}{41}{re+10}
+{27}{No preoccupa. Io paga per te.}{}{-4}{}{51}{re+15, al+50}
+{29}{Io torna dopo.}{}{-4}{}{0}{lf2 1}
+{30}{Tornerò più tardi per i soldi.}{}{5}{}{0}{lf2 1}
+{31}{Ma non ce li ho!}{Ma non ce li ho!}{}{}{}{}
+{32}{Mi dispiace, ma devo ucciderti. Niente di personale, è il mio lavoro.}{}{5}{}{0}{fl 56 ,co}
+{33}{Se mi dai le 25 monete, il resto lo pago io.}{}{5}{}{41}{re+10}
+{34}{Non preoccuparti, pagherò io il tuo debito al posto tuo.}{}{5}{}{51}{re+15, al+50}
+{35}{Io dispiace. Io uccide te ora.}{}{-4}{}{0}{fl 56 ,co}
+{37}{Dammi 25. Io pago resto.}{}{-4}{}{41}{re+10}
+{38}{No preoccupa. Io paga per te.}{}{-4}{}{51}{re+15, al+50}
+{39}{Io torna dopo.}{}{-4}{}{0}{lf2 1}
+{40}{Tornerò più tardi per i soldi.}{}{5}{}{0}{lf2 1}
+{41}{Oh, sia benedetto, signore! Ecco, prenda pure. Non si preoccupi, troverò un modo per sfamare la mia famiglia.}{Oh, sia benedetta, signora! Ecco, prenda pure. Non si preoccupi, troverò un modo per sfamare la mia famiglia.}{}{}{}{}
+{42}{Che non succeda più. La prossima volta non sarai così fortunato.}{}{5}{}{51}{$$25, al+10}
+{43}{Tieni pure i tuoi soldi, pagherò io per te.}{}{5}{}{51}{re+10, al+50}
+{44}{Ne ho abbastanza dei tuoi piagnistei. Ho cambiato idea, sei morto.}{}{5}{}{0}{fl 56 ,co}
+{45}{Ochei. Ciao.}{}{-4}{}{51}{$$25, al+10}
+{46}{Io paga tutti soldi per te.}{}{-4}{}{51}{re+10, al+50}
+{47}{Io cambia idea. Tu muori.}{}{-4}{}{0}{fl 56 ,co}
+{51}{[Si getta a terra e inizia a baciarle la mano.] Grazie! Grazie!}{[Si getta a terra e inizia a baciarle la mano.] Grazie! Grazie!}{}{}{}{gf2171 1}
+{52}{E:}{}{1}{}{0}{}
+{56}{La prego, no! Mi risparmi!}{La prego, no! Mi risparmi!}{}{}{}{}
+{61}{Mi chiamo Larrs. Cosa vuole da me?}{Mi chiamo Larrs. Cosa vuole da me?}{}{}{}{}
+{62}{Nulla. Sono solo di passaggio. Buona giornata.}{}{5}{}{0}{}
+{63}{Niente. Ciao.}{}{-4}{}{0}{}
+{71}{Allora vattene, idiota!}{Allora vattene, idiota!}{}{}{}{}
+{72}{Va bene, me ne vado.}{}{5}{}{0}{}
+{73}{Va bene.}{}{-4}{}{0}{}
+{74}{Prima devo picchiarti di brutto.}{}{5}{}{0}{co}
+{75}{Io uccide te male.}{}{-4}{}{0}{co}
+{81}{Oh, ehm, niente, voglio dire... come sta oggi, signore?}{Oh, ehm, niente, voglio dire... come sta oggi, signora?}{}{}{}{}
+{82}{W:}{}{1}{}{61}{}
+{83}{E:}{}{1}{}{0}{}
+{90}{È di nuovo qui per i soldi?}{È di nuovo qui per i soldi?}{}{}{}{}
+{91}{Y:}{}{1}{}{31}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Grazie per avermi aiutato, signore.}{Grazie per avermi aiutato, signora.}{}{}{}{}

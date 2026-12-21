@@ -1,0 +1,25 @@
+{1}{Oh... scusami... io, ehm... avevo una faccenda da sbrigare, qui. Quando vuoi partire, ci sono...}{Oh... scusami... io, ehm... avevo una faccenda da sbrigare, qui. Quando vuoi partire, ci sono...}{}{1}{}{}
+{2}{Virgil... cosa ci fai qui? Di chi è questa tomba?}{}{5}{}{5}{gf2317 0}
+{3}{Uh... Virgil... cosa tu fare qui...?}{}{-4}{}{5}{gf2317 0}
+{4}{}{}{}{}{}{}
+{5}{Niente... io... [Abbassa il capo.] È... una persona che conoscevo. Molti anni fa... ho solo pensato che dovessi passare a rendere omaggio...}{Niente... io... [Abbassa il capo.] È... una persona che conoscevo. Molti anni fa... ho solo pensato che dovessi passare a rendere omaggio...}{}{2}{}{}
+{6}{Lawrence Brummond...? Era un tuo amico?}{}{5}{}{9}{gf2318 1, ru 2151}
+{7}{Uh... Lo-re-nc-ce Br-r-um-m-ond? Chi essere...?}{}{-4}{}{9}{gf2318 1, ru 2151}
+{8}{}{}{}{}{}{}
+{9}{Lawrence era il mio... ehm... un mio amico. Siamo cresciuti insieme. A Tarant, per la precisione. Le nostre, ehm, famiglie... si trasferirono a Caladon quando eravamo più grandi. È morto in un... incidente. [Fatica a trovare le parole.] Un terribile incidente...}{Lawrence era il mio... ehm... un mio amico. Siamo cresciuti insieme. A Tarant, per la precisione. Le nostre, ehm, famiglie... si trasferirono a Caladon quando eravamo più grandi. È morto in un... incidente. [Fatica a trovare le parole.] Un terribile incidente...}{}{3}{}{}
+{10}{Cosa è successo?}{}{5}{}{13}{}
+{11}{Che successo...?}{}{-4}{}{13}{}
+{12}{}{}{}{}{}{}
+{13}{Non voglio parlarne. Ti prego... rimettiamoci semplicemente in cammino...}{Non voglio parlarne. Ti prego... rimettiamoci semplicemente in cammino...}{}{4}{}{}
+{14}{D'accordo. Andiamo...}{}{5}{}{17}{jo 0 20}
+{15}{Ok...}{}{-4}{}{17}{jo 0 20}
+{16}{}{}{}{}{}{}
+{17}{Resterò qui a meditare finché non potremo viaggiare di nuovo insieme...}{Resterò qui a meditare finché non potremo viaggiare di nuovo insieme...}{}{5}{}{}
+{18}{E:}{}{1}{}{-10}{}
+{19}{}{}{}{}{}{}
+{20}{Mi dispiace... io... beh, lascia perdere...}{Mi dispiace... io... beh, lascia perdere...}{}{6}{}{}
+{21}{Perché non me lo dici e basta, Virgil...}{}{5}{}{-7}{}
+{22}{Che succedere, Virgil...?}{}{-4}{}{-7}{}
+{23}{Scusami... ci metto solo un attimo...}{Scusami... ci metto solo un attimo...}{}{7}{}{}
+{24}{Magari un'altra volta...}{Magari un'altra volta...}{}{8}{}{}
+{25}{Ti prego, concedimi solo un momento...}{Ti prego, concedimi solo un momento...}{}{9}{}{}

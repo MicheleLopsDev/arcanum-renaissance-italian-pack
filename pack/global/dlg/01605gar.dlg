@@ -1,0 +1,285 @@
+{1}{[Quest'orco dall'aspetto brutale ti osserva da sotto le palpebre pesanti. Ha tutta l'aria di un orco primitivo.] Ugh. Io Gar, orco più intelligente del mondo. Tu avere domanda?}{[Quest'orco dall'aspetto brutale ti osserva da sotto le palpebre pesanti. Ha tutta l'aria di un orco primitivo.] Ugh. Io Gar, orco più intelligente del mondo. Tu avere domanda?}{}{1}{}{gf1089 1 }
+{2}{Ah! Tu orco stupido! Io più intelligente di te!}{}{-4}{}{215}{ }
+{3}{Non lo so. Qual è il vostro campo di competenza?}{}{5}{}{15}{ }
+{4}{E:}{}{1}{}{0}{ }
+{15}{Io sa molte cose. Gar racconta tutto. Politica. Matematica. Tè.}{Io sa molte cose. Gar racconta tutto. Politica. Matematica. Tè.}{}{2}{}{ }
+{16}{Tè?}{}{5}{}{25}{ }
+{17}{Cosa potete dirmi della politica di Tarant?}{}{5}{}{225}{ }
+{18}{Matematica? Ditemi, quanto fa 4573200 diviso 6543?}{}{5}{}{185}{ }
+{20}{E:}{}{5}{}{0}{ }
+{25}{Sì. A Gar piacere tè. Gar civilizzato. Gar dire Earl Grey migliore. Fatto con miscela di tè neri e olio della pianta di bergamotto. Eccellente, Gar dire.}{Sì. A Gar piacere tè. Gar civilizzato. Gar dire Earl Grey migliore. Fatto con miscela di tè neri e olio della pianta di bergamotto. Eccellente, Gar dire.}{}{3}{}{ }
+{26}{Che mi dite della politica tarantiana?}{}{5}{}{225}{ }
+{27}{Non vado matto per i tè neri, preferisco il verde.}{}{5}{ps-7}{165}{ }
+{28}{Spero stiate scherzando. Tutti sanno che i tè verdi sono superiori a quelli neri.}{}{5}{ps8}{35}{ }
+{29}{E:}{}{5}{}{0}{ }
+{35}{[L'atteggiamento di Gar sembra cambiare. I suoi occhi si spalancano e pare assumere i modi di un gentiluomo damerino.] Oh, andiamo, sono sciocchezze! Il tè verde è adatto alla costituzione degli stranieri, non al palato di chi possiede un gusto raffinato... ehm [sembra rendersi conto di qualcosa.] Voglio dire, ehm, ugh. A Gar non piacere tè verde.}{[L'atteggiamento di Gar sembra cambiare. I suoi occhi si spalancano e pare assumere i modi di un gentiluomo damerino.] Oh, andiamo, sono sciocchezze! Il tè verde è adatto alla costituzione degli stranieri, non al palato di chi possiede un gusto raffinato... ehm [sembra rendersi conto di qualcosa.] Voglio dire, ehm, ugh. A Gar non piacere tè verde.}{}{4}{}{ }
+{36}{Perché ti comporti da idiota? Dovresti essere intelligente.}{}{5}{}{45}{ }
+{45}{Gar non idiota. Gar intelligente. [Si guarda intorno per assicurarsi che nessun altro possa sentire.] Ascoltatemi bene, signore: avete mai conversato con un orco purosangue? Non aspettatevi una conversazione brillante, di questo posso assicurarvi.}{Gar non idiota. Gar intelligente. [Si guarda intorno per assicurarsi che nessun altro possa sentire.] Ascoltatemi bene, signora: avete mai conversato con un orco purosangue? Non aspettatevi una conversazione brillante, di questo posso assicurarvi.}{}{5}{}{ }
+{46}{Ma il punto di tutta questa storia non è forse che sei più intelligente degli altri orchi?}{}{5}{}{55}{ }
+{55}{Certo, ma la gente non accetterebbe un orco colto. L'idea in sé è assurda. Comincerebbero a dire che sono mezzorco, o addirittura a dedurre la mia vera... voglio dire, ehm, quello che volevo dire è che per me è molto più teatrale apparire in tutto e per tutto un orco e pronunciare cose brillanti.}{Certo, ma la gente non accetterebbe un orco colto. L'idea in sé è assurda. Comincerebbero a dire che sono mezzorco, o addirittura a dedurre la mia vera... voglio dire, ehm, quello che volevo dire è che per me è molto più teatrale apparire in tutto e per tutto un orco e pronunciare cose brillanti.}{}{6}{}{ }
+{56}{Dedurre la tua vera cosa? Non sei un orco purosangue?}{}{5}{}{-30}{ }
+{65}{Garfield Thelonius Remington III, di pura stirpe umana, al vostro servizio. Non sono affatto un orco. Ebbene, si può presumere che da qualche parte nella mia ascendenza scorra sangue orchesco, semplicemente guardandomi. Ma i miei antenati diretti, i miei genitori e i miei nonni, erano pienamente umani. Immaginate il loro sgomento quando sono nato.}{Garfield Thelonius Remington III, di pura stirpe umana, al vostro servizio. Non sono affatto un orco. Ebbene, si può presumere che da qualche parte nella mia ascendenza scorra sangue orchesco, semplicemente guardandomi. Ma i miei antenati diretti, i miei genitori e i miei nonni, erano pienamente umani. Immaginate il loro sgomento quando sono nato.}{}{7}{}{gf1090 1 }
+{66}{Allora perché lo fate? Sembra piuttosto umiliante.}{}{5}{ra7}{75}{ }
+{67}{Allora perché lo fate? Sembra piuttosto umiliante.}{}{5}{ra-7}{155}{ }
+{74}{Capisco. Beh, buona giornata, signore.}{}{5}{}{0}{lf4 1 }
+{75}{Sono certo che abbiate familiarità con il disprezzo riservato a chi, come voi, possiede sangue orchesco parziale. Immaginate cosa debba essere per me in questa vita, trattato da orco purosangue. Per quanto umiliante possa sembrare, è pur sempre meglio che essere sputati per strada o ridotti a meri schiavi in una fabbrica.}{Sono certo che abbiate familiarità con il disprezzo riservato a chi, come voi, possiede sangue orchesco parziale. Immaginate cosa debba essere per me in questa vita, trattato da orco purosangue. Per quanto umiliante possa sembrare, è pur sempre meglio che essere sputati per strada o ridotti a meri schiavi in una fabbrica.}{}{8}{}{ }
+{76}{Sei proprietà di questo museo, o sei libero di andartene?}{}{5}{}{85}{ }
+{77}{Mi sembra che voi siate un codardo.}{}{5}{}{255}{re-10 }
+{84}{Capisco la vostra logica. Devo congedarmi ora. Buona fortuna.}{}{5}{}{0}{lf3 1 }
+{85}{Sono una sorta di servo a contratto del signor Parnell. Pagò ai miei genitori una bella somma di denaro per farmi venire a lavorare per lui.}{Sono una sorta di servo a contratto del signor Parnell. Pagò ai miei genitori una bella somma di denaro per farmi venire a lavorare per lui.}{}{9}{}{ }
+{86}{È stato un po' crudele da parte dei vostri genitori liberarvi di voi.}{}{5}{}{95}{lf5 1 }
+{87}{Per quanto tempo dovresti restare esposto qui?}{}{5}{}{105}{ }
+{95}{Sciocchezze. Mi sono venduto al signor Parnell contro il loro volere. Erano trattati con disprezzo e derisione a causa mia. Mio padre ha perso il lavoro, la reputazione e la posizione sociale. Ma anche allora, non facevano altro che amarmi come loro figlio. La moneta che ho ricevuto dal signor Parnell ha dato loro una vita confortevole e li ha salvati dalla povertà che ho provocato io.}{Sciocchezze. Mi sono venduto al signor Parnell contro il loro volere. Erano trattati con disprezzo e derisione a causa mia. Mio padre ha perso il lavoro, la reputazione e la posizione sociale. Ma anche allora, non facevano altro che amarmi come loro figlio. La moneta che ho ricevuto dal signor Parnell ha dato loro una vita confortevole e li ha salvati dalla povertà che ho provocato io.}{}{10}{}{ }
+{96}{Per quanto tempo dovresti restare esposto qui?}{}{5}{}{105}{ }
+{105}{Molto probabilmente rimarrò qui per il resto della mia esistenza, non ho nient'altro da fare della mia vita. In fondo non è poi così male. L'unico aspetto terribile di questa esistenza è la noia mortale. Non potete immaginarvi l'idiozia della gente comune con cui devo fare i conti ogni giorno.}{Molto probabilmente rimarrò qui per il resto della mia esistenza, non ho nient'altro da fare della mia vita. In fondo non è poi così male. L'unico aspetto terribile di questa esistenza è la noia mortale. Non potete immaginarvi l'idiozia della gente comune con cui devo fare i conti ogni giorno.}{}{11}{}{ }
+{106}{Perché non ti unisci a me? Ti assicuro che non sarà noioso.}{}{5}{}{-14}{ }
+{107}{È stato un po' crudele da parte dei vostri genitori vendervi in questa situazione.}{}{5}{lf5 0}{245}{ }
+{108}{Beh, penso che questo sia un ottimo posto per un orco ignorante come te.}{}{5}{}{255}{ }
+{114}{E:}{}{5}{}{0}{lf2 1 }
+{115}{Apprezzo l'offerta, ma avete un gruppo troppo numeroso. Non mi piacciono le folle. Forse se non foste così tanti nel vostro gruppo.}{Apprezzo l'offerta, ma avete un gruppo troppo numeroso. Non mi piacciono le folle. Forse se non foste così tanti nel vostro gruppo.}{}{12}{}{lf1 1 }
+{116}{Capisco. Buona giornata.}{}{5}{}{0}{ }
+{117}{Ti offro aiuto e tu mi insulti? Ti ammazzo per questo!}{}{5}{}{0}{fl 264 ,co}
+{125}{Non credo che mi piacerebbe viaggiare con voi. Senza offesa.}{Non credo che mi piacerebbe viaggiare con voi. Senza offesa.}{}{13}{}{lf1 1 }
+{126}{Non importa, capita piuttosto spesso anche a me.}{}{5}{}{0}{ }
+{127}{Senza offesa? Vi offendereste se vi ferissi, sciocco?}{}{5}{}{0}{fl 264 ,co}
+{135}{Per quanto sembri allettante, sono vincolato a contratto con il signor Parnell per molti anni a venire, come ho già detto. Costerebbe parecchio denaro liberarmi dai miei obblighi.}{Per quanto sembri allettante, sono vincolato a contratto con il signor Parnell per molti anni a venire, come ho già detto. Costerebbe parecchio denaro liberarmi dai miei obblighi.}{}{14}{}{ }
+{136}{Se dovessi procurarvi la libertà, vi unireste a me?}{}{5}{}{145}{ }
+{145}{Certamente. Credo che troverei rinvigorente viaggiare per l'Arcanum.}{Certamente. Credo che troverei rinvigorente viaggiare per l'Arcanum.}{}{15}{}{gf1094 1 }
+{146}{Cercherò di negoziare a vostro favore, allora.}{}{5}{}{0}{ }
+{155}{Avrà senz'altro visto come vengono trattati gli orchi in questo mondo. Non è un bello spettacolo. Sebbene la mia situazione possa sembrare umiliante, è pur sempre meglio che farsi sputare addosso per strada o essere trattato come un mero schiavo in una fabbrica.}{Avrà senz'altro visto come vengono trattati gli orchi in questo mondo. Non è un bello spettacolo. Sebbene la mia situazione possa sembrare umiliante, è pur sempre meglio che farsi sputare addosso per strada o essere trattato come un mero schiavo in una fabbrica.}{}{16}{}{ }
+{156}{Sei proprietà di questo museo, o sei libero di andartene?}{}{5}{}{85}{ }
+{165}{[L'atteggiamento di Gar inizia a cambiare. I suoi occhi cominciano ad aprirsi del tutto, ma poi un'espressione di consapevolezza gli attraversa il volto e riassume di colpo il suo solito aspetto.] Ugh. A Gar non piacere tè verde. Buono per straniero, non per gentiluomo.}{[L'atteggiamento di Gar inizia a cambiare. I suoi occhi cominciano ad aprirsi del tutto, ma poi un'espressione di consapevolezza gli attraversa il volto e riassume di colpo il suo solito aspetto.] Ugh. A Gar non piacere tè verde. Buono per straniero, non per gentiluomo.}{}{17}{}{ }
+{166}{Stavi per dire qualcos'altro, vero?}{}{5}{}{175}{ }
+{167}{Cos'altro potete dirmi al riguardo?}{}{5}{}{15}{ }
+{174}{E:}{}{5}{}{0}{ }
+{175}{No. Gar dice solo ciò che Gar intende.}{No. Gar dice solo ciò che Gar intende.}{}{18}{}{ }
+{176}{Cos'altro potete dirmi al riguardo?}{}{5}{}{15}{ }
+{184}{E:}{}{5}{}{0}{ }
+{185}{[Ti guarda come se lo divertissi.] Gar non genio. Gar più intelligente di altri orchi. Non più intelligente di professore di matematica. Io sapere 25 x 40 fare 1000. Nessun altro orco dire questo a te.}{[Ti guarda come se lo divertissi.] Gar non genio. Gar più intelligente di altri orchi. Non più intelligente di professore di matematica. Io sapere 25 x 40 fare 1000. Nessun altro orco dire questo a te.}{}{19}{}{ }
+{186}{Può darsi, ma gli orchi sono idioti.}{}{5}{ra-7}{195}{ }
+{187}{Stai cercando di insultarmi? Abbiamo lo stesso sangue, lo sai.}{}{5}{ra 7}{205}{ }
+{194}{E:}{}{5}{}{0}{ }
+{195}{[Scoppia a ridere.] Tu intelligente. Ora tu capire. Gar ORCO più intelligente del mondo.}{[Scoppia a ridere.] Tu intelligente. Ora tu capire. Gar ORCO più intelligente del mondo.}{}{20}{}{ }
+{196}{Cos'altro potete dirmi al riguardo?}{}{5}{}{15}{ }
+{204}{E:}{}{5}{}{0}{ }
+{205}{Ma tu così superiore a Gar. Tu avere sangue umano. Tu intelligente. Gar intelligente solo rispetto a altri orchi puri, non mezzorchi.}{Ma tu così superiore a Gar. Tu avere sangue umano. Tu intelligente. Gar intelligente solo rispetto a altri orchi puri, non mezzorchi.}{}{21}{}{ }
+{206}{D'accordo, allora. Cos'altro potete dirmi?}{}{5}{}{15}{ }
+{207}{Non trattarmi con sufficienza, orco! Ti ammazzo!}{}{5}{}{0}{fl 264 ,co}
+{215}{[Si guarda intorno per accertarsi che nessun altro stia ascoltando.] Oh, la prego. Un moscerino della frutta possiede più intelletto di quanto lei possa mai sperare di avere, mio ottuso amico. Ora fili via prima di farsi male tentando di pensare.}{[Si guarda intorno per accertarsi che nessun altro stia ascoltando.] Oh, la prego. Un moscerino della frutta possiede più intelletto di quanto lei possa mai sperare di avere, mio ottuso amico. Ora fili via prima di farsi male tentando di pensare.}{}{22}{}{ }
+{216}{Va bene.}{}{-4}{}{0}{ }
+{217}{No! Tu cattivo! Io uccide te!}{}{-4}{}{0}{fl 264 ,co}
+{225}{Tarant principale democrazia rappresentativa in Arcanum. Presidente Willoughsby cerca allineare Tarant con Caladon, causa lui molti guai. Consigliere Braithe chiede lui dimettersi, noi invadere Caladon. Lui no piace Caladon perché è monarchia. Domanda principale essere può democrazia unirsi con monarchia senza destabilizzare.}{Tarant principale democrazia rappresentativa in Arcanum. Presidente Willoughsby cerca allineare Tarant con Caladon, causa lui molti guai. Consigliere Braithe chiede lui dimettersi, noi invadere Caladon. Lui no piace Caladon perché è monarchia. Domanda principale essere può democrazia unirsi con monarchia senza destabilizzare.}{}{23}{}{ }
+{226}{Cos'altro potete dirmi della politica nell'Arcanum?}{}{5}{}{235}{ }
+{227}{Cos'altro potete dirmi al riguardo?}{}{5}{}{15}{ }
+{234}{E:}{}{5}{}{0}{ }
+{235}{Regno di Cumbria morente. Rifiutare tutta tecnologia. Perdere tutte province. Gar pensare re Praetor stupido. Altri posti stare con Caladon o Tarant. Pochi provare a stare soli.}{Regno di Cumbria morente. Rifiutare tutta tecnologia. Perdere tutte province. Gar pensare re Praetor stupido. Altri posti stare con Caladon o Tarant. Pochi provare a stare soli.}{}{24}{}{ }
+{236}{Cos'altro potete dirmi al riguardo?}{}{5}{}{15}{ }
+{244}{E:}{}{5}{}{0}{ }
+{245}{Sciocchezze. Mi sono venduto al signor Parnell contro il loro volere. Erano trattati con disprezzo e derisione a causa mia. Mio padre ha perso il lavoro, la reputazione e la posizione sociale. Ma anche allora, non facevano altro che amarmi come loro figlio. La moneta che ho ricevuto dal signor Parnell ha dato loro una vita confortevole e li ha salvati dalla povertà che ho provocato io.}{Sciocchezze. Mi sono venduto al signor Parnell contro il loro volere. Erano trattati con disprezzo e derisione a causa mia. Mio padre ha perso il lavoro, la reputazione e la posizione sociale. Ma anche allora, non facevano altro che amarmi come loro figlio. La moneta che ho ricevuto dal signor Parnell ha dato loro una vita confortevole e li ha salvati dalla povertà che ho provocato io.}{}{25}{}{ }
+{246}{Perché non ti unisci a me? Posso portarti via di qui.}{}{5}{}{-14}{ }
+{247}{Avrebbero dovuto ammazzarti quando sei nato.}{}{5}{}{0}{fl 264 ,co}
+{254}{E:}{}{5}{}{0}{ }
+{255}{Può credere ciò che desidera. Io credo che lei sia uno sciocco ignorante con il cervello danneggiato.}{Può credere ciò che desidera. Io credo che lei sia uno sciocco ignorante con il cervello danneggiato.}{}{26}{}{ }
+{256}{Ahi. Suppongo di essermelo meritato. Buona giornata, signore.}{}{5}{}{0}{ }
+{257}{Credo che tu sia morto.}{}{5}{}{0}{fl 264 ,co}
+{263}{E:}{}{5}{}{0}{ }
+{264}{La tua patetica ignoranza ti è costata la vita, porco!}{La tua patetica ignoranza ti è costata la vita, sgualdrina!}{}{27}{}{ }
+{275}{Come vi trova questa giornata, buon signore?}{Come vi trova questa giornata, gentil dama?}{}{28}{}{ }
+{276}{Sono tornato per chiederti di unirti di nuovo a me.}{}{5}{lf1 1, lf2 0}{-14}{ }
+{277}{Sono tornato per chiederti di unirti a me e lasciare questo posto.}{}{5}{lf2 1}{-14}{ }
+{278}{Perché resti qui? Sembra così umiliante.}{}{5}{lf4 1, lf2 0, lf1 0, re7}{75}{ }
+{279}{Sei proprietà di questo museo, o sei libero di andartene?}{}{5}{lf3 1, lf2 0, lf1 0}{85}{ }
+{280}{Perché resti qui? Sembra così umiliante.}{}{5}{lf4 1, lf2 0, lf1 0, re-7}{155}{ }
+{284}{E:}{}{5}{}{0}{ }
+{290}{[Gar ti fissa, trasudando disappunto da tutti i pori.] Non approvo il modo in cui tratta le persone.}{[Gar ti fissa, trasudando disappunto da tutti i pori.] Non approvo il modo in cui tratta le persone.}{}{29}{}{ }
+{294}{Ti prego, Gar, unisciti di nuovo a me. Ti chiedo scusa per le mie azioni.}{}{5}{}{610}{jo 300}
+{295}{Forse apprezzerete il modo in cui vi ucciderò, cane!}{}{5}{}{0}{fl 264 ,co}
+{299}{E:}{}{1}{}{0}{ }
+{300}{Suppongo di poter perdonare le vostre azioni... beh, va bene, lo farò!}{Suppongo di poter perdonare le vostre azioni... beh, va bene, lo farò!}{}{30}{}{ }
+{301}{B:}{}{1}{}{0}{ }
+{303}{K:}{}{1}{}{360}{ }
+{304}{Potresti fare qualcosa per me, Gar?}{}{5}{}{470}{ }
+{305}{Io vuole tu fa qualcosa.}{}{-4}{}{470}{ }
+{310}{E:}{}{1}{}{0}{ }
+{320}{Addio, signore. Vi ringrazio per avermi restituito la libertà.}{Addio, signora. Vi ringrazio per avermi restituito la libertà.}{}{31}{}{ }
+{321}{Viaggerò qui in attesa del vostro ritorno, signore.}{Viaggerò qui in attesa del vostro ritorno, signora.}{}{32}{}{ }
+{330}{Sono pronto a seguirvi, signore.}{Sono pronto a seguirvi, signora.}{}{33}{}{ }
+{331}{Non devi più seguirmi. Sei un uomo libero. Ti lascio andare.}{}{5}{}{320}{fp, al+100, gf2270 1, lv, fl 320}
+{332}{Va bene. Mettiamoci in cammino, allora.}{}{5}{}{0}{ }
+{350}{Sì, signore? Cosa desidera che io faccia?}{Sì, signora? Cosa desidera che io faccia?}{}{34}{}{ }
+{351}{B:}{}{1}{wa 0}{0}{ }
+{353}{K:}{}{1}{wa 0}{360}{ }
+{354}{Forse potreste fare qualcosa?}{}{5}{wa 0}{470}{ }
+{355}{Io vuole tu fa qualcosa.}{}{-4}{wa 0}{470}{ }
+{356}{E:}{}{1}{wa 0}{0}{ }
+{357}{Puoi smettere di aspettare ora, Gar...}{}{5}{wa 1}{497}{uw 0 330}
+{358}{Tu potere smettere aspettare, Gar!}{}{-4}{wa 1}{497}{uw 0 330}
+{360}{A cosa posso rispondervi?}{A cosa posso rispondervi?}{}{35}{}{ }
+{361}{Vorrei sapere un paio di cose su di te, Gar...}{}{5}{}{}{ce }
+{362}{Sai dove si trova la P. Schuyler e Figli?}{}{5}{ss 1, ss-1}{590}{ }
+{363}{Cosa potete dirmi della P. Schuyler & Figli?}{}{5}{ss 1, ss-1}{600}{ }
+{364}{Dove vive Gilbert Bates?}{}{5}{ss 2, ss-2}{550}{ }
+{365}{Cosa potete dirmi di Gilbert Bates?}{}{5}{ss 2, ss-2}{560}{ }
+{366}{Io vuole sa di tu signor gar!}{}{-4}{}{}{ce }
+{367}{Dove stare Peeskyler e figli?}{}{-4}{ss 1, ss-1}{590}{ }
+{368}{Che tu mi dice di peeskyler e figli?}{}{-4}{ss 1, ss-1}{600}{ }
+{369}{Dove sta Bates?}{}{-4}{ss 2, ss-2}{550}{ }
+{370}{Che tu dice di Bates?}{}{-4}{ss 2, ss-2}{560}{ }
+{371}{Per caso sai dove si trova Qintarra?}{}{5}{ss 8, ss-8}{620}{ }
+{372}{Qual è il problema, Gar? Sembrate arrabbiato con me.}{}{5}{re-20}{720}{ }
+{373}{Dove è Kintuhra?}{}{-4}{ss 8, ss-8}{620}{ }
+{374}{Che succede, Gar? Tu essere arrabbiato con me.}{}{-4}{re-20}{720}{ }
+{375}{Cosa tu racconta di questo posto tu dice?}{}{-4}{ia 4}{625}{ }
+{376}{Cosa tu racconta di questo posto tu dice?}{}{-4}{ia5}{630}{ }
+{377}{Cosa tu racconta di questo posto tu dice?}{}{-4}{ia6}{635}{ }
+{379}{Cosa tu racconta di questo posto tu dice?}{}{-4}{ia10}{645}{ }
+{380}{Cosa tu racconta di questo posto tu dice?}{}{-4}{ia11}{660}{ }
+{381}{Cosa tu racconta di questo posto tu dice?}{}{-4}{ia19}{665}{ }
+{382}{Cosa tu racconta di questo posto tu dice?}{}{-4}{ia23}{670}{ }
+{384}{Cosa tu racconta di questo posto tu dice?}{}{-4}{ia 21}{520}{ }
+{388}{Cosa può dirmi di questo posto?}{}{5}{ia 4}{625}{ }
+{389}{Cosa sapete di questa città?}{}{5}{ia5}{630}{ }
+{390}{Cosa potete dirmi di questo posto?}{}{5}{ia6}{635}{ }
+{392}{Cosa sapete di questo paese?}{}{5}{ia10}{645}{ }
+{393}{Cosa può dirmi di questo posto?}{}{5}{ia11}{660}{ }
+{394}{Cosa potete dirmi di quest'isola?}{}{5}{ia19}{665}{ }
+{395}{Cosa può dirmi di questo posto?}{}{5}{ia23}{670}{ }
+{397}{Cosa potete dirmi di questa città?}{}{5}{ia 21}{520}{ }
+{398}{E:}{}{1}{}{0}{ }
+{399}{Certamente, signore.}{Certamente, signora.}{}{36}{}{ }
+{470}{Cosa chiedete a me, signore?}{Cosa chiedete a me, signora?}{}{37}{}{ }
+{471}{Potresti tenerti un po' più distante?}{}{5}{}{0}{so, fl 399}
+{472}{Tu troppo vicino. Spostare via.}{}{-4}{}{0}{so, fl 399}
+{473}{Sei troppo lontano. Avvicinati un po', per favore.}{}{5}{}{0}{sc, fl 399}
+{474}{Tu troppo lontano. Tu stare più vicino.}{}{-4}{}{0}{sc, fl 399}
+{475}{Aspetta qui per un po'...}{}{5}{wa 0}{0}{wa, fl 321}
+{476}{Uh... aspetta qui un minutino...}{}{-4}{wa 0}{0}{wa, fl 321}
+{477}{Ti uniresti di nuovo a me?}{}{5}{wa 1}{497}{uw 0 330}
+{478}{Tu unire a me. Ancora.}{}{-4}{wa 1}{497}{uw 0 330}
+{479}{Temo sia giunto il momento di prendere strade diverse.}{}{5}{}{0}{gf2270 1, lv, fl 320}
+{480}{Io no vuole tu in gruppo più...}{}{-4}{}{0}{gf2270 1, lv, fl 320}
+{495}{E:}{}{1}{}{0}{ }
+{497}{C'è n'è dell'altro che potrei fare per voi?}{C'è n'è dell'altro che potrei fare per voi?}{}{38}{}{ }
+{498}{E:}{}{1}{}{0}{ }
+{512}{Questo luogo mi è ignoto. Come sapete, ho avuto poche opportunità di viaggiare. È difficile, con il mio aspetto, andare molto in giro, eh?}{Questo luogo mi è ignoto. Come sapete, ho avuto poche opportunità di viaggiare. È difficile, con il mio aspetto, andare molto in giro, eh?}{}{39}{}{ }
+{513}{K:}{}{1}{}{350}{ }
+{514}{E:}{}{1}{}{0}{ }
+{520}{Tarant? Non quanto vorrei, dato che non uscivo molto, comprensibilmente. Tuttavia, certi giorni il signor Parnell mi portava a passeggio per procacciare affari. Mi sono divertito un mondo in quelle uscite, esattamente come adesso. Ho già menzionato quanto vi sia grato per avermi permesso di viaggiare con voi?}{Tarant? Non quanto vorrei, dato che non uscivo molto, comprensibilmente. Tuttavia, certi giorni il signor Parnell mi portava a passeggio per procacciare affari. Mi sono divertito un mondo in quelle uscite, esattamente come adesso. Ho già menzionato quanto vi sia grato per avermi permesso di viaggiare con voi?}{}{40}{}{ }
+{521}{È, ehm, fantastico. Ma cosa potete dirmi di Tarant?}{}{5}{}{530}{ }
+{522}{K:}{}{1}{}{350}{ }
+{523}{Cosa tu dire su Tuhraunt?}{}{-4}{}{530}{ }
+{529}{E:}{}{1}{}{0}{ }
+{530}{Oh, sì, certo. Vi prego di scusare i miei sproloqui. [Si ferma a guardarsi intorno.] Bene, sul lato sud-occidentale della città c'è il Budello. [Un brivido involontario lo percorre.] Posto disgustoso. Pieno di orchi e altra feccia. E poi, naturalmente, a nord-est abbiamo le classi sociali elevate.}{Oh, sì, certo. Vi prego di scusare i miei sproloqui. [Si ferma a guardarsi intorno.] Bene, sul lato sud-occidentale della città c'è il Budello. [Un brivido involontario lo percorre.] Posto disgustoso. Pieno di orchi e altra feccia. E poi, naturalmente, a nord-est abbiamo le classi sociali elevate.}{}{41}{}{ }
+{531}{Pensavo che simpatizzaste per gli orchi.}{}{5}{}{540}{ }
+{532}{K:}{}{1}{}{350}{ }
+{533}{Io pensa tu piace orchesi!}{}{-4}{}{540}{ }
+{539}{E:}{}{1}{}{0}{ }
+{540}{Perché? Perché subisco le stesse umiliazioni per mano delle persone civili? Non credo proprio! Quelle mostruosità appena senzienti a cui mi capita di assomigliare si meritano la loro sorte! Non riesco a provare rimorso per loro ora che vengono messe a lavorare per il bene comune, invece di essere lasciate libere di aggirarsi furtivamente in qualche segreta o di tendere agguati ai passanti.}{Perché? Perché subisco le stesse umiliazioni per mano delle persone civili? Non credo proprio! Quelle mostruosità appena senzienti a cui mi capita di assomigliare si meritano la loro sorte! Non riesco a provare rimorso per loro ora che vengono messe a lavorare per il bene comune, invece di essere lasciate libere di aggirarsi furtivamente in qualche segreta o di tendere agguati ai passanti.}{}{42}{}{ }
+{541}{K:}{}{1}{}{350}{ }
+{549}{E:}{}{1}{}{0}{ }
+{550}{Credo che il signor Bates risieda all'estremità nord-orientale di Kensington Broadway, se ricordo bene.}{Credo che il signor Bates risieda all'estremità nord-orientale di Kensington Broadway, se ricordo bene.}{}{43}{}{lf10 1 }
+{551}{Cosa potete dirmi di lui?}{}{5}{lf11 0}{560}{ }
+{552}{K:}{}{1}{}{350}{ }
+{553}{Cosa tu dire a me di lui?}{}{-4}{lf11 0}{560}{ }
+{559}{E:}{}{1}{}{0}{ }
+{560}{Non ho mai incontrato personalmente il signor Bates. È troppo famoso per camminare per strada. Verrebbe assalito ovunque vada. Ho fatto però conversazioni piuttosto lunghe e noiose con quel tipo di Appleby riguardo al signor Bates. Non ho mai visto nessuno odiare così tanto qualcun altro in tutta la mia vita.}{Non ho mai incontrato personalmente il signor Bates. È troppo famoso per camminare per strada. Verrebbe assalito ovunque vada. Ho fatto però conversazioni piuttosto lunghe e noiose con quel tipo di Appleby riguardo al signor Bates. Non ho mai visto nessuno odiare così tanto qualcun altro in tutta la mia vita.}{}{44}{}{lf11 1 }
+{561}{Appleby odia il signor Bates? Perché?}{}{5}{}{570}{ }
+{563}{Dove abita il signor Bates?}{}{5}{lf10 0}{550}{ }
+{564}{K:}{}{1}{}{350}{ }
+{565}{Perché quello?}{}{-4}{}{550}{ }
+{566}{Dove abita tizio Bates?}{}{-4}{lf10 0}{350}{ }
+{569}{E:}{}{1}{}{0}{ }
+{570}{Beh, ehm... ah! Figurarsi! Non saprei proprio dire. Dopo le lunghe e noiose ore passate ad ascoltarlo blaterare, non saprei ancora spiegarvi esattamente perché odi il signor Bates. Gelosia professionale, invidia, chi può dirlo? Il signor Bates è un genio e il signor Appleby uno sciocco, suppongo che sia motivo sufficiente.}{Beh, ehm... ah! Figurarsi! Non saprei proprio dire. Dopo le lunghe e noiose ore passate ad ascoltarlo blaterare, non saprei ancora spiegarvi esattamente perché odi il signor Bates. Gelosia professionale, invidia, chi può dirlo? Il signor Bates è un genio e il signor Appleby uno sciocco, suppongo che sia motivo sufficiente.}{}{45}{}{ }
+{571}{Dove abita questo Appleby?}{}{5}{}{580}{ }
+{572}{K:}{}{1}{}{350}{ }
+{573}{Dove abita Apple be tizio?}{}{-4}{}{580}{ }
+{579}{E:}{}{1}{}{0}{ }
+{580}{Credo che viva da qualche parte lungo Low Dervish Way, nel quartiere industriale. Non ne sono certo, però.}{Credo che viva da qualche parte lungo Low Dervish Way, nel quartiere industriale. Non ne sono certo, però.}{}{46}{}{ }
+{581}{K:}{}{1}{}{350}{ }
+{589}{E:}{}{1}{}{0}{ }
+{590}{Mmmm. Credo di averlo sentito nominare insieme a Devonshire Way. Mi spiace di non potervi dare indicazioni più precise.}{Mmmm. Credo di averlo sentito nominare insieme a Devonshire Way. Mi spiace di non potervi dare indicazioni più precise.}{}{47}{}{ }
+{591}{Cosa potete dirmi della P. Schuyler & Figli?}{}{5}{lf12 0}{600}{lf12 1 }
+{592}{K:}{}{1}{}{350}{ }
+{593}{Cosa tu dire su Peeskyler e figli?}{}{-4}{lf12 0}{600}{lf12 1 }
+{599}{E:}{}{1}{}{0}{ }
+{600}{Sembrano esserci strani fermenti laggiù. Sentivo sempre voci di agenti oscuri e affari loschi. Ma sapete come sono fatte le persone, sempre a spettegolare su cose che non capiscono, quindi chi può dirlo davvero?}{Sembrano esserci strani fermenti laggiù. Sentivo sempre voci di agenti oscuri e affari loschi. Ma sapete come sono fatte le persone, sempre a spettegolare su cose che non capiscono, quindi chi può dirlo davvero?}{}{48}{}{ }
+{601}{Che tipo di voci oscure?}{}{5}{}{605}{ }
+{602}{K:}{}{1}{}{350}{ }
+{603}{E:}{}{1}{}{0}{ }
+{605}{Pare che chi tratta con gli Schuyler vada incontro a una fine macabra. Si vocifera persino di un loro legame con antichi culti della morte.}{Pare che chi tratta con gli Schuyler vada incontro a una fine macabra. Si vocifera persino di un loro legame con antichi culti della morte.}{}{49}{}{ }
+{606}{K:}{}{1}{}{350}{ }
+{609}{E:}{}{1}{}{0}{ }
+{610}{Vi ringrazierei se ora mi lasciaste in pace.}{Vi ringrazierei se ora mi lasciaste in pace.}{}{50}{}{ }
+{611}{Ti ringrazio se muori!}{}{5}{}{0}{fl 264 ,co}
+{612}{Qual è il problema, Gar? Sembrate arrabbiato con me.}{}{5}{re-20}{720}{ }
+{613}{Che succede Gur? Tu essere arrabbiato con me!?}{}{-4}{re-20}{720}{ }
+{614}{E:}{}{1}{}{0}{ }
+{620}{Non saprei, ma credo sia nei pressi di Acquachiara. Dovremmo recarci ad Acquachiara e interrogare i cittadini. Qualcuno lì saprà dove si trova, suppongo.}{Non saprei, ma credo sia nei pressi di Acquachiara. Dovremmo recarci ad Acquachiara e interrogare i cittadini. Qualcuno lì saprà dove si trova, suppongo.}{}{51}{}{ }
+{621}{K:}{}{1}{}{350}{ }
+{624}{E:}{}{1}{}{0}{ }
+{625}{Maestosa Caladon! La monarchia più longeva di tutto l'Arcanum. I Farad governano sul loro florido regno da oltre mille anni! Sono riusciti a mantenere la prosperità adattandosi ai capricci dei tempi: accolgono sia la magia che la tecnologia.}{Maestosa Caladon! La monarchia più longeva di tutto l'Arcanum. I Farad governano sul loro florido regno da oltre mille anni! Sono riusciti a mantenere la prosperità adattandosi ai capricci dei tempi: accolgono sia la magia che la tecnologia.}{}{52}{}{ }
+{626}{K:}{}{1}{}{350}{ }
+{629}{E:}{}{1}{}{0}{ }
+{630}{Ahimè, povera Dernholm! Un tempo dimora dei leggendari Cavalieri del Drago, è caduta in disgrazia da quando Praetor è divenuto re una sessantina d'anni fa. Disprezza ogni tecnologia e credo che di recente abbia iniziato a guardare con sospetto anche la magia.}{Ahimè, povera Dernholm! Un tempo dimora dei leggendari Cavalieri del Drago, è caduta in disgrazia da quando Praetor è divenuto re una sessantina d'anni fa. Disprezza ogni tecnologia e credo che di recente abbia iniziato a guardare con sospetto anche la magia.}{}{53}{}{ }
+{631}{K:}{}{1}{}{350}{ }
+{634}{E:}{}{1}{}{0}{ }
+{635}{Qintarra, Città dell'Aria nell'antica lingua elfica. La più antica città elfica di tutto l'Arcanum.}{Qintarra, Città dell'Aria nell'antica lingua elfica. La più antica città elfica di tutto l'Arcanum.}{}{54}{}{ }
+{636}{Non sapevo che conosceste la vecchia lingua elfica.}{}{5}{}{640}{ }
+{637}{K:}{}{1}{}{350}{ }
+{639}{E:}{}{1}{}{0}{ }
+{640}{Beh, non direi di parlarlo correntemente in alcun modo, ma ho imparato parecchie cose nel corso degli anni.}{Beh, non direi di parlarlo correntemente in alcun modo, ma ho imparato parecchie cose nel corso degli anni.}{}{55}{}{ }
+{641}{K:}{}{1}{}{350}{ }
+{644}{E:}{}{1}{}{0}{ }
+{645}{Acquachiara ospita il culto di Geshtianna. Un gruppo di pervertiti sessuali, a mio parere, che si accoppiano come bestie da cortile e copulano con estranei! Disgustoso!}{Acquachiara ospita il culto di Geshtianna. Un gruppo di pervertiti sessuali, a mio parere, che si accoppiano come bestie da cortile e copulano con estranei! Disgustoso!}{}{56}{}{ }
+{646}{Aspetta un momento... cos'è questa storia del sesso con gli sconosciuti?}{}{5}{}{650}{ }
+{647}{K:}{}{1}{}{350}{ }
+{648}{Cosa tu dire? Sesso?}{}{-4}{}{650}{ }
+{649}{E:}{}{1}{}{0}{ }
+{650}{Tutta la loro festa per celebrare la loro dea è semplicemente una scusa per un'orgia di ubriachi colossale, a mio parere.}{Tutta la loro festa per celebrare la loro dea è semplicemente una scusa per un'orgia di ubriachi colossale, a mio parere.}{}{57}{}{ }
+{651}{Capisco. E quando si tiene questo festival?}{}{5}{}{655}{ }
+{652}{K:}{}{1}{}{350}{ }
+{654}{E:}{}{1}{}{0}{ }
+{655}{[Ti guarda con sospetto.] Non ne ho davvero idea. Perché mai le interessa tanto, di grazia?}{[Ti guarda con sospetto.] Non ne ho davvero idea. Perché mai le interessa tanto, di grazia?}{}{58}{}{ }
+{656}{Oh, nessun motivo. Potete rispondere ad altre mie domande?}{}{5}{}{350}{ }
+{659}{Mmm? Oh, non importa. Andiamo avanti.}{}{5}{}{0}{ }
+{660}{Sono semplicemente sbalordito, signore! Pensare che un giorno mi sarei trovato a Tulla, la leggendaria città dei maghi! Di questo luogo conosco solo le favolose ricchezze, sia in termini di conoscenza che di manufatti, e il fatto che la maggior parte lo consideri una leggenda.}{Sono semplicemente sbalordito, signora! Pensare che un giorno mi sarei trovato a Tulla, la leggendaria città dei maghi! Di questo luogo conosco solo le favolose ricchezze, sia in termini di conoscenza che di manufatti, e il fatto che la maggior parte lo consideri una leggenda.}{}{59}{}{ }
+{661}{K:}{}{1}{}{350}{ }
+{664}{E:}{}{1}{}{0}{ }
+{665}{Quest'isola è una colonia penale da un secolo, almeno, sebbene non sia sicuro di quando sia stata effettivamente adibita a tale scopo per la prima volta. C'è una specie di campo inesplicabile attorno all'isola che rende impossibile il teletrasporto da essa. Una caratteristica molto importante in una colonia penale, che ne dite?}{Quest'isola è una colonia penale da un secolo, almeno, sebbene non sia sicuro di quando sia stata effettivamente adibita a tale scopo per la prima volta. C'è una specie di campo inesplicabile attorno all'isola che rende impossibile il teletrasporto da essa. Una caratteristica molto importante in una colonia penale, che ne dite?}{}{60}{}{ }
+{666}{K:}{}{1}{}{350}{ }
+{669}{E:}{}{1}{}{0}{ }
+{670}{Non si sa molto di questo luogo, se non la preponderanza di esseri mostruosi che vi risiedono. Il nome Thanatos, Isola della Morte, deriva dalla convinzione che recarsi qui significhi morte certa.}{Non si sa molto di questo luogo, se non la preponderanza di esseri mostruosi che vi risiedono. Il nome Thanatos, Isola della Morte, deriva dalla convinzione che recarsi qui significhi morte certa.}{}{61}{}{ }
+{671}{K:}{}{1}{}{350}{ }
+{674}{E:}{}{1}{}{0}{ }
+{680}{Saluti, signore.}{Salute a voi, signora.}{}{62}{}{ }
+{681}{Sono riuscito a procurarti la libertà, Gar.}{}{5}{}{690}{jo 0  330}
+{682}{Io libera vui gratis.}{}{-4}{}{690}{jo 0  330}
+{690}{Ci sarà altro?}{Ci sarà altro?}{}{63}{}{ }
+{691}{Mi avevi detto che ti saresti unito a me!}{}{5}{}{700}{ }
+{692}{Tu detto che tu univa con me!}{}{-4}{}{700}{ }
+{700}{E continuerò a farlo, qualora la vostra situazione dovesse tornare quella di quando me l'avete chiesto. Fino ad allora, attenderò qui.}{E continuerò a farlo, qualora la vostra situazione dovesse tornare quella di quando me l'avete chiesto. Fino ad allora, attenderò qui.}{}{64}{}{ }
+{701}{Capisco. Allora vado per la mia strada.}{}{5}{}{0}{ }
+{702}{Io andare via adesso.}{}{-4}{}{0}{ }
+{703}{Nessuno mi prende per lo sciocco! Preparati a morire, cane!}{}{5}{}{0}{fl 264 ,co}
+{704}{Tu fare sembrare me scemo. Io uccidere te.}{}{-4}{}{0}{fl 264 ,co}
+{710}{Apprezzo l'offerta, ma siete un po' troppo inesperto perché io possa affidarvi la mia vita. Spero di non avervi offeso, buon signore.}{Apprezzo l'offerta, ma siete un po' troppo inesperta perché io possa affidarvi la mia vita. Spero di non avervi offeso, buona donna.}{}{65}{}{lf1 1 }
+{711}{Capisco. Buona giornata.}{}{5}{}{0}{ }
+{712}{Ti offro aiuto e tu mi insulti? Ti ammazzo per questo!}{}{5}{}{0}{fl 264 ,co}
+{720}{Beh, a dire la verità, non approvo le vostre ultime azioni, signore... ma ciò che mi farebbe davvero sentire meglio sarebbe una tazza del buon vecchio Earl Grey, proprio così.}{Beh, a dire la verità, non approvo le vostre ultime azioni, signora... ma ciò che mi farebbe davvero sentire meglio sarebbe una tazza del buon vecchio Earl Grey, proprio così.}{}{66}{}{ }
+{721}{Earl Grey? È davvero necessario?}{}{5}{ch 17}{0}{re +20, fl 730}
+{722}{Certo, Gar... ne ho un po' qui...}{}{5}{in 3616, ch -16}{-27}{re +20 }
+{723}{Capisco. Forse ne prenderò un po' per te, Gar...}{}{5}{ni3616, ch -16}{740}{ }
+{724}{Non ho tempo per queste sciocchezze, Gar.}{}{5}{}{0}{re -5, fl 750}
+{725}{Io tiene un po' di quello proprio qui...}{}{-4}{in 3616}{-27}{re +20 }
+{726}{Io prende un po' per vui...}{}{-4}{ni3616}{740}{ }
+{727}{Tu scemo.}{}{-4}{}{0}{re -5, fl 750}
+{730}{[Gar sembra lottare contro il tuo fascino magnetico, ma alla fine cede.] Non so cosa ci sia in lei, ma non riesco proprio a rimanere arrabbiato con lei.}{[Gar sembra lottare contro il tuo fascino magnetico, ma alla fine cede.] Non so cosa ci sia in lei, ma non riesco proprio a rimanere arrabbiato con lei.}{}{67}{}{ }
+{735}{[Beve il tè con cautela.] Ahhhh. Non c'è niente di meglio del buon vecchio Earl Grey per sistemare tutto, eh?}{[Beve il tè con cautela.] Ahhhh. Non c'è niente di meglio del buon vecchio Earl Grey per sistemare tutto, eh?}{}{68}{}{ }
+{736}{Sono felice che vi piaccia. Andiamo.}{}{5}{pa6441}{0}{ }
+{737}{Ti andrebbe di unirti di nuovo a me?}{}{5}{pa-6441}{497}{jo 0 330}
+{738}{Va bene.}{}{-4}{pa6441}{0}{ }
+{739}{Tu unire con me ancora?}{}{-4}{pa-6441}{497}{jo 0 330}
+{740}{Vi prego, fate in fretta. Sento di diventare sempre più infelice in questa situazione con il passare dei momenti.}{Vi prego, fate in fretta. Sento di diventare sempre più infelice in questa situazione con il passare dei momenti.}{}{69}{}{ }
+{741}{Me ne occuperò, amica mia. Andiamo...}{}{5}{}{0}{ }
+{742}{Va bene.}{}{-4}{}{0}{ }
+{750}{Beh, allora non so per quanto tempo ancora avrò tempo per le vostre sciocchezze.}{Beh, allora non so per quanto tempo ancora avrò tempo per le vostre sciocchezze.}{}{70}{}{ }

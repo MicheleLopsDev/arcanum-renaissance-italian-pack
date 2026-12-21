@@ -1,0 +1,102 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{E voi chi sareste?}{}{5}{me 0}{6}{}
+{3}{Salute a voi, Grunwalde. Avete un momento?}{}{5}{lf6 1}{10}{}
+{4}{E:}{}{5}{lf6 1}{0}{}
+{6}{Il mio nome è Grunwalde.}{Il mio nome è Grunwalde.}{}{}{}{lf6 1}
+{7}{Salve, Grunwalde. Potrei parlarvi un momento?}{}{5}{}{10}{}
+{8}{E:}{}{5}{}{0}{}
+{10}{Certamente...}{Certamente...}{}{}{}{}
+{11}{Di cosa vi occupate qui, Grunwalde?}{}{5}{}{23}{}
+{12}{Mi interessa acquistare del veleno.}{}{5}{qu 1007 2, lf5 0, lf1 0, lf2 0, lf3 0}{32}{lf8 1}
+{13}{Sono qui di nuovo per acquistare il veleno.}{}{5}{lf4 1, lf1 1, lf5 0}{63}{}
+{14}{Sono qui di nuovo per acquistare il veleno.}{}{5}{lf4 1, lf2 1, lf5 0}{68}{}
+{15}{Sono qui di nuovo per acquistare il veleno.}{}{5}{lf4 1, lf3 1, lf5 0}{68}{ }
+{16}{Sono qui di nuovo per acquistare il veleno.}{}{5}{lf4 1, lf1 0, lf2 0, lf3 0, lf5 0}{54}{}
+{17}{R: $0, 1175-1183}{}{5}{}{100}{}
+{18}{T: 3,10}{}{5}{}{100}{}
+{19}{E:}{}{5}{}{0}{}
+{23}{Alcuni mi chiamano speziale, ma sono un alchimista di mestiere. Sembra che sia stato benedetto con il dono di preparare veleni.}{Alcuni mi chiamano speziale, ma sono un alchimista di mestiere. Sembra che sia stato benedetto con il dono di preparare veleni.}{}{}{}{}
+{24}{Alcuni potrebbero considerarla una maledizione.}{}{5}{}{28}{}
+{25}{Interessante. È proprio ciò che sto cercando.}{}{5}{qu 1007 2, lf5 0, lf1 0, lf2 0, lf3 0}{32}{}
+{26}{K:}{}{5}{}{10}{}
+{27}{E:}{}{5}{}{0}{}
+{28}{Sì, alcuni potrebbero. Ma il mondo ha bisogno di uomini come me, tanto quanto ha bisogno di sacerdoti o guerrieri. Ognuno di noi recita la parte che gli è stata assegnata...}{Sì, alcuni potrebbero. Ma il mondo ha bisogno di uomini come me, tanto quanto ha bisogno di sacerdoti o guerrieri. Ognuno di noi recita la parte che gli è stata assegnata...}{}{}{}{}
+{29}{Un'altra chiacchiera e farete la parte del cadavere marcescente...}{}{5}{}{88}{re -10}
+{30}{K:}{}{5}{}{10}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{Davvero? Beh, non vendo a chiunque. Sono un uomo di principi e non vorrei mai che il mio prodotto finisse nelle mani sbagliate...}{Davvero? Beh, non vendo a chiunque. Sono un uomo di principi e non vorrei mai che il mio prodotto finisse nelle mani sbagliate...}{}{}{}{}
+{33}{Non preoccupatevi. Mi assicurerò che venga usato a fin di bene.}{}{5}{}{79}{}
+{34}{Ma certo. Lo sto soltanto dando a dei ladri pericolosi.}{}{5}{}{105}{re -5}
+{35}{Pare che io abbia un problema di infestazione...}{}{5}{}{37}{}
+{36}{E:}{}{5}{}{0}{}
+{37}{Potrei riuscire ad aiutarvi in questo. Qual è il problema?}{Potrei riuscire ad aiutarvi in questo. Qual è il problema?}{}{}{}{}
+{38}{Ho... ehm... dei ratti. Ho un problema con i ratti...}{}{5}{}{43}{}
+{39}{Gli scarafaggi hanno preso di mira il cassetto della mia biancheria.}{}{5}{}{110}{}
+{40}{Questi sono affari miei.}{}{5}{}{79}{re -5}
+{41}{K:}{}{5}{}{10}{}
+{42}{E:}{}{5}{}{0}{}
+{43}{Hmmm. I miei veleni sono potenti, amico. Quanto sono grossi esattamente?}{Hmmm. I miei veleni sono potenti, amico. Quanto sono grossi esattamente?}{}{}{}{}
+{44}{Ehm... grossi come orchi. E somigliano anche a degli orchi.}{}{5}{}{49}{}
+{45}{Ho visto topi più grossi, ma questi ratti sono davvero feroci.}{}{5}{}{110}{}
+{46}{Limitatevi a vendermi il veleno, manovale.}{}{5}{}{83}{re -5}
+{47}{E:}{}{5}{}{0}{}
+{49}{Orchi! Perché non me l'avete detto subito? Non provo alcuna simpatia per quei maledetti. Certo che ve lo venderò!}{Orchi! Perché non me l'avete detto subito? Non provo alcuna simpatia per quei maledetti. Certo che ve lo venderò!}{}{}{}{lf4 1}
+{50}{Splendido. Qual è il vostro prezzo?}{}{5}{}{54}{}
+{51}{Chi ha parlato di vendere? Mi PRENDERÒ ciò che voglio...}{}{5}{}{88}{re -10}
+{52}{E:}{}{5}{}{0}{}
+{54}{100 monete d'oro. Né più, né meno.}{100 monete d'oro. Né più, né meno.}{}{}{}{}
+{55}{Mi sembra una buona idea.}{}{5}{$$100, ha -9}{63}{lf1 1}
+{56}{Mi sembra una buona idea.}{}{5}{$$-99, ha -9}{115}{lf1 1}
+{58}{Proviamo con 75.}{}{5}{ha 10, ha -14}{68}{lf2 1}
+{60}{Credo che 50 suoni più appropriato.}{}{5}{ha 15}{68}{lf3 1}
+{61}{E:}{}{5}{}{0}{}
+{63}{Il prezzo è fissato a 100 monete.}{Il prezzo è fissato a 100 monete.}{}{}{}{}
+{64}{Affare fatto. 100 monete.}{}{5}{ $$100}{74}{$$-100, lf1 1}
+{65}{Affare fatto. 100 monete.}{}{5}{$$-99}{115}{lf1 1}
+{66}{Ho cambiato idea.  E con ciò, tolgo il disturbo.}{}{5}{}{0}{}
+{68}{Certamente. Il prezzo è fissato. Siamo d'accordo?}{Certamente. Il prezzo è fissato. Siamo d'accordo?}{}{}{}{}
+{69}{Affare fatto. Siano 75 monete.}{}{5}{lf2 1, $$75}{74}{$$-75}
+{70}{Affare fatto. Siano 75 monete.}{}{5}{lf2 1, $$-74}{115}{}
+{71}{Affare fatto. Siano 50 monete.}{}{5}{lf3 1, $$50}{74}{$$-50}
+{72}{Affare fatto. Siano 50 monete.}{}{5}{lf3 1, $$-49}{115}{}
+{74}{Il veleno è vostro. Buona fortuna con quei "ratti".}{Il veleno è vostro. Buona fortuna con quei "ratti".}{}{}{}{in -3611, lf5 1}
+{75}{Vi ringrazio, buona giornata.}{}{5}{}{0}{}
+{79}{Temo che non sia accettabile. Segretezza e veleno vanno raramente d'accordo.}{Temo che non sia accettabile. Segretezza e veleno vanno raramente d'accordo.}{}{}{}{}
+{80}{Neppure la mia lama e le vostre viscere. Consegnatelo subito.}{}{5}{}{88}{}
+{81}{Se proprio dovete saperlo, ho un problema di... ehm... RATTI....}{}{5}{}{43}{}
+{82}{E:}{}{5}{}{0}{}
+{83}{Il vostro silenzio non vi porterà a nulla. Forse fareste meglio ad andarvene.}{Il vostro silenzio non vi porterà a nulla. Forse fareste meglio ad andarvene.}{}{}{}{}
+{84}{Subito dopo aver corretto la vostra indole acida.}{}{5}{}{88}{}
+{85}{Bene. Questi ratti hanno proprio l'aspetto e il puzzo degli Orchi.}{}{5}{}{49}{}
+{86}{K:}{}{5}{}{10}{}
+{87}{E:}{}{5}{}{0}{}
+{88}{Non lo farei, amico mio. La mia lama è avvelenata e probabilmente non sopravvivreste al suo morso.}{Non lo farei, amico mio. La mia lama è avvelenata e probabilmente non sopravvivreste al suo morso.}{}{}{}{}
+{89}{Vi prego. Mi fa pena sentire affermazioni tanto vuote.}{}{5}{}{}{co, fl 93}
+{90}{Vedo che non siete tipo con cui scherzare. Possiamo continuare?}{}{5}{}{95}{}
+{91}{K:}{}{5}{}{10}{}
+{92}{E:}{}{5}{}{0}{}
+{93}{Un peccato. A quanto pare sarete il prossimo esempio dell'efficacia del mio veleno...}{Un peccato. A quanto pare sarete il prossimo esempio dell'efficacia del mio veleno...}{}{}{}{}
+{95}{Immagino di sì. Ora, qual è esattamente la natura del vostro problema?}{Immagino di sì. Ora, qual è esattamente la natura del vostro problema?}{}{}{}{}
+{96}{D'accordo. Devo occuparmi di alcuni... ehm, orchi.}{}{5}{lf8 1}{49}{}
+{97}{Dato che il mio problema siete voi, direi che è di natura codarda.}{}{5}{}{}{co, fl 93}
+{98}{K:}{}{5}{}{10}{}
+{99}{E:}{}{5}{}{0}{}
+{100}{Posso esservi utile in qualcos'altro?}{Posso esservi utile in qualcos'altro?}{}{}{}{}
+{101}{K:}{}{5}{}{10}{}
+{102}{E:}{}{5}{}{0}{}
+{105}{Ladri! Avete perso il senno? Avete idea di cosa potrebbero fare dei ladri se mettessero le mani sui miei veleni?}{Ladri! Avete perso il senno? Avete idea di cosa potrebbero fare dei ladri se mettessero le mani sui miei veleni?}{}{}{}{}
+{106}{Naturalmente. Esattamente ciò che ho intenzione di fare a voi.}{}{5}{}{}{co, fl 93}
+{107}{Stavo solo scherzando. In realtà ho un problema di... ehm... RATTI.}{}{5}{}{43}{}
+{108}{E:}{}{5}{}{0}{}
+{110}{Sembra una preda ben misera per i veleni che preparo. Forse dovreste cercare altrove.}{Sembra una preda ben misera per i veleni che preparo. Forse dovreste cercare altrove.}{}{}{}{}
+{111}{Beh, a dirla tutta, queste bestiacce somigliano molto a degli orchi.}{}{5}{}{49}{}
+{112}{Aprite ancora bocca e incontrerete il VOSTRO creatore.}{}{5}{}{88}{re -10}
+{113}{E:}{}{5}{}{0}{}
+{115}{Spiacente. Pare che siate a corto di fondi. Tornate quando avrete abbastanza denaro...}{Spiacente. Pare che siate a corto di fondi. Tornate quando avrete abbastanza denaro...}{}{}{}{}
+{116}{E:}{}{5}{}{0}{}
+{120}{G:}{G:}{}{}{}{}
+{121}{Duh...}{}{-4}{}{125}{}
+{125}{Ah, che disgrazia. Un povero scemo è capitato nella mia bottega. Ecco... prendi 5 monete. [Te le porge.] Gli dei guardano con favore chi mostra pietà verso quelli come te.}{Ah, che disgrazia. Un povero scemo è capitato nella mia bottega. Ecco... prendi 5 monete. [Te le porge.] Gli dei guardano con favore chi mostra pietà verso quelli come te.}{}{}{}{$$5}
+{126}{Eh? Io no scemo! Io spaccare tuo cranio!}{}{-4}{}{}{co, fl 93}
+{127}{E:}{}{-4}{}{0}{lf7 1}
+{130}{Buona fortuna. Che gli dei abbiano pietà della vostra misera anima...}{Buona fortuna. Che gli dei abbiano pietà della vostra misera anima...}{}{}{}{}

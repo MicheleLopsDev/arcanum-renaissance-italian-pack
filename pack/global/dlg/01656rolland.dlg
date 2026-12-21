@@ -1,0 +1,47 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve di nuovo, signor Rolland.}{}{5}{qu1113 1}{24}{}
+{3}{Non ho ancora liberato la signora Rolland.}{}{5}{qu1113 2}{11}{}
+{4}{Salve di nuovo, signor Rolland.}{}{5}{qu1113 3}{7}{}
+{5}{Salve di nuovo, signor Rolland.}{}{5}{qu1113 4}{7}{}
+{6}{Salve di nuovo, signor Rolland.}{}{5}{gf 2293 1}{14}{}
+{7}{Oh! @pcname@! È meraviglioso rivedervi. Grazie infinite per aver salvato mia moglie. Vi siamo eternamente grati!}{Oh! @pcname@! È meraviglioso rivedervi. Grazie infinite per aver salvato mia moglie. Vi siamo eternamente grati!}{}{}{}{}
+{8}{Prego.}{}{5}{}{0}{}
+{9}{È stato un piacere.}{}{5}{}{0}{}
+{10}{Sì, nessun problema.}{}{5}{}{0}{}
+{11}{Oh vi prego, buon signore. Temo che, con la neo-acquistata neutralità di William, voi siate la sua unica speranza. Ristituitegliela presto, vi scongiuro... Non potrei vivere senza di lei.}{Oh vi prego, buon signore. Temo che, con la neo-acquistata neutralità di William, voi siate la sua unica speranza. Ristituitegliela presto, vi scongiuro... Non potrei vivere senza di lei.}{}{}{}{}
+{12}{La libererò. Non temete...}{}{5}{}{0}{}
+{13}{E:}{}{5}{}{0}{}
+{14}{Assassino! Do la colpa a te per la sua morte! Che razza di creatura sei, per assassinare un innocente!?I}{Assassino! Do la colpa a te per la sua morte! Che razza di creatura sei, per assassinare un innocente!?I}{}{}{}{}
+{15}{Vi chiedo perdono per la sua morte. Non ho potuto fare nulla per impedirlo...}{}{5}{}{21}{}
+{16}{Mi dispiace così tanto.}{}{5}{}{21}{}
+{17}{Era comunque inutile. Vai a cercarti una donna "vera".}{}{5}{}{}{co, fl 20}
+{18}{Ha! Avresti dovuto sentirla urlare. Davvero piacevole...}{}{5}{}{}{co, fl 20}
+{19}{E:}{}{5}{}{0}{}
+{20}{La vendetta è mia!}{La vendetta è mia!}{}{}{}{}
+{21}{Sparisci dalla mia vista. Non troverai qui alcuna redenzione per la tua coscienza...}{Sparisci dalla mia vista. Non troverai qui alcuna redenzione per la tua coscienza...}{}{}{}{}
+{22}{Vi lascio. Un giorno o l'altro espierò il mio fallimento...}{}{5}{}{0}{}
+{23}{E:}{}{5}{}{0}{}
+{24}{Per favore! Thorndop è diventato un codardo. Ho bisogno di voi! Per favore liberate mia moglie. Lei è tutto per me. Con la vostra abilità, siete la mia unica speranza!}{Per favore! Thorndop è diventato un codardo. Ho bisogno di voi! Per favore liberate mia moglie. Lei è tutto per me. Con la vostra abilità, siete la mia unica speranza!}{}{}{}{}
+{25}{Comprendo la vostra difficile situazione, ma è semplicemente troppo pericoloso.}{}{5}{}{0}{}
+{26}{Sto ancora valutando la situazione. Vi farò sapere presto.}{}{5}{}{0}{}
+{27}{La libererò.}{}{5}{}{}{ re+10}
+{28}{E:}{}{5}{}{0}{}
+{29}{Oh grazie! Grazie! Per favore riportatela presto. Siete la nostra unica speranza.}{Oh grazie! Grazie! Per favore riportatela presto. Siete la nostra unica speranza.}{}{}{}{}
+{30}{Sarà qui a breve.}{}{5}{}{0}{}
+{31}{E:}{}{5}{}{0}{}
+{32}{Aiuto! Aiuto!! William devi aiutarmi!!!}{Aiuto! Aiuto!! William devi aiutarmi!!!}{}{}{}{}
+{33}{Di cosa stai blaterando?}{}{5}{}{36}{re -5}
+{34}{Calmati un momento... Qual è il problema?}{}{5}{}{36}{}
+{35}{Non gli parlerete finché non avrà finito con me!}{}{5}{}{36}{re -10}
+{36}{È mia moglie! L'hanno presa! [singhiozzo] Per favore Voi dovete salvarla!}{È mia moglie! L'hanno presa! [singhiozzo] Per favore Voi dovete salvarla!}{}{}{}{}
+{37}{Chi la tiene? Dove?}{}{5}{}{39}{}
+{38}{Sarà molto difficile farlo finché non ci direte chi c'è dietro a tutto questo.}{}{5}{}{39}{}
+{39}{La Banda Willenbecker. [Rivolto a Thorndop] Vi hanno trovato, William...}{La Banda Willenbecker. [Rivolto a Thorndop] Vi hanno trovato, William...}{}{}{}{}
+{40}{Chi? Chi lo ha trovato? Di cosa state blaterando?!?}{}{5}{}{41}{}
+{41}{Ecco. Mi hanno dato una lettera da consegnare a William. [rivolto a entrambi] Voi dovete salvarla!}{Ecco. Mi hanno dato una lettera da consegnare a William. [rivolto a entrambi] Voi dovete salvarla!}{}{}{}{in -5236}
+{42}{Fammi vedere quella lettera...}{}{5}{}{0}{}
+{43}{}{}{}{}{}{}
+{44}{Aiuto! me! Aiuto! me! Aiuto! me!}{Aiuto! me! Aiuto! me! Aiuto! me!}{}{}{}{}
+{45}{}{}{}{}{}{}
+{46}{}{}{}{}{}{}
+{47}{}{}{}{}{}{}

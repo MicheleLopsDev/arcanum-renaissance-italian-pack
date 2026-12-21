@@ -1,0 +1,54 @@
+{1}{[Questa vecchia figura rugosa non reagisce al tuo avvicinarsi. Non puoi essere certo che ti abbia nemmeno visto.]}{[Questa vecchia figura rugosa non reagisce al tuo avvicinarsi. Non puoi essere certo che ti abbia nemmeno visto.]}{}{}{}{ }
+{2}{Ehm, scusa?}{}{5}{}{10}{lf1 1 }
+{3}{Ehmghuh?}{}{-4}{}{10}{lf1 1 }
+{10}{Ah, è il viandante. Sei qui per parlare con Simeon Tor.}{Ah, è il viandante. Sei qui per parlare con Simeon Tor.}{}{}{}{ }
+{11}{Io?}{}{5}{}{20}{ }
+{12}{Eh?}{}{-4}{}{90}{ }
+{20}{[Un sorriso ironico gli attraversa il volto. Continua come se tu non avessi parlato.] Prima che tu possa vederlo, devi fare qualcosa per me, prima.}{[Un sorriso ironico gli attraversa il volto. Continua come se tu non avessi parlato.] Prima che tu possa vederlo, devi fare qualcosa per me, prima.}{}{}{}{ }
+{21}{Ho bisogno di informazioni vitali! Il destino di Arcanum è in bilico!}{}{5}{}{30}{ }
+{22}{Ti prego, signore, sto cercando informazioni estremamente importanti.}{}{5}{}{30}{ }
+{30}{Può darsi.}{Può darsi.}{}{}{}{ }
+{31}{Ma mi ha mandato Nasrudin! Non ho molto tempo!}{}{5}{}{40}{ }
+{32}{D'accordo, dimmi cosa devo fare.}{}{5}{}{70}{ }
+{40}{La penso diversamente.}{La penso diversamente.}{}{}{}{ }
+{41}{Allora sai cosa sto facendo?}{}{5}{}{50}{ }
+{50}{Forse.}{Forse.}{}{}{}{ }
+{51}{Allora fammi entrare e smettila di giocare a questi giochi!}{}{5}{}{60}{ }
+{52}{Allora ti prego, fammi entrare, te ne sconjuro. [Te ne sconjuro -> te ne scongiuro] te ne scongiuro.}{}{5}{}{60}{ }
+{60}{Non è così che funziona.}{Non è così che funziona.}{}{}{}{ }
+{61}{D'accordo, dimmi cosa devo fare.}{}{5}{}{70}{ }
+{62}{Il funzionamento consiste nel fatto che ti picchio finché non mi lasci entrare.}{}{5}{}{100}{ }
+{70}{Va' ad ammirare il murale nella sala principale. È vicino a un cerchio luminoso sul pavimento; sono certo che tu debba averlo superato entrando qui dentro. E solo allora potrai entrare a vedere Simeon Tor.}{Va' ad ammirare il murale nella sala principale. È vicino a un cerchio luminoso sul pavimento; sono certo che tu debba averlo superato entrando qui dentro. E solo allora potrai entrare a vedere Simeon Tor.}{}{}{}{ru2155 }
+{71}{Tutto qui? Andare a guardare un murale? Ma perché?}{}{5}{}{80}{ }
+{72}{D'accordo. Andrò a vederlo.}{}{5}{}{0}{ }
+{73}{Otei.}{}{-4}{}{0}{ }
+{74}{Ho già guardato il murale.}{}{5}{gf2375 1}{0}{gf2375 0, fl 170}
+{75}{Io guarda pittura già.}{}{-4}{gf2375 1}{0}{gf2375 0, fl 170}
+{80}{Perché questo è ciò che devi fare.}{Perché questo è ciò che devi fare.}{}{}{}{ }
+{81}{D'accordo. Andrò a vederlo.}{}{5}{}{0}{ }
+{82}{Sono stanco di queste sciocchezze mistiche! Lasciami entrare o morirai!}{}{5}{}{110}{ }
+{88}{Ma ho già contemplato il murale.}{}{5}{gf2375 1}{0}{gf2375 0, fl 170}
+{89}{Io guarda pittura già.}{}{-4}{gf2375 1}{0}{gf2375 0, fl 170}
+{90}{[La figura vecchia e rugosa appare spaventata.] Sei un imbecille! Questo non era previsto!}{[La figura vecchia e rugosa appare spaventata.] Sei un imbecille! Questo non era previsto!}{}{}{}{ }
+{92}{Io no scemo.}{}{-4}{}{70}{ }
+{100}{Mi diverti. [Non sembra affatto divertito.] Devi andare ad ammirare il murale nella sala principale. È vicino a un cerchio luminoso sul pavimento; sono certo che tu debba averlo superato entrando qui dentro. E solo allora potrai entrare a vedere Simeon Tor.}{Mi diverti. [Non sembra affatto divertito.] Devi andare ad ammirare il murale nella sala principale. È vicino a un cerchio luminoso sul pavimento; sono certo che tu debba averlo superato entrando qui dentro. E solo allora potrai entrare a vedere Simeon Tor.}{}{}{}{ru2155 }
+{101}{Tutto qui? Andare a guardare un murale? Ma perché?}{}{5}{}{80}{ }
+{102}{D'accordo. Andrò a vederlo.}{}{5}{}{0}{ }
+{103}{Sono serio riguardo all'infliggerti un sonoro castigo, sciocco.}{}{5}{}{110}{ }
+{110}{[Ora sembra divertito.] Allora Arcanum perderà il suo salvatore in una fine orribilmente violenta.}{[Ora sembra divertito.] Allora Arcanum perderà il suo salvatore in una fine orribilmente violenta.}{}{}{}{ }
+{111}{Forse hai ragione. Andrò a vedere il murale.}{}{5}{lf2 0}{0}{ }
+{112}{Cominciamo a combattere, vecchio!}{}{5}{}{0}{co }
+{113}{Forse hai ragione. Buona giornata.}{}{5}{lf2 1}{0}{ }
+{120}{Non hai contemplato il murale.}{Non hai contemplato il murale.}{}{}{}{ }
+{130}{Hai visto il murale. Ora puoi entrare per parlare con Simeon Tor.}{Hai visto il murale. Ora puoi entrare per parlare con Simeon Tor.}{}{}{}{gf2376 1, lf3 1 }
+{131}{Ma perché mi hai fatto guardare il murale?}{}{5}{}{140}{ }
+{132}{Grazie. Buona giornata.}{}{5}{}{0}{ }
+{133}{E:}{}{-4}{}{0}{ }
+{140}{Perché questo è ciò che avevi bisogno di fare.}{Perché questo è ciò che avevi bisogno di fare.}{}{}{}{ }
+{141}{Questa non è una risposta!}{}{5}{}{150}{ }
+{142}{Vedo che questo non porterà a nulla. Buona giornata.}{}{5}{}{0}{ }
+{150}{Questa è l'unica risposta possibile.}{Questa è l'unica risposta possibile.}{}{}{}{ }
+{151}{Vedo che questo non porterà a nulla. Buona giornata.}{}{5}{}{0}{ }
+{152}{Ne ho abbastanza di questo. Preparati a morire, sciocco.}{}{5}{}{110}{lf2 1 }
+{160}{[Jorian annuisce nella tua direzione, quasi impercettibilmente.] Viandante.}{[Jorian annuisce nella tua direzione, quasi impercettibilmente.] Viandante.}{}{}{}{ }
+{170}{Ma non hai capito. Devi osservarlo di nuovo, e allora potrai entrare.}{Ma non hai capito. Devi osservarlo di nuovo, e allora potrai entrare.}{}{}{}{ }

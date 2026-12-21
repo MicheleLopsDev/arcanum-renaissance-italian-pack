@@ -1,0 +1,95 @@
+{1}{Uh... ciao! Io Murgo!}{Uh... ciao! Io Murgo!}{}{}{}{}
+{2}{Ehm, sì... salve, Murgo. Posso parlarti un momento?}{}{5}{}{18}{}
+{3}{Ciao Murgo! Io @PCNAME@}{}{-4}{me 0}{7}{}
+{4}{Ciao Murgo! Io fatto domande?}{}{-4}{me 1}{18}{}
+{5}{E:}{}{1}{}{0}{}
+{7}{Ehi! Tu scemo come me! Tu mi piaci, @PCNAME@!}{Ehi! Tu scemo come me! Tu mi piaci, @PCNAME@!}{}{}{}{}
+{8}{Piacere anche te Murgo! Io chiede domande?}{}{-4}{}{18}{}
+{9}{Io no piace scemi come te...}{}{-4}{}{12}{}
+{10}{E:}{}{-4}{}{0}{}
+{12}{Che? Tu dice cose cattive a Murgo! Ferisce sentimenti di Murgo!}{Che? Tu dice cose cattive a Murgo! Ferisce sentimenti di Murgo!}{}{}{}{}
+{13}{Scherzo, Murgo! Io chiede domande?}{}{-4}{}{18}{}
+{14}{Tu DAVVERO stupido! Piangi come grande bimbo, pure!}{}{-4}{}{}{lf2 1, re -5, fl 16}
+{16}{[Tira su col naso.] Murgo mai parla a te ancora, @PCNAME@! Lascia me solo!}{[Tira su col naso.] Murgo mai parla a te ancora, @PCNAME@! Lascia me solo!}{}{}{}{}
+{18}{Certo! A Murgo piace parla!}{Certo! A Murgo piace parla!}{}{}{}{}
+{19}{Cosa fai qui, Murgo?}{}{5}{}{27}{}
+{20}{Ho parlato con il signor Wallows... ha detto che potresti essere disponibile ad aiutarmi?}{}{5}{gf2434 1, gf2435 0, lf1 0}{31}{}
+{21}{Ti piacerebbe unirti a me per aiutare a trasportare la pietra dell'altare, Murgo?}{}{5}{lf1 1, gf2435 0}{39}{jo 1 42}
+{22}{Che tu fa qui, Murgo?}{}{-4}{}{27}{}
+{23}{Uh... Wallows dice che tu forse aiuta me?}{}{-4}{gf2434 1, gf2435 0, lf1 0}{31}{}
+{24}{Forse tu vuole vieni con me e porta grande pietra, Murgo?}{}{-4}{lf1 1, gf2435 0}{39}{jo 1 42}
+{25}{E:}{}{1}{}{0}{}
+{27}{Uh... Io aiuto preti! Se loro serve Murgo fa qualcosa, allora io fa! Tipo alza cose pesanti, e rompe cose e roba! E loro dà me cibo e letto bello! Preti belli!}{Uh... Io aiuto preti! Se loro serve Murgo fa qualcosa, allora io fa! Tipo alza cose pesanti, e rompe cose e roba! E loro dà me cibo e letto bello! Preti belli!}{}{}{}{}
+{28}{Capisco. Posso farti qualche altra domanda?}{}{5}{}{18}{}
+{29}{Uh... va bene. Altre domande?}{}{-4}{}{18}{}
+{31}{Se signor Wallows dice va bene, allora forse io aiuto te... che tu serve aiuto?}{Se signor Wallows dice va bene, allora forse io aiuto te... che tu serve aiuto?}{}{}{}{}
+{32}{Ho bisogno che tu porti qualcosa per me... [Diglielo.]}{}{5}{}{35}{}
+{33}{Io serve tu aiuti porta qualcosa! [Diglielo.]}{}{-4}{}{35}{}
+{35}{Uh... va bene. Io pensa che ho capito...}{Uh... va bene. Io pensa che ho capito...}{}{}{}{}
+{36}{Quindi... ti unirai a me?}{}{5}{}{39}{lf1 1, jo 1 42}
+{37}{Allora tu viene con me?}{}{-4}{}{39}{lf1 1, jo 1 42}
+{39}{Uh... ti serve qualcos'altro?}{Uh... ti serve qualcos'altro?}{}{}{}{}
+{40}{E:}{}{1}{}{0}{}
+{42}{Va bene! Io aiuto te! Ma noi serve va là subito! Io deve torna qui e aiuta preti ancora!}{Va bene! Io aiuto te! Ma noi serve va là subito! Io deve torna qui e aiuta preti ancora!}{}{}{}{gf2745 1}
+{43}{Va bene. Andremo direttamente alla cava...}{}{5}{}{0}{}
+{44}{Ho ancora qualche posto da visitare prima. Forse verrò a cercarti più tardi...}{}{5}{}{0}{lv}
+{45}{Va bene! Noi parte per ka-va subito!}{}{-4}{}{0}{}
+{46}{Uh... Io serve va altri posti prima. Io torna dopo...}{}{-4}{}{0}{lv}
+{48}{Uh... che ti serve?}{Uh... che ti serve?}{}{}{}{}
+{49}{B:}{}{1}{wa 0}{}{}
+{50}{K:}{}{1}{wa 0}{58}{}
+{51}{Vorrei che tu facessi qualcosa per me, Murgo...}{}{5}{wa 0}{70}{}
+{52}{Io serve tu fai qualcosa, Murgo.}{}{-4}{wa 0}{70}{}
+{53}{Puoi smettere di aspettare adesso, Murgo.}{}{5}{wa 1}{97}{uw 1 84}
+{54}{Basta aspetta, Murgo!}{}{-4}{wa 1}{97}{uw 1 84}
+{55}{E:}{}{1}{}{0}{}
+{58}{Che ti serve sapè?}{Che ti serve sapè?}{}{}{}{}
+{59}{Mi piacerebbe sapere alcune cose su di te, Murgo...}{}{5}{}{}{ce}
+{60}{Cosa dovremmo fare adesso?}{}{5}{}{107}{}
+{61}{Cosa sai di questo posto?}{}{5}{ia 28}{114}{}
+{62}{Cosa sai di questo posto?}{}{5}{ia -28}{111}{}
+{63}{Io vuole sa cose su te, Murgo!}{}{-4}{}{}{ce}
+{64}{Che tu pensa che noi deve fa ora, Murgo?}{}{-4}{}{107}{}
+{65}{Che tu sa de sto posto?}{}{-4}{ia 28}{114}{}
+{66}{Che tu sa de sto posto?}{}{-4}{ia -28}{111}{}
+{67}{[Indietro.]}{}{1}{}{48}{}
+{68}{E:}{}{1}{}{0}{}
+{70}{Uh... che tu vuole che io fa?}{Uh... che tu vuole che io fa?}{}{}{}{}
+{71}{Allontanati, Murgo.}{}{5}{}{0}{so}
+{72}{Vattene Murgo!}{}{-4}{}{0}{so}
+{73}{Avvicinati un po', Murgo.}{}{5}{}{0}{sc}
+{74}{Vieni qui, Murgo!}{}{-4}{}{0}{sc}
+{75}{Aspetta qui per un po'...}{}{5}{}{86}{wa}
+{76}{Uh... aspetta qui un minutino...}{}{-4}{}{86}{wa}
+{81}{Credo sia meglio che tu lasci il gruppo.}{}{5}{}{89}{lv}
+{82}{Io non vuole più te in gruppo...}{}{-4}{}{89}{lv}
+{83}{[Indietro.]}{}{1}{}{48}{}
+{84}{Perfetto! Sono pronto quando lo sei tu...!}{Perfetto! Sono pronto quando lo sei tu...!}{}{}{}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Va bene... Io aspetta qui!}{Va bene... Io aspetta qui!}{}{}{}{}
+{87}{E:}{}{1}{}{0}{}
+{89}{Uh... va bene. Ciao-ciao!}{Uh... va bene. Ciao-ciao!}{}{}{}{lf31 1}
+{90}{E:}{}{1}{}{0}{}
+{92}{Ciao ancora! Che tu serve?}{Ciao ancora! Che tu serve?}{}{}{}{}
+{93}{Mi chiedevo se potessi unirti di nuovo a me, Murgo?}{}{5}{}{97}{jo 1 100}
+{94}{Tu vuole unisce con me ancora, Murgo?}{}{-4}{}{97}{jo 1 100}
+{95}{E:}{}{1}{}{0}{}
+{97}{Uh... c'è altro che ti serve?}{Uh... c'è altro che ti serve?}{}{}{}{}
+{98}{E:}{}{1}{}{0}{}
+{100}{Certo io viene con! Ma noi serve va e prende grande roccia subito!}{Certo io viene con! Ma noi serve va e prende grande roccia subito!}{}{}{}{lf31 0}
+{101}{E:}{}{1}{}{0}{}
+{103}{Ehi! Tu fatto aspettare tanto tempo!}{Ehi! Tu fatto aspettare tanto tempo!}{}{}{}{}
+{104}{Ti piacerebbe unirti di nuovo a me, Murgo?}{}{5}{}{97}{jo 1 100}
+{105}{Tu viene con me ancora!}{}{-4}{}{97}{jo 1 100}
+{107}{Uh... Io pensa che dobbiamo prende grande roccia subito! Io serve torna e aiuta preti presto!}{Uh... Io pensa che dobbiamo prende grande roccia subito! Io serve torna e aiuta preti presto!}{}{}{}{}
+{108}{K:}{}{1}{}{48}{}
+{109}{E:}{}{1}{}{0}{}
+{111}{Uh... Io sa niente tranne che noi no siamo dove dobbiamo andà! Noi serve va là subito!}{Uh... Io sa niente tranne che noi no siamo dove dobbiamo andà! Noi serve va là subito!}{}{}{}{}
+{112}{K:}{}{1}{}{48}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{Questo è posto dove prendiamo grande roccia! Ora noi prende e va casa!}{Questo è posto dove prendiamo grande roccia! Ora noi prende e va casa!}{}{}{}{}
+{115}{K:}{}{1}{}{48}{}
+{116}{E:}{}{1}{}{0}{}
+{120}{Lavoro di Murgo è fatto! Ora io vado e aiuto preti! Ciao-ciao!}{Lavoro di Murgo è fatto! Ora io vado e aiuto preti! Ciao-ciao!}{}{}{}{}
+{121}{Tu metti troppo tempo! Scusa! Murgo va lavora ora!}{Tu metti troppo tempo! Scusa! Murgo va lavora ora!}{}{}{}{}
+{122}{Ciao! Io Murgo! Io aiuto preti!}{Ciao! Io Murgo! Io aiuto preti!}{}{}{}{}

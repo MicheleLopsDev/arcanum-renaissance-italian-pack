@@ -1,0 +1,272 @@
+{1}{La pace di Halcyon sia con te, fratello. Ti saluto con animo benevolo.}{La pace di Halcyon sia con te, sorella. Ti saluto con animo benevolo.}{}{}{}{re 50}
+{2}{Salve, signore. Posso chiedervi il vostro nome?}{}{5}{lf1 0}{22}{}
+{3}{È un piacere rivedervi, signor Thorndop. Avrei una domanda...}{}{5}{lf1 1}{30}{}
+{4}{Sei il Maestro delle armi da fuoco!  Puoi addestrarmi?}{}{5}{tr13 2, tr13 -2, sk13 18, lf1 1, lf2 1, qu1113 0}{98}{}
+{5}{Avrei alcune domande...}{}{5}{lf1 1}{30}{}
+{6}{Ascolta questo, Thorndop! [Leggi ad alta voce la lettera di Willenbecker]}{}{5}{qu1113 0, gf2281 1}{134}{}
+{7}{Salverò la signora Rolland, ma solo se mi addestrerai.}{}{5}{qu1113 1, gf2281 1}{178}{}
+{8}{Non ho ancora annientato la Banda Willenbecker.}{}{5}{qu1113 2}{202}{}
+{9}{Ho annientato la Banda Willenbecker!}{}{5}{qu1113 3}{232}{}
+{10}{Ho annientato la Banda Willenbecker!}{}{5}{gf 2293 1, gv1031 7}{223}{}
+{11}{Ho fallito, ti prego di perdonarmi.}{}{5}{gf 2293 1}{205}{}
+{12}{Uh, ciao.  Come ti chiami?}{}{-4}{lf1 0}{22}{}
+{13}{Io chiede a te qua'cosa, Thorndrops?}{}{-4}{lf1 1}{30}{}
+{14}{Tu Maestro Armi?  Me volere tu addestri me!}{}{-4}{tr13 2, tr13 -2, sk13 18, lf1 1, lf2 1, qu1113 0}{98}{}
+{15}{Io chiede a te qua'cosa?}{}{-4}{lf1 1}{30}{}
+{16}{Leggi questo, Thornsdroop!  [Gli mostri la lettera di Willenbecker]}{}{-4}{qu1113 0, gf2281 1}{134}{}
+{17}{Riporterò indietro la signora Rolland!  Se dici di sì addestrami...}{}{-4}{qu1113 1, gf2281 1}{178}{}
+{18}{Io no ucciso ancora Banda Weedwhecker!}{}{-4}{qu1113 2}{202}{}
+{19}{Io ucciso Banda Woolenbubker!}{}{-4}{qu1113 3}{232}{}
+{20}{Io ucciso Banda Woolenbubker!}{}{-4}{gf 2293 1, gv1031 7}{223}{}
+{21}{Io no riportato indietro signora Rolland! Io dispiace...}{}{-4}{gf 2293 1}{205}{}
+{22}{Io sono William Thorndop.}{Io sono William Thorndop.}{}{}{}{lf1 1}
+{23}{È un piacere fare la vostra conoscenza. Potrei farvi una domanda?}{}{5}{}{30}{}
+{24}{Avrei alcune domande...}{}{5}{}{30}{}
+{25}{Ehi, tu sei il Maestro delle Armi da Fuoco! Puoi addestrarmi?}{}{5}{tr13 2, tr13 -2, lf2 0}{50}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Io chiede a te quacosa?}{}{-4}{}{30}{}
+{28}{Tu Maestro Armi?  Me volere tu addestri me!}{}{-4}{tr13 2, tr13 -2, lf2 0}{50}{}
+{29}{E:}{}{-4}{}{0}{}
+{30}{Certamente. Come posso esserti d'aiuto?}{Certamente. Come posso esserti d'aiuto?}{}{}{}{}
+{31}{H:}{}{5}{}{30}{}
+{32}{Possiamo commerciare?}{}{5}{}{43}{}
+{33}{Sembri religioso, ma non panarii...}{}{5}{}{61}{}
+{34}{Non siete voi il Maestro delle Armi da Fuoco?}{}{5}{tr13 2, tr13 -2, sk13 18, lf2 0}{50}{}
+{35}{Ehi, tu sei il Maestro delle Armi da Fuoco! Puoi addestrarmi?}{}{5}{tr13 2, tr13 -2, sk13 18, lf2 1, qu1113 0}{57}{}
+{36}{E:}{}{5}{}{0}{}
+{37}{H:}{}{-4}{}{30}{}
+{38}{Vuoi fare affari con me?}{}{-4}{}{43}{}
+{39}{Hai una faccia buffa.  Perché indossi quella tunica?}{}{-4}{}{61}{}
+{40}{Tu Maestro Armi?}{}{-4}{tr13 2, tr13 -2, sk13 18, lf2 0}{50}{}
+{41}{Tu Maestro Armi?  Me volere tu addestri me!}{}{-4}{tr13 2, tr13 -2, sk13 18, lf2 1, qu1113 0}{57}{}
+{42}{E:}{}{-4}{}{0}{}
+{43}{Temo che, da quando ho preso i voti, io sia privo di beni terreni. Non ho nulla da vendere.}{Temo che, da quando ho preso i voti, io sia privo di beni terreni. Non ho nulla da vendere.}{}{}{}{}
+{44}{Non ti credo. Dovrò perquisire il tuo cadavere!}{}{5}{}{}{co, fl 60}
+{45}{K:}{}{5}{}{30}{}
+{46}{E:}{}{5}{}{0}{}
+{47}{Umpf! Io scommette che tu hai qua'cosa. Io cerca dopo che tu morto!}{}{-4}{}{}{co, fl 60}
+{48}{K:}{}{-4}{}{30}{}
+{49}{E:}{}{-4}{}{0}{}
+{50}{Un tempo quello era il mio titolo.  Ma, da quando sono entrato nell'Ordine, non fa più parte della mia vita.}{Un tempo quello era il mio titolo.  Ma, da quando sono entrato nell'Ordine, non fa più parte della mia vita.}{}{}{}{}
+{51}{Ordine?  Quale Ordine?}{}{5}{}{61}{}
+{53}{E:}{}{5}{}{0}{}
+{54}{Ordore?  Che significa Oduhr?}{}{-4}{}{61}{}
+{56}{E:}{}{-4}{}{0}{}
+{57}{Un tempo quello era il mio titolo.  Ma, da quando sono entrato nell'Ordine, non fa più parte della mia vita.}{Un tempo quello era il mio titolo.  Ma, da quando sono entrato nell'Ordine, non fa più parte della mia vita.}{}{}{}{}
+{58}{Ma io voglio diventare Maestro. Puoi ancora addestrarmi!}{}{5}{}{98}{}
+{59}{Ma io vuole essere Maest'o! Tu addestra me!}{}{-4}{}{98}{}
+{60}{Cessa il tuo attacco! Non ti ho fatto alcun torto!}{Cessa il tuo attacco! Non ti ho fatto alcun torto!}{}{}{}{}
+{61}{Sono un membro dell'Ordine di Halcyon. Siamo una setta pacifica e non violenta.}{Sono un membro dell'Ordine di Halcyon. Siamo una setta pacifica e non violenta.}{}{}{}{}
+{62}{Non ho mai sentito parlare del vostro ordine. Potete dirmi di più?}{}{5}{}{66}{}
+{64}{Io no sapeva questo. Racconta di più?}{}{-4}{}{66}{}
+{65}{E:}{}{1}{}{0}{}
+{66}{Con vero piacere. L'Ordine di Halcyon è un piccolo movimento e il nostro credo è semplice. Ci concentriamo sulla verità che tutti gli esseri senzienti sono stati creati per vivere insieme in pace e armonia. La violenza, la rabbia, l'inganno, l'avidità... tutte queste cose sono estranee alla nostra vera natura pacifista e devono essere evitate a ogni costo.}{Con vero piacere. L'Ordine di Halcyon è un piccolo movimento e il nostro credo è semplice. Ci concentriamo sulla verità che tutti gli esseri senzienti sono stati creati per vivere insieme in pace e armonia. La violenza, la rabbia, l'inganno, l'avidità... tutte queste cose sono estranee alla nostra vera natura pacifista e devono essere evitate a ogni costo.}{}{}{}{}
+{67}{Siete un gruppo pacifico? Non ce ne sono molti in giro, di questi tempi.}{}{5}{}{71}{}
+{69}{Non ti piace combattere?!}{}{-4}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{L'Ordine di Halcyon crede che un essere pacifico dimori nel profondo di ogni individuo.  Basta semplificare e calmare la propria vita per permetterne l'emersione.  La mia vita un tempo era violenta e piena di avidità e inganno, ma quando ho fatto penitenza e ho semplificato la mia vita, il mio Halcyon è emerso.}{L'Ordine di Halcyon crede che un essere pacifico dimori nel profondo di ogni individuo.  Basta semplificare e calmare la propria vita per permetterne l'emersione.  La mia vita un tempo era violenta e piena di avidità e inganno, ma quando ho fatto penitenza e ho semplificato la mia vita, il mio Halcyon è emerso.}{}{}{}{}
+{72}{Fatto penitenza? Per cosa?}{}{5}{}{76}{}
+{74}{Puntaspilli?  Che roba è?}{}{-4}{}{76}{}
+{75}{E:}{}{1}{}{0}{}
+{76}{Un tempo ero una vera minaccia. Per molti anni non mi curai di nessuno tranne che di me stesso, vivendo ogni giorno nell'avidità, nella gola e nella violenza. Un tempo ero il migliore che si potesse trovare con una pistola o un'arma. E, ahimè, amavo dimostrare di essere il migliore.}{Un tempo ero una vera minaccia. Per molti anni non mi curai di nessuno tranne che di me stesso, vivendo ogni giorno nell'avidità, nella gola e nella violenza. Un tempo ero il migliore che si potesse trovare con una pistola o un'arma. E, ahimè, amavo dimostrare di essere il migliore.}{}{}{}{}
+{77}{"Un tempo..." Cos'è successo?}{}{5}{}{81}{}
+{78}{E:}{}{5}{}{0}{}
+{79}{Perché non ti piace più adesso?}{}{-4}{}{81}{}
+{80}{E:}{}{-4}{}{0}{}
+{81}{Come penitenza per i miei peccati, e per assicurarmi di non fare mai più del male a nessuno, mi sono privato della capacità di sparare con un'arma. [Ti mostra le mani. Da ciascuna sono stati amputati l'indice e il medio.]}{Come penitenza per i miei peccati, e per assicurarmi di non fare mai più del male a nessuno, mi sono privato della capacità di sparare con un'arma. [Ti mostra le mani. Da ciascuna sono stati amputati l'indice e il medio.]}{}{}{}{lf2 1}
+{82}{Per gli dei, uomo! Che cosa ti sei fatto?!?}{}{5}{}{88}{}
+{83}{Come diavolo sei riuscito a farti una cosa del genere?}{}{5}{}{88}{}
+{84}{E:}{}{5}{}{0}{}
+{85}{Uffa! Fa male!}{}{-4}{}{88}{}
+{86}{Come tu fatto quello?!}{}{-4}{}{88}{}
+{87}{E:}{}{-4}{}{0}{}
+{88}{I miei fratelli dell'Ordine sono stati così gentili da aiutarmi a rimuoverli.  Si sono assicurati che i coltelli non fossero troppo affilati, così che attraverso la mia penitenza potessi sentire il dolore di coloro che ho ferito.  Vivo in pace da quando li ho tolti.}{I miei fratelli dell'Ordine sono stati così gentili da aiutarmi a rimuoverli.  Si sono assicurati che i coltelli non fossero troppo affilati, così che attraverso la mia penitenza potessi sentire il dolore di coloro che ho ferito.  Vivo in pace da quando li ho tolti.}{}{}{}{}
+{89}{È semplicemente disgustoso!  Che razza di persona sei!?!}{}{5}{}{102}{}
+{90}{Il tuo Ordine sembra piuttosto severo.}{}{5}{}{102}{}
+{91}{Sì.  Capisco come il tuo dolore possa essere necessario...}{}{5}{}{108}{}
+{92}{Per gli dei, uomo! Uno malato come te merita di morire!}{}{5}{}{}{co, fl 60}
+{94}{Sei pazzo o qualcosa del genere?}{}{-4}{}{102}{}
+{95}{Sei sciocco.  Tu non mi piaci.  Tu muori.}{}{-4}{}{}{co, fl 60}
+{96}{Urgh?}{}{-4}{}{108}{}
+{97}{E:}{}{1}{}{0}{}
+{98}{Come puoi vedere chiaramente, non mi è neppure possibile addestrarti nell'uso delle armi da fuoco. [Mostra ancora una volta le mani mutilate affinché tu possa constatarne i danni.]}{Come puoi vedere chiaramente, non mi è neppure possibile addestrarti nell'uso delle armi da fuoco. [Mostra ancora una volta le mani mutilate affinché tu possa constatarne i danni.]}{}{}{}{}
+{99}{Non credi che sia stato un tantino estremo?}{}{5}{}{0}{gf2279 1}
+{100}{Non riesco a credere a quello che ti sei fatto!}{}{5}{}{0}{gf2279 1}
+{101}{Io vuole addestramento! Tu insegna a me!}{}{-4}{}{0}{gf2279 1}
+{102}{Mi spiace che le mie azioni ti turbino. Ti prego, sii in pace.}{Mi spiace che le mie azioni ti turbino. Ti prego, sii in pace.}{}{}{}{}
+{103}{In pace! Guardati! Sei un mostro!}{}{5}{}{120}{}
+{104}{Il fanatismo del tuo Ordine è una vergogna per tutte le razze!}{}{5}{}{120}{}
+{105}{E:}{}{5}{}{0}{}
+{106}{Sei fuori di testa!  Tagliarti un dito!  Chi fa una cosa del genere!?!}{}{-4}{}{120}{}
+{107}{E:}{}{-4}{}{0}{}
+{108}{Apprezzo la tua comprensione. Non si può ottenere l'espiazione senza sofferenza. È stato un piccolo prezzo da pagare per la pace che ora regna nella mia vita.}{Apprezzo la tua comprensione. Non si può ottenere l'espiazione senza sofferenza. È stato un piccolo prezzo da pagare per la pace che ora regna nella mia vita.}{}{}{}{}
+{109}{L'Ordine di Halcyon sembra davvero interessante.}{}{5}{}{113}{}
+{110}{E:}{}{5}{}{0}{}
+{111}{Il tuo gruppo sembra ok.  Sai molte cose sul dolore...}{}{-4}{}{113}{}
+{112}{E:}{}{-4}{}{0}{}
+{113}{Forse ti interesserebbe saperne di più sul nostro Ordine?  Se è così, dovresti visitare il monastero a Roseborough.  Lo troverai estremamente illuminante.}{Forse ti interesserebbe saperne di più sul nostro Ordine?  Se è così, dovresti visitare il monastero a Roseborough.  Lo troverai estremamente illuminante.}{}{}{}{mm 26}
+{114}{Grazie.  Potrei anche farlo.  Posso chiedere qualcos'altro?}{}{5}{}{30}{}
+{115}{Forse...  Devo rimettermi in cammino.  Addio.}{}{5}{}{0}{}
+{116}{E:}{}{5}{}{0}{}
+{117}{Forse.  Mi sa che mi piace!  Posso chiedere qualcos'altro?}{}{-4}{}{30}{}
+{118}{Forse.  Devo andare.  Ciaone!}{}{-4}{}{0}{}
+{119}{E:}{}{-4}{}{0}{}
+{120}{Ci rendiamo conto che non tutti gli esseri diventeranno illuminati come noi.  Va oltre la comprensione di molti.  Pregherò affinché i tuoi occhi si aprano alla verità.}{Ci rendiamo conto che non tutti gli esseri diventeranno illuminati come noi.  Va oltre la comprensione di molti.  Pregherò affinché i tuoi occhi si aprano alla verità.}{}{}{}{}
+{121}{Mi stai dando dell'idiota?}{}{5}{}{129}{}
+{122}{Non disturbarti!}{}{5}{}{0}{}
+{123}{Comunque!  Puoi essere pazzo, va bene.  Ho un'altra domanda...}{}{5}{}{30}{}
+{124}{E:}{}{5}{}{0}{}
+{125}{Pensi che io sia stupido?}{}{-4}{}{129}{}
+{126}{Uh, cosa?  I miei occhi sono aperti!  Parli in modo pazzo!  Me ne vado!}{}{-4}{}{0}{}
+{127}{Sei svitato, signore.  Ma ho un'altra domanda...}{}{-4}{}{30}{}
+{128}{E:}{}{-4}{}{0}{}
+{129}{Non ho mai avuto intenzione di offenderti. Sto semplicemente cercando di spiegarti che ti manca la comprensione necessaria per cogliere i significati più elevati del nostro Ordine.}{Non ho mai avuto intenzione di offenderti. Sto semplicemente cercando di spiegarti che ti manca la comprensione necessaria per cogliere i significati più elevati del nostro Ordine.}{}{}{}{}
+{130}{Mi stai dando dello stupido!  Basta così!  È ora di morire, illuminato!}{}{5}{}{}{co, fl 60}
+{131}{È inutile parlare con te! Me ne vado!}{}{5}{}{0}{}
+{132}{Io no 'tupido! Adesso tu la paga!}{}{-4}{}{}{co, fl 60}
+{133}{Comunque.  Ciaone pazzo!}{}{-4}{}{0}{}
+{134}{No!  Che cosa faremo!  Edward Willenbecker e la sua banda sono uno dei gruppi di pistoleri più spietati mai esistiti!}{No!  Che cosa faremo!  Edward Willenbecker e la sua banda sono uno dei gruppi di pistoleri più spietati mai esistiti!}{}{}{}{}
+{135}{Cosa vogliono da te?}{}{5}{}{139}{}
+{136}{E:}{}{5}{}{0}{}
+{137}{Perché loro vogliono farti male?}{}{-4}{}{139}{}
+{138}{E:}{}{-4}{}{0}{}
+{139}{Ero ubriaco. Suo fratello, Darryl, mi si avvicinò spavaldo e mi sfidò a duello. Era così arrogante e pieno di sé. Arrivò perfino a gettarmi un bicchiere in faccia. Fu la goccia che fece traboccare il vaso! Ero così furioso che estrassi di colpo la pistola e lo freddai sul posto.}{Ero ubriaco. Suo fratello, Darryl, mi si avvicinò spavaldo e mi sfidò a duello. Era così arrogante e pieno di sé. Arrivò perfino a gettarmi un bicchiere in faccia. Fu la goccia che fece traboccare il vaso! Ero così furioso che estrassi di colpo la pistola e lo freddai sul posto.}{}{}{}{}
+{140}{Alla faccia di un combattimento leale...}{}{5}{}{147}{}
+{141}{Wow.  È stato piuttosto duro.}{}{5}{}{147}{}
+{142}{Umpf. Probabilmente avrei fatto la stessa cosa!}{}{5}{}{147}{}
+{143}{E:}{}{5}{}{0}{}
+{144}{Quello modo poco giusto di combattere...}{}{-4}{}{147}{}
+{145}{È quello che faceva pure io!}{}{-4}{}{147}{}
+{146}{E:}{}{-4}{}{0}{}
+{147}{Quel povero ragazzo non ha mai avuto una possibilità. [con aria tormentata]  La parte peggiore è stata quando sono rinsavito e ho scoperto che era solo un ragazzo.  Immagino che volesse farsi un nome facendout.  Probabilmente pensava che fossi un bersaglio facile da ubriaco.  Che sciocco...}{Quel povero ragazzo non ha mai avuto una possibilità. [con aria tormentata]  La parte peggiore è stata quando sono rinsavito e ho scoperto che era solo un ragazzo.  Immagino che volesse farsi un nome facendout.  Probabilmente pensava che fossi un bersaglio facile da ubriaco.  Che sciocco...}{}{}{}{}
+{148}{Sei in fuga da Edward da allora?}{}{5}{}{154}{}
+{149}{Stupido ragazzo.  Ha avuto quel che si meritava!  Ti sei nascosto da Edward?}{}{5}{}{154}{}
+{150}{E:}{}{5}{}{0}{}
+{151}{Sei scappato da suo fratello?}{}{-4}{}{154}{}
+{152}{Quel ragazzo stupido! Bene che morto! Allora tu comincia a nascondere da Edward?}{}{-4}{}{154}{}
+{153}{E:}{}{-4}{}{0}{}
+{154}{No.  Non avevo idea che mi stessero cercando.  Non riuscivo a perdonarmi dopo la morte di Darryl.  Ero tormentato, torturato.  Sempre più ubriaco, sempre più violento giorno dopo giorno.}{No.  Non avevo idea che mi stessero cercando.  Non riuscivo a perdonarmi dopo la morte di Darryl.  Ero tormentato, torturato.  Sempre più ubriaco, sempre più violento giorno dopo giorno.}{}{}{}{}
+{155}{Posso capire quanto ciò ti abbia segnato.}{}{5}{}{161}{}
+{156}{Non posso credere che tu te la sia presa tanto. Quel ragazzino ha avuto ciò che si meritava!}{}{5}{}{270}{}
+{157}{E:}{}{5}{}{0}{}
+{158}{Sì.  Questo sconvolgerebbe anche me.}{}{-4}{}{161}{}
+{159}{Umpf! Tu non deve essere triste. Bene che ragazzo 'tupido morto!}{}{-4}{}{270}{}
+{160}{E:}{}{-4}{}{0}{}
+{161}{I fratelli dell'Ordine di Halcyon mi hanno trovato svenuto davanti al loro monastero.  Mi hanno accolto, mi hanno fatto rinsavire e mi hanno mostrato la vera via della redenzione e della pace.  Immagino che Willenbecker non abbia pensato di cercarmi in un monastero.}{I fratelli dell'Ordine di Halcyon mi hanno trovato svenuto davanti al loro monastero.  Mi hanno accolto, mi hanno fatto rinsavire e mi hanno mostrato la vera via della redenzione e della pace.  Immagino che Willenbecker non abbia pensato di cercarmi in un monastero.}{}{}{}{}
+{162}{Sì.  Immagino che non sarebbe il primo posto in cui controllerebbero.}{}{5}{}{168}{}
+{163}{Un buon posto dove nascondersi, se vuoi il mio parere.}{}{5}{}{168}{}
+{164}{E:}{}{5}{}{0}{}
+{165}{Neanche io cercava là, se ero io...}{}{-4}{}{168}{}
+{166}{Uhm... Quello buon posto per nascondere. Io ricorda...}{}{-4}{}{168}{}
+{167}{E:}{}{-4}{}{0}{}
+{168}{Ma cosa posso fare!?! Willenbecker non si accontenterà mai più di uccidere soltanto me, adesso. La sua vendetta non sarà placata. Ucciderà di certo la signora Rolland.}{Ma cosa posso fare!?! Willenbecker non si accontenterà mai più di uccidere soltanto me, adesso. La sua vendetta non sarà placata. Ucciderà di certo la signora Rolland.}{}{}{}{qu1113 1}
+{169}{Immagino sia giunta l'ora di pagare il conto. Buona fortuna, "Maestro".}{}{5}{}{0}{}
+{170}{Potrei salvarla...}{}{5}{}{173}{}
+{171}{Sembra che tu sta per morire. Peccato, "Maest'o".}{}{-4}{}{0}{}
+{172}{Io va a prendere lei...}{}{-4}{}{173}{}
+{173}{Tu!?!  Beh, sei un Esperto di armi da fuoco, o no?  Potresti essere in grado di batterli.  Non ne sono sicuro però.  Sono un gruppo duro, dovresti ucciderli tutti perché finisca.  [un'espressione di orrore si diffonde sul suo volto mentre realizza ciò che ha appena detto]}{Tu!?!  Beh, sei un Esperto di armi da fuoco, o no?  Potresti essere in grado di batterli.  Non ne sono sicuro però.  Sono un gruppo duro, dovresti ucciderli tutti perché finisca.  [un'espressione di orrore si diffonde sul suo volto mentre realizza ciò che ha appena detto]}{}{}{}{}
+{174}{Lo farò. Ma devi promettere di addestrarmi se ci riesco.}{}{5}{}{178}{}
+{175}{E:}{}{5}{}{0}{}
+{176}{Io prende lei. Ma tu deve addestra me quando io finito.}{}{-4}{}{178}{}
+{177}{E:}{}{-4}{}{0}{}
+{178}{Addestramento!  Non riesco nemmeno a impugnare un'arma!  E non mi è permesso favorire la violenza.}{Addestramento!  Non riesco nemmeno a impugnare un'arma!  E non mi è permesso favorire la violenza.}{}{}{}{}
+{179}{Allora, immagino che la signora Rolland morirà.  Un altro peso sulla tua coscienza.}{}{5}{}{183}{}
+{180}{E:}{}{5}{}{0}{}
+{181}{Allora donna va a morire. Mi sa che è colpa tua...}{}{-4}{}{183}{}
+{182}{E:}{}{-4}{}{0}{}
+{183}{No!  Per favore...  [sembra pensare per un momento, con aria estremamente tormentata]  Non posso avere la morte di un'altra persona sulla coscienza!  Non potrei sopportarlo.  Per favore, ho bisogno del tuo aiuto.}{No!  Per favore...  [sembra pensare per un momento, con aria estremamente tormentata]  Non posso avere la morte di un'altra persona sulla coscienza!  Non potrei sopportarlo.  Per favore, ho bisogno del tuo aiuto.}{}{}{}{}
+{184}{Se accetti di addestrarmi, ti aiuterò. Altrimenti lei muore.}{}{5}{}{190}{}
+{185}{Mi spiace doverti fare questo, ma devo insistere per l'addestramento.}{}{5}{}{190}{}
+{186}{E:}{}{5}{}{0}{}
+{187}{Tu addestri me, io prendo lei.  Unica scelta.}{}{-4}{}{190}{}
+{188}{Io dispiace che a te no piace. Ma io no aiuta se tu no addestra.}{}{-4}{}{190}{}
+{189}{E:}{}{-4}{}{0}{}
+{190}{[Il suo dilemma traspare dal panico sul suo volto]  Ma i miei voti...}{[Il suo dilemma traspare dal panico sul suo volto]  Ma i miei voti...}{}{}{}{}
+{191}{I tuoi voti valgono più della sua vita innocente?}{}{5}{}{196}{}
+{192}{Al diavolo i voti, amico!  C'è una vita in gioco qui!}{}{5}{}{196}{}
+{193}{"Voti!" Che mucchio di idiozie! Vuoi il mio aiuto oppure no?}{}{5}{}{196}{}
+{194}{I tuoi voti valgono più della sua vita?}{}{-4}{}{196}{}
+{195}{Bah! 'Tupidi voti! Tu vuole mio aiuto, o no?}{}{-4}{}{196}{}
+{196}{Accetterò le tue condizioni. [Appare distrutto... una lacrima gli riga la guancia.] Va'. Salvala. Se ci riuscirai... ti addestrerò.}{Accetterò le tue condizioni. [Appare distrutto... una lacrima gli riga la guancia.] Va'. Salvala. Se ci riuscirai... ti addestrerò.}{}{}{}{qu1113 2}
+{197}{Ottima decisione! Tornerò presto!}{}{5}{}{0}{}
+{198}{Hai fatto la scelta migliore.  Vedrai...}{}{5}{}{0}{}
+{199}{Pazzi fanatici! Andrò a liberarla. Tornerò presto per l'addestramento...}{}{5}{}{0}{}
+{200}{Okay!  Me vado a prendere i cattivi!}{}{-4}{}{0}{}
+{201}{Io va a prendere lei...}{}{-4}{}{0}{}
+{202}{Temo che la vita della signora Rolland sarà perduta se non ti affretti.}{Temo che la vita della signora Rolland sarà perduta se non ti affretti.}{}{}{}{}
+{203}{Sto incontrando qualche difficoltà. Ma non preoccuparti, la salverò...}{}{5}{}{0}{}
+{204}{Okay.  Vado più veloce...}{}{-4}{}{0}{}
+{205}{[i suoi occhi si illuminano di lacrime trattenute]  No!  Che cosa ho fatto?  La mia esistenza miserabile ha distrutto altre vite innocenti.  [urla al cielo]  Cosa devo fare per espiare le mie azioni passate!  Non ti è bastato questo!?!  [sollevando le mani verso il cielo]}{[i suoi occhi si illuminano di lacrime trattenute]  No!  Che cosa ho fatto?  La mia esistenza miserabile ha distrutto altre vite innocenti.  [urla al cielo]  Cosa devo fare per espiare le mie azioni passate!  Non ti è bastato questo!?!  [sollevando le mani verso il cielo]}{}{}{}{}
+{206}{Signor Thorndop, io...}{}{5}{}{211}{}
+{207}{Per favore, non è il tuo...}{}{5}{}{211}{}
+{208}{È un po' melodrammatico, non trovi...}{}{5}{}{211}{}
+{209}{Tu non fai...}{}{-4}{}{211}{}
+{210}{Non tu cattivo, è mio...}{}{-4}{}{211}{}
+{211}{[Con violenza]  Statemi lontano!  [I suoi occhi si fanno perseguitati, poi folli]  La morte mi ha inseguito per tutta la vita.  If he wants me so much, perhaps I should join him! -> La morte mi ha inseguito per tutta la vita.  Se mi vuole così tanto, forse dovrei unirmi a lui!}{[Con violenza]  Statemi lontano!  [I suoi occhi si fanno perseguitati, poi folli]  La morte mi ha inseguito per tutta la vita.  If he wants me so much, perhaps I should join him! -> La morte mi ha inseguito per tutta la vita.  Se mi vuole così tanto, forse dovrei unirmi a lui!}{}{}{}{}
+{212}{Ora, non fare sciocchezze...}{}{5}{}{216}{}
+{213}{Che cosa stai dicendo?}{}{5}{}{216}{}
+{214}{Che intendi dire?}{}{-4}{}{216}{}
+{215}{Cosa?}{}{-4}{}{216}{}
+{216}{È giunto il momento di abbandonare questa maledetta esistenza! [Infila rapidamente la mano nella veste, estrae una fiala e ne beve il contenuto.]}{È giunto il momento di abbandonare questa maledetta esistenza! [Infila rapidamente la mano nella veste, estrae una fiala e ne beve il contenuto.]}{}{}{}{nk}
+{217}{No!  Mi dispiace!  Non volevo che morisse!}{}{5}{}{0}{}
+{218}{Maledizione! Codardo bastardo! Cos'hai fatto?!?}{}{5}{}{0}{}
+{219}{Che spreco.  Hmmm... Chissà se ha qualcosa di valore?}{}{5}{}{0}{}
+{220}{No!  Me dispiace!}{}{-4}{}{0}{}
+{221}{Che hai fatto!  Sei un uomo stupido!}{}{-4}{}{0}{}
+{222}{Che uomo stupido...  Pensi che abbia qualche soldo?  Hmmm...}{}{-4}{}{0}{}
+{223}{Avevo fiducia che ce l'avresti fatta! E la signora Rolland? È tornata sana e salva?}{Avevo fiducia che ce l'avresti fatta! E la signora Rolland? È tornata sana e salva?}{}{}{}{}
+{224}{Temo che ci sia stato un incidente. Non è sopravvissuta.}{}{5}{}{205}{}
+{225}{È rimasta presa nel fuoco incrociato.  Mi dispiace.}{}{5}{}{205}{}
+{226}{La stupida donna è corsa dritta nel fuoco incrociato.  La morte è stata rapida.}{}{5}{}{205}{re-5}
+{227}{E:}{}{5}{}{0}{}
+{228}{Io dispiace. Lei morta.}{}{-4}{}{205}{}
+{229}{È corsa nella mischia.  Me dispiace.}{}{-4}{}{205}{}
+{230}{Stupida donna!  Lei corre davanti ai fucili!  Lei non vive.}{}{-4}{}{205}{re-5}
+{231}{E:}{}{-4}{}{0}{}
+{232}{Avevo fiducia che ce l'avresti fatta! E la signora Rolland? È tornata sana e salva?}{Avevo fiducia che ce l'avresti fatta! E la signora Rolland? È tornata sana e salva?}{}{}{}{}
+{233}{Sì.  È corsa a casa nel momento in cui il combattimento è finito.}{}{5}{}{237}{}
+{234}{E:}{}{5}{}{0}{}
+{235}{Lei corre a casa dopo che tutti sono morti.}{}{-4}{}{237}{}
+{236}{E:}{}{-4}{}{0}{}
+{237}{Grazie per il tuo aiuto.  Sarò tormentato dai morti di oggi.  Mi spiace averti costretto a commettere tanta violenza.}{Grazie per il tuo aiuto.  Sarò tormentato dai morti di oggi.  Mi spiace averti costretto a commettere tanta violenza.}{}{}{}{qu1113 4}
+{238}{Peccato.  Ora che mi dici del mio addestramento?}{}{5}{}{244}{}
+{239}{Mi spiace che tu debba soffrire, ma vorrei il mio addestramento adesso.}{}{5}{}{244}{}
+{240}{E:}{}{5}{}{0}{}
+{241}{Okay.  Ma mi addestri ancora, vero?}{}{-4}{}{244}{}
+{242}{Io dispiace tu no contento. Tu addestra me lo stesso? Come tu detto?}{}{-4}{}{244}{}
+{243}{E:}{}{-4}{}{0}{}
+{244}{Addestramento?  Speravo che avresti cambiato idea.  Non c'è nient'altro che vorresti in cambio?}{Addestramento?  Speravo che avresti cambiato idea.  Non c'è nient'altro che vorresti in cambio?}{}{}{}{}
+{245}{Voglio l'addestramento che avevamo pattuito. Muoviti...}{}{5}{}{252}{}
+{246}{No.  Mi dispiace, ma voglio davvero diventare un Maestro delle armi da fuoco.}{}{5}{}{252}{}
+{247}{Non sopporto di vederti soffrire. Non sei costretto ad addestrarmi.}{}{5}{}{275}{gf 2289 1}
+{248}{E:}{}{5}{}{0}{}
+{249}{Voglio l'addestramento!}{}{-4}{}{252}{}
+{250}{Io no piace vedere te male. Fa niente. Io va via, niente addestramento.}{}{-4}{}{275}{gf 2289 1}
+{251}{E:}{}{-4}{}{0}{}
+{252}{[A malincuore]  Mostrami la tua arma.   Mirala contro quell'albero laggiù.  [Studia la tua postura, la presa e la mira apportando correzioni e dandoti diversi consigli]  Ora colpirai il tuo bersaglio indipendentemente dalla distanza.  Il nostro patto è completo.  Sei un Maestro delle armi da fuoco.}{[A malincuore]  Mostrami la tua arma.   Mirala contro quell'albero laggiù.  [Studia la tua postura, la presa e la mira apportando correzioni e dandoti diversi consigli]  Ora colpirai il tuo bersaglio indipendentemente dalla distanza.  Il nostro patto è completo.  Sei un Maestro delle armi da fuoco.}{}{}{}{tr13 3, rq2172, al-100, rp1020}
+{253}{Grazie.}{}{5}{}{259}{}
+{254}{"Un" Maestro delle Armi da Fuoco? No, io sono "IL" Maestro delle Armi da Fuoco!}{}{5}{}{}{co, fl 60}
+{255}{Grazie.  Perdonami per averti costretto a infrangere i tuoi voti.}{}{5}{}{259}{}
+{256}{Grazie.}{}{-4}{}{259}{}
+{257}{Io no "un" Maest'o... Io unico Maest'o!}{}{-4}{}{}{co, fl 60}
+{258}{Grazie.  Mi dispiace che non ti va di addestrarmi.  Ti fa triste.}{}{-4}{}{259}{}
+{259}{Ora lasciami.  Devo tornare all'Ordine e espiare ciò che è successo qui.}{Ora lasciami.  Devo tornare all'Ordine e espiare ciò che è successo qui.}{}{}{}{}
+{260}{Non hai fatto nulla di male!  Non dovresti aver bisogno di espiazione!}{}{5}{}{0}{gf 2289 1}
+{261}{Non è quello che farei io, ma a ciascuno il suo.}{}{5}{}{0}{gf 2289 1}
+{262}{Capisco. Prego che la tua penitenza sia breve.}{}{5}{}{0}{gf 2289 1}
+{263}{Sei solo un fanatico esagerato.  Farò prima a ucciderti...}{}{5}{}{}{co, fl 60}
+{264}{Addio.}{}{5}{}{0}{gf 2289 1}
+{265}{Tu non fai male!  Non serve menta tonica!}{}{-4}{}{0}{gf 2289 1}
+{266}{Okay pazzo.  È la tua vita...}{}{-4}{}{0}{gf 2289 1}
+{267}{Okay.  Mi dispiace che ti farai male.}{}{-4}{}{0}{gf 2289 1}
+{268}{Sei un folle!  Vuoi dolore?  Posso dartene un po' io!}{}{-4}{}{}{co, fl 60}
+{269}{Ciao-ciao.}{}{-4}{}{0}{gf 2289 1}
+{270}{[interrompendo il racconto...]  Hai anche solo una goccia di compassione in te!?!  Questa era una bambina!  Un'innocente!  Sei così pieno di morte da non provare nulla?  [si corregge]  Oh.  Perdonami.  Ti prego di perdonare il mio sfogo.}{[interrompendo il racconto...]  Hai anche solo una goccia di compassione in te!?!  Questa era una bambina!  Un'innocente!  Sei così pieno di morte da non provare nulla?  [si corregge]  Oh.  Perdonami.  Ti prego di perdonare il mio sfogo.}{}{}{}{}
+{271}{Stavi dicendo...}{}{5}{}{161}{}
+{272}{Scusa.  Non intendevo offenderti.  Prego, continua...}{}{5}{}{161}{}
+{273}{Solo detto cosa faceva io. No cosa brutta. Racconta ancora storia...}{}{-4}{}{161}{}
+{274}{Io dispiace. No voleva fare arrabbiare. Racconta di più di cosa successo?}{}{-4}{}{161}{}
+{275}{Oh, che Dio ti benedica!  Grazie per avermi aiutato a mantenere i miei voti!  Ecco.  Per mostrare la mia gratitudine, permettimi di farti un dono.  È qualcosa che ho conservato dal mio passato.  Questo fucile ti servirà bene.  Per favore, cerca di non usarlo con rabbia, ma solo per legittima difesa.  Grazie ancora.  Mi hai aiutato moltissimo.  Addio.}{Oh, che Dio ti benedica!  Grazie per avermi aiutato a mantenere i miei voti!  Ecco.  Per mostrare la mia gratitudine, permettimi di farti un dono.  È qualcosa che ho conservato dal mio passato.  Questo fucile ti servirà bene.  Per favore, cerca di non usarlo con rabbia, ma solo per legittima difesa.  Grazie ancora.  Mi hai aiutato moltissimo.  Addio.}{}{}{}{in -2022, fp}
+{276}{Wow, grazie.  È una bellissima arma.  Addio.}{}{5}{}{0}{al+100}
+{277}{Sei molto gentile.  Ti auguro il meglio.  Addio.}{}{5}{}{0}{al+100}
+{278}{Grazie.  Gran bella arma. Ciao ciao.}{}{-4}{}{0}{al+100}

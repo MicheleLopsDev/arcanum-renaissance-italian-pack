@@ -1,0 +1,13 @@
+{1}{Che diavolo vuoi?}{Che diavolo vuoi?}{}{}{}{}
+{2}{Sto cercando un uomo di nome Bullors...}{}{5}{}{5}{}
+{3}{Ehm... io cerca uomo chiamato Bullors...}{}{-4}{}{5}{}
+{5}{Beh, l'hai trovato, amico. Che vuoi dal vecchio Bullors?}{Beh, l'hai trovato, ragazza. Che vuoi dal vecchio Bullors?}{}{}{}{}
+{6}{Mi manda Heinrich Jenks...}{}{5}{}{9}{}
+{7}{Ehm... Jenks detto io deve trovare te...}{}{-4}{}{9}{}
+{9}{[Sibila, tirandoti più vicino.] Chiudi la bocca, ragazzo! Non dire quel nome ad alta voce, qui! Vuoi mandare all'aria tutta questa maledetta faccenda?}{[Sibila, tirandoti più vicino.] Chiudi la bocca, ragazza! Non dire quel nome ad alta voce, qui! Vuoi mandare all'aria tutta questa maledetta faccenda?}{}{}{}{}
+{10}{Scusate. Cosa dobbiamo fare qui?}{}{5}{}{13}{}
+{11}{Va bene. Cosa io fare ora?}{}{-4}{}{13}{}
+{13}{Beh, adesso ti infili in questa cassa qui e chiudi quel dannato becco! Questa cassa è diretta al magazzino del palazzo. Quando arrivi lì, trova le cucine e un uomo di nome Vernon. Ti dirà lui cosa c'è da fare dopo...}{Beh, adesso ti infili in questa cassa qui e chiudi quel dannato becco! Questa cassa è diretta al magazzino del palazzo. Quando arrivi lì, trova le cucine e un uomo di nome Vernon. Ti dirà lui cosa c'è da fare dopo...}{}{}{}{gf2223 1}
+{14}{Bene. Buona giornata a voi, signore...}{}{5}{}{}{lf1 1, fl 17}
+{15}{Va bene, Bullors! Io andare ora...}{}{-4}{}{}{lf1 1, fl 17}
+{17}{Buona fortuna, ragazzo. È un buon lavoro quello che stai facendo. Sei un vero patriota...}{Buona fortuna, ragazza. È un buon lavoro quello che stai facendo. Sei una vera patriota...}{}{}{}{}

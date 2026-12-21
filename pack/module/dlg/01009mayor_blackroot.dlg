@@ -1,0 +1,179 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Sono qui per conto di Re Praetor.}{}{5}{lf1 0, qu 1000 2}{30}{lf2 1}
+{3}{Ho deciso di trovare il vostro pugnale.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+{4}{Ho recuperato il vostro pugnale.}{}{5}{qb 1005 3, in 2002}{100}{}
+{5}{T:11}{}{5}{qu1005 4, re 41}{20}{}
+{6}{Vi prego, signore, non è mia intenzione offendere.}{}{5}{ch-9, re-40}{470}{re41}
+{7}{Pray-tor. Tassse.}{}{-4}{qu 1000 2}{360}{lf2 1}
+{8}{guurf.}{}{-4}{}{0}{}
+{9}{Chi sei?}{}{5}{re41, lf2 0}{400}{lf2 1}
+{10}{Non hai più protezione da Tarant, Sindaco.}{}{5}{qb1000 3, gv 1003 6}{200}{}
+{11}{Non ho ancora trovato il vostro pugnale.}{}{5}{qu 1005 2, ni2002}{20}{}
+{12}{Volevo che sapeste che ho le vostre tasse.}{}{5}{qb1000 3, in 5601, lf5 0}{140}{re -15}
+{13}{Non credo di aver capito bene, signore.}{}{5}{ch10, re-40}{490}{re50}
+{14}{E:}{}{5}{}{0}{}
+{20}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{21}{N:}{}{5}{}{0}{}
+{23}{Avete riconsiderato l'idea di darmi le tasse, per caso?}{}{5}{}{420}{re +5}
+{30}{Cosa vuoi?}{Cosa vuoi?}{}{}{}{}
+{31}{Sono qui per riscuotere le tasse che Radice Nera deve.}{}{5}{}{40}{lf 1 1}
+{32}{Non hai più protezione da Tarant, Sindaco.}{}{5}{gv 1003 6}{200}{}
+{33}{Credo che questo editoriale del giornale vi interesserà.}{}{5}{gv 1001 1, in 5201}{150}{}
+{34}{Volevo che sapeste che ho le vostre tasse.}{}{5}{in 5601}{140}{re -15}
+{35}{F:}{}{5}{}{0}{}
+{40}{Radice Nera è alleata con il Regno Unificato, ora. Riscuoto le tasse solo per Tarant.}{Radice Nera è alleata con il Regno Unificato, ora. Riscuoto le tasse solo per Tarant.}{}{}{}{gv 1001 1}
+{41}{Re Praetor non sarebbe d'accordo.}{}{5}{}{50}{}
+{42}{Riscuoterò queste tasse con ogni mezzo necessario.}{}{5}{}{50}{re -15}
+{50}{Non mi importa di Praetor né di voi, signore. Cumbria ci ha lasciati troppo a lungo a cavarcela da soli. Ora siamo sotto la protezione di Tarant.}{Non mi importa di Praetor né di voi, gentile signora. Cumbria ci ha lasciati troppo a lungo a cavarcela da soli. Ora siamo sotto la protezione di Tarant.}{}{}{}{}
+{51}{Permettetemi di dissentire.}{}{5}{}{300}{re -10}
+{52}{Quindi le guardie di Tarant mantengono sicuro Radice Nera?}{}{5}{}{60}{}
+{53}{Cosa si prova a essere il cagnolino di Tarant?}{}{5}{ps -7}{300}{re -15}
+{54}{Cosa si prova a essere il cagnolino di Tarant?}{}{5}{ps 8}{290}{re +10}
+{60}{Naturalmente. Hanno le loro procedure, ma hanno protetto la nostra bella cittadina nei limiti delle loro capacità.}{Naturalmente. Hanno le loro procedure, ma hanno protetto la nostra bella cittadina nei limiti delle loro capacità.}{}{}{}{}
+{61}{Nei limiti delle loro capacità? Che significa?}{}{5}{}{210}{}
+{62}{Sembrano deboli e privi di fegato.}{}{5}{ps 8}{70}{}
+{70}{Le guardie non possono arrestare nessuno senza prove, o almeno così dicono.}{Le guardie non possono arrestare nessuno senza prove, o almeno così dicono.}{}{}{}{}
+{71}{Che tipo di prove?}{}{5}{}{80}{}
+{72}{Non mi interessa il vostro pianto, signore. Le tasse?}{}{5}{}{310}{re -15}
+{73}{Di quali prove hanno bisogno quei testoni?}{}{5}{ps 8}{80}{}
+{80}{Dei ladri hanno rubato il mio distintivo d'ufficio, un pugnale cerimoniale d'argento. Se riesci a recuperarlo da loro, sarebbe tutta la prova di cui ho bisogno per farli arrestare.}{Dei ladri hanno rubato il mio distintivo d'ufficio, un pugnale cerimoniale d'argento. Se riesci a recuperarlo da loro, sarebbe tutta la prova di cui ho bisogno per farli arrestare.}{}{}{}{qu 1005 1}
+{81}{Accetto la vostra missione, buon uomo.}{}{5}{}{90}{qu 1005 2}
+{82}{Non ho alcun interesse per le vostre meschine preoccupazioni.}{}{5}{}{0}{re -10, fl 1020}
+{83}{Dovrò riflettere a lungo su questo. Buona giornata.}{}{5}{}{0}{}
+{84}{Casualmente, ho già recuperato il vostro pugnale.}{}{5}{in 2002}{100}{}
+{90}{È noto che i ladri si aggirano da qualche parte vicino alla periferia della città. Credo che il loro capo sia un elfo di nome D'ak Taan. Buona fortuna, signore.}{È noto che i ladri si aggirano da qualche parte vicino alla periferia della città. Credo che il loro capo sia un elfo di nome D'ak Taan. Buona fortuna, signora.}{}{}{}{}
+{91}{E:}{}{5}{}{0}{}
+{100}{Eccellente. Datemelo e farò arrestare subito i ladri.}{Eccellente. Datemelo e farò arrestare subito i ladri.}{}{}{}{}
+{101}{Le tue guardie non riescono nemmeno a proteggerti dai piccoli ladri.}{}{5}{}{110}{}
+{102}{Eccolo qui.}{}{5}{}{430}{qu 1005 4, in 2002}
+{103}{Non finché non avrete riconsiderato le vostre alleanze.}{}{5}{ch 13}{340}{}
+{110}{Il tuo punto è condivisibile, ma cosa vorresti che facessi?}{Il tuo punto è condivisibile, ma cosa vorresti che facessi?}{}{}{}{}
+{111}{Datemi le tasse e schieratevi con Cumbria.}{}{5}{}{120}{}
+{112}{Fate sempre la parte dell'inetto zuccone, stolto?}{}{5}{}{0}{fl 1010, co}
+{120}{Accetto la tua proposta, se mi riporti il pugnale cerimoniale.}{Accetto la tua proposta, se mi riporti il pugnale cerimoniale.}{}{}{}{}
+{121}{Ecco il vostro pugnale, signore.}{}{5}{}{130}{gf 1000 1, qu 1005 4, qu 1000 3, in -5601, in 2002, lf5 1}
+{122}{È quel maledetto pugnale l'unica cosa a cui pensate?}{}{5}{ch 13}{350}{re - 5}
+{130}{Grazie @pcname@. La tua ingegnosità mi sbalordisce.}{Grazie @pcname@. La tua ingegnosità mi sbalordisce.}{}{}{}{}
+{131}{A:}{}{5}{}{0}{}
+{132}{E:}{}{5}{}{0}{}
+{140}{Cosa?! Ladro!}{Cosa?! Ladro!}{}{}{}{}
+{141}{Calmatevi, ho una proposta per voi.}{}{5}{}{230}{}
+{142}{Credo che tu muoia adesso.}{}{5}{}{0}{co}
+{150}{Cosa ti porta a credere che la cosa mi interesserebbe?}{Cosa ti porta a credere che la cosa mi interesserebbe?}{}{}{}{}
+{151}{Descrive in dettaglio le attuali difficoltà tra Caladon e Tarant.}{}{5}{}{160}{}
+{152}{Mio errore. Buona giornata.}{}{5}{}{0}{}
+{160}{Capisco.}{Capisco.}{}{}{}{}
+{161}{Esorta Tarant a dichiarare guerra a Caladon.}{}{5}{}{170}{}
+{170}{Cosa? Il Regno Unito invaderebbe Caladon per annetterla?}{Cosa? Il Regno Unito invaderebbe Caladon per annetterla?}{}{}{}{}
+{171}{Evidentemente non vuoi avere nulla a che fare con questo conflitto imminente.}{}{5}{ps -6}{0}{fl 1000, re -10}
+{172}{Evidentemente non vuoi avere nulla a che fare con questo conflitto imminente.}{}{5}{ps 8}{180}{}
+{173}{Questo editoriale è opera di un giornalista rispettato.}{}{5}{ps -7}{280}{}
+{180}{Questo è disastroso! Non avremmo mai dovuto lasciare la protezione di Cumbria!}{Questo è disastroso! Non avremmo mai dovuto lasciare la protezione di Cumbria!}{}{}{}{}
+{181}{Datemi le tasse e potrete riavere quella protezione.}{}{5}{}{190}{}
+{190}{Ma certamente! Vi prego, porgete i miei omaggi insieme alle tasse... e forse il vecchio Praetor non ha bisogno di sapere di tutta questa faccenda tarantiana?}{Ma certamente! Vi prego, porgete i miei omaggi insieme alle tasse... e forse il vecchio Praetor non ha bisogno di sapere di tutta questa faccenda tarantiana?}{}{}{}{qu 1000 3, in -5601}
+{191}{Naturalmente. È stato un piacere fare affari. Buona giornata.}{}{5}{}{0}{}
+{200}{Che intendi?}{Che intendi?}{}{}{}{}
+{201}{Tutte le guardie sono morte. Le tasse verranno pagate. Ora.}{}{5}{}{190}{}
+{210}{Beh, ci sono certe regole di decenza, sai, probabile causa e prove di illeciti per così dire.}{Beh, ci sono certe regole di decenza, sai, probabile causa e prove di illeciti per così dire.}{}{}{}{}
+{211}{C'è qualche difficoltà che non possono affrontare?}{}{5}{}{220}{}
+{212}{E:}{}{5}{}{0}{}
+{220}{Sono sicuro che risolveranno il nostro problema di furti a tempo debito.}{Sono sicuro che risolveranno il nostro problema di furti a tempo debito.}{}{}{}{}
+{221}{Perché adesso non è il momento?}{}{5}{}{70}{}
+{222}{Risolverò qualsiasi problema di furto possiate avere.}{}{5}{}{80}{}
+{223}{E:}{}{5}{}{0}{}
+{230}{Quale tua proposta potrebbe mai interessarmi?}{Quale tua proposta potrebbe mai interessarmi?}{}{}{}{}
+{231}{Posso rubare le tasse ogni anno o potete pagare di vostra spontanea volontà.}{}{5}{}{240}{}
+{240}{Cane! Dovrei ordinare alle guardie di trafiggervi!}{Cane! Dovrei ordinare alle guardie di trafiggervi!}{}{}{}{}
+{241}{Le tue guardie non riescono nemmeno a proteggerti dai piccoli ladri.}{}{5}{}{250}{}
+{250}{C'è del vero nel tuo argomento, scellerato. Quale linea d'azione proponi?}{C'è del vero nel tuo argomento, scellerato. Quale linea d'azione proponi?}{}{}{}{}
+{251}{La tua alleanza dovrebbe tornare a essere con Cumbria.}{}{5}{}{260}{}
+{260}{Perbacco, credo che abbiate ragione, signore. Ai cani questi fannulloni tarantiani, eh?}{Perbacco, credo che abbiate ragione, signora. Ai cani questi fannulloni tarantiani, eh?}{}{}{}{gf 1000 1}
+{261}{Concordo pienamente.}{}{5}{}{270}{}
+{270}{Per favore, portate i miei saluti insieme alle tasse... e forse il vecchio Praetor non ha bisogno di sapere di tutta questa situazione di Tarant?}{Per favore, portate i miei saluti insieme alle tasse... e forse il vecchio Praetor non ha bisogno di sapere di tutta questa situazione di Tarant?}{}{}{}{}
+{271}{Naturalmente. È stato un piacere fare affari. Buona giornata.}{}{5}{}{0}{}
+{280}{Mi prendete per uno sciocco? Questi sono i vaneggiamenti di un giornalista scandalistico!}{Mi prendete per uno sciocco? Questi sono i vaneggiamenti di un giornalista scandalistico!}{}{}{}{}
+{281}{Ero giusto a Tarant e si stanno preparando alla guerra.}{}{5}{}{180}{}
+{282}{Hai ragione. Scusa per il disturbo.}{}{5}{}{0}{}
+{290}{Il tuo ingegno ti serve bene, compare. Il tuo tranello non funzionerà, però, dato che siamo soddisfatti del nostro attuale accordo con Tarant.}{Il tuo ingegno ti serve bene, signora. Il tuo tranello non funzionerà, però, dato che siamo soddisfatti del nostro attuale accordo con Tarant.}{}{}{}{}
+{291}{Quindi non avete lamentele sulle guardie tarantiane?}{}{5}{}{60}{}
+{292}{E:}{}{5}{}{0}{}
+{300}{Faresti bene a frenare la lingua. Ho poca pazienza per i vaniloqui degli sciocchi.}{Faresti bene a frenare la lingua. Ho poca pazienza per i vaniloqui degli sciocchi.}{}{}{}{}
+{301}{Quindi non avete lamentele sulle guardie tarantiane?}{}{5}{}{60}{}
+{302}{Ho poca pazienza per i fautori di stolti rimasti in vita, sciocco.}{}{5}{}{0}{fl 1010, co}
+{303}{E:}{}{5}{}{0}{}
+{310}{Brutto figlio di una capra senza madre!}{Brutta sgualdrina da due soldi!}{}{}{}{}
+{311}{Vi prego di perdonare la mia trasgressione, signore.}{}{5}{}{320}{re +5}
+{312}{Esigo soddisfazione, signore! [Lo schiaffeggia.]}{}{5}{}{0}{}
+{320}{Misurate le parole, signore. E potete dire a Praetor che le tasse vanno a Tarant ora e in futuro.}{Misurate le parole, signora. E potete dire a Praetor che le tasse vanno a Tarant ora e in futuro.}{}{}{}{}
+{321}{Quindi non avete problemi a essere sorvegliati da Tarant?}{}{5}{}{330}{}
+{322}{Le tasse dovranno essere estratte dal tuo cadavere sventrato.}{}{5}{}{0}{fl 1010, co}
+{330}{Sono sicuro che risolveranno il nostro problema di furti a tempo debito.}{Sono sicuro che risolveranno il nostro problema di furti a tempo debito.}{}{}{}{}
+{331}{Risolverò qualsiasi problema di furto possiate avere.}{}{5}{}{80}{}
+{332}{E:}{}{5}{}{0}{}
+{340}{Perché dovrei fare una cosa del genere?}{Perché dovrei fare una cosa del genere?}{}{}{}{}
+{341}{Le guardie non recupererebbero nemmeno il pugnale per te.}{}{5}{}{110}{}
+{342}{F:}{}{5}{}{0}{}
+{350}{È un simbolo della mia carica, signore. E badate che la vostra arguzia sta svanendo.}{È un simbolo della mia carica, signorina. E badate che la vostra arguzia sta svanendo.}{}{}{}{}
+{351}{Ecco il vostro pugnale, signore.}{}{5}{}{130}{gf 1000 1, qu 1005 4, qu 1000 3, in -5601, in 2002}
+{352}{E:}{}{5}{}{0}{}
+{353}{Allora il mio coltello parlerà per me!}{}{5}{}{0}{co}
+{360}{Praetor ha mandato uno dei suoi consiglieri, vedo. Ma Radice Nera è alleata con il Regno Unito adesso. Riscuoto le tasse solo per Tarant.}{Praetor ha mandato uno dei suoi consiglieri, vedo. Ma Radice Nera è alleata con il Regno Unito adesso. Riscuoto le tasse solo per Tarant.}{}{}{}{}
+{361}{Io pija tasse.}{}{-4}{}{}{re -10, fl 370}
+{362}{snork}{}{-4}{}{0}{}
+{363}{Guardie morte. Dai tasse.}{}{-4}{gv 1003 6}{380}{}
+{370}{Sì, sono sicuro che lo farai. Vattene, imbecille.}{Sì, sono sicuro che lo farai. Vattene, imbecille.}{}{}{}{}
+{380}{Per gli dèi! Ecco, prendetele. Vi prego, non fatemi del male, farò tutto ciò che volete.}{Per gli dèi! Ecco, prendetele. Vi prego, non fatemi del male, farò tutto ciò che volete.}{}{}{}{}
+{381}{Grazie. Tornare da Cumbee-a?}{}{-4}{}{0}{fl 390}
+{382}{Tu morto. Adesso.}{}{-4}{}{0}{co}
+{390}{Sì, sì, qualsiasi cosa. Per favore, vattene.}{Sì, sì, qualsiasi cosa. Per favore, vattene.}{}{}{}{gf 1000 1}
+{400}{Sono il sindaco di Radice Nera. E voi, se posso chiedere, chi siete?}{Sono il sindaco di Radice Nera. E voi, se posso chiedere, chi siete?}{}{}{}{lf2 1}
+{401}{Sono @pcname@. Avreste del lavoro per me?}{}{5}{qu 1000 0}{410}{}
+{402}{Sono @pcname@. Avreste del lavoro per me?}{}{5}{qu 1000 1}{410}{}
+{403}{Sono qui per conto di Re Praetor.}{}{5}{qu 1000 2, lf1 0}{30}{lf2 1}
+{404}{Ho deciso di trovare il vostro pugnale.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+{405}{Ho recuperato il vostro pugnale.}{}{5}{qu 1005 2, in 2002}{100}{}
+{406}{E:}{}{5}{}{0}{}
+{407}{Sono l'ultima persona che vedrai mai, idiota.}{}{5}{}{0}{fl 1010, co}
+{410}{Per ora no. Forse potreste tornare a trovarmi più tardi.}{Per ora no. Forse potreste tornare a trovarmi più tardi.}{}{}{}{}
+{411}{E:}{}{5}{}{0}{}
+{420}{Ah ah! Siete un tipo divertente. Ma la risposta resta no.}{Ah ah! Siete una donna divertente. Ma la risposta resta no.}{}{}{}{}
+{421}{Buona giornata, allora.}{}{5}{}{0}{}
+{422}{Peccato, devo sventrarti adesso.}{}{5}{}{0}{fl 1010, co}
+{430}{Molte grazie, signore. Permettetemi di compensarvi per i vostri problemi.}{Molte grazie, signora. Permettetemi di compensarvi per i vostri problemi.}{}{}{}{}
+{431}{Il pagamento delle tasse sarebbe già un compenso sufficiente.}{}{5}{}{440}{}
+{432}{200 monete mi andrebbero benissimo.}{}{5}{ha 13}{460}{}
+{440}{Temo di non potervi accontentare. Le tasse vanno a Tarant, ma ecco 100 monete per voi.}{Temo di non potervi accontentare. Le tasse vanno a Tarant, ma ecco 100 monete per voi.}{}{}{}{$$100}
+{441}{Senza le tue guardie non mi negheresti le tasse.}{}{5}{}{450}{re -15}
+{442}{Le tue guardie non possono impedirmi di rubare le tasse.}{}{5}{}{450}{re -15}
+{443}{Grazie, buona giornata.}{}{5}{}{0}{}
+{450}{Può darsi, ma non hai la capacità necessaria per sostenere le tue minacce, quindi non lo sapremo mai, vero? Ora togli la tua vile presenza da me.}{Può darsi, ma non hai la capacità necessaria per sostenere le tue minacce, quindi non lo sapremo mai, vero? Ora togli la tua vile presenza da me.}{}{}{}{}
+{451}{Suppongo che possiate stare tranquilli allora. Buona giornata.}{}{5}{}{0}{}
+{460}{200 monete, dunque. Vi ringrazio per il vostro aiuto, signore.}{200 monete, dunque. Vi ringrazio per il vostro aiuto, signora.}{}{}{}{$$200}
+{461}{A:}{}{5}{}{0}{}
+{470}{Sì, sì, immagino che tu non possa farci niente se sei fatto così. Cosa posso fare per te?}{Sì, sì, immagino che tu non possa farci niente se sei fatto così. Cosa posso fare per te?}{}{}{}{}
+{471}{Sono qui per conto di Re Praetor.}{}{5}{lf1 0, qu 1000 2}{30}{lf2 1}
+{472}{Ho deciso di trovare il vostro pugnale.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+{473}{Ho recuperato il vostro pugnale.}{}{5}{qu 1005 3, in 2002}{100}{}
+{474}{T:11}{}{5}{qu1005 4, re 41}{20}{}
+{476}{Pray-tor. Tassse.}{}{-4}{qu 1000 2}{360}{}
+{477}{guurf.}{}{-4}{}{0}{}
+{478}{Chi sei?}{}{5}{lf2 0}{400}{lf2 1}
+{479}{Non hai più protezione da Tarant, Sindaco.}{}{5}{lf5 0, qb1000 3, gv 1003 6}{200}{}
+{480}{Non ho ancora trovato il vostro pugnale.}{}{5}{qu 1005 2}{20}{}
+{481}{Volevo che sapeste che ho le vostre tasse.}{}{5}{qb1000 3, in 5601, lf5 0}{140}{re -15}
+{482}{E:}{}{5}{}{0}{}
+{490}{Sì, sì, immagino che tu non possa farci niente se sei fatto così. Cosa posso fare per te?}{Sì, sì, immagino che tu non possa farci niente se sei fatto così. Cosa posso fare per te?}{}{}{}{}
+{491}{Sono qui per conto di Re Praetor.}{}{5}{lf1 0, qu 1000 2}{30}{lf2 1}
+{492}{Ho deciso di trovare il vostro pugnale.}{}{5}{qu 1005 1}{90}{qu 1005 2}
+{493}{Ho recuperato il vostro pugnale.}{}{5}{qu 1005 3, in 2002}{100}{}
+{494}{T:11}{}{5}{qu1005 4, re 41}{20}{}
+{496}{Pray-tor. Tassse.}{}{-4}{qu 1000 2}{360}{}
+{497}{guurf.}{}{-4}{}{0}{}
+{498}{Chi sei?}{}{5}{lf2 0}{400}{lf2 1}
+{499}{Non hai più protezione da Tarant, Sindaco.}{}{5}{lf5 0, qb1000 3, gv 1003 6}{200}{}
+{500}{Non ho ancora trovato il vostro pugnale.}{}{5}{qu 1005 2}{20}{}
+{501}{Volevo che sapeste che ho le vostre tasse.}{}{5}{qb1000 3, in 5601}{140}{re -15}
+{502}{E:}{}{5}{}{0}{}
+{1000}{Mi prendete per uno sciocco? Questi sono i vaneggiamenti di un giornalista scandalistico! Lasciatemi in pace.}{Mi prendete per uno sciocco? Questi sono i vaneggiamenti di un giornalista scandalistico! Lasciatemi in pace.}{}{}{}{}
+{1010}{Cane di Cumbria! Muori!}{Sgualdrina di Cumbria! Muori!}{}{}{}{}
+{1020}{Sparite dalla mia vista, idiota!}{Sparite dalla mia vista, idiota!}{}{}{}{}

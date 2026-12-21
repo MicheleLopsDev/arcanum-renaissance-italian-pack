@@ -1,0 +1,280 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Mi scusi. E lei chi sarebbe, signore?}{}{5}{re 41,me 0, lf2 0}{16}{}
+{3}{Lukan il Senzajuonno. Potreste concedermi un momento?}{}{5}{re 41, me 1, lf2 0}{26}{}
+{4}{Solo di passaggio... ho già pagato il mio pedaggio...}{}{5}{re 41, lf2 1}{}{fl 142}
+{5}{Cosa ho fatto per offenderti? Permettimi di fare ammenda...}{}{5}{re -40}{383}{re +10}
+{6}{Hai insultato la persona sbagliata. Il prezzo sarà la tua vita.}{}{5}{re -40}{}{re -10, co, fl 131}
+{7}{Io non intelligente.}{}{-4}{me 0}{326}{}
+{8}{Ehi! Ladro che parla strano! Io vuole parlare!}{}{-4}{me 1}{329}{}
+{10}{Io spiaccica tua testa così parole stupide smette di uscire.}{}{-4}{re -40}{}{re -10, co, fl 131}
+{11}{E:}{}{1}{}{0}{}
+{16}{Chi sono? CHI SONO? Io sono Lukan! Lukan Senzaspirito! Ovunque io vaghi, le masse tremabblano in perturbosità e trepidunzione! Osi fingere di non riconoscermi?}{Chi sono? CHI SONO? Io sono Lukan! Lukan Senzaspirito! Ovunque io vaghi, le masse tremabblano in perturbosità e trepidunzione! Osi fingere di non riconoscermi?}{}{}{}{}
+{17}{Oh, sì! Ora capisco... vi prego di perdonare la mancanza di rispetto, Lukan...}{}{5}{}{43}{}
+{18}{Tu e la tua scalcagnata banda di idioti avete abusato fin troppo della nostra ospitalità.}{}{5}{}{}{co, fl 137}
+{19}{Senzaspirito. Decisamente appropriato, direi...}{}{5}{lf1 0}{50}{lf1 1}
+{20}{Devo attraversare il ponte, signor Senzajuonno...}{}{5}{}{86}{}
+{21}{E:}{}{5}{}{0}{}
+{26}{Che cosa vuoi? Lukan ha ben poco tempo per questioni tanto tartufesche...}{Che cosa vuoi? Lukan ha ben poco tempo per questioni tanto tartufesche...}{}{}{}{}
+{27}{Sarei onorato di sentir parlare di VOI, Lukan...}{}{5}{}{57}{}
+{28}{Devo attraversare questo ponte, Lukan.}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0}{86}{}
+{29}{Ripetimi la tua proposta riguardo ai materiali per il ponte...}{}{5}{qu1033 1}{119}{}
+{30}{Ho ancora intenzione di distruggere i materiali del ponte.}{}{5}{qu1033 2, gf1014 0}{}{fl 135}
+{31}{Ho distrutto i materiali della parte inferiore del ponte.}{}{5}{qu1033 2, gf1014 1}{302}{}
+{32}{Sono venuto a pagare la tassa su cui ci siamo accordati...}{}{5}{lf3 0, lf4 1}{290}{}
+{33}{Sono venuto a pagare la tassa su cui ci siamo accordati...}{}{5}{lf3 1, lf4 0}{296}{}
+{34}{Credo sia ora che io tolga il disturbo.}{}{5}{}{0}{}
+{43}{Hai il mio perdono, mio complicativo complice...}{Hai il mio perdono, mio complicativo complice...}{}{}{}{}
+{44}{Ehm, non intendevi 'compiacente'?}{}{5}{}{78}{}
+{45}{Lukan è generoso. Senzajuonno... un nome così descrittivo...}{}{5}{lf1 0}{50}{lf1 1}
+{46}{La mia pazienza con la vostra dolorosa idiozia è giunta al termine.}{}{5}{}{}{co, fl 137}
+{47}{Desidero attraversare questo ponte, buon signore.}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0}{86}{}
+{48}{Torniamo a questioni più urgenti...}{}{5}{}{26}{}
+{50}{Sì, non trovi? Me l'hanno dato i miei due veementuosi compagni. Senzaspirito, capisci! Senza umorismo! Senza risate! La mia irascibanalità è ineguagliata!}{Sì, non trovi? Me l'hanno dato i miei due veementuosi compagni. Senzaspirito, capisci! Senza umorismo! Senza risate! La mia irascibanalità è ineguagliata!}{}{}{}{}
+{51}{Sì. Sei davvero privo di spirito, Lukan.}{}{5}{}{57}{}
+{52}{Dove hai raccattato questi tipi?}{}{5}{}{70}{}
+{53}{Interessante. Senta, devo attraversare il ponte...}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{54}{Tutta questa situazione è inutile. Sono qui per giustiziarti.}{}{5}{}{}{co, fl 137}
+{55}{Torniamo a questioni più urgenti...}{}{5}{}{26}{}
+{57}{Grazie infinite. Con commenti del genere posso quasi perdonare la tua zotichità.}{Grazie infinite. Con commenti del genere posso quasi perdonare la tua zotichità.}{}{}{}{}
+{58}{E i vostri temibili amici? Dove li avete incontrati?}{}{5}{}{70}{}
+{59}{Sono davvero felice. Ora, riguardo all'attraversare questo ponte...}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{60}{La tua vocabolarietà... Santo cielo! Adesso lo sto facendo ANCH'IO...}{}{5}{}{64}{}
+{61}{Senzaspirito. Non ho mai sentito un nome più calzante...}{}{5}{lf1 0}{50}{lf1 1}
+{62}{Torniamo a questioni più urgenti...}{}{5}{}{26}{}
+{64}{Non è insolito che la mia eloquentologia contagi chi mi circonda... un'oralizzazione pari alla mia è quasi preterlaterale nella sua unicità...}{Non è insolito che la mia eloquentologia contagi chi mi circonda... un'oralizzazione pari alla mia è quasi preterlaterale nella sua unicità...}{}{}{}{}
+{65}{Ehm... ti prego, non ce la faccio più.}{}{5}{}{78}{}
+{66}{Ho davvero bisogno di attraversare questo ponte.}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{67}{Credo che Senzajuonno sia davvero definitivo riguardo alla vostra natura...}{}{5}{lf1 0}{50}{lf1 1}
+{68}{Torniamo a questioni più urgenti...}{}{5}{}{26}{}
+{70}{All'università, dove rimasi disincantolato dalla monotonia della vita strutturata e accamediale. Naturalmente, questi gentiluomini erano cuochi alla mensa... ma condividevamo tutti un odio comune per l'autorità e per una paga onesta...}{All'università, dove rimasi disincantolato dalla monotonia della vita strutturata e accamediale. Naturalmente, questi gentiluomini erano cuochi alla mensa... ma condividevamo tutti un odio comune per l'autorità e per una paga onesta...}{}{}{}{}
+{71}{Università. Ah. Avrei dovuto immaginarlo...}{}{5}{}{73}{}
+{73}{Sì, ma la mia mente ha superato i loro insegnamenti subterranei! Non mi sono piegato al volere della tirannulocità! E così è nato Lukan Senzaspirito, ladro straordinello! Il Flagello di Tristi Colline e oltre!}{Sì, ma la mia mente ha superato i loro insegnamenti subterranei! Non mi sono piegato al volere della tirannulocità! E così è nato Lukan Senzaspirito, ladro straordinello! Il Flagello di Tristi Colline e oltre!}{}{}{}{}
+{74}{Che storiella impareggiabile! Ora devo davvero passare oltre...}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{75}{Ora basta. Sei il candidato ideale per farti spaccare il cranio oggi.}{}{5}{}{}{co, fl 137}
+{76}{Torniamo a questioni più urgenti...}{}{5}{}{26}{}
+{78}{State forse mettendo in dubbio la validizione della mia verbostità?}{State forse mettendo in dubbio la validizione della mia verbostità?}{}{}{}{}
+{79}{Mai, mai. Riguardo all'attraversare questo ponte...}{}{5}{lf3 0, lf4 0, lf11 0, lf5 0, gf1014 0}{86}{}
+{80}{E i vostri temibili amici? Dove li avete incontrati?}{}{5}{}{70}{}
+{81}{Senzaspirito. Non ho mai sentito un nome più calzante...}{}{5}{lf1 0}{50}{lf1 1}
+{82}{Torniamo a questioni più urgenti...}{}{5}{}{26}{}
+{86}{Ah sì, il ponte... questa è tutta un'altra faccenda. Vedete, i miei amici ed io abbiamo trovato avvantaggevole esigere dai viandanti un modesto pedaggio per l'uso del nostro ponte... potete star certi che i fondi sono benefiscali per il nostro piccolo gruppo qui...}{Ah sì, il ponte... questa è tutta un'altra faccenda. Vedete, i miei amici ed io abbiamo trovato avvantaggevole esigere dai viandanti un modesto pedaggio per l'uso del nostro ponte... potete star certi che i fondi sono benefiscali per il nostro piccolo gruppo qui...}{}{}{}{gf2363 1}
+{87}{Certamente. Capisco perfettamente. A quanto ammonta la tariffa?}{}{5}{}{96}{}
+{88}{Forse c'è un modo in cui potremmo aggirare la tariffa?}{}{5}{qu1032 2}{127}{}
+{89}{Forse c'è un modo in cui potremmo aggirare la tariffa?}{}{5}{qb1032 1}{107}{}
+{90}{Mh. Forse posso persuadervi del contrario...}{}{5}{ps 4}{151}{}
+{91}{Mh. Forse posso persuadervi del contrario...}{}{5}{ps -3}{144}{}
+{92}{Sono certo che sarebbe molto più semplice uccidervi tutti.}{}{5}{}{}{co, fl 131}
+{93}{E:}{}{5}{}{0}{}
+{96}{Una somma microcosmica... appena 1000 monete d'oro! Un'inezia per una persona così esperta del mondo come voi!}{Una somma microcosmica... appena 1000 monete d'oro! Un'inezia per una persona così esperta del mondo come voi!}{}{}{}{lf4 1, lf3 0}
+{97}{È un po' salata, ma gli affari son affari. Eccovi servito...}{}{5}{$$1000}{139}{$$ -1000}
+{98}{Me ne vado adesso e tornerò quando avrò i fondi disponibili.}{}{5}{$$-999}{}{fl 133}
+{99}{Forse c'è un modo in cui potremmo aggirare la tariffa?}{}{5}{qu1032 2}{127}{}
+{100}{Forse c'è un modo in cui potremmo aggirare la tariffa?}{}{5}{qb1032 1}{107}{}
+{101}{Mh. Forse posso persuadervi del contrario...}{}{5}{ps 4}{151}{}
+{102}{Mh. Forse posso persuadervi del contrario...}{}{5}{ps -3}{144}{}
+{103}{Preferirei risparmiare la tariffa e infilzare tutti voi.}{}{5}{}{}{co, fl 137}
+{104}{E:}{}{5}{}{0}{}
+{107}{Forse, forse... ci sarebbe qualcosa che potreste fare per me. Sembra che la mia reputazione qui in città sia cresciuta in modo espositivo... ho problemi ad agire senza la, ehm, costante attenzione del connestabile locale...}{Forse, forse... ci sarebbe qualcosa che potreste fare per me. Sembra che la mia reputazione qui in città sia cresciuta in modo espositivo... ho problemi ad agire senza la, ehm, costante attenzione del connestabile locale...}{}{}{}{}
+{108}{Capisco. Come potrei essere d'aiuto?}{}{5}{}{112}{}
+{109}{Direi che avrete presto bisogno delle cure di un chirurgo.}{}{5}{}{}{co, fl 137}
+{110}{E:}{}{5}{}{0}{}
+{112}{La gente del posto non sembra apprezzare il pedaggio che riscuoto qui... sono andati a iniziare i preparativi per un altro ponte a sud di qui. Se ci fosse modo di far implodere i loro sforzi, te ne sarei grato... potremmo persino nominarti membro onoristico della nostra banda...}{La gente del posto non sembra apprezzare il pedaggio che riscuoto qui... sono andati a iniziare i preparativi per un altro ponte a sud di qui. Se ci fosse modo di far implodere i loro sforzi, te ne sarei grato... potremmo persino nominarti membro onoristico della nostra banda...}{}{}{}{}
+{113}{Come si farebbe, esattamente, a IMPEDIRE le loro attività?}{}{5}{}{119}{}
+{114}{Forse pagherò la tassa... quanto era di nuovo?}{}{5}{}{96}{}
+{115}{Credo di essere più dell'umore di vedervi sventrare...}{}{5}{}{}{co, fl 131}
+{116}{E:}{}{5}{}{0}{}
+{119}{Le Tristi Colline hanno ricevuto di recente una spedizione di materiali da costruzione... legname e roba varia. Si trovano proprio accanto al ponte. Se vi limitate a distruggerli, vi abbuonerò il pedaggio...}{Le Tristi Colline hanno ricevuto di recente una spedizione di materiali da costruzione... legname e roba varia. Si trovano proprio accanto al ponte. Se vi limitate a distruggerli, vi abbuonerò il pedaggio...}{}{}{}{qu1033 1}
+{120}{Lo farò e tornerò.}{}{5}{gf1014 0}{0}{lf5 1, qu1033 2}
+{121}{L'ho già fatto.}{}{5}{gf1014 1}{302}{}
+{122}{Preferisco pagare il pedaggio, credo. Quanto era?}{}{5}{}{96}{}
+{123}{Una proposta interessante. Farò pratica su di voi.}{}{5}{}{}{co, fl 137}
+{124}{E:}{}{5}{}{0}{}
+{127}{Forse ci sarebbe stato, se non sapessi già che sei in collisione con il conestabile. Credo ti convenga andartene subito, o i miei colleghi ti manderanno nel fiume legato all'estremità pesante di una macina da mulino...}{Forse ci sarebbe stato, se non sapessi già che sei in collisione con il conestabile. Credo ti convenga andartene subito, o i miei colleghi ti manderanno nel fiume legato all'estremità pesante di una macina da mulino...}{}{}{}{}
+{128}{Capisco. Allora vi lascio.}{}{5}{}{0}{}
+{129}{Ugggh... siamo in COLLUSIONE, idiota farneticante.}{}{5}{}{}{co, fl 131}
+{131}{Osi deridere Lukan Senzaspirito? Farai una morte escrucibilitante! All'attacco!}{Osi deridere Lukan Senzaspirito? Farai una morte escrucibilitante! All'attacco!}{}{}{}{}
+{133}{Non vedo l'ora di rivedervi allora...}{Non vedo l'ora di rivedervi allora...}{}{}{}{}
+{135}{Allora? Smettila di farmi perdere tempo e fallo! Se il conestabile ti vede gironzolare diventerà sospetticoso! Sbrigati!}{Allora? Smettila di farmi perdere tempo e fallo! Se il conestabile ti vede gironzolare diventerà sospetticoso! Sbrigati!}{}{}{}{}
+{137}{Hai commesso un errore inedibile, amico mio. Ti abbandono al tuo destino. All'attacco!}{Hai commesso un errore inedibile, amico mio. Ti abbandono al tuo destino. All'attacco!}{}{}{}{}
+{139}{Grazie. Hai fatto una scelta intelligibile, amico mio... hai via libera. Ecco, prendi questa chiave... [Ti porge una chiave.]}{Grazie. Hai fatto una scelta intelligibile, amico mio... hai via libera. Ecco, prendi questa chiave... [Ti porge una chiave.]}{}{}{}{lf2 1, in -4402}
+{140}{È stato un piacere fare affari con voi...}{}{5}{}{0}{}
+{142}{Ah sì... sentitevi libero di attraversare quando volete...}{Ah sì... sentitevi libero di attraversare quando volete...}{}{}{}{}
+{144}{Ne dubito fortemente, amico mio.}{Ne dubito fortemente, amico mio.}{}{}{}{}
+{145}{Immagino di no. Forse pagherò semplicemente la tassa. Quanto è?}{}{5}{}{96}{}
+{146}{C'è un modo per aggirare questa tassa?}{}{5}{qu1032 2}{127}{}
+{147}{C'è un modo per aggirare questa tassa?}{}{5}{qb1032 1}{107}{}
+{148}{Semplifichiamo le cose. Vi ammazzerò invece.}{}{5}{}{}{co, fl 137}
+{149}{E:}{}{5}{}{0}{}
+{151}{Davvero? Cosa potreste mai dirmi che mi farebbe cambiare idea riguardo all'estorcervi denaro?}{Davvero? Cosa potreste mai dirmi che mi farebbe cambiare idea riguardo all'estorcervi denaro?}{}{}{}{}
+{152}{Ehhh... anch'io sono un ladro. Condividiamo lo stesso legame.}{}{5}{}{156}{}
+{153}{Vediamo... se non vi fate da parte, smetterete di respirare.}{}{5}{}{}{co, fl 137}
+{154}{E:}{}{5}{}{0}{}
+{156}{È un dato di fatto? Non mi sembrate granché come ladro. Vi farei passare per un turista, o per un aristocratico. Niente a che vedere con i degenerati in cui mi accompagno di solito... forse fareste meglio a sganciare il pedaggio.}{È un dato di fatto? Non mi sembrate granché come ladro. Vi farei passare per un turista, o per un aristocratico. Niente a che vedere con i degenerati in cui mi accompagno di solito... forse fareste meglio a sganciare il pedaggio.}{}{}{}{}
+{157}{Questo è il mio travestimento. Mi fingo uno straniero...}{}{5}{}{162}{lc1 0}
+{158}{Forse non vedete un VERO ladro da bel pezzo.}{}{5}{}{232}{}
+{159}{Forse avete ragione. Quanto era quella cifra?}{}{5}{}{290}{}
+{160}{Mi dispiace... pare che abbia sopravvalutato le vostre facoltà percettive.}{}{5}{}{286}{}
+{161}{E:}{}{5}{}{0}{}
+{162}{Immagino sia possibile... Il vostro abbigliamento sembra alquanto dimesso. Hmmm. Se siete un ladro, cosa ci fate QUI?}{Immagino sia possibile... Il vostro abbigliamento sembra alquanto dimesso. Hmmm. Se siete un ladro, cosa ci fate QUI?}{}{}{}{}
+{163}{Potrei chiedervi la stessa cosa, mio amico fin troppo curioso.}{}{5}{}{238}{}
+{164}{La voce gira... sai com'è...}{}{5}{}{168}{}
+{165}{Beh, non è che ci siano dei ladri qui intorno in questo momento.}{}{5}{}{280}{}
+{166}{E:}{}{5}{}{0}{}
+{168}{Oh! Avete sentito parlare di noi attraverso la Sotterranea dei Ladri! Fantabulo! Sapevo che era solo questione di tempo prima che venissimo notati!}{Oh! Avete sentito parlare di noi attraverso la Sotterranea dei Ladri! Fantabulo! Sapevo che era solo questione di tempo prima che venissimo notati!}{}{}{}{gf2121 1}
+{169}{Che cos'è il Mondo Sotterraneo dei Ladri?}{}{5}{}{244}{}
+{170}{Certamente. Chi non ha mai sentito parlare della vostra incompetenza?}{}{5}{}{280}{}
+{171}{Sìììì... il Mondo Sotterraneo dei Ladri. Esatto. Mi hanno mandato loro.}{}{5}{}{174}{}
+{172}{E:}{}{5}{}{0}{}
+{174}{Davvero? Splendido! Di quale organizzazione fai parte? Quella di Tarant? Di Caladon?}{Davvero? Splendido! Di quale organizzazione fai parte? Quella di Tarant? Di Caladon?}{}{}{}{}
+{175}{In realtà, ehm, rappresento me stesso...}{}{5}{}{280}{}
+{176}{Quella di Tarant, naturalmente. Siamo i più informati di tutti.}{}{5}{}{180}{}
+{177}{Forse potreste parlarmi un po' di queste organizzazioni?}{}{5}{}{250}{}
+{178}{E:}{}{5}{}{0}{}
+{180}{Lo sapevo! Sapevo che la Sotterranea di Tarant avrebbe sentito parlare di noi se avessimo stuzzicato le Tristi Colline abbastanza a lungo! Le cose volgono al bello, ragazzi! Diventeremo famosi!}{Lo sapevo! Sapevo che la Sotterranea di Tarant avrebbe sentito parlare di noi se avessimo stuzzicato le Tristi Colline abbastanza a lungo! Le cose volgono al bello, ragazzi! Diventeremo famosi!}{}{}{}{}
+{181}{Credetemi, i vostri ATTI TERRORISTICI qui non sono passati inosservati...}{}{5}{}{186}{}
+{182}{Non correte troppo... il vostro lavoro qui è stato scadente.}{}{5}{}{255}{}
+{183}{E:}{}{5}{}{0}{}
+{186}{Naturalmente no! So che la Sotterranea vede tutto... e mi sono ben guardato dal pestare i piedi a chiunque qui nella zona. So che la Sotterranea è MOLTO attenta a tenere i membri fuori dai territori altrui.}{Naturalmente no! So che la Sotterranea vede tutto... e mi sono ben guardato dal pestare i piedi a chiunque qui nella zona. So che la Sotterranea è MOLTO attenta a tenere i membri fuori dai territori altrui.}{}{}{}{}
+{187}{Certamente... beh, il nostro LEADER vuole sapere cosa state combinando...}{}{5}{}{260}{}
+{188}{Ehhh... il, ehm, capo ha elogiato personalmente i tuoi sforzi.}{}{5}{}{260}{}
+{189}{Sì. A dire il vero, è proprio questo il motivo per cui sono qui...}{}{5}{}{192}{}
+{190}{E:}{}{5}{}{0}{}
+{192}{Cosa? Oh no! Siamo finiti a sconfinare nel territorio di qualcuno, vero? Credetemi, buon uomo, non faremmo mai una cosa simile intenzionariamente! Dovete credermi!}{Cosa? Oh no! Siamo finiti a sconfinare nel territorio di qualcuno, vero? Credetemi, buona donna, non faremmo mai una cosa simile intenzionariamente! Dovete credermi!}{}{}{}{}
+{193}{Mh. Non ne sono così sicuro...}{}{5}{}{198}{}
+{198}{No! Vi prego... dovete dire alla Sotterranea che ignoravamo qualsiasi attività in quella generale vasectomia! Non sogneremmo MAI di immischiarci negli affari altrui!}{No! Vi prego... dovete dire alla Sotterranea che ignoravamo qualsiasi attività in quella generale vasectomia! Non sogneremmo MAI di immischiarci negli affari altrui!}{}{}{}{}
+{199}{Conosci il regolamento. Dov'è il tuo manuale?}{}{5}{}{265}{}
+{200}{Va bene, Lukan. Vi credo. Ma qui abbiamo una situazione.}{}{5}{}{204}{}
+{201}{E:}{}{5}{}{0}{}
+{204}{S-s-sìì... m-m-a sono sicuro che possiamo trovare una soluzione, no? Voglio dire, potremmo andarcene subito! Non se ne accorgerebbe nessuno! E potresti riferire al Mondo Sotterraneo che Lukan è un uomo che rispetta l'autorità...}{S-s-sìì... m-m-a sono sicuro che possiamo trovare una soluzione, no? Voglio dire, potremmo andarcene subito! Non se ne accorgerebbe nessuno! E potresti riferire al Mondo Sotterraneo che Lukan è un uomo che rispetta l'autorità...}{}{}{}{}
+{205}{Dovrei prima consultare il, ehm, Consiglio dei Ladri.}{}{5}{}{270}{}
+{206}{Sì, potrebbe esserci una possibilità. Si tratta di risarcimenti...}{}{5}{}{210}{}
+{207}{E:}{}{5}{}{0}{}
+{210}{Certamente pagheremmo qualsiasi cosa la Sotterranea ritenesse necessaria! Ho raccolto una bella taglia dalle Tristi Colline. Sì! Pagheremo ciò che ritenete giusto e ce ne andremo da qui!}{Certamente pagheremmo qualsiasi cosa la Sotterranea ritenesse necessaria! Ho raccolto una bella taglia dalle Tristi Colline. Sì! Pagheremo ciò che ritenete giusto e ce ne andremo da qui!}{}{}{}{}
+{211}{Beh, i, ehm, membri del Mondo Sotterraneo dovranno mettere la cosa ai voti...}{}{5}{}{275}{}
+{212}{Mi sembra equo. Facciamo 200 monete d'oro.}{}{5}{}{216}{}
+{213}{E:}{}{5}{}{0}{}
+{216}{E sia, 200! [Te li porge.] Oh, grazie mille! E ancora, vi prego di porgere le mie più umiliatorie scuse alla Malavita di Tarant. Non vorremmo mai rovinare le nostre possibilità di adesione in futuro...}{E sia, 200! [Te li porge.] Oh, grazie mille! E ancora, vi prego di porgere le mie più umiliatorie scuse alla Malavita di Tarant. Non vorremmo mai rovinare le nostre possibilità di adesione in futuro...}{}{}{}{$$200}
+{217}{Questo denaro contribuirà molto a riabilitare il tuo nome...}{}{5}{}{222}{}
+{222}{Siano ringraziati gli dèi per aver mandato qualcuno paziente e comprensivo come te. E con ciò, ce ne andiamo! Non causeremo più guai a Tristi Colline! Ecco... prendi la chiave del cancello del ponte insieme ai miei ringraziamenti... [Ti porge una chiave...]}{Siano ringraziati gli dèi per aver mandato qualcuno paziente e comprensivo come te. E con ciò, ce ne andiamo! Non causeremo più guai a Tristi Colline! Ecco... prendi la chiave del cancello del ponte insieme ai miei ringraziamenti... [Ti porge una chiave...]}{}{}{}{gf1015 1, xp 1, in -4402}
+{223}{Prendetevi il vostro tempo... ma non voglio vedervi qui al mio ritorno.}{}{5}{}{228}{lf11 1}
+{228}{Ricevuto! Addio, buon signore! Siete un tributo alla vigilanza e al voyeurismo del Mondo Sotterraneo!}{Ricevuto! Addio, buona signora! Siete un tributo alla vigilanza e al voyeurismo del Mondo Sotterraneo!}{}{}{}{mm 1, ru 2186, fp, lf8 1}
+{229}{Grazie... credo. Buona giornata, Lukan.}{}{5}{}{-3}{}
+{232}{Ah davvero? Come se VOI sapeste cosa cercare! Credo che questa conversazione stia volgendo rapidamente al termine... perché non vi limitate a darmi il pedaggio...}{Ah davvero? Come se VOI sapeste cosa cercare! Credo che questa conversazione stia volgendo rapidamente al termine... perché non vi limitate a darmi il pedaggio...}{}{}{}{}
+{233}{Perdonate la mia insolenza. Questo è il mio MESTICHETTO...}{}{5}{}{162}{lc1 1}
+{234}{Va bene. Quant'era, avete detto?}{}{5}{}{290}{}
+{235}{Pare proprio che abbia gravemente sopravvalutato le vostre capacità.}{}{5}{}{280}{}
+{236}{E:}{}{5}{}{0}{}
+{238}{Le inquisizioni qui attorno le faccio io, amico mio! La vostra attitudine potrebbe giustificare un pedaggio persino più pesante...}{Le inquisizioni qui attorno le faccio io, amico mio! La vostra attitudine potrebbe giustificare un pedaggio persino più pesante...}{}{}{}{}
+{239}{No, aspettate! Si spargono voci... avevo, ehm, sentito che eravate qui...}{}{5}{lc1 0}{168}{lc1 1}
+{240}{No, aspettate! Si spargono voci... avevo, ehm, sentito che eravate qui...}{}{5}{lc1 1}{280}{}
+{241}{Va bene. Quant'era, avete detto?}{}{5}{}{290}{}
+{242}{Non hai diritto a queste risposte, Senzaspirito.}{}{5}{}{280}{}
+{243}{E:}{}{5}{}{0}{}
+{244}{Che cos'è il Mondo Sotterraneo dei Ladri? Ovviamente non hai la MINIMA idea di cosa tu stia parlando...}{Che cos'è il Mondo Sotterraneo dei Ladri? Ovviamente non hai la MINIMA idea di cosa tu stia parlando...}{}{}{}{}
+{245}{Stavo solo mettendovi alla prova. La Sotterranea... mmm, mi ha mandato.}{}{5}{lc1 0}{174}{lc1 1}
+{246}{Stavo solo mettendovi alla prova. La Sotterranea... mmm, mi ha mandato.}{}{5}{lc1 1}{280}{}
+{247}{E:}{}{5}{}{}{}
+{250}{Perché mai qualcuno come te avrebbe bisogno che sia IO a spiegargli il Mondo Sotterraneo e le sue organizzazioni? Forse non ne sai quanto dai a vedere...}{Perché mai qualcuno come te avrebbe bisogno che sia IO a spiegargli il Mondo Sotterraneo e le sue organizzazioni? Forse non ne sai quanto dai a vedere...}{}{}{}{}
+{251}{No, no... la Sotterranea di Tarant vi sta tenendo d'occhio...}{}{5}{lc1 0}{180}{lc1 1}
+{252}{No, no... la Sotterranea di Tarant vi sta tenendo d'occhio...}{}{5}{lc1 1}{280}{}
+{253}{E:}{}{5}{}{0}{}
+{255}{Scadente? Scadente! Come osate? Io sono Lukan il Senzajuonno! Pagherete il doppio del pedaggio!}{Scadente? Scadente! Come osate? Io sono Lukan il Senzajuonno! Pagherete il doppio del pedaggio!}{}{}{}{}
+{256}{Controllatevi. Il vostro operato qui È stato notato...}{}{5}{lc1 0}{186}{lc1 1}
+{257}{Controllatevi. Il vostro operato qui È stato notato...}{}{5}{lc1 1}{280}{}
+{258}{E:}{}{5}{}{0}{}
+{260}{Un momento... Tutti sanno che la Sotterranea non ha una vera leadership... Di che DIAVOLO state parlando?}{Un momento... Tutti sanno che la Sotterranea non ha una vera leadership... Di che DIAVOLO state parlando?}{}{}{}{}
+{261}{Hai superato quella prova. Ma ne hai fallita un'altra...}{}{5}{lc1 0}{192}{lc1 1}
+{262}{Hai superato quella prova. Ma ne hai fallita un'altra...}{}{5}{lc1 1}{280}{}
+{263}{E:}{}{5}{}{0}{}
+{265}{Manuale? La Sotterranea non ha alcun manuale... Non sono sicuro che voi siate chi dite di essere...}{Manuale? La Sotterranea non ha alcun manuale... Non sono sicuro che voi siate chi dite di essere...}{}{}{}{}
+{266}{Beh, è nuova... ma questo non cambia ciò che avete fatto qui.}{}{5}{lc1 0}{204}{lc1 1}
+{267}{Beh, è nuova... ma questo non cambia ciò che avete fatto qui.}{}{5}{lc1 1}{280}{}
+{268}{E:}{}{5}{}{0}{}
+{270}{Consiglio? Siete impazzito? La Malavita non ha alcuna autorità centrale! Va contro tutto ciò che rappresentano... chi siete esattamente?}{Consiglio? Siete impazzito? La Malavita non ha alcuna autorità centrale! Va contro tutto ciò che rappresentano... chi siete esattamente?}{}{}{}{}
+{271}{Silenzio, buffone! Avete commesso un errore e la pagherete!}{}{5}{lc1 0}{210}{lc1 1}
+{272}{Silenzio, buffone! Avete commesso un errore e la pagherete!}{}{5}{lc1 1}{280}{}
+{273}{E:}{}{5}{}{0}{}
+{275}{Un voto? E chi dovrebbe votare? Che io sappia, la Malavita non si CONVOLVE nemmeno. Potreste essere soltanto un impostore...}{Un voto? E chi dovrebbe votare? Che io sappia, la Malavita non si CONVOLVE nemmeno. Potreste essere soltanto un impostore...}{}{}{}{}
+{276}{La parola è SI RIUNISCE, idiota. Va bene. Il prezzo è 200 monete.}{}{5}{lc1 0}{216}{lc1 1}
+{277}{La parola è SI RIUNISCE, idiota. Va bene. Il prezzo è 200 monete.}{}{5}{lc1 1}{280}{}
+{278}{E:}{}{5}{}{0}{}
+{280}{Mi spiace, amico mio. Non sono più convinto che voi siate chi dite di essere. Anzi, visto che avete deciso di tentar di ingannarmi con le vostre parole flatulenti, il vostro pedaggio è salito a 1100 monete.}{Mi spiace, amico mio. Non sono più convinto che voi siate chi dite di essere. Anzi, visto che avete deciso di tentar di ingannarmi con le vostre parole flatulenti, il vostro pedaggio è salito a 1100 monete.}{}{}{}{lf3 1, lf4 0}
+{281}{Va bene. Lo pagherò e la chiuderemo qui. Ecco i soldi.}{}{5}{$$1100}{139}{$$ -1100}
+{282}{FRAUDOLENTO, razza di idiota pasticcione e zuccone!}{}{5}{$$-1099}{}{co, fl 131}
+{283}{Va bene. Tornerò quando avrò i fondi.}{}{5}{}{}{}
+{284}{E:}{}{5}{}{}{}
+{286}{Il vostro tono non mi garba, straniero. Forse faremmo meglio a parlare del pedaggio che DOVETE pagare.}{Il vostro tono non mi garba, straniero. Forse faremmo meglio a parlare del pedaggio che DOVETE pagare.}{}{}{}{}
+{287}{Va bene. Lo pagherò e la chiuderemo qui. Quanto era di nuovo?}{}{5}{}{290}{}
+{288}{Non credo proprio. Invece farò spandere il vostro sangue...}{}{5}{}{}{co, fl 131}
+{290}{Il prezzo è di 1000 monete. Né una di più, né una di meno.}{Il prezzo è di 1000 monete. Né una di più, né una di meno.}{}{}{}{lf4 1, lf3 0}
+{291}{Va bene. Ecco i vostri soldi.}{}{5}{$$1000}{139}{$$-1000}
+{292}{Va bene. Tornerò quando avrò i fondi.}{}{5}{$$-999}{0}{}
+{293}{Quel prezzo non mi piace, e tu ancora meno. Ora muori.}{}{5}{}{}{co, fl 131}
+{294}{E:}{}{5}{}{0}{}
+{296}{Il prezzo è di 1100 monete. Né una di più, né una di meno.}{Il prezzo è di 1100 monete. Né una di più, né una di meno.}{}{}{}{lf3 1, lf4 0}
+{297}{Va bene. Ecco i vostri soldi.}{}{5}{$$1100}{139}{$$-1100}
+{298}{Va bene. Tornerò quando avrò i fondi.}{}{5}{$$-1099}{0}{}
+{299}{Quel prezzo non mi piace, e tu ancora meno. Ora muori.}{}{5}{}{}{co, fl 131}
+{300}{E:}{}{5}{}{0}{}
+{302}{Davvero? È splendido! Una situazione a dir poco fortitudinosa! Avete i miei più sinceri ringraziamenti, e potete passare su questo ponte in qualsiasi momento! [Vi dà una chiave.] Potreste anche diventare un buon ladro, amico mio. Anzi, potrei avere informazioni su come diventarlo se siete interessato...}{Davvero? È splendido! Una situazione a dir poco fortitudinosa! Avete i miei più sinceri ringraziamenti, e potete passare su questo ponte in qualsiasi momento! [Vi dà una chiave.] Potreste anche diventare una brava ladra, signora. Anzi, potrei avere informazioni su come diventarlo se siete interessata...}{}{}{}{qu1033 4, in -4402}
+{303}{Sarei molto interessato a qualsiasi consiglio possiate avere.}{}{5}{}{307}{}
+{304}{Grazie, Lukan, ma credo che d'ora in poi proseguirò per la mia strada.}{}{5}{}{0}{}
+{307}{Beh, non so bene dove tu voglia andare, ma praticamente ogni metroglodita di discrete dimensioni dovrebbe avere ciò che è noto... a chi È dell'ambiente... come il Mondo Sotterraneo dei Ladri.}{Beh, non so bene dove tu voglia andare, ma praticamente ogni metroglodita di discrete dimensioni dovrebbe avere ciò che è noto... a chi È dell'ambiente... come il Mondo Sotterraneo dei Ladri.}{}{}{}{gf 2121 1}
+{308}{Qual è, esattamente, lo scopo di questa organizzazione?}{}{5}{}{311}{}
+{309}{Credo di aver sentito abbastanza. Ora me ne vado.}{}{5}{}{0}{}
+{311}{Il Mondo Sotterraneo è compromesso da molti gruppi di ladri sparsi per tutto il contingente. Ognuno di questi gruppi sa quali colpi sono disponibili e si assicura che non ci siano due ladri a fare lo stesso lavoro contemporaneamente...}{Il Mondo Sotterraneo è compromesso da molti gruppi di ladri sparsi per tutto il contingente. Ognuno di questi gruppi sa quali colpi sono disponibili e si assicura che non ci siano due ladri a fare lo stesso lavoro contemporaneamente...}{}{}{}{}
+{312}{In tutto il CONTINENTE, eh? Sembra una banda piuttosto affermata.}{}{5}{}{315}{}
+{313}{E:}{}{5}{}{0}{}
+{315}{Molto. E molto riservati. Non parlano mica con il primo che passa. Bisogna essere discreti e silenziosi... insomma, proprio come dei veri ladri.}{Molto. E molto riservati. Non parlano mica con il primo che passa. Bisogna essere discreti e silenziosi... insomma, proprio come dei veri ladri.}{}{}{}{}
+{316}{Lukan! Non credo che abbiate fatto neanche un errore in quella frase!}{}{5}{}{318}{}
+{318}{Che intendi?}{Che intendi?}{}{}{}{}
+{319}{Nulla. Avanti...}{}{5}{}{321}{}
+{321}{In ogni caso, se vi recate a Tarant o in qualsiasi altra grande città, qualsiasi informazione casuale nelle taverne locali dovrebbe procurarvi risultati instantari...}{In ogni caso, se vi recate a Tarant o in qualsiasi altra grande città, qualsiasi informazione casuale nelle taverne locali dovrebbe procurarvi risultati instantari...}{}{}{}{ru 2185}
+{322}{I miei ringraziamenti. Siete un gentleman e uno studioso... addio.}{}{5}{}{0}{}
+{326}{Perbacco! Sembrerebbe che questo caro uomo sia mentalmente ritardente! Oh, le tribularità che quest'uomo deve aver patito per via della sua mancanza d'intelletto. Persino Lukan lo Stolto è mosso a pietà!}{Perbacco! Sembrerebbe che questa cara donna sia mentalmente ritardente! Oh, le tribularità che questa donna deve aver patito per via della sua mancanza d'intelletto. Persino Lukan lo Stolto è mosso a pietà!}{}{}{}{}
+{327}{Ehm... cosa? Io ha domande, uomo che parla buffo!}{}{-4}{}{329}{}
+{329}{[Sospiro]. Avanti, mia sempliciona conoscitiva...}{[Sospiro]. Avanti, mia sempliciona conoscitiva...}{}{}{}{}
+{330}{Io attraversa ponte.}{}{-4}{lf7 0, qb1033 3, lf9 0}{337}{}
+{331}{Io rotto roba del ponte!}{}{-4}{qu1033 2, gf1014 1}{363}{}
+{332}{Io ancora non rotto roba del ponte...}{}{-4}{qu1033 2, gf1014 0}{373}{}
+{333}{Io portato soldi! Paga pedaggio! Ecco a te...}{}{-4}{$$1000, qb1033 3, lf6 1, lf9 0}{370}{$$-1000, lf9 1}
+{334}{Io vado.}{}{-4}{}{0}{}
+{337}{Mi spiace, mio caro amico ottenebrato, ma non posso concedere alcuna esenzione, nemmeno nel vostro pietoso stato... dovete pagare un pedaggio...}{Mi spiace, mia cara amica ottenebrata, ma non posso concedere alcuna esenzione, nemmeno nel vostro pietoso stato... dovete pagare un pedaggio...}{}{}{}{gf2363 1}
+{338}{E-s-e-r-r-z-ioni? Che vuoi dire?}{}{-4}{}{342}{}
+{339}{Io non paga pedaggio. Io solo pesta tutti voi!}{}{-4}{}{}{co, fl 368}
+{340}{Io stanco. Io vado.}{}{-4}{}{0}{}
+{342}{Che tristezza quando il vocabolario altrui è pessimo quanto il vostro. DENARO... avete bisogno di denaro!}{Che tristezza quando il vocabolario altrui è pessimo quanto il vostro. DENARO... avete bisogno di denaro!}{}{}{}{}
+{343}{Quanto? Quanti soldi?}{}{-4}{}{349}{}
+{344}{Io non vuole pagare. Forse per te io fa qualcosa?}{}{-4}{qu 1032 2}{375}{}
+{345}{Io non vuole pagare. Forse per te io fa qualcosa?}{}{-4}{qb1032 1}{357}{}
+{346}{Tuo parlare fa arrabbiare me. Io zittisce te per sempre... uccide te.}{}{-4}{}{}{co, fl 368}
+{347}{Ora io va.}{}{-4}{}{0}{}
+{349}{Non è troppo... solo 1000 monete d'oro.}{Non è troppo... solo 1000 monete d'oro.}{}{}{}{lf6 1}
+{350}{Va bene. Io paga e va.}{}{-4}{$$1000}{370}{$$-1000}
+{351}{Ehh... io torna quando ha soldi...}{}{-4}{$$-999}{}{fl 366}
+{352}{Io non vuole pagare. Forse per te io fa qualcosa?}{}{-4}{qu 1032 2}{375}{}
+{353}{Io non vuole pagare. Forse per te io fa qualcosa?}{}{-4}{qb1032 1}{357}{}
+{354}{No. Troppo. Ehi! Io ammazzo te e prendo TUOI soldi!}{}{-4}{}{}{co, fl 368}
+{355}{Io me ne vado.}{}{-4}{}{0}{}
+{357}{Ehm... sì, potresti fare qualcosa. Come posso dirlo per non confondolare il tuo cervello miniscuo? COSTRUISCONO GRANDE, NUOVO PONTE A SUD DI QUI! TU VAI LÌ E SPACCA CATASTA DI LEGNA! COSÌ NON COSTRUISCONO PIÙ... CAPITO?}{Ehm... sì, potresti fare qualcosa. Come posso dirlo per non confondolare il tuo cervello miniscuo? COSTRUISCONO GRANDE, NUOVO PONTE A SUD DI QUI! TU VAI LÌ E SPACCA CATASTA DI LEGNA! COSÌ NON COSTRUISCONO PIÙ... CAPITO?}{}{}{}{qu1033 1}
+{358}{Sì! Io va e spacca roba di ponte!}{}{-4}{}{}{lf7 1, qu1033 2, fl 366}
+{359}{Tu uomo cattivo. Parla difficile, ma stupido. Penso che io uccide te ora.}{}{-4}{}{}{co, fl 368}
+{360}{Io già rotto roba del ponte!}{}{-4}{gf1014 1}{363}{}
+{361}{Stanco di parlare. Io va a giocare ora.}{}{-4}{}{0}{}
+{363}{Molto bene! Te la sei cavata bene per avere un volume cranicolare tanto ridotto! Puoi passare di qui quando vuoi! [Ti porge una chiave.]}{Molto bene! Te la sei cavata bene per avere un volume cranicolare tanto ridotto! Puoi passare di qui quando vuoi! [Ti porge una chiave.]}{}{}{}{qu1033 4, in -4402}
+{364}{Va bene! Ciao ciao!}{}{-4}{}{0}{}
+{366}{Va bene... attenderò il vostro ritorno...}{Va bene... attenderò il vostro ritorno...}{}{}{}{}
+{368}{Lukan il Senzajuonno non accetta simili parole da nessun uomo! Soprattutto da un buffet imbecillico come voi! Difendetevi, sciocco!}{Lukan il Senzajuonno non accetta simili parole da nessuna donna! Soprattutto da un buffet imbecillico come voi! Difendetevi, sciocca!}{}{}{}{}
+{370}{Grazie per la contricezione, mio ottuso compatrono! Puoi passare quando vuoi! [Ti porge una chiave.]}{Grazie per la contricezione, mio ottuso compatrono! Puoi passare quando vuoi! [Ti porge una chiave.]}{}{}{}{in -4402}
+{371}{Va bene! Ciao ciao!}{}{-4}{}{0}{}
+{373}{Allora perché sei qui? Vattene, prima che quel conestabile erroneoso si faccia vivo a fare domande! Non tornare finché non li avrai distrutti!}{Allora perché sei qui? Vattene, prima che quel conestabile erroneoso si faccia vivo a fare domande! Non tornare finché non li avrai distrutti!}{}{}{}{}
+{375}{No, amico mio. Siamo dolorosamente consapevoli della vostra consociazione con il connestabile. Vi consiglio di pagare il pedaggio o di andarvene... altrimenti potrei essere costretto a scatenare i miei amici qui contro di voi...}{No, amico mio. Siamo dolorosamente consapevoli della vostra consociazione con il connestabile. Vi consiglio di pagare il pedaggio o di andarvene... altrimenti potrei essere costretto a scatenare i miei amici qui contro di voi...}{}{}{}{}
+{376}{Ehh... scusa... quanto costa pedaggio?}{}{-4}{}{349}{}
+{377}{Mh. Stanco di tue parole. Io schiaccia tua testa.}{}{-4}{}{}{co, fl 368}
+{383}{Lukan il Senzajuonno, mastro ladro, non è noto per la sua pazienza. E voi! Come potrei mai parlare con uno dal vostro evidente contegno inferocito?}{Lukan il Senzajuonno, mastro ladro, non è noto per la sua pazienza. E voi! Come potrei mai parlare con uno dal vostro evidente contegno inferocito?}{}{}{}{}
+{384}{Grande Lukan! Principe dei Ladri! Accettate le mie più umili scuse!}{}{5}{}{388}{re +10}
+{385}{Inferocito? È INFERIORE, brutto idiota testa di rapa!}{}{5}{}{}{co, fl 131}
+{386}{Mi spiace che veda le cose in questo modo. Tolgo il disturbo.}{}{5}{}{0}{}
+{388}{Beh, messa in questi termini! Le tue maniere potrebbero persino essere salivabili! Immagino di poterti dare una possibilità...}{Beh, messa in questi termini! Le tue maniere potrebbero persino essere salivabili! Immagino di poterti dare una possibilità...}{}{}{}{}
+{389}{Ti ringrazio TANTISSIMO. Posso chiederti una cosa?}{}{5}{}{26}{}
+{400}{Sire! Vi ringrazio di nuovo per la vostra benevolenza!}{Nobile Signora! Vi ringrazio ancora per la vostra benevolenza!}{}{}{}{}

@@ -1,0 +1,407 @@
+{1}{G:}{}{}{}{}{lf2 0 , lf3 0, lf4 0}
+{2}{Saluti e omaggi in questa splendida giornata!}{}{5}{lf0 1 , re 41}{-20}{}
+{3}{Saluti e omaggi in questa splendida notte!}{}{5}{lf0 0 , re 41}{-20}{}
+{4}{Ugh!}{}{-4}{re 41}{-20}{}
+{5}{Vi prego, perdonate la mia impertinenza.}{}{5}{re -40 , ch -12}{-9}{re +10}
+{6}{Scusate? Questo genere di linguaggio non è opportuno.}{}{5}{re -40 , ch 13}{-20}{re +10}
+{7}{I:}{}{5}{re -40}{101}{rp -1 , re -5}
+{8}{I:}{}{-4}{re -40}{101}{rp -1 , re -5}
+{9}{E:}{}{5}{}{}{}
+{10}{E:}{}{-4}{}{}{}
+{11}{}{}{}{}{}{}
+{12}{G:}{}{}{}{}{lf2 0 , lf3 0, lf4 0}
+{13}{Lieto di fare la vostra conoscenza.}{}{5}{ re 41}{-20}{}
+{14}{Salve salve}{}{-4}{re 41}{-20}{}
+{15}{Vi prego, scusatemi.}{}{5}{re -40 , ch -12}{-9}{re +5}
+{16}{Scusate? Non c'è alcun bisogno di essere ostili.}{}{5}{re -40 , ch 13}{-20}{re +5}
+{17}{I:}{}{5}{re -40}{101}{rp -1 , re -5}
+{18}{I:}{}{-4}{re -40}{101}{rp -1 , re -5}
+{19}{E:}{}{5}{}{}{}
+{20}{E:}{}{-4}{}{}{}
+{21}{}{}{}{}{}{}
+{22}{}{}{}{}{}{}
+{23}{G:}{}{}{}{}{lf2 0 , lf3 0, lf4 0}
+{24}{Buona giornata.}{}{5}{lf0 1 , re 41}{-20}{}
+{25}{Buona sera a voi.}{}{5}{lf0 0 , re 41}{-20}{}
+{26}{Urrrp!}{}{-4}{re 41}{-20}{}
+{27}{Scusate se vi disturbo. Ma vi prego! Posso scambiare due parole con voi.}{}{5}{re -40 , ch -12}{-9}{re +10}
+{28}{Scusate? Non c'è alcun bisogno di essere ostili.}{}{5}{re -40 , ch 13}{-20}{re +10}
+{29}{I:}{}{5}{re -40}{101}{rp -1 , re -10}
+{30}{I:}{}{-4}{re -40}{101}{rp -1 , re -10}
+{31}{E:}{}{5}{}{}{}
+{32}{E:}{}{-4}{}{}{}
+{33}{}{}{}{}{}{}
+{34}{G:}{}{}{}{}{lf2 0 , lf3 0, lf4 0}
+{35}{Piacere di conoscervi anche voi.}{}{5}{ re 41}{-20}{}
+{36}{bbuuuurrrrrp!}{}{-4}{re 41}{-20}{}
+{37}{Le sarei molto grato se potesse dedicarmi un momento.}{}{5}{re -40 , ch -12}{-9}{re +10}
+{38}{Scusate? Non c'è alcun bisogno di essere ostili.}{}{5}{re -40 , ch 13}{-20}{re +10}
+{39}{I:}{}{5}{re -40}{101}{rp -1 , re -10}
+{40}{I:}{}{-4}{re -40}{101}{rp -1 , re -10}
+{41}{E:}{}{5}{}{}{}
+{42}{E:}{}{-4}{}{}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{G:}{}{}{}{}{lf2 0 , lf3 0, lf4 0}
+{46}{Sono lieto di fare la vostra conoscenza.}{}{5}{ re 41}{-20}{}
+{47}{Uuu-huuu! Uuu-huuuu!}{}{-4}{re 41}{-20}{}
+{48}{Vi prego, solo un momento del vostro tempo. Scusate se sono così scortese.}{}{5}{re -40 , ch -12}{-9}{re +10}
+{49}{Scusate? Non c'è alcun bisogno di essere ostili.}{}{5}{re -40 , ch 13}{-20}{re +10}
+{50}{I:}{}{5}{re -40}{101}{rp -1 , re -10}
+{51}{I:}{}{-4}{re -40}{101}{rp -1 , re -10}
+{52}{E:}{}{5}{}{}{}
+{53}{E:}{}{-4}{}{}{}
+{54}{}{}{}{}{}{}
+{55}{}{}{}{}{}{}
+{56}{Suppongo che tollererò la vostra intrusione.}{Suppongo che tollererò la vostra intrusione.}{}{}{}{}
+{57}{A:}{}{5}{}{-20}{}
+{58}{A:}{}{-4}{}{-20}{}
+{59}{}{}{}{}{}{}
+{60}{}{}{}{}{}{}
+{61}{}{}{}{}{}{}
+{62}{La vostra natura grossolana non mi scalfirea, suppongo.}{La vostra natura grossolana non mi scalfirea, suppongo.}{}{}{}{}
+{63}{A:}{}{5}{}{-20}{}
+{64}{A:}{}{-4}{}{-20}{}
+{65}{}{}{}{}{}{}
+{66}{}{}{}{}{}{}
+{67}{}{}{}{}{}{}
+{68}{Sopporterò la vostra attenzione, vi prego di essere breve.}{Sopporterò la vostra attenzione, vi prego di essere breve.}{}{}{}{}
+{69}{A:}{}{5}{}{-20}{}
+{70}{A:}{}{-4}{}{-20}{}
+{71}{}{}{}{}{}{}
+{72}{}{}{}{}{}{}
+{73}{}{}{}{}{}{}
+{74}{Vedo che sarete un fastidioso insistente... tanto vale sbrigarci.}{Vedo che sarete un fastidioso insistente... tanto vale sbrigarci.}{}{}{}{}
+{75}{A:}{}{5}{}{-20}{}
+{76}{A:}{}{-4}{}{-20}{}
+{77}{}{}{}{}{}{}
+{78}{}{}{}{}{}{}
+{79}{}{}{}{}{}{}
+{80}{Sarò così felice quando finalmente ve ne andrete, ma ahimè pare che dobbiamo conversare.}{Sarò così felice quando finalmente ve ne andrete, ma ahimè pare che dobbiamo conversare.}{}{}{}{}
+{81}{A:}{}{5}{}{-20}{}
+{82}{A:}{}{-4}{}{-20}{}
+{83}{}{}{}{}{}{}
+{84}{}{}{}{}{}{}
+{85}{}{}{}{}{}{}
+{86}{Vi prego di fare in fretta, signore, la vostra presenza mi addolora.}{Vi prego di fare in fretta, signora, la vostra presenza mi addolora.}{}{}{}{}
+{87}{R:($0, 1040-1049)}{}{5}{ss -6}{}{}
+{88}{R:($0, 1040-1059)}{}{5}{ss 7 , ss -13}{}{}
+{89}{R:($0, 1040-1069)}{}{5}{ss 14}{}{}
+{90}{R:($0, 1040-1049)}{}{-4}{ss -6}{}{}
+{91}{R:($0, 1040-1059)}{}{-4}{ss 7 , ss -13}{}{}
+{92}{R:($0, 1040-1069)}{}{-4}{ss 14}{}{}
+{93}{C:}{}{5}{}{127}{}
+{94}{C:}{}{-4}{}{135}{}
+{95}{Potreste indicarmi un negozio qui vicino?}{}{5}{}{-20}{}
+{96}{Dove c'è un buon posto dove alloggiare?}{}{5}{}{157}{}
+{97}{Cosa c'è da fare a Tarant?}{}{5}{}{162}{}
+{98}{E:}{}{5}{}{}{}
+{99}{E:}{}{-4}{}{}{}
+{100}{}{}{}{}{}{}
+{101}{I:}{}{}{}{}{}
+{102}{I:}{}{5}{}{101}{rp -1 , re -10}
+{103}{I:}{}{-4}{}{101}{rp -1 , re -10}
+{104}{Diamoci un taglio con questo battibecco inutile.}{}{5}{}{-9}{re +10}
+{105}{E:}{}{5}{}{}{}
+{106}{E:}{}{-4}{}{}{}
+{107}{}{}{}{}{}{}
+{108}{}{}{}{}{}{}
+{109}{Altro?}{Altro?}{}{}{}{lf2 0 , lf3 0, lf4 0}
+{110}{R:($0, 1040-1049)}{}{5}{ss -6}{109}{}
+{111}{R:($0, 1040-1059)}{}{5}{ss 7 , ss -13}{109}{}
+{112}{R:($0, 1040-1069)}{}{5}{ss 14}{109}{}
+{113}{R:($0, 1040-1049)}{}{-4}{ss -6}{109}{}
+{114}{R:($0, 1040-1059)}{}{-4}{ss 7 , ss -13}{109}{}
+{115}{R:($0, 1040-1069)}{}{-4}{ss 14}{109}{}
+{116}{Sto ancora cercando un negozio dove fare acquisti.}{}{5}{}{352}{}
+{117}{Dove c'è un buon posto dove passare la notte.}{}{5}{}{157}{}
+{118}{Cosa c'è da fare a Tarant?}{}{5}{}{162}{}
+{119}{E:}{}{5}{}{}{}
+{120}{E:}{}{-4}{}{}{}
+{121}{}{}{}{}{}{}
+{122}{}{}{}{}{}{}
+{123}{}{}{}{}{}{}
+{124}{}{}{}{}{}{}
+{125}{}{}{}{}{}{}
+{126}{}{}{}{}{}{}
+{127}{Che tipo di negozio moderno state cercando?}{Che tipo di negozio moderno state cercando?}{}{}{}{lf2 1 ,  lf4 1}
+{128}{Un armaiolo moderno.}{}{5}{}{167}{}
+{129}{Un negozio di armi moderne.}{}{5}{}{172}{}
+{130}{Un apotecario o un chimico.}{}{5}{}{182}{}
+{131}{Roba comune.}{}{5}{lf3 0}{207}{}
+{132}{Ho cambiato di nuovo idea, roba comune.}{}{5}{lf3 1}{207}{}
+{133}{E:}{}{5}{}{109}{}
+{134}{}{}{}{}{}{}
+{135}{Che tipo di negozio di alta magia state cercando?}{Che tipo di negozio di alta magia state cercando?}{}{}{}{lf3 1 , lf4 1}
+{136}{Un armaiolo magico.}{}{5}{}{187}{}
+{137}{Un negozio di armi magiche.}{}{5}{}{192}{}
+{138}{Un negozio di magia.}{}{5}{}{197}{}
+{139}{Per quanto improbabile possa sembrare, cerco della merce moderna.}{}{5}{lf2 0}{127}{}
+{140}{Ripensandoci, ho bisogno di merce moderna.}{}{5}{lf 2 1}{127}{}
+{141}{E:}{}{5}{}{109}{}
+{142}{}{}{}{}{}{}
+{143}{Perdonate la domanda, ma cercate un negozio che venda oggetti magici o qualcosa con merce più moderna?}{Perdonate la domanda, ma cercate un negozio che venda oggetti magici o qualcosa con merce più moderna?}{}{}{}{}
+{144}{Oggetti magici.}{}{5}{}{135}{}
+{145}{Merce moderna.}{}{5}{}{127}{}
+{146}{Un negozio che vende articoli comuni a prezzi accessibili.}{}{5}{}{207}{}
+{147}{Questo non sono affari vostri.}{}{5}{}{150}{re -5}
+{148}{F:}{}{5}{}{109}{}
+{149}{}{}{}{}{}{}
+{150}{Non intendo ficcare il naso nei vostri affari. Ma siete voi, signore!, che mi state chiedendo aiuto!}{Non intendo ficcare il naso nei vostri affari. Ma siete voi, signora!, che mi state chiedendo aiuto!}{}{}{}{}
+{151}{Oggetti magici.}{}{5}{re 45}{127}{}
+{152}{Merce moderna.}{}{5}{re 45}{135}{}
+{153}{Un negozio che vende articoli comuni a prezzi accessibili.}{}{5}{re 45}{207}{}
+{154}{I:}{}{5}{}{101}{re -5}
+{155}{E:}{}{5}{}{}{}
+{156}{}{}{}{}{}{}
+{157}{Ce ne sono almeno due di cui sono a conoscenza. Il Bridesdale Inn su Vermillion, vicino alla stazione dei treni, è il migliore in città. C'è anche una locanda, Poone's Flophouse, su Rue De Avellone. Ma non ve la consiglierei.}{Ce ne sono almeno due di cui sono a conoscenza. Il Bridesdale Inn su Vermillion, vicino alla stazione dei treni, è il migliore in città. È l'unico posto in città per una signora.}{}{}{}{}
+{158}{A:}{}{5}{}{109}{}
+{159}{}{}{}{}{}{}
+{160}{}{}{}{}{}{}
+{161}{}{}{}{}{}{}
+{162}{Da dove cominciare? Tarant è la città più grande di tutto l'Arcanum! Ci sono molte cose da fare qui.}{Da dove cominciare? Tarant è la città più grande di tutto l'Arcanum! Ci sono molte cose da fare qui.}{}{}{}{}
+{163}{Sono interessato a farmi predire il futuro.}{}{5}{}{343}{}
+{164}{Quali sono le migliori taverne in giro.}{}{5}{}{347}{}
+{165}{Quali svaghi e intrattenimenti ci sono qui?}{}{5}{}{334}{}
+{166}{F:}{}{}{}{-20}{}
+{167}{Wallows Quality Technological Armor Shoppe potrebbe avere ciò che vi serve. Se qualcuno ce l'ha, ce l'hanno loro. Si trova a Dollins Turn vicino all'altro negozio moderno.}{Wallows Quality Technological Armor Shoppe potrebbe avere ciò che vi serve. Se qualcuno ce l'ha, ce l'hanno loro. Si trova a Dollins Turn vicino all'altro negozio moderno.}{}{}{}{}
+{168}{A:}{}{5}{}{127}{}
+{169}{}{}{}{}{}{}
+{170}{}{}{}{}{}{}
+{171}{}{}{}{}{}{}
+{172}{Il posto che fa per voi, allora, sarebbe Monroe's Weapons of Technology. Credo si trovi a Dollins Turn insieme al resto dei negozi di quel genere.}{Il posto che fa per voi, allora, sarebbe Monroe's Weapons of Technology. Credo si trovi a Dollins Turn insieme al resto dei negozi di quel genere.}{}{}{}{}
+{173}{A:}{}{5}{}{127}{}
+{174}{}{}{}{}{}{}
+{175}{}{}{}{}{}{}
+{176}{}{}{}{}{}{}
+{177}{Il negozio di Tor Lodestone dovrebbe avere ciò che desiderate. L'indirizzo è Kensington Broadway numero 55. Un luogo eccellente, proprio nel centro della città.}{Il negozio di Tor Lodestone dovrebbe avere ciò che desiderate. L'indirizzo è Kensington Broadway numero 55. Un luogo eccellente, proprio nel centro della città.}{}{}{}{}
+{178}{A:}{}{5}{}{127}{}
+{179}{}{}{}{}{}{}
+{180}{}{}{}{}{}{}
+{181}{}{}{}{}{}{}
+{182}{Il negozio di Tor Lodestone dovrebbe avere ciò che desiderate. L'indirizzo è Kensington Broadway numero 55. Un luogo eccellente, proprio nel centro della città.}{Il negozio di Tor Lodestone dovrebbe avere ciò che desiderate. L'indirizzo è Kensington Broadway numero 55. Un luogo eccellente, proprio nel centro della città.}{}{}{}{}
+{183}{A:}{}{5}{}{127}{}
+{184}{}{}{}{}{}{}
+{185}{}{}{}{}{}{}
+{186}{}{}{}{}{}{}
+{187}{Il negozio adatto a voi è l'armeria magica di Xe'rad. Credo che nel suo negozio si trovino sia armi che armature. Si trova al numero 5555 di Mystery Lane.}{Il negozio adatto a voi è l'armeria magica di Xe'rad. Credo che nel suo negozio si trovino sia armi che armature. Si trova al numero 5555 di Mystery Lane.}{}{}{}{}
+{188}{A:}{}{5}{}{135}{}
+{189}{}{}{}{}{}{}
+{190}{}{}{}{}{}{}
+{191}{}{}{}{}{}{}
+{192}{[Abbassando la voce] Ho sentito dire che la Casa di Magia Oscura di Zeramin sia un posto del genere.}{[Abbassando la voce] Ho sentito dire che la Casa di Magia Oscura di Zeramin sia un posto del genere.}{}{}{}{}
+{193}{A:}{}{5}{}{135}{}
+{194}{}{}{}{}{}{}
+{195}{}{}{}{}{}{}
+{196}{}{}{}{}{}{}
+{197}{Il rispettabile Barach's Magerium avrà senza dubbio ciò che cercate. Si trova al numero 555 della via, nel quartiere dei mercanti.}{Il rispettabile Barach's Magerium avrà senza dubbio ciò che cercate. Si trova al numero 555 della via, nel quartiere dei mercanti.}{}{}{}{}
+{198}{A:}{}{5}{}{135}{}
+{199}{}{}{}{}{}{}
+{200}{}{}{}{}{}{}
+{201}{}{}{}{}{}{}
+{202}{P. Schuyler & Figli si trova su Devonshire.}{P. Schuyler & Figli si trova su Devonshire.}{}{}{}{}
+{203}{A:}{}{5}{}{135}{}
+{204}{}{}{}{}{}{}
+{205}{}{}{}{}{}{}
+{206}{}{}{}{}{}{}
+{207}{Che cosa state cercando di preciso?}{Che cosa state cercando di preciso?}{}{}{}{lf2 1, lf 3 1}
+{208}{Armi comuni e armature economiche.}{}{5}{}{216}{}
+{209}{Abiti e vestiario.}{}{5}{}{221}{}
+{210}{Esiste un mercato dove si possono trovare articoli... ehi... "speciali"?}{}{5}{}{226}{}
+{211}{Potrei informarmi su negozi con oggetti magici?}{}{5}{lf4 0}{135}{}
+{212}{Ho cambiato di nuovo idea, sto cercando un negozio di magia.}{}{5}{lf4 1}{135}{}
+{213}{E:}{}{5}{}{109}{}
+{214}{}{}{}{}{}{}
+{215}{}{}{}{}{}{}
+{216}{Castleton's General al numero 555 di Kensington Broadway dovrebbe avere ciò che vi serve.}{Castleton's General al numero 555 di Kensington Broadway dovrebbe avere ciò che vi serve.}{}{}{}{}
+{217}{A:}{}{5}{}{207}{}
+{218}{}{}{}{}{}{}
+{219}{}{}{}{}{}{}
+{220}{}{}{}{}{}{}
+{221}{Vormans Fine Clothes & Taylor è il posto migliore in città. Anche la posizione è ottima. Proprio su Kensington Broadway al numero 5555.}{Vormans Fine Clothes & Taylor è il posto migliore in città. Anche la posizione è ottima. Proprio su Kensington Broadway al numero 5555.}{}{}{}{}
+{222}{A:}{}{5}{}{207}{}
+{223}{}{}{}{}{}{}
+{224}{}{}{}{}{}{}
+{225}{}{}{}{}{}{}
+{226}{Credo che esista un posto simile, se davvero capisco cosa intendete, signore. Si trova su Low Dervish Way. Vi consiglio prudenza...}{Credo che esista un posto simile, se davvero capisco cosa intendete, signora. Si trova su Low Dervish Way. Vi consiglio prudenza...}{}{}{}{}
+{227}{A:}{}{5}{}{207}{}
+{228}{}{}{}{}{}{}
+{229}{}{}{}{}{}{}
+{230}{}{}{}{}{}{}
+{231}{Un fine sarto.}{Un fine sarto.}{}{}{}{}
+{232}{A:}{}{5}{}{207}{}
+{233}{}{}{}{}{}{}
+{234}{}{}{}{}{}{}
+{235}{}{}{}{}{}{}
+{236}{Sono al vostro servizio.}{Sono al vostro servizio.}{}{}{}{}
+{237}{R:($0, 1040-1049)}{}{5}{ss -6}{109}{}
+{238}{R:($0, 1040-1059)}{}{5}{ss 7 , ss -13}{109}{}
+{239}{R:($0, 1040-1069)}{}{5}{ss 14}{109}{}
+{240}{R:($0, 1040-1049)}{}{-4}{ss -6}{109}{}
+{241}{R:($0, 1040-1059)}{}{-4}{ss 7 , ss -13}{109}{}
+{242}{R:($0, 1040-1069)}{}{-4}{ss 14}{109}{}
+{243}{Cosa potete dirmi di Tarant?}{}{5}{}{-15}{}
+{244}{C:}{}{5}{}{109}{}
+{245}{C:}{}{-4}{}{109}{}
+{246}{E:}{}{5}{}{}{}
+{247}{E:}{}{-4}{}{}{}
+{248}{}{}{}{}{}{}
+{249}{}{}{}{}{}{}
+{250}{}{}{}{}{}{}
+{251}{Se posso aiutarvi, lo farò. Cosa vorreste sapere?}{Se posso aiutarvi, lo farò. Cosa vorreste sapere?}{}{}{}{}
+{252}{R:($0, 1040-1049)}{}{5}{ss -6}{109}{}
+{253}{R:($0, 1040-1059)}{}{5}{ss 7 , ss -13}{109}{}
+{254}{R:($0, 1040-1069)}{}{5}{ss 14}{109}{}
+{255}{R:($0, 1040-1049)}{}{-4}{ss -6}{109}{}
+{256}{R:($0, 1040-1059)}{}{-4}{ss 7 , ss -13}{109}{}
+{257}{R:($0, 1040-1069)}{}{-4}{ss 14}{109}{}
+{258}{Ho qualche domanda sulla città.}{}{5}{}{-15}{}
+{259}{C:}{}{5}{}{109}{}
+{260}{C:}{}{-4}{}{109}{}
+{261}{E:}{}{5}{}{}{}
+{262}{E:}{}{-4}{}{}{}
+{263}{}{}{}{}{}{}
+{264}{}{}{}{}{}{}
+{265}{}{}{}{}{}{}
+{266}{Sono a vostra disposizione.}{}{}{}{}{}
+{267}{R:($0, 1040-1049)}{}{5}{ss -6}{109}{}
+{268}{R:($0, 1040-1059)}{}{5}{ss 7 , ss -13}{109}{}
+{269}{R:($0, 1040-1069)}{}{5}{ss 14}{109}{}
+{270}{R:($0, 1040-1049)}{}{-4}{ss -6}{109}{}
+{271}{R:($0, 1040-1059)}{}{-4}{ss 7 , ss -13}{109}{}
+{272}{R:($0, 1040-1069)}{}{-4}{ss 14}{109}{}
+{273}{Solo un paio di domande su Tarant, se posso?}{}{5}{}{-15}{}
+{274}{C:}{}{5}{}{109}{}
+{275}{C:}{}{-4}{}{109}{}
+{276}{E:}{}{5}{}{}{}
+{277}{E:}{}{-4}{}{}{}
+{278}{}{}{}{}{}{}
+{279}{}{}{}{}{}{}
+{280}{}{}{}{}{}{}
+{281}{Bene, che cosa posso fare per voi?}{Bene, che cosa posso fare per voi?}{}{}{}{}
+{282}{R:($0, 1040-1049)}{}{5}{ss -6}{109}{}
+{283}{R:($0, 1040-1059)}{}{5}{ss 7 , ss -13}{109}{}
+{284}{R:($0, 1040-1069)}{}{5}{ss 14}{109}{}
+{285}{R:($0, 1040-1049)}{}{-4}{ss -6}{109}{}
+{286}{R:($0, 1040-1059)}{}{-4}{ss 7 , ss -13}{109}{}
+{287}{R:($0, 1040-1069)}{}{-4}{ss 14}{109}{}
+{288}{Ho alcune domande sulla città.}{}{5}{}{-15}{}
+{289}{C:}{}{5}{}{109}{}
+{290}{C:}{}{-4}{}{109}{}
+{291}{E:}{}{5}{}{}{}
+{292}{E:}{}{-4}{}{}{}
+{293}{}{}{}{}{}{}
+{294}{}{}{}{}{}{}
+{295}{}{}{}{}{}{}
+{296}{Come posso aiutarvi.}{Come posso aiutarvi.}{}{}{}{}
+{297}{R:($0, 1040-1049)}{}{5}{ss -6}{109}{}
+{298}{R:($0, 1040-1059)}{}{5}{ss 7 , ss -13}{109}{}
+{299}{R:($0, 1040-1069)}{}{5}{ss 14}{109}{}
+{300}{R:($0, 1040-1049)}{}{-4}{ss -6}{109}{}
+{301}{R:($0, 1040-1059)}{}{-4}{ss 7 , ss -13}{109}{}
+{302}{R:($0, 1040-1069)}{}{-4}{ss 14}{109}{}
+{303}{Sto cercando informazioni su Tarant.}{}{5}{}{-15}{}
+{304}{C:}{}{5}{}{109}{}
+{305}{C:}{}{-4}{}{109}{}
+{306}{E:}{}{5}{}{}{}
+{307}{E:}{}{-4}{}{}{}
+{308}{}{}{}{}{}{}
+{309}{}{}{}{}{}{}
+{310}{}{}{}{}{}{}
+{311}{}{}{}{}{}{}
+{312}{}{}{}{}{}{}
+{313}{}{}{}{}{}{}
+{314}{}{}{}{}{}{}
+{315}{}{}{}{}{}{}
+{316}{}{}{}{}{}{}
+{317}{}{}{}{}{}{}
+{318}{}{}{}{}{}{}
+{319}{}{}{}{}{}{}
+{320}{}{}{}{}{}{}
+{321}{}{}{}{}{}{}
+{322}{}{}{}{}{}{}
+{323}{}{}{}{}{}{}
+{324}{}{}{}{}{}{}
+{325}{}{}{}{}{}{}
+{326}{}{}{}{}{}{}
+{327}{}{}{}{}{}{}
+{328}{}{}{}{}{}{}
+{329}{}{}{}{}{}{}
+{330}{}{}{}{}{}{}
+{331}{}{}{}{}{}{}
+{332}{}{}{}{}{}{}
+{333}{}{}{}{}{}{}
+{334}{Il negozio di H.T. Parnell è una mostra straordinaria. Si trova all'angolo tra Kensington e Desaille. Ve lo consiglio caldamente.}{Il negozio di H.T. Parnell è una mostra straordinaria. Si trova all'angolo tra Kensington e Desaille. Ve lo consiglio caldamente.}{}{}{}{}
+{335}{A:}{}{5}{}{338}{}
+{336}{}{}{}{}{}{}
+{337}{}{}{}{}{}{}
+{338}{C'è altre informazioni che potrei fornire?}{C'è altre informazioni che potrei fornire?}{}{}{}{}
+{339}{Sono interessato a farmi predire il futuro.}{}{5}{}{343}{}
+{340}{Quali sono le migliori taverne in giro.}{}{5}{}{347}{}
+{341}{Quali svaghi e intrattenimenti ci sono qui?}{}{5}{}{334}{}
+{342}{F:}{}{5}{}{-20}{}
+{343}{Delores Beston e Madame Toussaude sono le medium spirituali più note della città. Delores Beston si trova al numero 555 di Polton Cross. Madame Toussaude si trova all'angolo tra Devonshire e Low Dervish Way.}{Delores Beston e Madame Toussaude sono le medium spirituali più note della città. Delores Beston si trova al numero 555 di Polton Cross. Madame Toussaude si trova all'angolo tra Devonshire e Low Dervish Way.}{}{}{}{}
+{344}{A:}{}{5}{}{338}{}
+{345}{}{}{}{}{}{}
+{346}{}{}{}{}{}{}
+{347}{La locanda Grant's, all'angolo tra Kensington e Devonshire, è un locale onesto. Se vi piace mescolarvi con i benestanti, il Circolo per Gentiluomini Wellington si trova su Vermillion Road.}{La locanda Grant's, all'angolo tra Kensington e Devonshire, è un locale onesto.}{}{}{}{}
+{348}{A:}{}{5}{}{338}{}
+{349}{}{}{}{}{}{}
+{350}{}{}{}{}{}{}
+{351}{}{}{}{}{}{}
+{352}{Cercate un negozio che venda articoli magici, moderni o comuni?}{Perdonate la domanda, ma cercate un negozio che venda oggetti magici o qualcosa con merce più moderna?}{}{}{}{}
+{353}{Oggetti magici.}{}{5}{}{135}{}
+{354}{Merce moderna.}{}{5}{}{127}{}
+{355}{Un negozio che vende articoli comuni a prezzi accessibili.}{}{5}{}{207}{}
+{356}{Questo non sono affari vostri.}{}{5}{}{150}{re -5}
+{357}{F:}{}{5}{}{318}{}
+{358}{}{}{}{}{}{}
+{359}{}{}{}{}{}{}
+{360}{Cosa vorresti sapere?}{Cosa vorresti sapere?}{}{}{}{}
+{361}{Potreste indicarmi un negozio qui vicino?}{}{5}{ma 20}{360}{}
+{362}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta 20}{135}{}
+{363}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta -19, ma -19}{143}{}
+{364}{Dove c'è un buon posto dove alloggiare?}{}{5}{}{134}{}
+{365}{Informazioni locali uniche.}{}{5}{}{162}{}
+{366}{Cosa c'è da fare?}{}{5}{}{162}{}
+{367}{E:}{}{5}{}{}{}
+{368}{}{}{}{}{}{}
+{369}{}{}{}{}{}{}
+{370}{Cosa vorresti sapere?}{Cosa vorresti sapere?}{}{}{}{}
+{371}{Potreste indicarmi un negozio qui vicino?}{}{5}{ma 20}{370}{}
+{372}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta 20}{135}{}
+{373}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta -19, ma -19}{143}{}
+{374}{Dove c'è un buon posto dove alloggiare?}{}{5}{}{134}{}
+{375}{Informazioni locali uniche.}{}{5}{}{162}{}
+{376}{Cosa c'è da fare?}{}{5}{}{162}{}
+{377}{E:}{}{5}{}{}{}
+{378}{}{}{}{}{}{}
+{379}{}{}{}{}{}{}
+{380}{Come posso esservi utile?}{Come posso esservi utile?}{}{}{}{}
+{381}{Potreste indicarmi un negozio qui vicino?}{}{5}{ma 20}{380}{}
+{382}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta 20}{135}{}
+{383}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta -19, ma -19}{143}{}
+{384}{Dove c'è un buon posto dove alloggiare?}{}{5}{}{134}{}
+{385}{Informazioni locali uniche.}{}{5}{}{162}{}
+{386}{Cosa c'è da fare?}{}{5}{}{162}{}
+{387}{E:}{}{5}{}{}{}
+{388}{}{}{}{}{}{}
+{389}{}{}{}{}{}{}
+{390}{Non dovete far altro che chiedere, amico mio.}{Non dovete far altro che chiedere, gentile signora.}{}{}{}{}
+{391}{Potreste indicarmi un negozio qui vicino?}{}{5}{ma 20}{390}{}
+{392}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta 20}{135}{}
+{393}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta -19, ma -19}{143}{}
+{394}{Dove c'è un buon posto dove alloggiare?}{}{5}{}{134}{}
+{395}{Informazioni locali uniche.}{}{5}{}{162}{}
+{396}{Cosa c'è da fare?}{}{5}{}{162}{}
+{397}{E:}{}{5}{}{}{}
+{398}{}{}{}{}{}{}
+{399}{}{}{}{}{}{}
+{400}{Quale assistenza posso offrirvi?}{Quale assistenza posso offrirvi?}{}{}{}{}
+{401}{Potreste indicarmi un negozio qui vicino?}{}{5}{ma 20}{400}{}
+{402}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta 20}{135}{}
+{403}{Potreste indicarmi un negozio qui vicino?}{}{5}{ta -19, ma -19}{143}{}
+{404}{Dove c'è un buon posto dove alloggiare?}{}{5}{}{134}{}
+{405}{Informazioni locali uniche.}{}{5}{}{162}{}
+{406}{Cosa c'è da fare?}{}{5}{}{162}{}
+{407}{E:}{}{5}{}{0}{}

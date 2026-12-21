@@ -1,0 +1,84 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve. Posso chiedervi il vostro nome?}{}{5}{me0, re 41, qb 1137 2}{33}{}
+{3}{Questo è un modo di parlare da signora? Qual è il vostro nome?}{}{5}{me0, re-40, qb 1137 2}{33}{}
+{4}{Salve Cynthia.}{}{5}{me1, re 41, qb 1137 2}{41}{}
+{5}{Vedo che continuate a mancare di maniere da gentildonna, Cynthia...}{}{5}{me1, re-40, qb 1137 2}{41}{}
+{6}{Siete voi la bestia che sta distruggendo i conigli, Cynthia!}{}{5}{qu1137 3}{80}{}
+{7}{Sono felice che stiate di nuovo bene, Cynthia.}{}{5}{qu1138 4}{}{fl 79}
+{8}{È l'ora di morire!}{}{5}{qa 1137 5}{}{co, fl  99}
+{9}{Vi risparmierò affinché possiate compiere il male anche voi!}{}{5}{qa 1137 5}{0}{}
+{10}{Ora tu morire!}{}{-4}{qa 1137 5}{}{co, fl  99}
+{11}{Io lasciare te vivo. Io dire fare male! Like me. Io andare ora.}{}{-4}{qa 1137 5}{0}{}
+{12}{Uh... Salve. Come ti chiami?}{}{-4}{me0, re 41, qb 1137 2}{33}{}
+{13}{Uh... Questa non bella cosa per ragazza dire! Io solo volere tuo nome...}{}{-4}{me0, re-40, qb 1137 2}{33}{}
+{14}{Uh... Ciao. Sinthea.}{}{-4}{me1, re 41, qb 1137 2}{41}{}
+{15}{Tu ancora parlare male Sinthea...}{}{-4}{me1, re-40, qb 1137 2}{41}{}
+{16}{Tu cosa uccidere coniglio Sinthea...}{}{-4}{qu1137 3}{80}{}
+{17}{Io felice tu non lupo mannaro più Sinthea.}{}{-4}{qu1138 4}{}{fl 79}
+{33}{Il mio nome è Cynthia. Posso aiutarvi con qualcosa?}{Il mio nome è Cynthia. Posso aiutarvi con qualcosa?}{}{}{}{}
+{34}{Vorrei parlarvi della strage dei conigli...}{}{5}{qa1137 1, qb1137 3}{57}{}
+{35}{Farò del mio meglio per trovare una cura per voi, Cynthia.}{}{5}{qu1138 2}{76}{}
+{36}{Tu parlare di come coniglietto morire?}{}{-4}{qa1137 1, qb1137 3}{57}{}
+{37}{Io provare a prendere roba per fare Sinthea meglio.}{}{-4}{qu1138 2}{76}{}
+{38}{U:10}{}{1}{}{49}{}
+{39}{T:10}{}{1}{}{49}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Oh! Salve @pcname@. Posso aiutarvi con qualcosa?}{Oh! Salve @pcname@. Posso aiutarvi con qualcosa?}{}{}{}{}
+{42}{Vorrei parlarvi della strage dei conigli...}{}{5}{qa1137 1, qb1137 3}{57}{}
+{43}{Farò del mio meglio per trovare una cura per voi, Cynthia.}{}{5}{qu1138 2}{76}{}
+{44}{Tu parlare di come coniglietto morire?}{}{-4}{qa1137 1, qb1137 3}{57}{}
+{45}{Io provare a prendere roba per fare Sinthea meglio.}{}{-4}{qu1138 2}{76}{}
+{46}{U:10}{}{1}{}{49}{}
+{47}{T:10}{}{1}{}{49}{}
+{48}{E:}{}{1}{}{0}{}
+{49}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{50}{Vorrei parlarvi della strage dei conigli...}{}{5}{qa1137 1, qb1137 3}{57}{}
+{51}{Farò del mio meglio per trovare una cura per voi, Cynthia.}{}{5}{qu1138 2}{76}{}
+{52}{Tu parlare di come coniglietto morire?}{}{-4}{qa1137 1, qb1137 3}{57}{}
+{53}{Io provare a prendere roba per fare Sinthea meglio.}{}{-4}{qu1138 2}{76}{}
+{54}{U:10}{}{1}{}{49}{}
+{55}{T:10}{}{1}{}{49}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Oh, è terribile! Quei poveri animali! Sbranati di notte da qualche bestia orribile!}{Oh, è terribile! Quei poveri animali! Sbranati di notte da qualche bestia orribile!}{}{}{}{}
+{58}{Come fate a sapere che si tratta di una bestia orribile?}{}{5}{}{60}{}
+{59}{Perché tu pensare è bestia orribile?}{}{-4}{}{60}{}
+{60}{Beh. Non lo so con certezza. È solo che faccio questi incubi ogni notte... Sogni in cui una bestia orribile attacca e sbrana uno dei miei conigli. E ogni mattina mi sveglio scoprendo che è vero. [singhiozza] Vi prego! Aiutateci a scoprire chi sta facendo questo!}{Beh. Non lo so con certezza. È solo che faccio questi incubi ogni notte... Sogni in cui una bestia orribile attacca e sbrana uno dei miei conigli. E ogni mattina mi sveglio scoprendo che è vero. [singhiozza] Vi prego! Aiutateci a scoprire chi sta facendo questo!}{}{}{}{}
+{61}{Avete visto qualcosa... magari mentre tornavate dal vostro convegno d'amore?}{}{5}{}{64}{}
+{62}{Tu vedere qualcosa? Forse quando incontrare tuo promesso sposo?}{}{-4}{}{64}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{[arrossendo deliziosamente] Oh! No... È questo che vi ha detto padre? In verità vedevo il mio promesso sposo per un po'... Ma sono stata così esausta ultimamente, che non mi sono svegliata per il nostro appuntamento.}{[arrossendo deliziosamente] Oh! No... È questo che vi ha detto padre? In verità vedevo il mio promesso sposo per un po'... Ma sono stata così esausta ultimamente, che non mi sono svegliata per il nostro appuntamento.}{}{}{}{}
+{65}{Esausta? Ma perché?}{}{5}{}{68}{}
+{66}{Perché tu stanca?}{}{-4}{}{68}{}
+{67}{E:}{}{-4}{}{0}{}
+{68}{Sono molto angosciata da ciò che sta accadendo ai miei conigli. Non appena cala il sole, vengo nella mia stanza e cado in un sonno così profondo che non mi sveglio fino al mattino. Ma mi risveglio sempre dall'incubo... e quando controllo i conigli... un altro è stato ucciso.}{Sono molto angosciata da ciò che sta accadendo ai miei conigli. Non appena cala il sole, vengo nella mia stanza e cado in un sonno così profondo che non mi sveglio fino al mattino. Ma mi risveglio sempre dall'incubo... e quando controllo i conigli... un altro è stato ucciso.}{}{}{}{}
+{69}{Hmm... È molto misterioso... nessuno ha visto questa bestia...}{}{5}{}{72}{}
+{70}{Hmm... Che strano. Nessuno vede cosa uccide conigli...}{}{-4}{}{72}{}
+{71}{E:}{}{1}{}{0}{}
+{72}{Ho cercato di rimanere sveglia e fare la guardia, ma non ci sono riuscita. Pregarono che abbiate successo nel risolvere il mistero! Non voglio che mio padre perda la fattoria.}{Ho cercato di rimanere sveglia e fare la guardia, ma non ci sono riuscita. Pregarono che abbiate successo nel risolvere il mistero! Non voglio che mio padre perda la fattoria.}{}{}{}{}
+{73}{Continuerò a cercare indizi. Grazie per il vostro aiuto, Cynthia.}{}{5}{}{0}{}
+{74}{Io cercare ancora. Grazie per aiuto Sinthea.}{}{-4}{}{0}{}
+{75}{E:}{}{1}{}{0}{}
+{76}{Oh, grazie @pcname@! Vi prego, sbrigatevi! Padre farà in modo che venga chiusa a chiave mentre non ci siete. Addio.}{Oh, grazie @pcname@! Vi prego, sbrigatevi! Padre farà in modo che venga chiusa a chiave mentre non ci siete. Addio.}{}{}{}{}
+{77}{Addio.}{}{5}{}{0}{}
+{78}{Ciao-ciao!}{}{-4}{}{0}{}
+{79}{Ci avete salvati @pcname@! Vi ringrazio tanto! Che la vostra gentilezza sia benedetta!}{Ci avete salvati @pcname@! Vi ringrazio tanto! Che la vostra gentilezza sia benedetta!}{}{}{}{ADD BLESSING}
+{80}{[sotto shock] Io! Di che cosa state parlando? Non farei mai del male ai nostri conigli!}{[sotto shock] Io! Di che cosa state parlando? Non farei mai del male ai nostri conigli!}{}{}{}{}
+{81}{Temo che vi trasformiate in un licantropo di notte, Cynthia...}{}{5}{}{84}{}
+{82}{Tu essere lupo mannaro di notte Sinthea...}{}{-4}{}{84}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{[colpita dall'orrore] No! Non può essere! [realizzandolo all'improvviso] I sogni! ...questo spiegherebbe i sogni! Oh no! NO! Che cosa dobbiamo fare?}{[colpita dall'orrore] No! Non può essere! [realizzandolo all'improvviso] I sogni! ...questo spiegherebbe i sogni! Oh no! NO! Che cosa dobbiamo fare?}{}{}{}{}
+{85}{Dovrò uccidervi... È l'unico modo.}{}{5}{}{94}{}
+{86}{Non ne ho idea.}{}{5}{}{90}{}
+{87}{Tu dovere morire. È solo modo...}{}{-4}{}{94}{}
+{88}{Io non sapere.}{}{-4}{}{90}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Mio padre! Lui saprà cosa fare! Andate a parlargli. [singhiozzando] Io rimarrò qui. Se è sua volontà che io muoia... sarò qui...}{Mio padre! Lui saprà cosa fare! Andate a parlargli. [singhiozzando] Io rimarrò qui. Se è sua volontà che io muoia... sarò qui...}{}{}{}{}
+{91}{Vado a parlare con lui.}{}{5}{}{0}{}
+{92}{Io andare da lui.}{}{-4}{}{0}{}
+{93}{E:}{}{1}{}{0}{}
+{94}{[pallida] No! Vi prego... [singhiozzando] Vi prego, non fate mi del male! ...Parlate con mio padre ...ditegli cosa avete scoperto Vi prego!}{[pallida] No! Vi prego... [singhiozzando] Vi prego, non fate mi del male! ...Parlate con mio padre ...ditegli cosa avete scoperto Vi prego!}{}{}{}{}
+{95}{Parlerò prima con lui... non fuggite... vi rintraccerò.}{}{5}{}{0}{}
+{96}{No! Siete maledetta e dovete morire!}{}{5}{}{}{co, fl 99}
+{97}{Io andare da lui... Tu non correre... Io prendere te se tu correre.}{}{-4}{}{0}{}
+{98}{No! Tu bestia! Tu morire ora!}{}{-4}{}{}{co, fl 99}
+{99}{Augh! No! NO!... Qualcuno mi aiuti!}{Augh! No! NO!... Qualcuno mi aiuti!}{}{}{}{}

@@ -1,0 +1,21 @@
+{1}{G:}{}{}{}{}{}
+{2}{F:}{1}{5}{}{0}{}
+{3}{Salve.}{0}{5}{qb 1129 2}{9}{}
+{4}{Salve.}{0}{5}{qa 1129 3}{18}{}
+{5}{F:}{1}{-4}{}{0}{}
+{6}{Salve signor maggioldomo.}{0}{-4}{qb 1129 2}{9}{}
+{7}{Salve signor maggioldomo.}{0}{-4}{qa 1129 3}{18}{}
+{8}{E:}{}{1}{}{0}{}
+{9}{}{Posso aiutarla, signorina?}{}{}{}{}
+{10}{Ehm... Sì. Mi manda Madam Lil...}{}{5}{qu1129 2}{15}{}
+{11}{Sì. Madam Lil mi manda dal signor Franklin.}{}{5}{qu1129 2}{15}{}
+{12}{Ehm... Madum Lil manda me...}{}{-4}{qu1129 2}{15}{}
+{13}{Sì. Io venuto per servire signol Franklin.}{}{-4}{qu1129 2}{15}{}
+{14}{E:}{}{1}{}{0}{}
+{15}{}{Sì. La sta aspettando... L'attende nella camera da letto.}{}{}{}{}
+{16}{Grazie.}{}{5}{}{0}{}
+{17}{Grazie.}{}{-4}{}{0}{}
+{18}{}{Il signor Franklin ha finito con lei. La prego di andarsene.}{}{}{}{}
+{19}{Ha finito con me? Beh!}{}{5}{}{0}{}
+{20}{Lui finito con me? Umpf!}{}{-4}{}{0}{}
+{21}{}{}{}{}{}{}

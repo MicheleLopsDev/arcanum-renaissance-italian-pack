@@ -1,0 +1,65 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. Potrei chiedervi il vostro nome?}{}{5}{me 0, re 41}{33}{}
+{3}{Salute, Herzod. Avete un momento?}{}{5}{me 1, re 41}{86}{}
+{4}{Signore! Perché mi state insultando?!}{}{5}{me 0, re -40}{11}{}
+{5}{Herzod! Perché parole tanto dure?}{}{5}{me 1, re -40}{11}{}
+{7}{Uh... Ciao! Tu chi?}{}{-4}{me 0}{33}{}
+{8}{Ehi Herzod! Tu parla con me...?}{}{-4}{me 1}{86}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Sarò pure soltanto uno studente qui a Tulla, ma perfino io riesco a scorgere gli evidenti difetti del vostro carattere, signore! Lasciatemi ai miei studi!}{Sarò pure soltanto uno studente qui a Tulla, ma perfino io riesco a scorgere gli evidenti difetti del vostro carattere, signora! Lasciatemi ai miei studi!}{}{}{}{}
+{12}{Fermatevi, signore. Siete proprio sicuro di avermi giudicato bene...?}{}{5}{ch 17}{18}{re +15}
+{13}{Non voglio essere d'impiccio. Potreste sorvolare per il momento?}{}{5}{me 0}{29}{re +10}
+{14}{Herzod, vi prego! Se solo poteste avere un po' di pazienza con me...}{}{5}{me 1}{29}{re +10}
+{15}{Continuate a parlare così e non vi diplomerete mai...}{}{5}{}{23}{re -5}
+{16}{E:}{}{5}{}{0}{}
+{18}{[Il giovane vi osserva, annuendo.] Sì, vedo che avete ragione, signore. Vi prego, perdonate la mia miopia e la lingua troppo lunga. Come posso aiutarvi quest'oggi?}{[Il giovane vi osserva, annuendo.] Sì, vedo che avete ragione, signora. Vi prego, perdonate la mia miopia e la lingua troppo lunga. Come posso aiutarvi quest'oggi?}{}{}{}{}
+{19}{Vi ringrazio. E voi chi siete, signore?}{}{5}{}{86}{}
+{20}{Ve ne sono grato, Herzod. Posso disturbarvi per un istante?}{}{5}{}{86}{}
+{21}{E:}{}{5}{}{0}{}
+{23}{Lo credete davvero? È evidente che non avete alcuna esperienza con la magia né con gli uomini che la praticano! Non credereste mai alle cose che ho appreso! Potrei annientarvi con un semplice gesto del polso!}{Lo credete davvero? È evidente che non avete alcuna esperienza con la magia né con gli uomini che la praticano! Non credereste mai alle cose che ho appreso! Potrei annientarvi con un semplice gesto del polso!}{}{}{}{}
+{24}{Non occorre arrivare a tanto. Vi prego, perdonate il mio sfogo...}{}{5}{}{29}{re +10}
+{25}{Mi divertirò moltissimo a impartirvi questa lezione...}{}{5}{}{}{co, fl 27}
+{26}{E:}{}{5}{}{0}{}
+{27}{Folle! Vi distruggerò! (Sempre che, ehm, riesca a ricordare quell'incantesimo...)}{Folle! Vi distruggerò! (Sempre che, ehm, riesca a ricordare quell'incantesimo...)}{}{}{}{}
+{29}{[Il giovane vi squadra con aria valutativa.] Immagino di poter provare a sorvolare sulle vostre innumerevoli imperfezioni. Che cosa volete?}{[Il giovane vi squadra con aria valutativa.] Immagino di poter provare a sorvolare sulle vostre innumerevoli imperfezioni. Che cosa volete?}{}{}{}{}
+{30}{Vi ringrazio. E voi chi siete, signore?}{}{5}{me 0}{33}{re +5}
+{31}{Ve ne sono grato, Herzod. Posso disturbarvi per un istante?}{}{5}{me 1}{86}{}
+{32}{E:}{}{5}{}{0}{}
+{33}{Sono Herzod Munk, apprendista mago del Collegio di Fantasmagoria! Come state, signore?}{Sono Herzod Munk, apprendista mago del Collegio di Fantasmagoria! Come state, signora?}{}{}{}{}
+{34}{Molto bene, vi ringrazio. Posso farvi qualche domanda, Herzod?}{}{5}{}{86}{}
+{36}{Uh... ciao! Io fa domande a te?}{}{-4}{}{86}{}
+{37}{E:}{}{1}{}{0}{}
+{39}{Tulla? Oh, è un luogo meraviglioso! Pieno di cose così bizzarre e persone interessanti. Se solo non dovessi sobbarcarmi tutto questo maledetto studio! Come dovrebbe divertirsi un ragazzo se tiene sempre il naso sui libri?}{Tulla? Oh, è un luogo meraviglioso! Pieno di cose così bizzarre e persone interessanti. Se solo non dovessi sobbarcarmi tutto questo maledetto studio! Come dovrebbe divertirsi un ragazzo se tiene sempre il naso sui libri?}{}{}{}{}
+{40}{Vi resta ancora molto da studiare?}{}{5}{}{46}{}
+{42}{Uh... ok. Tanti cacciatori?}{}{-4}{}{46}{}
+{43}{E:}{}{1}{}{0}{}
+{46}{Oh, non molto, a dire il vero. Qualche noiosa dissertazione, alcune dimostrazioni illusorie... nulla di troppo difficile. Certo, poi c'è l'esame finale...}{Oh, non molto, a dire il vero. Qualche noiosa dissertazione, alcune dimostrazioni illusorie... nulla di troppo difficile. Certo, poi c'è l'esame finale...}{}{}{}{}
+{47}{Che cosa comporta?}{}{5}{}{56}{}
+{48}{Cosa quello?}{}{-4}{}{56}{}
+{49}{E:}{}{1}{}{0}{}
+{56}{C'è un labirinto sotto Tulla. Fu costruito da un illusionista secoli fa... un vecchio elfo di nome Fa'al Kin. Per superare l'esame finale devo recuperare un calice di platino al centro del Labirinto di Fa'al Kin e riportarlo al Maestro Illusionista. Non è che io non creda di potercela fare, è solo che ci sono tante altre cose che preferirei fare...}{C'è un labirinto sotto Tulla. Fu costruito da un illusionista secoli fa... un vecchio elfo di nome Fa'al Kin. Per superare l'esame finale devo recuperare un calice di platino al centro del Labirinto di Fa'al Kin e riportarlo al Maestro Illusionista. Non è che io non creda di potercela fare, è solo che ci sono tante altre cose che preferirei fare...}{}{}{}{}
+{57}{Ebbene, nessuno ha mai detto che gli studi fossero facili. Buona fortuna...}{}{5}{}{75}{re -5}
+{58}{Hmmm. Forse potrei esservi d'aiuto?}{}{5}{}{78}{re +5}
+{60}{Forse io aiuta!}{}{-4}{}{71}{}
+{61}{E:}{}{1}{}{0}{}
+{71}{[Reprime una risata.] No, non credo proprio che sareste all'altezza dell'impresa, amico mio. Senza offesa, ma avete la lama un tantino spuntata. Grazie comunque per l'offerta...}{[Reprime una risata.] No, non credo proprio che sareste all'altezza dell'impresa, signora. Senza offesa, ma avete la lama un tantino spuntata. Grazie comunque per l'offerta...}{}{}{}{}
+{72}{E:}{}{1}{}{0}{}
+{75}{Ma dico! Non è un atteggiamento molto comprensivo. Evidentemente non avete idea delle pressioni a cui sono sottoposto qui. Buona giornata, signore...}{Ma dico! Non è un atteggiamento molto comprensivo. Evidentemente non avete idea delle pressioni a cui sono sottoposto qui. Buona giornata, signora...}{}{}{}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{[Vi lancia uno sguardo sornione.] Questa sì che è una possibilità. Sì, potrebbe funzionare a meraviglia. Così più tardi potrei svignarmela con gli altri ragazzi... c'è un torneo di palle di fuoco nel pomeriggio a cui morirei dalla voglia di partecipare. D'accordo! Ho una vecchia Pergamena del Demone Fantasma qui da qualche parte... consideriamola il vostro compenso, va bene?}{[Vi lancia uno sguardo sornione.] Questa sì che è una possibilità. Sì, potrebbe funzionare a meraviglia. Così più tardi potrei svignarmela con gli altri ragazzi... c'è un torneo di palle di fuoco nel pomeriggio a cui morirei dalla voglia di partecipare. D'accordo! Ho una vecchia Pergamena del Demone Fantasma qui da qualche parte... consideriamola il vostro compenso, va bene?}{}{}{}{qu1150 1}
+{79}{Fatto...}{}{5}{}{84}{qu1150 2}
+{80}{Forse. Ti auguro una buona giornata...}{}{5}{}{0}{}
+{84}{Benissimo! La pergamena sarà vostra non appena tornerete con il calice. L'ingresso del Labirinto è proprio là fuori, nel cortile... è un arco di pietra. Avrete bisogno di questa moneta per attraversarlo ed entrare nel Labirinto. [Vi porge una moneta.] Sarò qui quando avrete finito!}{Benissimo! La pergamena sarà vostra non appena tornerete con il calice. L'ingresso del Labirinto è proprio là fuori, nel cortile... è un arco di pietra. Avrete bisogno di questa moneta per attraversarlo ed entrare nel Labirinto. [Vi porge una moneta.] Sarò qui quando avrete finito!}{}{}{}{in -5695}
+{85}{E:}{}{5}{}{0}{}
+{86}{Certamente! Cosa desiderate sapere?}{Certamente! Cosa desiderate sapere?}{}{}{}{}
+{88}{Cosa potete dirmi di Tulla, Herzod?}{}{5}{qu1150 0}{39}{}
+{89}{Forse potrei recuperare io il calice dal Labirinto di Fa'al Kin...}{}{5}{qu1150 1}{78}{}
+{91}{Devo ancora recuperare il calice dal Labirinto di Fa'al Kin...}{}{5}{qu1150 2, ni 5694}{107}{}
+{92}{Ho recuperato il calice... [Consegnaglielo.]}{}{5}{ qu1150 2, in 5694}{-4}{in 5694}
+{94}{Racconta di Tulla a me, Herzod!}{}{-4}{qu1150 0}{39}{}
+{95}{E:}{}{1}{}{0}{}
+{107}{Capisco. Buona fortuna! Sarò qui quando avrete preso il calice...}{Capisco. Buona fortuna! Sarò qui quando avrete preso il calice...}{}{}{}{}
+{108}{E:}{}{1}{}{0}{}
+{113}{Davvero?! Magnifico! Ecco la pergamena che vi avevo promesso. [Ve la consegna.] Sentite... teniamo la faccenda tra noi due, d'accordo? Non credo che il Rettore approverebbe i miei metodi...}{Davvero?! Magnifico! Ecco la pergamena che vi avevo promesso. [Ve la consegna.] Sentite... teniamo la faccenda tra noi due, d'accordo? Non credo che il Rettore approverebbe i miei metodi...}{}{}{}{qu1150 4, lf1 1}
+{114}{E:}{}{1}{}{0}{}
+{116}{Grazie ancora per il vostro aiuto! Studiare dovrebbe essere sempre così facile!}{Grazie ancora per il vostro aiuto! Studiare dovrebbe essere sempre così facile!}{}{}{}{}

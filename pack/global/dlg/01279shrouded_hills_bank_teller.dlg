@@ -1,0 +1,32 @@
+{1}{Salve. Benvenuti alla Banca di Tristi Colline. Come posso aiutarvi oggi?}{Salve. Benvenuti alla Banca di Tristi Colline. Come posso aiutarvi oggi?}{}{}{}{}
+{2}{Stavo solo passando, grazie. Buona giornata.}{}{5}{}{0}{}
+{3}{Sono qui per fare un prelievo. LE MANI IN ALTO!}{}{5}{qa1059 1, qu1060 0}{-7}{}
+{4}{Sono qui per fare un prelievo. LE MANI IN ALTO!}{}{5}{qa1059 1, qa1060 1}{-7}{}
+{5}{Sono qui per fare un prelievo. LE MANI IN ALTO!}{}{5}{qu1059 0, qa1060 1}{-7}{}
+{6}{Niente... ciao ciao...}{}{-4}{}{0}{}
+{7}{IO RAPINARE BANCA! Mettere mani in alto!}{}{-4}{qa1059 1, qu1060 0}{-7}{}
+{8}{IO RAPINARE BANCA! Mettere mani in alto!}{}{-4}{qa1059 1, qa1060 1}{-7}{}
+{9}{IO RAPINARE BANCA! Mettere mani in alto!}{}{-4}{qu1059 0, qa1060 1}{-7}{}
+{10}{[Le cade la mascella quando vede l'arma.] Va bene... come volete. Per favore... prendete la chiave della stanza sul retro... la combinazione della cassaforte è 12-03-70! [Vi porge una chiave e poi sussurra.] Basta che non mi facciate del male...}{[Le cade la mascella quando vede l'arma.] Va bene... come volete. Per favore... prendete la chiave della stanza sul retro... la combinazione della cassaforte è 12-03-70! [Vi porge una chiave e poi sussurra.] Basta che non mi facciate del male...}{}{}{}{rp-1049, rp1050}
+{11}{Ottima scelta, signora. State zitta ora, e buona giornata...}{}{5}{}{-14}{gf2116 1, in -4409, gf2126 1}
+{12}{Grazie, signora! Ciao ciao!}{}{-4}{}{-14}{gf2116 1, in -4409, gf2126 1}
+{13}{[La cassiera vi guarda e sorride beffarda.] Cosa, avete intenzione di derubarci con una grande spada o magari lanciando un incantesimo? Senti, giovanotto... se te ne vai da qui adesso, non dirò nemmeno alle guardie quanto sei sciocco.}{[La cassiera vi guarda e sorride beffarda.] Cosa, avete intenzione di derubarci con una grande spada o magari lanciando un incantesimo? Ascoltate, ragazza... se ve ne andate da hier adesso, non dirò nemmeno alle guardie quanto siete sciocca.}{}{}{}{}
+{14}{Capisco. Buona giornata allora.}{}{5}{}{0}{}
+{15}{Ve ne pentirete...}{}{5}{}{-25}{}
+{16}{Uh... va bene. Io vado ora.}{}{-4}{}{0}{}
+{17}{Ti faccio a pezzi per questo...}{}{-4}{}{-25}{}
+{18}{Guardie! Guardie! Quest'uomo mi sta minacciando!}{Mi dispiace doverlo fare. Guardie! Occupatevi di questa donna!}{}{}{}{}
+{19}{}{}{}{}{}{}
+{20}{Brutto codardo figlio di un cane! NESSUNO prende i miei soldi!}{Brutta megera codarda! NESSUNO prende i miei soldi!}{}{}{}{}
+{21}{}{}{}{}{}{}
+{22}{Al ladro! È il ladro! Aiuto! Aiuto!}{Al ladro! È il ladro! Aiuto! Aiuto!}{}{}{}{}
+{23}{}{}{}{}{}{}
+{24}{Grazie di VERO cuore! Siete un eroe! C'è altro che possa fare per voi?}{Grazie di VERO cuore! Siete un eroe! C'è altro che possa fare per voi?}{}{}{}{lf3 1}
+{25}{Stavo solo passando, grazie. Buona giornata.}{}{5}{}{0}{}
+{26}{Sono qui per fare un prelievo. LE MANI IN ALTO!}{}{5}{qa1059 1, qu1060 0}{-7}{}
+{27}{Sono qui per fare un prelievo. LE MANI IN ALTO!}{}{5}{qa1059 1, qa1060 1}{-7}{}
+{28}{Sono qui per fare un prelievo. LE MANI IN ALTO!}{}{5}{qu1059 0, qa1060 1}{-7}{}
+{29}{Niente... ciao ciao...}{}{-4}{}{0}{}
+{30}{IO RAPINARE BANCA! Mettere mani in alto!}{}{-4}{qa1059 1, qu1060 0}{-7}{}
+{31}{IO RAPINARE BANCA! Mettere mani in alto!}{}{-4}{qa1059 1, qa1060 1}{-7}{}
+{32}{IO RAPINARE BANCA! Mettere mani in alto!}{}{-4}{qu1059 0, qa1060 1}{-7}{}

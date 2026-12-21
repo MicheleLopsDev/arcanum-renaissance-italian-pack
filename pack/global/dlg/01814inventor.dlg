@@ -1,0 +1,58 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{29}{}
+{3}{T:12, 15, 13}{}{1}{}{29}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{41}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{41}{}
+{6}{E:}{}{1}{}{0}{}
+{9}{[L'inventore sembra improvvisamente realizzare qualcosa su di voi.] Oh cielo! Non potete entrare nella mia bottega, mago... Sicuramente saprete l'effetto che la vostra aura avrà sui miei delicati strumenti? Dovete andarvene immediatamente!}{[L'inventore sembra improvvisamente realizzare qualcosa su di voi.] Oh cielo! Non potete entrare nella mia bottega, mago... Sicuramente saprete l'effetto che la vostra aura avrà sui miei delicati strumenti? Dovete andarvene immediatamente!}{}{}{}{lf1 1}
+{10}{I:}{}{1}{}{0}{re -3}
+{11}{F:}{}{1}{}{0}{re -1}
+{12}{E:}{}{1}{}{0}{}
+{15}{Siete tornato nella mia umile bottega! È bello rivedervi, @pcname@. Cosa posso fare per voi?}{Siete tornato nella mia umile bottega! È bello rivedervi, @pcname@. Cosa posso fare per voi?}{}{}{}{}
+{16}{T:12, 15, 13}{}{1}{}{29}{}
+{17}{B:}{}{1}{}{29}{}
+{18}{E:}{}{1}{}{0}{}
+{21}{Oh cielo! Oh cielo... Sono umiliato di trovarmi in presenza di un così grande tecnologo. Forse un giorno anch'io sarò capace di tale genio. Vi prego... cosa posso fare per assistervi, signore?}{Oh cielo! Oh cielo... Sono umiliato di trovarmi in presenza di un così grande tecnologo. Forse un giorno anch'io sarò capace di tale genio. Vi prego... cosa posso fare per assistervi, signora?}{}{}{}{}
+{22}{T:12, 15, 13}{}{1}{}{29}{}
+{23}{Che genere di merce trattate qui?}{}{5}{}{41}{}
+{24}{Uh... Che c'hai 'qui?}{}{-4}{}{41}{}
+{25}{B:}{}{1}{}{29}{}
+{26}{E:}{}{1}{}{0}{}
+{29}{Volete qualcos'altro?}{Volete qualcos'altro?}{}{}{}{}
+{30}{T:12, 15, 13}{}{1}{}{29}{}
+{33}{B:}{}{1}{}{29}{}
+{34}{Dove posso trovare un esperto per armare e disarmare le trappole?}{}{5}{tr15 1, tr15 -1}{61}{}
+{35}{Dove esperto per armare trappole essere?}{}{-4}{tr15 1, tr15 -1}{61}{}
+{36}{Dove posso trovare un esperto nell'addestramento alle armi da fuoco?}{}{5}{tr13 1, tr13 -1}{65}{}
+{37}{Dove esperto armi fuoco essere?}{}{-4}{tr13 1, tr13 -1}{65}{}
+{38}{Dove posso trovare un esperto nell'addestramento allo scasso?}{}{5}{tr12 1, tr12 -1}{69}{}
+{39}{Dove scasso tizio esperto tizio essere?}{}{-4}{tr12 1, tr12 -1}{69}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Beh, essendo un inventore, ho a disposizione un vasto assortimento di parti tecnologiche. Ho molti componenti elettrici, alcuni elementi meccanici ed esplosivi, e tengo anche una scorta di carburante e cariche. Qualcosa di tutto ciò vi interessa?}{Beh, essendo un inventore, ho a disposizione un vasto assortimento di parti tecnologiche. Ho molti componenti elettrici, alcuni elementi meccanici ed esplosivi, e tengo anche una scorta di carburante e cariche. Qualcosa di tutto ciò vi interessa?}{}{}{}{}
+{42}{T:12, 15, 13}{}{1}{}{29}{}
+{45}{B:}{}{1}{}{29}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Cosa vuoi @pcname@?}{Cosa vuoi @pcname@?}{}{}{}{}
+{48}{T:12, 15, 13}{}{1}{}{29}{}
+{49}{B:}{}{1}{}{29}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Non posso permettere maghi del vostro calibro nella mia bottega. Ci sono raffinati dispositivi tecnologici in giro!}{Non posso permettere maghi del vostro calibro nella mia bottega. Ci sono raffinati dispositivi tecnologici in giro!}{}{}{}{}
+{54}{I:}{}{1}{}{0}{re -3}
+{55}{F:}{}{1}{}{0}{re -1}
+{56}{E:}{}{1}{}{0}{}
+{57}{Volete forse distruggere la mia pregiata merce? Fuori dalla mia bottega, mago!}{Volete forse distruggere la mia pregiata merce? Fuori dalla mia bottega, mago!}{}{}{}{}
+{58}{I:}{}{1}{}{0}{re -3}
+{59}{F:}{}{1}{}{0}{re -1}
+{60}{E:}{}{1}{}{0}{}
+{61}{Potreste provare a cercare a Caladon o Roseborough, o forse nel Clan della Ruota dei nani, qualcuno che vi dia un addestramento esperto nel disarmo delle trappole.}{Potreste provare a cercare a Caladon o Roseborough, o forse nel Clan della Ruota dei nani, qualcuno che vi dia un addestramento esperto nel disarmo delle trappole.}{}{}{}{ru 2184}
+{62}{Grazie.}{}{5}{}{29}{}
+{63}{Grazie.}{}{-4}{}{29}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Potete trovare un addestramento più avanzato per le armi da fuoco a Tristi Colline o a Radice Nera.}{Potete trovare un addestramento più avanzato per le armi da fuoco a Tristi Colline o a Radice Nera.}{}{}{}{ru 2182}
+{66}{Grazie.}{}{5}{}{29}{}
+{67}{Grazie.}{}{-4}{}{29}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{So che c'è un tizio a Radice Nera, ma quasi tutti i rigattieri specializzati nel commercio di rottami metallici, parti di macchine e altra spazzatura potrebbero probabilmente aiutarvi.}{So che c'è un tizio a Radice Nera, ma quasi tutti i rigattieri specializzati nel commercio di rottami metallici, parti di macchine e altra spazzatura potrebbero probabilmente aiutarvi.}{}{}{}{}
+{70}{Grazie.}{}{5}{}{29}{}
+{71}{Grazie.}{}{-4}{}{29}{}
+{72}{E:}{}{1}{}{0}{}

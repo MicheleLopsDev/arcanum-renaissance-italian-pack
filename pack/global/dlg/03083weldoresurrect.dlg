@@ -1,0 +1,15 @@
+{1}{Devo porgerle i miei più sentiti ringraziamenti per avermi strappato alla tomba, signore.}{Devo porgerle i miei più sentiti ringraziamenti per avermi strappato alla tomba, signora.}{}{}{}{}
+{2}{Non c'è davvero di che. Ti uniresti di nuovo a me?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Tu unire.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{}
+{10}{Sarebbe un piacere, signore.}{Sarebbe un piacere, signora.}{}{}{}{}
+{11}{Proseguiamo, allora.}{}{5}{}{-10}{}
+{12}{Noi andiamo ora.}{}{-4}{}{-10}{}
+{15}{La prego di non considerarmi ingrato per aver declinato la sua offerta. C'è altro?}{La prego di non considerarmi ingrato per aver declinato la sua offerta. C'è altro?}{}{}{}{}
+{16}{N:}{}{1}{}{0}{}
+{20}{Che situazione spiacevole. Sono morto. Se volesse aiutarmi a tornare nel mondo dei vivi, le sarei davvero riconoscente... sa, è piuttosto doloroso.}{Che situazione spiacevole. Sono morto. Se volesse aiutarmi a tornare nel mondo dei vivi, le sarei davvero riconoscente... sa, è piuttosto doloroso.}{}{}{}{}
+{21}{Salve. Come posso esserle utile?}{Salve. Come posso esserle utile?}{}{}{}{}
+{22}{Ti uniresti di nuovo a me?}{}{5}{}{15}{jo 0 10}
+{23}{Tu unire.}{}{-4}{}{15}{jo 0 10}
+{29}{E:}{}{1}{}{0}{}
+{30}{Devo porgerle i miei più sentiti ringraziamenti per avermi strappato alla tomba, signore.}{Devo porgerle i miei più sentiti ringraziamenti per avermi strappato alla tomba, signora.}{}{}{}{}

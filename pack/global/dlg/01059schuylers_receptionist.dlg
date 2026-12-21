@@ -1,0 +1,45 @@
+{1}{Salve. Le do il benvenuto da P. Schuyler & Figli, mercanti di oggetti rari e preziosi. Il mio nome è James Kingsford. Come posso esserle utile?}{Salve. Le do il benvenuto da P. Schuyler & Figli, mercanti di oggetti rari e preziosi. Il mio nome è James Kingsford. Come posso esserle utile?}{}{}{}{}
+{2}{Salve. Vorrei parlare con qualcuno riguardo a questo anello.}{}{5}{in 2804, lf1 0}{10}{}
+{3}{Salve. Vorrei parlare con qualcuno riguardo a un anello che avevo.}{}{5}{ni 2804, lf1 0}{10}{}
+{4}{Senta, ho DAVVERO bisogno di parlare con qualcuno riguardo a questo anello...}{}{5}{in 2804, lf1 1}{20}{}
+{5}{Senta, ho DAVVERO bisogno di parlare con qualcuno riguardo a un anello che avevo...}{}{5}{ni 2804, lf1 1}{20}{}
+{6}{Ehm... ascolti, signor Kingsford. Le CONSIGLIO di lasciarmi entrare...}{}{5}{lf1 1, lf2 0}{27}{}
+{8}{Ehm... io ha domande su anello...}{}{-4}{}{64}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{In cosa posso aiutarla, esattamente? Ha acquistato l'anello da P. Schuyler & Figli?}{In cosa posso aiutarla, esattamente? Ha acquistato l'anello da P. Schuyler & Figli?}{}{}{}{}
+{11}{Non esattamente. L'anello mi è stato dato da... ehm... qualcuno...}{}{5}{}{15}{}
+{15}{Sono molto spiacente, ma non garantiamo la qualità dei nostri articoli a meno che non siano stati acquistati direttamente da noi. Ora, se non c'è altro, devo proprio tornare al lavoro...}{Sono molto spiacente, ma non garantiamo la qualità dei nostri articoli a meno che non siano stati acquistati direttamente da noi. Ora, se non c'è altro, devo proprio tornare al lavoro...}{}{}{}{}
+{16}{No, lei non capisce. Forse se parlassi con il signor Schuyler?}{}{5}{}{20}{}
+{20}{Temo sia del tutto impossibile. Gli Schuyler sono uomini estremamente impegnati, e SO per certo che non possono essere disturbati per qualcosa di così futile come i suoi dubbi su un articolo che non ha neppure acquistato...}{Temo sia del tutto impossibile. Gli Schuyler sono uomini estremamente impegnati, e SO per certo che non possono essere disturbati per qualcosa di così futile come i suoi dubbi su un articolo che non ha neppure acquistato...}{}{}{}{}
+{21}{Ma aspetti! Devo solo scoprire chi...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Sono comunque davvero lieto che abbia fatto un salto qui. Si guardi pure intorno nel negozio, se lo desidera. Buona giornata...}{Sono comunque davvero lieto che abbia fatto un salto qui. Si guardi pure intorno nel negozio, se lo desidera. Buona giornata...}{}{}{}{gf1018 1}
+{27}{[Il tuo tono sembra preoccuparlo.] Oh, davvero? Su quali basi mi CONSIGLIA di lasciarla entrare qui?}{[Il tuo tono sembra preoccuparlo.] Oh, davvero? Su quali basi mi CONSIGLIA di lasciarla entrare qui?}{}{}{}{}
+{28}{Faccio parte delle autorità di Tarant. Stiamo conducendo un'indagine...}{}{5}{}{34}{}
+{29}{Sulla base del fatto che, altrimenti, comincerà a sanguinare...}{}{5}{}{}{co, fl 32}
+{30}{Nessun motivo, davvero. Buona giornata, signore...}{}{5}{}{0}{}
+{32}{Non tollererò un simile trattamento da lei, signore! Si difenda!}{Non tollererò un simile trattamento da lei, signora! Si difenda!}{}{}{}{}
+{34}{[Sembra un po' scosso.] L-l-le autorità... perché...? [Riacquista un po' della calma perduta.] Capisco. Beh, se è così, esigo di vedere le sue credenziali, signore...}{[Sembra un po' scosso.] L-l-le autorità... perché...? [Riacquista un po' della calma perduta.] Capisco. Beh, se è così, esigo di vedere le sue credenziali, signora...}{}{}{}{}
+{35}{Non è nella posizione di pretendere nulla. Apra queste porte...}{}{5}{ps 4}{44}{}
+{36}{Non è nella posizione di pretendere nulla. Apra queste porte...}{}{5}{ps -3}{40}{lf2 1}
+{37}{[Infila la mano nella giacca.] Sembra che le abbia smarrite...}{}{5}{}{40}{}
+{38}{Questa indagine è conclusa. Le auguro buona giornata...}{}{5}{}{0}{}
+{40}{[Ti rivolge un sorrisetto beffardo, non convinto dal tentativo.] Capisco... ehm, agente. Senta, amico... se se ne va subito, non chiamerò le VERE autorità per farla sbattere fuori a calci. Abbiamo finito qui?}{[Ti rivolge un sorrisetto beffardo.] Capisco. Senta, signora... se se ne va subito, non chiamerò le VERE autorità per farla sbattere fuori a calci. Abbiamo finito qui?}{}{}{}{}
+{41}{Sì, direi proprio di sì. Sembra che non abbia altra scelta se non ucciderla...}{}{5}{}{}{co, fl 32}
+{42}{Sì, me ne vado subito...}{}{5}{}{0}{}
+{44}{[Lo stratagemma sembra funzionare.] Ehm... senta, io non ho NULLA a che fare con ciò che succede laggiù! Lavoro solo qui sopra, sorveglio l'ingresso...}{[Lo stratagemma sembra funzionare.] Ehm... senta, io non ho NULLA a che fare con ciò che succede laggiù! Lavoro solo qui sopra, sorveglio l'ingresso...}{}{}{}{}
+{45}{Che cosa sta succedendo esattamente laggiù, signor Kingsford?}{}{5}{}{47}{}
+{47}{No! Non posso parlarne! L-loro... mi hanno fatto qualcosa... se glielo dico, allora... la prego, non mi costringa a dire altro! [Ti porge una chiave.] La prego, prenda questa e mi lasci andare...!}{No! Non posso parlarne! L-loro... mi hanno fatto qualcosa... se glielo dico, allora... la prego, non mi costringa a dire altro! [Ti porge una chiave.] La prego, prenda questa e mi lasci andare...!}{}{}{}{in -4403}
+{48}{Va bene, James. Puoi andare. Me ne occuperò io...}{}{5}{}{-9}{}
+{49}{Mi dispiace, ma dovrà dirmi TUTTO!}{}{5}{}{53}{}
+{51}{Grazie! Me ne vado, e prometto che non tornerò mai più...!}{Grazie! Me ne vado, e prometto che non tornerò mai più...!}{}{}{}{}
+{53}{Oh dio, no... [Si avvicina, sussurrando.] Va bene, forse se non sentono. Sono dei mostri! Non ha idea di cosa accada laggiù! Lavoro per loro solo perché ero caduto in disgrazia e la mia famiglia aveva bisogno di denaro. Ma se l'avessi saputo... preferirei morire di fame piuttosto che sapere quello che so!}{Oh dio, no... [Si avvicina, sussurrando.] Va bene, forse se non sentono. Sono dei mostri! Non ha idea di cosa accada laggiù! Lavoro per loro solo perché ero caduto in disgrazia e la mia famiglia aveva bisogno di denaro. Ma se l'avessi saputo... preferirei morire di fame piuttosto che sapere quello che so!}{}{}{}{}
+{54}{Cosa? Che c'è! Cos'ha di tanto strano P. Schuyler & Figli?}{}{5}{}{56}{}
+{56}{[Suda copiosamente, sibilando tra i denti.] Non sono ciò che sembrano, FANNO cose... oh, dio! NO! LE AVEVO DETTO CHE L'AVREBBERO SAPUTO SE AVESSI PARLATO...! FA MALE! OH DIO, FA MALE!}{[Suda copiosamente, sibilando tra i denti.] Non sono ciò che sembrano, FANNO cose... oh, dio! NO! LE AVEVO DETTO CHE L'AVREBBERO SAPUTO SE AVESSI PARLATO...! FA MALE! OH DIO, FA MALE!}{}{}{}{}
+{57}{Cosa...? Che sta succedendo?}{}{5}{}{-4}{}
+{59}{È veleno! Oh, che dolore...! DIO, AIUTAMI...!}{È veleno! Oh, che dolore...! DIO, AIUTAMI...!}{}{}{}{}
+{60}{Cosa posso fare? James, cosa posso fare...?}{}{5}{}{}{nk, fl 62}
+{61}{Ah. Sembra che tu stia finalmente ricevendo la tua giusta ricompensa, vecchio mio...}{}{5}{}{}{al -20, nk, fl 62}
+{62}{[James Kingsford crolla a terra. È morto.]}{[James Kingsford crolla a terra. È morto.]}{}{}{}{}
+{64}{[L'uomo è chiaramente disgustato dalla tua inferiorità mentale.] La prego, signore. Questa è un'attività commerciale, non un manicomio. La prego di lasciare immediatamente il locale...}{[L'uomo è chiaramente disgustato dalla tua inferiorità mentale.] La prego, signora. Questa è un'attività commerciale, non un manicomio. La prego di lasciare immediatamente il locale...}{}{}{}{}
+{65}{Eh? Io no piace tu! Ora io guarda te sanguina e muori!}{}{-4}{}{}{co, fl 32}
+{66}{E:}{}{-4}{}{0}{}

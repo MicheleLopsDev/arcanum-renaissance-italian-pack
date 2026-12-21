@@ -1,0 +1,109 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve. Posso chiedere quale sia la tua posizione qui?}{}{5}{lf5 0, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29, re41}{46}{}
+{3}{Ho una domanda, Caposquadra...}{}{5}{lf5 1, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29}{56}{}
+{4}{Salve. Posso chiedere quale sia la tua posizione qui?}{}{5}{lf5 0, re 41, ra-7, ra-11, ma-29}{61}{}
+{5}{Salve. Posso chiedere quale sia la tua posizione qui?}{}{5}{lf5 0, re -40, ra-7, ra-11, ma-29}{76}{}
+{6}{Salve, Caposquadra.}{}{5}{lf5 1, re 41, ra-7, ra-11, ma-29}{71}{}
+{7}{Ho una domanda, Caposquadra...}{}{5}{lf5 1, re -40, ra-7, ra-11, ma-29}{86}{}
+{8}{Salve. Posso chiedere quale sia la tua posizione qui?}{}{5}{ma30, lf1 0}{33}{}
+{9}{Salve, Caposquadra.}{}{5}{ma30, lf1 1, lf2 0}{37}{}
+{10}{Salve, Caposquadra.}{}{5}{ma30, lf1 0, lf5 1}{142}{}
+{11}{Salve, Caposquadra.}{}{5}{ma30, lf2 1, lf3 0}{41}{}
+{12}{Salve, Caposquadra.}{}{5}{ma30, lf3 1}{}{co, fl 45}
+{13}{Ehi... ciao. Cosa tu fai qui?}{}{-4}{lf5 0, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29}{46}{}
+{14}{Ehi... Io chiedere qualcosa per uomo...}{}{-4}{lf5 1, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29}{56}{}
+{15}{Ehi... ciao. Cosa tu fai qui?}{}{-4}{lf5 0, re 41, ra-7, ra-11, ma-29}{61}{}
+{16}{Ehi... ciao. Cosa tu fai qui?}{}{-4}{lf5 0, re -40, ra-7, ra-11, ma-29}{76}{}
+{17}{Ehi... ciao per uomo.}{}{-4}{lf5 1, re 41, ra-7, ra-11, ma-29}{71}{}
+{18}{Ehi... Io chiedere qualcosa per uomo...}{}{-4}{lf5 1, re -40, ra-7, ra-11, ma-29}{86}{}
+{19}{Ehi... ciao. Cosa tu fai qui?}{}{-4}{ma30, lf1 0}{33}{}
+{20}{Ehi... ciao per uomo.}{}{-4}{ma30, lf1 1, lf2 0}{37}{}
+{21}{Ehi... ciao per uomo.}{}{-4}{ma30, lf1 0, lf5 1}{142}{}
+{22}{Ehi... ciao per uomo.}{}{-4}{ma30, lf2 1, lf3 0}{41}{}
+{23}{Ehi... ciao per uomo.}{}{-4}{ma30, lf3 1}{}{co, fl 45}
+{24}{Vi prego, signore, un solo momento del vostro tempo?}{}{5}{lf5 0, ra-1, ra-2, ra-3, ra-4, ra-5, ra-6, ra-8, ra-9, ra-10, ma-29, re-40}{97}{re41}
+{25}{Parlami ancora in quel modo e ti spezzerò il collo.}{}{5}{re-40, sk2 16}{127}{re41}
+{26}{Non credo che ci sia alcun bisogno di questo atteggiamento.}{}{5}{re-40, ch10, ma-29}{107}{re50}
+{32}{E:}{}{1}{}{0}{}
+{33}{Cosa ci fai qui, mago? Sono il Caposquadra di questa fabbrica, e non ho certo intenzione di lasciarti scorrazzare in giro a danneggiare macchinari delicati. Ora sparisci!}{Cosa ci fai qui, mago? Sono il Caposquadra di questa fabbrica, e non ho certo intenzione di lasciarti scorrazzare in giro a danneggiare macchinari delicati. Ora sparisci signora!}{}{}{}{lf1 1}
+{34}{I:}{}{1}{}{0}{re-3}
+{35}{E:}{}{1}{}{0}{}
+{36}{F:}{}{1}{}{0}{re-1}
+{37}{Sarai anche in possesso di una magia potente, ma sei palesemente stupido! ...Non ti ho forse appena detto di uscire? Non ho bisogno della tua aura magica che distrugge le attrezzature e scombussola il nostro programma di produzione! Vattene da questo luogo. Subito!}{Sarai anche in possesso di una magia potente, ma sei palesemente stupido! ...Non ti ho forse appena detto di uscire? Non ho bisogno della tua aura magica che distrugge le attrezzature e scombussola il nostro programma di produzione! Vattene da questo luogo. Subito!}{}{}{}{lf2 1}
+{38}{I:}{}{1}{}{0}{re-3}
+{39}{E:}{}{1}{}{0}{}
+{40}{F:}{}{1}{}{0}{re-1}
+{41}{Quante volte te lo devo dire? La tua aura è troppo magica per questo posto! Questo è il tuo ultimo avvertimento. Vattene, o ti farò cacciare!}{Quante volte te lo devo dire? La tua aura è troppo magica per questo posto! Questo è il tuo ultimo avvertimento. Vattene, o ti farò cacciare!}{}{}{}{lf3 1}
+{42}{I:}{}{1}{}{0}{re-3}
+{43}{E:}{}{1}{}{0}{}
+{44}{F:}{}{1}{}{0}{re-1}
+{45}{Sei stato avvertito, mago...}{Sei stato avvertito, mago...}{}{}{}{}
+{46}{Sono il Caposquadra di questa fabbrica. Ho un bel po' dei tuoi parenti che lavorano qui, mezzosangue. Forse ti adatteresti bene insieme a loro, eh? Cosa vuoi?}{Sono il Caposquadra di questa fabbrica. Ho un bel po' dei tuoi parenti che lavorano qui, mezzosangue. Forse ti adatteresti bene insieme a loro, eh signora? Cosa vuoi?}{}{}{}{lf5 1}
+{47}{B:}{}{1}{}{51}{}
+{48}{T:12}{}{1}{}{51}{}
+{49}{I:}{}{1}{}{0}{re-3}
+{50}{E:}{}{1}{}{0}{}
+{51}{Altro, buzzurro?}{Altro, buzzurro?}{}{}{}{}
+{52}{B:}{}{1}{}{51}{}
+{53}{T:12}{}{1}{}{51}{}
+{54}{I:}{}{1}{}{0}{re-3}
+{55}{E:}{}{1}{}{0}{}
+{56}{Di nuovo qui, eh? Che c'è stavolta?}{Di nuovo qui, eh? Che c'è stavolta?}{}{}{}{}
+{57}{B:}{}{1}{}{51}{}
+{58}{T:12}{}{1}{}{51}{}
+{59}{I:}{}{1}{}{0}{re-3}
+{60}{E:}{}{1}{}{0}{}
+{61}{Sono il Caposquadra da queste parti. Cosa posso fare per te, straniero?}{Sono il Caposquadra da queste parti. Cosa posso fare per te, straniero?}{}{}{}{lf5 1}
+{62}{B:}{}{1}{}{66}{}
+{63}{T:12}{}{1}{}{66}{}
+{64}{A:}{}{1}{re-80}{66}{re+3}
+{65}{E:}{}{1}{}{0}{}
+{66}{C'è nient'altro?}{C'è n'è dell'altro, signorina?}{}{}{}{}
+{67}{B:}{}{1}{}{66}{}
+{68}{T:12}{}{1}{}{66}{}
+{69}{A:}{}{1}{re-80}{66}{re+3}
+{70}{E:}{}{1}{}{0}{}
+{71}{È un piacere rivederti @pcname@. In cosa posso aiutarti?}{È un piacere rivederti @pcname@. In cosa posso aiutarti?}{}{}{}{}
+{72}{B:}{}{1}{}{66}{}
+{73}{T:12}{}{1}{}{66}{}
+{74}{A:}{}{1}{re-80}{66}{re+3}
+{75}{E:}{}{1}{}{0}{}
+{76}{Sono il Caposquadra di questa fabbrica. Gestisco un'attività rigorosa... quindi non andare a disturbare nessuno dei miei operai. Ti tengo d'occhio, straniero. Cosa vuoi, insomma?}{Sono il Caposquadra di questa fabbrica. Gestisco un'attività rigorosa... quindi non andare a disturbare nessuno dei miei operai. Ti tengo d'occhio, straniero. Cosa vuoi comunque, signora?}{}{}{}{lf5 1}
+{77}{B:}{}{1}{}{81}{}
+{78}{T:12}{}{1}{}{81}{}
+{79}{I:}{}{1}{}{0}{re-3}
+{80}{E:}{}{1}{}{0}{}
+{81}{C'è altro? O posso tornare a occuparmi di cose importanti?}{C'è altro? O posso tornare a occuparmi di cose importanti?}{}{}{}{}
+{82}{B:}{}{1}{}{81}{}
+{83}{T:12}{}{1}{}{81}{}
+{84}{I:}{}{1}{}{0}{re-3}
+{85}{E:}{}{1}{}{0}{}
+{86}{Di nuovo qui, eh? Che c'è stavolta?}{Di nuovo qui, eh? Che c'è stavolta?}{}{}{}{}
+{87}{B:}{}{1}{}{81}{}
+{88}{T:12}{}{1}{}{81}{}
+{89}{I:}{}{1}{}{0}{re-3}
+{90}{E:}{}{1}{}{0}{}
+{97}{Heh! Mi piace il tuo modo di strisciare, ragazzo.}{Heh! Mi piace il tuo modo di strisciare, signorina.}{}{}{}{}
+{98}{Posso chiedere quale sia la tua posizione qui?}{}{5}{lf5 0}{46}{}
+{99}{Ho una domanda, Caposquadra...}{}{5}{lf5 1}{86}{}
+{106}{E:}{}{5}{}{0}{}
+{107}{Oh, scusatemi, signore, vi, uh, avevo scambiato per una persona delle classi inferiori, capite. Cosa posso fare per voi?}{Oh, scusatemi, signora, vi, uh, avevo scambiato per una persona delle classi inferiori, capite. Cosa posso fare per voi?}{}{}{}{}
+{108}{Posso chiedere quale sia la tua posizione qui?}{}{5}{lf5 0}{117}{}
+{109}{Ho una domanda, Caposquadra...}{}{5}{lf5 1}{137}{}
+{116}{E:}{}{5}{}{0}{}
+{117}{Sono il Caposquadra da queste parti. Cosa posso fare per te?}{Sono il Caposquadra da queste parti. Cosa posso fare per te?}{}{}{}{lf5 1}
+{118}{B:}{}{1}{}{66}{}
+{119}{T:12}{}{1}{}{66}{}
+{121}{E:}{}{1}{}{0}{}
+{127}{Sì, signore, certo, signore, non accadrà mai più, signore! Vi prego, ditemi, cosa posso fare per voi, signore?}{Sì, signora, certo, signora, non accadrà mai più, signora! Vi prego, ditemi, cosa posso fare per voi, signora?}{}{}{}{}
+{128}{Posso chiedere quale sia la tua posizione qui?}{}{5}{lf5 0}{117}{}
+{129}{Ho una domanda, Caposquadra...}{}{5}{lf5 1}{137}{}
+{136}{E:}{}{5}{}{0}{}
+{137}{Sì, signore, certo, signore. Cosa desiderate sapere?}{Sì, signora, certo, signora. Cosa desiderate sapere?}{}{}{}{}
+{138}{B:}{}{1}{}{66}{}
+{139}{T:12}{}{1}{}{66}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{Cosa! Sei diventato un potente mago? Beh, non ho intenzione di lasciarti scorrazzare in giro a danneggiare i delicati macchinari. Ora fuori di qui!}{Cosa! Sei diventato un potente mago? Beh, non ho intenzione di lasciarti scorrazzare in giro a danneggiare i delicati macchinari. Fuori di qui signora!}{}{}{}{lf1 1}
+{143}{I:}{}{1}{}{0}{re-3}
+{144}{E:}{}{1}{}{0}{}
+{145}{F:}{}{1}{}{0}{re-1}

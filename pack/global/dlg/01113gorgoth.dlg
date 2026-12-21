@@ -1,0 +1,118 @@
+{1}{Uggh... io Gorgoth... Gorgoth serve cibo...}{Uggh... io Gorgoth... Gorgoth serve cibo...}{}{}{}{}
+{2}{Gorgoth? Intendi IL Gorgoth? Com'è piccolo il mondo!}{}{5}{lf1 0}{12}{}
+{3}{Tu Gorgo? Famoso Gorgo! Spaventoso Gorgo!}{}{-4}{lf1 0}{12}{}
+{4}{Ti ho portato la carcassa di un animale, Gorgoth...}{}{5}{lf1 1, in 5620}{44}{}
+{5}{Io portato animale morto a te, Gorgo!}{}{-4}{lf1 1, in 5620}{44}{}
+{6}{Sto ancora cercando del cibo per te...}{}{5}{lf1 1, ni 5620}{0}{}
+{7}{Io sta ancora cercando cibo, Gorgo!}{}{-4}{lf1 1, ni 5620}{0}{}
+{8}{E:}{}{1}{me 1, lf1 0}{0}{}
+{12}{Uggh... Gorgoth ha fame...}{Uggh... Gorgoth ha fame...}{}{}{}{}
+{13}{Ehm... certamente, buon uomo... avete un momento?}{}{5}{}{17}{}
+{14}{Uh... mostro, io ha domande...}{}{-4}{}{17}{}
+{17}{Gorgoth mangia te, omino... sembra buono!}{Gorgoth mangia te, signora... sembra buona!}{}{}{}{}
+{18}{Questo non va bene. Ascolta, sono qui per sconfiggere Arronax}{}{5}{}{22}{}
+{19}{Aspetta! Io venuto per uccidere Aro-naks...}{}{-4}{}{22}{}
+{22}{Cosa? Gorgoth no importa di Arronax! SERVE CIBO! CIBO! Ometto ha buon sapore!}{Cosa? Gorgoth no importa di Arronax! SERVE CIBO! CIBO! Ometto ha buon sapore!}{}{}{}{}
+{23}{Faresti meglio a imparare a controllare il tuo appetito, mostro...}{}{5}{}{49}{}
+{24}{Se ti procuro del cibo, mi aiuterai a uccidere Arronax?}{}{5}{ni 5620}{32}{}
+{25}{Se io prende cibo, Gorgo aiuta me a spaccare Arro-nacs?}{}{-4}{ni 5620}{32}{}
+{26}{Aspetta! Ho questa carcassa d'animale... può andar bene?}{}{5}{in 5620}{36}{}
+{27}{Aspetta! Gorgo mangia questo corpo di animale morto...}{}{-4}{in 5620}{36}{}
+{28}{Stai lontano, mostro, o io si arrabbia...}{}{-4}{}{49}{}
+{29}{E:}{}{1}{}{0}{}
+{32}{Sì! GORGOTH UCCIDE QUALSIASI COSA PER CIBO!}{Sì! GORGOTH UCCIDE QUALSIASI COSA PER CIBO!}{}{}{}{}
+{33}{D'accordo... tornerò con del cibo...}{}{5}{}{0}{lf1 1}
+{34}{Okidoki... io prende cibo...}{}{-4}{}{0}{lf1 1}
+{36}{Sì! Gorgoth piace carne... CARNE! CARNE! CARNE!}{Sì! Gorgoth piace carne... CARNE! CARNE! CARNE!}{}{}{}{}
+{37}{Se te lo do, mi aiuterai a combattere Arronax?}{}{5}{}{109}{jo 0 40}
+{38}{Io do cibo a te, tu aiuta me a uccidere Arro-nacs?}{}{-4}{}{109}{jo 0 40}
+{40}{Sì! IO UCCIDE QUALSIASI COSA PER CIBO!!!!}{Sì! IO UCCIDE QUALSIASI COSA PER CIBO!!!!}{}{}{}{}
+{41}{D'accordo... ecco a te...}{}{5}{}{44}{in 5620}
+{42}{Okidoki... ecco cibo...}{}{-4}{}{44}{in 5620}
+{44}{Mmmmm! Cibo! Buon cibo! ANDARE A UCCIDERE ARRONAX!}{Mmmmm! Cibo! Buon cibo! ANDARE A UCCIDERE ARRONAX!}{}{}{}{}
+{45}{Bene. Avanti, allora...}{}{5}{}{-8}{lf 11 1}
+{46}{Sì! Noi va a spaccare Aro-naks!}{}{-4}{}{-8}{lf 11 1}
+{49}{Gorgoth mangia! Mangia te! Uccide! Uccide! Uccide!}{Gorgoth mangia! Mangia te! Uccide! Uccide! Uccide!}{}{}{}{}
+{50}{Ora basta, Gorgoth. Hai fatto il tuo ultimo pasto...}{}{5}{}{}{co, fl 56}
+{51}{Va bene. Ti lascerò in pace...}{}{5}{}{0}{}
+{52}{Io spacca mostro stupido...}{}{-4}{}{}{co, fl 56}
+{53}{Io va ora.}{}{-4}{}{0}{}
+{56}{Cibo! Mangiare! Sangue! Uccidere! IO MANGIO TE, OMINO!}{Cibo! Mangiare! Sangue! Uccidere! IO MANGIO TE, SIGNORA!}{}{}{}{}
+{59}{Uggh... io Gorgoth... Gorgoth serve cibo...}{Uggh... io Gorgoth... Gorgoth serve cibo...}{}{}{}{}
+{60}{Gorgoth? Intendi IL Gorgoth? Com'è piccolo il mondo!}{}{5}{lf2 0, me 0}{69}{lf2 1}
+{61}{Tu Gorgo? Famoso Gorgo! Spaventoso Gorgo!}{}{-4}{lf2 0, me 0}{69}{lf2 1}
+{62}{Ecco, Gorgoth... ti ho portato la carcassa di un animale...}{}{5}{lf2 1, in 5620}{83}{}
+{63}{Gorgo! Io portato animale morto a te!}{}{-4}{lf2 1, in 5620}{83}{}
+{64}{Sto ancora cercando del cibo per te...}{}{5}{lf2 1, ni 5620}{0}{}
+{65}{Io cerca ancora cibo, Gorgo...}{}{-4}{lf2 1, ni 5620}{0}{}
+{66}{E:}{}{1}{me 1, lf2 0}{0}{}
+{69}{Gorgoth ha fame! Serve cibo! MANGIARE! MANGIARE! MANGIARE!}{Gorgoth ha fame! Serve cibo! MANGIARE! MANGIARE! MANGIARE!}{}{}{}{}
+{70}{Ti procurerò del cibo se mi aiuterai a combattere Kerghan...}{}{5}{}{77}{}
+{71}{Io prende cibo per Gorgo se lui aiuta me a spaccare Kur-gun!}{}{-4}{}{77}{}
+{72}{Le tue maniere lasciano alquanto a desiderare, Gorgoth...}{}{5}{}{93}{}
+{73}{A me no piace te, Gorgoth...}{}{-4}{}{93}{}
+{74}{E:}{}{1}{}{0}{}
+{77}{SÌ! UCCIDE KERGHAN PER CIBO! SANGUE! CARNE!}{SÌ! UCCIDE KERGHAN PER CIBO! SANGUE! CARNE!}{}{}{}{}
+{78}{D'accordo... tornerò con del cibo...}{}{5}{}{0}{}
+{79}{Okidoki... io prende cibo...}{}{-4}{}{0}{}
+{80}{Può andar bene questa carcassa d'animale?}{}{5}{in 5620}{83}{}
+{81}{Ecco animale morto? Tu mangi questo?}{}{-4}{in 5620}{83}{}
+{83}{Mmmmm! Cibo! Buon cibo! UCCIDERE KERGHAN PER CIBO!}{Mmmmm! Cibo! Buon cibo! UCCIDERE KERGHAN PER CIBO!}{}{}{}{}
+{84}{D'accordo... ecco a te. Ti unirai a me?}{}{5}{}{109}{jo 0 89}
+{85}{Okidoki... ecco cibo. Tu vuole unirti a me?}{}{-4}{}{109}{jo 0 89}
+{86}{E:}{}{1}{}{0}{}
+{89}{Sì! ORA VA A UCCIDERE KERGHAN!}{Sì! ORA VA A UCCIDERE KERGHAN!}{}{}{}{in 5620}
+{90}{Questo è lo spirito giusto! Avanti, allora...}{}{5}{}{-8}{}
+{91}{Sì! Noi va a spaccare Kur-gan!}{}{-4}{}{-8}{}
+{93}{Eh? Io mangia TE! MASTICA TUE OSSA!!! GORGOTH MANGIA OMETTO!}{Eh? Io mangia TE! MASTICA TUE OSSA!!! GORGOTH MANGIA SIGNORA!}{}{}{}{}
+{94}{Aspetta! Ti procurerò del cibo se mi aiuterai a combattere Kerghan...}{}{5}{}{77}{}
+{95}{Io prende cibo per Gorgo se lui aiuta me a spaccare Kur-gun!}{}{-4}{}{77}{}
+{96}{Temo che la tua insensata masticazione sia giunta al termine...}{}{5}{}{}{co, fl 56}
+{97}{Mostro fa arrabbiare me. Adesso io uccide Gorgo...}{}{-4}{}{}{co, fl 56}
+{98}{E:}{}{1}{}{0}{}
+{101}{Io Gorgoth! Io combatte per cibo! Io segue te finché io ha cibo!}{Io Gorgoth! Io combatte per cibo! Io segue te finché io ha cibo!}{}{}{}{}
+{103}{Penso che dovresti lasciare il gruppo, Gorgoth...}{}{5}{}{}{lv}
+{104}{Vai via, Gorgoth! Io no vuole più te qui!}{}{-4}{}{}{lv}
+{105}{Ecco altro cibo!}{}{5}{in 5620, lf 11 0}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{106}{Ecco un po' di cibo per te.}{}{-4}{in 5620, lf 11 0}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{107}{Capisco. Ti lascerò alle tue faccende, allora...}{}{5}{}{0}{}
+{108}{Va bene, Gorgo!}{}{-4}{}{0}{}
+{109}{Grrr! Tu dà fastidio a Gorgoth! Lascia stare Gorgoth!}{Grrr! Tu dà fastidio a Gorgoth! Lascia stare Gorgoth!}{}{}{}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Urrrp!}{Urrrp!}{}{}{}{}
+{112}{Io vuole ossa saporite!}{Io vuole ossa saporite!}{}{}{}{}
+{113}{FAME! GORGOTH HA FAME!}{FAME! GORGOTH HA FAME!}{}{}{}{}
+{114}{Huuurrggghh.}{Huuurrggghh.}{}{}{}{}
+{115}{PORTA CIBO!!}{PORTA CIBO!!}{}{}{}{}
+{116}{ROOOOAAARRR!!!! PANCIA VUOTA!!!! CIBO!!!}{ROOOOAAARRR!!!! PANCIA VUOTA!!!! CIBO!!!}{}{}{}{}
+{117}{Glug? Glug?}{Glug? Glug?}{}{}{}{}
+{118}{GORGOTH BISOGNO DI CIBO!}{GORGOTH BISOGNO DI CIBO!}{}{}{}{}
+{119}{MANGIARE! MANGIARE! MANGIARE!}{MANGIARE! MANGIARE! MANGIARE!}{}{}{}{}
+{120}{ENTRA IN PANCIA MIA!}{ENTRA IN PANCIA MIA!}{}{}{}{}
+{122}{GORGOTH BISOGNO DI CIBO ORA! DAMMI CIBO!}{GORGOTH BISOGNO DI CIBO ORA! DAMMI CIBO!}{}{}{}{lf 11 0}
+{123}{Tieni...}{}{5}{in 5620}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{124}{Scusa... te ne procurerò un po' presto...}{}{5}{}{127}{gf2086 1}
+{125}{Ecco un po' di cibo per te.}{}{-4}{in 5620}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{126}{Io chiede scusa! Io prende un po' presto.}{}{-4}{}{127}{gf2086 1}
+{127}{Va bene, ma fai presto! Aspetta troppo, e io lascia questo gruppo...}{Va bene, ma fai presto! Aspetta troppo, e io lascia questo gruppo...}{}{}{}{}
+{128}{E:}{}{1}{}{-22}{}
+{129}{Se tu non hai cibo adesso, io va via!}{Se tu non hai cibo adesso, io va via!}{}{}{}{lf 11 0}
+{130}{Tieni...}{}{5}{in 5620}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{131}{Aspetta! Non ne ho!}{}{5}{}{}{lv, gf2086 1, fl 134}
+{132}{Ecco un po' di cibo per te.}{}{-4}{in 5620}{-22}{in 5620, lf10 0, gf2086 0, lf 11 1}
+{133}{Aspetta! Aspetta! Io no ha cibo.}{}{-4}{}{}{lv, gf2086 1, fl 134}
+{134}{Ciao-ciao. Tu doveva portare cibo a me!}{Ciao-ciao. Tu doveva portare cibo a me!}{}{}{}{gf2086 0}
+{136}{GNAM... GNAM... IO PIACE CIBO!}{GNAM... GNAM... IO PIACE CIBO!}{}{}{}{}
+{137}{Uggghh! Gorgoth va via ora!}{Uggghh! Gorgoth va via ora!}{}{}{}{lf31 1}
+{138}{E:}{}{1}{}{0}{}
+{140}{GORGOTH MANGIA! GORGOTH UCCIDE! UCCIDE! UCCIDE! UCCIDE!}{GORGOTH MANGIA! GORGOTH UCCIDE! UCCIDE! UCCIDE! UCCIDE!}{}{}{}{}
+{141}{Capisco. Forse vorresti unirti di nuovo a me, Gorgoth?}{}{5}{}{145}{}
+{142}{Forze tu unisce di nuovo a me, Gorgo?}{}{-4}{}{145}{}
+{143}{E:}{}{1}{}{0}{}
+{145}{Gorgoth serve cibo! Sangue! CARNE!}{Gorgoth serve cibo! Sangue! CARNE!}{}{}{}{}
+{146}{Sì, certo... ecco del cibo. Allora ti unirai a me?}{}{5}{in 5620}{109}{jo 0 155}
+{147}{Scusa. Io torna con un po' più tardi...}{}{-4}{ni 5620}{0}{}
+{148}{Ecco del cibo per te! Adesso ti unisci a me?}{}{5}{in 5620}{109}{jo 0 155}
+{149}{Aspetta! Aspetta! Io no ha cibo.}{}{-4}{ni 5620}{0}{}
+{155}{SÌ!!! VA A UCCIDERE!!!!}{SÌ!!! VA A UCCIDERE!!!!}{}{}{}{in 5620, lf31 0}
+{156}{E:}{}{1}{}{-8}{}

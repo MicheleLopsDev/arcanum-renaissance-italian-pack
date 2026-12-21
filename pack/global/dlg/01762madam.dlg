@@ -1,0 +1,458 @@
+{1}{Oh, ma ciao. Benvenuti da Madame Lil, il locale più raffinato di Tarant.}{Benvenuta da Madame Lil, signorina.}{}{}{}{re 50}
+{2}{Siete per caso Madam Lil?}{1}{5}{lf1 0}{78}{}
+{3}{Tu la Madame?}{1}{5}{lf1 0}{78}{}
+{4}{Siete voi la Madam?}{0}{5}{lf1 0}{78}{}
+{5}{Saluti, Madam Lil.}{}{5}{lf1 1, QB1128 3}{181}{}
+{6}{Saluti, Madam Lil.}{}{5}{lf1 1, QU1128 4}{233}{}
+{7}{Non ho ancora la collana.}{}{5}{QU1125 2, ni2826}{294}{}
+{8}{Ho la collana di Cassie.}{1}{5}{QA1125 2, in 2826, lf7 0}{297}{}
+{9}{Ho la collana di Cassie.}{0}{5}{QA1125 2, in 2826, lf7 0}{300}{}
+{10}{La collana di Cassie si è rotta...}{}{5}{QU1125 6}{71}{}
+{11}{Sto ancora cercando di riscuotere dal signor Langley...}{}{5}{QU1126 2}{313}{}
+{12}{Ho il denaro del signor Langley!}{1}{5}{QU1126 3, $$400}{316}{}
+{13}{Ho il denaro del signor Langley!}{0}{5}{QU1126 3, $$400}{319}{}
+{14}{Ho il denaro del signor Langley!}{}{5}{QU1126 6, $$400}{}{co, fl 64}
+{15}{Non ho ancora consegnato il pacco...}{1}{5}{QU1127 2}{332}{}
+{16}{Ho consegnato il regalo alla signora Halster.}{1}{5}{QU1127 3, ni5667}{335}{}
+{17}{Ho consegnato il regalo alla signora Halster.}{1}{5}{QU1127 6, ni5667}{}{co, fl 64}
+{18}{Mi dispiace, ma ho fatto cadere il regalo...}{1}{5}{QU1127 2, ni5667}{65}{}
+{19}{Sto ancora cercando un medaglione}{}{5}{QU1128 2, ni2827}{350}{}
+{20}{Ho il medaglione}{1}{5}{QU1128 2, in2827}{353}{}
+{21}{Ho il medaglione}{0}{5}{QU1128 2, in2827}{356}{}
+{22}{Non ho ancora visto il signor Franklin.}{0}{5}{QU1129 2}{457}{}
+{23}{Mi sono occupato del signor Franklin...}{0}{5}{QU1129 3}{462}{}
+{24}{Mi sono occupato del signor Franklin...}{0}{5}{QU1129 6}{}{co, fl 64}
+{25}{Vorrei essere addestrato come Esperto di persuasione.}{}{5}{tr11 1, tr11-1}{472}{}
+{34}{Tu la Madame?}{}{-4}{lf1 0}{78}{}
+{35}{Ciao Madum.}{}{-4}{lf1 1, QB1128 3}{181}{}
+{36}{Ciao Madum.}{}{-4}{lf1 1, QU1128 4}{233}{}
+{37}{Io ancora no ha colana...}{}{-4}{QU1125 2}{294}{}
+{38}{Io ha colana!}{1}{-4}{QA1125 2, in 2826, lf7 0}{297}{}
+{39}{Io ha colana!}{0}{-4}{QA1125 2, in 2826, lf7 0}{300}{}
+{40}{Colana si è rotta...}{}{-4}{QU1125 6, in 2826}{71}{}
+{41}{Io ancora no preso soldi...}{}{-4}{QU1126 2}{313}{}
+{42}{Io ha preso soldi!}{1}{-4}{QU1126 3, $$400}{316}{}
+{43}{Io ha preso soldi!}{0}{-4}{QU1126 3, $$400}{319}{}
+{44}{Io ha preso soldi!}{}{-4}{QU1126 6, $$400}{}{co, fl 64}
+{45}{Io ancora no dato regalo...}{1}{-4}{QU1127 2}{332}{}
+{46}{Io dato regalo a Signora Halster...}{1}{-4}{QU1127 3, ni5667}{335}{}
+{47}{Io dato regalo a Signora Halster...}{1}{-4}{QU1127 6, ni5667}{}{co, fl 64}
+{48}{Umm... Io lascio dono...}{1}{-4}{QU1127 2, ni5667}{65}{}
+{49}{Io no ha medalione.}{}{-4}{QU1128 2, ni2827}{350}{}
+{50}{Io ha medalione!}{1}{-4}{QU1128 2, in2827}{353}{}
+{51}{Io ha medalione!}{0}{-4}{QU1128 2, in2827}{356}{}
+{52}{Io ancora no visto Signor Franklin...}{}{-4}{QU1129 2}{457}{}
+{53}{Io sistemato Signor Franklin...}{}{-4}{QU1129 3}{462}{}
+{54}{Io sistemato Signor Franklin...}{}{-4}{QU1129 6}{}{co, fl 64}
+{55}{Io impara diventa Esperto in persuazione?}{}{-4}{tr11 1, tr11-1}{472}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Omicida! Morirete anche voi!}{}{}{}{}{}
+{65}{Oh no! Quel vaso era squisito! ...e anche molto fragile. Non posso credere che l'abbiate rotto! Costava una piccola fortuna! [visibilmente agitata] ...Temo di non avere più bisogno del vostro aiuto. Se vi interessa una ragazza, dovrete pagare il prezzo pieno, @pcname@.}{}{}{}{}{}
+{66}{Mi dispiace.}{}{5}{}{0}{}
+{67}{Beh... Allora andrò a fare i miei affari altrove.}{}{5}{}{0}{}
+{68}{Io dispiace.}{}{-4}{}{0}{}
+{69}{Stupido dono.}{}{-4}{}{0}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Oh no! Quella collana era squisita! ...una lavorazione così fine e gioielli così preziosi. Non posso credere che l'abbiate rotta! Costava una piccola fortuna! [visibilmente agitata] ...Temo di non avere più bisogno del vostro aiuto. Se vi interessa una ragazza, dovrete pagare il prezzo pieno, @pcname@.}{}{}{}{}{}
+{72}{Mi dispiace.}{}{5}{}{0}{}
+{73}{Beh... Allora andrò a fare i miei affari altrove.}{}{5}{}{0}{}
+{74}{Io dispiace.}{}{-4}{}{0}{}
+{75}{Stupida collana!}{}{-4}{}{0}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Nicholas! Cacciate subito fuori questo mascalzone!}{Nicholas! Cacciate subito fuori questa sgualdrina!}{}{}{}{}
+{78}{Ma certo. Io sono Madame Lil.}{Proprio così.}{}{}{}{lf1 1}
+{79}{Che piacere. Mi parlate del vostro locale?}{}{5}{}{112}{}
+{80}{Da Madam Lil? Che genere di locale è questo?}{}{5}{}{112}{}
+{81}{Immaginavo di sì. Che razza di posto è questo?}{}{5}{}{112}{}
+{82}{Maddam Lil? Che è sto posto?}{}{-4}{}{112}{}
+{83}{Ehm... Ciao. Che è sto posto?}{}{-4}{}{112}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{Cosa posso fare per voi?}{Posso aiutarvi in qualcosa?}{}{}{}{}
+{86}{Quanto costa una ragazza?}{}{5}{lf2 0, lf4 0}{118}{}
+{87}{Quanto costa una ragazza?}{}{5}{lf2 0, lf4 1}{383}{}
+{88}{Posso averne due?}{}{5}{lf4 0}{157}{}
+{89}{Posso averne due?}{}{5}{lf4 1}{409}{}
+{90}{I miei gusti sono un po' insoliti. Avete qualcos'altro?}{}{5}{}{140}{}
+{91}{Sto cercando lavoro...}{0}{5}{lf4 0, QU1125 0, QU1129 0}{429}{}
+{92}{Sto cercando lavoro...}{0}{5}{lf4 1, QU1125 0, QU1129 0}{438}{}
+{98}{Cosa costa ragazza?}{}{-4}{lf2 0, lf4 0}{118}{}
+{99}{Cosa costa ragazza?}{}{-4}{lf2 0, lf4 1}{383}{}
+{100}{Cosa 2 costa?}{}{-4}{lf4 0}{157}{}
+{101}{Cosa 2 costa?}{}{-4}{lf4 1}{409}{}
+{102}{Io no vuole ragazza... Io vuole qualcos'altro... Tu ha?}{}{-4}{}{140}{}
+{103}{Io lavora?}{0}{-4}{lf4 0, QU1125 0, QU1129 0}{429}{}
+{104}{Io lavora?}{0}{-4}{lf4 1, QU1125 0, QU1129 0}{438}{}
+{105}{E:}{}{1}{}{0}{}
+{112}{Certamente. Questo è il bordello più raffinato di tutta Tarant. Gli arredi sono eleganti, l'atmosfera è rilassata e ho riunito le donne più squisite in circolazione... tutte per il vostro diletto.}{Certamente. Questo è il bordello più raffinato di tutta Tarant. Gli arredi sono eleganti, l'atmosfera è rilassata e ho riunito le donne più squisite in circolazione a disposizione dei nostri clienti.}{}{}{}{lf0 1}
+{113}{Questo è decisamente il posto che fa per me.}{1}{5}{}{85}{}
+{114}{Oh! Questo spiega l'assenza di vestiti...}{0}{5}{}{85}{}
+{115}{Oh...}{0}{-4}{}{85}{}
+{116}{Oh! A me piace!}{1}{-4}{}{85}{}
+{117}{E:}{}{1}{}{0}{}
+{118}{Le mie ragazze sono le migliori di Tarant. Le troverete assai esperte nelle arti carnali. Non dovete far altro che esprimere il vostro desiderio e asseconderanno ogni vostra passione. Per 100 monete, potrete avere una ragazza a vostra scelta.}{Ah... Le mie scuse. Non vi avevo preso per quel tipo... Le mie ragazze saranno felici di accontentarvi, mia cara. Per 100 monete, potete avere la ragazza che preferite.}{}{}{}{lf2 1}
+{119}{Vorrei provarne una. Ecco 100 monete.}{}{5}{$$ 100}{126}{}
+{120}{Vorrei provarne una. Ecco 100 monete.}{}{5}{$$ -99}{132}{}
+{121}{È un po' caro. Avete delle opzioni più economiche?}{}{5}{}{140}{}
+{122}{Io prende una. Ecco 100 soldi.}{}{-4}{$$ 100}{126}{}
+{123}{Io prende una. Ecco 100 soldi.}{}{-4}{$$ -99}{132}{}
+{124}{Tanto! Hai qualcosa che costa meno?}{}{-4}{}{140}{}
+{125}{E:}{}{1}{}{0}{}
+{126}{Scegliete quale volete...}{Scegliete quale volete...}{}{}{}{$$-100, GF2334 1, GF2338 1}
+{127}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{128}{Grazie Maddam.}{}{-4}{}{0}{}
+{129}{Scegliete quale volete...}{Scegliete quale volete...}{}{}{}{$$-50, GF2334 1, GF2338 1}
+{130}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{131}{Grazie Maddam.}{}{-4}{}{0}{}
+{132}{Vedo che siete a corto di monete. Forse vi interesserebbe qualcosa di un po' meno costoso?}{Vedo che siete a corto di monete. Mhm...}{}{}{}{}
+{133}{Oh sì!}{1}{5}{$$-99}{140}{}
+{134}{Oh sì!}{1}{5}{$$100, $$-174}{118}{}
+{135}{Non posso avere nulla a un prezzo inferiore?}{0}{5}{}{140}{}
+{136}{Uh... Sì.}{1}{-4}{$$-99}{140}{}
+{137}{Uh... Sì.}{1}{-4}{$$100, $$-174}{118}{}
+{138}{Niente costa meno?}{0}{-4}{}{140}{}
+{139}{E:}{}{1}{}{0}{}
+{140}{Beh, per 25 monete, abbiamo qualcosina per soddisfare la nostra clientela più deviata, Belle, la nostra pecora.}{Beh, per 25 monete, abbiamo qualcosina per soddisfare la nostra clientela più deviata, Belle, la nostra pecora. Tuttavia, non capisco come lei possa fare molto per soddisfarvi, signorina.}{}{}{}{lf6 1}
+{141}{Oh... È esattamente ciò di cui ho bisogno. La prendo. Ecco il denaro.}{}{5}{$$ 25}{150}{}
+{142}{Oh... È esattamente ciò di cui ho bisogno. La prendo. Ecco il denaro.}{1}{5}{$$ -24, QU1125 0, QU1129 0}{153}{}
+{143}{Ehm, non ne ho abbastanza. Tornerò più tardi.}{1}{5}{$$ -24}{0}{}
+{144}{Uh... No, non intendevo questo...}{}{5}{QU1125 0}{177}{}
+{145}{Lei va bene! Io prende lei. Ecco soldi.}{}{-4}{$$ 25}{150}{}
+{146}{Lei va bene! Io prende lei. Ecco soldi.}{1}{-4}{$$ -24, QU1125 0, QU1129 0}{153}{}
+{147}{Io serve più soldi. Io torna.}{1}{-4}{$$ -24}{0}{}
+{148}{Ehm... No, no era quello che io voleva dire...}{}{-4}{QU1125 0}{177}{}
+{149}{F:}{}{1}{}{0}{}
+{150}{Grazie, signore. Andate pure sul retro, è nell'altra stanza. Sono certa che vi divertirete moltissimo.}{Ehm... Grazie, signorina. Vai pure in fondo, è nell'altra stanza. Uh... buon divertimento.}{}{}{}{$$-25, GF2335 1, GF2338 1}
+{151}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{152}{Grazie Maddam.}{}{-4}{}{0}{}
+{153}{Oh cielo. Siete davvero a corto di fondi. Vi dirò una cosa... Avrei un piccolo lavoretto da farvi fare, in cambio di un po' di tempo con una delle ragazze. Vi interessa?}{Oh cielo. Siete davvero a corto di fondi. Vi dirò una cosa... Avrei un piccolo lavoretto da farvi fare, in cambio di un po' di tempo con una delle ragazze. Vi interessa?}{}{}{}{}
+{154}{Sì. Cosa volete che faccia?}{}{5}{}{283}{}
+{155}{Sì. Che cosa fare io?}{}{-4}{}{283}{}
+{156}{E:}{}{1}{}{0}{}
+{157}{Ah. Proprio così. Due donne sono disponibili al prezzo complessivo di 175 monete. Sono certa che troverete l'esperienza assai piacevole.}{Ah... Le mie scuse. Non vi avevo preso per quel tipo... Proprio così. Potete sceglierne due al prezzo complessivo di 175 monete. Sono certa che le mie ragazze apprezzeranno l'esperienza quanto voi.}{}{}{}{lf5 1}
+{158}{Sì, volentieri! Ecco le monete.}{}{5}{$$ 175}{171}{}
+{159}{Sì, volentieri! Ecco le monete.}{}{5}{$$-174}{132}{}
+{160}{Oh. Qual è il prezzo per una ragazza?}{}{5}{}{118}{}
+{161}{Va bene! Ecco soldi!}{}{-4}{$$ 175}{171}{}
+{162}{Va bene! Ecco soldi!}{}{-4}{$$-174}{132}{}
+{163}{Tanto! Quanto costa una?}{}{-4}{}{118}{}
+{164}{E:}{}{1}{}{0}{}
+{165}{Ah. Proprio così, @pcname@. Faranno 85 monete, prego.}{Ah. Proprio così, @pcname@. Faranno 85 monete, prego.}{}{}{}{}
+{166}{Ecco le monete.}{}{5}{$$85}{174}{}
+{167}{Ecco le monete.}{}{5}{$$-84}{132}{}
+{168}{Ecco monete.}{}{-4}{$$85}{174}{}
+{169}{Ecco monete.}{}{-4}{$$-84}{132}{}
+{170}{E:}{}{1}{}{0}{}
+{171}{Grazie @pcname@. Sceglietene due qualsiasi a vostro piacimento. So che vi divertirete moltissimo.}{Grazie @pcname@. Sceglietene due qualsiasi a vostro piacimento. So che trascorrerete un momento meraviglioso.}{}{}{}{$$-175, GF2336 1, GF2338 1}
+{172}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{173}{Grazie Maddam.}{}{-4}{}{0}{}
+{174}{Grazie @pcname@. Sceglietene due qualsiasi a vostro piacimento. So che vi divertirete moltissimo.}{Grazie @pcname@. Sceglietene due qualsiasi a vostro piacimento. So che trascorrerete un momento meraviglioso.}{}{}{}{$$-85, GF2336 1, GF2338 1}
+{175}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{176}{Grazie Maddam.}{}{-4}{}{0}{}
+{177}{Vi dirò una cosa... Avrei un piccolo lavoretto da farvi fare, in cambio di un po' di tempo con una delle ragazze. Vi interessa?}{Vi dirò una cosa... Avrei un piccolo lavoretto da farvi fare, in cambio di un po' di tempo con una delle ragazze. Vi interessa?}{}{}{}{}
+{178}{Sì. Cosa volete che faccia?}{}{5}{}{283}{}
+{179}{Sì. Che cosa fare io?}{}{-4}{}{283}{}
+{180}{E:}{}{1}{}{0}{}
+{181}{Salve, @pcname@. È un piacere rivedervi. Cosa posso fare per voi?}{Bentornata, @pcname@. Cosa posso fare per voi?}{}{}{}{}
+{182}{Quanto costa una ragazza?}{}{5}{lf2 0, lf4 0}{118}{}
+{183}{Quanto costa una ragazza?}{}{5}{lf2 0, lf4 1}{383}{}
+{184}{Vorrei una ragazza...}{}{5}{lf2 1, lf4 0, $$100}{245}{}
+{185}{Vorrei una ragazza...}{}{5}{lf2 1, lf4 1, $$150}{253}{}
+{186}{Posso avere due ragazze?}{}{5}{lf5 0, lf4 0}{157}{}
+{187}{Posso avere due ragazze?}{}{5}{lf5 0, lf4 1}{409}{}
+{188}{Vorrei 2 ragazze...}{}{5}{lf5 1, lf4 0, $$175}{261}{}
+{189}{Vorrei 2 ragazze...}{}{5}{lf5 1, lf4 1, $$300}{267}{}
+{190}{I miei gusti sono un po' insoliti. Avete qualcos'altro?}{}{5}{lf6 0}{140}{}
+{191}{Vorrei passare un po' di tempo con Belle...}{}{5}{lf6 1, $$25}{273}{}
+{192}{C'è qualche lavoro da fare in cambio di una ragazza? Sono un po' a corto di fondi.}{1}{5}{QU1125 0}{177}{}
+{193}{Avete qualcos'altro che potrei fare per guadagnarmi del tempo con una ragazza?}{1}{5}{QU1125 4, QU1126 0}{305}{}
+{194}{Avete qualcos'altro che potrei fare per guadagnarmi del tempo con una ragazza?}{1}{5}{QU1126 4, QU1127 0}{324}{}
+{195}{Avete qualcos'altro che potrei fare per guadagnarmi del tempo con una ragazza?}{1}{5}{QU1127 4, QU1128 0}{338}{}
+{196}{Avete qualcos'altro che potrei fare per guadagnarmi del tempo con una ragazza?}{1}{5}{QU1128 4}{361}{}
+{197}{Sto cercando lavoro...}{0}{5}{lf4 0, QU1125 0, QU1129 0}{429}{}
+{198}{Sto cercando lavoro...}{0}{5}{lf4 1, QU1125 0, QU1129 0}{438}{}
+{199}{C'è qualcos'altro che posso fare?}{0}{5}{QU1125 4, QU1126 0, QU1129 0}{305}{}
+{200}{C'è qualcos'altro che posso fare?}{0}{5}{QU1129 4, QU1126 0}{305}{}
+{201}{C'è qualcos'altro che posso fare?}{0}{5}{QU1126 4, QU1128 0}{338}{}
+{202}{C'è qualcos'altro che posso fare?}{0}{5}{QU1128 4}{361}{}
+{207}{Cosa costa ragazza?}{}{-4}{lf2 0, lf4 0}{118}{}
+{208}{Cosa costa ragazza?}{}{-4}{lf2 0, lf4 1}{383}{}
+{209}{Io vuole ragazza...}{}{-4}{lf2 1, lf4 0, $$100}{245}{}
+{210}{Io vuole ragazza...}{}{-4}{lf2 1, lf4 1, $$150}{253}{}
+{211}{Cosa 2 ragazza costa?}{}{-4}{lf5 0, lf4 0}{157}{}
+{212}{Cosa 2 ragazza costa?}{}{-4}{lf5 0, lf4 1}{409}{}
+{213}{Io vuole 2 ragazza...}{}{-4}{lf5 1, lf4 0, $$175}{261}{}
+{214}{Io vuole 2 ragazza...}{}{-4}{lf5 1, lf4 1, $$300}{267}{}
+{215}{Io no vuole ragazza... Io vuole qualcos'altro... Tu ha?}{}{-4}{lf6 0}{140}{}
+{216}{Io vuole Bell...}{}{-4}{lf6 1}{273}{}
+{217}{Io no ha soldi... Io fa qualcos'altro per pagare ragazza?}{1}{-4}{QU1125 0}{177}{}
+{218}{Io fa qualcos'altro per avere ragazza?}{1}{-4}{QU1125 4, QU1126 0}{305}{}
+{219}{Io fa qualcos'altro per avere ragazza?}{1}{-4}{QU1126 4, QU1127 0}{324}{}
+{220}{Io fa qualcos'altro per avere ragazza?}{1}{-4}{QU1127 4, QU1128 0}{338}{}
+{221}{Io fa qualcos'altro per avere ragazza?}{1}{-4}{QU1128 4}{361}{}
+{222}{Io lavora?}{0}{-4}{lf4 0, QU1125 0, QU1129 0}{429}{}
+{223}{Io lavora?}{0}{-4}{lf4 1, QU1125 0, QU1129 0}{438}{}
+{224}{Altro lavoro?}{0}{-4}{QU1125 4, QU1126 0, QU1129 0}{305}{}
+{225}{Altro lavoro?}{0}{-4}{QU1129 4, QU1126 0}{305}{}
+{226}{Altro lavoro?}{0}{-4}{QU1126 4, QU1128 0}{338}{}
+{227}{Altro lavoro?}{0}{-4}{QU1128 4}{361}{}
+{232}{E:}{}{1}{}{0}{}
+{233}{Salve, @pcname@. È un piacere rivedervi. Cosa posso fare per voi?}{Salve, @pcname@. È un piacere rivedervi. Cosa posso fare per voi?}{}{}{}{}
+{234}{Vorrei una ragazza...}{}{5}{lf4 0}{277}{}
+{235}{Vorrei una ragazza...}{}{5}{lf4 1}{391}{}
+{236}{Vorrei due ragazze...}{}{5}{lf4 0}{165}{}
+{237}{Vorrei due ragazze...}{}{5}{lf4 1}{417}{}
+{238}{Vorrei usufruire di Belle...}{}{5}{}{375}{}
+{239}{Io vuole ragazza...}{}{-4}{lf4 0}{277}{}
+{240}{Io vuole ragazza...}{}{-4}{lf4 1}{391}{}
+{241}{Io vuole 2 ragazza...}{}{-4}{lf4 0}{165}{}
+{242}{Io vuole 2 ragazza...}{}{-4}{lf4 1}{417}{}
+{243}{Io vuole Bell...}{}{-4}{}{375}{}
+{244}{E:}{}{1}{}{0}{}
+{245}{Ma certo. Faranno 100 monete, prego.}{Ma certo. Faranno 100 monete, prego.}{}{}{}{}
+{246}{Ecco a voi.}{}{5}{}{126}{}
+{247}{Forse Belle sarebbe più abbordabile...}{}{5}{lf6 1}{273}{}
+{248}{È un po' caro. Avete delle opzioni più economiche?}{}{5}{lf6 0}{140}{}
+{249}{Ecco 100 monete.}{}{-4}{}{126}{}
+{250}{Forse Bell essere meglio...}{}{-4}{lf6 1}{273}{}
+{251}{Tanto! Hai qualcosa che costa meno?}{}{-4}{lf6 0}{140}{}
+{252}{F:}{}{1}{}{0}{}
+{253}{Ma certo. Faranno 150 monete, prego.}{Ma certo. Faranno 150 monete, prego.}{}{}{}{}
+{254}{Ecco a voi.}{}{5}{}{397}{}
+{255}{Forse Belle sarebbe più abbordabile...}{}{5}{lf6 1}{273}{}
+{256}{È un po' caro. Avete delle opzioni più economiche?}{}{5}{lf6 0}{140}{}
+{257}{Ecco 150 monete.}{}{-4}{}{397}{}
+{258}{Forse Bell essere meglio...}{}{-4}{lf6 1}{273}{}
+{259}{Tanto! Hai qualcosa che costa meno?}{}{-4}{lf6 0}{140}{}
+{260}{F:}{}{1}{}{0}{}
+{261}{Certamente. Faranno 175 monete, prego.}{Certamente. Faranno 175 monete, prego.}{}{}{}{}
+{262}{Ecco a voi.}{}{5}{}{171}{}
+{263}{Forse una sarebbe più abbordabile...}{}{5}{lf6 1}{245}{}
+{264}{Ecco 175 monete.}{}{-4}{}{171}{}
+{265}{Forse una essere meglio...}{}{-4}{lf6 1}{245}{}
+{266}{F:}{}{1}{}{0}{}
+{267}{Certamente. Faranno 300 monete, prego.}{Certamente. Faranno 300 monete, prego.}{}{}{}{}
+{268}{Ecco a voi.}{}{5}{}{423}{}
+{269}{Forse una sarebbe più abbordabile...}{}{5}{lf6 1}{253}{}
+{270}{Ecco 300 monete.}{}{-4}{}{423}{}
+{271}{questo molto... Forse uno è meglio...}{}{-4}{lf6 1}{253}{}
+{272}{F:}{}{1}{}{0}{}
+{273}{Qualsiasi cosa desideriate, signore. Saranno 25 monete, prego.}{Ehm... Come desiderate, @pcname@. Faranno 25 monete, prego.}{}{}{}{}
+{274}{Ecco a voi.}{}{5}{}{150}{}
+{275}{Ecco.}{}{-4}{}{150}{}
+{276}{F:}{}{1}{}{0}{}
+{277}{Tutto per voi, @pcname@. Faranno 50 monete, prego.}{Tutto per voi, @pcname@. Faranno 50 monete, prego.}{}{}{}{}
+{278}{Ecco a voi.}{}{5}{$$50}{129}{}
+{279}{Sono un po' a corto di denaro. Tornerò più tardi.}{}{5}{$$-49}{0}{}
+{280}{Ecco 50 monete.}{}{-4}{$$50}{129}{}
+{281}{Io va a prendere più soldi... poi torna.}{}{-4}{$$-49}{0}{}
+{282}{E:}{}{1}{}{0}{}
+{283}{Cassie la settimana scorsa era a casa del signor Mooreland per un servizio... Ha dimenticato lì una bellissima collana di rubini. Se riuscite a recuperarla, farò in modo che una delle ragazze si prenda molta cura di voi. C'è solo un piccolo intoppo, però...}{Cassie la settimana scorsa era a casa del signor Mooreland per un servizio... Ha dimenticato lì una bellissima collana di rubini. Se riuscite a recuperarla, vi lascerò scegliere tra una ricompensa di 100 monete o farò in modo che una delle ragazze si prenda molta cura di voi. C'è solo un piccolo intoppo, però...}{}{}{}{}
+{284}{Cosa?}{}{5}{}{286}{}
+{285}{Cosa?}{}{-4}{}{286}{}
+{286}{La signora Mooreland non deve sapere che lo state recuperando. Sarebbe molto contrariata se scoprisse che suo marito è stato intrattenuto da un membro del nostro locale. La loro casa si trova su Devonshire, tra Vermillion e Kensington. La cosa vi interessa?}{La signora Mooreland non deve sapere che lo state recuperando. Sarebbe molto contrariata se scoprisse che suo marito è stato intrattenuto da un membro del nostro locale. La loro casa si trova su Devonshire, tra Vermillion e Kensington. La cosa vi interessa?}{}{}{}{}
+{287}{Capisco. La riavrò indietro in un batter d'occhio.}{}{5}{}{0}{QU1125 2}
+{288}{Va bene. Io va a prendere.}{}{-4}{}{0}{QU1125 2}
+{289}{In realtà, ho già qui la collana da restituirvi. Eccola.}{1}{5}{in2826}{297}{}
+{290}{Ehm... Io già preso... Ridà a maddam. Ecco.}{1}{-4}{in2826}{297}{}
+{291}{In realtà, ho già qui la collana da restituirvi. Eccola.}{0}{5}{in2826}{300}{}
+{292}{Ehm... Io già preso... Ridà a maddam. Ecco.}{0}{-4}{in2826}{300}{}
+{293}{F:}{}{1}{}{0}{}
+{294}{Oh, vi prego di recuperarlo il prima possibile! Odierei che lo trovasse la signora Mooreland!}{Oh, vi prego di recuperarlo il prima possibile! Odierei che lo trovasse la signora Mooreland!}{}{}{}{}
+{295}{Lo prenderò presto, non preoccupatevi.}{}{5}{}{0}{}
+{296}{Io lo prende.}{}{-4}{}{0}{}
+{297}{Oh, molto bene! [prende la collana dalle vostre mani] Allora, come promesso, ora potete scegliere una ragazza per un po' di svago. Godetevi la ricompensa.}{}{}{}{}{in 2826, GF2334 1, QU1125 4, GF2338 1, gf2335 0, gf2336 0, lf7 1}
+{298}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{299}{Grazie Maddam.}{}{-4}{}{0}{}
+{300}{}{Oh, molto bene! [prende la collana dalle vostre mani] Orbene, preferite una ragazza o le 100 monete?}{}{}{}{in 2826, QU1125 4, GF2338 1, lf7 1}
+{301}{Le monete, per favore.}{}{5}{}{445}{}
+{302}{Credo che mi piacerebbe di più una ragazza.}{}{5}{}{442}{}
+{303}{Um... moneta.}{}{-4}{}{445}{}
+{304}{Um... ragazza.}{}{-4}{}{442}{}
+{305}{Mhm... Lasciate che pensi... [pausa per un istante] Ah sì, ho proprio la cosa giusta. Abbiamo un cliente in particolare che ultimamente è stato piuttosto negligente con i pagamenti. Se riusciste a persuaderlo a saldare il suo debito...}{Mhm... Lasciate che pensi... [pausa per un istante] Ah sì, ho proprio la cosa giusta. Abbiamo un cliente in particular che ultimamente è stato piuttosto negligente con i pagamenti. Se riusciste a persuaderlo a saldare il suo debito... vi pagherò 200 monete, o una ragazza, a seconda di cosa preferite.}{}{}{}{}
+{306}{Nessun problema. Dove posso trovarlo?}{}{5}{}{309}{}
+{307}{Va bene. Lui dove sta?}{}{-4}{}{309}{}
+{308}{E:}{}{1}{}{0}{}
+{309}{Si chiama signor Langley, è il portiere della Locanda Bridesdale. Ha accumulato un debito di 400 monete sul suo conto con noi e non ha fatto alcun tentativo per pagarlo. Vedete di fargli cambiare idea. Ma mi raccomando, non fategli del male. Non vogliamo spaventare gli avventori...}{Si chiama signor Langley, è il portiere della Locanda Bridesdale. Ha accumulato un debito di 400 monete sul suo conto con noi e non ha fatto alcun tentativo per pagarlo. Vedete di fargli cambiare idea. Ma mi raccomando, non fategli del male. Non vogliamo spaventare gli avventori...}{}{}{}{}
+{310}{Me ne occupo subito.}{}{5}{}{0}{QU1126 2}
+{311}{Io prende lui.}{}{-4}{}{0}{QU1126 2}
+{312}{E:}{}{1}{}{0}{}
+{313}{Vi prego di sistemare la faccenda in fretta. Non voglio che si sparga la voce che lascio che i clienti si divertano gratis...}{Vi prego di sistemare la faccenda in fretta. Non voglio che si sparga la voce che lascio che i clienti si divertano gratis...}{}{}{}{}
+{314}{Lo prenderò presto, non preoccupatevi.}{}{5}{}{0}{}
+{315}{Io lo prende.}{}{-4}{}{0}{}
+{316}{Grazie @pcname@! [prende il denaro dalle vostre mani] Come promesso, ora potete scegliere una ragazza per un po' di svago. Buon divertimento.}{}{}{}{}{$$-400, GF2334 1, QU1126 4, GF2338 1, gf2335 0, gf2336 0}
+{317}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{318}{Grazie Maddam.}{}{-4}{}{0}{}
+{319}{}{Grazie @pcname@! [prende il denaro dalle vostre mani] Preferite una ragazza o le 200 monete?}{}{}{}{$$ -400, QU1126 4, GF2338 1}
+{320}{Le monete, per favore.}{}{5}{}{448}{}
+{321}{Credo che mi piacerebbe di più una ragazza.}{}{5}{}{442}{}
+{322}{Um... moneta.}{}{-4}{}{448}{}
+{323}{Um... ragazza.}{}{-4}{}{442}{}
+{324}{Sì... Al momento avrei davvero bisogno di una cosa fatta. Uno dei nostri clienti migliori, il signor Halster, ha litigato con sua moglie. Di solito la cosa sarebbe positiva, ma in realtà lui ci viene a trovare più spesso quando vanno d'accordo.}{}{}{}{}{}
+{325}{Allora, cosa avete bisogno che faccia?}{}{5}{}{328}{}
+{326}{Cosa tu volere io faccia?}{}{-4}{}{328}{}
+{327}{E:}{}{1}{}{0}{}
+{328}{Vorrei che consegnaste questo regalo alla signora Halster. Dovete dirle che è da parte di suo marito. Assicuratevi che non sappia che avete a che fare con me. Abitano all'angolo tra Devonshire e Vermillion. [guarda il pacchetto] ...Questo dovrebbe sistemare le cose tra loro.}{}{}{}{}{}
+{329}{Me ne occupo subito.}{}{5}{}{0}{QU1127 2, in -5667}
+{330}{Io prende lui.}{}{-4}{}{0}{QU1127 2, in -5667}
+{331}{E:}{}{1}{}{0}{}
+{332}{Devi consegnarlo rapidamente!}{}{}{}{}{}
+{333}{Vado subito.}{}{5}{}{0}{}
+{334}{Io vado.}{}{-4}{}{0}{}
+{335}{Spero sia stata di vostro gradimento. [Annuite in segno di assenso] Oh, bene. Come concordato, ora potete scegliere una ragazza per un po' di svago. Arrivederci.}{}{}{}{}{GF2334 1, QU1127 4, GF2338 1, gf2335 0, gf2336 0}
+{336}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{337}{Grazie Maddam.}{}{-4}{}{0}{}
+{338}{Oh, apprezzo davvero che siate un cliente così affezionato, @pcname@... [riflette un momento] Sapete cosa vorrei davvero?}{Oh, apprezzo davvero i vostri sforzi, @pcname@... [riflette un momento] Sapete cosa vorrei davvero?}{}{}{}{}
+{339}{Cosa?}{}{5}{}{342}{}
+{340}{Cosa?}{}{-4}{}{342}{}
+{341}{E:}{}{1}{}{0}{}
+{342}{[a bassa voce] Un Medaglione della Bellezza! ..Sono rarissimi e difficili da trovare... magia oscura, sai. Me ne procuri uno e ti darò... due ragazze! Sarebbe un convegno amoroso avventuroso... Che ne pensi?}{[a bassa voce] Un Medaglione della Bellezza! ..Sono rarissimi e difficili da trovare... magia oscura, sai. Me ne procuri uno e ti darò a scelta... 600 monete o due ragazze! [Sarebbe un convegno amoroso avventuroso...] Qualunque cosa tu preferisca. Che ne pensi?}{}{}{}{}
+{343}{Affare fatto!}{}{5}{ni 2827}{0}{QU1128 2}
+{344}{Capita proprio che ne abbia una con me...}{1}{5}{in 2827}{353}{QU1128 2}
+{345}{Capita proprio che ne abbia una con me...}{0}{5}{in 2827}{356}{QU1128 2}
+{346}{Io prende una.}{}{-4}{ni 2827}{0}{QU1128 2}
+{347}{Io già ne ha uno.}{1}{-4}{in 2827}{353}{QU1128 2}
+{348}{Io già ne ha uno.}{0}{-4}{in 2827}{356}{QU1128 2}
+{349}{E:}{}{1}{}{0}{}
+{350}{Oh, sbrigatevi! Non riesco quasi a reggere l'attesa!}{Oh, sbrigatevi! Non riesco quasi a reggere l'attesa!}{}{}{}{}
+{351}{Non preoccupatevi. Ne avrò una presto.}{}{5}{}{0}{}
+{352}{Io prende una.}{}{-4}{}{0}{}
+{353}{Oh! Siete un portento! Fatemelo vedere! [prende il medaglione dalle vostre mani] È splendido! Grazie infinite... [continua a fissare il medaglione incantata] ...Fate pure, scegliete due ragazze qualsiasi che vi piacciano... Ve lo siete decisamente meritato.}{}{}{}{}{GF2336 1, QU1128 4, in2827, GF2338 1, gf2334 0, gf2335 0}
+{354}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{355}{Grazie Maddam.}{}{-4}{}{0}{}
+{356}{}{Oh! Siete straordinaria! Fatemelo vedere! [prende il medaglione dalle vostre mani] È splendido! Grazie infinite... [continua a fissare il medaglione incantata] ...Avanti, ditemi cosa preferite, le monete o le ragazze... Ve lo siete decisamente meritato.}{}{}{}{QU1128 4, in2827, GF2338 1}
+{357}{Le monete, per favore.}{}{5}{}{451}{}
+{358}{Credo che mi piacerebbe di più la compagnia delle ragazze.}{}{5}{}{454}{}
+{359}{Um... moneta.}{}{-4}{}{451}{}
+{360}{Um... ragazze.}{}{-4}{}{454}{}
+{361}{Mi dispiace @pcname@, ma non ho altro da farvi fare. Però vi dirò una cosa... Siete stato di così grande aiuto... E mi avete portato quel magnifico medaglione... D'ora in poi vi farò pagare le ragazze solo a metà prezzo. Venite pure a trovarci tutte le volte che volete, credo che un paio di loro si siano proprio affezionate a voi...}{Mi dispiace @pcname@, ma non ho altro da farvi fare. Be', una cosa ci sarebbe... Siete stata di così grande aiuto... E mi avete portato quel magnifico medaglione... Se le ragazze vi interessano... vi farò pagare solo metà prezzo. (Credo che un paio di loro si siano proprio affezionate a voi...)}{}{}{}{}
+{362}{Grazie, Madam. Vorrei una ragazza subito...}{}{5}{lf4 0}{277}{}
+{363}{Grazie, Madam. Vorrei una ragazza subito...}{}{5}{lf4 1}{391}{}
+{364}{Grazie. Vale lo stesso per due ragazze?}{}{5}{lf4 0}{165}{}
+{365}{Grazie. Vale lo stesso per due ragazze?}{}{5}{lf4 1}{417}{}
+{366}{Quanto costa Belle?}{}{5}{}{375}{}
+{367}{No grazie, Madam. Vado per la mia strada. Arrivederci.}{0}{5}{}{0}{}
+{368}{Grazie Maddam. Io prende ragazza allora.}{}{-4}{lf4 0}{277}{}
+{369}{Grazie Maddam. Io prende ragazza allora.}{}{-4}{lf4 1}{391}{}
+{370}{Grazie Maddam. Io prende 2 ragazza adesso?}{}{-4}{lf4 0}{165}{}
+{371}{Grazie Maddam. Io prende 2 ragazza adesso?}{}{-4}{lf4 1}{417}{}
+{372}{Cosa costa Bell adesso?}{}{-4}{}{375}{}
+{373}{No grazie, Maddam. Io va ora. Ciao-ciao.}{0}{-4}{}{0}{}
+{374}{E:}{}{1}{}{0}{}
+{375}{Per voi? Fate pure... Potete usarla gratis, tutte le volte che volete. Volete usarla adesso?}{Ehm... Beh... [vi guarda in modo piuttosto strano] Se la volete davvero... umm... è offerta dalla casa. ... Usatela quanto desiderate. Volete passare del tempo con lei adesso?}{}{}{}{}
+{376}{Sì.}{}{5}{}{380}{}
+{377}{Magari più tardi.}{}{5}{}{0}{}
+{378}{Sì.}{}{-4}{}{380}{}
+{379}{Forse dopo.}{}{-4}{}{0}{}
+{380}{Vai in fondo, è nell'altra stanza, @pcname@. Buon divertimento! Arrivederci...}{Ehm... Grazie, @pcname@. Vai pure in fondo, è nell'altra stanza. Uh... goditi la compagnia...}{}{}{}{GF2335 1, GF2338 1}
+{381}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{382}{Grazie Maddam.}{}{-4}{}{0}{}
+{383}{Le mie ragazze sono le migliori di Tarant. Le troverete assai esperte nelle arti carnali. Hmm... Non siete propriamente un bell'uomo, vero?... Potrei doverle pagare un piccolo extra per occuparsi di voi... [Riflette un momento] Per 150 monete, potrete avere una ragazza a vostra scelta.}{[vi scruta da capo a piedi] Ah... Le mie scuse. Non vi avevo preso per quel tipo... Le mie ragazze saranno felici di accontentarvi, mia cara. Per 150 monete, potete avere la ragazza che preferite.}{}{}{}{lf2 1}
+{384}{Vorrei provarne una. Ecco 150 monete.}{}{5}{$$150}{397}{}
+{385}{Vorrei provarne una. Ecco 150 monete.}{}{5}{$$-149}{403}{}
+{386}{È un po' caro. Avete delle opzioni più economiche?}{}{5}{lf6 0}{140}{}
+{387}{Io prende una. Ecco 150 soldi.}{}{-4}{$$150}{397}{}
+{388}{Io prende una. Ecco 150 soldi.}{}{-4}{$$-149}{403}{}
+{389}{Tanto! Hai qualcosa che costa meno?}{}{-4}{lf6 0}{140}{}
+{390}{E:}{}{1}{}{0}{}
+{391}{Tutto per voi, @pcname@. Faranno 75 monete, prego.}{Tutto per voi, @pcname@. Faranno 75 monete, prego.}{}{}{}{}
+{392}{Ecco a voi.}{}{5}{$$75}{400}{}
+{393}{Mi sembra di essere un po' a corto di monete. Tornerò.}{}{5}{$$-74}{0}{}
+{394}{Ecco 75 monete.}{}{-4}{$$75}{400}{}
+{395}{Io prende più soldi... poi torna.}{}{-4}{$$-74}{0}{}
+{396}{E:}{}{1}{}{0}{}
+{397}{Grazie. Scegliete chi volete...}{Grazie. Scegliete chi volete...}{}{}{}{$$-150, GF2334 1, GF2338 1, gf2335 0, gf2336 0}
+{398}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{399}{Grazie Maddam.}{}{-4}{}{0}{}
+{400}{Scegliete quale volete...}{Scegliete quale volete...}{}{}{}{$$-75, GF2334 1, GF2338 1, gf2335 0, gf2336 0}
+{401}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{402}{Grazie Maddam.}{}{-4}{}{0}{}
+{403}{Vedo che siete a corto di monete. Forse vi interesserebbe qualcosa di un po' meno costoso? Inoltre, non farà caso alla vostra... ehem, come dire... scarsa avvenenza.}{Vedo che siete a corto di monete. Forse vi interesserebbe qualcosa di un po' meno costoso? Inoltre, non farà caso alla vostra... ehem, come dire... scarsa avvenenza.}{}{}{}{}
+{404}{Oh sì!}{}{5}{$$-149}{140}{}
+{405}{Oh sì!}{}{5}{$$150, $$-299}{383}{}
+{406}{Uh... Sì.}{}{-4}{$$-149}{140}{}
+{407}{Uh... Sì.}{}{-4}{$$150, $$-299}{383}{}
+{408}{F:}{}{1}{}{0}{}
+{409}{Ah. Proprio così. Umm... Il vostro aspetto è un po' ruvido... Ci vorrà qualcosina in più per accendere la passione delle ragazze. Per due donne, il costo totale è di 300 monete. Vi assicuro che troverete l'esperienza assai piacevole.}{Ah... Le mie scuse. Non vi avevo preso per quel tipo... Mhm... Il vostro aspetto è un po', mhm... beh, insomma. Costerà 300 monete per un incontro con due delle mie ragazze. Vi assicuro che varrà ogni singola moneta.}{}{}{}{}
+{410}{Sì, volentieri! Ecco le monete.}{}{5}{$$300}{423}{}
+{411}{Sì, volentieri! Ecco le monete.}{}{5}{$$-299}{403}{}
+{412}{Oh... Qual è il prezzo per una?}{}{5}{}{383}{}
+{413}{Va bene! Ecco soldi!}{}{-4}{$$300}{423}{}
+{414}{Va bene! Ecco soldi!}{}{-4}{$$-299}{403}{}
+{415}{Tanto! Quanto costa una?}{}{-4}{}{383}{}
+{416}{E:}{}{1}{}{0}{}
+{417}{Ah. Proprio così, @pcname@. Faranno 150 monete, prego.}{Ah. Proprio così, @pcname@. Faranno 150 monete, prego.}{}{}{}{}
+{418}{Ecco le monete.}{}{5}{$$150}{426}{}
+{419}{Mi sembra di essere un po' a corto di monete. Tornerò.}{}{5}{-149}{0}{}
+{420}{Ecco monete.}{}{-4}{$$150}{426}{}
+{421}{Io prende più soldi... poi torna.}{}{-4}{-149}{0}{}
+{422}{E:}{}{1}{}{0}{}
+{423}{Grazie @pcname@. Sceglietene due qualsiasi a vostro piacimento. So che vi divertirete moltissimo.}{Grazie @pcname@. Sceglietene due qualsiasi a vostro piacimento. So che vi divertirete moltissimo.}{}{}{}{$$-300, GF2336 1, GF2338 1}
+{424}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{425}{Grazie Maddam.}{}{-4}{}{0}{}
+{426}{Grazie @pcname@. Sceglietene due qualsiasi a vostro piacimento. So che vi divertirete moltissimo.}{Grazie @pcname@. Sceglietene due qualsiasi a vostro piacimento. So che vi divertirete moltissimo.}{}{}{}{$$-150, GF2336 1, GF2338 1}
+{427}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{428}{Grazie Maddam.}{}{-4}{}{0}{}
+{429}{}{[Ti guarda da testa a piedi, calcolando il tuo valore...] Hmm... Ho un cliente particolare... Ha gusti insoliti. Potresti fare proprio al caso suo. La paga è generosa... 300 monete. Saresti interessata a servirlo?}{}{}{}{}
+{430}{300 monete? Lo faccio.}{}{5}{}{469}{QU1129 2}
+{431}{Ehm... Non intendevo quel genere di lavoro.}{}{5}{}{435}{}
+{432}{Oooo.... Io lo fa!}{}{-4}{}{469}{QU1129 2}
+{433}{Ehm... No! Io no intendeva quello...}{}{-4}{}{435}{}
+{434}{F:}{}{1}{}{0}{}
+{435}{}{Oh... Le mie scuse. ...tsk, tsk, che spreco. Ebbene, ho un paio di faccende che vanno sbrigate. Suppongo che desideriate incarichi più umili?}{}{}{}{}
+{436}{Sì.}{}{1}{}{283}{}
+{437}{F:}{}{1}{}{0}{}
+{438}{}{[Ti guarda da testa a piedi, calcolando il tuo valore...] Hmm... Temo che il tuo aspetto non si presti molto alla mia attività... Ti interesserebbe un compito più umile?}{}{}{}{}
+{439}{Sì.}{}{5}{}{283}{}
+{440}{Sì.}{}{-4}{}{283}{}
+{441}{F:}{}{1}{}{0}{}
+{442}{}{Scegliete quale volete...}{}{}{}{GF2334 1, GF2338 1, gf2335 0, gf2336 0}
+{443}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{444}{Grazie Maddam.}{}{-4}{}{0}{}
+{445}{}{Ecco a voi.}{}{}{}{$$ 100, GF2338 1}
+{446}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{447}{Grazie Maddam.}{}{-4}{}{0}{}
+{448}{}{Ecco a voi.}{}{}{}{$$ 200, GF2338 1}
+{449}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{450}{Grazie Maddam.}{}{-4}{}{0}{}
+{451}{}{Eccovi qui. Grazie mille!}{}{}{}{$$ 600, GF2338 1}
+{452}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{453}{Grazie Maddam.}{}{-4}{}{0}{}
+{454}{}{Procedete pure. Scegliete le due che preferite. Grazie mille!}{}{}{}{GF2336 1, GF2338 1, gf2335 0, gf2334 0}
+{455}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{456}{Grazie Maddam.}{}{-4}{}{0}{}
+{457}{}{Sbrigatevi, signorina! L'ho informato della vostra visita!}{}{}{}{}
+{458}{Vado subito a occuparmi di lui.}{}{5}{}{0}{}
+{459}{Io vado.}{}{-4}{}{0}{}
+{460}{Um... Ho cambiato idea...}{}{5}{}{465}{}
+{461}{Io no vuole...}{}{-4}{}{465}{}
+{462}{}{Molto bene. Era molto soddisfatto della tua prestazione... Spero che l'esperienza sia stata un po' piacevole anche per te. Ecco le 300 monete che avevo promesso. Grazie.}{}{}{}{$$300, GF2338 1, qu 1129 4}
+{463}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{464}{Grazie Maddam.}{}{-4}{}{0}{}
+{465}{}{Ci hai ripensato, eh? Beh, non posso biasimarti... Non è il maialino più bello della cucciolata, vero? Forse ti interesserebbe completare qualcosa di un po' più mondano?}{}{}{}{QU1129 5}
+{466}{Sì.}{}{5}{}{283}{}
+{467}{Sì.}{}{-4}{}{283}{}
+{468}{F:}{}{1}{}{0}{}
+{469}{}{Molto bene. Si chiama signor Franklin. Vive all'angolo tra Vermillion e Grimson. Non è l'uomo più attraente, ma è, diciamo così, ben dotato... Cerca di divertirti. Torna quando avrai finito @pcname@, e ti pagherò.}{}{}{}{}
+{470}{Tornerò tra un po'...}{}{5}{}{0}{}
+{471}{Io torna.}{}{-4}{}{0}{}
+{472}{Sì @pcname@. Posso addestrarti come Esperto. Chiedo un compenso di 500 monete per il mio tempo. Per te è accettabile?}{Sì @pcname@. Posso addestrarti come Esperto. Chiedo un compenso di 500 monete per il mio tempo. Per te è accettabile?}{}{}{}{}
+{473}{Devo guadagnare altre monete. Tornerò.}{}{5}{}{0}{}
+{474}{Sì. Per me è accettabile.}{}{5}{sk11 9, $$500}{489}{}
+{475}{Sì. Per me è accettabile.}{}{5}{sk11 9, $$-499}{482}{}
+{476}{Sì. Per me è accettabile.}{}{5}{sk11 -8}{485}{}
+{477}{Io prende più soldi. Io torna.}{}{-4}{}{0}{}
+{478}{Uh... Sì. Quello bene.}{}{-4}{sk11 9, $$500}{489}{}
+{479}{Uh... Sì. Quello bene.}{}{-4}{sk11 9, $$-499}{482}{}
+{480}{Uh... Sì. Quello bene.}{}{-4}{sk11 -8}{485}{}
+{481}{F:}{}{1}{}{0}{}
+{482}{Sei un po' a corto di fondi @pcname@. Per favore, torna quando avrai le monete.}{Sei un po' a corto di fondi @pcname@. Per favore, torna quando avrai le monete.}{}{}{}{}
+{483}{E:}{}{1}{}{0}{}
+{484}{F:}{}{1}{}{0}{}
+{485}{Devi migliorare la tua abilità prima che io possa addestrarti @pcname@. Per favore, torna quando la tua abilità sarà più sviluppata.}{Devi migliorare la tua abilità prima che io possa addestrarti @pcname@. Per favore, torna quando la tua abilità sarà più sviluppata.}{}{}{}{}
+{486}{Lo farò. Grazie, Madam.}{}{5}{}{0}{}
+{487}{Uh... Va bene.}{}{-4}{}{0}{}
+{488}{E:}{}{1}{}{0}{}
+{489}{[Prende le monete da te, sussurrandoti all'orecchio i segreti del suo "mestiere".] Grazie @pcname@. Ora sei un Esperto di persuasione. Se desideri studiare ulteriormente e diventare un maestro, dovrai cercare il signor Willoughsby. Ha una casa qui a Tarant, ma è spesso via per affari a Caladon.}{[Prende le monete da te, prendendosi il tempo di raccontarti tutti i suoi segreti del "mestiere".] Grazie @pcname@. Ora sei un Esperto di persuasione. Se desideri studiare ulteriormente e diventare un maestro, dovrai cercare il signor Willoughsby. Ha una casa qui a Tarant, ma è spesso via per affari a Caladon.}{}{}{}{$$-500, TR11 2, ru 2157}
+{490}{Grazie, Madam Lil.}{}{5}{}{0}{}
+{491}{Grazie Maddam.}{}{-4}{}{0}{}
+{492}{E:}{}{1}{}{0}{}

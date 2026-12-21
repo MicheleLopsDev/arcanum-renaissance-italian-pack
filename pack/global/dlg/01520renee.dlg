@@ -1,0 +1,23 @@
+{1}{Siete un altro poliziotto, allora? Cosa state facendo per trovare quell'uomo terribile?}{Una donna poliziotto? Cosa state facendo per trovare quell'uomo terribile?}{}{}{}{}
+{2}{Non sono un poliziotto, signora, solo un cittadino interessato.}{}{5}{}{10}{lf 0 0, lf1 1}
+{9}{E:}{}{5}{}{0}{lf0 1}
+{10}{Siete una sorta di degenerato, signore? C'è un pazzo scatenato là fuori e voi siete interessato? C'è poco da scherzare, buon signore.}{Siete una sorta di degenerata, signora? C'è un pazzo scatenato là fuori e voi siete interessata? C'è poco da scherzare, buona donna.}{}{}{}{gf2256 1}
+{11}{Degenerato? Qui la prostituta non sono io.}{}{5}{}{20}{re-5}
+{12}{Sto semplicemente offrendo il mio aiuto per porre fine a questi omicidi.}{}{5}{gf2212 1}{30}{}
+{13}{Forse posso aiutare se sapessi di più sugli omicidi.}{}{5}{gf2212 0}{30}{}
+{20}{Sono esattamente come gli dèi mi hanno fatto, signore. Faccio ciò che devo per sopravvivere.}{Sono esattamente come gli dèi mi hanno fatta, signora. Faccio ciò che devo per sopravvivere.}{}{}{}{}
+{21}{Sono affari vostri. Sono qui per avere informazioni su ciò che sapete.}{}{5}{}{30}{}
+{30}{Posso dirvi cosa ho visto. È stata la visione più orribile che io speri mai di contemplare. Quell'uomo dalla pelle pallida, un'ombra gracile, in ginocchio su Emily... e il sangue! È stata una vista che non dimenticherò mai.}{Posso dirvi cosa ho visto. È stata la visione più orribile che io speri mai di contemplare. Quell'uomo dalla pelle pallida, un'ombra gracile, in ginocchio su Emily... e il sangue! È stata una vista che non dimenticherò mai.}{}{}{}{gf2219 1}
+{31}{Ricominciate dall'inizio, se volete.}{}{5}{}{40}{}
+{40}{Eravamo fuori a lavorare, e Emily aveva dimenticato qualcosa a casa sua. Così ho aspettato fuori per lei, ma non è mai uscita. Quando sono entrata dentro per cercarla è allora che l'ho visto.}{Eravamo fuori a lavorare, e Emily aveva dimenticato qualcosa a casa sua. Così ho aspettato fuori per lei, ma non è mai uscita. Quando sono entrata dentro per cercarla è allora che l'ho visto.}{}{}{}{}
+{41}{Che aspetto aveva l'uomo?}{}{5}{lf2 0}{50}{}
+{42}{Non lo avete visto entrare in casa?}{}{5}{}{60}{}
+{50}{Era difficile da dire, davvero, tutto quel sangue... [rabbrividisce.] Come ho detto, era un uomo gracile, forse un elfo. Non sembrava possedere molta forza fisica. Deve averle lanciato una qualche sorta di magia, l'ha fatto.}{Era difficile da dire, davvero, tutto quel sangue... [rabbrividisce.] Come ho detto, era un uomo gracile, forse un elfo. Non sembrava possedere molta forza fisica. Deve averle lanciato una qualche sorta di magia, l'ha fatto.}{}{}{}{lf2 1}
+{51}{Non lo avete visto entrare in casa?}{}{5}{}{60}{}
+{60}{No, e non c'è davvero alcun modo di entrare nella casa che non potessi vedere da dove mi trovavo.}{No, e non c'è davvero alcun modo di entrare nella casa che non potessi vedere da dove mi trovavo.}{}{}{}{}
+{61}{Che aspetto aveva l'uomo?}{}{5}{lf2 0}{80}{}
+{62}{Capisco. Buona giornata, signora.}{}{5}{}{0}{}
+{70}{Vi prego, uccidete quel bastardo che ha fatto a pezzi Emily. Merita di soffrire come ha fatto lei.}{Vi prego, uccidete quel bastardo che ha fatto a pezzi Emily. Merita di soffrire come ha fatto lei.}{}{}{}{}
+{71}{Farò del mio meglio. Buona giornata.}{}{5}{}{0}{}
+{80}{Era difficile da dire, davvero, tutto quel sangue... [rabbrividisce.] Come ho detto, era un uomo gracile, forse un elfo. Non sembrava possedere molta forza fisica. Deve averle lanciato una qualche sorta di magia, l'ha fatto.}{Era difficile da dire, davvero, tutto quel sangue... [rabbrividisce.] Come ho detto, era un uomo gracile, forse un elfo. Non sembrava possedere molta forza fisica. Deve averle lanciato una qualche sorta di magia, l'ha fatto.}{}{}{}{}
+{81}{C'è nient'altro?}{}{5}{}{70}{}

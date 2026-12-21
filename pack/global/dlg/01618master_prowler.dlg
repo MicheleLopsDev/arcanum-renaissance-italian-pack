@@ -1,0 +1,132 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saluti, buon signore. E voi chi sareste?}{}{5}{lf1 0, re 41,lf 3 0}{126}{}
+{3}{Ciao di nuovo, A.L. Potrei avere un altro po' del vostro tempo?}{}{5}{lf1 1, lf2 1,re 41, lf 3 0}{46}{}
+{4}{Questo è stato scortese.}{}{5}{lf1 0, re -40, lf 3 0}{29}{}
+{5}{Cos'ho fatto per meritare un simile commento, A. L.?}{}{5}{lf1 1, lf2 0, re -40,lf 3 0}{40}{}
+{6}{Cos'ho fatto per meritare un simile commento, A. L.?}{}{5}{lf1 1, lf2 1, re -40, lf 3 0}{37}{}
+{7}{Temo di avere un leggero capogiro. Forse dovrei andare a riposare...}{}{5}{lf 3 1}{0}{}
+{8}{Piacere di "vedervi" di nuovo. Sono qui per l'addestramento.}{}{5}{lf 3 0, lf 4 1, tr 6 2, tr 6 -2, sk6 18}{71}{}
+{9}{Piacere di "vedervi" di nuovo. Sono qui per l'addestramento.}{}{5}{lf 3 0, lf 4 1, tr 6 2, tr 6 -2, sk6 -17}{138}{}
+{10}{E:}{}{5}{lf 3 0}{0}{}
+{11}{Salute, messere. Come ti chiami?}{}{-4}{lf1 0, re 41,lf 3 0}{126}{}
+{12}{Questo è stato cattivo...}{}{-4}{lf1 0, re -40, lf 3 0}{29}{}
+{13}{Ciao Al. Posso chiedere qualcosa?}{}{-4}{lf1 1, lf2 0, re -40,lf 3 0}{40}{}
+{14}{Ciao Al. Posso chiedere qualcosa?}{}{-4}{lf1 1, lf2 1,lf 3 0}{46}{}
+{15}{Uh... io sonno. Io va. Ciao-ciao...}{}{-4}{lf 3 1}{0}{}
+{16}{Uh... io tornato. Vole' imparare ora...}{}{-4}{lf 3 0, lf 4 1, tr 6 2, tr 6 -2, sk6 18}{71}{}
+{17}{Uh... io tornato. Vole' imparare ora...}{}{-4}{lf 3 0, lf 4 1, tr 6 2, tr 6 -2, sk6 -17}{138}{}
+{18}{E:}{}{-4}{}{0}{}
+{22}{Ebbene. Di certo non brillate per buone maniere, vero ragazzo?}{Ebbene. Di certo non brillate per buone maniere, vero signora?}{}{}{}{}
+{23}{È stato scortese da parte mia. Chiedo scusa. Il mio nome è @pcname@.}{}{5}{}{46}{re+5}
+{24}{Sì. Mi diverto a essere scortese. Ma adoro letteralmente essere violento!}{}{5}{}{}{co, fl 36}
+{25}{E:}{}{5}{}{0}{}
+{26}{Scusa. Io stato cattivo. Io chiama @pcname@.}{}{-4}{}{46}{re+5, lf2 1}
+{27}{Tu presto manca testa...}{}{-4}{}{}{co, fl 36}
+{28}{E:}{}{-4}{}{0}{}
+{29}{Sì, suppongo di sì. Immagino però che non dovrei biasimarvi per le circostanze della vostra nascita. Che cosa desideravate?}{Sì, suppongo di sì. Immagino però che non dovrei biasimarvi per le circostanze della vostra nascita. Che cosa desideravate?}{}{}{}{}
+{30}{Potrei chiedere il vostro nome?}{}{5}{}{126}{}
+{31}{Basta così! Mi avete insultato abbastanza! Difendetevi!}{}{5}{}{}{co, fl 36}
+{32}{E:}{}{5}{}{0}{}
+{33}{Come tu chiama?}{}{-4}{}{126}{}
+{34}{Tu molto cattivo! Io prende te ora!}{}{-4}{}{}{co, fl 36}
+{35}{E:}{}{-4}{}{0}{}
+{36}{Decisamente privo di maniere. Permettetemi di insegnarvene qualcuna...}{Decisamente privo di maniere. Permettetemi di insegnarvene qualcuna...}{}{}{}{}
+{37}{Oh, le mie scuse. Non avevo capito foste voi, @pcname@.}{Oh, le mie scuse. Non avevo capito foste voi, @pcname@.}{}{}{}{}
+{38}{Scuse accettate.}{}{5}{}{46}{}
+{39}{E:}{}{5}{}{0}{}
+{40}{Ancora non avete mostrato abbastanza creanza da dirmi il vostro nome. Nonostante io vi abbia detto il mio senza esitare.}{Ancora non avete mostrato abbastanza creanza da dirmi il vostro nome. Nonostante io vi abbia detto il mio senza esitare.}{}{}{}{}
+{41}{Oh, avete ragione. Vi prego di perdonarmi. Il mio nome è @pcname@.}{}{5}{}{46}{lf2 1}
+{42}{Forse sono semplicemente più saggio di voi...}{}{5}{}{22}{re-5}
+{43}{E:}{}{5}{}{0}{}
+{44}{Io dispiace. Io chiama @pcname@.}{}{-4}{}{46}{lf2 1}
+{45}{E:}{}{-4}{}{0}{}
+{46}{Ebbene, @pcname@. Cosa posso fare per voi?}{Ebbene, @pcname@. Cosa posso fare per voi?}{}{}{}{}
+{47}{R:($0, 1155-1165)}{}{1}{}{46}{}
+{50}{Che ne dite di offrire da bere a un compare?}{1}{5}{re 41}{-2}{}
+{51}{Che ne dite di offrire da bere a una signora?}{0}{5}{re 41}{-2}{}
+{52}{Che ne dite di offrire da bere a un compare?}{1}{5}{re -40}{103}{}
+{53}{Che ne dite di offrire da bere a una signora?}{0}{5}{re -40}{103}{}
+{54}{A.L. sta per caso per Albert Leek, Maestro Borseggiatore?}{}{5}{tr6 2, tr6 -2, gf2267 1}{147}{re +20}
+{55}{E:}{}{5}{}{0}{}
+{59}{Tu compra bere a me?}{}{-4}{re 41}{-2}{}
+{60}{Tu compra bere a me?}{}{-4}{re -40}{103}{}
+{61}{Tu Albert Leek, il Maest'o?}{}{-4}{tr6 2, tr6 -2, gf2267 1}{147}{}
+{62}{E:}{}{-4}{}{0}{}
+{71}{Sono colpito nel vedervi all'altezza della sfida. Il mio scopo era trasmettervi la consapevolezza che il luogo migliore per nascondersi è spesso in piena vista.}{Sono colpito nel vedervi all'altezza della sfida. Il mio scopo era trasmettervi la consapevolezza che il luogo migliore per nascondersi è spesso in piena vista.}{}{}{}{}
+{72}{Sono parole sagge. Riguardo all'addestramento...}{}{5}{}{79}{}
+{73}{QUELLO era il vostro grande segreto!?! Umpf... Posso ricevere l'addestramento ora?}{}{5}{}{79}{re -5}
+{74}{Ma che fandonia! Addestratemi e basta, così posso andarmene da qui...}{}{5}{}{89}{re -15}
+{75}{E:}{}{5}{}{0}{}
+{76}{Ooooo... Quello furbo. Io addestrato ora?}{}{-4}{}{79}{}
+{77}{Hah! Questo è stupido. Non sei molto intelligente! Pensi di essere capace di addestrarmi?}{}{-4}{}{89}{}
+{78}{E:}{}{-4}{}{0}{}
+{79}{Trovandomi, avete dimostrato di padroneggiare davvero l'arte della furtività. Vi conferisco pertanto il titolo di Maestro di Furtività. Inoltre... ho un piccolo dono per assistervi nelle vostre imprese...}{Trovandomi, avete dimostrato di padroneggiare davvero l'arte della furtività. Vi conferisco pertanto il titolo di Maestro di Furtività. Inoltre... ho un piccolo dono per assistervi nelle vostre imprese...}{}{}{}{tr6 3, rq2161, qu1110 4}
+{80}{Che c'è?}{}{5}{}{83}{}
+{81}{Sì...}{}{5}{}{83}{}
+{82}{Che tu dà a me?}{}{-4}{}{83}{}
+{83}{È un anello magico. Indossandolo, potrete muovervi con maggiore silenzio. Usatelo bene. Vi auguro buon viaggio, Maestro.}{È un anello magico. Indossandolo, potrete muovervi con maggiore silenzio. Usatelo bene. Vi auguro buon viaggio, Maestro.}{}{}{}{in -2819}
+{84}{Vi ringrazio, Albert! Siete davvero un grande Maestro.}{}{5}{}{0}{}
+{85}{Siete davvero molto gentile.}{}{5}{}{0}{}
+{86}{Temo di desiderare d'essere l'unico Maestro. Le mie scuse...}{}{5}{}{}{co, fl 36}
+{87}{G'azie, Aelle. Tu uomo buono.}{}{-4}{}{0}{}
+{88}{Oh, bello! Io Maest'o ora. Può essere solo uno. Questo vuol dire tu muori!...}{}{-4}{}{}{co, fl 36}
+{89}{Se è così che volete... Penso proprio che dovreste andare all'inf... un momento... [borbotta tra sé per un attimo, poi sospira rumorosamente] Anche se avrei preferito di no, avete saputo localizzarmi. Pertanto, conferisco a voi, creatura maleducata che non siete altro, il titolo di Maestro di Furtività. Ora, per favore, portate la vostra sgradevole presenza lontano da me...}{Se è così che volete... Penso proprio che dovreste andare all'inf... un momento... [borbotta tra sé per un attimo, poi sospira rumorosamente] Anche se avrei preferito di no, avete saputo localizzarmi. Pertanto, conferisco a voi, creatura maleducata che non siete altro, il titolo di Maestro di Furtività. Ora, per favore, portate la vostra sgradevole presenza lontano da me...}{}{}{}{tr6 3, rq2161, qu1110 4}
+{90}{Per me va benissimo. Che perdita di tempo...}{}{5}{}{0}{}
+{91}{Maleducato, eh? Questo non è niente! Ditemi cosa ne pensate di QUESTO...}{}{5}{}{}{co, fl 36}
+{92}{E:}{}{5}{}{0}{}
+{93}{Bah! Uomo stupido. Io vado ora.}{}{-4}{}{0}{}
+{94}{Almeno io no 'tupido come te! Forse tu piace se io fa vedere dolore...}{}{-4}{}{}{co, fl 36}
+{95}{E:}{}{-4}{}{0}{}
+{96}{[con aria piuttosto contrariata] Mi spiace sentire che non avete ritenuto appropriata la mia piccola prova. Il mio scopo era trasmettervi la consapevolezza che il luogo migliore per nascondersi è spesso in piena vista.}{[con aria piuttosto contrariata] Mi spiace sentire che non avete ritenuto appropriata la mia piccola prova. Il mio scopo era trasmettervi la consapevolezza che il luogo migliore per nascondersi è spesso in piena vista.}{}{}{}{}
+{97}{QUELLO era il vostro grande segreto!?! Beh, pazienza... Posso ricevere l'addestramento ora?}{}{5}{}{79}{re -5}
+{98}{Ma che fandonia! Addestratemi e basta, così posso andarmene da qui...}{}{5}{}{89}{re -15}
+{99}{E:}{}{5}{}{0}{}
+{100}{Hmmm. Va bene. Che ne dici di addestrarmi e basta, così poi me ne vado, va bene?}{}{-4}{}{79}{}
+{101}{Hah! Questo è stupido. Non sei molto intelligente per essere un mezzelfo! È tutto qui quello che hai?}{}{-4}{}{89}{}
+{102}{E:}{}{-4}{}{0}{}
+{103}{Spiacente, vecchio mio. Oggi sono piuttosto a corto di fondi...}{Le mie scuse, signora. Sembra che oggi io sia piuttosto a corto di fondi...}{}{}{}{}
+{104}{Valeva la pena tentare, suppongo. Posso chiedere qualcos'altro?}{}{5}{}{46}{}
+{105}{La vostra mancanza di ospitalità vi è appena costata la vita, A.L.}{}{5}{}{}{co, fl 36}
+{106}{E:}{}{5}{}{0}{}
+{107}{Beh, io provato. [sospiro] Io chiede altro?}{}{-4}{}{46}{}
+{108}{Tu no divide... allora io fa morto!}{}{-4}{}{}{co, fl 36}
+{109}{E:}{}{-4}{}{0}{}
+{110}{Sapete, mi piacete davvero molto, @pcname@. Oste!... portate da bere a questo gentiluomo! E mettetelo sul mio conto!}{Sapete, mi piacete davvero molto, @pcname@. Oste!... portate da bere alla signora! E mettetelo sul mio conto!}{}{}{}{}
+{111}{Siete fin troppo gentile, A. L.}{}{5}{}{46}{}
+{112}{E:}{}{5}{}{0}{}
+{113}{Tu il migliore, Aelle!}{}{-4}{}{46}{}
+{114}{E:}{}{-4}{}{0}{}
+{115}{Penso che ne abbiate avuto abbastanza per oggi, @pcname@. Forse dovreste tornare a casa e riposarvi un po'.}{Penso che ne abbiate avuto abbastanza per oggi, @pcname@. Forse dovreste tornare a casa e riposarvi un po'.}{}{}{}{}
+{116}{Uh... Già. Forse c'hai ragione...}{}{1}{}{0}{}
+{117}{zitto! Tu no sai di che stai a parla'...}{}{1}{}{119}{}
+{118}{Queste son parole da rissa... [singulto] Difenditi...}{}{1}{}{}{co, fl 36}
+{119}{È del tutto evidente che so esattamente di cosa sto parlando. Ora andate a casa!}{È del tutto evidente che so esattamente di cosa sto parlando. Ora andate a casa!}{}{}{}{}
+{120}{Non arrabbiarti. [singulto] Me ne vado...}{}{1}{}{0}{}
+{121}{Basta! Io [singulto] ti tolgo di mezzo come la spazzatura che sei...}{}{1}{}{}{co, fl 36}
+{126}{Mio padre mi diede un nome elfico, ma la sua pronuncia è fin troppo ardua per le altre razze di questa bella città. Così mi faccio chiamare semplicemente A. L. E quale sarebbe il vostro nome?}{Mio padre mi diede un nome elfico, ma la sua pronuncia è fin troppo ardua per le altre razze di questa bella città. Così mi faccio chiamare semplicemente A. L. E quale sarebbe il vostro nome?}{}{}{}{lf1 1}
+{127}{Certamente, A.L. Il mio nome è @pcname@.}{}{5}{}{46}{lf2 1}
+{128}{Io sono @pcname@.}{}{5}{}{46}{lf2 1}
+{129}{La cosa non vi riguarda.}{}{5}{}{22}{re-10}
+{130}{Non gradisco particolarmente la feccia mezzosangue...}{}{5}{ra-4}{22}{re-15}
+{131}{Di solito non mi accompagno alla feccia...}{}{5}{ra 4}{22}{re-15}
+{132}{Io chiama @pcname@.}{}{-4}{}{46}{lf2 1}
+{133}{No.}{}{-4}{ra-4}{22}{re-10}
+{134}{Tu no piace a me.}{}{-4}{ra 4}{22}{re-15}
+{138}{Avete risolto il mio enigma, davvero sorprendente... Tuttavia, percepisco che vi serve ancora un po' di esperienza prima di poter diventare Maestro. Tornate da me quando sarete all'altezza, e vi addestrerò, @pcname@.}{Avete risolto il mio enigma, davvero sorprendente... Tuttavia, percepisco che vi serve ancora un po' di esperienza prima di poter diventare Maestro. Tornate da me quando sarete all'altezza, e vi addestrerò, @pcname@.}{}{}{}{lf 4 1}
+{139}{Vi ringrazio. Tornerò presto.}{}{5}{}{0}{}
+{140}{Tornerò.}{}{5}{}{0}{}
+{141}{Permettetemi di addestrarvi... come Maestro della morte!}{}{5}{}{}{co, fl 36}
+{142}{K:}{}{5}{}{46}{}
+{143}{Uh... Io tornato.}{}{-4}{}{0}{}
+{144}{Tu no addestra me... allora muori!}{}{-4}{}{}{co, fl 36}
+{147}{...Perché [sorridendo ampiamente]... Ma sì! Ottimo spettacolo! Vi rendete conto di essere la prima persona a essere riuscita ad arrivare fino a me? Spero che la vostra piccola avventura non sia stata troppo difficile?}{...Perché [sorridendo ampiamente]... Ma sì! Ottimo spettacolo! Vi rendete conto di essere la prima persona a essere riuscita ad arrivare fino a me? Spero che la vostra piccola avventura non sia stata troppo difficile?}{}{}{}{}
+{148}{A dire il vero, è stato piuttosto impegnativo.}{}{5}{sk6 18}{71}{}
+{149}{Non l'ho trovato eccessivamente difficile.}{}{5}{sk6 18}{71}{}
+{150}{Qualsiasi sciocco avrebbe capito le vostre pietose rime.}{}{5}{sk6 18}{96}{re-5}
+{151}{A dire il vero, è stato piuttosto impegnativo. Ora, riguardo all'addestramento...}{}{5}{sk6 -17}{138}{re +5}
+{152}{Non l'ho trovato eccessivamente difficile. Ora, riguardo all'addestramento...}{}{5}{sk6 -17}{138}{}
+{155}{Difficile trovare te. Io contento che finito.}{}{-4}{sk6 18}{71}{}
+{156}{Uh... No difficile. Tu facile trovare. Quei altri deve essere proprio scemi.}{}{-4}{sk6 18}{96}{re-5}
+{157}{Difficile trovare te. Io contento che finito. Io avere addestramento ora?}{}{-4}{sk6 -17}{138}{}
+{158}{Nah. No difficile. Tu facile da trovare. Io avere addestramento ora?}{}{-4}{sk6 -17}{138}{re -10}
+{159}{E:}{}{1}{}{0}{}

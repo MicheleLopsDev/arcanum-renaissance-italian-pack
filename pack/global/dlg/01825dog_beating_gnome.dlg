@@ -1,0 +1,91 @@
+{1}{Perché mi hai interrotto?}{Perché mi hai interrotto?}{}{}{}{re 40, lf 13 1}
+{2}{Perché stai prendendo a calci quel cane?}{}{5}{}{11}{}
+{3}{Perché tu calci cane?}{}{-4}{}{11}{}
+{10}{E:}{}{1}{}{-2}{gf 2368 1}
+{11}{Questo botolo rognoso? Non devi preoccuparti per lui... Ancora un paio di calci e non darà mai più fastidio a nessuno!}{Questo botolo rognoso? Non devi preoccuparti per lui... Ancora un paio di calci e non darà mai più fastidio a nessuno!}{}{}{}{}
+{12}{Che cosa ha fatto per meritare un trattamento simile?}{}{5}{}{19}{}
+{13}{Che cosa ti ha fatto?}{}{5}{}{19}{}
+{14}{[minaccioso] Io non lo farei davvero, fossi in te...}{}{5}{al-30}{92}{}
+{15}{[minaccioso] No... io no pensa tu fa quello...}{}{-4}{al-30}{92}{}
+{16}{Cosa lui fatto di male?}{}{-4}{}{19}{}
+{17}{E:}{}{1}{}{-2}{gf 2368 1}
+{18}{No! Aiutatemi! AIUTO!}{No! Aiutatemi! AIUTO!}{}{}{}{}
+{19}{Quel botolo è entrato dritto in casa mia e mi ha rubato la cena dal tavolo! E non è nemmeno la prima volta! Si aggira furtivo da un bel po'... Ma stavolta l'ho beccato!}{Quel botolo è entrato dritto in casa mia e mi ha rubato la cena dal tavolo! E non è nemmeno la prima volta! Si aggira furtivo da un bel po'... Ma stavolta l'ho beccato!}{}{}{}{}
+{20}{Capisco il tuo punto di vista. Ecco. Ti aiuterò a uccidere quel bastardo.}{}{5}{}{-2}{gf 2368 1}
+{21}{Povera bestia. Deve aver avuto una fame terribile, per osare entrare in casa tua.}{}{5}{}{28}{}
+{22}{Non è un buon motivo per ucciderlo! Doveva avere fame!}{}{5}{}{28}{}
+{23}{Sì. Quello fa arrabbia anche me. Ecco, io aiuta te.}{}{-4}{}{-2}{gf 2368 1}
+{24}{Povero coso. Lui aveva fame.}{}{-4}{}{28}{}
+{25}{No motivo per uccide cane! Lui aveva fame... tutto qui!}{}{-4}{}{28}{}
+{26}{E:}{}{1}{}{-2}{gf 2368 1}
+{28}{Fame? Che m'importa se un botolo straccione ha fame? Qualsiasi bestia tanto stupida da derubarmi la pagherà cara!}{Fame? Che m'importa se un botolo straccione ha fame? Qualsiasi bestia tanto stupida da derubarmi la pagherà cara!}{}{}{}{}
+{29}{Suvvia... Quanto ti è costato?}{}{5}{$$45}{35}{}
+{30}{Pensavo che provassi almeno un briciolo di pietà per questa creatura.}{}{5}{}{73}{}
+{31}{[minaccioso] Forse sei tu a dover pagare il prezzo...}{}{5}{}{92}{}
+{32}{Ehm... Quanto costa?}{}{-4}{$$45}{35}{}
+{33}{Io pensa tu importa qualcosa se lui fame...}{}{-4}{}{73}{}
+{34}{[minaccioso] Forse tu deve pagare...}{}{-4}{}{92}{}
+{35}{Cosa? Che cosa è costato cosa?}{Cosa? Che cosa è costato cosa?}{}{}{}{}
+{36}{Il pasto che ha mangiato il cane... Quanto ti è costato?}{}{5}{}{39}{}
+{37}{Cibo che lui mangia... Quanto costa?}{}{-4}{}{39}{}
+{38}{E:}{}{1}{}{-2}{gf 2368 1}
+{39}{Ehm... beh... direi all'incirca 43 monete.}{Ehm... beh... direi all'incirca 43 monete.}{}{}{}{}
+{40}{43 monete? Per un solo pasto? Che cosa stavi mangiando?}{}{5}{}{42}{}
+{41}{43! Tante! Cosa tu mangia?}{}{-4}{}{42}{}
+{42}{Costava 43 monete, te lo dico io! Era il taglio di carne più succulento su cui tu abbia mai posato gli occhi. Per giunta preparato apposta... Che banchetto! Il vino più pregiato, pane, formaggio e la carne, ah... la carne doveva essere il tocco finale. Almeno finché non è arrivato questo sgorbio...}{Costava 43 monete, te lo dico io! Era il taglio di carne più succulento su cui tu abbia mai posato gli occhi. Per giunta preparato apposta... Che banchetto! Il vino più pregiato, pane, formaggio e la carne, ah... la carne doveva essere il tocco finale. Almeno finché non è arrivato questo sgorbio...}{}{}{}{}
+{43}{Mi stai dicendo che questo cane ha bevuto anche il tuo vino?}{}{5}{}{46}{}
+{44}{Ehm... cane beve vino?}{}{-4}{}{46}{}
+{45}{E:}{}{1}{}{-2}{gf 2368 1}
+{46}{No! Certo che no! Non dire sciocchezze. L'ha buttato a terra e l'ha rotto mentre divorava il resto del mio pasto! Abbiamo finito, adesso? [arretra il piede per ricominciare a colpire il cane]}{No! Certo che no! Non dire sciocchezze. L'ha buttato a terra e l'ha rotto mentre divorava il resto del mio pasto! Abbiamo finito, adesso? [arretra il piede per ricominciare a colpire il cane]}{}{}{}{}
+{47}{Aspetta! E se ti risarcissi?}{}{5}{}{52}{}
+{48}{[minaccioso] Sai... io non lo farei davvero, fossi in te...}{}{5}{}{92}{}
+{49}{Fermo! E se io paga per cibo?}{}{-4}{}{52}{}
+{50}{[minaccioso] Tu no calcia cane ancora... o tu pente...}{}{-4}{}{92}{}
+{52}{Risarcirmi? ...Vuoi dire che ti dispiace davvero per questa bestia? Ah! Che spasso! Questo... questo cane ti fa provare pietà?}{Risarcirmi? ...Vuoi dire che ti dispiace davvero per questa bestia? Ah! Che spasso! Questo... questo cane ti fa provare pietà?}{}{}{}{}
+{53}{Le vuoi le monete oppure no?}{}{5}{}{58}{}
+{54}{[minaccioso] Ti mostrerò io che cosa fa venir fuori...}{}{5}{}{64}{}
+{56}{Tu vuole monete, o no?}{}{-4}{}{58}{}
+{57}{[minaccioso] Tu vuole io fa vede cosa tira fuori?}{}{-4}{}{64}{}
+{58}{Va bene. Se sei tanto sciocco da privartene... le prenderò. Facciamo 45, per buona misura.}{Va bene. Se sei tanto sciocco da privartene... le prenderò. Facciamo 45, per buona misura.}{}{}{}{}
+{59}{[borbotta] Va bene. Tieni. Ora lasciaci in pace!}{}{5}{}{70}{$$-45}
+{60}{[borbotta] Ecco. Prendi monete. Va' via!}{}{-4}{}{70}{$$-45}
+{61}{Ho cambiato idea... preferisco fare del male a te, piuttosto...}{}{5}{}{92}{}
+{62}{No... Io decide fa male a te invece...}{}{-4}{}{92}{}
+{63}{E:}{}{1}{}{-2}{gf 2368 1}
+{64}{[assumendo d'un tratto un'aria guardinga] 43 monete. È quanto mi è costato il pasto.}{[assumendo d'un tratto un'aria guardinga] 43 monete. È quanto mi è costato il pasto.}{}{}{}{}
+{65}{Ecco. Eccoti 43 monete. Ora lascia stare il cane!}{}{5}{}{70}{$$-43}
+{66}{Peccato. [minaccioso] Credo sia ora che tu te ne vada.}{}{5}{}{92}{}
+{67}{Ecco. Ecco 43 monete. Ora va' via! Non fa male a cane più!}{}{-4}{}{70}{$$-43}
+{68}{Peccato, eh? [minaccioso] Io pensa meglio tu va...}{}{-4}{}{92}{}
+{70}{Tieniti pure il bastardo! Grazie per le monete... sciocco.}{Tieniti pure il bastardo! Grazie per le monete... sciocco.}{}{}{}{}
+{71}{A:}{}{1}{}{-22}{gf 2368 1}
+{72}{E:}{}{1}{}{-22}{gf 2368 1}
+{73}{Se avesse avuto tutta questa fame, sarebbe andato a cacciarsi la cena fuori città. Non a rubare a me!}{Se avesse avuto tutta questa fame, sarebbe andato a cacciarsi la cena fuori città. Non a rubare a me!}{}{}{}{}
+{74}{Forse si è smarrito e non sa fare di meglio?}{}{5}{}{77}{}
+{75}{Forse lui perso?}{}{-4}{}{77}{}
+{76}{E:}{}{1}{}{-2}{gf 2368 1}
+{77}{Perché sprechi fiato a blaterare di questa creatura inutile?}{Perché sprechi fiato a blaterare di questa creatura inutile?}{}{}{}{}
+{78}{Non voglio più vederlo soffrire...}{}{5}{}{83}{}
+{79}{Non ne posso più di vederti torturarlo.}{}{5}{}{83}{}
+{80}{Io no vuole che cane fa male più...}{}{-4}{}{83}{}
+{81}{Io pensa brutto tu fa male a cosa così scema.}{}{-4}{}{83}{}
+{82}{E:}{}{1}{}{-2}{gf 2368 1}
+{83}{Ah ah! Provi davvero pietà per questo coso? Che rammollito! Non posso credere che ti importi davvero di un botolo rognoso simile! Oh, aspetta... [con voce infantile] Sono tanto triste... Nessuno mi vuowe bene... Ti prendi cura di me? [risata beffarda] Ah ah ah! Che babbeo!}{Ah ah! Provi davvero pietà per questo coso? Che stupida donnetta! Non posso credere che ti importi davvero di un botolo rognoso simile! Oh, aspetta... [con voce infantile] Sono tanto triste... Nessuno mi vuowe bene... Ti prendi cura di me? [risata beffarda] Ah ah ah! Che babbea!}{}{}{}{}
+{84}{È evidente che siete privo di qualsiasi compassione, signore.}{}{5}{}{89}{}
+{85}{[minaccioso] Forse dovrei farti provare come si sente lui...}{}{5}{}{92}{}
+{86}{Tu no hai com-pasione...}{}{-4}{}{89}{}
+{87}{[minaccioso] Forse io fa vede a te cosa lui sente...}{}{-4}{}{92}{}
+{88}{E:}{}{1}{}{-2}{gf 2368 1}
+{89}{Ah ah ah! Provi così tanta pena per questo stupido cane? Tieni. È tuo. Avanti... cura la povera piccowa bestiola finché non guarisce... Ah ah ah... che rammollito! Aspetta che lo racconti ai ragazzi! Un "uomo", ah ah! Che barzelletta! Ci si vede in giro, tenerone! [si allontana ridendo]}{Ah ah ah! Provi così tanta pena per questo rifiuto? Tieni. È tuo. Ah ah ah... Avanti... cura la povera piccowa bestiola finché non guarisce... ah ah ah! Stupida mocciosa! ...Aspetta che lo racconti ai ragazzi! Che barzelletta! [si allontana ridendo]}{}{}{}{}
+{90}{A:}{}{1}{}{-22}{gf 2368 1}
+{91}{E:}{}{1}{}{-22}{gf 2368 1}
+{92}{[impallidendo] Ehm... ora... non dobbiamo ricorrere alla violenza, giusto? Ecco. Te lo do. Sembra che tu voglia il cane. Avanti, è tuo... Io me ne vado per la mia strada...}{[impallidendo] Ehm... ora... non dobbiamo ricorrere alla violenza, giusto? Ecco. Te lo do. Sembra che tu voglia il cane. Avanti, è tuo... Io me ne vado per la mia strada...}{}{}{}{}
+{93}{Vattene via di qui... prima che cambi idea!}{}{5}{}{-22}{gf 2368 1}
+{94}{Un po' tardi per questo, non credi? Difenditi!}{}{5}{}{-22}{lf 14 1 }
+{95}{Va' ora... o io fa male a uomo cattivo...}{}{-4}{}{-22}{gf 2368 1}
+{96}{No... troppo tardi. Io fa male a te ora...}{}{-4}{}{-22}{lf 14 1 }
+{97}{[Prende a calci il cane] Buon viaggio, sacco di pulci!}{[Prende a calci il cane] Buon viaggio, sacco di pulci!}{}{}{}{}
+{98}{[Prende a calci il cane] Prendi questo, bastardo.}{[Prende a calci il cane] Prendi questo, bastardo.}{}{}{}{}
+{99}{[Prende a calci il cane] Questo ti insegnerà le buone maniere, maledetto cane!}{[Prende a calci il cane] Questo ti insegnerà le buone maniere, maledetto cane!}{}{}{}{}
+{100}{[Prende a calci il cane] Cane cattivo! Cane cattivo!}{[Prende a calci il cane] Cane cattivo! Cane cattivo!}{}{}{}{}
+{101}{[Prende a calci il cane] Prendi questo, maledetto cane!}{[Prende a calci il cane] Prendi questo, maledetto cane!}{}{}{}{}

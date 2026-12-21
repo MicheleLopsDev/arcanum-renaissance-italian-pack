@@ -1,0 +1,26 @@
+{1}{Salve. Avete un momento per parlare, signore?}{Salve. Avete un momento per parlare, madam?}{}{}{}{}
+{2}{Certamente.}{}{5}{}{5}{}
+{3}{No... devo andare immediatamente nelle stanze dei consiglieri...}{}{5}{}{8}{}
+{4}{}{}{}{}{}{}
+{5}{[Sorride, con un gesto ampio.] Sapevo che foste una persona di buon senso. Rappresento il Ministero dei Trasporti qui a Caladon...}{[Sorride, con un gesto ampio.] Sapevo che foste una persona di buon senso. Rappresento il Ministero dei Trasporti qui a Caladon...}{}{}{}{}
+{6}{Come posso aiutarti?}{}{5}{}{15}{}
+{7}{}{}{}{}{}{}
+{8}{Ne siete sicura? Potrebbe essere... vantaggioso... per voi ascoltare ciò che ho da dire...}{Ne siete sicura? Potrebbe essere... vantaggioso... per voi ascoltare ciò che ho da dire...}{}{}{}{}
+{9}{Beh, forse solo per pochi istanti...}{}{5}{}{5}{}
+{10}{Te l'ho detto... non ho tempo per cose del genere...}{}{5}{}{12}{}
+{11}{}{}{}{}{}{}
+{12}{Naturalmente, naturalmente. Tornate qui prima di entrare nelle stanze dei consiglieri se cambiate idea...}{Naturalmente, naturalmente. Tornate qui prima di entrare nelle stanze dei consiglieri se cambiate idea...}{}{}{}{}
+{13}{}{}{}{}{}{}
+{14}{}{}{}{}{}{}
+{15}{So che state andando a parlare con i consiglieri... vorrei solo dirvi che se riusciste a ottenere un accordo firmato che stabilisca che Caladon avrà il diritto di costruire e possedere le proprie ferrovie, ve ne saremmo MOLTO grati...}{So che state andando a parlare con i consiglieri... vorrei solo dirvi che se riusciste a ottenere un accordo firmato che stabilisca che Caladon avrà il diritto di costruire e possedere le proprie ferrovie, ve ne saremmo MOLTO grati...}{}{}{}{gf2229 1}
+{16}{Quanto grati, signore?}{}{5}{}{18}{}
+{17}{}{}{}{}{}{}
+{18}{Oh, direi circa milletrecento... no, milleduecento... beh, diciamo circa millecinquecento monete d'oro di gratitudine. [Sorride, offrendo la mano.] Se lo farete, tornate qui e completeremo la transazione...}{Oh, direi circa milletrecento... no, milleduecento... beh, diciamo circa millecinquecento monete d'oro di gratitudine. [Sorride, offrendo la mano.] Se lo farete, tornate qui e completeremo la transazione...}{}{}{}{}
+{19}{Terrò la cosa in considerazione...}{}{5}{}{}{lf1 1, fl 21}
+{20}{}{}{}{}{}{}
+{21}{Aspetterò qui finché non avrete parlato con i consiglieri del Re...}{Aspetterò qui finché non avrete parlato con i consiglieri del Re...}{}{}{}{}
+{22}{}{}{}{}{}{}
+{23}{Ben fatto, signore. Applaudo alle vostre doti di negoziatore. Come concordato, ecco le vostre cinquecento monete d'oro. Il Ministero dei Trasporti vi ringrazia...}{Ben fatto, madam. Applaudo alle vostre doti di negoziatrice. Come concordato, ecco le vostre cinquecento monete d'oro. Il Ministero dei Trasporti vi ringrazia...}{}{}{}{$$1500}
+{24}{Grazie, e buona giornata...}{}{5}{}{0}{lf2 1}
+{25}{}{}{}{}{}{}
+{26}{Avrete sempre la nostra gratitudine, signore...}{Avrete sempre la nostra gratitudine, madam...}{}{}{}{}

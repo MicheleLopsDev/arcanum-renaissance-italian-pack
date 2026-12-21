@@ -1,0 +1,476 @@
+{1}{G:}{G:}{}{}{}{gf2727 1}
+{2}{Salve, vorrei parlare con Thorvald.}{}{5}{gf1036 1,me 0,gf1037 1}{29}{}
+{3}{Salve, vorrei parlare con Thorvald.}{}{5}{gf1036 1,me 0,gf1037 0,gf1059 1}{36}{}
+{4}{Salve, vorrei parlare con Thorvald.}{}{5}{gf1036 1,me 0,gf1038 1,gf1059 0}{297}{}
+{5}{Devo parlare con Thorvald.}{}{5}{gf1036 0,me 0}{317}{gf1061 1}
+{6}{Potrei parlarti?}{}{5}{me 1, re 41}{526}{}
+{7}{Potrei parlarti?}{}{5}{me 1, re -20}{551}{}
+{8}{Potrei parlarti?}{}{5}{me 1, re 21, re -40}{317}{}
+{9}{Io cerca altri ometti piccoli, come te.}{}{-4}{gf1035 0}{563}{}
+{10}{Ciao!}{}{-4}{gf1035 1}{683}{}
+{11}{Ecco i tuoi soldi. Adesso, per favore, la posizione del Clan della Ruota.}{}{5}{$$1500,lf20 1,gf2526 0}{26}{$$-1500,lf20 0}
+{12}{Ecco i tuoi soldi. Adesso, per favore, la posizione del Clan della Ruota.}{}{5}{$$-1499,lf20 1,gf2526 0}{452}{}
+{13}{Ecco i tuoi soldi. Adesso, per favore, la posizione del Clan della Ruota.}{}{5}{$$1000,lf21 1,gf2526 0}{26}{$$-1000,lf21 0}
+{14}{Ecco i tuoi soldi. Adesso, per favore, la posizione del Clan della Ruota.}{}{5}{$$-999,lf21 1,gf2526 0}{452}{}
+{15}{Ecco i tuoi soldi. Adesso, per favore, la posizione del Clan della Ruota.}{}{5}{$$500,lf22 1,gf2526 0}{26}{$$-500,lf22 0}
+{16}{Ecco i tuoi soldi. Adesso, per favore, la posizione del Clan della Ruota.}{}{5}{$$-499,lf22 1,gf2526 0}{452}{}
+{17}{Ecco una giara di grappa clandestina di Norian. Adesso, le informazioni...}{}{5}{in 3602, lf24 1,gf2526 0}{463}{in 3602}
+{18}{Va bene, ti do la mia parola, parlerò di te al Clan della Ruota.}{}{5}{lf23 1,ch -14,gf2526 0}{26}{lf23 0}
+{19}{Va bene, ti do la mia parola, parlerò di te al Clan della Ruota.}{}{5}{lf23 1,ch 15,gf2526 0}{133}{lf23 0}
+{20}{E:}{}{5}{me 1}{0}{}
+{26}{Va bene, fammi vedere la tua mappa.}{Va bene, fammi vedere la tua mappa.}{}{}{}{}
+{27}{[Mostragli la tua mappa]}{}{1}{}{467}{}
+{28}{E:}{}{5}{}{0}{}
+{29}{Quali sono i vostri affari qui?}{Cosa ci fate qui dentro?}{}{}{}{}
+{30}{Ogdin mi ha lasciato entrare.}{}{5}{}{32}{}
+{31}{Sto cercando di parlare con Thorvald.}{}{5}{}{41}{}
+{32}{Perché in nome del martello di Alberich ho persino una guardia? Quel maledetto mezzosangue intellettualizzato fa entrare chiunque qui.}{Perché in nome del martello di Alberich ho persino una guardia? Quel maledetto mezzosangue intellettualizzato fa entrare chiunque qui.}{}{}{}{}
+{33}{Devo parlare con Thorvald. Sei tu?}{}{5}{}{41}{}
+{34}{Non ho visto altri nani sull'isola, sei l'unico?}{}{5}{}{48}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{Ahhh. Sei tu quello. Il primo a sconfiggere Borag. Devo dire che sono impressionato dalla tua prestazione.}{Ahhh. Sei tu quello. Il primo a sconfiggere Borag. Devo dire che sono impressionato dalla tua prestazione.}{}{}{}{}
+{37}{Era un avversario formidabile.}{}{5}{}{39}{}
+{38}{I suoi avversari precedenti dovevano essere deboli. Non mi ha dato alcun problema.}{}{5}{}{39}{re -2}
+{39}{Volevi parlarmi. In cosa posso aiutarti?}{Volevi parlarmi. In cosa posso aiutarti?}{}{}{}{}
+{40}{Devo parlare con Thorvald. Sei tu?}{}{5}{}{41}{}
+{41}{Stai parlando proprio con lui.}{Stai parlando proprio con lui.}{}{}{}{}
+{42}{Sei l'unico nano su quest'isola?}{}{5}{}{48}{}
+{43}{Come sei diventato il leader di questa gente?}{}{5}{}{45}{}
+{44}{E:}{}{5}{}{0}{}
+{45}{Sono stato il primo povero disgraziato a essere abbandonato su quest'isola. Questa primavera saranno quasi 100 anni che sono qui. Passarono ben 5 anni prima che esiliassero qualcun altro a soffrire con me. Immagino che la maggior parte di loro abbia semplicemente dato per scontato che comandassi io, visto che ero il primo.}{Sono stato il primo povero disgraziato a essere abbandonato su quest'isola. Questa primavera saranno quasi 100 anni che sono qui. Passarono ben 5 anni prima che esiliassero qualcun altro a soffrire con me. Immagino che la maggior parte di loro abbia semplicemente dato per scontato che comandassi io, visto che ero il primo.}{}{}{}{}
+{46}{Allora dov'è il Clan della Montagna Nera?}{}{5}{}{58}{}
+{47}{Come hai fatto a finire qui?}{}{5}{lf3 0}{245}{re +5}
+{48}{Sono stato l'unico nano qui negli ultimi 100 anni. Mandato qui ingiustamente, aggiungerei.}{Sono stato l'unico nano qui negli ultimi 100 anni. Mandato qui ingiustamente, aggiungerei.}{}{}{}{}
+{49}{Dov'è il resto del Clan della Montagna Nera?}{}{5}{lf0 0}{58}{}
+{50}{Ingiustamente? Non è forse quello che dicono tutti qui?}{}{5}{}{52}{}
+{51}{E:}{}{5}{}{0}{}
+{52}{Ero nel giusto agli occhi di Alberich. È tutto ciò che conta per me.}{Ero nel giusto agli occhi di Alberich. È tutto ciò che conta per me.}{}{}{}{}
+{53}{Cosa è successo?}{}{5}{}{245}{}
+{54}{Allora ditemi, dov'è il resto del Clan della Montagna Nera?}{}{5}{lf0 0}{58}{}
+{58}{Clan della Montagna Nera? Non ci sono Montanari Neri qui, sono l'unico nano che sia mai vissuto su questo scoglio.}{Clan della Montagna Nera? Non ci sono Montanari Neri qui, sono l'unico nano che sia mai vissuto su questo scoglio.}{}{}{}{ru2026}
+{59}{Non appartieni al Clan della Montagna Nera?}{}{5}{}{68}{lf0 1}
+{68}{Sono Thorvald Due Pietre del Clan della Ruota. Sei un po' fuori strada: il Clan della Montagna Nera si trova nella regione più settentrionale delle Montagne del Muro di Pietra.}{Sono Thorvald Due Pietre del Clan della Ruota. Sei un po' fuori strada: il Clan della Montagna Nera si trova nella regione più settentrionale delle Montagne del Muro di Pietra.}{}{}{}{}
+{69}{Ci sono stato. Le loro miniere sono deserte.}{}{5}{}{79}{}
+{78}{È evidente che non mi sarai di alcun aiuto. Buona giornata.}{}{5}{}{0}{re -10}
+{79}{È strano. Ma perché mai credete che siano qui?}{Strano? Ma perché mai credete che siano qui?}{}{}{}{}
+{80}{Dovevano essere esiliati qui. Per ordine del Clan della Ruota.}{}{5}{}{89}{}
+{81}{Perché non me lo dite voi? È stato il vostro clan a esiliarli qui.}{}{5}{}{82}{lf1 1,re -5}
+{82}{Ridicolo! Dove vi è saltata in mente un'idea così assurda?}{Ridicolo! Dove vi è saltata in mente un'idea così assurda?}{}{}{}{}
+{83}{Me lo ha detto un solitario eremita nanico, nel profondo delle miniere del Clan della Montagna Nera.}{}{5}{}{367}{}
+{89}{Chi ve l'ha detto?}{Chi ve l'ha detto?}{}{}{}{}
+{90}{Un nano demente nascosto nel profondo delle loro miniere.}{}{5}{}{99}{}
+{99}{Qual era il suo nome?}{Qual era il suo nome?}{}{}{}{}
+{100}{Ha detto di chiamarsi Gudmund.}{}{5}{}{109}{}
+{109}{Gudmund? Gudmund Piegapietra ed io eravamo amici, ma non era affatto un demente. Era uno dei guerrieri più coraggiosi che conoscessi. Trovo difficile immaginare che sia potuto diventare demente in così poco tempo.}{Gudmund? Gudmund Piegapietra ed io eravamo amici, ma non era affatto un demente. Era uno dei guerrieri più coraggiosi che conoscessi. Trovo difficile immaginare che sia potuto diventare demente in così poco tempo.}{}{}{}{}
+{110}{La storia che ha raccontato era molto inquietante.}{}{5}{}{111}{}
+{111}{Che cosa vi ha detto?}{Che cosa vi ha detto?}{}{}{}{}
+{112}{[Raccontagli la storia dell'esilio narrata da Gudmund.]}{}{5}{}{121}{}
+{121}{L'intero clan scomparso, il mio clan che si mette a impicciarsi con la magia? Niente di tutto questo ha senso?! Avete parlato di questo al Clan della Ruota?}{L'intero clan scomparso, il mio clan che si mette a impicciarsi con la magia? Niente di tutto questo ha senso?! Avete parlato di questo al Clan della Ruota?}{}{}{}{qu1017 2}
+{122}{Non so nemmeno dove si trovi il Clan della Ruota. Tu lo sai?}{}{5}{gf1040 0, re 41}{131}{}
+{123}{So dove si trova. Ma c'è qualcosa di particolare che dovrei sapere?}{}{5}{gf1040 1,gf1035 0}{142}{}
+{124}{Non so nemmeno dove si trovi il Clan della Ruota. Tu lo sai?}{}{5}{gf1040 0, re -40}{407}{}
+{131}{Certo che lo so. Tieni, te lo segnerò sulla mappa. Ma conoscere la sua posizione non basterà.}{Certo che lo so. Tieni, te lo segnerò sulla mappa. Ma conoscere la sua posizione non basterà.}{}{}{}{mm 9, gf 1040 1, ss7, qu1015 4, gf2701 1}
+{132}{Che intendi?}{}{5}{}{142}{}
+{133}{Va bene, fammi vedere la tua mappa. Ma conoscerne la posizione non sarà sufficiente.}{Va bene, fammi vedere la tua mappa. Ma conoscerne la posizione non sarà sufficiente.}{}{}{}{mm 9}
+{134}{Che intendi?}{}{5}{}{142}{}
+{142}{Per tenere lontani gli estranei, il nostro clan ha creato un'illusione ottica della più grande portata, usando vetro e specchi che fa sembrare l'ingresso della nostra miniera come se non fosse mai esistito.}{Per tenere lontani gli estranei, abbiamo creato un'illusione ottica della più grande portata, usando vetro e specchi che fa sembrare l'ingresso della nostra miniera come se non fosse mai esistito.}{}{}{}{}
+{143}{Allora come si fa ad entrare?}{}{5}{}{152}{}
+{152}{Un paio di occhiali speciali che usano sottili fette di cristallo di Kathorn come lenti. Ogni membro del Clan della Ruota ne ha un paio. Io ho ancora i miei.}{Un paio di occhiali speciali che usano sottili fette di cristallo di Kathorn come lenti. Ogni membro del Clan della Ruota ne ha un paio. Io ho ancora i miei.}{}{}{}{gf1035 1, gf2526 1, ru2027, gf2701 1}
+{153}{Ho bisogno di quegli occhiali per entrare nel Clan della Ruota. Posso usarli?}{}{5}{}{162}{}
+{154}{Ti porterò via da quest'isola se mi farai entrare nel Clan della Ruota.}{}{5}{}{162}{}
+{155}{Ti ringrazio per il tuo aiuto. Arrivederci.}{}{5}{}{0}{}
+{162}{No... non credo che lascerai mai quest'isola. Non in vita, quantomeno.}{No... non credo che lascerai mai quest'isola. Non in vita, quantomeno.}{}{}{}{}
+{163}{Perché dite questo?}{}{5}{}{172}{}
+{172}{Pensavi di poter approdare con una barca su quest'isola senza che nessuno lo sapesse? Sono sicuro che sia già stata catturata e che il tuo capitano sia stato dato in pasto agli squali...}{Pensavi di poter approdare con una barca su quest'isola senza che nessuno lo sapesse? Sono sicuro che sia già stata catturata e che il tuo capitano sia stato dato in pasto agli squali...}{}{}{}{gf1043 1}
+{173}{Allora venite con me. Con voi al mio fianco ci lasceranno passare.}{}{5}{}{182}{}
+{174}{Questo è un mio problema. Ma ho ancora bisogno dei vostri occhiali.}{}{5}{}{195}{}
+{182}{Sembra allettante, ma è troppo rischioso. Sono in un'ottima posizione qui e non voglio metterla a repentaglio. Se gli uomini scoprissero che mi sono unito a voi e che avevo intenzione di lasciarli hier a marciscere, significherebbe la testa per entrambi.}{Sembra allettante, ma è troppo rischioso. Sono in un'ottima posizione qui e non voglio metterla a repentaglio. Se gli uomini scoprissero che mi sono unito a voi e che avevo intenzione di lasciarli hier a marciscere, significherebbe la testa per entrambi.}{}{}{}{}
+{183}{Allora datemi gli occhiali. Non avete nulla da perdere.}{}{8}{}{195}{lf5 1}
+{184}{Sei un Nano o uno Gnomo? Vuoi andartene da questo scoglio o no?}{}{5}{ps 9, ra -5}{701}{jo 1 693}
+{185}{Fate come volete. Io me ne vado da questo scoglio, in un modo o nell'altro.}{}{8}{}{186}{}
+{186}{Beh?... Se vi capita di uscire da questo "scoglio", potreste farmi un favore?}{Beh?... Se vi capita di uscire da questo "scoglio", potreste farmi un favore?}{}{}{}{}
+{187}{Y:}{}{5}{}{190}{lf8 1}
+{188}{Forse, di che si tratta?}{}{5}{}{190}{}
+{189}{Lascia stare.}{}{5}{}{0}{re -10}
+{190}{Se riesci a entrare nel Clan della Ruota, ti prego di dir loro che sono qui.}{Se riesci a entrare nel Clan della Ruota, ti prego di dir loro che sono qui.}{}{}{}{}
+{191}{Certo. [Verità]}{}{5}{}{222}{qu1042 2}
+{192}{Certo. [Mentire]}{}{5}{}{222}{al -30}
+{193}{Dammi gli occhiali e abbiamo un accordo.}{}{5}{lf8 0,ha 9}{225}{}
+{194}{Se mi avessi davvero aiutato, avrei anche potuto prenderlo in considerazione. Buona giornata.}{}{5}{lf8 0}{0}{re -10}
+{195}{Nulla da perdere?... La mia vita? Gli occhiali? Ma hai perso il senno?}{Nulla da perdere?... La mia vita? Gli occhiali? Ma hai perso il senno?}{}{}{}{}
+{196}{No, ascoltami fino in fondo.}{}{5}{}{205}{}
+{205}{Continua...}{Continua...}{}{}{}{}
+{206}{Umm... Mi inventerò qualcosa.}{}{-12}{}{208}{}
+{207}{Se non dovessi riuscire a riprendere la nave, di' ai tuoi uomini che te li ho rubati.}{}{9}{}{212}{}
+{208}{Ne dubito. C'è qualcos'altro?}{Ne dubito. C'è qualcos'altro?}{}{}{}{}
+{209}{Posso farti qualche altra domanda?}{}{5}{re 41}{526}{}
+{210}{Posso farti qualche altra domanda?}{}{5}{re -40}{}{}
+{211}{E:}{}{5}{}{0}{}
+{212}{[Riflette per un istante]}{[Riflette per un istante]}{}{}{}{}
+{213}{Thorvald?... Il tempo è fondamentale, devo riprendermi la nave. Vi prego.}{}{5}{}{218}{}
+{214}{[attendi]}{}{5}{}{215}{}
+{215}{Molto bene... diciamo che riuscite ad annegare l'isola? E poi?}{Molto bene... diciamo che riuscite ad annegare l'isola? E poi?}{}{}{}{}
+{216}{Informerò il tuo clan della tua situazione, e verranno in tuo aiuto.}{}{5}{ps 5}{225}{}
+{217}{Informerò il tuo clan della tua situazione, e verranno in tuo aiuto.}{}{5}{ps -4}{218}{}
+{218}{No. Non puoi convincermi. C'è troppo in gioco. Il cristallo di Kathorn è comune. Puoi fabbricarti i tuoi occhiali da te.}{No. Non puoi convincermi. C'è troppo in gioco. Il cristallo di Kathorn è comune. Puoi fabbricarti i tuoi occhiali da te.}{}{}{}{}
+{219}{Va bene. Comunque farò sapere al tuo clan di te.}{}{5}{}{222}{al +50,qu1042 2}
+{220}{Bene allora posso fare un'altra domanda?}{}{5}{}{526}{}
+{221}{E:}{}{5}{}{0}{}
+{222}{Ti ringrazio, e buona fortuna.}{Ti ringrazio, e buona fortuna.}{}{}{}{}
+{223}{Posso farti qualche altra domanda?}{}{5}{}{526}{}
+{224}{E:}{}{5}{}{0}{}
+{225}{Ti darò gli occhiali, ma devi giurare che racconterai al mio clan della mia situazione qui.}{Ti darò gli occhiali, ma devi giurare che racconterai al mio clan della mia situazione qui.}{}{}{}{}
+{226}{Lo giuro. [Menzogna]}{}{5}{}{235}{al -10}
+{227}{Lo giuro. [Verità]}{}{5}{}{235}{qu1042 2}
+{228}{E:}{}{5}{}{0}{}
+{229}{Vi prego, andate a dire al mio clan della mia situazione.}{Vi prego, andate a dire al mio clan della mia situazione.}{}{}{}{}
+{235}{Ecco a te. [Ti porge gli occhiali.]}{Ecco a te. [Ti porge gli occhiali.]}{}{}{}{in-2806}
+{236}{Posso farti qualche altra domanda?}{}{5}{}{526}{}
+{237}{E:}{}{5}{}{0}{}
+{245}{Stavo difendendo l'onore del mio clan. Quegli gnomi boriosi dalla testa dura e le loro leggi mi hanno fatto spedire su questo scoglio.}{Stavo difendendo l'onore del mio clan. Quegli gnomi boriosi dalla testa dura e le loro leggi mi hanno fatto spedire su questo scoglio.}{}{}{}{}
+{246}{Sono sicuro che avessero le loro ragioni. Cos'hai fatto?}{}{5}{lf3 0}{256}{re -2}
+{247}{Continua...}{}{5}{lf3 1}{256}{re +2}
+{248}{Non siete stati esiliati voi e il vostro clan per aver condiviso la vostra tecnologia?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{}
+{249}{Forse l'onore del vostro clan non valeva la pena di essere difeso.}{}{5}{}{511}{re -5}
+{256}{Ero in una taverna a farmi gli affari miei quando ho sentito un mercante gnomo sparlare del fatto che il Clan della Ruota fosse solo un branco di miserabili scavatori di fossi senza valore.}{Ero in una taverna a farmi gli affari miei quando ho sentito un mercante gnomo sparlare del fatto che il Clan della Ruota fosse solo un branco di miserabili scavatori di fossi senza valore.}{}{}{}{}
+{257}{Continua...}{}{5}{}{266}{}
+{258}{È affascinante, ma dov'è il resto del vostro clan?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{lf3 1,re -5}
+{266}{L'ho affrontato e gli ho detto di chiedere scusa. Non ne volle sapere. Invece lasciò che fosse il liquore a parlare per lui, così io lasciai parlare il mio pugno.}{L'ho affrontato e gli ho detto di chiedere scusa. Non ne volle sapere. Invece lasciò che fosse il liquore a parlare per lui, così io lasciai parlare il mio pugno.}{}{}{}{}
+{267}{Continua...}{}{5}{lf3 0}{277}{re +10}
+{268}{Continua...}{}{5}{lf3 1}{277}{}
+{269}{Sì, sì, è affascinante. Dov'è il resto del vostro clan?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{lf3 1,re -5}
+{277}{È bastato un solo colpo ben assestato ed era spacciato. Spacciato. Bastardi dal collo fragile. Il giorno dopo fui spedito su questo scoglio.}{È bastato un solo colpo ben assestato ed era spacciato. Spacciato. Bastardi dal collo fragile. Il giorno dopo fui spedito su questo scoglio.}{}{}{}{}
+{278}{Dove è andato il resto del vostro clan quando sono stati esiliati?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0}{287}{lf3 1}
+{279}{Sai dove potrei trovare il Clan della Montagna Nera?}{}{5}{lf0 1,gf1040 0,lf7 0,lf2 0,lf3 0,lf10 0}{555}{lf3 1}
+{280}{Potrei farti qualche altra domanda?}{}{5}{re -40}{317}{lf3 1}
+{281}{Potrei farti qualche altra domanda?}{}{5}{re 41}{526}{lf3 1}
+{286}{E:}{}{5}{}{0}{lf3 1}
+{287}{Di cosa state blaterando? Sono l'unico del mio clan qui.}{Di cosa state blaterando? Sono l'unico del mio clan qui.}{}{}{}{}
+{288}{Ma dov'è il resto del Clan della Montagna Nera?}{}{5}{}{58}{}
+{297}{Sono Thorvald. Ma dimmi, perché hai dovuto uccidere Borag? Era un buon amico.}{Sono Thorvald. Ma dimmi, perché hai dovuto uccidere Borag? Era un buon amico.}{}{}{}{}
+{298}{Questo non mi riguarda. Le regole della Fossa sono quelle che sono.}{}{5}{}{317}{}
+{299}{Queste erano le regole che mi sono state imposte. Credetemi, non volevo.}{}{5}{}{-17}{}
+{307}{[Sospiro] Capisco. In cosa posso aiutarti?}{[Sospiro] Capisco. In cosa posso aiutarti?}{}{}{}{re +20}
+{308}{Sei l'unico nano su quest'isola?}{}{5}{}{48}{}
+{309}{I tuoi sentimenti mi ricordano quelli di una vecchia.}{}{5}{}{0}{co,fl 522}
+{317}{Che cosa volete? E fate in fretta.}{Che cosa volete? E fate in fretta.}{}{}{}{}
+{318}{Sei l'unico nano su quest'isola?}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0,lf3 0}{336}{}
+{319}{Sto cercando i nani del Clan della Montagna Nera.}{}{5}{lf0 0, gf1040 0,lf7 0,lf2 0,lf3 0}{330}{}
+{320}{C'è qualcosa di cui ho bisogno per entrare nel Clan della Ruota?}{}{5}{gf1035 0,gf1040 1}{325}{}
+{321}{Vorrei farti alcune domande.}{}{5}{lf0 1, gf1040 0,lf7 1,lf2 1,lf3 1}{526}{}
+{322}{Come sei finito qui?}{}{5}{lf0 1, gf1040 1,lf7 1,lf2 1,lf3 1}{0}{fl 523}
+{323}{Posso spezzarti il collo piuttosto in fretta.}{}{5}{}{0}{co, fl 523}
+{324}{Lascia perdere.}{}{5}{me 1}{0}{}
+{325}{Sì, un paio di occhiali con lenti di Cristallo di Kathorn. E no, non puoi avere i miei. Non provarci nemmeno a chiederlo, mi hai già infastidito abbastanza.}{Sì, un paio di occhiali con lenti di Cristallo di Kathorn. E no, non puoi avere i miei. Non provarci nemmeno a chiederlo.}{}{}{}{gf1035 1, gf2526 1, ru2027, gf2701 1}
+{326}{Posso farti un'altra domanda?}{}{5}{}{0}{fl 523}
+{327}{Vi prego, non potete dirmi almeno dove posso trovarne un paio?}{}{5}{}{471}{}
+{328}{Forse dovrò semplicemente prendere i tuoi!}{}{5}{}{0}{co,fl 522}
+{329}{Addio.}{}{5}{}{0}{}
+{330}{Non c'è mai stato alcun abitante della Montagna Nera qui. Nessun nano tranne me.}{Non c'è mai stato alcun abitante della Montagna Nera qui. Nessun nano tranne me.}{}{}{}{ru2026}
+{331}{E voi? Non fate parte del Clan della Montagna Nera?}{}{5}{lf3 0}{338}{}
+{332}{Mi è stato detto che sono stati banditi su quest'isola.}{}{5}{}{333}{}
+{333}{Chi vi avrebbe detto una cosa del genere?}{Chi vi avrebbe detto una cosa del genere?}{}{}{}{}
+{334}{Ho avuto le mie informazioni da un eremita nano.}{}{5}{}{367}{}
+{335}{Era un po' rimbambito, ma ha detto di chiamarsi Gudmund.}{}{5}{}{109}{re 45}
+{336}{Sono l'unico nano che abbia mai messo piede su quest'isola, punto e basta.}{Sono l'unico nano che abbia mai messo piede su quest'isola, punto e basta.}{}{}{}{ru2026}
+{337}{Ma dov'è il resto del Clan della Montagna Nera?}{}{5}{}{338}{}
+{338}{Sei un idiota? Che c'entra tutto questo con il Clan della Montagna Nera? Io non faccio parte di loro.}{Sei un idiota? Che c'entra tutto questo con il Clan della Montagna Nera? Io non faccio parte di loro.}{}{}{}{lf0 1}
+{339}{Allora dov'è il Clan della Montagna Nera?}{}{5}{}{347}{}
+{340}{Vi prego di perdonarmi, non intendevo offendervi.}{}{5}{ps 5}{68}{re 41}
+{341}{Vi prego di perdonarmi, non intendevo offendervi.}{}{5}{ps -4}{347}{}
+{347}{Un qualsiasi sciocco sa che il Clan della Montagna Nera risiede nella regione più settentrionale dei Monti della Muraglia di Pietra. Chiunque tranne te, evidentemente.}{Un qualsiasi sciocco sa che il Clan della Montagna Nera risiede nella regione più settentrionale dei Monti della Muraglia di Pietra. Chiunque tranne te, evidentemente.}{}{}{}{}
+{348}{Ci sono stato, è deserto.}{}{5}{}{357}{}
+{349}{Badate alla lingua! O ve la strapperò!}{}{5}{}{0}{co,fl 522}
+{357}{È strano. Ma perché mai credete che siano qui?}{È strano. Ma perché mai credete che siano qui?}{}{}{}{}
+{358}{Un eremita nanico mi ha detto che il clan è stato esiliato qui.}{}{5}{}{367}{}
+{367}{Che cosa vi ha detto esattamente?}{Che cosa vi ha detto esattamente?}{}{}{}{}
+{368}{[Raccontagli la storia dell'esilio narrata da Gudmund.]}{}{5}{}{377}{}
+{369}{Era un po' rimbambito, ma ha detto di chiamarsi Gudmund.}{}{5}{lf1 0}{109}{re 45}
+{377}{L'intero clan scomparso, nani che si mettono a impicciarsi con la magia? L'intera storia è assurda.}{L'intero clan scomparso, nani che si mettono a impicciarsi con la magia? L'intera storia è assurda.}{}{}{}{}
+{378}{Ciononostante, devo trovare il Clan della Montagna Nera.}{}{5}{}{387}{}
+{387}{Ne hai parlato con il Clan della Ruota?}{Ne hai parlato con il Clan della Ruota?}{}{}{}{qu1017 2}
+{388}{Sai dove potrei trovarli?}{}{5}{gf1040 0}{407}{}
+{407}{Ci sono due cose di cui avrete bisogno. Vi dirò tutto ciò che dovrete sapere in cambio di un prezzo.}{Ci sono due cose di cui avrete bisogno. Vi dirò tutto ciò che dovrete sapere in cambio di un prezzo.}{}{}{}{lf10 1}
+{408}{Che cosa volete?}{}{5}{}{411}{}
+{409}{Preferirei tirarti fuori le risposte a suon di botte.}{}{5}{}{0}{co,fl 522}
+{410}{Non mi interessa. Buona giornata.}{}{5}{}{0}{}
+{411}{1500 monete e la tua parola che farai sapere al mio clan che sono qui compreranno le informazioni di cui hai bisogno.}{1500 monete e la tua parola che farai sapere al mio clan che sono qui compreranno le informazioni di cui hai bisogno.}{}{}{}{lf20 1}
+{412}{Sia così.}{}{5}{$$1500}{467}{$$-1500,lf7 1}
+{413}{D'accordo, ma dovrò portartela più tardi.}{}{5}{$$-1499}{0}{lf2 1,lf7 1,fl 525}
+{414}{1500? È un tantino costoso, a volerla dire tutta.}{}{5}{}{416}{}
+{415}{Lascia stare.}{}{5}{}{0}{lf7 1}
+{416}{Troppo costoso per le vostre tasche, forse. Cosa avete?}{Troppo costoso per le vostre tasche, forse. Cosa avete?}{}{}{}{lf7 1}
+{417}{Va bene, 1500 sia.}{}{5}{$$1500, ha -4}{467}{}
+{418}{Va bene, 1500 sia.}{}{5}{$$-1499, ha -4}{452}{}
+{419}{1000 monete}{}{5}{ha 5, ha -8}{426}{lf21 1,lf20 0}
+{420}{500 monete}{}{5}{ha 9}{432}{lf22 1,lf20 0}
+{421}{Sembrerebbe che una possibilità di libertà dovrebbe bastare.}{}{5}{ha 13}{438}{lf23 1,lf20 0}
+{422}{Sembrerebbe che una possibilità di libertà dovrebbe bastare.}{}{5}{ha -12}{445}{}
+{423}{Ho questa bottiglia di acquavite clandestina di Norian... [Dagliela.]}{}{5}{in 3602,ps 9,lf24 1}{463}{in -3602}
+{424}{Cos'altro prenderete?}{}{5}{ps 9,lf24 0,lf11 0}{458}{lf24 1,lf20 0}
+{425}{Lascia stare.}{}{5}{}{0}{}
+{426}{Hmm. Se giuri di raccontare al Clan della Ruota la mia sorte, accetterò la tua offerta.}{Hmm. Se giuri di raccontare al Clan della Ruota la mia sorte, accetterò la tua offerta.}{}{}{}{lf2 1}
+{427}{Ti do la mia parola. [Verità]}{}{5}{$$1000}{26}{$$-1000,qu1042 2}
+{428}{Ti do la mia parola. [Menzogna]}{}{5}{$$1000}{26}{al -100,$$-1000}
+{429}{Ti do la mia parola. [Verità]}{}{5}{$$-999}{452}{qu1042 2}
+{430}{Ti do la mia parola. [Menzogna]}{}{5}{$$-999}{452}{al -100}
+{431}{E:}{}{5}{}{0}{}
+{432}{[Riflette per un istante] Molto bene. Accetto la tua offerta, se giuri di riferire al Clan della Ruota quale sia stata la mia sorte.}{[Riflette per un istante] Molto bene. Accetto la tua offerta, se giuri di riferire al Clan della Ruota quale sia stata la mia sorte.}{}{}{}{lf2 1}
+{433}{Ti do la mia parola. [Verità]}{}{5}{$$500}{26}{$$-500qu1042 2}
+{434}{Ti do la mia parola. [Menzogna]}{}{5}{$$500}{26}{al -100,$$-500}
+{435}{Ti do la mia parola. [Verità]}{}{5}{$$-499}{452}{qu1042 2}
+{436}{Ti do la mia parola. [Menzogna]}{}{5}{$$-499}{452}{al -100}
+{437}{E:}{}{5}{}{0}{}
+{438}{[Riflette per un istante]}{[Riflette per un istante]}{}{}{}{lf2 1}
+{439}{Thorvald, vi prego. Il tempo stringe.}{}{5}{}{0}{lf20 1,lf23 0,re -10,fl 474}
+{440}{Thorvald?}{}{5}{}{441}{}
+{441}{Il pensiero della libertà è molto persuasivo. [Ci pensa per un momento] Ebbene sì. Accetto la vostra offerta, se giurate di dire al Clan della Ruota la mia sorte.}{Il pensiero della libertà è molto persuasivo. [Ci pensa per un momento] Ebbene sì. Accetto la vostra offerta, se giurate di dire al Clan della Ruota la mia sorte.}{}{}{}{}
+{442}{Ti do la mia parola. [Verità]}{}{5}{}{26}{qu1042 2}
+{443}{Ti do la mia parola. [Menzogna]}{}{5}{}{26}{al -100}
+{444}{Nah... ho deciso che non voglio il tuo aiuto.}{}{5}{}{0}{lf20 1,lf23 0, re -10,fl 474}
+{445}{Non prendermi in giro. 1500 è il prezzo. O lo prendi o lo lasci.}{Non prendermi in giro. 1500 è il prezzo. O lo prendi o lo lasci.}{}{}{}{lf20 1,lf2 1}
+{446}{1500 sia, e parlerò al clan della tua situazione. [Verità]}{}{5}{$$1500}{467}{qu1042 2}
+{447}{1500 sia, e parlerò al clan della tua situazione. [Menti]}{}{5}{$$1500}{467}{al -100}
+{448}{1500 sia, e parlerò al clan della tua situazione. [Verità]}{}{5}{$$-1499}{452}{}
+{449}{1500 sia, e parlerò al clan della tua situazione. [Menti]}{}{5}{$$-1499}{452}{}
+{450}{Ci penserò su e tornerò...}{}{5}{}{0}{}
+{451}{Lascia stare!}{}{5}{}{0}{re -5}
+{452}{Non hai i soldi, amico. Niente soldi, niente informazioni.}{Ma certo... Non avete i soldi, amico. Niente soldi, niente informazioni.}{}{}{}{lf2 1}
+{453}{Posso farti qualche altra domanda?}{}{5}{}{526}{}
+{454}{C'è qualcos'altro che accetteresti al suo posto?}{}{5}{ps9}{458}{}
+{456}{Va bene, tornerò quando avrò i soldi.}{}{5}{}{0}{}
+{457}{E:}{}{5}{}{0}{}
+{458}{Hmmm. C'è un tizio in città di nome Norian che distilla la sua grappa clandestina di patate. Se mi porti una bottiglia di quella, potrei farci un pensierino...}{Hmmm. C'è un tizio in città di nome Norian che distilla la sua grappa clandestina di patate. Se mi porti una bottiglia di quella, potrei farci un pensierino...}{}{}{}{lf20 1, ru2196,lf11 1,lf24 1}
+{459}{In verità, ho una bottiglia proprio qui. [Gliela dai.]}{}{5}{in 3602}{463}{in 3602}
+{460}{Posso farti qualche altra domanda?}{}{5}{}{526}{}
+{461}{Ci penserò su e tornerò...}{}{5}{}{0}{}
+{462}{Hmmm. Parliamo delle altre opzioni...}{}{5}{}{416}{}
+{463}{Dunque, avete davvero convinto il vecchio Norian a privarsi di una bottiglia? Perfino io ho problemi a procurarmi questa pantafica. [Prende un profondo sorso, facendo una grimace.] Uggghh. Non ci si abitua proprio mai a questa roba...}{Dunque, avete davvero convinto il vecchio Norian a privarsi di una bottiglia? Perfino io ho problemi a procurarmi questa pantafica. [Prende un profondo sorso, facendo una grimace.] Uggghh. Non ci si abitua proprio mai a questa roba...}{}{}{}{}
+{464}{Capisco. Ora, stavi per parlarmi del Clan della Ruota...}{}{5}{ch -14}{26}{}
+{465}{Capisco. Ora, stavi per parlarmi del Clan della Ruota...}{}{5}{ch 15}{133}{}
+{467}{Il Clan della Ruota si trova qui. [Segna la vostra mappa] Dovrete anche procurarvi un paio di occhiali con lenti fatte di cristallo Kathorn per poter vedere l'ingresso.}{Il Clan della Ruota si trova qui. [Segna la vostra mappa] Dovrete anche procurarvi un paio di occhiali con lenti fatte di cristallo Kathorn per poter vedere l'ingresso.}{}{}{}{gf1040 1, mm 9, ru2027, gf2526 1, ss7,gf1035 1, qu1015 4, gf2701 1}
+{468}{Dove posso trovare degli occhiali come quelli?}{}{5}{}{471}{}
+{469}{E:}{}{5}{}{0}{}
+{471}{Sono affari vostri. Del resto non riuscirete nemmeno ad andare via da quest'isola. Vivi, s'intende.}{Sono affari vostri. Del resto non riuscirete nemmeno ad andare via da quest'isola. Vivi, s'intende.}{}{}{}{}
+{472}{Perché dite questo?}{}{5}{}{481}{}
+{473}{E:}{}{5}{}{0}{}
+{474}{Lascia perdere. L'affare è saltato! 1500, o lo prendi o lo lasci!}{Lascia perdere. L'affare è saltato! 1500, o lo prendi o lo lasci!}{}{}{}{}
+{481}{Pensi davvero di poter approdare con una barca su quest'isola senza che nessuno lo sappia? Sono sicuro che sia già stata catturata e che il tuo capitano sia stato dato in pasto agli squali...}{Pensi davvero di poter approdare con una barca su quest'isola senza che nessuno lo sappia? Sono sicuro che sia già stata catturata e che il tuo capitano sia stato dato in pasto agli squali...}{}{}{}{gf1043 1}
+{482}{Beh, allora dovrei riprendergliela da solo, non vi pare?}{}{5}{}{0}{fl 492}
+{483}{Se è così, non sarebbe nel tuo interesse aiutarmi?}{}{5}{}{501}{}
+{484}{E:}{}{5}{}{0}{}
+{491}{Buona fortuna.}{Buona fortuna.}{}{}{}{}
+{492}{Sì?... Buona fortuna, ne avrete bisogno.}{Sì?... Buona fortuna, ne avrete bisogno.}{}{}{}{}
+{501}{Ne dubito. Rimango il capo qui intorno solo finché mantengo il rispetto degli uomini. Se pensassero che lavoro contro di loro, verrei liquidato con la stessa rapidità di chiunque altro.}{Ne dubito, amica. Rimango il capo qui intorno solo finché mantengo il rispetto degli uomini. Se pensassero che lavoro contro di loro, verrei liquidato con la stessa rapidità di chiunque altro.}{}{}{}{}
+{502}{Sono certo che non sia nulla che non possa gestire. Buona giornata.}{}{5}{}{0}{fl 492}
+{511}{Forse non vale il mio tempo parlare con voi.}{Forse non vale la pena che perda tempo a parlare con te.}{}{}{}{}
+{512}{Vi prego di non arrabbiarvi. Era solo per scherzo.}{}{5}{ps 9}{256}{}
+{513}{Vi prego di non arrabbiarvi. Era solo per scherzo.}{}{5}{ps -8}{0}{re -10,fl 523}
+{519}{Dimmi soltanto dove si trova il resto del Clan della Montagna Nera.}{}{5}{gf1040 0, lf0 0}{338}{lf3 1}
+{521}{E:}{}{5}{}{0}{}
+{522}{Ne ho abbastanza! Basta chiacchiere.}{Ne ho abbastanza! Basta chiacchiere.}{}{}{}{}
+{523}{Ho finito di parlare con te.}{Ho finito di parlare con te.}{}{}{}{}
+{524}{G:}{G:}{}{}{}{}
+{525}{Addio.}{Addio.}{}{}{}{}
+{526}{Sì, cos'è che desideri sapere?}{Sì, cos'è che desideri sapere?}{}{}{}{}
+{527}{Sai dove potrei trovare il Clan della Montagna Nera?}{}{5}{re 41,gf1040 0,lf2 0,lf7 0,lf0 0,lf10 0}{58}{}
+{528}{Sai dove potrei trovare il Clan della Montagna Nera?}{}{5}{re 41,gf1040 0,lf2 0,lf7 0,lf10 1}{407}{}
+{529}{Come sei finito qui?}{}{5}{re 41,}{245}{}
+{530}{Credevo che i nani non rivelassero il loro cognome.}{}{5}{re 41,pa -6411, lf9 0, gf2712 1}{712}{lf9 1}
+{531}{Credevo che i nani non rivelassero il loro cognome.}{}{5}{re 41,pa 6411, lf9 0, gf2712 1}{857}{lf9 1}
+{532}{Quanto mi costerà avere la posizione del Clan della Ruota?}{}{5}{lf7 1,gf1040 0,lf20 1}{411}{}
+{533}{C'è qualcosa di cui ho bisogno per entrare nel Clan della Ruota?}{}{5}{gf1040 0,gf1040 1}{152}{}
+{534}{Quanto mi costerà avere la posizione del Clan della Ruota?}{}{5}{lf20 1,lf12 1}{411}{}
+{535}{Quanto mi costerà avere la posizione del Clan della Ruota?}{}{5}{lf21 1,gf1040 0}{539}{}
+{536}{Quanto mi costerà avere la posizione del Clan della Ruota?}{}{5}{lf22 1,gf1040 0}{545}{}
+{537}{Hai detto qualcosa riguardo a del "liquore di contrabbando" per l'informazione?}{}{5}{lf24 1,gf1040 0}{458}{}
+{538}{Niente, lascia perdere.}{}{5}{}{0}{}
+{539}{1000 monete e la tua parola che informerai il mio clan della mia difficile situazione.}{1000 monete e la tua parola che informerai il mio clan della mia difficile situazione.}{}{}{}{}
+{540}{Benissimo, ecco la vostra moneta. Adesso le informazioni.}{}{5}{$$1000,lf21 1}{26}{}
+{541}{Dovrò tornare quando avrò il denaro.}{}{5}{$$-999,lf21 1}{0}{fl 525}
+{542}{Potrei convincerti ad accettare 500 in cambio?}{}{5}{ha 9,$$500}{26}{lf21 0,lf22 1}
+{545}{500 monete e la tua parola che informerai il mio clan della mia difficile situazione.}{500 monete e la tua parola che informerai il mio clan della mia difficile situazione.}{}{}{}{}
+{546}{Benissimo, ecco la vostra moneta. Adesso le informazioni.}{}{5}{$$500,lf22 1}{26}{}
+{547}{Dovrò tornare quando avrò il denaro.}{}{5}{$$-499,lf22 1}{0}{fl 525}
+{548}{Vi prego, dirò al vostro clan che siete qui. C'è un prezzo per questo?}{}{5}{ha 13}{26}{lf22 0,lf23 1}
+{551}{Non ho nulla da dirti.}{Non ho nulla da dirti.}{}{}{}{}
+{552}{S:}{}{5}{ps 5}{526}{re 40}
+{553}{S:}{}{5}{ps -4}{0}{fl 523}
+{554}{E:}{}{5}{}{0}{}
+{555}{Il Clan della Montagna Nera? Si trovano nelle propaggini più settentrionali dei monti della Muraglia di Pietra.}{Il Clan della Montagna Nera? Si trovano nelle propaggini più settentrionali dei monti della Muraglia di Pietra.}{}{}{}{}
+{556}{Ci sono stato. Le loro miniere sono deserte.}{}{5}{}{79}{}
+{557}{E:}{}{5}{}{0}{}
+{558}{Non voglio davvero sprecare il mio tempo a parlare con uno della tua risma.}{Non voglio davvero sprecare il mio tempo a parlare con una della tua risma.}{}{}{}{}
+{559}{S:}{}{5}{ps 5}{526}{}
+{560}{S:}{}{5}{ps -4}{0}{fl 523}
+{561}{I:}{}{5}{}{0}{co, fl 522}
+{562}{E:}{}{5}{}{0}{}
+{563}{Che intendete, tipetto come me? I nani?}{Che intendete, tipetto come me? I nani?}{}{}{}{}
+{564}{Oh sì! Sì! Dove sono?}{}{-4}{}{573}{}
+{573}{Sono l'unico nano qui, amico.}{Sono l'unico nano qui, amico.}{}{}{}{ru2026}
+{574}{Noooo... Clan Montagna qui. Io sa.}{}{-4}{}{583}{}
+{583}{Il Clan della Montagna Nera? Vi siete terribilmente persi. Si trovano nelle propaggini più settentrionali dei monti della Muraglia di Pietra.}{Il Clan della Montagna Nera? Vi siete terribilmente persi. Si trovano nelle propaggini più settentrionali dei monti della Muraglia di Pietra.}{}{}{}{}
+{584}{Uno piccolo ometto là. Io cerca altri.}{}{-4}{}{593}{}
+{593}{Facciamo così. Andate al mio clan, il Clan della Ruota, e dite loro che Thorvald Due Pietre è intrappolato sull'Isola della Disperazione, e vi aiuteranno a trovare il Clan della Montagna Nera.}{Facciamo così. Andate al mio clan, il Clan della Ruota, e dite loro che Thorvald Due Pietre è intrappolato sull'Isola della Disperazione, e vi aiuteranno a trovare il Clan della Montagna Nera.}{}{}{}{}
+{594}{OOkaay. Io fa quello.}{}{-4}{}{603}{qu1042 2}
+{603}{Cosa andrete a dire loro?}{Cosa andrete a dire loro?}{}{}{}{}
+{604}{Due pietre calve di Thor sono intrappolate nella disperazione.}{}{-4}{}{622}{}
+{622}{Cosa??? Beh, fate del vostro meglio.}{Cosa??? Beh, fate del vostro meglio.}{}{}{}{}
+{623}{OK io va ora.}{}{-4}{}{632}{}
+{632}{No, aspetta! Devi sapere dove si trova.}{No, aspetta! Devi sapere dove si trova.}{}{}{}{}
+{633}{Oh! Oh sì!}{}{-4}{}{642}{}
+{642}{Ecco, ti segno la mappa. Inoltre dovrai procurarti un paio di occhiali come questi. [Ti mostra un paio di occhiali grezzi con lenti di cristallo di Kathorn] Senza di essi non potrai vedere l'ingresso delle miniere del Clan della Ruota.}{Ecco, ti segno la mappa. Inoltre dovrai procurarti un paio di occhiali come questi. [Ti mostra un paio di occhiali grezzi con lenti di cristallo di Kathorn] Senza di essi non potrai vedere l'ingresso delle miniere del Clan della Ruota.}{}{}{}{gf2526 1, gf1035 1,mm 9, ru2027, ss7, gf1040 1, qu1015 4, gf2701 1, qu1017 2}
+{643}{Io vuole tuoi cosi per occhi.}{}{-4}{ps 4}{673}{}
+{652}{Io vuole tuoi cosi per occhi.}{}{-4}{ps -3}{662}{}
+{662}{Spiacente, questi sono miei, dovrete trovarne un paio vostri.}{Spiacente, questi sono miei, dovrete trovarne un paio vostri.}{}{}{}{}
+{663}{OK io va ora.}{}{-4}{}{0}{}
+{672}{NO! tu dà a me ADESSO!!!}{}{-4}{}{675}{re -5}
+{673}{D'accordo, ma devi promettere di parlare loro di me.}{D'accordo, ma devi promettere di parlare loro di me.}{}{}{}{}
+{674}{Ok io promette.}{}{-4}{}{0}{in-2806, qu1042 2}
+{675}{Mi stai minacciando?}{Mi stai minacciando?}{}{}{}{}
+{676}{Dammi cosi per occhi ORA!!!}{}{-4}{lf4 1}{0}{co, fl 522}
+{677}{Dammi cosi per occhi ORA!!!}{}{-4}{lf4 0}{681}{}
+{678}{Io vooooglio cosi per occhi!!!}{}{-4}{ps 15}{673}{}
+{679}{Io vooooglio cosi per occhi!!!}{}{-4}{ps -14}{662}{re -5}
+{680}{Io prende i miei. Ciao.}{}{-4}{}{0}{}
+{681}{Tieni, prendili. Non voglio guai.}{Tieni, prendili. Non voglio guai.}{}{}{}{}
+{682}{Ooooo cosiiii per occhiiii...}{}{-4}{}{0}{}
+{683}{Salve, mio semplice amico.}{Salve, mio semplice amico.}{}{}{}{}
+{684}{Ciao!}{}{-4}{re 21}{686}{}
+{685}{Ciao!}{}{-4}{re -20}{689}{}
+{686}{Salve.}{Salve.}{}{}{}{}
+{687}{Ciao!}{}{-4}{}{696}{re -2}
+{688}{Lascia perdere.}{}{-4}{}{0}{fl 700}
+{689}{Comincio a stancarmi di questa storia.}{Comincio a stancarmi di questa storia.}{}{}{}{}
+{690}{Ciao!}{}{-4}{re 5}{0}{re -5}
+{691}{Ciao!}{}{-4}{re -4}{0}{co, fl 699}
+{692}{OK io va ora.}{}{-4}{}{0}{fl 700}
+{693}{D'accordo, andiamo. Sono già rimasto qui fin troppo a lungo.}{D'accordo, andiamo. Sono già rimasto qui fin troppo a lungo.}{}{}{}{}
+{694}{Andiamo.}{}{5}{}{0}{}
+{695}{Non sei proprio il genere di tipo con cui mi vedo a viaggiare.}{Sarà un bel giorno, quello in cui una donna mi condurrà in giro.}{}{}{}{}
+{696}{Sì?}{Sì?}{}{}{}{}
+{697}{Ciao!}{}{-4}{}{0}{re -2,fl 700}
+{698}{Lascia perdere.}{}{-4}{}{0}{fl 700}
+{699}{Basta, ne ho abbastanza di tutto questo.}{Basta, ne ho abbastanza di tutto questo.}{}{}{}{}
+{700}{Addio.}{Addio.}{}{}{}{}
+{701}{... e ti assicuro che sono un Nano, e sono commenti come quelli che mi confermano di star prendendo la decisione giusta dicendo No, Non Mi Unirò a Te. Quindi non chiedere di nuovo.}{... e ti assicuro che sono un Nano, e sono commenti come quelli che mi confermano di star prendendo la decisione giusta dicendo No, Non Mi Unirò a Te. Quindi non chiedere di nuovo, donna!}{}{}{}{re -15}
+{702}{Posso avere gli occhiali, allora?}{}{10}{lf5 0}{732}{}
+{703}{Allora potete morire in un'agonia atroce.}{}{5}{}{0}{co,fl 522}
+{704}{Mi dispiace che la pensi così. Posso farti qualche domanda?}{}{5}{re 41}{526}{}
+{705}{Mi dispiace che la pensi così. Posso farti qualche domanda?}{}{5}{re -40}{317}{}
+{711}{E:}{}{5}{}{0}{}
+{712}{Cosa? È ridicolo. Dove avete sentito una cosa del genere?}{Cosa? È ridicolo. Dove avete sentito una cosa del genere?}{}{}{}{}
+{713}{Un nano che ho incontrato in città.}{}{5}{}{714}{}
+{714}{Tipico nano di città.}{Tipico nano di città.}{}{}{}{}
+{721}{Posso farti un'altra domanda?}{}{5}{re 41}{526}{}
+{722}{Posso farti un'altra domanda?}{}{5}{re -40}{317}{}
+{723}{E:}{}{5}{}{0}{}
+{732}{No, dovrai semplicemente trovarne un paio per conto tuo.}{No, dovrai semplicemente trovarne un paio per conto tuo.}{}{}{}{}
+{733}{Ma ti assicuro che non hai nulla da perdere. Ti prego, ascoltami.}{}{10}{}{195}{}
+{742}{E:}{}{5}{}{0}{}
+{743}{Perché? Perché è successo questo, Alberich, vi prego....}{Perché? Perché è successo questo, Alberich, vi prego....}{}{}{}{}
+{744}{Devi rispondere a una mia domanda.}{}{5}{gf1035 0}{749}{}
+{745}{Devi rispondere a una mia domanda.}{}{5}{gf1035 1}{830}{}
+{749}{Domande?}{Domande?}{}{}{}{}
+{750}{Dove sono i nani del Clan della Montagna Nera?}{}{5}{gf1035 0}{755}{}
+{751}{Dov'è il vostro clan? Il Clan della Ruota.}{}{5}{lf0 1}{799}{}
+{755}{Andato...}{Andato...}{}{}{}{}
+{756}{Andato dove? Da qualche parte sull'isola?}{}{5}{}{760}{}
+{757}{Dov'è il vostro clan? Il Clan della Ruota.}{}{5}{lf0 1}{799}{}
+{760}{Mai sull'isola...}{Mai sull'isola...}{}{}{}{ru2026}
+{761}{Allora dove sono?}{}{5}{}{773}{}
+{773}{Via... in nome di Alberich, ti prego lasciami riposare...}{Via... in nome di Alberich, ti prego lasciami riposare...}{}{}{}{}
+{774}{Ma dove sono?}{}{5}{}{755}{}
+{779}{A quale clan appartenete?}{}{5}{lf0 0}{789}{}
+{780}{Dov'è il vostro clan? Il Clan della Ruota.}{}{5}{lf0 1}{799}{}
+{781}{Ho bisogno di risposte.}{}{5}{}{789}{}
+{782}{E:}{}{5}{}{0}{}
+{789}{Il Clan della Ruota...}{Il Clan della Ruota...}{}{}{}{}
+{790}{Dove posso trovare il Clan della Ruota?}{}{5}{}{799}{}
+{799}{Nel profondo dei Monti Grigi... ecco. [Indica la posizione sulla tua mappa.]}{Nel profondo dei Monti Grigi... Ecco. [Indica la posizione sulla tua mappa.]}{}{}{}{mm 9, gf1040 1, ss7, qu1015 4, gf2701 1}
+{800}{C'è qualcosa che dovrei sapere prima di andarci?}{}{5}{}{809}{}
+{809}{Sì?}{Sì?}{}{}{}{}
+{810}{Cosa devo sapere?}{}{5}{}{819}{}
+{811}{E:}{}{5}{}{0}{}
+{819}{Per entrare... Dovete avere nuovi occhi...}{Per entrare... Dovete avere nuovi occhi...}{}{}{}{}
+{820}{Intendi degli occhiali?}{}{12}{}{826}{}
+{821}{Non capisco. Cosa intendi dire?}{}{5}{}{823}{}
+{822}{E:}{}{5}{}{0}{}
+{823}{Nuovi occhi... di vetro...}{Nuovi occhi... di vetro...}{}{}{}{}
+{824}{Intendi degli occhiali?}{}{12}{}{826}{}
+{825}{Ho un'altra domanda.}{}{5}{}{830}{}
+{826}{Sì... Kathorn...}{Sì... Kathorn...}{}{}{}{gf1035 1, gf2526 1, ru2027, gf2701 1}
+{827}{Ho un'altra domanda.}{}{5}{}{830}{}
+{828}{E:}{}{5}{}{0}{}
+{830}{Non ho risposte...}{Non ho risposte...}{}{}{}{}
+{831}{So dove si trova il tuo clan.}{}{5}{}{833}{}
+{832}{E:}{}{5}{}{0}{}
+{833}{Domande?}{Domande?}{}{}{}{}
+{834}{Li ucciderò tutti, ed è colpa tua.}{}{5}{}{842}{al -2}
+{835}{E:}{}{5}{}{0}{}
+{836}{Sai dirmi se c'è qualcosa di cui potrei aver bisogno prima di andare lì?}{}{5}{gf1035 0}{823}{}
+{842}{NO!!! [Lo spirito di Thorvald si contorce dal dolore.]}{NO!!! [Lo spirito di Thorvald si contorce dal dolore.]}{}{}{}{}
+{843}{E lascerò il loro corpo all'aperto.}{}{5}{lf6 0}{846}{lf6 1, al -10}
+{844}{Sarà meraviglioso. Centinaia di nani morti.}{}{5}{lf61}{846}{al -10}
+{845}{E:}{}{5}{}{0}{}
+{846}{LA MIA GENTE!!! [Lo spirito di Thorvald urla dal dolore.]}{LA MIA GENTE!!! [Lo spirito di Thorvald urla dal dolore.]}{}{}{}{}
+{848}{Adesso me ne vado. Ho qualche nano da ammazzare.}{}{5}{}{0}{al -20,fl 846}
+{854}{Non mi fermerò finché non saranno morti fino all'ultimo.}{}{5}{}{842}{al -10}
+{855}{E:}{}{5}{}{0}{}
+{857}{Cosa? Un nano non tiene segreto il proprio nome! Ne è fiero, e lo va a dire a tutti! Chi vi ha raccontato una simile sciocchezza?}{Cosa? Un nano non tiene segreto il proprio nome! Ne è fiero, e lo va a dire a tutti! Chi vi ha raccontato una simile sciocchezza?}{}{}{}{}
+{858}{Uh... Magnus? Come spiegate questo?}{}{5}{}{-24}{}
+{869}{Sì? Che volete?}{Come posso aiutarti?}{}{}{}{}
+{870}{B:}{}{1}{wa 0}{}{}
+{871}{K:}{}{1}{wa 0}{878}{}
+{872}{Vorrei che facessi qualcosa per me, Thorvald...}{}{5}{wa 0}{886}{}
+{873}{Io serve che tu fa qualcosa, Thorvald.}{}{-4}{wa 0}{886}{}
+{874}{Ora puoi smettere di aspettare, Thorvald.}{}{5}{wa 1}{913}{uw 1 899}
+{875}{Basta aspettare, Thorvald!}{}{-4}{wa 1}{913}{uw 1 899}
+{876}{E:}{}{1}{}{0}{}
+{878}{Cosa ti serve sapere?}{Cosa ti serve sapere?}{}{}{}{}
+{879}{Vorrei sapere alcune cose su di te, Thorvald...}{}{5}{}{}{ce}
+{880}{Cosa dovremmo fare adesso?}{}{5}{}{923}{}
+{881}{Io vuole sapere cose su di te, Thorvald!}{}{-4}{}{}{ce}
+{882}{Che tu credi che dovremmo fare adesso, Thorvald?}{}{-4}{}{923}{}
+{883}{Cosa sai di questo posto?}{}{5}{ia-9}{927}{}
+{884}{Cosa sai di questo posto?}{}{5}{ia 9}{930}{}
+{885}{E:}{}{1}{}{0}{}
+{886}{Non sono tipo da prendere ordini, ma suppongo di poter fare un'eccezione...}{Non sono tipo da prendere ordini, ma suppongo di poter fare un'eccezione...}{}{}{}{}
+{887}{Allontanati, Thorvald.}{}{5}{}{0}{so}
+{888}{Vattene via Thorvald!}{}{-4}{}{0}{so}
+{889}{Avvicinati un po', Thorvald.}{}{5}{}{0}{sc}
+{890}{Vieni qua, Thorvald!}{}{-4}{}{0}{sc}
+{891}{Aspetta qui per un po'...}{}{5}{}{902}{wa}
+{892}{Uh... aspetta qui un minutino...}{}{-4}{}{902}{wa}
+{895}{Credo sia meglio che tu lasci il gruppo.}{}{5}{}{905}{lv}
+{896}{Io non vuole più te in gruppo...}{}{-4}{}{905}{lv}
+{897}{[Indietro.]}{}{1}{}{869}{}
+{899}{Pronto ad andare quando lo siete voi...}{Pronto ad andare quando lo siete voi...}{}{}{}{}
+{900}{E:}{}{1}{}{0}{}
+{902}{Beh, non aspetterò a lungo. Fate in fretta...}{Beh, non aspetterò a lungo. Fate in fretta...}{}{}{}{}
+{903}{E:}{}{1}{}{0}{}
+{905}{Hmmph. Avrei dovuto saperlo che non ci si poteva alleare con uno straniero. Me la cavo meglio da solo in ogni caso. Buona liberazione...}{Hmmph. Avrei dovuto saperlo che non ci si poteva alleare con uno straniero. Me la cavo meglio da solo in ogni caso. Buona liberazione...}{}{}{}{lf31 1}
+{906}{E:}{}{1}{}{0}{}
+{908}{Dunque... avete deciso di tornare? Che cosa volete da queste parti, ragazzo?}{Dunque... avete deciso di tornare? Che cosa volete da queste parti, ragazza?}{}{}{}{}
+{909}{Mi chiedevo se volessi unirti nuovamente a me, Thorvald.}{}{5}{}{913}{jo 1 916}
+{910}{Tu vuole venire ancora con me, Thorvald?}{}{-4}{}{913}{jo 1 916}
+{911}{E:}{}{1}{}{0}{}
+{913}{Vi serve nient'altro, ragazzo?}{Vi serve nient'altro, ragazza?}{}{}{}{}
+{914}{E:}{}{1}{}{0}{}
+{916}{Sì, ma andiamo al maledetto Clan della Ruota, e sbrichiamoci...}{Sì, ma andiamo al maledetto Clan della Ruota, e sbrichiamoci...}{}{}{}{lf31 0}
+{917}{E:}{}{1}{}{0}{}
+{919}{Che diavolo succede? Vi viene in mente che potete farmi aspettare così a lungo? Ho fracassato il cranio a uomini per molto meno...}{Che diavolo succede? Vi viene in mente che potete farmi aspettare così a lungo? Ho fracassato il cranio a donne per molto meno...}{}{}{}{}
+{920}{Vorreste unirvi di nuovo a me, Thorvald?}{}{5}{}{913}{jo 1 916}
+{921}{Tu viene con me ancora!}{}{-4}{}{913}{jo 1 916}
+{923}{Adesso è meglio che torniamo al Clan della Ruota. Non starò ad aspettare in eterno...}{Adesso è meglio che torniamo al Clan della Ruota. Non starò ad aspettare in eterno...}{}{}{}{}
+{924}{K:}{}{1}{}{869}{}
+{925}{E:}{}{1}{}{0}{}
+{927}{Quello che so, ragazzo, è che questo non è il Clan della Ruota. È meglio arrivarci MOLTO presto...}{Quello che so, ragazza, è che questo non è il Clan della Ruota. È meglio arrivarci MOLTO presto...}{}{}{}{}
+{928}{K:}{}{1}{}{869}{}
+{929}{E:}{}{1}{}{0}{}
+{930}{Già. Questa è casa... il Clan della Ruota. È passato molto tempo...}{Già. Questa è casa... il Clan della Ruota. È passato molto tempo...}{}{}{}{}
+{931}{K:}{}{1}{}{869}{}
+{932}{E:}{}{1}{}{0}{}
+{933}{Ahhh! È davvero meraviglioso essere fuori da quella orribile isola! Su, andiamo al Clan della Ruota!}{Ahhh! È davvero meraviglioso essere fuori da quella orribile isola! Su, andiamo al Clan della Ruota!}{}{}{}{}
+{934}{Cosa stiamo facendo qui? Vorrei tornare a casa al Clan della Ruota. Mancano da troppo tempo!}{Cosa stiamo facendo qui? Vorrei tornare a casa al Clan della Ruota. Mancano da troppo tempo!}{}{}{}{}
+{935}{È evidente che non hai alcuna intenzione di riportarmi dal mio clan, quindi ci andrò per conto mio. Grazie per avermi tratto in salvo.}{È evidente che non hai alcuna intenzione di riportarmi dal mio clan, quindi ci andrò per conto mio. Grazie per avermi tratto in salvo.}{}{}{}{}

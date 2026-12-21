@@ -1,0 +1,178 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saluti, signore.}{}{5}{re 41, lf1 0, ru-2216}{41}{}
+{3}{Chiedo scusa, "signore".}{}{5}{re -40, lf1 0, ru-2216}{35}{}
+{4}{Di nuovo salve, Kietzel.}{}{5}{re 41, lf1 1, lf2 0, ru-2216}{58}{}
+{5}{Avete già espresso la vostra avversione nei miei confronti, Kietzel...}{}{5}{re -40, lf1 1, lf2 0, ru-2216}{58}{}
+{6}{Salve Kietzel...}{}{5}{re 41, ru2216, GF2658 0, lf3 0}{121}{}
+{7}{Ci incontriamo di nuovo, Kietzel...}{}{5}{re -40, ru2216, GF2658 0, lf3 0}{121}{re 45}
+{8}{Salve Kietzel...}{}{5}{re 41, ru2216, GF2658 1, lf4 0}{145}{}
+{9}{Ci incontriamo di nuovo, Kietzel...}{}{5}{re -40, ru2216, GF2658 1, lf4 0}{145}{re 45}
+{10}{Kietzel, vorrei essere addestrato come Maestro nell'uso dell'arco.}{}{5}{rq2216, tr0 2, tr0 -2, qu1004 0}{131}{}
+{11}{Non ho ancora esplorato le rovine.}{}{5}{lf2 1, qa1004 1, qb1004 2}{154}{}
+{12}{Ho trovato l'arco, Kietzel!}{}{5}{in 2001, lf9 0}{156}{}
+{13}{Ho esplorato le rovine, Kietzel, ma non contenevano alcun arco.}{}{5}{in 2001, lf9 0}{168}{lf9 1}
+{14}{Ho le monete che hai chiesto per l'addestramento, Kietzel.}{}{5}{$$2000, lf5 1, lf9 1}{181}{}
+{15}{Devo ancora raccogliere altre monete per l'addestramento, Kietzel.}{}{5}{lf5 1, $$-1999, lf9 1}{0}{}
+{16}{Ho aumentato la mia abilità, Kietzel.}{}{5}{lf6 1}{184}{}
+{18}{Uh... Salve.}{}{-4}{re 41, lf1 0, ru-2216}{41}{}
+{19}{Uh... Questo non è bello.}{}{-4}{re -40, lf1 0, ru-2216}{35}{}
+{20}{Uh... Salve, Keeyesul.}{}{-4}{re 41, lf1 1, lf2 0, ru-2216}{58}{}
+{21}{L'acciaio di Keeyesul non piace a me. Mi dispiace...}{}{-4}{re -40, lf1 1, lf2 0, ru-2216}{58}{}
+{22}{Uh... Sono io, Keeyesul.}{}{-4}{re 41, ru2216, GF2658 0, lf3 0}{121}{}
+{23}{Uh... Sono io, Keeyesul.}{}{-4}{re -40, ru2216, GF2658 0, lf3 0}{121}{re 45}
+{24}{Uh... Sono io, Keeyesul.}{}{-4}{re 41, ru2216, GF2658 1, lf4 0}{145}{}
+{25}{Uh... Sono io, Keeyesul.}{}{-4}{re -40, ru2216, GF2658 1, lf4 0}{145}{re 45}
+{26}{Keeyesul, io volè esse' Mast'r coll'arco. Tu insegna?}{}{-4}{rq2216, tr0 2, tr0 -2, qu1004 0}{131}{}
+{27}{Uh... me non vede tutte le rovine ancora.}{}{-4}{lf2 1, qa1004 1, qb1004 2}{154}{}
+{28}{Me tené arco!}{}{-4}{in 2001, lf9 0}{156}{}
+{29}{Uh... me vede tutte le rovine... non c'è l'arco, Keeyesul.}{}{-4}{in 2001, lf9 0}{168}{lf9 1}
+{30}{Me tené monete pe' insegnà mo'!}{}{-4}{$$2000, lf5 1, lf9 1}{181}{}
+{31}{Me serve più monete prima che Keeyesul insegna a me.}{}{-4}{lf5 1, $$-1999, lf9 1}{0}{}
+{32}{Me più megghiu coll'arco mo' Keeyesul...}{}{-4}{lf6 1}{184}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Non ho tempo da perdere con gente come "te", straniero.}{Non ho tempo da perdere con gente come "te", straniero.}{}{}{}{}
+{36}{Non intendevo offendervi, signore. Sono semplicemente un viaggiatore in questa grande terra.}{}{5}{}{46}{re +5}
+{37}{Uh... me dispiace. Me cammina lontano. Me non vuole fare arrabbiare.}{}{-4}{}{46}{re +5}
+{39}{F:}{}{1}{}{0}{re -2}
+{40}{E:}{}{1}{}{0}{}
+{41}{Le mie scuse, ma non ho tempo per chiacchierare, signore.}{Le mie scuse, ma non ho tempo per chiacchierare, signora.}{}{}{}{}
+{42}{Non intendevo intromettermi, sono semplicemente un viaggiatore in cerca di informazioni.}{}{5}{}{46}{}
+{43}{Me cammina lontano. Me solamente chiede cose a certa gente.}{}{-4}{}{46}{}
+{44}{F:}{}{1}{}{0}{re-2}
+{45}{E:}{}{1}{}{0}{}
+{46}{Un viaggiatore, eh? ...e quali grandi meraviglie della nostra terra hai contemplato?}{Un viaggiatore, eh? ...e quali grandi meraviglie della nostra terra hai contemplato?}{}{}{}{}
+{47}{Molti panorami. Dalle pittoresche Tristi Colline alla grande città di Tarant.}{}{5}{}{51}{}
+{48}{Me vede colline che incappucciate e grande, grande posto di Tarant pure.}{}{-4}{}{51}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{Mio, hai viaggiato molto. È bello incontrare un compagno avventuriero. Temo che stiamo diventando una razza rara. Troppi preferiscono le comodità dei luoghi familiari e delle grandi città alla libertà della natura selvaggia. Permettimi di presentarmi, sono Kietzel Pierce.}{Mio, hai viaggiato molto. È bello incontrare un compagno avventuriero. Temo che stiamo diventando una razza rara. Troppi preferiscono le comodità dei luoghi familiari e delle grandi città alla libertà della natura selvaggia. Permettimi di presentarmi, sono Kietzel Pierce.}{}{}{}{lf1 1}
+{52}{Che piacere. Io sono @pcname@.}{}{5}{}{58}{re +2}
+{53}{Io sono @pcname@.}{}{5}{}{58}{}
+{54}{Me contento no Keeyesul. Me @pcname@.}{}{-4}{}{58}{re +2}
+{55}{Io @pcname@.}{}{-4}{}{58}{}
+{56}{F:}{}{1}{}{0}{re-2}
+{57}{E:}{}{1}{}{0}{}
+{58}{Dimmi, @pcname@, le tue avventure continueranno a portarti lontano? O hai quasi finito con la tua attuale scampagnata?}{Dimmi, @pcname@, le tue avventure continueranno a portarti lontano? O hai quasi finito con la tua attuale scampagnata?}{}{}{}{}
+{59}{Sospetto che viaggerò ancora per un bel po'. Posso chiedere il perché?}{}{5}{}{65}{}
+{60}{Dubito di essere vicino alla fine delle mie avventure. Perché me lo chiedi?}{}{5}{}{65}{}
+{62}{Uh... Me va a camminare ancora. Non tutto fatto.}{}{-4}{}{65}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Uno dei miei studenti è scomparso. Devo lasciare la città per Caladon piuttosto in fretta e non ho il tempo di cercarlo. Temo che al ragazzo sia capitata una disgrazia.}{Uno dei miei studenti è scomparso. Devo lasciare la città per Caladon piuttosto in fretta e non ho il tempo di cercarlo. Temo che al ragazzo sia capitata una disgrazia.}{}{}{}{}
+{66}{Studenti?}{}{5}{}{71}{}
+{67}{Keeyesul insegna?}{}{-4}{}{71}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Ebbene sì... Sono il Maestro Arciere. Di tanto in tanto, chi desidera il mio addestramento viene a cercarmi. Li addestro dietro compenso oppure, se ne ho bisogno, chiedo loro di svolgere un incarico. È stato quest'ultimo il caso del giovane Dudley.}{Ebbene sì... Sono il Maestro Arciere. Di tanto in tanto, chi desidera il mio addestramento viene a cercarmi. Li addestro dietro compenso oppure, se ne ho bisogno, chiedo loro di svolgere un incarico. È stato quest'ultimo il caso del giovane Dudley.}{}{}{}{}
+{72}{E cosa vorresti che facessi?}{}{5}{tr0 -1}{77}{}
+{73}{Maestro dell'arco! Ti sto cercando, Kietzel!}{}{5}{tr0 2}{92}{}
+{74}{Che Keeyesul volere da me?}{}{-4}{tr0 -1}{77}{}
+{75}{Mast'r arciere! Me cerca lontano Keeyesul!}{}{-4}{tr0 2}{92}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Se ti capita di imbattermi in lui durante i tuoi girovagari, potresti informarlo che sono partito per Caladon per affari del Re. Dovrebbe cercarmi lì.}{Se ti capita di imbattermi in lui durante i tuoi girovagari, potresti informarlo che sono partito per Caladon per affari del Re. Dovrebbe cercarmi lì.}{}{}{}{ru2216}
+{78}{Sì, posso farlo.}{}{5}{}{84}{re +5}
+{79}{Uh... sì. Io potere fare quello.}{}{-4}{}{84}{re +5}
+{82}{F:}{}{1}{}{0}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Grazie, il suo nome è Dudley Crosston. È un ragazzo umano, di altezza e corporatura media. L'ultima volta che l'ho visto, quasi un mese fa, indossava un semplice equipaggiamento da avventura, armato di arco e coltello e provviste per quindici giorni. Era diretto a nord.}{Grazie, il suo nome è Dudley Crosston. È un ragazzo umano, di altezza e corporatura media. L'ultima volta che l'ho visto, quasi un mese fa, indossava un semplice equipaggiamento da avventura, armato di arco e coltello e provviste per quindici giorni. Era diretto a nord.}{}{}{}{}
+{85}{Se mi capita di imbattermi in lui, gli consegnerò il tuo messaggio.}{}{5}{}{90}{}
+{86}{Uh... va bene.}{}{-4}{}{90}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Grazie, @pcname@. È stato un piacere conoscerti. È ora che vada a Caladon. Che il tuo viaggio si riveli illuminante. Addio.}{Grazie, @pcname@. È stato un piacere conoscerti. È ora che vada a Caladon. Che il tuo viaggio si riveli illuminante. Addio.}{}{}{}{lf2 1}
+{91}{E:}{}{1}{}{-9}{}
+{92}{Mi stavate cercando? ...Posso chiedervi perché?}{Mi stavate cercando? ...Posso chiedervi perché?}{}{}{}{}
+{93}{Mi è stato detto che potresti addestrarmi a diventare un Maestro con l'arco.}{}{5}{}{96}{}
+{94}{Uh... Me volè esse' Mast'r coll'arco pure.}{}{-4}{}{96}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Oh cielo... Vedi, devo proprio andare a Caladon. Il Re ha richiesto la mia presenza e sto partendo tra un istante. [Riflette sul problema per un momento, infine annuisce con la testa come se avesse preso una decisione.] Va bene. Ho una proposta per te @pcname@.}{Oh cielo... Vedi, devo proprio andare a Caladon. Il Re ha richiesto la mia presenza e sto partendo tra un istante. [Riflette sul problema per un momento, infine annuisce con la testa come se avesse preso una decisione.] Va bene. Ho una proposta per te @pcname@.}{}{}{}{}
+{97}{Sì?}{}{5}{}{100}{}
+{98}{Uh... che tu volere?}{}{-4}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Il mio studente, Dudley, stava completando un compito su mia richiesta. Questo era, ovviamente, per guadagnarsi lo status di Maestro dell'arco. Visto che è disperso, affiderò lo stesso compito a te, nella speranza che uno di voi riesca a completarlo in modo soddisfacente. Ti sembra accettabile?}{Il mio studente, Dudley, stava completando un compito su mia richiesta. Questo era, ovviamente, per guadagnarsi lo status di Maestro dell'arco. Visto che è disperso, affiderò lo stesso compito a te, nella speranza che uno di voi riesca a completarlo in modo soddisfacente. Ti sembra accettabile?}{}{}{}{}
+{101}{Sì. Cosa devo fare?}{}{5}{}{105}{}
+{102}{Uh.. Sì. Che cosa me fa?}{}{-4}{}{105}{}
+{103}{F:}{}{1}{}{0}{}
+{104}{E:}{}{1}{}{0}{}
+{105}{Per prima cosa, vorrei che tieni d'occhio Dudley, Dudley Crosston, mentre viaggi. È un ragazzo umano, di altezza e corporatura medie. L'ultima volta che l'ho visto, quasi un mese fa, indossava semplici abiti da avventura, armato di arco e coltello e provviste per quindici giorni. Se ti capita di incontrarlo, digli di raggiungermi a Caladon, anziché a Radice Nera.}{Per prima cosa, vorrei che tieni d'occhio Dudley, Dudley Crosston, mentre viaggi. È un ragazzo umano, di altezza e corporatura medie. L'ultima volta che l'ho visto, quasi un mese fa, indossava semplici abiti da avventura, armato di arco e coltello e provviste per quindici giorni. Se ti capita di incontrarlo, digli di raggiungermi a Caladon, anziché a Radice Nera.}{}{}{}{}
+{106}{Lo farò... e quale compito desideri che io porti a termine?}{}{5}{}{111}{}
+{107}{Uh... Va bene. Che altro me fa?}{}{-4}{}{111}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{C'è un tempio in rovina, il Tempio di Szabo, a nord di qui. La leggenda narra di un magnifico arco chiamato Ecclesiaste perduto nel profondo delle sale del tempio. Non ho avuto il tempo di verificare se le storie siano vere, e ho pensato che fosse un compito adatto a un aspirante maestro da completare. Ho mandato Dudley proprio in questa missione. Desideri intraprendere anche tu questa impresa?}{C'è un tempio in rovina, il Tempio di Szabo, a nord di qui. La leggenda narra di un magnifico arco chiamato Ecclesiaste perduto nel profondo delle sale del tempio. Non ho avuto il tempo di verificare se le storie siano vere, e ho pensato che fosse un compito adatto a un aspirante maestro da completare. Ho mandato Dudley proprio in questa missione. Desideri intraprendere anche tu questa impresa?}{}{}{}{}
+{112}{Sì, proprio così.}{}{5}{}{116}{}
+{113}{Uh... sì.}{}{-4}{}{116}{}
+{114}{F:}{}{1}{}{0}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Molto bene. Le rovine si trovano qui. [Indica il punto sulla tua mappa.] Possa il vostro viaggio essere rapido, e la conoscenza che ne trarrete significativa. Ricordate, sarò a Caladon. Portatemi notizie lì e, se esiste, l'arco. Addio per ora, @pcname@.}{Molto bene. Le rovine si trovano qui. [Indica il punto sulla tua mappa.] Possa il vostro viaggio essere rapido, e la conoscenza che ne trarrete significativa. Ricordate, sarò a Caladon. Portatemi notizie lì e, se esiste, l'arco. Addio per ora, @pcname@.}{}{}{}{qu1004 2, MM53, re +10, ru2216}
+{117}{Ti raggiungerò a Caladon. Addio.}{}{5}{}{-9}{}
+{118}{Uh... sì. Ciao ciao.}{}{-4}{}{-9}{}
+{119}{E:}{}{1}{}{-9}{}
+{120}{Prendo congedo. Addio.}{Prendo congedo. Addio.}{}{}{}{}
+{121}{Oh! Non ti avevo riconosciuto a prima vista @pcname@! Dimmi, hai notizie di Dudley?}{Oh! Non ti avevo riconosciuto a prima vista @pcname@! Dimmi, hai notizie di Dudley?}{}{}{}{}
+{122}{No.}{}{5}{}{125}{}
+{123}{Mi dispiace dire che non mi sono imbattuto in lui nei miei viaggi.}{}{5}{}{125}{}
+{124}{Uh... no.}{}{-4}{}{125}{}
+{125}{[Appare rattristato dalle tue parole.] Ebbene... Vi ringrazio infinitamente per aver tenuto d'occhio quel ragazzo. Posso solo sperare che abbia deciso di tornare a casa e non abbia ritenuto necessario informarmi. Grazie, @pcname@.}{[Appare rattristato dalle tue parole.] Ebbene... Vi ringrazio infinitamente per aver tenuto d'occhio quel ragazzo. Posso solo sperare che abbia deciso di tornare a casa e non abbia ritenuto necessario informarmi. Grazie, @pcname@.}{}{}{}{lf3 1}
+{126}{Non c'è di che. Addio.}{}{5}{tr0 -1}{0}{}
+{127}{Non c'è di che. Io potere ricevere addestramento da Maestro d'arco, Kietzel?}{}{-4}{tr0 2}{131}{}
+{128}{Uh... sì. Ciao ciao.}{}{5}{tr0 -1}{0}{}
+{129}{Va bene... Uh... me volè esse' Mast'r arco pure.}{}{-4}{tr0 2}{131}{}
+{130}{E:}{}{1}{}{0}{}
+{131}{Posso addestrarti... [Sembra pensieroso per un momento.] Dudley stava completando un compito su mia richiesta. Questo era, ovviamente, per guadagnarsi lo status di Maestro con l'arco. Poiché non lo ha completato, assegnerò lo stesso compito a te. Ti sembra accettabile?}{Posso addestrarti... [Sembra pensieroso per un momento.] Dudley stava completando un compito su mia richiesta. Questo era, ovviamente, per guadagnarsi lo status di Maestro con l'arco. Poiché non lo ha completato, assegnerò lo stesso compito a te. Ti sembra accettabile?}{}{}{}{}
+{132}{Sì. Cosa devo fare?}{}{5}{}{136}{}
+{133}{Uh.. Sì. Che cosa me fa?}{}{-4}{}{136}{}
+{134}{F:}{}{1}{}{0}{}
+{135}{E:}{}{1}{}{0}{}
+{136}{Ci sono alcune rovine di templi, a nord di Radice Nera, e la leggenda narra di un magnifico arco perduto nel profondo delle sale del tempio. Non ho avuto il tempo di verificare se le storie siano vere, e ho pensato che fosse un compito adatto a un aspirante maestro da completare. Ho mandato Dudley proprio in questa missione. Desideri intraprendere la stessa avventura?}{Ci sono alcune rovine di templi, a nord di Radice Nera, e la leggenda narra di un magnifico arco perduto nel profondo delle sale del tempio. Non ho avuto il tempo di verificare se le storie siano vere, e ho pensato che fosse un compito adatto a un aspirante maestro da completare. Ho mandato Dudley proprio in questa missione. Desideri intraprendere la stessa avventura?}{}{}{}{}
+{137}{Sì, proprio così.}{}{5}{}{141}{}
+{138}{Uh... sì.}{}{-4}{}{141}{}
+{139}{F:}{}{1}{}{0}{}
+{140}{E:}{}{1}{}{0}{}
+{141}{Molto bene. Le rovine si trovano qui. [Indica il punto sulla tua mappa.] Possa il vostro viaggio essere rapido, e la conoscenza che ne trarrete significativa. Rimarrò a Caladon per qualche tempo. Portatemi qui l'arco, se esiste. Addio per ora, @pcname@.}{Molto bene. Le rovine si trovano qui. [Indica il punto sulla tua mappa.] Possa il vostro viaggio essere rapido, e la conoscenza che ne trarrete significativa. Rimarrò a Caladon per qualche tempo. Portatemi qui l'arco, se esiste. Addio per ora, @pcname@.}{}{}{}{qu1004 2, MM53, re +10, ru2216}
+{142}{Tornerò presto con esso. Addio.}{}{5}{}{0}{}
+{143}{Uh... sì. Ciao ciao.}{}{-4}{}{0}{}
+{144}{E:}{}{1}{}{0}{}
+{145}{Oh! Non ti avevo riconosciuto a prima vista @pcname@! Dimmi, hai notizie di Dudley?}{Oh! Non ti avevo riconosciuto a prima vista @pcname@! Dimmi, hai notizie di Dudley?}{}{}{}{}
+{146}{Io sì! L'ho trovato a Dernholm. Si è unito alla guardia degli arcieri lì.}{}{5}{}{148}{}
+{147}{Uh... Sì! Lui a Dernholm. Lui fa la guardia coll'arco adesso.}{}{-4}{}{148}{}
+{148}{[Appare sollevato, ma al tempo stesso irritato dalle tue parole.] Dernholm! ...Si è arruolato nelle forze del Re, dunque? Ebbene! Il minimo che il ragazzo potesse fare era informarmi delle sue intenzioni, per non farmi preoccupare! ...Be', grazie @pcname@! Grazie per aver trovato il tempo di portarmi questa notizia. Mi avete tolto un gran peso dalle spalle.}{[Appare sollevato, ma al tempo stesso irritato dalle tue parole.] Dernholm! ...Si è arruolato nelle forze del Re, dunque? Ebbene! Il minimo che il ragazzo potesse fare era informarmi delle sue intenzioni, per non farmi preoccupare! ...Be', grazie @pcname@! Grazie per aver trovato il tempo di portarmi questa notizia. Mi avete tolto un gran peso dalle spalle.}{}{}{}{lf4 1, rq2216, xp 5}
+{149}{Non c'è di che. Addio, Kietzel.}{}{5}{tr0 -1}{0}{}
+{150}{Non c'è di che. Io potere ricevere addestramento da Maestro d'arco, Kietzel?}{}{-4}{tr0 2}{131}{}
+{151}{Uh... sì. Ciao ciao.}{}{5}{tr0 -1}{0}{}
+{152}{Va bene... Uh... me volè esse' Mast'r arco pure. Tu insegna?}{}{-4}{tr0 2}{131}{}
+{153}{E:}{}{1}{}{0}{}
+{154}{Vorrei davvero sapere se quell'arco esiste. Ti prego di fare in fretta, @pcname@.}{Vorrei davvero sapere se quell'arco esiste. Ti prego di fare in fretta, @pcname@.}{}{}{}{}
+{155}{E:}{}{1}{}{0}{}
+{156}{Stupendo! Ecco, ti prego, concedimi il piacere di esaminarlo. [Prende l'arco da te, commentando la sua raffinata fattura e bellezza.] Un pezzo meraviglioso, semplicemente meraviglioso. Grazie mille. Inizieremo l'addestramento immediatamente. Per favore, mostra la tua postura con l'arco.}{Stupendo! Ecco, ti prego, concedimi il piacere di esaminarlo. [Prende l'arco da te, commentando la sua raffinata fattura e bellezza.] Un pezzo meraviglioso, semplicemente meraviglioso. Grazie mille. Inizieremo l'addestramento immediatamente. Per favore, mostra la tua postura con l'arco.}{}{}{}{qu1004 4, in 2001}
+{157}{[Impugni il tuo arco, come per mirare a un bersaglio dall'altra parte della stanza.]}{}{1}{sk0 18}{189}{}
+{158}{[Impugni il tuo arco, come per mirare a un bersaglio dall'altra parte della stanza.]}{}{1}{sk0 -17}{166}{}
+{159}{[Kietzel apporta alcune correzioni alla tua postura, mostrandoti come regolare la mira. Poi ti dà dimostrazione di diverse nuove tecniche, accrescendo la tua maestria con l'arco.] Il vostro addestramento è completo, @pcname@. Vi auguro buona fortuna per il vostro viaggio. Addio.}{[Kietzel apporta alcune correzioni alla tua postura, mostrandoti come regolare la mira. Poi ti dà dimostrazione di diverse nuove tecniche, accrescendo la tua maestria con l'arco.] Il vostro addestramento è completo, @pcname@. Vi auguro buona fortuna per il vostro viaggio. Addio.}{}{}{}{tr0 3, rq2162, rp1012}
+{160}{Grazie Kietzel. Addio.}{}{5}{}{0}{}
+{161}{Uh... Grazie Keeyesul. Ciao ciao.}{}{-4}{}{0}{}
+{162}{E:}{}{1}{}{0}{}
+{165}{Vi credete davvero alla "mia" altezza, furfante?!}{Vi credete davvero alla "mia" altezza, furfante?!}{}{}{}{}
+{166}{[Dedica qualche istante a valutare la tua abilità.] @pcname@, mi duole dovervi dire questo, ma non credo che possediate ancora la perizia necessaria per diventare Maestro. Vi prego, recatevi sul campo ed esercitatevi con l'arco. Quando la vostra abilità sarà migliorata a sufficienza, tornate da me e vi addestrerò.}{[Dedica qualche istante a valutare la tua abilità.] @pcname@, mi duole dovervi dire questo, ma non credo che possediate ancora la perizia necessaria per diventare Maestro. Vi prego, recatevi sul campo ed esercitatevi con l'arco. Quando la vostra abilità sarà migliorata a sufficienza, tornate da me e vi addestrerò.}{}{}{}{lf6 1}
+{167}{E:}{}{1}{}{0}{}
+{168}{Mi dispiace sentirlo. Spero che almeno contenesse qualche ricchezza per rendere il tuo viaggio meritevole. ...Bene allora, di solito chiedo agli studenti 5.000 monete per il mio insegnamento. Tuttavia, siccome hai completato una caccia piuttosto infruttuosa per me, ridurrò la cifra a 2.000 monete. Hai i fondi per iniziare il tuo addestramento, @pcname@?}{Mi dispiace sentirlo. Spero che almeno contenesse qualche ricchezza per rendere il tuo viaggio meritevole. ...Bene allora, di solito chiedo agli studenti 5.000 monete per il mio insegnamento. Tuttavia, siccome hai completato una caccia piuttosto infruttuosa per me, ridurrò la cifra a 2.000 monete. Hai i fondi per iniziare il tuo addestramento, @pcname@?}{}{}{}{qu1004 6}
+{169}{2.000! Mi sembra un po' esagerato, dopo il viaggio che ho compiuto.}{}{5}{}{175}{re-5}
+{170}{Sì. Ecco a voi. [Gli porgi le 2000 monete.]}{}{5}{$$2000}{181}{}
+{171}{Dovrò tornare più tardi, con più denaro.}{}{5}{$$-1999}{0}{lf5 1}
+{172}{2.000! Troppo!}{}{-4}{}{175}{re-5}
+{173}{Uh... sì. [Gli porgi le 2000 monete.]}{}{-4}{$$2000}{181}{}
+{174}{Uh... Me piglia più monete. Me torna indietro.}{}{-4}{$$-1999}{0}{lf5 1}
+{175}{Questi sono i miei compensi, @pcname@. La mia conoscenza ha un prezzo. Pensavo saresti stato grato di ottenerli a prezzo scontato!}{Questi sono i miei compensi, @pcname@. La mia conoscenza ha un prezzo. Pensavo saresti stato grato di ottenerli a prezzo scontato!}{}{}{}{}
+{176}{Molto bene. Ecco a voi. [Gli porgi le 2000 monete.]}{}{5}{$$2000}{181}{}
+{177}{Dovrò tornare più tardi, con più denaro.}{}{5}{$$-1999}{0}{lf5 1}
+{178}{Uh... sì. [Gli porgi le 2000 monete.]}{}{-4}{$$2000}{181}{}
+{179}{Uh... Me piglia più monete. Me torna indietro.}{}{-4}{$$-1999}{0}{lf5 1}
+{180}{F:}{}{1}{}{0}{re-5}
+{181}{Grazie mille. Inizieremo l'addestramento immediatamente. Per favore, mostra la tua postura con l'arco.}{Grazie mille. Inizieremo l'addestramento immediatamente. Per favore, mostra la tua postura con l'arco.}{}{}{}{$$-2000, lf5 0}
+{182}{[Impugni il tuo arco, come per mirare a un bersaglio dall'altra parte della stanza.]}{}{1}{sk0 18}{159}{}
+{183}{[Impugni il tuo arco, come per mirare a un bersaglio dall'altra parte della stanza.]}{}{1}{sk0 -17}{166}{}
+{184}{Molto bene, @pcname@. Vi prego, mostratemi ancora una volta la vostra posizione con l'arco.}{Molto bene, @pcname@. Vi prego, mostratemi ancora una volta la vostra posizione con l'arco.}{}{}{}{}
+{185}{[Impugni il tuo arco, come per mirare a un bersaglio dall'altra parte della stanza.]}{}{1}{sk0 18}{159}{}
+{186}{[Impugni il tuo arco, come per mirare a un bersaglio dall'altra parte della stanza.]}{}{1}{sk0 -17}{}{fl 187}
+{187}{Temo che tu debba fare un po' più di pratica, @pcname@. Non sei ancora pronto.}{Temo che tu debba fare un po' più di pratica, @pcname@. Non sei ancora pronto.}{}{}{}{}
+{188}{Ti raggiungerò a Caladon @pcname@. Addio.}{Ti raggiungerò a Caladon @pcname@. Addio.}{}{}{}{}
+{189}{[Kietzel apporta alcune correzioni alla tua postura, mostrandoti come regolare la mira. Poi ti dà dimostrazione di diverse nuove tecniche, accrescendo la tua maestria con l'arco.] Il vostro addestramento è completo, @pcname@. Vi ringrazio per questo magnifico arco. Vi auguro buona fortuna per il vostro viaggio. Addio.}{[Kietzel apporta alcune correzioni alla tua postura, mostrandoti come regolare la mira. Poi ti dà dimostrazione di diverse nuove tecniche, accrescendo la tua maestria con l'arco.] Il vostro addestramento è completo, @pcname@. Vi ringrazio per questo magnifico arco. Vi auguro buona fortuna per il vostro viaggio. Addio.}{}{}{}{tr0 3, rq2162, rp1012}
+{190}{Grazie Kietzel. Addio.}{}{5}{}{0}{}
+{191}{Grazie, ma credo che mi riprenderò quell'arco adesso...}{}{5}{}{}{co, fl 165}
+{192}{Uh... Grazie Keeyesul. Ciao ciao.}{}{-4}{}{0}{}
+{193}{Uh... Grazie... Ma me pensa che me volè quell'arco indietro adesso...}{}{-4}{}{}{co, fl 165}
+{194}{E:}{}{1}{}{0}{}

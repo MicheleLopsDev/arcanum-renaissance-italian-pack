@@ -1,0 +1,197 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salute, buon signore. Posso chiedervi il vostro nome?}{}{5}{lf1 0, re 41}{33}{}
+{3}{Questo è stato molto maleducato.}{}{5}{lf1 0, re -40}{46}{}
+{4}{Vi ho forse offeso in qualche modo, Ryan?}{}{5}{lf1 1, lf2 0}{57}{}
+{5}{Di nuovo salve, Ryan. Potreste concedermi ancora un po' del vostro tempo?}{}{5}{lf1 1, lf2 1, lf3 0, re 41}{62}{}
+{6}{Vi ho forse offeso in qualche modo, Ryan?}{}{5}{lf1 1, lf2 1, lf3 0, re -40}{53}{}
+{8}{Di nuovo salve, Ryan. Potreste concedermi ancora un po' del vostro tempo?}{}{5}{lf3 1, al 301}{171}{}
+{9}{Salve, Ryan. Ho cambiato idea. Riguardo a quell'incarico...}{}{5}{lf3 1, al-300}{107}{}
+{10}{Penso che potrei organizzare qualcosina di speciale per vostro padre...}{}{5}{QU1136 1}{113}{}
+{11}{Non ho ancora sbrigato la faccenda...}{}{5}{QU1136 2}{172}{}
+{12}{Ho adempiuto al nostro accordo. Vorrei il mio compenso.}{}{5}{QU1136 3}{177}{al -100}
+{13}{Salve, Ryan. Avete altro lavoro per me?}{}{5}{QU1136 4}{156}{}
+{14}{Salve, Ryan...}{}{5}{QU1136 6}{200}{}
+{18}{Ehilà, signore. Come vi chiamate?}{}{-4}{lf1 0, re 41}{33}{}
+{19}{Non è stato molto gentile...}{}{-4}{lf1 0, re -40}{46}{}
+{20}{Ehm... Ciao Ryan. Io chiedo qualcosa?}{}{-4}{lf1 1, lf2 0}{57}{}
+{21}{Ehm... Ciao Ryan. Io chiedo qualcosa?}{}{-4}{lf1 1, lf2 1, lf3 0}{62}{}
+{22}{Ehm... Ciao Ryan. Io chiedo qualcosa?}{}{-4}{lf3 1, al 301}{171}{}
+{23}{Ehm... Ciao Ryan. Io penso a cose di più... Tu ancora lavoro?}{}{-4}{lf3 1, al-300}{107}{}
+{24}{Forse io fa qualcosa a tuo padre per te?}{}{-4}{QU1136 1}{113}{}
+{25}{Io no fatto lavoro ancora...}{}{-4}{QU1136 2}{172}{}
+{26}{Fatto. Io vuole monete.}{}{-4}{QU1136 3}{177}{al -100}
+{27}{Ehm... Ciao Ryan. Hai altro lavoro?}{}{-4}{QU1136 4}{156}{}
+{28}{Ehm... Ciao Ryan...}{}{-4}{QU1136 6}{200}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Sono Ryan Sanders. E voi chi sareste, signore?}{Sono Ryan Sanders. E voi chi sareste, signora?}{}{}{}{lf1 1}
+{34}{Io sono @pcname@.}{}{5}{}{62}{lf2 1}
+{35}{La cosa non vi riguarda.}{}{5}{}{40}{}
+{36}{Sono @pcname@, un nuovo volto in questa splendida terra.}{}{5}{}{62}{lf2 1}
+{37}{Io chiama @pcname@.}{}{-4}{}{62}{lf2 1}
+{38}{No serve sape'...}{}{-4}{}{40}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Non avete maniere, lacchè?}{Non avete maniere, lacchè?}{}{}{}{}
+{41}{È stato scortese da parte mia. Chiedo scusa. Il mio nome è @pcname@.}{}{5}{}{62}{lf2 1}
+{42}{Non con una feccia come te!}{}{5}{}{}{co, fl 52}
+{43}{Scusa. Io stato cattivo. Io chiama @pcname@.}{}{-4}{}{62}{lf2 1}
+{44}{Nessun bisogno... Tu stare per morire...}{}{-4}{}{}{co, fl 52}
+{45}{E:}{}{1}{}{0}{}
+{46}{Non era nulla... Se non sapete cogliere le sottigliezze della società colta, allora non avete nulla da fare qui. Ora spiegate la vostra presenza o toglietevi dalla mia vista!}{Non era nulla... Se non sapete cogliere le sottigliezze della società colta, allora non avete nulla da fare qui. Ora spiegate la vostra presenza o toglietevi dalla mia vista!}{}{}{}{}
+{47}{Bene. Posso chiedervi il vostro nome?}{}{5}{}{33}{}
+{48}{Basta così! Mi avete insultato abbastanza! Difendetevi!}{}{5}{}{}{co, fl 52}
+{49}{Ehm, va bene. Come tu chiamare?}{}{-4}{}{33}{}
+{50}{Tu cattivo! Bisogna morire!}{}{-4}{}{}{co, fl 52}
+{51}{E:}{}{1}{}{0}{}
+{52}{Ma guarda che miserabile mendicante... Morirai per i tuoi insulti!}{Ma guarda che miserabile mendicante... Morirai per i tuoi insulti!}{}{}{}{}
+{53}{Sei così facilmente manipolabile @pcname@... Cosa vuoi?}{Sei così facilmente manipolabile @pcname@... Cosa vuoi?}{}{}{}{}
+{54}{Ehm... Avrei una domanda.}{}{5}{}{62}{}
+{55}{Sono qui per insegnarvi le buone maniere... snob!}{}{5}{}{}{co, fl 52}
+{56}{E:}{}{1}{}{0}{}
+{57}{O ti mancano le buone maniere o l'intelletto. In entrambi i casi, non vali nulla per me... Vattene!}{O ti mancano le buone maniere o l'intelletto. In entrambi i casi, non vali nulla per me... Vattene!}{}{}{}{}
+{58}{Oh, avete ragione. Vi prego di perdonarmi. Il mio nome è @pcname@.}{}{5}{}{62}{lf2 1}
+{59}{Forse un po' di dolore vi mostrerà il mio vero valore...}{}{5}{}{40}{}
+{60}{Io dispiace. Io chiama @pcname@.}{}{-4}{}{62}{lf2 1}
+{61}{E:}{}{1}{}{0}{}
+{62}{Bene, che cosa vuoi @pcname@?}{Bene, che cosa vuoi @pcname@?}{}{}{}{}
+{63}{Cerco lavoro... Avete qualche problema da risolvere?}{}{5}{QU1136 0}{74}{}
+{64}{Cerco altro lavoro...}{}{5}{QA1136 3}{156}{}
+{65}{Io vuole lavoro... Tu ha problema? Io sistema.}{}{-4}{QU1136 0}{74}{}
+{66}{Io vuole altro lavoro...}{}{-4}{QA1136 3}{156}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{69}{Cerco lavoro... Avete qualche problema da risolvere?}{}{5}{QU1136 0}{74}{}
+{70}{Cerco altro lavoro...}{}{5}{QA1136 3}{156}{}
+{71}{Io vuole lavoro... Tu ha problema? Io sistema.}{}{-4}{QU1136 0}{74}{}
+{72}{Io vuole altro lavoro...}{}{-4}{QA1136 3}{156}{}
+{73}{E:}{}{1}{}{0}{}
+{74}{Un problema? Ah! L'unico "problema" che ho è mio padre! Dubito che possiate farci molto!}{Un problema? Ah! L'unico "problema" che ho è mio padre! Dubito che possiate farci molto!}{}{}{}{}
+{75}{Tuo padre? Perché è un problema?}{}{5}{}{78}{}
+{76}{Perché lui problema?}{}{-4}{}{78}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Mio padre è Jonathan Sanders... Sono certo che ne abbiate sentito parlare. [attende che vi mostriate adeguatamente impressionati] È il più grande proprietario terriero di tutta Caladon. Il nome dei Sanders è sinonimo di potere e influenza da generazioni.}{Mio padre è Jonathan Sanders... Sono certo che ne abbiate sentito parlare. [attende che vi mostriate adeguatamente impressionati] È il più grande proprietario terriero di tutta Caladon. Il nome dei Sanders è sinonimo di potere e influenza da generazioni.}{}{}{}{}
+{79}{E sarebbe un problema?}{}{5}{}{82}{}
+{80}{Quello male?}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Prima non lo era. È sempre stato un uomo d'affari forte e spietato. La gente lo temeva. Il suo potere e la sua influenza erano una forza con cui fare i conti...}{Prima non lo era. È sempre stato un uomo d'affari forte e spietato. La gente lo temeva. Il suo potere e la sua influenza erano una forza con cui fare i conti...}{}{}{}{}
+{83}{Cosa è successo?}{}{5}{}{87}{}
+{84}{"Era"? Cos'è cambiato adesso?}{}{5}{}{87}{}
+{85}{Che... successo?}{}{-4}{}{87}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{Ebbe un incidente circa un anno fa. Lo uccise quasi. [sottovoce] Peccato non l'abbia fatto... [Riporta l'attenzione su di voi] Da allora è diventato un uomo "cambiato".}{Ebbe un incidente circa un anno fa. Lo uccise quasi. [sottovoce] Peccato non l'abbia fatto... [Riporta l'attenzione su di voi] Da allora è diventato un uomo "cambiato".}{}{}{}{}
+{88}{Cambiato?}{}{5}{}{91}{}
+{89}{Eh?}{}{-4}{}{91}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{Desidera essere buono! È patetico! Si fa in quattro per aiutare i deboli, condona i debiti, regala persino le nostre ricchezze! Mi ha persino detto che la storia della nostra famiglia è vergognosa! Riesco a malapena a sopportare la sua vista di questi tempi...}{Desidera essere buono! È patetico! Si fa in quattro per aiutare i deboli, condona i debiti, regala persino le nostre ricchezze! Mi ha persino detto che la storia della nostra famiglia è vergognosa! Riesco a malapena a sopportare la sua vista di questi tempi...}{}{}{}{}
+{92}{È un bel cambiamento. Deve aver subito un forte trauma.}{}{5}{}{97}{}
+{93}{È meraviglioso! Sono così felice che abbia aperto gli occhi!}{}{5}{}{}{re-10, lf3 1, fl 155}
+{94}{Wow! Questo grande cambiamento...}{}{-4}{}{97}{}
+{95}{Quella cosa buona. Lui bravo ora. Me piace.}{}{-4}{}{}{re-10, lf3 1, fl 155}
+{96}{E:}{}{1}{}{0}{}
+{97}{Sta sperperando una fortuna che mi spetta di diritto! Non ha alcun diritto di regalare ciò che dovrebbe essere mio! Nessuno!}{Sta sperperando una fortuna che mi spetta di diritto! Non ha alcun diritto di regalare ciò che dovrebbe essere mio! Nessuno!}{}{}{}{}
+{98}{Fossi in voi, metterei fine alle sue azioni...}{}{5}{na 300}{107}{}
+{99}{Capisco come le sue azioni possano risultare irritanti...}{}{5}{al-300}{107}{}
+{100}{Capisco come le sue azioni possano risultare irritanti...}{}{5}{al 300, al-499}{138}{}
+{101}{Fa piacere sapere di un uomo che ha cambiato vita in meglio.}{}{5}{al 500}{}{re-10, lf3 1, fl 155}
+{102}{Io no lascia mio padre fa quello... Io ferma!}{}{-4}{na 300}{107}{}
+{103}{Ehm... sì. Io no perché tu arrabbiato...}{}{-4}{al-300}{107}{}
+{104}{Ehm... sì. Io no perché tu arrabbiato...}{}{-4}{al 300, al-499}{138}{}
+{105}{Quello bene. Io contento che lui vuole essere buono ora.}{}{-4}{al 500}{}{re-10, lf3 1, fl 155}
+{106}{E:}{}{1}{}{0}{}
+{107}{Hmmm... [vi osserva pensieroso, come per valutare le vostre capacità] Forse avrei un incarico per voi...}{Hmmm... [vi osserva pensieroso, come per valutare le vostre capacità] Forse avrei un incarico per voi...}{}{}{}{QU1136 1}
+{108}{Penso che potrei organizzare qualcosina di speciale per vostro padre...}{}{5}{na 300}{113}{}
+{109}{State forse insinuando ciò che penso?}{}{5}{}{134}{}
+{110}{Forse io fa qualcosa per tuo padre?}{}{-4}{na 300}{113}{}
+{111}{Ehm... hai lavoro per me?}{}{-4}{}{134}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{Sì... Penso che la cosa mi piacerebbe...}{Sì... Penso che la cosa mi piacerebbe...}{}{}{}{}
+{114}{Hmmm... La cosa vi gioverebbe enormemente...}{}{5}{}{117}{}
+{115}{Hmmm... quello essere buono per te...}{}{-4}{}{117}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Sì. Sì, lo farebbe... [un ghigno malizioso si allarga sul suo volto]}{Sì. Sì, lo farebbe... [un ghigno malizioso si allarga sul suo volto]}{}{}{}{}
+{118}{Mi aspetterei un compenso adeguato.}{}{5}{}{121}{}
+{119}{Io vuole paga.}{}{-4}{}{121}{}
+{120}{E:}{}{1}{}{}{}
+{121}{E cosa si considererebbe "adeguato" per simili accordi?}{E cosa si considererebbe "adeguato" per simili accordi?}{}{}{}{}
+{122}{Credo che 1.000 basterebbero a coprire la spesa.}{}{5}{}{125}{}
+{123}{Io vuole 1.000.}{}{-4}{}{125}{}
+{124}{E:}{}{1}{}{}{}
+{125}{[con aria scioccata] 1.000! È un po' costoso, non credi?}{[con aria scioccata] 1.000! È un po' costoso, non credi?}{}{}{}{}
+{126}{Chiedi molto... e hai molto da guadagnare...}{}{5}{}{129}{}
+{127}{Io fa cosa grande... Tu prende tanto...}{}{-4}{}{129}{}
+{128}{E:}{}{1}{}{}{}
+{129}{[sembra riflettere per un momento] Sì. Capisco cosa intendi... Benissimo. 1.000. Ma voglio che i preparativi siano gestiti rapidamente! Torna da me quando avrai finito e sarai compensato per i tuoi servizi. Siamo intesi?}{[sembra riflettere per un momento] Sì. Capisco cosa intendi... Benissimo. 1.000. Ma voglio che i preparativi siano gestiti rapidamente! Torna da me quando avrai finito e sarai compensato per i tuoi servizi. Siamo intesi?}{}{}{}{}
+{130}{Lo faremo. Tornerò a breve. Addio signor Sanders.}{}{5}{}{0}{QU1136 2}
+{131}{Sai... questo è davvero troppo basso per me. Rifiuto.}{}{5}{}{}{co, fl 170}
+{132}{Ehm... sì. Lui essere morto. Io torno.}{}{-4}{}{0}{QU1136 2}
+{133}{Ehm... No. Questo brutto per me. Io non fare.}{}{-4}{}{}{co, fl 170}
+{134}{Se avete intuito che vorrei che organizzaste qualcosina per mio padre... avete colto nel segno.}{Se avete intuito che vorrei che organizzaste qualcosina per mio padre... avete colto nel segno.}{}{}{}{}
+{135}{Hmmm... La cosa vi gioverebbe enormemente...}{}{5}{}{117}{}
+{136}{Signore! Che orrore! Che razza di uomo siete?}{}{5}{}{}{co, fl 170}
+{137}{Uh... Cosa?}{}{-4}{}{146}{}
+{138}{Sconvolgente! Mai prima d'ora avevo sentito un eufemismo simile! Le sue azioni sono raccapriccianti! Sta sperperando ciò che abbiamo costruito nel corso di generazioni! Le sue azioni sono inescusabili!}{Sconvolgente! Mai prima d'ora avevo sentito un eufemismo simile! Le sue azioni sono raccapriccianti! Sta sperperando ciò che abbiamo costruito nel corso di generazioni! Le sue azioni sono inescusabili!}{}{}{}{}
+{139}{Sì... ai tuoi occhi. Ma capisco da dove viene.}{}{5}{}{}{re-10, lf3 1, fl 155}
+{140}{Forse dovreste parlargli di come vi sentite?}{}{5}{}{149}{}
+{141}{Forse dovreste fare qualcosa al riguardo.}{}{5}{}{107}{}
+{142}{Ehm... questo quello che senti. Io penso lui fa buona cosa...}{}{-4}{}{}{re-10, lf3 1, fl 155}
+{143}{Forse tu fa qualcosa...}{}{-4}{}{107}{}
+{144}{Forse tu deve parla con lui. Dice che tu arrabbiato.}{}{-4}{}{149}{}
+{145}{E:}{}{1}{}{0}{}
+{146}{Uccidetelo, razza di idiota! Voglio che lo uccidiate.}{Uccidetelo, razza di idiota! Voglio che lo uccidiate.}{}{}{}{}
+{147}{Hmmm... quello essere buono per te...}{}{-4}{}{117}{}
+{148}{Cosa! Questa brutta cosa! Io non fare brutta cosa!}{}{-4}{}{}{co, fl 170}
+{149}{Parlargli? Non ascolta nulla di ciò che dico!}{Parlargli? Non ascolta nulla di ciò che dico!}{}{}{}{}
+{150}{Forse dovreste riprovarci. Di certo vostro padre vi vuole bene.}{}{5}{}{}{re-10, lf3 1, fl 155}
+{151}{Ci sono senz'altro altre soluzioni, se questa dovesse fallire.}{}{5}{}{107}{}
+{152}{Forse tu parla di più. Lui tuo padre. Lui vuole bene a te.}{}{-4}{}{}{re-10, lf3 1, fl 155}
+{153}{Forse tu deve fa qualcos'altro allora...}{}{-4}{}{107}{}
+{154}{E:}{}{1}{}{0}{}
+{155}{Anche tu sei un povero sciocco compassionevole. Non rivolgermi più la parola.}{Anche tu sei un povero sciocco compassionevole. Non rivolgermi più la parola.}{}{}{}{}
+{156}{Non ho più bisogno di voi, @pcname@. Credo sia giunto il momento che togliate il disturbo...}{Non ho più bisogno di voi, @pcname@. Credo sia giunto il momento che togliate il disturbo...}{}{}{}{}
+{157}{Non avete più bisogno di me! [con incredulità] Dopo tutto quello che vi ho dato?}{}{5}{}{162}{}
+{158}{Bene. Addio!}{}{5}{}{0}{}
+{159}{Cosa? [incredulo] Dopo quello che ti ho dato?}{}{-4}{}{162}{}
+{160}{Ehm... Tu vuole così? Bene! Ciao!}{}{-4}{}{0}{}
+{161}{E:}{}{1}{}{0}{}
+{162}{Quello che mi hai dato? Al contrario, c'è un posto vuoto piuttosto notevole nelle mie casse a causa tua. ...Ora togliti dalla mia vista, o ti mostrerò quanto sono diventato potente...}{Quello che mi hai dato? Al contrario, c'è un posto vuoto piuttosto notevole nelle mie casse a causa tua. ...Ora togliti dalla mia vista, o ti mostrerò quanto sono diventato potente...}{}{}{}{}
+{163}{Perché tu piccolo ingrato... [si trattiene] Va bene. Addio!}{}{5}{}{0}{}
+{164}{Faresti bene a guardarti le spalle. Addio Ryan.}{}{5}{}{0}{}
+{165}{Credo proprio che sarò io a farvi vedere... moccioso ingrato!}{}{5}{}{}{co, fl 199}
+{166}{Sta' atten-to... tu non sa cosa succede a volte... Ciao-ciao Ryan.}{}{-4}{}{0}{}
+{167}{Perché tu! Ehm... tu... [si trattiene] Va bene!}{}{-4}{}{0}{}
+{168}{Io fa vedere a te!}{}{-4}{}{}{co, fl 199}
+{169}{E:}{}{1}{}{0}{}
+{170}{A quanto pare vi ho giudicato male, sciocco compassionevole! Ora sapete troppo! Sbarazziamoci di questa feccia, Zaugg...}{A quanto pare vi ho giudicata male, cagna compassionevole! Ora sapete troppo! Sbarazziamoci di questa feccia, Zaugg...}{}{}{}{}
+{171}{Non vi avevo detto di non rivolgermi la parola? Non ho più nulla da dirvi, lacchè!}{Non vi avevo detto di non rivolgermi la parola? Non ho più nulla da dirvi, lacchè!}{}{}{}{}
+{172}{Vi prego di farlo in fretta. Comincio a perdere la pazienza con voi...}{Vi prego di farlo in fretta. Comincio a perdere la pazienza con voi...}{}{}{}{}
+{173}{Me ne occuperò rapidamente.}{}{5}{}{0}{}
+{174}{Ho cambiato idea. Non voglio l'incarico.}{}{5}{}{}{co, fl 170}
+{175}{Io fa. Ciao.}{}{-4}{}{0}{}
+{176}{Io no vuole farlo più.}{}{-4}{}{}{co, fl 170}
+{177}{Ahh... @pcname@... Sì. Il vostro compenso è stato ben guadagnato... Ben guadagnato! Mi avete reso un uomo potente. Vi ringrazio. Ecco la vostra parcella.}{Ahh... @pcname@... Sì. Il vostro compenso è stato ben guadagnato... Ben guadagnato! Mi avete reso un uomo potente. Vi ringrazio. Ecco la vostra parcella.}{}{}{}{}
+{178}{Grazie. È stato un piacere fare affari con voi. Addio.}{}{5}{}{0}{$$1000, qu1136 4}
+{179}{Un momento. Il lavoro è stato difficile. Ho raddoppiato il mio prezzo...}{}{5}{}{182}{}
+{180}{Grazie. Ciao ciao.}{}{-4}{}{0}{$$1000, qu1136 4}
+{181}{No. Lavoro difficile. Io vuole 2.000...}{}{-4}{}{182}{}
+{182}{[sputando di rabbia] Raddoppiare il prezzo! È assurdo! Avevamo un accordo!}{[sputando di rabbia] Raddoppiare il prezzo! È assurdo! Avevamo un accordo!}{}{}{}{}
+{183}{Non dubito che proprio voi sappiate che gli accordi cambiano...}{}{5}{}{185}{}
+{184}{Quello mio prezzo!}{}{-4}{}{185}{}
+{185}{Non lo pagherò!}{Non lo pagherò!}{}{}{}{}
+{186}{Non vorrai mica che si sappia in giro del nostro accordo, vero?}{}{5}{}{188}{}
+{187}{Tu vuoi io parlo?}{}{-4}{}{188}{}
+{188}{Mi state minacciando? ME? [minaccioso] Non lo farei, se fossi in voi...}{Mi state minacciando? ME? [minaccioso] Non lo farei, se fossi in voi...}{}{}{}{}
+{189}{Diciamo solo che ho una piccola polizza assicurativa sulla mia buona salute...}{}{5}{}{191}{}
+{190}{Io ha cosa che assicura che io resta bene...}{}{-4}{}{191}{}
+{191}{[con aria preoccupata] Senti... sono un uomo importante da queste parti. Non posso permettere che vadano in giro storie come la tua. Mi rovinerebbe...}{[con aria preoccupata] Senti... sono un uomo importante da queste parti. Non posso permettere che vadano in giro storie come la tua. Mi rovinerebbe...}{}{}{}{}
+{192}{Allora vi suggerisco di accettare le mie condizioni...}{}{5}{}{194}{}
+{193}{Allora da' a me monete!}{}{-4}{}{194}{}
+{194}{Tenete! Prendetelo. Vi pentirete di aver mai posato gli occhi su di me, @pcname@...}{Tenete! Prendetelo. Vi pentirete di aver mai posato gli occhi su di me, @pcname@...}{}{}{}{$$2000, qu1136 4}
+{195}{Lo sono già... Grazie per le monete, allocco!}{}{5}{}{}{co, fl 199}
+{196}{Non minacciarmi, moccioso!}{}{5}{}{}{co, fl 199}
+{197}{Io già... Grassie per monete, Ryan!}{}{-4}{}{}{co, fl 199}
+{198}{E:}{}{1}{}{}{co, fl 199}
+{199}{Zaugg! Sanguisuga! Assicurati che @pcname@ riceva ciò che si merita...}{Zaugg! Sanguisuga! Assicurati che @pcname@ riceva ciò che si merita...}{}{}{}{}
+{200}{Infame! Come osate rivolgermi la parola!}{Infame! Come osate rivolgermi la parola!}{}{}{}{}
+{201}{E:}{}{1}{}{}{co, fl 199}
+{202}{}{}{}{}{}{}
+{203}{}{}{}{}{}{}
+{204}{}{}{}{}{}{}

@@ -1,0 +1,32 @@
+{1}{Eh? Che vuoi?}{Eh? Che vuoi?}{}{}{}{}
+{2}{Sono qui per ritirare della birra, guardia.}{}{5}{qu1085 2}{7}{}
+{3}{Niente. Scusa il disturbo. Buona giornata.}{}{5}{}{0}{}
+{4}{Uh... io venuto per prendere birra...}{}{-4}{qu1085 2}{7}{}
+{5}{E:}{}{-4}{}{0}{}
+{7}{Davvero? [Si dà un colpetto alla pistola sul fianco.] E chi ti avrebbe mandato a prendere quella birra, fattorino?}{Davvero? [Si dà un colpetto alla pistola sul fianco.] E chi ti avrebbe mandato a prendere quella birra, ragazzina?}{}{}{}{}
+{8}{La signorina Miranda Tears, perfetto idiota...}{}{5}{}{}{co, fl 17}
+{9}{Chi altri? Sono del Clan Maug...}{}{5}{ps 12, lf1 0}{27}{}
+{10}{Chi altri? Sono del Clan Maug...}{}{5}{ps -11, lf1 0}{19}{}
+{11}{Nessuno in particolare. Tolgo il disturbo...}{}{5}{}{}{fl 15}
+{12}{Uh... tu dà birra a me, e io non spacca testa a te...}{}{-4}{}{}{co, fl 17}
+{13}{Uh... nessuno. Io solo sete...}{}{-4}{}{}{fl 15}
+{15}{Bene, vattene via di qui. E non voglio vederti bazzicare da queste parti mai più...}{Bene, vattene via di qui. E non voglio vederti bazzicare da queste parti mai più...}{}{}{}{}
+{17}{Miranda Tears! Sei della Banda di Pollock! Sei carne morta!}{Miranda Tears! Sei della Banda di Pollock! Sei carne morta!}{}{}{}{}
+{19}{[Ti squadra da capo a piedi.] Non so chi tu sia, straniero. Ma soprattutto, sei un pessimo bugiardo. E spacciarsi per uno del Clan Maug è la cosa più stupida su cui un tizio possa mentire. Sparisci di qui alla svelta, e potrei dimenticarmi di dirlo in giro...}{[Ti squadra da capo a piedi.] Non so chi tu sia, donnaccia. Ma soprattutto, sei una pessima bugiarda. E spacciarti per una del Clan Maug è la cosa più stupida su cui potresti mentire. Sparisci di qui alla svelta, e potrei dimenticarmi di dirlo in giro...}{}{}{}{lf1 1}
+{20}{Se TU sei un membro del Clan, allora non ho proprio nulla di cui preoccuparmi.}{}{5}{}{}{co, fl 25}
+{22}{Io pensa che io uccide te adesso.}{}{-4}{}{}{co, fl 25}
+{23}{E:}{}{1}{}{0}{}
+{25}{Una cosa stupida da dire, amico. Ora morirai...}{Una cosa stupida da dire, ragazza. Ora morirai...}{}{}{}{}
+{27}{[Sembra esitante.] Io... uhm... devo dire che non ti ho mai visto da queste parti, amico. Sei nuovo nel Clan?}{[Sembra esitante.] Io... uhm... devo dire che non ti ho mai vista da queste parti, ragazza. Sei nuova nel Clan?}{}{}{}{}
+{28}{Sì... ho appena terminato i... uhm... riti di iniziazione...}{}{5}{}{19}{}
+{29}{Sì... vengo direttamente da Darian Maug in persona...}{}{5}{}{32}{}
+{30}{Sai com'è... da queste parti nessuno conosce davvero nessuno...}{}{5}{}{19}{}
+{32}{[Sembra un po' incerto.] Maug in persona, eh? Uhm... non è già passato lui stesso ieri per una cassa di birra...?}{[Sembra un po' incerto.] Maug in persona, eh? Uhm... non è già passato lui stesso ieri per una cassa di birra...?}{}{}{}{}
+{33}{Qualcuno gliel'ha rubata da casa...}{}{5}{}{19}{}
+{34}{Credo che ne volesse una di scorta, per sicurezza...}{}{5}{}{19}{}
+{35}{Non pensi che Maug sappia bersi un'intera cassa di birra da solo?}{}{5}{}{37}{}
+{37}{No... certo che no... voglio dire...}{No... certo che no... voglio dire...}{}{}{}{}
+{38}{Fammi solo entrare, guardia...}{}{5}{}{40}{}
+{40}{Bene... ecco la chiave. [Ti consegna una chiave, chinandosi verso di te.] Ehi... possiamo tenere la cosa tra me e te? Maug non la prende bene quando la gente mette in dubbio quanto beve, capisci cosa intendo?}{Bene... ecco la chiave. [Ti consegna una chiave, chinandosi verso di te.] Ehi... possiamo tenere la cosa tra me e te? Maug non la prende bene quando la gente mette in dubbio quanto beve, capisci cosa intendo?}{}{}{}{in -4411}
+{41}{Certamente, buon uomo. Il tuo segreto è al sicuro con me...}{}{5}{}{}{fl 43}
+{43}{Grazie, amico. Lo apprezzo molto...}{Grazie, ragazza. Lo apprezzo molto...}{}{}{}{}

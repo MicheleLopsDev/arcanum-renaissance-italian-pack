@@ -1,0 +1,229 @@
+{1}{G:}{G:}{}{}{}{lf 8 0, lf 7 0}
+{2}{Non vi ho dato alcun motivo per dire ciò.}{}{5}{re -40, me 0}{12}{re41}
+{3}{Salve messere, posso chiedere il vostro nome?}{}{5}{re 41, me 0}{19}{}
+{4}{Vedo che siete sgradevole come sempre!}{}{5}{re -40, me 1}{34}{re41}
+{5}{È bello rivedervi.}{}{5}{re 41, me 1}{34}{}
+{6}{Vorrei discutere dell'addestramento con voi.}{}{5}{lf 13 1}{155}{}
+{7}{Tu no deve essere cattivo con me!}{}{-4}{re -40, me 0}{12}{re41}
+{8}{Io dico ciao!}{}{-4}{re 41, me 0}{19}{}
+{9}{Tu no deve essere cattivo con me!}{}{-4}{re -40, me 1}{34}{re41}
+{10}{Io dico ciao!}{}{-4}{re 41, me 1}{34}{}
+{11}{Io voglio imparare.}{}{-4}{lf 13 1}{155}{}
+{12}{Verissimo, verissimo. Avete proprio ragione, a volte dimentico le mie buone maniere. Vogliate scusare la mia scortesia.}{Verissimo, verissimo. Avete proprio ragione, a volte dimentico le mie buone maniere. Vogliate scusare la mia scortesia.}{}{}{}{}
+{13}{Non preoccupatevi.}{}{5}{}{19}{re +10}
+{14}{Permettetemi di insegnarvi qualcosa, cane!}{}{5}{}{0}{co, fl 255}
+{15}{Va bene così! Io non arrabbiato!}{}{-4}{}{19}{re +10}
+{16}{Io ammazzo te adesso!}{}{-4}{}{0}{co, fl 255}
+{18}{E:}{}{1}{}{0}{}
+{19}{Permettetemi di presentarmi, sono Herkemer Ogg. E voi chi sareste?}{Permettetemi di presentarmi, sono Herkemer Ogg. E voi chi sareste?}{}{}{}{lf 1 1}
+{20}{Mi chiamo @pcname@.}{}{5}{}{34}{}
+{21}{Il mio nome non ha importanza.}{}{5}{}{24}{}
+{22}{Io @pcname@}{}{-4}{}{34}{}
+{23}{Io non dico mio nome.}{}{-4}{}{24}{}
+{24}{Messere, non parlo con sconosciuti senza nome. Il nome di un uomo è la misura del suo valore. È un'idea antiquata in questi tempi moderni, ma io sono irremovibile. Qual è il vostro nome, messere?}{In guardia, signora! Non concederò tregua.}{}{}{}{}
+{25}{Siete superato, messere. Lasciate che vi mandi in pensione, vecchio!}{}{5}{}{0}{co, fl 255}
+{26}{Mi chiamo @pcname@.}{}{5}{}{34}{}
+{27}{Io dico tu muori!}{}{-4}{}{0}{co, fl 255}
+{28}{Io sono @pcname@!}{}{-4}{}{34}{}
+{33}{E:}{}{1}{}{0}{}
+{34}{Cosa posso fare per voi, @pcname@?}{Cosa posso fare per voi, @pcname@?}{}{}{}{}
+{35}{Che cosa fate?}{}{5}{lf 13 0, lf 14 0}{68}{}
+{36}{Vorrei ascoltare la vostra storia ora.}{}{5}{lf 13 0 , lf 14 1}{88}{}
+{37}{Discutiamo dell'addestramento.}{}{5}{lf 13 1}{155}{}
+{38}{C:}{}{5}{lf 8 0}{47}{lf 8 1}
+{39}{R:$0,1175 - 1184}{}{5}{lf 7 0}{47}{lf 7 1}
+{41}{Chi tu?}{}{-4}{lf 13 0, lf 14 0}{68}{}
+{42}{Dimmi ancora tua storia per favore.}{}{-4}{lf 13 0 , lf 14 1}{88}{}
+{43}{Io voglio imparare.}{}{-4}{lf 13 1}{155}{}
+{44}{C:}{}{-4}{lf 8 0}{47}{lf 8 1}
+{45}{R:$0,1175 - 1184}{}{-4}{lf 7 0}{47}{lf 7 1}
+{46}{E:}{}{1}{}{0}{}
+{47}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{48}{Che cosa fate?}{}{5}{lf 13 0, lf 14 0}{68}{}
+{49}{Vorrei ascoltare la vostra storia ora.}{}{5}{lf 13 0 , lf 14 1}{88}{}
+{50}{Discutiamo dell'addestramento.}{}{5}{lf 13 1}{155}{}
+{51}{C:}{}{5}{lf 8 0}{47}{lf 8 1}
+{52}{R:$0,1175 - 1184}{}{5}{lf 7 0}{47}{lf 7 1}
+{53}{E:}{}{5}{}{0}{}
+{54}{Chi tu?}{}{-4}{lf 13 0, lf 14 0}{68}{}
+{55}{Dimmi ancora tua storia per favore.}{}{-4}{lf 13 0 , lf 14 1}{88}{}
+{56}{Io voglio imparare.}{}{-4}{lf 13 1}{155}{}
+{57}{C:}{}{-4}{lf 8 0}{47}{lf 8 1}
+{58}{R:$0,1175 - 1184}{}{-4}{lf 7 0}{47}{lf 7 1}
+{59}{E:}{}{-4}{}{0}{}
+{60}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Credo però che vi serva un po' più di esperienza prima che io prenda i vostri soldi. Tornate quando sarete pronto.}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Credo però che vi serva un po' più di esperienza prima che io prenda i vostri soldi. Tornate quando sarete pronto.}{}{}{}{}
+{61}{K:}{}{1}{}{47}{}
+{62}{E:}{}{1}{}{0}{}
+{68}{Sono un semplice soldato... un veterano delle guerre con Tarant e Dernholm. [esitando un poco] Ora sono in pensione, vivo qui a Radice Nera. A volte offro insegnamento nelle arti marziali a coloro che ne hanno i requisiti e un genuino interesse nell'imparare. Sono soldi onesti, e mi piace la compagnia.}{Sono un semplice soldato... un veterano delle guerre con Tarant e Dernholm. [esitando un poco] Ora sono in pensione, vivo qui a Radice Nera. A volte offro insegnamento nelle arti marziali a coloro che ne hanno i requisiti e un genuino interesse nell'imparare. Sono soldi onesti, e mi piace la compagnia.}{}{}{}{}
+{69}{Forse un giorno vi chiederò di addestrarmi.}{}{5}{}{47}{}
+{70}{Se non è un'imposizione, potreste raccontarmi della guerra?}{}{5}{lf 14 0}{73}{lf 14 1}
+{71}{Forse imparo da te qualche volta forse.}{}{-4}{}{47}{}
+{72}{Dimmi storia di grande guerra.}{}{-4}{lf 14 0}{73}{lf 14 1}
+{73}{[con orgoglio e amarezza] Sono uno degli ultimi a ricordare le guerre, per quanto preferirei non farlo. Dal giorno in cui la Cumbria fu sconfitta, le politiche del Consiglio Industriale di Tarant hanno dissanguato il regno di Cumbria e ridotto la sua capitale Dernholm in rovina.}{[con orgoglio e amarezza] Sono uno degli ultimi a ricordare le guerre, per quanto preferirei non farlo. Dal giorno in cui la Cumbria fu sconfitta, le politiche del Consiglio Industriale di Tarant hanno dissanguato il regno di Cumbria e ridotto la sua capitale Dernholm in rovina.}{}{}{}{}
+{74}{È anche una buona cosa. Cumbria è irrimediabilmente arretrata!}{}{5}{}{193}{}
+{75}{Ti prego, continua.}{}{5}{}{81}{}
+{77}{Io voglio sentire altro!}{}{-4}{}{81}{}
+{79}{Ho ascoltato la tua storia.}{}{-4}{}{47}{}
+{80}{Vi ringrazio per aver condiviso il vostro racconto con me.}{}{5}{}{47}{}
+{81}{Nella guerra ho servito nella guardia scelta di Cumbria, i Cavalieri del Drago. Eravamo ineguagliabili con la spada, la mazza o l'ascia. Addestrati fin dall'infanzia, lo eravamo. Prima scudieri, poi armigeri, e infine cavalieri al servizio del nostro Re. Abbiamo combattuto con onore e virtù.}{Nella guerra ho servito nella guardia scelta di Cumbria, i Cavalieri del Drago. Eravamo ineguagliabili con la spada, la mazza o l'ascia. Addestrati fin dall'infanzia, lo eravamo. Prima scudieri, poi armigeri, e infine cavalieri al servizio del nostro Re. Abbiamo combattuto con onore e virtù.}{}{}{}{}
+{82}{Ti prego, continua.}{}{5}{}{88}{}
+{83}{Io voglio sentire altro!}{}{-4}{}{88}{}
+{86}{Ho ascoltato la tua storia.}{}{-4}{}{47}{}
+{87}{Vi ringrazio per aver condiviso il vostro racconto con me.}{}{5}{}{47}{}
+{88}{La guerra con Tarant fu diversa da tutte le altre guerre. Vide la fine dell'era della cavalleria. Il nobile cavaliere fu rimpiazzato da una fila di reclute inesperte con le pistole.}{La guerra con Tarant fu diversa da tutte le altre guerre. Vide la fine dell'era della cavalleria. Il nobile cavaliere fu rimpiazzato da una fila di reclute inesperte con le pistole.}{}{}{}{}
+{89}{Ti prego, continua.}{}{5}{}{96}{}
+{90}{Io voglio sentire altro!}{}{-4}{}{96}{}
+{94}{Ho ascoltato la tua storia.}{}{-4}{}{47}{}
+{95}{Vi ringrazio per aver condiviso il vostro racconto con me.}{}{5}{}{47}{}
+{96}{All'inizio della guerra, il fucile era in dotazione soltanto ai tiratori scelti di Tarant, ma alla fine divenne equipaggiamento d'ordinanza per ogni singola recluta dell'Esercito Tarantiano! Unendo questo a formazioni serrate su più ranghi per concentrare il fuoco, i tarantiani riuscirono a dominare il campo di battaglia. E per di più con soldati inferiori!}{All'inizio della guerra, il fucile era in dotazione soltanto ai tiratori scelti di Tarant, ma alla fine divenne equipaggiamento d'ordinanza per ogni singola recluta dell'Esercito Tarantiano! Unendo questo a formazioni serrate su più ranghi per concentrare il fuoco, i tarantiani riuscirono a dominare il campo di battaglia. E per di più con soldati inferiori!}{}{}{}{}
+{97}{Davvero, l'arma da fuoco sarà sempre il rifugio del codardo.}{}{5}{}{103}{re+10}
+{98}{Ti prego, continua.}{}{5}{}{103}{}
+{99}{Vi ringrazio per aver condiviso il vostro racconto con me.}{}{5}{}{47}{}
+{100}{Io voglio sentire altro!}{}{-4}{}{103}{}
+{101}{Ho ascoltato la tua storia.}{}{-4}{}{47}{}
+{103}{Fu la fine di 500 anni di tradizione! [Scuote la testa con tristezza] Ho visto cavalieri abbattuti a colpi d'arma da fuoco mentre lanciavano sfide su un campo d'onore. La viltà di questo nuovo genere di guerra è una vergogna!}{Fu la fine di 500 anni di tradizione! [Scuote la testa con tristezza] Ho visto cavalieri abbattuti a colpi d'arma da fuoco mentre lanciavano sfide su un campo d'onore. La viltà di questo nuovo genere di guerra è una vergogna!}{}{}{}{}
+{104}{Cavalleria?! Tradizione?! Non c'è alcun onore in guerra!}{}{5}{}{193}{re-10}
+{105}{Ti prego, continua.}{}{5}{}{110}{}
+{106}{Vi ringrazio per aver condiviso il vostro racconto con me.}{}{5}{}{47}{}
+{107}{Io voglio sentire altro!}{}{-4}{}{110}{}
+{108}{Ho ascoltato la tua storia.}{}{-4}{}{47}{}
+{110}{L'unica debolezza delle loro formazioni era che non potevano reggere l'urto della mischia. Quando potevamo affrontarli corpo a corpo, la vittoria era nostra! Le nostre tattiche divennero quelle dell'imboscata, del combattimento nei boschi, tra colline e montagne, dove la ristrettezza del terreno favoriva il nostro stile di combattimento.}{L'unica debolezza delle loro formazioni era che non potevano reggere l'urto della mischia. Quando potevamo affrontarli corpo a corpo, la vittoria era nostra! Le nostre tattiche divennero quelle dell'imboscata, del combattimento nei boschi, tra colline e montagne, dove la ristrettezza del terreno favoriva il nostro stile di combattimento.}{}{}{}{}
+{111}{Ti prego, continua.}{}{5}{}{117}{}
+{112}{Io voglio sentire altro!}{}{-4}{}{117}{}
+{113}{Vi ringrazio per aver condiviso il vostro racconto con me.}{}{5}{}{47}{}
+{115}{Ho ascoltato la tua storia.}{}{-4}{}{47}{}
+{117}{Ma queste sono tattiche usate da una forza più debole contro una più forte. Ottenemmo molte gloriose vittorie in battaglia. Alla fine però, e a caro prezzo, i tarantiani prevalsero e noi perdemmo la guerra. L'esercito cumbriano fu annientato, disarmato e sciolto. Il Regno di Cumbria cessò di esistere come potenza militare in Arcanum.}{Ma queste sono tattiche usate da una forza più debole contro una più forte. Ottenemmo molte gloriose vittorie in battaglia. Alla fine però, e a caro prezzo, i tarantiani prevalsero e noi perdemmo la guerra. L'esercito cumbriano fu annientato, disarmato e sciolto. Il Regno di Cumbria cessò di esistere come potenza militare in Arcanum.}{}{}{}{}
+{118}{Dunque ammettete la superiorità tarantiana?}{}{5}{}{193}{}
+{119}{Ti prego, continua.}{}{5}{}{124}{}
+{120}{Vi ringrazio per aver condiviso il vostro racconto con me.}{}{5}{}{47}{}
+{121}{Io voglio sentire altro!}{}{-4}{}{124}{}
+{122}{Ho ascoltato la tua storia.}{}{-4}{}{47}{}
+{124}{Per due generazioni la Cumbria è languita come una provincia arretrata, sfruttata economicamente e tecnologicamente inferiore, all'ombra di Tarant. La sua un tempo splendida capitale, Dernholm, è diventata una rovina. Me ne sono andato per trovare pace qui a Radice Nera. Me ne sono fatto una ragione. La guerra è stata tanto tempo fa e abbiamo perso... [Vi guarda, come se si fosse dimenticato della vostra presenza.] Vi prego di perdonare le divagazioni di un vecchio, avete avuto moltissima pazienza.}{Per due generazioni la Cumbria è languita come una provincia arretrata, sfruttata economicamente e tecnologicamente inferiore, all'ombra di Tarant. La sua un tempo splendida capitale, Dernholm, è diventata una rovina. Me ne sono andato per trovare pace qui a Radice Nera. Me ne sono fatto una ragione. La guerra è stata tanto tempo fa e abbiamo perso... [Vi guarda, come se si fosse dimenticato della vostra presenza.] Vi prego di perdonare le divagazioni di un vecchio, avete avuto moltissima pazienza.}{}{}{}{}
+{125}{Messere, non vaneggiate. È stato un piacere.}{}{5}{}{131}{}
+{126}{La sconfitta è amara, ma Tarant ha vinto perché era superiore.}{}{5}{}{193}{re -25}
+{127}{Non è niente... Vi auguro ogni bene.}{}{5}{}{131}{}
+{128}{Io piace storia!}{}{-4}{}{131}{}
+{129}{Io dico Tarant è meglio.!}{}{-4}{}{193}{re -25}
+{130}{Mi dispiace per te.}{}{-4}{}{131}{}
+{131}{Avete dimostrato grande pazienza... il segno di un buon allievo. Se mai aveste bisogno di addestramento in Mischia, Schivare, Individuare Trappole o Armi da Fuoco, vi accetterò tra i miei discepoli.}{Avete dimostrato grande pazienza... il segno di un buon allievo. Se mai aveste bisogno di addestramento in Mischia, Schivare, Individuare Trappole o Armi da Fuoco, vi accetterò tra i miei discepoli.}{}{}{}{lf 13 1, re +25}
+{132}{Siete davvero molto gentile.}{}{5}{}{47}{}
+{133}{A:}{}{5}{}{47}{}
+{134}{Che cosa state proponendo esattamente?}{}{5}{}{138}{}
+{135}{Tu bravo uomo.}{}{-4}{}{47}{}
+{136}{A:}{}{-4}{}{47}{}
+{137}{Io confuso.}{}{-4}{}{138}{}
+{138}{Ora sono in pensione, ma un tempo ero un maestro d'armi per l'Armata Cumbriana. I cavalieri che si sono addestrati con me sono diventati esperti in Mischia e Schivata. Verso la fine della mia carriera mi sono addestrato anche in Armi da fuoco e Individuazione trappole. Vi addestrerò in una qualsiasi di queste abilità per una modesta tariffa.}{Ora sono in pensione, ma un tempo ero un maestro d'armi per l'Armata Cumbriana. I cavalieri che si sono addestrati con me sono diventati esperti in Mischia e Schivata. Verso la fine della mia carriera mi sono addestrato anche in Armi da fuoco e Individuazione trappole. Vi addestrerò in una qualsiasi di queste abilità per una modesta tariffa.}{}{}{}{}
+{139}{Parlatemi ancora dell'addestramento.}{}{5}{}{144}{}
+{140}{K:}{}{5}{}{47}{}
+{141}{Io voglio sapere di più.}{}{-4}{}{144}{}
+{142}{K:}{}{-4}{}{47}{}
+{144}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Ovvero, se avete avuto un addestramento di base e possedete abbastanza abilità per diventare un esperto.}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Ovvero, se avete avuto un addestramento di base e possedete abbastanza abilità per diventare un esperto.}{}{}{}{}
+{146}{Una politica quanto mai ragionevole.}{}{5}{}{47}{}
+{147}{Credo di voler essere addestrato, adesso.}{}{5}{}{155}{}
+{150}{Hurgh.}{}{-4}{}{47}{}
+{151}{Io voglio imparare adesso!}{}{-4}{}{155}{}
+{154}{E:}{}{1}{}{0}{}
+{155}{Offro istruzione in quattro abilità. Schivata, Mischia, Individuazione Trappole e Armi da fuoco, come ho detto, per 500 monete. Dovete essere già un apprendista, e dovete avere sufficiente abilità.}{Offro istruzione in quattro abilità. Schivata, Mischia, Individuazione Trappole e Armi da fuoco, come ho detto, per 500 monete. Dovete essere già un apprendista, e dovete avere sufficiente abilità.}{}{}{}{}
+{156}{Vorrei essere addestrato nell'abilità di Schivata.}{}{5}{tr 1 1, tr 1 -1, sk 1 9,  $$ 500}{204}{tr 1 2,  $$ -500, rq2178}
+{157}{Vorrei essere addestrato nell'abilità di Mischia.}{}{5}{tr 2 1, tr 2 -1, sk 2 9,  $$ 500}{213}{tr 2 2, $$ -500, rq2179}
+{158}{Vorrei essere addestrato nell'abilità di Individuazione Trappole.}{}{5}{tr 7 1, tr 7 -1, sk 7 9,  $$ 500}{235}{tr 7 2, $$ -500, rq2181}
+{159}{Vorrei essere addestrato nell'abilità di Armi da fuoco.}{}{5}{tr 13 1, tr 13 -1, sk 13 9,  $$ 500}{244}{tr 13 2,  $$ -500, rq2182}
+{160}{Chi può addestrarmi a diventare un Maestro di Schivata?}{}{5}{tr 1 2, tr 1 -2}{209}{}
+{161}{Chi può addestrarmi a diventare un Maestro di Mischia?}{}{5}{tr 2 2, tr 2 -2}{218}{}
+{162}{Chi può addestrarmi a diventare un Maestro di Individuazione Trappole?}{}{5}{tr 7 2, tr 7 -2}{240}{}
+{163}{Chi può addestrarmi a diventare un Maestro di Armi da fuoco?}{}{5}{tr 13 2, tr 13 -2}{249}{}
+{164}{Mi spiace, ma non posso permettermi il vostro prezzo di 500 monete.}{}{5}{$$ -499}{178}{}
+{165}{Siete disposto a trattare sul compenso?}{}{5}{ha 11}{181}{}
+{166}{Io imparo Schivata adesso.}{}{-4}{tr 1 1, tr 1 -1, sk 1 9,  $$ 500}{204}{tr 1 2,  $$ -500, rq2178}
+{167}{Io imparo Mischia adesso.}{}{-4}{tr 2 1, tr 2 -1, sk 2 9,  $$ 500}{213}{tr 2 2, $$ -500, rq2179}
+{168}{Io imparo Individuazione Trappole adesso.}{}{-4}{tr 7 1, tr 7 -1, sk 7 9,  $$ 500}{235}{tr 7 2, $$ -500, rq2181}
+{169}{Io imparo Armi da fuoco adesso.}{}{-4}{tr 13 1, tr 13 -1, sk 13 9,  $$ 500}{244}{tr 13 2,  $$ -500, rq2182}
+{170}{Chi è quel tipo che mi fa Maestro Schivellone?}{}{-4}{tr 1 2, tr 1 -2}{209}{}
+{171}{Chi è quel tipo che mi fa Maestro di Mischia?}{}{-4}{tr 2 2, tr 2 -2}{218}{}
+{172}{Chi è quel tipo che mi fa Maestro sgamato di trappole?}{}{-4}{tr 7 2, tr 7 -2}{240}{}
+{173}{Chi è quel tipo che mi fa Maestro di PISTOLE?}{}{-4}{tr 13 2, tr 13 -2}{249}{}
+{174}{Io non ho 500 monete.}{}{-4}{$$ -499}{178}{}
+{175}{Io faccio patto!}{}{-4}{ha 11}{181}{}
+{176}{K:}{}{1}{}{47}{}
+{177}{E:}{}{1}{}{0}{}
+{178}{Tornate quando ne avrete. Sarò lieto di addestrarvi allora.}{Tornate quando ne avrete. Sarò lieto di addestrarvi allora.}{}{}{}{}
+{179}{K:}{}{1}{}{47}{}
+{180}{E:}{}{1}{}{0}{}
+{181}{Beh... potrei fare un'eccezione per voi. Gli affari sono stati molto lenti ultimamente. Prenderò 300 monete per addestrarvi.}{Beh... potrei fare un'eccezione per voi. Gli affari sono stati molto lenti ultimamente. Prenderò 300 monete per addestrarvi.}{}{}{}{}
+{182}{Addestratemi nella Schivata adesso.}{}{5}{tr 1 1, tr 1 -1, sk 1 9,  $$ 300}{204}{tr 1 2,  $$ -300, rq2178}
+{183}{Addestratemi nella Mischia adesso.}{}{5}{tr 2 1, tr 2 -1, sk 2 9,  $$ 300}{213}{tr 2 2, $$ -300, rq2179}
+{184}{Addestratemi nell'Individuazione Trappole adesso.}{}{5}{tr 7 1, tr 7 -1, sk 7 9,  $$ 300}{235}{tr 7 2, $$ -300, rq2181}
+{185}{Addestratemi nelle Armi da fuoco adesso.}{}{5}{tr 13 1, tr 13 -1, sk 13 9,  $$ 300}{244}{tr 13 2, $$ -300, rq2182}
+{186}{Io imparo Schivata adesso.}{}{-4}{tr 1 1, tr 1 -1, sk 1 9,  $$ 300}{204}{tr 1 2,  $$ -300, rq2178}
+{187}{Io imparo Mischia adesso.}{}{-4}{tr 2 1, tr 2 -1, sk 2 9,  $$ 300}{213}{tr 2 2, $$ -300, rq2179}
+{188}{Io imparo Individuazione Trappole adesso.}{}{-4}{tr 7 1, tr 7 -1, sk 7 9,  $$ 300}{235}{tr 7 2, $$ -300, rq2181}
+{189}{Io imparo Armi da fuoco adesso.}{}{-4}{tr 13 1, tr 13 -1, sk 13 9,  $$ 300}{244}{tr 13 2, $$ -300, rq2182}
+{190}{F:}{}{1}{}{47}{}
+{191}{E:}{}{1}{}{0}{}
+{193}{Voi, signore, mi avete dato motivo di offendermi! Ritirate quell'affermazione o esigerò soddisfazione. Scegliete le parole con cura...}{Voi, signore, mi avete dato motivo di offendermi! Ritirate quell'affermazione o esigerò soddisfazione. Scegliete le parole con cura...}{}{}{}{}
+{194}{Chiedo scusa, e ritratto la mia affermazione.}{}{5}{}{47}{}
+{195}{Tarant ha vinto la Guerra, essi sono superiori. Non ritratto nulla.}{}{5}{}{0}{lf 5 1,co , fl 254}
+{196}{Mi dispiace tanto.}{}{-4}{}{47}{}
+{197}{Io dico non dispiace. Io dico tu muori!}{}{-4}{}{0}{lf 5 1,co , fl 254}
+{198}{Chambers fu accecato in un duello contro Garrick Stout. Chambers stava difendendo l'onore della sua promessa sposa... una donna bella e virtuosa conosciuta come Lady Druella. I dettagli mi ripugnano e non ne parlerò. Il giudizio di Dio per duello provò l'innocenza di Stout, poiché risultò vincitore. Tuttavia, egli si disonorò attaccando dopo che il suo avversario si era arreso.}{Chambers fu accecato in un duello contro Garrick Stout. Chambers stava difendendo l'onore della sua promessa sposa... una donna bella e virtuosa conosciuta come Lady Druella. I dettagli mi ripugnano e non ne parlerò. Il giudizio di Dio per duello provò l'innocenza di Stout, poiché risultò vincitore. Tuttavia, egli si disonorò attaccando dopo che il suo avversario si era arreso.}{}{}{}{}
+{199}{Chi è Garrick Stout?}{}{5}{}{218}{}
+{200}{Grazie! Siete stato di grande aiuto.}{}{5}{}{47}{}
+{201}{Chi è Gareeeeck Stout?}{}{-4}{}{218}{}
+{202}{Ti ringrazio perché mi aiuti.}{}{-4}{}{47}{}
+{203}{E:}{}{1}{}{0}{}
+{204}{Il vostro addestramento è completo. C'è altro?}{Il vostro addestramento è completo. C'è altro?}{}{}{}{}
+{205}{Chi potrebbe addestrarmi a diventare un maestro di schivata?}{}{5}{}{209}{}
+{206}{Vi ringrazio per il vostro aiuto.}{}{5}{}{0}{}
+{207}{Io voglio sapere chi è maestro schivata?}{}{-4}{}{209}{}
+{208}{Io dico grazie.}{}{-4}{}{0}{}
+{209}{Per quanto incredibile possa sembrare, il maestro della schivata è un eremita cieco di nome Adkin Chambers. È stato accecato e sfigurato in duello, da un colpo sleale sferrato dopo che si era arreso. Tali cose ci si aspetta in guerra, ma non in una prova d'armi. Ora si nasconde dalla società alla periferia di Acquachiara.}{Per quanto incredibile possa sembrare, il maestro della schivata è un eremita cieco di nome Adkin Chambers. È stato accecato e sfigurato in duello, da un colpo sleale sferrato dopo che si era arreso. Tali cose ci si aspetta in guerra, ma non in una prova d'armi. Ora si nasconde dalla società alla periferia di Acquachiara.}{}{}{}{ru 2163}
+{210}{Raccontatemi di più su questo duello.}{}{5}{}{198}{}
+{211}{Io voglio sapere di più.}{}{-4}{}{198}{}
+{213}{Il vostro addestramento è completo. C'è altro?}{Il vostro addestramento è completo. C'è altro?}{}{}{}{}
+{214}{Chi potrebbe addestrarmi a diventare un maestro di mischia?}{}{5}{}{218}{}
+{215}{Vi ringrazio per la vostra competenza.}{}{5}{}{0}{}
+{216}{Io voglio sapere chi è maestro di mischia.}{}{-4}{}{218}{}
+{217}{Io dico grazie.}{}{-4}{}{0}{}
+{218}{Garrick Stout è il maestro del combattimento corpo a corpo. Ha dimostrato di essere il migliore in numerosi scontri d'arme. La sua abilità è leggendaria e rispettata in tutta Arcanum, ma la sua prodezza ha generato superbia nel suo carattere. È deplorevole che così tanti si rivolgano a lui per la sua "saggezza".}{Garrick Stout è il maestro del combattimento corpo a corpo. Ha dimostrato di essere il migliore in numerosi scontri d'arme. La sua abilità è leggendaria e rispettata in tutta Arcanum, ma la sua prodezza ha generato superbia nel suo carattere. È deplorevole che così tanti si rivolgano a lui per la sua "saggezza".}{}{}{}{ru 2164}
+{219}{Non dovreste invidiare a un maestro la sua abilità.}{}{5}{}{257}{}
+{220}{È un peccato... l'arroganza è il lusso di un folle.}{}{5}{}{227}{}
+{221}{Non parliamo più di questo.}{}{5}{}{47}{}
+{222}{I:}{}{-4}{}{257}{}
+{223}{Io non piace Gareeek Stout.}{}{-4}{}{227}{}
+{224}{Io stanco}{}{-4}{}{47}{}
+{225}{Dov'è Dernholm?}{}{5}{}{262}{}
+{226}{Do' sta Durhome?}{}{-4}{}{262}{}
+{227}{È un uomo volgare. Sleale e libertino nelle sue faccende. Se abbandonare tutto ciò che è puro e buono è la conseguenza della maestria, allora non la perseguirò mai. Non potrei imparare nulla da un simile individuo. Vive ancora a Dernholm, credo lo abbiano fatto Capitano della Guardia. Ricordo quando quella carica era tenuta da uomini d'onore. Disgustoso....}{È un uomo volgare. Sleale e libertino nelle sue faccende. Se abbandonare tutto ciò che è puro e buono è la conseguenza della maestria, allora non la perseguirò mai. Non potrei imparare nulla da un simile individuo. Vive ancora a Dernholm, credo lo abbiano fatto Capitano della Guardia. Ricordo quando quella carica era tenuta da uomini d'onore. Disgustoso....}{}{}{}{}
+{228}{Un uomo del genere non merita alcun rispetto.}{}{5}{}{47}{re +10}
+{229}{Avrà ciò che si merita. Ne sono sicuro.}{}{5}{}{47}{}
+{230}{Io odio Gareeek Stout}{}{-4}{}{47}{re +10}
+{231}{Io ammazzo Gareek Stout. Io faccio lui morire.}{}{-4}{}{47}{}
+{232}{Dov'è Dernholm?}{}{5}{}{262}{}
+{233}{Do' sta Durhome?}{}{-4}{}{262}{}
+{234}{E:}{}{1}{}{0}{}
+{235}{Il vostro addestramento è completo. C'è altro?}{Il vostro addestramento è completo. C'è altro?}{}{}{}{}
+{236}{Chi potrebbe addestrarmi a diventare un maestro di individuazione trappole?}{}{5}{}{240}{}
+{237}{Vi ringrazio per il vostro aiuto.}{}{5}{}{0}{}
+{238}{Io voglio sapere chi è maestro di individuazione trappole?}{}{-4}{}{240}{}
+{239}{Io dico grazie.}{}{-4}{}{0}{}
+{240}{Ho imparato a individuare le trappole da un uomo rimasto ucciso nella guerra. Mi dicono che c'è un uomo a Tarant che ora è il maestro, di nome Frederick T. Fitzgerald.}{Ho imparato a individuare le trappole da un uomo rimasto ucciso nella guerra. Mi dicono che c'è un uomo a Tarant che ora è il maestro, di nome Frederick T. Fitzgerald.}{}{}{}{ru 2167}
+{242}{E:}{}{1}{}{0}{}
+{244}{Il vostro addestramento è completo. C'è altro?}{Il vostro addestramento è completo. C'è altro?}{}{}{}{}
+{245}{Chi potrebbe addestrarmi a diventare un maestro di armi da fuoco?}{}{5}{}{249}{}
+{246}{Vi ringrazio per il vostro aiuto.}{}{5}{}{0}{}
+{247}{Io voglio sapere chi mi insegna armi da fuoco?}{}{-4}{}{249}{}
+{248}{Io dico sono contento.}{}{-4}{}{0}{}
+{249}{Ho imparato l'abilità delle armi da fuoco da un uomo rimasto ucciso nella guerra. Il migliore con un'arma da fuoco che io conosca è William Thorndop, che, a quanto ne so l'ultima volta, viveva ad Ashbury... ma non ho avuto sue notizie per un po' di tempo.}{Ho imparato l'abilità delle armi da fuoco da un uomo rimasto ucciso nella guerra. Il migliore con un'arma da fuoco che io conosca è William Thorndop, che, a quanto ne so l'ultima volta, viveva ad Ashbury... ma non ho avuto sue notizie per un po' di tempo.}{}{}{}{ru2172}
+{250}{Vi ringrazio per le informazioni.}{}{5}{}{47}{re +10}
+{252}{Io dico sono felice.}{}{-4}{}{47}{re +10}
+{253}{E:}{}{1}{}{0}{}
+{254}{In guardia, messere! Non concederò tregua.}{In guardia, signora! Non concederò tregua.}{}{}{}{}
+{255}{Sarete voi a imparare una lezione!}{Sarete voi a imparare una lezione!}{}{}{}{}
+{257}{I:}{I:}{}{}{}{}
+{258}{I:}{}{1}{}{0}{}
+{259}{Chiedo scusa, e ritratto la mia affermazione.}{}{5}{}{47}{}
+{260}{Mi dispiace non intendevo quello che ho detto.}{}{-4}{}{47}{}
+{261}{E:}{}{1}{}{0}{}
+{262}{Ecco. Lo segnerò sulla vostra mappa.}{Ecco. Lo segnerò sulla vostra mappa.}{}{}{}{mm5}
+{263}{E:}{}{1}{}{0}{}
+{264}{K:}{}{1}{}{47}{}

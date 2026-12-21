@@ -1,0 +1,120 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{E voi chi sareste?}{}{5}{re 41, lf1 0}{30}{}
+{3}{Non credo che mi piaccia il tuo tono, ubriacone...}{}{5}{re -40}{25}{re +10}
+{4}{Signore! Non ho fatto nulla per offendervi! Non potremmo parlare?}{}{5}{re -40}{17}{re +10}
+{5}{Potrei parlarvi, Jacob?}{}{5}{lf1 1, lf3 0, lf4 0}{17}{}
+{6}{Salve, Jacob Bens. Parliamo di nuovo della vostra offerta...}{}{5}{lf1 1, lf3 1}{85}{}
+{7}{Devo ancora scassinare la cassaforte della banca, Jacob...}{}{5}{qu1059 2, gf2106 0}{}{fl 112}
+{8}{Ho fatto il lavoro, Jacob, ma sono un po' a corto d'oro...}{}{5}{$$-249, gf2106 1, qu1059 2}{93}{}
+{9}{Eccomi di ritorno con i tuoi soldi, Jacob... ecco, prendili...}{}{5}{$$250, gf2106 1, qu1059 2}{108}{$$-250}
+{10}{Uh... chi tu?}{}{-4}{lf1 0}{30}{}
+{11}{Uh... ciao, Jake! Vuole parlare...}{}{-4}{lf1 1, lf3 0, lf4 0}{17}{}
+{12}{Ciao, Jake! Io vuole parlare di colpo in banca...}{}{-4}{lf1 1, lf3 1}{85}{}
+{13}{Io ancora non rubato soldi, Jake!}{}{-4}{qu1059 2, gf2106 0}{}{fl 112}
+{14}{Io rapinato banca, Jake, ma io no avere abbastanza oro...}{}{-4}{$$-249, gf2106 1, qu1059 2}{93}{}
+{15}{Ecco soldi, Jake!}{}{-4}{$$250, gf2106 1, qu1059 2}{108}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{[Ti squadra con sospetto, poi beve un altro sorso della sua birra.] Dopotutto potremmo aver qualcosa di cui parlare, forestiero. Cerchi un lavoretto? Magari per fare qualche moneta in fretta?}{[Ti squadra con sospetto, poi beve un altro sorso della sua birra.] Dopotutto potremmo aver qualcosa di cui parlare, donna. Cerchi un lavoretto? Magari per fare qualche moneta in fretta?}{}{}{}{}
+{18}{E voi sareste, signore?}{}{5}{lf1 0}{30}{}
+{19}{Uh... chi tu?}{}{-4}{lf1 0}{30}{}
+{20}{Certo. Sono sempre in cerca di lavoro...}{}{5}{}{47}{}
+{21}{Sì! Soldi!}{}{-4}{}{47}{}
+{22}{Non voglio avere nulla a che fare con quelli della vostra risma fradicia di birra...}{}{5}{}{39}{re -5}
+{23}{Non credo proprio... tu ubriaco e puzzolente... non mi piaci...}{}{-4}{}{39}{re -5}
+{24}{E:}{}{1}{}{0}{}
+{25}{[Ti osserva per un istante, poi fa un passo indietro.] Scusa. Devo averti scambiato per un altro. Ma forse abbiamo comunque qualcosa di cui parlare...}{[Ti osserva per un istante, poi fa un passo indietro.] Scusa. Devo averti scambiata per un'altra. Ma forse abbiamo comunque qualcosa di cui parlare...}{}{}{}{}
+{26}{Proprio come pensavo. E voi chi siete, signore...?}{}{5}{lf1 0}{30}{}
+{27}{Forse sì. Parla in fretta.}{}{5}{}{47}{re +5}
+{28}{Non credo di avere alcun interesse in ciò che avreste da dire.}{}{5}{}{39}{re -5}
+{29}{E:}{}{5}{}{0}{}
+{30}{Io sarei Jacob Bens. E di solito non spreco fiato coi forestieri, ma tu sembri un uomo di cui potrei avere bisogno...}{Io sarei Jacob Bens. E di solito non spreco fiato coi forestieri, ma tu sembri una donna di cui potrei avere bisogno...}{}{}{}{lf1 1}
+{31}{Mmm. Forse. Parlate in fretta...}{}{5}{}{47}{re +5}
+{32}{Non credo di avere alcun interesse in ciò che avreste da dire.}{}{5}{}{39}{re -5}
+{33}{E:}{}{5}{}{0}{}
+{34}{Uh... cosa serve a te, Jake?}{}{-4}{}{47}{re +5}
+{35}{E:}{}{-4}{}{0}{}
+{39}{Davvero? [Distoglie lo sguardo da te, tornando a fissare il suo boccale di birra.] Probabilmente avete ragione, Signor Forestiero. Sono certo di non aver nulla di alcun valore da dire a uno come voi...}{Davvero? [Distoglie lo sguardo da te, tornando a fissare il suo boccale di birra.] Probabilmente avete ragione, Signorina Forestiera. Sono certo di non aver nulla di alcun valore da dire a una come voi...}{}{}{}{}
+{40}{Beh, forse potremmo avere qualcosa di cui parlare...}{}{5}{}{47}{re +5}
+{41}{E non dimenticartelo nemmeno tu, ubriacone. Buona giornata...}{}{5}{}{}{lf2 1, fl 45}
+{42}{Uh... forse noi PARLA davvero...}{}{-4}{}{47}{re +5}
+{43}{Io detto che tu non piace a me, puzzone. Ciao-ciao...}{}{-4}{}{}{lf2 1, fl 45}
+{45}{[Fissa cupo il proprio boccale.] Scelta tua, forestiero. Non farti più vedere dal vecchio Jacob...}{[Fissa cupo il proprio boccale.] Scelta tua, forestiero. Non farti più vedere dal vecchio Jacob...}{}{}{}{}
+{46}{}{}{}{}{}{}
+{47}{Mi piace un uomo che sa cogliere l'occasione quando bussa alla porta. Ecco come stanno le cose, straniero, e vedi di tenerlo per te...}{[Ti fa l'occhiolino.] Mi piace una donna che riconosce un'occasione quando bussa alla porta. Ecco come stanno le cose, e bada di tenerle per te...}{}{}{}{}
+{48}{Sputa il rospo, allora...}{1}{5}{}{51}{}
+{49}{Tieni le mani a posto e dimmi...}{0}{5}{}{51}{}
+{50}{Uh... cosa?}{}{-4}{}{51}{}
+{51}{[Abbassa la voce, chinandosi verso di te.] La farò breve. Ti consideri un tipo portato per il furto, forestiero?}{[Abbassa la voce, chinandosi verso di te.] La farò breve. Ti consideri una donna portata per il furto?}{}{}{}{}
+{52}{Sono un uomo dai molti talenti, amico. Continua...}{1}{5}{}{57}{re +5}
+{53}{Sono una donna che sa il fatto suo con le serrature...}{0}{5}{}{57}{re +5}
+{54}{Non credo di essere la persona che state cercando. Buona giornata...}{}{5}{}{0}{re -5}
+{55}{Certo! Io sa fare cose da ladro!}{}{-4}{}{57}{}
+{56}{E:}{}{-4}{}{0}{}
+{57}{[Sorride, guardandosi attorno, mentre un po' di birra gli cola dal mento.] Sapevo di averci visto giusto sul tuo conto. Senti... io non sono un ladro, ma ho delle informazioni che possono farci arricchire entrambi...}{[Sorride, guardandosi attorno, mentre un po' di birra gli cola dal mento.] Sapevo di averci visto giusto sul tuo conto. Senti... io non sono un ladro, ma ho delle informazioni che possono farci arricchire entrambi...}{}{}{}{}
+{58}{Vi ascolto...}{}{5}{}{60}{}
+{59}{Sì! Ricco!}{}{-4}{}{60}{}
+{60}{C'è una banca qui in paese, e proprio ieri vi hanno depositato al sicuro le paghe della miniera di Bessie Toone. Ci sono almeno 500 monete d'oro in quella cassaforte, proprio mentre parliamo. [Infila una mano in tasca ed estrae un foglietto di carta.] Questa qui è la combinazione della cassaforte della banca. Mi sono spiegato bene, straniero?}{C'è una banca qui in paese, e proprio ieri vi hanno depositato al sicuro le paghe della miniera di Bessie Toone. Ci sono almeno 500 monete d'oro in quella cassaforte, proprio mentre parliamo. [Infila una mano in tasca ed estrae un foglietto di carta.] Questa qui è la combinazione della cassaforte della banca. Mi sono spiegato bene, donna?}{}{}{}{}
+{61}{Chiaro come il sole, mio buon uomo. Qual è l'inghippo?}{}{5}{gf2482 0}{67}{}
+{62}{Io pensa... uh... eh?}{}{-4}{gf2482 0}{67}{}
+{63}{L'ho già fatto...}{}{5}{gf2482 1}{}{lf6 1, fl 135}
+{64}{Io già preso soldi!}{}{-4}{gf2482 1}{}{lf6 1, fl 135}
+{65}{Preferirei non parlarne oltre. Buona giornata a voi, signore...}{}{5}{}{0}{}
+{66}{Uh, io va adesso. Ciao-ciao...}{}{-4}{}{0}{}
+{67}{Ecco come andrà... dividiamo il bottino esattamente a metà. E gira voce che la Banda Bowen rapinerà la banca da un giorno all'altro, quindi faresti meglio a (rutto) muoverti il prima possibile. E se scopro che stai cercando di (hic) squagliartela dalla città, ti sguinzaglio dietro il vecchio dottore...}{Ecco come andrà... dividiamo il bottino esattamente a metà. E gira voce che la Banda Bowen rapinerà la banca da un giorno all'altro, quindi faresti meglio a (rutto) muoverti il prima possibile. E se scopro che stai cercando di (hic) squagliartela dalla città, ti sguinzaglio dietro il vecchio dottore...}{}{}{}{}
+{68}{Ho già sistemato i ragazzi Bowen...}{}{5}{qu1060 4}{130}{}
+{69}{Io già ucciso i Bowen in banca!}{}{-4}{qu1060 4}{130}{}
+{71}{Chi è il dottore?}{}{5}{}{78}{}
+{72}{La Banda Bowen?}{}{1}{}{113}{}
+{73}{Capisco. Credo che potremmo avere un accordo, Jacob.}{}{5}{}{85}{}
+{74}{Vedremo. Forse ne riparleremo più tardi...}{}{5}{}{0}{lf3 1 }
+{75}{Chi dot-tore?}{}{-4}{}{78}{}
+{76}{Sì! Io ruba banca per soldi!}{}{-4}{}{85}{}
+{77}{Forse... parla dopo...}{}{-4}{}{0}{lf3 1 }
+{78}{Il dottore? Il vecchio Doc Roberts è l'unica vera legge che abbia questa cittadina... Dio solo sa che quel fifone del Connestabile Owens non muoverà un dito su niente. Se uno ha bisogno che la legge faccia qualcosa da queste parti, va da Doc Roberts, e se ne ha voglia, la cosa viene fatta. Sono sicuro che ha dei soldi in quella banca, quindi gli interesserebbe parecchio se qualcuno provasse a rubarli...}{Il dottore? Il vecchio Doc Roberts è l'unica vera legge che abbia questa cittadina... Dio solo sa che quel fifone del Connestabile Owens non muoverà un dito su niente. Se uno ha bisogno che la legge faccia qualcosa da queste parti, va da Doc Roberts, e se ne ha voglia, la cosa viene fatta. Sono sicuro che ha dei soldi in quella banca, quindi gli interesserebbe parecchio se qualcuno provasse a rubarli...}{}{}{}{}
+{79}{La Banda Bowen?}{}{5}{}{113}{}
+{80}{Capisco. Ebbene, quali sono i termini del nostro accordo, Jacob?}{}{5}{}{85}{}
+{81}{Dovrò pensarci su. Mi farò risentire...}{}{5}{}{0}{lf3 1 }
+{82}{Chi Banda Bowen?}{}{-4}{}{113}{}
+{83}{Uh... paura. Allora, cosa io fa ora?}{}{-4}{}{85}{}
+{84}{Io ci pensa sopra... parla dopo...}{}{-4}{}{0}{lf3 1 }
+{85}{D'accordo. Io ti do la combinazione della cassaforte, tu entri in banca e rubi quelle paghe. Poi mi incontri qui prima di mezzogiorno del giorno dopo e mi dai i miei 250 pezzi d'oro. Se non vedo la tua faccia (hic) qui, vado dritto da Roberts a dirgli chi ha rubato i suoi soldi...}{D'accordo. Io ti do la combinazione della cassaforte, tu entri in banca e rubi quelle paghe. Poi mi incontri qui prima di mezzogiorno del giorno dopo e mi dai i miei 250 pezzi d'oro. Se non vedo la tua faccia (hic) qui, vado dritto da Roberts a dirgli chi ha rubato i suoi soldi...}{}{}{}{qu1059 1}
+{86}{Affare fatto.}{}{5}{}{90}{lf3 0, lf4 1, qu1059 2}
+{87}{Forse... mi farò risentire. Buona giornata...}{}{5}{}{0}{lf3 1 }
+{88}{Certo!}{}{-4}{}{90}{lf3 0, lf4 1, qu1059 2}
+{89}{Io ci pensa sopra... parla dopo...}{}{-4}{}{0}{lf3 1 }
+{90}{Bene, bene. [Ti porge il foglietto di carta.] Sarò qui ad aspettare fino a mezzogiorno del giorno dopo che avrai fatto il lavoretto. (Rutto). Non farmi il doppio gioco, straniero...}{Bene, bene. [Ti porge il foglietto di carta.] Sarò qui ad aspettare fino a mezzogiorno del giorno dopo che avrai fatto il lavoretto. (Rutto). Non farmi il doppio gioco, donna...}{}{}{}{in -5218, gf2126 1}
+{91}{A più tardi, Jacob.}{}{5}{}{0}{}
+{92}{Ciao-ciao, Jake!}{}{-4}{}{0}{}
+{93}{Cosa? [Sibila a denti stretti.] Ti consiglio di trovare quei soldi, e in fretta, amico. Altrimenti sai bene a chi farò una visitina amichevole. Capisci cosa intendo?}{Cosa? [Sibila a denti stretti.] Ti consiglio di trovare quei soldi, e in fretta, amico. Altrimenti sai bene a chi farò una visitina amichevole. Capisci cosa intendo?}{}{}{}{}
+{94}{Chiarissimo. Mi congedo da voi.}{}{5}{}{0}{}
+{95}{Forse ci ho ripensato. Sei un filo sciolto, Bens...}{}{5}{}{98}{re -5}
+{96}{Ehm... va bene... ciao-ciao...}{}{-4}{}{0}{}
+{97}{Io stufo di tuo alito puzzolente. Forse io chiude tua bocca stupida...}{}{-4}{}{98}{re -5}
+{98}{Ah sì? [Bens si alza barcollando, con l'alito pesante di birra.] Hai intenzione di farci qualcosa, forestiero? [Parla ad alta voce; alcuni avventori ti guardano. È evidente che qui sei tu l'estraneo.]}{Ah sì? [Bens si alza barcollando, con l'alito pesante di birra.] Hai intenzione di farci qualcosa, forestiero? [Parla ad alta voce; alcuni avventori ti guardano. È evidente che qui sei tu l'estraneo.]}{}{}{}{}
+{99}{Forse ho parlato troppo in fretta. Mi congedo da voi...}{}{5}{}{105}{}
+{100}{Mi hai sentito, Bens. La faccio finita con te proprio adesso...}{}{5}{}{}{co, fl 103}
+{101}{Ochei, Jake... io va via ora...}{}{-4}{}{105}{}
+{102}{Io ammazza te adesso, Jake. Tu fatto arrabbiare me...}{}{-4}{}{}{co, fl 103}
+{103}{Carogna traditrice. Lascia che ti metta le mani addosso...!}{Carogna traditrice. Lascia che ti metta le mani addosso...!}{}{}{}{}
+{105}{[Sussurra.] Così va meglio, straniero. Non ti resta molto tempo fino a mezzogiorno... ti consiglio di trovare quei soldi e riportare qui il tuo culo...}{[Sussurra.] Così va meglio, donna. Non ti resta molto tempo fino a mezzogiorno... ti consiglio di trovare quei soldi e riportare qui quel tuo bel culetto...}{}{}{}{}
+{106}{E:}{}{5}{}{0}{}
+{107}{E:}{}{-4}{}{0}{}
+{108}{Sì... ben fatto, forestiero. Ho sentito che hai fatto un bel lavoretto. Grazie (hic). È stato un piacere fare affari con te... (Rutto).}{Sì... ben fatto, forestiero. Ho sentito che hai fatto un bel lavoretto. Grazie (hic). È stato un piacere fare affari con te... (Rutto).}{}{}{}{qu1059 4}
+{109}{Buona giornata, Jacob...}{}{5}{}{0}{lf5 1}
+{110}{Ciao-ciao, Jake!}{}{-4}{}{0}{lf5 1}
+{111}{[Jacob ti fa l'occhiolino.] Non mettere i tuoi soldi nella banca da queste parti, forestiero. Prendilo come un consiglio gratis...}{[Jacob ti fa l'occhiolino.] Non mettere i tuoi soldi nella banca da queste parti, forestiero. Prendilo come un consiglio gratis...}{}{}{}{}
+{112}{Shhhhh! Chiudi quella boccaccia, uomo! Vuoi dirlo a tutta la maledetta città? (hic) Ora... vattene via di qui, e non tornare (rutto) finché non hai i miei soldi...}{Shhhhh! Chiudi quella boccaccia, donna! Vuoi dirlo a tutta la maledetta città? (hic) Ora... vattene via di qui, e non tornare (rutto) finché non hai i miei soldi...}{}{}{}{}
+{113}{I Bowen? Oh, sono solo un branco di piantagrane che passano a cavallo di qui ogni tanto quando pensano che il vecchio Doc Roberts non stia guardando. Immagino che abbiano finito i soldi (hic) per bere, e stiano venendo a fare un prelievo...}{I Bowen? Oh, sono solo un branco di piantagrane che passano a cavallo di qui ogni tanto quando pensano che il vecchio Doc Roberts non stia guardando. Immagino che abbiano finito i soldi (hic) per bere, e stiano venendo a fare un prelievo...}{}{}{}{}
+{114}{Capisco. Chi è Doc Roberts?}{}{5}{}{78}{}
+{115}{Capisco. Credo che potremmo avere un accordo, Jacob.}{}{5}{}{85}{}
+{116}{Vedremo. Forse ne riparleremo più tardi...}{}{5}{}{0}{lf3 1 }
+{117}{Chi dot-tore?}{}{-4}{}{78}{}
+{118}{Sì! Io ruba banca per soldi!}{}{-4}{}{85}{}
+{119}{Forse... parla dopo...}{}{-4}{}{0}{lf3 1 }
+{130}{Eri tu? Bel colpo. [Jacob ride, sputandosi addosso della birra.] Prima salvi la banca, e ora stai per derubarla! Ah! Sei decisamente il mio tipo di persona! [Ti dà una pacca sulla schiena, rischiando quasi di cadere.]}{Eri tu? Bel colpo. [Jacob ride, sputandosi addosso della birra.] Prima salvi la banca, e ora stai per derubarla! Ah! Sei decisamente il mio tipo di persona! [Ti dà una pacca sulla schiena, rischiando quasi di cadere.]}{}{}{}{}
+{131}{Capisco. Credo che potremmo avere un accordo, Jacob.}{}{5}{}{85}{}
+{132}{Vedremo. Forse ne riparleremo più tardi...}{}{5}{}{0}{lf3 1 }
+{133}{Sì! Io ruba banca per soldi!}{}{-4}{}{85}{}
+{134}{Forse... parla dopo...}{}{-4}{}{0}{lf3 1 }
+{135}{[Jacob sembra abbattuto e torna al suo boccale.] Immagino che non abbiamo più niente da dirci. Buona giornata...}{[Jacob sembra abbattuto e torna al suo boccale.] Immagino che non abbiamo più niente da dirci. Buona giornata...}{}{}{}{}
+{136}{Maledetto traditore! Aspetta solo che il vecchio Doc Roberts ti metta le mani addosso!}{Maledetto traditore! Aspetta solo che il vecchio Doc Roberts ti metta le mani addosso!}{}{}{}{}

@@ -1,0 +1,19 @@
+{
+  "author": "Sololuminoso (fan-made Italian translation for Arcanum Renaissance)",
+  "editions": [
+    "en"
+  ],
+  "encoding": "utf-8",
+  "format": 1,
+  "hotfix": "1.2.0",
+  "license": "GPL-3.0-or-later; AID descriptions under MIT (see notices/gpl3.txt, notices/credits.txt and notices/aid-mit.txt)",
+  "locale": "it",
+  "maximum": "2.99.99",
+  "minimum": "2.6.0",
+  "modules": [
+    "Arcanum"
+  ],
+  "name": "Italiano",
+  "uap": "2.0.2",
+  "version": "1.0.1"
+}

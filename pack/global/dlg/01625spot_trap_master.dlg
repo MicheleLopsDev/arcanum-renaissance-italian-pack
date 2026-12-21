@@ -1,0 +1,171 @@
+{1}{G:}{}{}{}{}{}
+{2}{Potrei chiedere l'onore di una presentazione, buon signore?}{}{5}{lf1 0, re 41}{43}{}
+{3}{I miei omaggi, signor Fitzgerald! Potrei rubarle un momento del suo tempo?}{}{5}{lf1 1, re 41}{85}{}
+{4}{Signore! Questa uscita era del tutto fuori luogo!}{}{5}{lf1 0, re -40}{17}{}
+{5}{Chiedo perdono per avervi offeso, signor Fitzgerald.}{}{5}{lf1 1, re -40}{39}{}
+{6}{Cercherò di ottenere per voi il bastone di K'an T'au.}{}{5}{qu1101 1, ni 2020}{115}{qu1101 2}
+{7}{Non sono ancora riuscito a penetrare le difese di S'nel N'fa.}{}{5}{qu1101 2, ni 2020}{90}{re +5}
+{8}{Sono in possesso del potente bastone di K'an T'au.}{}{5}{qa1101 1, qb1101 3,  in 2020}{120}{}
+{9}{Tu chi sei?}{}{-4}{lf1 0, re 41}{43}{}
+{10}{Eh? Quello no gentile!}{}{-4}{lf1 0, re -40}{17}{}
+{11}{Uh... Ciao, Sior Fitsgeruld. Io chiede na cosa?}{}{-4}{lf1 1, re 41}{85}{}
+{12}{Io dispiace se io fatto cosa brutta, Sior Fitsgeruld.}{}{-4}{lf1 1, re -40}{39}{}
+{13}{Io prova a prende bastone.}{}{-4}{qu1101 1, ni 2020}{115}{qu1101 2}
+{14}{Io no preso bastone ancora...}{}{-4}{qu1101 2, ni 2020}{90}{re +5}
+{15}{Io preso bastone!}{}{-4}{qa1101 1, qb1101 3,  in 2020}{120}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{Solo la lepre stolta grida un saluto al falco.}{Solo la lepre stolta grida un saluto al falco.}{}{}{}{}
+{18}{La prego, nobile gentiluomo, ho soltanto qualche domanda da porle.}{}{5}{lf1 0}{39}{re +5}
+{19}{Che metafora interessante. Vedo che è un fine intellettuale.}{}{5}{lf1 0}{39}{re+15}
+{20}{Ho solo una domanda o due, signor Fitzgerald. Vi prego di assecondarmi.}{}{5}{lf1 1}{85}{}
+{21}{Temo che questa "lepre" ne abbia abbastanza delle vostre bravate.}{}{5}{}{28}{re -5}
+{22}{Uh, lebbra? Io mica c'ha la lebbra!}{}{-4}{}{28}{re -5}
+{23}{Io no uccello, matto!}{}{-4}{}{28}{re -10}
+{24}{Peefavore, signore... Io solo vole chiede na cosa...}{}{-4}{lf1 0}{39}{re +5}
+{25}{Oooo! Tu esse furbo, eh?}{}{-4}{lf1 0}{39}{re+15}
+{26}{Peefavore, Sior Fitsgeruld. Io solo vole chiede n'altra cosa...}{}{-4}{lf1 1}{85}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Vedo che chi ha la vostra stirpe manca dell'intelletto necessario per comprendere le sottigliezze.}{Vedo che chi ha la vostra stirpe manca dell'intelletto necessario per comprendere le sottigliezze.}{}{}{}{}
+{29}{Non intendevo offendere. Le mie scuse.}{}{5}{lf1 0}{39}{re +5}
+{30}{No... tra poco sarà lei a restare senza cervello. Ora si difenda!}{}{5}{}{}{co, fl 38}
+{31}{Uh... Io dispiace. Io no vole fa arrabbia.}{}{-4}{lf1 0}{39}{re +5}
+{32}{Uh, cosa?}{}{-4}{}{35}{re -5}
+{33}{Io fa male a gnomo cattivo!}{}{-4}{}{}{co, fl 38}
+{34}{E:}{}{1}{}{0}{}
+{35}{O persino una conversazione civile... Togliti dalla mia vista, sempliciotto!}{O persino una conversazione civile... Togliti dalla mia vista, sempliciotto!}{}{}{}{}
+{36}{Cattivo! ...Tu muori adesso!}{}{-4}{}{}{co, fl 38}
+{37}{E:}{}{1}{}{0}{}
+{38}{Ahh... La morte giunge rapida per coloro la cui esistenza è priva di merito.}{Ahh... La morte giunge rapida per coloro la cui esistenza è priva di merito.}{}{}{}{}
+{39}{Forse la mia precedente impressione su di lei era errata. Sospenderò per un istante il mio giudizio definitivo. La prego, esponga la sua richiesta.}{Forse la mia precedente impressione su di lei era errata. Sospenderò per un istante il mio giudizio definitivo. La prego, esponga la sua richiesta.}{}{}{}{}
+{40}{La ringrazio. Posso chiederle il suo nome?}{}{5}{lf1 0}{43}{re +5}
+{41}{Grazzie. Come tu chiama, signore?}{}{-4}{lf1 0}{43}{re +5}
+{42}{E:}{}{1}{}{0}{}
+{43}{Ahhh... Dovete essere giunto da poco a Tarant, per non sapere chi sono. Permettetemi di presentarmi. Sono Frederick T. Fitzgerald. Forse avete udito parlare di me? In certi ambienti, sono leggendario.}{Ahhh... Dovete essere giunto da poco a Tarant, per non sapere chi sono. Permettetemi di presentarmi. Sono Frederick T. Fitzgerald. Forse avete udito parlare di me? In certi ambienti, sono leggendario.}{}{}{}{lf1 1}
+{44}{Ah, sì. La vostra prodezza come ladro acrobata di Tarant è leggendaria.}{}{5}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
+{45}{Ricordo qualcosa riguardo a un tale F. Fitzgerald... un ladro, forse?}{}{5}{tr7 1, tr7 -1}{50}{re +5}
+{46}{Ehm..... spiacente, ma no. Di cosa vi occupate qui?}{}{5}{sk7 -4, tr7 -1}{68}{}
+{47}{Oh! Esse famoso ladro! Tu tipo sveglio!}{}{-4}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
+{48}{Uh... Forse un ladro, io pensa?}{}{-4}{tr7 1, tr7 -1}{50}{re +5}
+{49}{Uh... no. Dispiace. Cosa tu fai?}{}{-4}{sk7 -4, tr7 -1}{68}{}
+{50}{Sembra che quantomeno frequentiate il giusto genere di persone. Avete ragione. Sono il ladro acrobata più famoso di Tarant.}{Sembra che quantomeno frequentiate il giusto genere di persone. Avete ragione. Sono il ladro acrobata più famoso di Tarant.}{}{}{}{}
+{51}{È un onore incontrarvi, signore. La vostra dev'essere una vita invidiabile.}{}{5}{}{59}{re +5}
+{52}{Notevole. Dev'essere una posizione alquanto esaltante.}{}{5}{}{59}{}
+{53}{Ho sentito vociferare che siate anche il Maestro nell'individuare trappole...}{}{5}{}{64}{re +5}
+{54}{I suoi giorni da ladro sono finiti, Fitzgerald!}{}{5}{}{}{co, fl 38}
+{55}{Uau! Bello conosce te, Sior Fitsgeruld!}{}{-4}{}{59}{}
+{56}{Io sentito che tu esse Mastro a vede trappole...}{}{-4}{}{64}{re +5}
+{57}{Niente più ladro per te, Fitsgeruld!}{}{-4}{}{}{co, fl 38}
+{58}{E:}{}{1}{}{0}{}
+{59}{Apprezzo davvero la mia notorietà come il famigerato Ladro Acrobata di Tarant. Sfogliare il giornale locale e notare che le proprie imprese della notte precedente sono state abbastanza rilevanti da meritare menzione è alquanto gratificante. Sì, è assai piacevole essere Maestro nelle proprie imprese.}{Apprezzo davvero la mia notorietà come il famigerato Ladro Acrobata di Tarant. Sfogliare il giornale locale e notare che le proprie imprese della notte precedente sono state abbastanza rilevanti da meritare menzione è alquanto gratificante. Sì, è assai piacevole essere Maestro nelle proprie imprese.}{}{}{}{}
+{60}{È vero che siete anche il Maestro nell'individuare trappole?}{}{5}{}{64}{}
+{61}{Tu esse Mastro vede trappole anche?}{}{-4}{}{64}{}
+{62}{K:}{}{1}{}{85}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Ah, sì... A complemento della mia abilità con le serrature, sono il Maestro nell'individuare trappole, dote di notevole importanza nel mio campo. Non si è mai abbastanza prudenti quando ci si avventura per sottrarre i beni preziosi altrui.}{Ah, sì... A complemento della mia abilità con le serrature, sono il Maestro nell'individuare trappole, dote di notevole importanza nel mio campo. Non si è mai abbastanza prudenti quando ci si avventura per sottrarre i beni preziosi altrui.}{}{}{}{}
+{65}{Anch'io vorrei diventare un Maestro nell'individuare trappole.}{}{5}{}{70}{re -5}
+{66}{Tu insegna a me esse Mastro anche?}{}{-4}{}{70}{re -5}
+{67}{E:}{}{1}{}{0}{}
+{68}{Diciamo soltanto che sono un cittadino alquanto rispettabile e stimato qui a Tarant. Ora, se volete scusarmi, ho faccende importanti cui attendere. È stato un piacere.}{Diciamo soltanto che sono un cittadino alquanto rispettabile e stimato qui a Tarant. Ora, se volete scusarmi, ho faccende importanti cui attendere. È stato un piacere.}{}{}{}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{Temo che non possediate né l'integrità né i requisiti necessari per diventare Maestro nel rilevamento delle trappole.}{Temo che non possediate né l'integrità né i requisiti necessari per diventare Maestro nel rilevamento delle trappole.}{}{}{}{}
+{71}{Ho completato il mio addestramento da Esperto e desidero ulteriore conoscenza.}{}{5}{sk7 18, tr7 2, tr7 -2}{80}{}
+{72}{Mi rendo conto di essere soltanto un principiante, ma sono molto ambizioso.}{}{5}{tr7 1, tr7 -1}{143}{}
+{73}{Ho il rango di esperto! Come osate giudicarmi altrimenti!}{}{5}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
+{74}{Ho completato il mio addestramento come Esperto!}{}{5}{sk7 -17, tr7 2, tr7 -2}{147}{}
+{75}{Io è Esper' e io vuole impara di più.}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{}
+{76}{Io sa che io solo prinzipiante. Ma io vole sape di più.}{}{-4}{tr7 1, tr7 -1}{143}{}
+{77}{Io è Esper! Tu insegna me!}{}{-4}{sk7 18, tr7 2, tr7 -2}{80}{re -5}
+{78}{Io è Esper! Tu insegna me!}{}{-4}{sk7 -17, tr7 2, tr7 -2}{147}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{Ammetto che possedete la competenza minima richiesta per diventare Maestro. Tuttavia, nutro ancora dubbi circa i vostri reali meriti. Al fine di dimostrare il vostro valore e le vostre capacità, ho una prova che dovrete completare prima dell'addestramento.}{Ammetto che possedete la competenza minima richiesta per diventare Maestro. Tuttavia, nutro ancora dubbi circa i vostri reali meriti. Al fine di dimostrare il vostro valore e le vostre capacità, ho una prova che dovrete completare prima dell'addestramento.}{}{}{}{}
+{81}{Sono pronto. Quali sono i dettagli?}{}{5}{}{97}{}
+{82}{Una prova? Che genere di prova?}{}{5}{}{97}{}
+{83}{Cosa è.}{}{-4}{}{97}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{Che cosa vuole adesso?}{Che cosa vuole adesso?}{}{}{}{}
+{86}{C:}{}{5}{}{85}{}
+{87}{Anch'io vorrei diventare un Maestro nell'individuare trappole.}{}{5}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
+{88}{Io vole esse Mastro vede trappole.}{}{-4}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Avevo evidentemente ragione nel giudicarvi. Non siete pronto per diventare Maestro. Non importunatemi più a meno che non riusciate nell'impresa che vi ho affidato.}{Avevo evidentemente ragione nel giudicarvi. Non siete pronto per diventare Maestro. Non importunatemi più a meno che non riusciate nell'impresa che vi ho affidato.}{}{}{}{}
+{91}{La sua valutazione è errata. Tornerò con il bastone!}{}{5}{}{0}{re +5}
+{92}{Vi mostrerò esattamente quanto sono pronto!}{}{5}{}{}{co, fl 100}
+{93}{Tu sbaglia! Io PRENDE bastone! Io fa vede a te!}{}{-4}{}{0}{re +5}
+{94}{Forse è meglio se tu esse morto...}{}{-4}{}{}{co, fl 100}
+{95}{K:}{}{1}{}{85}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{Diverse generazioni fa viveva un grande mago elfico di nome K'an T'au. Egli creò un bastone di immenso potere. Narra la leggenda che chiunque impugnasse il bastone potesse percepire ogni cosa celata. Inoltre, si diceva che il bastone fosse in grado di trasportare istantaneamente il suo portatore da un luogo all'altro. Molti furono i nemici che tentarono di impossessarsene, ma tutti fallirono.}{Diverse generazioni fa viveva un grande mago elfico di nome K'an T'au. Egli creò un bastone di immenso potere. Narra la leggenda che chiunque impugnasse il bastone potesse percepire ogni cosa celata. Inoltre, si diceva che il bastone fosse in grado di trasportare istantaneamente il suo portatore da un luogo all'altro. Molti furono i nemici che tentarono di impossessarsene, ma tutti fallirono.}{}{}{}{}
+{98}{La prego, continui.}{}{5}{}{101}{}
+{99}{Uh uh...}{}{-4}{}{101}{}
+{100}{Se è la morte che desiderate, sia così.... Stolto.}{Se è la morte che desiderate, sia così.... Stolto.}{}{}{}{}
+{101}{Con il passare degli anni, la mente di K'an T'au iniziò a vacillare. Egli si ritirò nel suo grande castello, S'nel N'fa. Mentre la sua salute peggiorava, il grande mago disseminò strati su strati di trappole dentro e intorno ai suoi possedimenti per proteggere la sua creazione. Si vocifera che esista un solo percorso sicuro attraverso il castello e che soltanto K'an T'au possedesse la conoscenza necessaria per attraversare quel sentiero insidioso.}{Con il passare degli anni, la mente di K'an T'au iniziò a vacillare. Egli si ritirò nel suo grande castello, S'nel N'fa. Mentre la sua salute peggiorava, il grande mago disseminò strati su strati di trappole dentro e intorno ai suoi possedimenti per proteggere la sua creazione. Si vocifera che esista un solo percorso sicuro attraverso il castello e che soltanto K'an T'au possedesse la conoscenza necessaria per attraversare quel sentiero insidioso.}{}{}{}{}
+{102}{Sì, capisco bene perché il bastone possa interessarle.}{}{5}{}{106}{re +5}
+{103}{E rimane celato ancor oggi? Devono essere trappole mortali!}{}{5}{}{106}{}
+{104}{Uau! Quelle trappole deve esse dure!}{}{-4}{}{106}{}
+{105}{E:}{}{1}{}{0}{re -5}
+{106}{[Inarca le sopracciglia verso di lei.] Ritengo che il bastone di K'an T'au completerebbe mirabilmente le mie doti. Mi consegni il bastone e le conferirò senz'altro il grado di Maestro che tanto desidera.}{Ritengo che il bastone di K'an T'au completerebbe mirabilmente le mie doti. Consegnatemi il bastone, signora, e vi concederò senz'altro il rango di Maestra che tanto desiderate.}{}{}{}{qu1101 1}
+{107}{Accetto la vostra sfida. Tornerò presto con il bastone.}{}{5}{ni 2020}{115}{qu1101 2}
+{108}{A quanto pare mi desiderate morto. Eppure vi dimostrerò che vi sbagliate.}{}{5}{ni 2020}{115}{qu1101 2}
+{109}{Il suo incarico sembra quasi impossibile. Ci rifletterò un po'...}{}{5}{}{0}{}
+{110}{Sarà facile. Sono già in possesso del bastone.}{}{5}{in 2020}{151}{qu1101 4}
+{111}{Essere difficile... ma io prende bastone.}{}{-4}{ni 2020}{115}{qu1101 2}
+{112}{Mmm... Quello sembra difficile. Io pensa prima.}{}{-4}{}{0}{}
+{113}{Io già preso bastone. Vedi. [Gli mostri il bastone.]}{}{-4}{in 2020}{151}{qu1101 4}
+{114}{E:}{}{1}{}{0}{}
+{115}{Come desiderate. Permettetemi di condividere con voi l'ubicazione del castello S'nel N'fa. Ci rivedremo, forse...}{Come desiderate. Permettetemi di condividere con voi l'ubicazione del castello S'nel N'fa. Ci rivedremo, forse...}{}{}{}{mm 40}
+{116}{Può contarci!}{}{5}{}{0}{}
+{117}{Oh, non si preoccupi... Tornerò a riscuotere il mio addestramento.}{}{5}{}{0}{}
+{118}{Io torna presto!}{}{-4}{}{0}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{... @pcname@! Siete tornato da S'nel N'fa!?! [è visibilmente scosso] ....ehem... ehm... Vi prego di perdonare la mia mancanza di maniere. Non avevo previsto di incontrarvi nuovamente.... ehm... così presto. Avete recuperato il bastone di K'an T'au?}{... @pcname@! Siete tornato da S'nel N'fa!?! [è visibilmente scosso] ....ehem... ehm... Vi prego di perdonare la mia mancanza di maniere. Non avevo previsto di incontrarvi nuovamente.... ehm... così presto. Avete recuperato il bastone di K'an T'au?}{}{}{}{qu1101 4}
+{121}{Ho superato la sfida. Ora desidero l'addestramento da Maestro.}{}{5}{}{127}{}
+{122}{Ah! Vecchio stolto! Avete dubitato di me, vero? Sono tornato!}{}{5}{}{127}{}
+{123}{Ho recuperato il bastone.... e sono venuto a distruggervi!}{}{5}{}{}{co, fl 100}
+{124}{Io preso bastone! Adesso io vole esse Mastro!}{}{-4}{}{127}{}
+{125}{Io preso bastone! Adesso ora che tu muori!}{}{-4}{}{}{co, fl 100}
+{126}{E:}{}{1}{}{0}{}
+{127}{Sì... sì... Il suo valore è stato senza dubbio dimostrato! Completerò immediatamente il suo addestramento da Maestro. La prego di consegnarmi il bastone affinché possa esaminarlo più da vicino.}{Sì... sì... Il suo valore è stato senza dubbio dimostrato! Completerò immediatamente il suo addestramento da Maestro. La prego di consegnarmi il bastone affinché possa esaminarlo più da vicino.}{}{}{}{}
+{128}{Eccovi servito, "Maestro".}{}{5}{}{137}{in 2020}
+{129}{[con scherno] Sono all'altezza, ora? Si sbrighi con il mio addestramento, vecchio.}{}{5}{}{137}{re -10, in 2020}
+{130}{Al diavolo l'addestramento... L'unica cosa che desidero è la tua morte!}{}{5}{}{}{co, fl 100}
+{131}{Prima mi addestrerà. Poi le darò il bastone.}{}{5}{ps 12}{166}{}
+{132}{Ecco... "Maes'ro".}{}{-4}{}{137}{in 2020}
+{133}{[con scherno] Io esse degno adesso? Addestra me ora, vecchio!}{}{-4}{}{137}{re -10, in 2020}
+{134}{Al diavolo addestra... Io solo vuole vede te muore!}{}{-4}{}{}{co, fl 100}
+{135}{Io addestra prima... Poi io dà bastone.}{}{-4}{ps 12}{166}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{Un pezzo davvero squisito. Sarà senz'altro il mio bene più prezioso. Um, ora... io, uh... Ehem... Per aver dimostrato sia la vostra dedizione sia la vostra idoneità all'arte, porto a termine il vostro addestramento e vi conferisco il titolo di Maestro nell'Individuare Trappole. .....Ecco, il nostro accordo è compiuto.}{Un pezzo davvero squisito. Sarà senz'altro il mio bene più prezioso. Um, ora... io, uh... Ehem... Per aver dimostrato sia la vostra dedizione sia la vostra idoneità all'arte, porto a termine il vostro addestramento e vi conferisco il titolo di Maestro nell'Individuare Trappole. .....Ecco, il nostro accordo è compiuto.}{}{}{}{tr7 3, rq2167}
+{138}{Vi ringrazio e mi congedo ora dalla vostra presenza.}{}{5}{}{0}{}
+{139}{Bene! Ora è giunto il momento che moriate per la vostra insolenza!}{}{5}{}{}{co, fl 100}
+{140}{Grazzie. Io va adesso. Ciao!}{}{-4}{}{0}{}
+{141}{Bene! Ora essere tempo tu muore! Uomo maleducato!}{}{-4}{}{}{co, fl 100}
+{142}{E:}{}{1}{}{0}{}
+{143}{Bah! Che insolenza! Non posso credere di aver sprecato fiato con voi! Sparite dalla mia presenza finché non sarete almeno abile quanto un Esperto nell'individuare trappole!}{Bah! Che insolenza! Non posso credere di aver sprecato fiato con voi! Sparite dalla mia presenza finché non sarete almeno abile quanto un Esperto nell'individuare trappole!}{}{}{}{}
+{144}{Non sarò un esperto nell'individuare trappole, ma scommetto di potervi uccidere!}{}{5}{}{}{co, fl 100}
+{145}{Forse io no Esperto, ma io pensa che io può ammazzare te!}{}{-4}{}{}{co, fl 100}
+{146}{E:}{}{1}{}{0}{}
+{147}{Bah! Che insolenza! Non posso credere di aver sprecato fiato con voi! Sparite dalla mia presenza finché non avrete sufficiente abilità per qualificarvi all'addestramento da Maestro!}{Bah! Che insolenza! Non posso credere di aver sprecato fiato con voi! Sparite dalla mia presenza finché non avrete sufficiente abilità per qualificarvi all'addestramento da Maestro!}{}{}{}{}
+{148}{Ogni respiro che fate è sprecato! Permettetemi di rimediare...}{}{5}{}{}{co, fl 100}
+{149}{Tu parla e spreca fiato! Forse io fa che tu no parla più...}{}{-4}{}{}{co, fl 100}
+{150}{E:}{}{1}{}{0}{}
+{151}{Lei possiede il bastone di K'an T'au!?! [è visibilmente scosso] ...ehm... ehm... Non lo credevo possibile!... Ecco! Me lo dia, così che possa esaminarlo nei dettagli. Le conferirò senz'altro il grado di Maestro.}{Lei possiede il bastone di K'an T'au!?! [è visibilmente scosso] ...ehm... ehm... Non lo credevo possibile!... Ecco! Me lo dia, così che possa esaminarlo nei dettagli. Le conferirò senz'altro il grado di Maestro.}{}{}{}{}
+{152}{Ecco. È davvero uno strumento potente.}{}{5}{}{159}{}
+{153}{Penso proprio di no. È evidente che non siete degno del suo potere.}{}{5}{}{}{co, fl 100}
+{154}{Penso che dovrei ricevere prima il mio addestramento. Poi ve lo darò.}{}{5}{ps 12}{166}{}
+{155}{Ecco. Esso avere magia forte...}{}{-4}{}{159}{}
+{156}{No... Io pensa che tu no abbastanza bravo per questo.}{}{-4}{}{}{co, fl 100}
+{157}{Addestra prima. Poi prende bastone.}{}{-4}{ps 12}{166}{}
+{158}{E:}{}{1}{}{0}{}
+{159}{Un pezzo davvero squisito. Sarà senz'altro il mio bene più prezioso. Um, ora... io, uh... Ehem... Per aver fornito prova della vostra padronanza dell'arte, vi conferisco con la presente il titolo di Maestro nell'Individuare Trappole. .....Siete ora mio pari.}{Un pezzo davvero squisito. Sarà senz'altro il mio bene più prezioso. Um, ora... io, uh... Ehem... Per aver fornito prova della vostra padronanza dell'arte, vi conferisco con la presente il titolo di Maestro nell'Individuare Trappole. .....Siete ora mio pari.}{}{}{}{tr7 3, in 2020, rq2167}
+{160}{Vi ringrazio e mi congedo ora dalla vostra presenza.}{}{5}{}{0}{}
+{161}{Suo pari? Vuole dire il suo maestro!}{}{5}{}{}{co, fl 100}
+{162}{Ritengo sia meglio che vi sia un solo Maestro della nostra arte...}{}{5}{}{}{co, fl 100}
+{163}{Grazzie. Io va adesso. Ciao!}{}{-4}{}{0}{}
+{164}{Io pensa che un Mastro basta. Ora che tu muori...}{}{-4}{}{}{co, fl 100}
+{165}{E:}{}{1}{}{0}{}
+{166}{Un accordo alquanto insolito. [Riflette per un momento.] Molto bene... Um, ora... io, uh... Ehem... Per aver fornito prova della vostra padronanza dell'arte, vi conferisco con la presente il titolo di Maestro nell'Individuare Trappole. .....Siete ora mio pari. Orsù... datemi il bastone.}{Un accordo alquanto insolito. [Riflette per un momento.] Molto bene... Um, ora... io, uh... Ehem... Per aver fornito prova della vostra padronanza dell'arte, vi conferisco con la presente il titolo di Maestro nell'Individuare Trappole. .....Siete ora mio pari. Orsù... datemi il bastone.}{}{}{}{tr7 3, rq2167}
+{167}{Ecco il bastone. Mi congederò ora dalla vostra presenza.}{}{5}{}{0}{in 2020}
+{168}{Suo pari? Non finché avrò con me il bastone di K'an T'au.}{}{5}{}{}{co, fl 100}
+{169}{Non sei degno del bastone. Avanti, la morte ti attende...}{}{5}{}{}{co, fl 100}
+{170}{Ecco bastone. Io va ora. Ciao!}{}{-4}{}{0}{in 2020}
+{171}{Io preso bastone. Io esse Mastro. Ora che tu muori...}{}{-4}{}{}{co, fl 100}

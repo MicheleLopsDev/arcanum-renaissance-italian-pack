@@ -1,0 +1,185 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, buon orco. Posso chiedere chi siete?}{}{5}{me 0, re 41}{27}{}
+{3}{Salve, Sogg. Posso disturbarvi un momento?}{}{5}{me 1, re 41}{41}{}
+{4}{Mi scuso, buon orco. Perché parole così aspre?}{}{5}{me 0, re -40}{11}{}
+{5}{Sogg! Ho fatto qualcosa per offendervi?}{}{5}{me 1, re -40}{11}{}
+{7}{Ciao! Chi essere tu?}{}{-4}{me 0}{27}{}
+{8}{Ehi Sogghetto! Parli con me...?}{}{-4}{me 1}{41}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[L'orco vi guarda con rabbia attraverso occhi semichiusi e iniettati di sangue.] Non mi [HIC!] piaci molto, forestiero. Ti suggerisco di [HIC!] lasciarmi in pace e farti gli affari tuoi...}{[L'orco vi guarda con rabbia attraverso occhi semichiusi e iniettati di sangue.] Non mi [HIC!] piaci molto, signorina. Ti suggerisco di [HIC!] lasciarmi in pace e farti gli affari tuoi...}{}{}{}{}
+{12}{Signore! Vi prego! Forse potrei, uh, offrirvi da bere...?}{}{5}{me 0}{23}{re +10}
+{13}{Sogg! Non ricordi? Ti avrei offerto quel drink...}{}{5}{me 1}{23}{re +10}
+{14}{Non tollererò un simile trattamento da parte del ubriacone del villaggio...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{Uh? Chi chiami ubriaco? [L'orco si gira verso di voi, barcollando pesantemente, cercando di mettere a fuoco con gli sputi che volano mentre urla.] Non sono mica ubriaco! So reggere il mio ale quanto [HIC!] chiunque altro. Cerchi [HIC!] guai, forestiero?}{Uh? Chi chiami ubriaco? [L'orco si gira verso di voi, barcollando pesantemente, cercando di mettere a fuoco con gli sputi che volano mentre urla.] Non sono mica ubriaco! So reggere il mio ale quanto [HIC!] chiunque altro. Cerchi [HIC!] guai, signorina?}{}{}{}{}
+{17}{No, affatto. Uh, forse potrei offrirvi da bere?}{}{5}{}{23}{re +10}
+{18}{Avete segnato il vostro destino oggi, ubriacone...}{}{5}{ra -8}{}{co, fl 21}
+{19}{Siete una vergogna per la nostra eredità di orchi, spugna da ale...}{}{5}{ra 8}{}{co, fl 21}
+{20}{E:}{}{5}{}{0}{}
+{21}{[L'orco ruggisce in modo incomprensibile e vi attacca.]}{[L'orco ruggisce in modo incomprensibile e vi attacca.]}{}{}{}{}
+{23}{[La fronte dell'orco si distende e sorride scioccamente.] Ora sì che parli la mia lingua, cumpà! Certo, puoi offrirmi da drink! Non sei un cattivo zotico [HIC!] dopo tutto!}{[La fronte dell'orco si distende e sorride scioccamente.] Ora sì che parli la mia lingua, signorina! Certo, puoi offrirmi da drink! Non sei una cattiva ragazza [HIC!] dopo tutto!}{}{}{}{}
+{24}{Sì, ci arriviamo tra un momento... posso chiedervi chi siete?}{}{5}{me 0}{27}{re +5}
+{25}{Così va meglio, Sogg. Parliamo un momento...}{}{5}{me 1}{41}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Io? [L'orco posa la tazza di ale, gonfiando il petto. In modo patetico.] Io sono Sogg Mead Mug!}{Io? [L'orco posa la tazza di ale, gonfiando il petto. In modo patetico.] Io sono Sogg Mead Mug!}{}{}{}{}
+{28}{Mead Mug? Mi dispiace, è il vostro cognome?}{}{5}{}{35}{}
+{29}{Piacere di conoscervi, Sogg. Posso farvi qualche domanda?}{}{5}{}{41}{}
+{31}{Uh... Mead Mug? È il tuo nome?}{}{-4}{}{35}{}
+{32}{Ciao Sogg! Posso farti qualche domanda?}{}{-4}{}{41}{}
+{33}{E:}{}{1}{}{0}{}
+{35}{Ma certo! Non sai proprio niente [HIC!] dei nomi degli ogre, straniero? I nomi degli ogre dicono com'è la persona, o la famiglia che li porta. [Sogg distoglie lo sguardo, sembrando un po' confuso.] A pensarci bene, forse quello [HIC!] non è il mio vero nome. Però è così che mi chiamano tutti da queste parti...}{Ma certo! Non sai proprio niente [HIC!] dei nomi degli ogre, donna? I nomi degli ogre dicono com'è la persona, o la famiglia che li porta. [Sogg distoglie lo sguardo, sembrando un po' confuso.] A pensarci bene, forse quello [HIC!] non è il mio vero nome. Però è così che mi chiamano tutti da queste parti...}{}{}{}{}
+{36}{K:}{}{1}{}{41}{}
+{37}{E:}{}{1}{}{0}{}
+{41}{Certo. Cosa [HIC!] volete sapere?}{Certo. Cosa [HIC!] volete sapere?}{}{}{}{}
+{42}{Che ci fate qui a Tristi Colline?}{}{5}{}{51}{}
+{43}{Cosa potete dirmi di questo posto?}{}{5}{}{60}{}
+{44}{Sei sicuro di non volerti unire a me, Sogg? Voglio lasciare la città...}{}{5}{lf1 1, ch 9}{68}{jo 0 73}
+{45}{Sei sicuro di non volerti unire a me, Sogg? Voglio lasciare la città...}{}{5}{lf1 1, ch -8}{76}{}
+{46}{Uh... cosa fai a Tristi Colline, Sogghetto?}{}{-4}{}{51}{}
+{47}{Che tu sa de sto posto?}{}{-4}{}{60}{}
+{48}{Forse tu unisciti a me, Sogghetto! Voglio uscire dalla città...!}{}{-4}{lf1 1, ch 9}{68}{jo 0 73}
+{49}{Forse tu unisciti a me, Sogghetto! Voglio uscire dalla città...!}{}{-4}{lf1 1, ch -8}{76}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{Io? Oh, niente di che. Lavoro facendo lavoretti, guadagnando qualche soldino quando ne [HIC!] ho bisogno. Principalmente passo il tempo in questa bella locanda! Vi dico cumpà, [HIC!] sono stato in quasi ogni locanda e taverna di Arcanum, e penso che questa [HIC!] sia la mia preferita!}{Io? Oh, niente di che. Lavoro facendo lavoretti, guadagnando qualche soldino quando ne [HIC!] ho bisogno. Principalmente passo il tempo in questa bella locanda! Vi dico signorina, [HIC!] sono stato in quasi ogni locanda e taverna di Arcanum, e penso che questa [HIC!] sia la mia preferita!}{}{}{}{}
+{52}{Capisco. Cosa mi sapete dire sulle Tristi Colline?}{}{5}{}{60}{}
+{53}{Perché non ti unisci a me? Avrei proprio bisogno della tua competenza in fatto di taverne...}{}{5}{lf1 1, ch 9}{68}{jo 0 73}
+{54}{Perché non ti unisci a me? Avrei proprio bisogno della tua competenza in fatto di taverne...}{}{5}{lf1 1, ch -8}{76}{}
+{55}{Che tu sa de sto posto?}{}{-4}{}{60}{}
+{56}{Forse tu unisciti a me! Andiamo via insieme!}{}{-4}{lf1 1, ch 9}{68}{jo 0 73}
+{57}{Forse tu unisciti a me! Andiamo via insieme!}{}{-4}{lf1 1, ch -8}{76}{}
+{58}{K:}{}{1}{}{41}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Tristi [HIC!] Colline? Non è un brutto posto, un po' noioso... [Oscilla leggermente. Sembra quasi pronto ad addormentarsi.] Non posso andare da nessuna parte adesso, però. Ci sono dei maledetti ladri al ponte che non lasciano uscire nessuno [HIC!] dalla città! Chiedono un pedaggio maledetto, e io non ho soldi...}{Tristi [HIC!] Colline? Non è un brutto posto, un po' noioso... [Oscilla leggermente. Sembra quasi pronto ad addormentarsi.] Non posso andare da nessuna parte adesso, però. Ci sono dei maledetti ladri al ponte che non lasciano uscire nessuno [HIC!] dalla città! Chiedono un pedaggio maledetto, e io non ho soldi...}{}{}{}{lf1 1}
+{61}{Forse dovreste unirvi a me. Cerco di lasciare la città...}{}{5}{ch 9}{68}{jo 0 73}
+{62}{Forse dovreste unirvi a me. Cerco di lasciare la città...}{}{5}{ch -8}{76}{}
+{63}{Forse tu unisciti a me, Sogghetto! Voglio uscire dalla città anche io!}{}{-4}{ch 9}{68}{jo 0 73}
+{64}{Forse tu unisciti a me, Sogghetto! Voglio uscire dalla città anche io!}{}{-4}{ch -8}{76}{}
+{65}{K:}{}{-4}{}{41}{}
+{66}{E:}{}{1}{}{0}{}
+{68}{Vi [HIC!] serve altro?}{Vi [HIC!] serve altro?}{}{}{}{}
+{69}{K:}{}{1}{}{41}{}
+{70}{E:}{}{1}{}{0}{}
+{73}{Certo! Sembra [HIC!] una buona idea! Due teste son meglio di una, [BURP!], anche se una di esse è ubriaca quanto la mia! Ha! Andiamo via di qui!}{Certo! Sembra [HIC!] una buona idea! Due teste son meglio di una, [BURP!], anche se una di esse è ubriaca quanto la mia! Ha! Andiamo via di qui!}{}{}{}{}
+{74}{Bene. Allora andiamo...}{}{5}{}{0}{}
+{75}{Andiamo!}{}{-4}{}{0}{}
+{76}{Uh, non credo proprio, cumpà [HIC!] Senza offesa, ma non sono sicuro, non sono [HIC!] sicuro di non essere convinto che [HIC!] voi siate il tizio giusto da seguire adesso...}{Uh, non credo proprio, signorina [HIC!] Senza offesa, ma non sono sicuro, non sono [HIC!] sicuro di non essere convinto che [HIC!] voi siate la donna giusta da seguire adesso...}{}{}{}{}
+{77}{K:}{}{1}{}{41}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{Come posso [HIC!] aiutarvi?}{Come posso [HIC!] aiutarvi?}{}{}{}{}
+{80}{B:}{}{1}{wa 0}{}{}
+{81}{K:}{}{1}{wa 0}{87}{}
+{82}{Vorrei che facessi una cosa per me, Sogg...}{}{5}{wa 0}{190}{}
+{83}{Serve tu fai qualcosa, Sogghetto...}{}{-4}{wa 0}{190}{}
+{84}{Potete smettere di aspettare adesso, Sogg...}{}{5}{wa 1}{222}{uw 0 208}
+{85}{Tu puoi smettere aspetta, Sogghetto!}{}{-4}{wa 1}{222}{uw 0 208}
+{86}{E:}{}{1}{}{0}{}
+{87}{Cosa ti serve sapere?}{Cosa ti serve sapere?}{}{}{}{}
+{88}{Vorrei sapere qualcosa su di te, Sogg...}{}{5}{}{}{ce}
+{89}{Voglio sapere cose su di te...}{}{-4}{}{}{ce}
+{90}{Cosa sai di questo posto?}{}{5}{ia 1}{241}{}
+{91}{Che tu sai su qui?}{}{-4}{ia 1}{241}{}
+{92}{Cosa sai di questo posto?}{}{5}{ia 21}{245}{}
+{93}{Che tu sai su qui?}{}{-4}{ia 21}{245}{}
+{94}{Cosa sapete di questo posto? [Radice Nera.]}{}{5}{ia 3}{249}{}
+{95}{Cosa sapete di questo posto? [Caladon.]}{}{5}{ia 4}{253}{}
+{96}{Cosa sapete di questo posto? [Dernholm.]}{}{5}{ia 5}{257}{}
+{97}{Cosa sapete di questo posto? [Ashbury.]}{}{5}{ia 8}{261}{}
+{98}{Cosa sapete di questo posto? [Acquachiara.]}{}{5}{ia 10}{265}{}
+{99}{Cosa sapete di questo posto? [Roseborough.]}{}{5}{ia 13}{269}{}
+{100}{Cosa sapete di questo posto? [Isola della Disperazione.]}{}{5}{ia 19}{273}{}
+{101}{Che tu sai su questo posto? [Radice Nera.]}{}{-4}{ia 3}{249}{}
+{102}{Che tu sai su questo posto? [Caladon.]}{}{-4}{ia 4}{253}{}
+{103}{Che tu sai su questo posto? [Dernholm.]}{}{-4}{ia 5}{257}{}
+{104}{Che tu sai su questo posto? [Ashbury.]}{}{-4}{ia 8}{261}{}
+{105}{Che tu sai su questo posto? [Acquachiara.]}{}{-4}{ia 10}{265}{}
+{106}{Che tu sai su questo posto? [Roseborough.]}{}{-4}{ia 13}{269}{}
+{107}{Che tu sai su questo posto? [Isola della Disperazione.]}{}{-4}{ia 19}{273}{}
+{108}{Sogg... sembra che ce l'abbiate con me. C'è qualcosa che posso fare per voi?}{}{5}{re -20}{120}{}
+{109}{Sogghetto! Sei arrabbiato con me! Io faccio qualcosa per te?}{}{-4}{re -20}{120}{}
+{110}{E:}{}{1}{}{0}{}
+{120}{Bene... [HIC!]... di solito non sono uno schizzinoso, ma... [BURP!]... non sono proprio felice di quello che... [HIC!] avete fatto. Certo... non è niente che una bottiglietta di vino non possa aggiustare... [HIC!]...}{Bene... [HIC!]... di solito non sono uno schizzinoso, ma... [BURP!]... non sono proprio felice di quello che... [HIC!] avete fatto. Certo... non è niente che una bottiglietta di vino non possa aggiustare... [HIC!]...}{}{69}{}{}
+{121}{Sogg... dobbiamo davvero comportarci così?}{}{5}{ch 20}{130}{re +20}
+{122}{Naturalmente, amico mio! E ne ho una proprio qui!}{}{5}{in 3608, ch -19}{-11}{re +20}
+{123}{Sono sicuro che ne troveremo un po', Sogg. Ti farò sapere...}{}{5}{ni 3608, ch -19}{133}{}
+{124}{Penso che sia L'ULTIMA cosa di cui avete bisogno, mio caro amico ubriacone. Andiamo...}{}{5}{}{}{re -5, fl 139}
+{125}{Ne ho un po' qui, Sogghetto!}{}{-4}{in 3608, ch -19}{-11}{re +20}
+{126}{Uh... forse io trovo qualcuno per te, Sogghetto!}{}{-4}{ni 3608, ch -19}{133}{}
+{127}{Peccato tu non prendi niente. Andiamo ora...}{}{-4}{}{}{re -5, fl 139}
+{130}{[Sogg sembra arrabbiato, poi il suo volto si apre in un sorriso enorme e scemo.] Hai ragione! Maledetto vino mi ha reso tutto... [HIC!]... sentimentale! Scusa per il disturbo, cumpà..}{[Sogg sembra arrabbiato, poi il suo volto si apre in un sorriso enorme e scemo.] Hai ragione! Maledetto vino mi ha reso tutto... [HIC!]... sentimentale! Scusa per il disturbo, cumpà..}{}{70}{}{}
+{131}{E:}{}{1}{}{0}{}
+{133}{[Prende la bottiglia da voi, scolandola in un solo sorso.] Ahhh! Va molto... [BURP!]... meglio! Sono pronto ad andare... [HIC!]... quando lo siete voi!}{[Prende la bottiglia da voi, scolandola in un solo sorso.] Ahhh! Va molto... [BURP!]... meglio! Sono pronto ad andare... [HIC!]... quando lo siete voi!}{}{71}{}{}
+{134}{Mi chiedevo se ti andrebbe di unirti di nuovo a me.}{}{5}{pa -6612}{222}{jo 0 233}
+{135}{Vuoi unirti a me di nuovo, Sogghetto?}{}{-4}{pa -6612}{222}{jo 0 233}
+{136}{E:}{}{1}{}{0}{}
+{137}{Faresti meglio a... [HIC!]... sbrigarti, prima che vada a cercarlo da solo...}{Faresti meglio a... [HIC!]... sbrigarti, prima che vada a cercarlo da solo...}{}{72}{}{}
+{138}{E:}{}{1}{}{0}{}
+{139}{[Sogg non sembra affatto felice della vostra risposta.] Dite a ME cosa posso e... [BURP!]... non posso bere! [HIC!] Non sopporterò ancora molto tutto questo!}{[Sogg non sembra affatto felice della vostra risposta.] Dite a ME cosa posso e... [BURP!]... non posso bere! [HIC!] Non sopporterò ancora molto tutto questo!}{}{73}{}{}
+{190}{Cosa vorreste [HIC!] che io facessi?}{Cosa vorresti che facessi?}{}{}{}{}
+{191}{Spostati, Sogg...}{}{5}{}{0}{so}
+{192}{Vattene, Sogghetto!}{}{-4}{}{0}{so}
+{193}{Avvicinati, Sogg...}{}{5}{}{0}{sc}
+{194}{Vieni più vicino, Soggy!}{}{-4}{}{0}{sc}
+{195}{Attendete qui, Sogg...}{}{5}{wa 0}{211}{wa}
+{196}{Aspetta qui, Sogghetto!}{}{-4}{wa 0}{211}{wa}
+{197}{Potete smettere di aspettare adesso, Sogg...}{}{5}{wa 1}{222}{uw 0 208}
+{198}{Basta aspettare Sogghetto!}{}{-4}{wa 1}{222}{uw 0 208}
+{199}{Penso che fareste meglio a lasciare il gruppo, Sogg...}{}{5}{}{214}{lv}
+{200}{Voglio te vai via ora!}{}{-4}{}{214}{lv}
+{201}{[Indietro]}{}{1}{}{79}{}
+{208}{Va bene... sono [HIC!] pronto ad andare...}{Va bene... sono [HIC!] pronto ad andare...}{}{}{}{}
+{209}{E:}{}{1}{}{0}{}
+{211}{Certo... [HIC!]. Resterò qui per un po'... a meno che non mi metta a cercare una taverna se ci mettete troppo...}{Certo... [HIC!]. Resterò qui per un po'... a meno che non mi metta a cercare una taverna se ci mettete troppo...}{}{}{}{}
+{212}{E:}{}{1}{}{0}{}
+{214}{Va bene. Forse ci [HIC!] rivedremo, prima o poi. Allora... dove diavolo siamo? Ci sarà una locanda qui intorno da qualche parte...}{Va bene. Forse ci [HIC!] rivedremo, prima o poi. Allora... dove diavolo siamo? Ci sarà una locanda qui intorno da qualche parte...}{}{}{}{lf31 1}
+{215}{E:}{}{1}{}{0}{}
+{217}{Bene! Se non è il mio vecchio [HIC!] cumpà! Vuoi bere qualcosa...?}{Bene! Se non è il mio vecchio [HIC!] cumpà! Vuoi bere qualcosa...?}{}{}{}{}
+{218}{No, Sogg. Mi chiedevo se ti andrebbe di unirti di nuovo a me?}{}{5}{}{222}{jo 0 225}
+{219}{Vuoi unirti a me di nuovo, Sogghetto?}{}{-4}{}{222}{jo 0 225}
+{220}{Sogg... sembra che ce l'abbiate con me. C'è qualcosa che posso fare per voi?}{}{5}{re -20}{120}{}
+{221}{Sogghetto! Sei arrabbiato con me! Io faccio qualcosa per te?}{}{-4}{re -20}{120}{}
+{222}{Ti [HIC!] serve altro?}{Ti [HIC!] serve altro?}{}{}{}{}
+{223}{E:}{}{1}{}{0}{}
+{225}{Certo! Non ho nient'altro da fare... [HIC!] Andiamo via di qui!}{Certo! Non ho nient'altro da fare... [HIC!] Andiamo via di qui!}{}{}{}{lf31 0}
+{226}{E:}{}{1}{}{0}{}
+{228}{Era ora, cumpà! [La testa gli ciondola pesantemente.] Sapete quanto ho aspettato qui? Aspetta un mi'uto... [Si guarda intorno, confuso.] Dove diavolo sono? Maledetta bella taverna, davvero...}{Era ora, signorina! [La testa gli ciondola pesantemente.] Sapete quanto ho aspettato qui? Aspetta un mi'uto... [Si guarda intorno, confuso.] Dove diavolo sono? Maledetta bella taverna, davvero...}{}{}{}{}
+{229}{Mi chiedevo se ti andrebbe di unirti di nuovo a me.}{}{5}{}{222}{jo 0 233}
+{230}{Vuoi unirti a me di nuovo, Sogghetto?}{}{-4}{}{222}{jo 0 233}
+{231}{Sogg... sembra che ce l'abbiate con me. C'è qualcosa che posso fare per voi?}{}{5}{re -20}{120}{}
+{232}{Sogghetto! Sei arrabbiato con me! Io faccio qualcosa per te?}{}{-4}{re -20}{120}{}
+{233}{Sì, immagino. Voglio dire, a patto che tu non mi faccia aspettare [HIC!] in giro tutto il giorno, di nuovo. Andiamo!}{Sì, immagino. Voglio dire, a patto che tu non mi faccia aspettare [HIC!] in giro tutto il giorno, di nuovo. Andiamo!}{}{}{}{}
+{234}{E:}{}{1}{}{0}{}
+{241}{Uh... sembra proprio Tristi [HIC!] Colline! Hanno la locanda più carina qui... la Locanda di Tristi Colline... e la taverna! Non ho mai [HIC!] bevuto ale migliore in tutto Arcanum! Pensa che potremmo fermarci per un goccetto...?}{Uh... sembra proprio Tristi [HIC!] Colline! Hanno la locanda più carina qui... la Locanda di Tristi Colline... e la taverna! Non ho mai [HIC!] bevuto ale migliore in tutto Arcanum! Pensa che potremmo fermarci per un goccetto...?}{}{}{}{}
+{242}{K:}{}{1}{}{190}{}
+{243}{E:}{}{1}{}{0}{}
+{244}{}{}{}{}{}{}
+{245}{Eh? [Strizza gli occhi, barcollando leggermente.] Sembra Tarant. Penso che dovremmo fermarci alla Taverna di Grant... uh, a Kensington, credo. Il vino migliore [HIC!] della città. Oppure c'è sempre quella di Caleb Malloy nel Budello, ma bisogna stare [HIC!] attenti da quelle parti...}{Eh? [Strizza gli occhi, barcollando leggermente.] Sembra Tarant. Penso che dovremmo fermarci alla Taverna di Grant... uh, a Kensington, credo. Il vino migliore [HIC!] della città. Oppure c'è sempre quella di Caleb Malloy nel Budello, ma bisogna stare [HIC!] attenti da quelle parti...}{}{}{}{}
+{246}{K:}{}{1}{}{190}{}
+{247}{E:}{}{1}{}{0}{}
+{248}{}{}{}{}{}{}
+{249}{[BURP!] Uh? Ehi! Questa è Radice Nera! Dobbiamo trovare il Barnacolo Agro, e in fretta! È la taverna migliore di [HIC!] tutta la costa orientale! Piena di vecchi lupi di mare salati e ale più scura dei denti davanti di un orco! Deve essere qui intorno da qualche parte!}{[BURP!] Uh? Ehi! Questa è Radice Nera! Dobbiamo trovare il Barnacolo Agro, e in fretta! È la taverna migliore di [HIC!] tutta la costa orientale! Piena di vecchi lupi di mare salati e ale più scura dei denti davanti di un orco! Deve essere qui intorno da qualche parte!}{}{}{}{}
+{250}{K:}{}{1}{}{190}{}
+{251}{E:}{}{1}{}{0}{}
+{252}{}{}{}{}{}{}
+{253}{[HIC!] Questa è Caladon! Un bel posto, se vi piacciono le città belle e pulite. Io, mi piace un po' di sporco [BURP!]. Però! Da queste parti c'è un bel bar chiamato la Cipolla in Lacrime. Oh, le storie che potrei raccontare [HIC!] su quel posto!}{[HIC!] Questa è Caladon! Un bel posto, se vi piacciono le città belle e pulite. Io, mi piace un po' di sporco [BURP!]. Però! Da queste parti c'è un bel bar chiamato la Cipolla in Lacrime. Oh, le storie che potrei raccontare [HIC!] su quel posto!}{}{}{}{}
+{254}{K:}{}{1}{}{190}{}
+{255}{E:}{}{1}{}{0}{}
+{256}{}{}{}{}{}{}
+{257}{[Sogg sembra svegliarsi, guardandosi intorno confuso.] Eh? Uh... sì! Questo è Dernholm, nel Cumberland. Non è un granché come posto da [BURP!] visitare, ma c'è una grande taverna qui intorno chiamata Il Respiro del Drago. Oh, ho passato [HIC!] molte notti lì al banco, a passare un [HIC!] momento meraviglioso. Certo, credo di essere stato l'unico a ridere... non ci sono molte persone felici da queste parti...}{[Sogg sembra svegliarsi, guardandosi intorno confuso.] Eh? Uh... sì! Questo è Dernholm, nel Cumberland. Non è un granché come posto da [BURP!] visitare, ma c'è una grande taverna qui intorno chiamata Il Respiro del Drago. Oh, ho passato [HIC!] molte notti lì al banco, a passare un [HIC!] momento meraviglioso. Certo, credo di essere stato l'unico a ridere... non ci sono molte persone felici da queste parti...}{}{}{}{}
+{258}{K:}{}{1}{}{190}{}
+{259}{E:}{}{1}{}{0}{}
+{260}{}{}{}{}{}{}
+{261}{Qui? Questa è Ashbury, o no? Non posso dire che mi piaccia poi così [HIC!] tanto, ma c'è una bella tavernetta qui intorno... come si chiamava?... oh! La Taverna del Re Pazzo! È proprio l'ora di bere qualcosa, non è vero...?}{Qui? Questa è Ashbury, o no? Non posso dire che mi piaccia poi così [HIC!] tanto, ma c'è una bella tavernetta qui intorno... come si chiamava?... oh! La Taverna del Re Pazzo! È proprio l'ora di bere qualcosa, non è vero...?}{}{}{}{}
+{262}{K:}{}{1}{}{190}{}
+{263}{E:}{}{1}{}{0}{}
+{264}{}{}{}{}{}{}
+{265}{[BURP!] Cosa so di questo posto? Questa è Acquachiara! Un gruppo di pazzi [HIC!] cacciatori di mostri e tipi religiosi da queste parti, da quello che ricordo. Oh! E il Saloon dell'Anima Assetata è un gran bel posto dove fermarsi a prendere qualcosa [HIC!] per scaldarsi contro il freddo. Faremmo meglio ad andare laggiù subito!}{[BURP!] Cosa so di questo posto? Questa è Acquachiara! Un gruppo di pazzi [HIC!] cacciatori di mostri e tipi religiosi da queste parti, da quello che ricordo. Oh! E il Saloon dell'Anima Assetata è un gran bel posto dove fermarsi a prendere qualcosa [HIC!] per scaldarsi contro il freddo. Faremmo meglio ad andare laggiù subito!}{}{}{}{}
+{266}{K:}{}{1}{}{190}{}
+{267}{E:}{}{1}{}{0}{}
+{268}{}{}{}{}{}{}
+{269}{Uh... er... mhm. [BURP!] Oh, già! Questa è Roseborough! Una specie di vecchia reliquia da queste parti o qualcosa del genere. [HIC!] Non sono mai riuscito a vederla, perché non riuscivo mai a staccarmi da quel bar vicino alla locanda... come si chiamava?... qualcosa di molto elegante e [HIC!] per bene. Aspetto! Lo so! Il Cuore Tre Volte Spezzato! Il barista più gentile del mondo...}{Uh... er... mhm. [BURP!] Oh, già! Questa è Roseborough! Una specie di vecchia reliquia da queste parti o qualcosa del genere. [HIC!] Non sono mai riuscito a vederla, perché non riuscivo mai a staccarmi da quel bar vicino alla locanda... come si chiamava?... qualcosa di molto elegante e [HIC!] per bene. Aspetto! Lo so! Il Cuore Tre Volte Spezzato! Il barista più gentile del mondo...}{}{}{}{}
+{270}{K:}{}{1}{}{190}{}
+{271}{E:}{}{1}{}{0}{}
+{272}{}{}{}{}{}{}
+{273}{[HIC!] Uh... aspetta un minuto... questa è l'Isola della Disperazione, o no? Non posso dire di sapere molto di questo [BURP!] posto. Certo, mi pare di ricordare che un vecchio brontolone ad Acquachiara dicesse che c'è un tizio qui fuori [HIC!] che distilla il liquore più forte di tutto Arcanum! Credo che si chiami Norian, o qualcosa [BURP!] del genere. Di sicuro lo troveremmo se ci provassimo...}{[HIC!] Uh... aspetta un minuto... questa è l'Isola della Disperazione, o no? Non posso dire di sapere molto di questo [BURP!] posto. Certo, mi pare di ricordare che un vecchio brontolone ad Acquachiara dicesse che c'è un tizio qui fuori [HIC!] che distilla il liquore più forte di tutto Arcanum! Credo che si chiami Norian, o qualcosa [BURP!] del genere. Di sicuro lo troveremmo se ci provassimo...}{}{}{}{}
+{274}{K:}{}{1}{}{190}{}
+{275}{E:}{}{1}{}{0}{}

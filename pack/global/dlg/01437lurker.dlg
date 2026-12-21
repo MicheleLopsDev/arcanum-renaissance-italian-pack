@@ -1,0 +1,75 @@
+{1}{Ehi, cosa?}{Ehi, cosa?}{}{}{}{ }
+{2}{Posso chiedere il vostro nome?}{}{5}{re41, qu1039 4, lf1 0, lf2 0, lf3 0}{20}{ }
+{3}{Per caso conoscete un tizio di nome Lukan?}{}{5}{re41, gf2121 1, qb1039 2, lf1 0, lf2 0, lf3 0}{50}{ }
+{4}{Posso chiedere il vostro nome?}{}{5}{re41, qu1062 4, qb1039 2, lf1 0, lf2 0, lf3 0}{120}{ }
+{5}{Posso chiedere il vostro nome?}{}{5}{re-40, qu1039 4, lf1 0, lf2 0, lf3 0}{20}{re+15 }
+{6}{Per caso conoscete un tizio di nome Lukan?}{}{5}{re-40, gf2121 1, qb1039 2, lf1 0, lf2 0, lf3 0}{150}{ }
+{7}{Posso chiedere il vostro nome?}{}{5}{re-40, qu1062 4, qb1039 2, lf1 0, lf2 0, lf3 0}{120}{re+15 }
+{8}{Whurgle?}{}{-4}{ qu1039 4}{130}{ }
+{9}{Conosci tizio Lukee?}{}{-4}{gf2121 1, qb1039 2, qb1033 2}{180}{ }
+{10}{Ughaberg?}{}{-4}{qu1062 4, qb1039 2}{140}{ }
+{11}{Alla fine ho deciso di intraprendere la via del ladro.}{}{5}{lf1 1}{70}{ }
+{12}{Hai qualche informazione per un collega ladro?}{}{5}{lf2 1}{30}{ }
+{13}{Ho rubato il diario di Bates. Hai qualche informazione per me?}{}{5}{lf3 1}{30}{ }
+{14}{Sono io che ho aiutato la signora Pettibone. Avete informazioni?}{}{5}{lf10 1}{30}{ }
+{15}{Io aiuta Lukàn tizio ladro a Cespuglie Colline!}{}{-4}{qu1033 4}{180}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Il mio nome? Ma qui il personaggio importante sei tu, vero, @pcname@? So tutto su di te, proprio tutto. L'individuo che ha tradito Bates! Ah! Congratulazioni, vecchio mio!}{Il mio nome? Ma qui il personaggio importante sei tu, vero, @pcname@? So tutto su di te, proprio tutto. La donna che ha tradito Bates! Ah! Congratulazioni, signora mia!}{}{}{}{ }
+{21}{Devete avermi scambiato per qualcun altro.}{}{5}{}{110}{ }
+{22}{Vedo che la mia fama mi precede.}{}{5}{}{30}{ }
+{29}{Devo andare per la mia strada. Buona giornata.}{}{5}{}{0}{ }
+{30}{Puoi ben dirlo, signore. C'è un tizio che dovresti proprio conoscere. Si chiama Thaddeus Mynor. È il contatto del Mondo Sotterraneo per questa zona.}{Puoi ben dirlo, signora. C'è un tizio che dovresti proprio conoscere. Si chiama Thaddeus Mynor. È il contatto del Mondo Sotterraneo per questa zona.}{}{}{}{ }
+{31}{Il giro clandestino?}{}{5}{}{40}{ }
+{32}{Sotterraneo?}{}{-4}{}{40}{ }
+{40}{È una confederazione piuttosto libera di ladri, ecco cos'è. Ci evita di pestarci i piedi a vicenda sul lavoro. Thaddeus conosce sempre i colpi migliori. Dovresti fargli visita, casa sua è all'angolo tra Westrel South e Quilton Bend. Gli farò sapere di aspettarti.}{È una confederazione piuttosto libera di ladri, ecco cos'è. Ci evita di pestarci i piedi a vicenda sul lavoro. Thaddeus conosce sempre i colpi migliori. Dovresti fargli visita, casa sua è all'angolo tra Westrel South e Quilton Bend. Gli farò sapere di aspettarti.}{}{}{}{ru2153 }
+{41}{Grazie, credo.}{}{5}{}{0}{gf2122 1 }
+{42}{Gorgoglio.}{}{-4}{}{0}{gf2122 1 }
+{50}{[Inizia a ridere in modo incontrollato.] Ah, l'imbecille! Un genio puro, non c'è che dire. Un vostro amico?}{[Inizia a ridere in modo incontrollato.] Ah, l'imbecille! Un genio puro, non c'è che dire. Un vostro amico?}{}{}{}{ }
+{51}{Non proprio. Però ha accennato a un giro clandestino di ladri...}{}{5}{}{60}{ }
+{60}{Davvero, eh? Non ha mai saputo tenere quella boccaccia chiusa. Che c'è allora, eh? Ti senti un ladruncolo, mhm?}{Davvero, eh? Non ha mai saputo tenere quella boccaccia chiusa. Che c'è allora, eh? Ti senti un ladruncolo, mhm?}{}{}{}{ }
+{61}{Non particolarmente. Ma vorrei diventarlo.}{}{5}{}{80}{ }
+{62}{Forse sì, perché lo chiedi?}{}{5}{}{100}{ }
+{63}{Sì, a dire il vero sì.}{}{5}{}{70}{ }
+{64}{Eh?}{}{-4}{}{70}{ }
+{70}{Beh, allora devi fare la conoscenza di un brav'uomo di nome Thaddeus Mynor. È il contatto della Mala per questa zona.}{Beh, allora devi fare la conoscenza di un brav'uomo di nome Thaddeus Mynor. È il contatto della Mala per questa zona.}{}{}{}{ }
+{71}{Il giro clandestino?}{}{5}{}{40}{ }
+{72}{Sotterraneo?}{}{-4}{}{40}{ }
+{80}{Ne hai la certezza, o stai solo giocherellando con l'idea della vita affascinante del ladro?}{Ne hai la certezza, o stai solo giocherellando con l'idea della vita affascinante del ladro?}{}{}{}{ }
+{81}{Ne sono certo.}{}{5}{}{70}{ }
+{82}{Dovrò rifletterci ancora un po'.}{}{5}{}{90}{lf1 1 }
+{90}{Eh, eh. Lo immaginavo. Beh, se mai ti decidessi, dovresti venirmi a cercare, sì sì.}{Eh, eh. Lo immaginavo. Beh, se mai ti decidessi, dovresti venirmi a cercare, sì sì.}{}{}{}{ }
+{91}{Lo farò. Buona giornata.}{}{5}{}{0}{ }
+{100}{Ehi, sei tu che fai domande qui, no, compare? Se sei un ladro, potrei avere qualche informazione che ti serve. Allora, sei un ladro o no?}{Ehi, sei tu che fai domande qui, no, signorina? Se sei una ladra, potrei avere qualche informazione che ti serve. Allora, sei una ladra o no?}{}{}{}{ }
+{101}{Sì, sono io.}{}{5}{}{70}{ }
+{102}{Ho finito con questa conversazione. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{110}{Peccato, avevo proprio una bella informazione per chi ha tradito Bates. Se per caso lo incontri, mandalo da queste parti, va bene?}{Peccato, avevo proprio una bella informazione per chi ha tradito Bates. Se per caso la incontri, mandala da queste parti, va bene?}{}{}{}{ }
+{111}{Lo farò. Buona giornata.}{}{5}{}{0}{lf3 1 }
+{112}{D'accordo, ho rubato il diario di Bates. Avete qualche informazione per me?}{}{5}{}{30}{ }
+{120}{Il mio nome non ha importanza, ma tu... tu sei @pcname@, il giovanotto che ha dato una mano alla signora Pettibone, eh?}{Il mio nome non ha importanza, ma tu... tu sei @pcname@, la tipa che ha dato una mano alla signora Pettibone, eh?}{}{}{}{ }
+{121}{Devete avermi scambiato per qualcun altro.}{}{5}{}{210}{ }
+{122}{Vedo che la mia fama mi precede.}{}{5}{}{30}{ }
+{129}{Devo andare per la mia strada. Buona giornata.}{}{5}{}{0}{ }
+{130}{Accidenti! Non ci posso credere che sia tu il tipo che ha fatto fuori il vecchio Bates! Un completo imbecille! Beh, questa poi le batte tutte!}{Accidenti! Non ci posso credere che sia tu il tipo che ha fatto fuori il vecchio Bates! Un completo imbecille! Beh, questa poi le batte tutte!}{}{}{}{ }
+{131}{Urgh?}{}{-4}{}{30}{ }
+{140}{Accidenti! Non ci posso credere che sia tu il tizio che ha aiutato la signora Pettibone! Un perfetto imbecille! Beh, questa poi le batte tutte!}{Accidenti! Non ci posso credere che sia tu la tipa che ha aiutato la signora Pettibone! Una perfetta imbecille! Beh, questa poi le batte tutte!}{}{}{}{ }
+{141}{Urgh?}{}{-4}{}{30}{ }
+{150}{Può darsi di sì, ma può darsi anche di no. [Ti squadra da capo a piedi.] Non credo che tu mi vada a genio, amico.}{Può darsi di sì, ma può darsi anche di no. [Ti squadra da capo a piedi.] Non credo che tu mi vada a genio, signorina.}{}{}{}{ }
+{151}{Imploro umilmente il vostro perdono, signore. Ho solo bisogno di qualche informazione.}{}{5}{}{160}{ }
+{152}{Qualche colpo in testa potrebbe ammorbidire il tuo atteggiamento.}{}{5}{}{170}{ }
+{160}{Sparisci, leccapiedi! A implorare il mio perdono. Bah!}{Sparisci, sgualdrina! A implorare il mio perdono. Bah!}{}{}{}{ }
+{161}{Le mie scuse, messere. Buona giornata.}{}{5}{}{0}{lf4 1 }
+{162}{A dire il vero, credo che preferirei farti implorare pietà, cane!}{}{5}{}{170}{ }
+{170}{Ehi, calma lì. Non c'è bisogno di usare le maniere forti. Stavo solo scherzando con te. Che volevi sapere del vecchio fenomeno senzaspirito, eh?}{Ehi, calma lì. Non c'è bisogno di usare le maniere forti. Stavo solo scherzando con te. Che volevi sapere del vecchio fenomeno senzaspirito, eh?}{}{}{}{ }
+{171}{Ha accennato a un mondo sotterraneo di ladri...}{}{5}{}{60}{ }
+{180}{Si vede che fai parte della cricca del vecchio senzaspirito, eh? Con un po' più di sale in zucca di lui, però. Cosa posso fare per te?}{Si vede che fai parte della cricca del vecchio senzaspirito, eh? Con un po' più di sale in zucca di lui, però. Cosa posso fare per te?}{}{}{}{ }
+{182}{Io intende ladro!!! Tu aiuta me va bene?}{}{-4}{}{30}{ }
+{190}{Ehi, ma guarda chi c'è, il solito leccapiedi! Fila via, codardo.}{Ehi, ma guarda chi c'è, il solito leccapiedi! Fila via, codardo.}{}{}{}{ }
+{191}{Scusate. Buona giornata.}{}{5}{}{0}{ }
+{192}{Avrete vita dura a insultare la gente senza neanche un dente in bocca.}{}{5}{}{170}{ }
+{200}{Ehi, fratello, come vanno gli affari?}{Ehi, sorella, come vanno gli affari?}{}{}{}{ }
+{201}{Sempre un piacere vedere uno dei nostri in giro, eh?}{Sempre un piacere vedere uno dei nostri in giro, eh?}{}{}{}{ }
+{202}{Come vanno gli affari, fratello?}{Come vanno gli affari, sorella?}{}{}{}{ }
+{203}{Statte alla larga dalla legge, eh?}{Statte alla larga dalla legge, eh?}{}{}{}{ }
+{210}{Peccato, avevo proprio una bella informazione per il benefattore della Pettibone. Se per caso lo incontri, mandalo da queste parti, va bene?}{Peccato, avevo proprio una bella informazione per il benefattore della Pettibone. Se per caso la incontri, mandala da queste parti, va bene?}{}{}{}{ }
+{211}{Lo farò. Buona giornata.}{}{5}{}{0}{lf10 1 }
+{212}{D'accordo, ho aiutato la signora Pettibone. Avete qualche informazione?}{}{5}{}{30}{ }

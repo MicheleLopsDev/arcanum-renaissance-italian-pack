@@ -1,0 +1,44 @@
+{1}{Come possiamo aiutarvi oggi qui all'Ufficio Telegrafico di Tarant?}{Come possiamo aiutarvi oggi qui all'Ufficio Telegrafico di Tarant?}{}{}{}{}
+{2}{Ha un telegramma per Virgilio?}{}{5}{ru2146, lf1 0}{10}{}
+{3}{Tu avevi telegra... telegramma per Voigil?}{}{-4}{ru2146, lf1 0}{10}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{[Sposta alcune carte.] Sì, in effetti ce l'abbiamo. Saranno 2 monete.}{[Sposta alcune carte.] Sì, in effetti ce l'abbiamo. Saranno 2 monete.}{}{}{}{}
+{11}{Va bene, ecco qua. [Gli dai le monete.]}{}{5}{$$2}{0}{lf1 1, $$-2, in-5230, fl 20}
+{12}{Va bene. [Gli dai le monete.]}{}{-4}{$$2}{0}{lf1 1, $$-2, in-5230, fl 20}
+{13}{Sono un bel po' a corto di questa cifra.}{}{5}{$$-2}{0}{fl 30}
+{14}{Io non ce l'ha.}{}{-4}{$$-2}{0}{fl 30}
+{19}{E:}{}{1}{}{0}{}
+{20}{Grazie, tornate presto. [Ti porge il telegramma.]}{Grazie, tornate presto. [Ti porge il telegramma.]}{}{}{}{}
+{30}{Per favore, tornate quando potrete pagare il telegramma. Buona giornata.}{Per favore, tornate quando potrete pagare il telegramma. Buona giornata.}{}{}{}{}
+{40}{Cosa potreste volere dall'Ufficio Telegrafico? Sono certo di non avere nulla per qualcuno della vostra... classe.}{Cosa potreste volere dall'Ufficio Telegrafico? Sono certo di non avere nulla per qualcuno della vostra... classe.}{}{}{}{}
+{41}{Ha un telegramma per Virgilio?}{}{5}{ru2146, lf1 0, ch-12}{49}{}
+{42}{Tu avevi telegra... telegramma per Voigil?}{}{-4}{ru2146, lf1 0}{49}{}
+{43}{In verità sì. Sono qui per ritirare un telegramma per Virgilio.}{}{5}{ru2146, lf1 0, ch12}{70}{re50}
+{44}{Potrei avere qualcosa per te: un bel calcio ben assestato in testa.}{}{5}{}{80}{re-10}
+{48}{E:}{}{1}{}{0}{}
+{49}{[Sposta alcune carte e ti guarda con sospetto.] Sorprendentemente, sì. Saranno 4 monete.}{[Sposta alcune carte e ti guarda con sospetto.] Sorprendentemente, sì. Saranno 4 monete.}{}{}{}{}
+{50}{Va bene, ecco qua. [Gli dai le monete.]}{}{5}{$$4}{0}{lf1 1, $$-4, in-5230, fl 59}
+{51}{Va bene. [Gli dai le monete.]}{}{-4}{$$4}{0}{lf1 1, $$-4, in-5230, fl 59}
+{52}{Sono un bel po' a corto di questa cifra.}{}{5}{}{0}{fl 69}
+{53}{Io non ce l'ha.}{}{-4}{}{0}{fl 69}
+{58}{E:}{}{1}{}{0}{}
+{59}{Tieni, prendilo. [Ti lancia il telegramma contro.] E ora vattene, per favore.}{Tieni, prendilo. [Ti lancia il telegramma contro.] E ora vattene, per favore.}{}{}{}{}
+{69}{Perché state perdendo il mio tempo, allora? Avrei dovuto immaginare che foste un nullatenente.}{Perché state perdendo il mio tempo, allora? Avrei dovuto immaginare che foste un nullatenente.}{}{}{}{}
+{70}{Oh, mi scusi tanto, signore. L'avevo scambiato per una persona delle classi inferiori. Spero possiate perdonare la mia impertinenza. [Sposta alcune carte.] Sì, sì, ecco il vostro telegramma. Il costo è... beh, tieni, prendilo. Ancora una volta, mi scuso per la mia scortesia.}{Oh, mi scusi tanto, signora. L'avevo scambiata per una persona delle classi inferiori. Spero possiate perdonare la mia impertinenza. [Sposta alcune carte.] Sì, sì, ecco il vostro telegramma. Il costo è... beh, tieni, prendilo. Ancora una volta, mi scuso per la mia scortesia.}{}{}{}{in-5230}
+{71}{Grazie.}{}{5}{}{0}{fl 75}
+{75}{Grazie, tornate presto.}{Grazie, tornate presto.}{}{}{}{}
+{80}{Non trovo affatto divertente ciò che passa per umorismo tra voi villani. Vi consiglio di andarvene.}{Non trovo affatto divertente ciò che passa per umorismo tra voi villani. Vi consiglio di andarvene.}{}{}{}{}
+{81}{Dopo aver ritirato un telegramma per Virgilio.}{}{5}{ru2146, lf1 0}{90}{}
+{82}{Dopo aver posto fine alla tua misera vita.}{}{5}{}{0}{fl 85 ,co}
+{84}{E:}{}{5}{}{0}{}
+{85}{Guardie!}{Guardie!}{}{}{}{}
+{90}{[Sposta alcune carte e ti guarda con sospetto.] Ne ho uno per Virgilio. Vi costerà 8 monete.}{[Sposta alcune carte e ti guarda con sospetto.] Ne ho uno per Virgilio. Vi costerà 8 monete.}{}{}{}{}
+{91}{D'accordo, ecco qua. [Gli dai le monete.]}{}{5}{$$8}{0}{lf1 1, $$-8, in-5230, fl 59}
+{92}{Sono un bel po' a corto di questa cifra.}{}{5}{}{0}{fl 69}
+{93}{È ridicolo!}{}{5}{}{100}{}
+{99}{E:}{}{5}{}{0}{}
+{100}{Forse in futuro baderete alle vostre maniere se volete pagare un prezzo ragionevole per i telegrammi nel MIO ufficio.}{Forse in futuro baderete alle vostre maniere se volete pagare un prezzo ragionevole per i telegrammi nel MIO ufficio.}{}{}{}{}
+{101}{D'accordo, ecco qua. [Gli dai le monete.]}{}{5}{$$8}{0}{lf1 1, $$-8, in-5230, fl 59}
+{102}{Sono un bel po' a corto di questa cifra.}{}{5}{}{0}{fl 69}
+{103}{Mi sono stancato di te. Adesso morirai.}{}{5}{}{0}{fl 85 ,co}
+{109}{E:}{}{5}{}{0}{}

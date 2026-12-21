@@ -1,0 +1,13 @@
+{1}{[Quest'uomo ti parla a bassa voce.] Bello vedere che ce l'hai fatta. Sono Vernon...}{[Quest'uomo ti parla a bassa voce.] Bello vedere che ce l'hai fatta. Sono Vernon...}{}{}{}{}
+{2}{Salve. Cosa devo fare adesso?}{}{5}{}{5}{}
+{3}{Cosa io fare ora?}{}{-4}{}{5}{}
+{5}{Ecco, prendi questo. [Ti porge una chiave.] Ti servirà per aprire la porta sul retro delle cucine...}{Ecco, prendi questo. [Ti porge una chiave.] Ti servirà per aprire la porta sul retro delle cucine...}{}{}{}{in -4425}
+{6}{Dove porta la porta?}{}{5}{}{9}{}
+{7}{Cosa dietro porta?}{}{-4}{}{9}{}
+{9}{Conduce a un corridoio. Da quel corridoio dovrai trovare una via per andare più a fondo nel castello...}{Conduce a un corridoio. Da quel corridoio dovrai trovare una via per andare più a fondo nel castello...}{}{}{}{}
+{10}{D'accordo. Altri consigli finali?}{}{5}{}{13}{}
+{11}{Uh... va bene. Altro?}{}{-4}{}{13}{}
+{13}{Stai solo attento. Se desti i sospetti delle guardie, ti uccideranno a vista. Una volta trovate le stanze del Re, sai cosa fare. Fatto il lavoro, sarai solo fino al tuo ritorno a Tarant.}{Stai solo attento. Se desti i sospetti delle guardie, ti uccideranno a vista. Una volta trovate le stanze del Re, sai cosa fare. Fatto il lavoro, sarai solo fino al tuo ritorno a Tarant.}{}{}{}{}
+{14}{Bene. Buona giornata a voi, signore...}{}{5}{}{}{lf1 1, fl 17}
+{15}{Va bene, Vernon! Vado ora...}{}{-4}{}{}{lf1 1, fl 17}
+{17}{Sei l'uomo più coraggioso che abbia mai conosciuto. Che gli dèi siano con te...}{Sei la donna più coraggiosa che abbia mai conosciuta. Che gli dèi siano con te...}{}{}{}{}

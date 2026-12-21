@@ -1,0 +1,52 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{15}{lf1 1 }
+{3}{Scusate, stavate parlando con me?}{}{5}{re-40, ch10}{40}{re50 }
+{4}{La prego, perdoni la mia presenza, signore. Non intendo offenderla.}{}{5}{re-40, ch-9}{50}{re41 }
+{5}{Parlami di nuovo in quel modo e te ne pentirai amaramente.}{}{5}{re-40, sk2 12}{55}{ }
+{7}{W:}{}{-4}{lf1 0}{15}{lf1 1 }
+{8}{K:}{}{1}{lf1 1}{45}{ }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Mi chiamo Bernard. Lavoro qui al porto... per quel poco lavoro che c'è.}{Mi chiamo Bernard. Lavoro qui al porto... per quel poco lavoro che c'è.}{}{}{}{ }
+{16}{C'è qualche lavoro per me da queste parti?}{}{5}{}{25}{ }
+{17}{Avete visto la principessa, di recente?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{18}{Tu avere lavoro?}{}{-4}{}{25}{ }
+{19}{Bernard? Siete il figlio di Archibald?}{}{5}{gf2618 1, lf10 0}{60}{lf10 1 }
+{24}{E:}{}{1}{}{0}{ }
+{25}{Siete ammattito, buon uomo? Guardatevi intorno. Dernholm sta morendo. Non c'è abbastanza lavoro qui per i cittadini, figuriamoci per un vagabondo...}{Siete ammattita, buona donna? Guardatevi intorno. Dernholm sta morendo. Non c'è abbastanza lavoro qui per i cittadini, figuriamoci per una vagabonda...}{}{}{}{ }
+{26}{Capisco. Avete visto la principessa in giro, di recente?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{29}{E:}{}{1}{}{0}{ }
+{30}{Non da quando è salita sulla nave, quant'era... oh, circa un mese fa. Avevo detto al capitano che era un pazzo a tentare di salpare con quel tempo, ma qualcuno dà mai retta al vecchio Bernard?}{Non da quando è salita sulla nave, quant'era... oh, circa un mese fa. Avevo detto al capitano che era un pazzo a tentare di salpare con quel tempo, ma qualcuno dà mai retta al vecchio Bernard?}{}{}{}{ }
+{31}{Il tempo era davvero così brutto?}{}{5}{}{35}{ }
+{34}{E:}{}{1}{}{0}{ }
+{35}{Il peggiore che avessi visto da un'eternità, ve lo assicuro. Maledetto sciocco. A quest'ora avrebbe anche dovuto già essere di ritorno da Cumbria. Se il re lo viene a sapere, si scatenerà l'inferno.}{Il peggiore che avessi visto da un'eternità, ve lo assicuro. Maledetto sciocco. A quest'ora avrebbe anche dovuto già essere di ritorno da Cumbria. Se il re lo viene a sapere, si scatenerà l'inferno.}{}{}{}{ }
+{36}{Grazie per il vostro tempo. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{40}{Oh, perdonatemi, signore. Vi avevo scambiato per un qualche vagabondo di infima risma, davvero. Cosa posso fare per voi?}{Oh, perdonatemi, signora. Vi avevo scambiata per una poco di buono, davvero. Cosa posso fare per voi?}{}{}{}{ }
+{41}{Posso chiedervi chi siete?}{}{5}{lf1 0}{15}{lf1 1 }
+{42}{K:}{}{5}{lf1 1}{45}{ }
+{44}{E:}{}{1}{}{0}{ }
+{45}{Certo, cosa volete sapere?}{Certo, cosa volete sapere?}{}{}{}{ }
+{46}{Avete visto la principessa in giro, di recente?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{47}{C'è qualche lavoro da queste parti?}{}{5}{}{25}{ }
+{48}{Siete il figlio di Archibald?}{}{5}{gf2618 1, lf10 0}{60}{lf10 1 }
+{49}{E:}{}{1}{}{0}{ }
+{50}{Beh, suppongo che siate una brava persona. Cosa posso fare per voi?}{Beh, suppongo che siate una brava persona. Cosa posso fare per voi?}{}{}{}{ }
+{51}{Avete visto la principessa in giro, di recente?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{52}{C'è qualche lavoro da queste parti?}{}{5}{}{25}{ }
+{54}{E:}{}{1}{}{0}{ }
+{55}{Ah! Mi piace la vostra tempra, davvero. Cosa posso fare per voi?}{Ah! Mi piace la vostra tempra, davvero. Cosa posso fare per voi?}{}{}{}{ }
+{56}{Avete visto la principessa in giro, di recente?}{}{5}{qa1001 1, qb1001 4}{30}{ }
+{57}{C'è qualche lavoro da queste parti?}{}{5}{}{25}{ }
+{59}{E:}{}{1}{}{0}{ }
+{60}{Sì... perché lo chiedete?}{Sì... perché lo chiedete?}{}{}{}{ }
+{61}{Gladys pensa che vostro padre possa sapere qualcosa riguardo a un anello.}{}{5}{}{70}{ }
+{62}{L'ho ucciso. Ho pensato che vi avrebbe fatto piacere saperlo.}{}{5}{gf2621 1}{0}{fl 110 ,co}
+{70}{Non di nuovo questa storia! Ogni mese circa trova qualcuno da mandare qui a cercare di farsi dare quell'anello da mio padre! È davvero estenuante. Sembrano due ragazzini per come si comportano!}{Non di nuovo questa storia! Ogni mese circa trova qualcuno da mandare qui a cercare di farsi dare quell'anello da mio padre! È davvero estenuante. Sembrano due ragazzini per come si comportano!}{}{}{}{ }
+{71}{Che intendi?}{}{5}{}{80}{ }
+{80}{Mia sorella e il figlio di Gladys erano fidanzati e dovevano sposarsi una ventina d'anni fa. Poi arrivò la peste... [scuote tristemente il capo] ...morirono entrambi, insieme al marito di Gladys. L'anello che vi ha mandato a cercare era l'anello di fidanzamento che suo figlio aveva regalato a mia sorella.}{Mia sorella e il figlio di Gladys erano fidanzati e dovevano sposarsi una ventina d'anni fa. Poi arrivò la peste... [scuote tristemente il capo] ...morirono entrambi, insieme al marito di Gladys. L'anello che vi ha mandato a cercare era l'anello di fidanzamento che suo figlio aveva regalato a mia sorella.}{}{}{}{ }
+{81}{Allora perché dice che è stato rubato?}{}{5}{}{90}{ }
+{90}{Non lo so. È una specie di gioco perverso a cui si dedicano da dieci anni a questa parte. Lei trova qualcuno da mandare a cercare l'anello, mio padre gli urla contro e lo caccia via. È praticamente l'unico contatto che entrambi abbiano con il mondo esterno.}{Non lo so. È una specie di gioco perverso a cui si dedicano da dieci anni a questa parte. Lei trova qualcuno da mandare a cercare l'anello, mio padre gli urla contro e lo caccia via. È praticamente l'unico contatto che entrambi abbiano con il mondo esterno.}{}{}{}{ }
+{91}{Avete provato a farli ragionare?}{}{5}{}{100}{ }
+{100}{Sì, ma ho rinunciato con loro tanto tempo fa. Mio padre non ne vuole sentir parlare da me. Sta solo lì seduto ad aspettare il prossimo sprovveduto che viene a chiedere dell'anello per potergli urlare contro.}{Sì, ma ho rinunciato con loro tanto tempo fa. Mio padre non ne vuole sentir parlare da me. Sta solo lì seduto ad aspettare il prossimo sprovveduto, o la prossima donna nel vostro caso, che viene a chiedere dell'anello per poterle urlare contro.}{}{}{}{gf2619 1 }
+{101}{K:}{}{5}{}{45}{ }
+{109}{Capisco. Grazie per il vostro tempo.}{}{5}{}{0}{ }
+{110}{Aaaaagh! Vi ammazzo!}{Aaaaagh! Vi ammazzo!}{}{}{}{ }

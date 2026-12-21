@@ -1,0 +1,30 @@
+{1}{Psst... Ehi amico... devo parlarti un momento.}{Psst... Ehi signora... devo parlarti un momento.}{}{}{}{}
+{2}{Sì? Cosa posso fare per te?}{}{5}{}{5}{}
+{3}{E:}{}{1}{}{-4}{}
+{4}{Che tu voi?}{}{-4}{}{5}{}
+{5}{L'Underground ha bisogno di te. Sei ancora leale nei nostri confronti?}{L'Underground ha bisogno di te. Sei ancora leale nei nostri confronti?}{}{}{}{}
+{6}{Lo sono. Cosa vuoi che faccia?}{}{5}{}{16}{}
+{7}{Underground?}{}{5}{}{10}{}
+{8}{Sì. Io sono. Che vuoi che faccio?}{}{-4}{}{16}{}
+{9}{Un'erground?}{}{-4}{}{10}{}
+{10}{..."Ladri"...}{..."Ladri"...}{}{}{}{}
+{11}{Oh! Sì... Cosa vuoi che faccia?}{}{5}{}{16}{}
+{12}{Non sono sicuro di seguirti...}{}{5}{}{-4}{lf 15 1, fl 15}
+{13}{Uh... Sì! Che vuoi che faccio?}{}{-4}{}{16}{}
+{14}{Uh... Cosa?}{}{-4}{}{-4}{lf 15 1, fl 15}
+{15}{Devo essere stato disinformato. Le mie scuse per l'interruzione.}{Devo essere stato disinformato. Le mie scuse per l'interruzione.}{}{}{}{}
+{16}{Ho un pacco che deve essere consegnato. Non vogliamo che passi per i canali ufficiali... Sei disponibile per l'incarico?}{Ho un pacco che deve essere consegnato. Non vogliamo che passi per i canali ufficiali... Sei disponibile per l'incarico?}{}{}{}{qu1121 1}
+{17}{Sì.}{}{5}{}{22}{}
+{18}{Mi dispiace, devo rifiutare.}{}{5}{}{-4}{lf 15 1, fl 21}
+{19}{Sì. Lo faccio.}{}{-4}{}{22}{}
+{20}{No. Io non posso fa' adesso.}{}{-4}{}{-4}{lf 15 1, fl 21}
+{21}{La tua mancanza di lealtà è stata notata. [si guarda intorno con sospetto] Addio.}{La tua mancanza di lealtà è stata notata. [si guarda intorno con sospetto] Addio.}{}{}{}{}
+{22}{Ecco. Portalo alla signora Morgan. Vive a Roseborough.}{Ecco. Portalo alla signora Morgan. Vive a Roseborough.}{}{}{}{in -5664, qu1121 2}
+{23}{Puoi contare su di me.}{}{5}{}{-4}{lf 15 1, fl 27}
+{24}{Uh... A Roseborough?}{}{5}{}{-4}{lf 15 1, fl 27}
+{25}{Va bene. Lo prendo.}{}{-4}{}{-4}{lf 15 1, fl 27}
+{26}{Uh... Come la trovo?}{}{-4}{}{-4}{lf 15 1, fl 27}
+{27}{Vattene semplicemente a Roseborough. La troverai. Devo andare. Non doppi essere visto in tua compagnia. Addio.}{Vattene semplicemente a Roseborough. La troverai. Devo andare. Non doppi essere visto in tua compagnia. Addio.}{}{}{}{}
+{28}{}{}{}{}{}{}
+{29}{}{}{}{}{}{}
+{30}{}{}{}{}{}{}

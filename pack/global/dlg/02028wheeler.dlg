@@ -1,0 +1,168 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Agitatori sindacali? Che cosa vogliono?}{}{5}{re41, lf1 0}{15}{ }
+{4}{Vi prego, onorevole signore, le mie intenzioni sono innocenti, ve lo assicuro.}{}{5}{re-40}{345}{re+10 }
+{5}{Ho parlato con il signor Babcock.}{}{5}{gf2428 1, gf2429 1, lf2 0}{65}{ }
+{6}{Forse posso dare una mano. Qual è esattamente la situazione qui?}{}{5}{lf3 1, re41}{75}{ }
+{7}{Ci sto riflettendo su questa situazione. Credo di poter aiutare.}{}{5}{lf4 1, re41}{105}{ }
+{8}{Ho deciso di uccidere Throgg per voi.}{}{5}{lf6 1}{515}{qu1144 2 }
+{12}{Batatone? Che cos'è?}{}{-4}{lf1 0}{365}{lf1 1 }
+{13}{Tu dice che tu vuole io uccide Thogg?}{}{-4}{lf1 1}{455}{ }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Gli orchi stanno scioperando di nuovo per avere un sindacato. Non impareranno mai? [Un'espressione di consapevolezza gli attraversa il volto.] Ma questa non è una scusa per mancare di buone maniere, non è vero? [Vi porge la mano da stringere.] Sono il Capitano Wheeler della Guardia di Tarant.}{Gli orchi stanno scioperando di nuovo per avere un sindacato. Non impareranno mai? [Un'espressione di consapevolezza gli attraversa il volto.] Ma questa non è una scusa per mancare di buone maniere, non è vero? [Vi porge la mano da stringere.] Sono il Capitano Wheeler della Guardia di Tarant.}{}{}{}{lf1 1 }
+{16}{Sono @pcname@. Posso chiedere cosa intendete fare qui?}{}{5}{}{25}{ }
+{25}{Se fossi certo che sia possibile farlo senza la perdita di alcuno dei miei uomini, farei irruzione nella fabbrica per sterminarli tutti, maledetti orchi.}{Se fossi certo che sia possibile farlo senza la perdita di alcuno dei miei uomini, farei irruzione nella fabbrica per sterminarli tutti, maledetti orchi.}{}{}{}{ }
+{26}{Stanno semplicemente reagendo alle loro deplorevoli condizioni di lavoro.}{}{5}{ra7}{35}{re-15 }
+{27}{Stanno semplicemente reagendo alle loro deplorevoli condizioni di lavoro.}{}{5}{ra-7}{55}{re-10 }
+{28}{Forse posso dare una mano. Qual è esattamente la situazione qui?}{}{5}{}{75}{ }
+{29}{Ecco cosa succede quando si impiegano bestie prive di senno.}{}{5}{ra-7}{245}{ }
+{34}{Vi auguro fortuna nel risolvere questo dilemma, ma devo andare.}{}{5}{}{0}{lf3 1 }
+{35}{[Vi guarda in modo strano per un istante.] Che io sia dannato se non l'avevo notato prima, ma vi scorre sangue d'orco nelle vene, vero, RAGAZZO?}{[Vi guarda in modo strano per un istante.] Che io sia dannato se non l'avevo notato prima, ma vi scorre sangue d'orco nelle vene, vero, RAGAZZA?}{}{}{}{ }
+{36}{Le mie origini non c'entrano, qui.}{}{5}{}{45}{re+5 }
+{38}{Fareste meglio a tenere a freno la lingua, o il vostro sangue finirà sul pavimento.}{}{5}{}{315}{re-10 }
+{42}{Quindi condannate una persona semplicemente per la sua razza?}{}{5}{}{275}{ }
+{44}{Non ho bisogno di rimanere qui a sentir questo. Buona giornata!}{}{5}{}{0}{lf3 1 }
+{45}{Avete ragione, al momento non ho tempo per discutere di certe cose con voi. Ci sono faccende ben più urgenti da sbrigare. Buona giornata, signore.}{Avete ragione, al momento non ho tempo per discutere di certe cose con voi. Ci sono faccende ben più urgenti da sbrigare. Buona giornata, signora.}{}{}{}{ }
+{46}{Aspettate, forse posso aiutare. Qual è la situazione qui, esattamente?}{}{5}{}{75}{ }
+{54}{Buona giornata, allora.}{}{5}{}{0}{lf3 1 }
+{55}{Ah, capisco, siete uno di quelli, eh? Non ho tempo per voi simpatizzanti degli orchi. Forse vorreste andare a commiserare il "nobile" signor Babcock laggiù. È lui che spiffera sciocchezze alle mie guardie.}{Ah, capisco, siete uno di quelli, eh? Non ho tempo per voi simpatizzanti degli orchi. Forse vorreste andare a commiserare il "nobile" signor Babcock laggiù. È lui che spiffera sciocchezze alle mie guardie.}{}{}{}{gf2429 1 }
+{56}{Ho già parlato con lui.}{}{5}{gf2428 1}{65}{ }
+{57}{Perché mai dovreste suggerire una cosa del genere?}{}{5}{gf2428 0}{225}{ }
+{64}{Forse lo farò. Buona giornata.}{}{5}{}{0}{lf3 1 }
+{65}{Be', sono sicuro che voi due abbiate avuto una piacevole conversazione su come i poveri orchi siano semplicemente incompresi.}{Be', sono sicuro che voi due abbiate avuto una piacevole conversazione su come i poveri orchi siano semplicemente incompresi.}{}{}{}{lf2 1 }
+{66}{A dire il vero, non condividevo le sue idee.}{}{5}{}{235}{ }
+{74}{E:}{}{5}{}{0}{lf3 1 }
+{75}{Gli orchi hanno occupato questa fabbrica e dicono che non se ne andranno finché non sarà permesso loro di formare un sindacato. È il loro maledetto capo, Donn Throgg, il vero problema qui. La maggior parte di questi orchi sa qual è il proprio posto e si comporta di conseguenza. Ma Throgg li sobilla tutti. È troppo intelligente per il suo stesso bene... ironicamente, è proprio il sangue umano ad averlo reso così difficile da gestire.}{Gli orchi hanno occupato questa fabbrica e dicono che non se ne andranno finché non sarà permesso loro di formare un sindacato. È il loro maledetto capo, Donn Throgg, il vero problema qui. La maggior parte di questi orchi sa qual è il proprio posto e si comporta di conseguenza. Ma Throgg li sobilla tutti. È troppo intelligente per il suo stesso bene... ironicamente, è proprio il sangue umano ad averlo reso così difficile da gestire.}{}{}{}{ }
+{76}{Lui è un mezzorco?}{}{5}{}{85}{ }
+{85}{Sì, e invece di far parte della società come il suo sangue gli permetterebbe, si è assunto il compito di fare da paladino degli orchi. Vive con loro, lavora con loro e, in sostanza, si rifiuta di essere trattato come qualcosa di diverso da un orco purosangue. Dobbiamo liberare la società da quelli della sua specie, per il bene di tutti.}{Sì, e invece di far parte della società come il suo sangue gli permetterebbe, si è assunto il compito di fare da paladino degli orchi. Vive con loro, lavora con loro e, in sostanza, si rifiuta di essere trattato come qualcosa di diverso da un orco purosangue. Dobbiamo liberare la società da quelli della sua specie, per il bene di tutti.}{}{}{}{ }
+{86}{Non riuscite ad ammirarlo perché vive secondo i suoi principi?}{}{5}{gf2429 0}{55}{re-10 }
+{87}{Quindi cosa si può fare per mettere fine a questa situazione di stallo?}{}{5}{}{95}{ }
+{95}{Senza mettere in pericolo i miei uomini, l'unica cosa da fare è prenderli per fame.}{Senza mettere in pericolo i miei uomini, l'unica cosa da fare è prenderli per fame.}{}{}{}{ }
+{96}{Forse posso dare una mano.}{}{5}{}{105}{ }
+{105}{Che cosa proponete?}{Che cosa proponete?}{}{}{}{ }
+{106}{Posso entrare laggiù e ucciderlo per voi.}{}{5}{}{115}{ }
+{107}{Forse posso convincerlo ad arrendersi.}{}{5}{}{165}{qu1145 1, lf4 0, lf3 0 }
+{114}{Non so, avete suggerimenti?}{}{5}{}{175}{ }
+{115}{[Vi mette un braccio intorno alle spalle, attirandovi a sé, e inizia a parlarvi a bassa voce, con tono cospiratorio.] Maledizione, dite sul serio? Sarebbe fantastico, ma un tantino suicida, non credete? Voglio dire, un assalto frontale del genere...}{[Vi mette un braccio intorno alle spalle, attirandovi a sé, e inizia a parlarvi a bassa voce, con tono cospiratorio.] Maledizione, dite sul serio? Sarebbe fantastico, ma un tantino suicida, non credete? Voglio dire, un assalto frontale del genere...}{}{}{}{ }
+{116}{Non dovrebbe essere troppo difficile. Ho affrontato di molto peggio.}{}{5}{rp-1025}{145}{qu1144 1 }
+{117}{Non dovrebbe essere troppo difficile. Ho affrontato di molto peggio.}{}{5}{rp1025}{125}{qu1144 1 }
+{118}{Scasserò la serratura sul retro, mi introdurrò di frodo e lo ucciderò di notte.}{}{5}{sk14 15}{155}{qu1144 1 }
+{119}{Potreste avere ragione... forse si potrebbe convincerlo ad arrendersi?}{}{5}{}{165}{lf4 0, lf3 0, qu1145 1 }
+{125}{Ah! Questa è grossa, io... [vi guarda attentamente per un momento] ...ehi! Siete il Macellaio di Acquachiara! [Nota il vostro disagio.] Oh, il vostro segreto è al sicuro con me. Quegli anarchici dell'amore libero si sono meritati quello che hanno avuto, sbandierandolo ai quattro venti e distruggendo le fondamenta della nostra società!}{Ah! Questa è grossa, io... [vi guarda attentamente per un momento] ...ehi! Siete il Macellaio di Acquachiara! [Nota il vostro disagio.] Oh, il vostro segreto è al sicuro con me. Quegli anarchici dell'amore libero si sono meritati quello che hanno avuto, sbandierandolo ai quattro venti e distruggendo le fondamenta della nostra società!}{}{}{}{ }
+{126}{Ehm... grazie?}{}{5}{}{135}{ }
+{135}{Be', allora non dovreste avere problemi con questo lavoretto, eh? Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Ecco, prendetela. Buona fortuna.}{Be', allora non dovreste avere problemi con questo lavoretto, eh? Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Ecco, prendetela. Buona fortuna.}{}{}{}{in-4418 }
+{136}{È praticamente un uomo morto.}{}{5}{}{0}{qu1144 2, lf 4 0, lf 3 0 }
+{145}{Come preferite. Siete un uomo più coraggioso di quanto non sia io, questo è poco ma sicuro.}{Come preferite. Sono sorpreso dalla vostra prodezza di fronte a una morte certa, signora.}{}{}{}{ }
+{146}{Non posso che concordare.}{}{5}{}{195}{qu1144 2, lf 4 0, lf 3 0 }
+{155}{È davvero un'ottima idea! E pensate di riuscirci?}{È davvero un'ottima idea! E pensate di riuscirci?}{}{}{}{ }
+{156}{Certamente. Sarà morto entro mattina.}{}{5}{}{195}{qu1144 2, lf4 0, lf3 0,lf5 1, fl 164}
+{164}{Mi sembra un'ottima idea. A domattina, allora.}{Mi sembra un'ottima idea. A domattina, allora.}{}{}{}{ }
+{165}{Non sarebbe facile... nutre diffidenza nei miei confronti a causa di un "incidente" avvenuto l'ultima volta che queste bestie si sono ribellate. Fummo costretti a crivellarle di colpi per proteggere i cittadini di Tarant. Mh. Forse se gli faceste sapere che i giornalisti sono qui fuori... sì, potrebbe parlare con loro quando si arrende. Questo potrebbe convincerlo...}{Non sarebbe facile... nutre diffidenza nei miei confronti a causa di un "incidente" avvenuto l'ultima volta che queste bestie si sono ribellate. Fummo costretti a crivellarle di colpi per proteggere i cittadini di Tarant. Mh. Forse se gli faceste sapere che i giornalisti sono qui fuori... sì, potrebbe parlare con loro quando si arrende. Questo potrebbe convincerlo...}{}{}{}{ }
+{166}{Ci sono membri della stampa qui fuori?}{}{5}{}{495}{ }
+{175}{A meno che non vogliate entrare lì dentro e ucciderlo al posto mio, non mi viene in mente nulla.}{A meno che non vogliate entrare lì dentro e ucciderlo al posto mio, non mi viene in mente nulla.}{}{}{}{ }
+{176}{Non dovrebbe essere troppo difficile. Ho affrontato di molto peggio.}{}{5}{rp1025}{125}{qu1144 1 }
+{177}{Non dovrebbe essere troppo difficile. Ho affrontato di molto peggio.}{}{5}{rp-1025}{185}{ }
+{178}{Convincerlo ad arrendersi non sarebbe un'opzione migliore?}{}{5}{}{205}{qu1145 1 }
+{184}{Ehm, no grazie. Buona giornata.}{}{5}{}{0}{lf4 1, lf3 0 }
+{185}{Ehi, mi stavo semplicemente facendo una bella risata... [abbassa la voce] ...fate sul serio?}{Ehi, mi stavo semplicemente facendo una bella risata... [abbassa la voce] ...fate sul serio?}{}{}{}{ }
+{186}{Sì. Lo ucciderò per voi.}{}{5}{}{195}{qu1144 2, lf4 0, lf3 0 }
+{187}{No, stavo scherzando. Forse posso convincerlo ad arrendersi?}{}{5}{}{205}{qu1145 1 }
+{194}{No. Devo congedarmi, signore.}{}{5}{}{0}{lf4 1, lf3 0 }
+{195}{Heh. Mi piace il vostro stile, signore. [Vi porge una chiave.] Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Buona fortuna.}{Heh. Mi piace il vostro stile, signora. [Vi porge una chiave.] Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Buona fortuna.}{}{}{}{in-4418 }
+{196}{È praticamente un uomo morto.}{}{5}{}{0}{ }
+{205}{Certamente, ma dubito che starà a sentire. Ecco perché continuiamo ad avere questi problemi, non vuole sentire ragioni. Qualcuno dovrebbe proprio piantargli un proiettile... ma sto divagando. Se siete disposto a provare a persuaderlo, potrebbe valerne la pena.}{Certamente, ma dubito che starà a sentire. Ecco perché continuiamo ad avere questi problemi, non vuole sentire ragioni. Qualcuno dovrebbe proprio piantargli un proiettile... ma sto divagando. Se siete disposto a provare a persuaderlo, potrebbe valerne la pena.}{}{}{}{ }
+{206}{Ci proverò, sapete dirmi qualcosa che possa aiutarmi a convincerlo?}{}{5}{}{215}{ }
+{215}{Non lo so... nutre diffidenza nei miei confronti a causa di un "incidente" avvenuto l'ultima volta che queste bestie si sono ribellate. Fummo costretti a crivellarle di colpi per proteggere i cittadini di Tarant. Mh. Forse se gli faceste sapere che i giornalisti sono qui fuori... sì, potrebbe parlare con loro quando si arrende. Questo potrebbe convincerlo...}{Non lo so... nutre diffidenza nei miei confronti a causa di un "incidente" avvenuto l'ultima volta che queste bestie si sono ribellate. Fummo costretti a crivellarle di colpi per proteggere i cittadini di Tarant. Mh. Forse se gli faceste sapere che i giornalisti sono qui fuori... sì, potrebbe parlare con loro quando si arrende. Questo potrebbe convincerlo...}{}{}{}{ }
+{216}{Ci sono membri della stampa qui fuori?}{}{5}{}{495}{ }
+{225}{Parlate proprio come lui. Non fa che blaterare di "rispetto per tutte le razze"! Balle! L'unica cosa che questi dannati orchi capiscono è la violenza.}{Parlate proprio come lui. Non fa che blaterare di "rispetto per tutte le razze"! Balle! L'unica cosa che questi dannati orchi capiscono è la violenza.}{}{}{}{ }
+{226}{Forse dovrei parlare con lui, allora. Buona giornata.}{}{5}{}{0}{ }
+{227}{Mh. Capisco il vostro punto di vista. Qual è esattamente la situazione qui?}{}{5}{}{75}{ }
+{235}{Naturalmente no! È un maledetto idiota! Non ho alcuna pazienza per quelli della sua genia, ve lo assicuro.}{Naturalmente no! È un maledetto idiota! Non ho alcuna pazienza per quelli della sua genia, ve lo assicuro.}{}{}{}{ }
+{236}{Be', forse posso essere d'aiuto, qui. Qual è la situazione, esattamente?}{}{5}{}{75}{ }
+{245}{Esatto! La maggior parte delle volte sono bestie docili, ma è fin troppo facile aizzarli, come ha fatto di nuovo Throgg.}{Esatto! La maggior parte delle volte sono bestie docili, ma è fin troppo facile aizzarli, come ha fatto di nuovo Throgg.}{}{}{}{ }
+{246}{Throgg?}{}{5}{}{255}{ }
+{255}{Già. Donn Throgg. È il loro capo. È troppo intelligente per il suo stesso bene... ironicamente, è proprio il sangue umano ad averlo reso così difficile da gestire.}{Già. Donn Throgg. È il loro capo. È troppo intelligente per il suo stesso bene... ironicamente, è proprio il sangue umano ad averlo reso così difficile da gestire.}{}{}{}{ }
+{256}{Lui è un mezzorco?}{}{5}{}{265}{ }
+{265}{Sì, e invece di far parte della società come il suo sangue gli permetterebbe, si è assunto il compito di fare da paladino degli orchi. Vive con loro, lavora con loro e, in sostanza, si rifiuta di essere trattato come qualcosa di diverso da un orco purosangue. Dobbiamo liberare la società da quelli della sua specie, per il bene di tutti.}{Sì, e invece di far parte della società come il suo sangue gli permetterebbe, si è assunto il compito di fare da paladino degli orchi. Vive con loro, lavora con loro e, in sostanza, si rifiuta di essere trattato come qualcosa di diverso da un orco purosangue. Dobbiamo liberare la società da quelli della sua specie, per il bene di tutti.}{}{}{}{ }
+{266}{Quindi cosa si può fare per mettere fine a questa situazione di stallo?}{}{5}{}{95}{ }
+{275}{Se sono maledetti mezzorchi, sì che lo so! È gente come voi che aizza queste bestie stupide. Avete un po' di sangue umano in voi che vi rende leggermente più furbi dei purosangue e iniziate a soffiare sul fuoco! Proprio come Throgg, il loro capo!}{Se sono maledetti mezzorchi, sì che lo so! È gente come voi che aizza queste bestie stupide. Avete un po' di sangue umano in voi che vi rende leggermente più furbi dei purosangue e iniziate a soffiare sul fuoco! Proprio come Throgg, il loro capo!}{}{}{}{ }
+{276}{Throgg? Il loro capo è un mezzorco?}{}{5}{}{285}{ }
+{285}{Sì, e invece di far parte della società come il suo sangue gli permetterebbe, si è assunto il compito di fare da paladino degli orchi. Vive con loro, lavora con loro e, in sostanza, si rifiuta di essere trattato come qualcosa di diverso da un orco purosangue. Dobbiamo liberare la società da quelli della sua specie, per il bene di tutti.}{Sì, e invece di far parte della società come il suo sangue gli permetterebbe, si è assunto il compito di fare da paladino degli orchi. Vive con loro, lavora con loro e, in sostanza, si rifiuta di essere trattato come qualcosa di diverso da un orco purosangue. Dobbiamo liberare la società da quelli della sua specie, per il bene di tutti.}{}{}{}{ }
+{286}{Quindi uccidereste anche me?}{}{5}{}{295}{ }
+{287}{Mi offendo per le vostre parole, signore!}{}{5}{}{305}{ }
+{294}{Capisco. Vi auguro una buona giornata.}{}{5}{}{0}{lf4 1, lf3 0 }
+{295}{Fintanto che vi conformerete alle regole della società e resterete al vostro posto.}{Fintanto che vi conformerete alle regole della società e resterete al vostro posto.}{}{}{}{ }
+{296}{Mi offendo per le vostre parole, signore!}{}{5}{}{305}{ }
+{297}{Questa discussione è inutile, ma forse posso aiutarvi.}{}{5}{}{105}{ }
+{304}{Capisco. Vi auguro una buona giornata.}{}{5}{}{0}{lf4 1, lf3 0 }
+{305}{Non me ne importa.}{Non me ne importa.}{}{}{}{ }
+{306}{Questa discussione è inutile, ma forse posso aiutarvi.}{}{5}{}{105}{ }
+{307}{Te ne importerà quando giacerai in una pozza del tuo stesso sangue, cane!}{}{5}{}{0}{fl 344 ,co}
+{314}{Allora me ne vado.}{}{5}{}{0}{lf4 1, lf3 0 }
+{315}{Guardatevi attorno, sciocco, ci sono guardie che costellano la strada. Dubito che persino qualcuno ottuso quanto voi mi attaccherebbe in queste condizioni. Ora, a meno che non abbiate qualcosa di utile da dirmi, levatevi di torno prima che faccia conciare le vostre feste dai miei uomini per mio diletto.}{Guardatevi attorno, sciocco, ci sono guardie che costellano la strada. Dubito che persino qualcuno ottuso quanto voi mi attaccherebbe in queste condizioni. Ora, a meno che non abbiate qualcosa di utile da dirmi, levatevi di torno prima che faccia conciare le vostre feste dai miei uomini per mio diletto.}{}{}{}{ }
+{316}{Vi chiedo scusa, signore. Il mio temperamento ha la meglio su di me.}{}{5}{}{325}{re+5 }
+{317}{Spero che i vostri uomini siano pronti a raschiarvi via dal marciapiede!}{}{5}{}{0}{fl 344 ,co}
+{324}{Buona giornata, allora.}{}{5}{}{0}{lf4 1, lf3 0 }
+{325}{Be', immagino che ci si debba aspettare questo dalla vostra razza.}{Be', immagino che ci si debba aspettare questo dalla vostra razza.}{}{}{}{ }
+{326}{Forse la mia razza potrebbe essere d'aiuto, qui. Qual è la situazione, esattamente?}{}{5}{}{335}{ }
+{334}{Vi ringrazio per la vostra comprensione. Buona giornata.}{}{5}{}{0}{lf4 1, lf3 0 }
+{335}{Forse potrebbe davvero. Condividete una discendenza comune con il loro capo, Donn Throgg.}{Forse potrebbe davvero. Condividete una discendenza comune con il loro capo, Donn Throgg.}{}{}{}{ }
+{336}{Questo Donn Throgg è un mezzorco?}{}{5}{}{285}{ }
+{344}{Mi godrò un mondo a strapparvi il cuore dal petto, cane!}{Mi godrò un mondo a strapparvi il cuore dal petto, sgualdrina!}{}{}{}{ }
+{345}{Come posso esserne certo?}{Come posso esserne certo?}{}{}{}{ }
+{346}{Sono un umile sguattero. Non mi arrogherei mai il diritto di dirvi come pensare.}{}{5}{re50}{355}{ }
+{347}{Non potete. Farò meglio a uccidervi per il semplice gusto di farlo.}{}{5}{}{0}{fl 344 ,co}
+{348}{Sono un umile sguattero. Non mi arrogherei mai il diritto di dirvi come pensare.}{}{5}{re-49}{355}{re50 }
+{355}{Vedo che conoscete il vostro posto. È un bene, molti non accettano l'ordine naturale delle cose. Cosa posso fare per voi?}{Vedo che conoscete il vostro posto. È un bene, molti non accettano l'ordine naturale delle cose. Cosa posso fare per voi?}{}{}{}{ }
+{356}{Che cosa sta succedendo qui?}{}{5}{lf3 0, lf4 0}{15}{ }
+{357}{Qual è la situazione qui, esattamente?}{}{5}{lf3 1}{75}{ }
+{358}{Ci sto riflettendo su questa situazione. Credo di poter aiutare.}{}{5}{lf4 1}{105}{ }
+{365}{Cosa, sei un imbecille? [Vi squadra da capo a piedi.] Sì, direi proprio di sì. Un po'... Gli AGITATORI sono scioperanti, ehm, orchi che non vogliono più lavorare. Dicono di essere trattati in modo ingiusto... ehm, male.}{Cosa, sei un imbecille? [Vi squadra da capo a piedi.] Sì, direi proprio di sì. Un po'... Gli AGITATORI sono scioperanti, ehm, orchi che non vogliono più lavorare. Dicono di essere trattati in modo ingiusto... ehm, male.}{}{}{}{ }
+{366}{Che tu fare per questo?}{}{-4}{}{375}{ }
+{375}{Non so cosa farò, ad essere sincero. Il loro leader, Donn Throgg, è il responsabile di tutto questo. Senza di lui... [sembra gli venga un'idea. Vi cinge le spalle con un braccio e comincia a parlare dolcemente.] È un cattivo elemento. Deve morire. Lo uccidete voi per me?}{Non so cosa farò, ad essere sincero. Il loro leader, Donn Throgg, è il responsabile di tutto questo. Senza di lui... [sembra gli venga un'idea. Vi cinge le spalle con un braccio e comincia a parlare dolcemente.] È un cattivo elemento. Deve morire. Lo uccidete voi per me?}{}{}{}{ }
+{376}{Va bene.}{}{-4}{}{385}{qu1144 2 }
+{377}{Io intelligente. Io parlato lui far arrendere!}{}{-4}{}{395}{qu1145 2 }
+{384}{No. Io vado via.}{}{-4}{}{0}{ }
+{385}{Splendido! Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Ecco, prendetela. Buona fortuna.}{Splendido! Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Ecco, prendetela. Buona fortuna.}{}{}{}{in-4418 }
+{386}{Hurgh.}{}{-4}{}{0}{ }
+{395}{Ah! Questo mi piacerebbe proprio vederlo! Ecco la chiave della porta principale, andate a parlare con il vecchio signor Throgg.}{Ah! Questo mi piacerebbe proprio vederlo! Ecco la chiave della porta principale, andate a parlare con il vecchio signor Throgg.}{}{}{}{in-4418 }
+{396}{Va bene.}{}{-4}{}{0}{ }
+{405}{Allora, è morto?}{Allora, è morto?}{}{}{}{ }
+{406}{Non ancora.}{}{5}{}{415}{ }
+{407}{Io non ucciso lui ancora.}{}{-4}{}{415}{ }
+{415}{Be', forse vi andrebbe di darvi una mossa, eh? Sono stanco di restare impalato qui fuori.}{Be', forse vi andrebbe di darvi una mossa, eh? Sono stanco di restare impalato qui fuori.}{}{}{}{ }
+{416}{D'accordo.}{}{5}{}{0}{ }
+{417}{Va bene.}{}{-4}{}{0}{ }
+{425}{Allora, sta uscendo? L'avete convinto ad arrendersi?}{Allora, sta uscendo? L'avete convinto ad arrendersi?}{}{}{}{ }
+{426}{Non ancora.}{}{5}{gf2441 0, gf2442 0}{415}{ }
+{427}{Io non parlato lui per far arrendere ancora.}{}{-4}{gf2441 0, gf2442 0}{415}{ }
+{428}{Ha detto che non uscirà, e che vi ammazzerà se entrate.}{}{5}{gf2442 1}{505}{qu1145 6 }
+{429}{Sì. Voleva che vi dicessi che sta uscendo pacificamente.}{}{5}{gf2441 1}{525}{qu1145 4, gf2452 1 }
+{435}{Avete fatto una bella chiacchierata con il vecchio Babcock, eh? Vi ha convinto che i poveri orchi hanno bisogno della nostra comprensione?}{Avete fatto una bella chiacchierata con il vecchio Babcock, eh? Vi ha convinto che i poveri orchi hanno bisogno della nostra comprensione?}{}{}{}{ }
+{436}{Lo sto aiutando a porre fine a questa situazione.}{}{5}{}{445}{ }
+{444}{No. Buona giornata.}{}{5}{}{0}{ }
+{445}{Fate come vi pare. Se ne avrò l'occasione, ucciderò Throgg.}{Fate come vi pare. Se ne avrò l'occasione, ucciderò Throgg.}{}{}{}{ }
+{446}{Lo terrò a mente.}{}{5}{}{0}{ }
+{455}{Siete interessati?}{Siete interessati?}{}{}{}{ }
+{456}{Va bene.}{}{-4}{}{385}{qu1144 2 }
+{457}{Io intelligente. Io parlato lui far arrendere!}{}{-4}{}{395}{qu1145 2 }
+{464}{No. Io vado via.}{}{-4}{}{0}{ }
+{465}{Grazie per aver ucciso quel bastardo di Donn Throgg per noi! Avete reso un grande servigio alla città di Tarant!}{Grazie per aver ucciso quel bastardo di Donn Throgg per noi! Avete reso un grande servigio alla città di Tarant!}{}{}{}{qu1144 4 }
+{466}{Oh, non era niente, davvero.}{}{5}{}{0}{gf2432 1 }
+{467}{Essere divertente!}{}{-4}{}{0}{gf2432 1 }
+{475}{Grazie per aver attirato qui fuori quel bastardo di Donn Throgg per noi! Avete reso un grande servigio alla città di Tarant!}{Grazie per aver attirato qui fuori quel bastardo di Donn Throgg per noi! Avete reso un grande servigio alla città di Tarant!}{}{}{}{ }
+{476}{Oh, non era niente, davvero.}{}{5}{}{0}{gf2432 1 }
+{477}{Cosa?! Siete voi il bastardo qui! Mi avete spinto in questa trappola con l'inganno!}{}{5}{}{485}{re-5 }
+{485}{Ah! Ci siete cascato davvero? Pensavo che ci intendessimo. Beh, non ha alcuna importanza, davvero. Che lo abbiate fatto apposta o meno, il lavoro è fatto. Ancora una volta, vi ringrazio.}{Ah! Ci siete cascato davvero? Pensavo che ci intendessimo. Beh, non ha alcuna importanza, davvero. Che lo abbiate fatto apposta o meno, il lavoro è fatto. Ancora una volta, vi ringrazio.}{}{}{}{ }
+{486}{Basta così, sei morto!}{}{5}{}{0}{fl 344 ,co}
+{487}{Prego, suppongo.}{}{5}{}{0}{gf2432 1 }
+{488}{Vi disprezzerò fino al giorno in cui morirò! Addio, SIGNORE!}{}{5}{}{0}{gf2432 1 }
+{495}{Mh? Oh, ehm, sì, naturalmente. Se riuscite a farlo arrendere e a circuirlo, ehm, a convincerlo a uscire pacificamente, possiamo porre fine a questa situazione di stallo. Pacificamente. [Vi porge una chiave.] Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Buona fortuna.}{Mh? Oh, ehm, sì, naturalmente. Se riuscite a farlo arrendere e a circuirlo, ehm, a convincerlo a uscire pacificamente, possiamo porre fine a questa situazione di stallo. Pacificamente. [Vi porge una chiave.] Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Buona fortuna.}{}{}{}{qu1145 2, in-4418 }
+{496}{Grazie.}{}{5}{}{0}{ }
+{505}{Vi andrebbe di ucciderlo per me, allora?}{Vi andrebbe di ucciderlo per me, allora?}{}{}{}{ }
+{506}{Sì, lo vorrei.}{}{5}{}{515}{qu1144 2 }
+{514}{Non sono un assassino. Buona giornata.}{}{5}{}{0}{lf6 1 }
+{515}{Splendido! La città di Tarant vi ringrazia.}{Splendido! La città di Tarant vi ringrazia.}{}{}{}{ }
+{516}{Gli conviene, dopo che ho rischiato la vita per loro.}{}{5}{}{195}{ }
+{525}{Grazie, da qui in poi ce ne occupiamo io e i miei ragazzi.}{Grazie, da qui in poi ce ne occupiamo io e i miei ragazzi.}{}{}{}{ }
+{526}{Non c'è di che.}{}{5}{}{0}{ }
+{530}{Saluti, cittadino!}{Saluti, cittadino!}{}{}{}{ }

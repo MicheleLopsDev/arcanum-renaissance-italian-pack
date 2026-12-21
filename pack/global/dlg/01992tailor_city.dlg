@@ -1,0 +1,64 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{B:}{}{1}{}{33}{}
+{3}{T:9, 11}{}{1}{}{33}{}
+{4}{Che genere di merce trattate qui?}{}{5}{lf1 0}{40}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{lf1 0}{40}{}
+{6}{C:}{}{1}{}{40}{}
+{7}{Vorrebbe addestrarmi per diventare Esperto in persuasione?}{}{5}{tr11 -1}{33}{et11 54}
+{8}{Io vole' esse' Esperto di persuajone.}{}{-4}{tr11 -1}{33}{et11 54}
+{9}{E:}{}{1}{}{0}{}
+{10}{Ah... Lei ha tutta l'aria di essere un uomo di grande maestria magica. È un onore fare la sua conoscenza. Come posso esserle utile quest'oggi, buon signore?}{Ah... Lei ha tutta l'aria di essere una donna di grande maestria magica. È un onore fare la sua conoscenza. Come posso esserle utile quest'oggi, madama?}{}{}{}{}
+{11}{T:9, 11}{}{1}{}{33}{}
+{12}{Che genere di merce trattate qui?}{}{5}{lf1 0}{40}{}
+{13}{Uh... Che c'hai 'qui?}{}{-4}{lf1 0}{40}{}
+{14}{B:}{}{1}{}{33}{}
+{15}{Vorrebbe addestrarmi per diventare Esperto in persuasione?}{}{5}{tr11 -1}{33}{et11 54}
+{16}{Io vole' esse' Esperto di persuajone.}{}{-4}{tr11 -1}{33}{et11 54}
+{17}{E:}{}{1}{}{0}{}
+{18}{È un vero piacere rivederla, @pcname@. La prego, come posso servirla nel modo più efficace durante questa sua visita?}{È un vero piacere rivederla, @pcname@. La prego, come posso servirla nel modo più efficace durante questa sua visita?}{}{}{}{}
+{19}{T:9, 11}{}{1}{}{33}{}
+{20}{B:}{}{1}{}{33}{}
+{21}{C:}{}{1}{}{33}{}
+{22}{Vorrebbe addestrarmi per diventare Esperto in persuasione?}{}{5}{tr11 -1}{33}{et11 54}
+{23}{Io vole' esse' Esperto di persuajone.}{}{-4}{tr11 -1}{33}{et11 54}
+{24}{E:}{}{1}{}{0}{}
+{25}{Ah... Lei ha tutta l'aria di essere un uomo assai erudito. È un onore fare la conoscenza di un così stimato tecnologo. Come posso esserle utile quest'oggi, buon signore?}{Ah... Lei ha tutta l'aria di essere una donna assai erudita. È un onore fare la conoscenza di una così stimata tecnologa. Come posso esserle utile quest'oggi, madama?}{}{}{}{}
+{26}{T:9, 11}{}{1}{}{33}{}
+{27}{Che genere di merce trattate qui?}{}{5}{lf1 0}{40}{}
+{28}{Uh... Che c'hai 'qui?}{}{-4}{lf1 0}{40}{}
+{29}{B:}{}{1}{}{33}{}
+{30}{Vorrebbe addestrarmi per diventare Esperto in persuasione?}{}{5}{tr11 -1}{33}{et11 54}
+{31}{Io vole' esse' Esperto di persuajone.}{}{-4}{tr11 -1}{33}{et11 54}
+{32}{E:}{}{1}{}{0}{}
+{33}{C'è altro in cui possa esserle d'aiuto, signore?}{C'è altro in cui possa esserle d'aiuto, madama?}{}{}{}{}
+{34}{T:9, 11}{}{1}{}{33}{}
+{35}{C:}{}{1}{}{33}{}
+{36}{B:}{}{1}{}{33}{}
+{37}{Vorrebbe addestrarmi per diventare Esperto in persuasione?}{}{5}{tr11 -1}{33}{et11 54}
+{38}{Io vole' esse' Esperto di persuajone.}{}{-4}{tr11 -1}{33}{et11 54}
+{39}{E:}{}{1}{}{0}{}
+{40}{Dispongo degli abiti e degli ornamenti più raffinati che possa trovare ovunque! I nostri completi e le nostre giacche sono tutti cuciti con cura meticolosa e tagliati su misura secondo le ultime tendenze della moda. I nostri gioielli sono finemente realizzati dai più abili artigiani. Siamo qui per soddisfare ogni suo desiderio, signore.}{Dispongo degli abiti e degli ornamenti più raffinati che possa trovare ovunque! I nostri vestiti da sera sono tutti cuciti con cura meticolosa e guarniti secondo l'ultima moda. I nostri gioielli e profumi sono finemente realizzati dai più abili artigiani. Esistiamo per soddisfare ogni suo desiderio, madama.}{}{}{}{}
+{41}{T:9, 11}{}{1}{}{33}{}
+{42}{C:}{}{1}{}{33}{}
+{43}{B:}{}{1}{}{33}{}
+{44}{Vorrebbe addestrarmi per diventare Esperto in persuasione?}{}{5}{tr11 -1}{33}{et11 54}
+{45}{Io vole' esse' Esperto di persuajone.}{}{-4}{tr11 -1}{33}{et11 54}
+{46}{E:}{}{1}{}{0}{}
+{47}{Cosa volete, "signore"?}{Cosa volete, "signora"?}{}{}{}{}
+{48}{T:9, 11}{}{1}{}{33}{}
+{49}{B:}{}{1}{}{33}{}
+{50}{C:}{}{1}{}{33}{}
+{51}{Vorrebbe addestrarmi per diventare Esperto in persuasione?}{}{5}{tr11 -1}{33}{et11 54}
+{52}{Io vole' esse' Esperto di persuajone.}{}{-4}{tr11 -1}{33}{et11 54}
+{53}{E:}{}{1}{}{0}{}
+{54}{Ma certamente, signore. Sono assai versato nell'arte della persuasione. Per la modica somma di 500 monete, sarò ben lieto di addestrarla.}{Ma certamente, madama. Sono assai versato nell'arte della persuasione. Per la modica somma di 500 monete, sarò ben lieto di addestrarla.}{}{}{}{lf1 1}
+{55}{Molto bene. Ecco le 500 monete.}{}{5}{$$500}{60}{}
+{56}{Dovrò prima procurarmi altre monete.}{}{5}{$$-499}{33}{}
+{57}{Ehm... va bene. Ecco monete.}{}{-4}{$$500}{60}{}
+{58}{Ehm... Io prende' più monete.}{}{-4}{$$-499}{33}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{La ringrazio, signore. [Trascorre un po' di tempo a spiegarle e mostrarle le sottigliezze della persuasione.] Da questo momento in poi, lei è un Esperto nell'arte della persuasione. Le porgo le mie congratulazioni. Qualora desiderasse raggiungere la Maestria, cerchi il signor Willoughsby. Possiede una dimora a Tarant, ma si trova spesso a Caladon per affari. Buona giornata, signore.}{La ringrazio, madama. [Trascorre un po' di tempo a spiegarle e mostrarle le sottigliezze della persuasione.] Da questo momento in poi, lei è un'Esperta nell'arte della persuasione. Le porgo le mie congratulazioni. Qualora desiderasse raggiungere la Maestria, cerchi il signor Willoughsby. Possiede una dimora a Tarant, ma si trova spesso a Caladon per affari. Buona giornata, madama.}{}{}{}{$$-500, tr11 2, ru2157}
+{61}{Grazie. Arrivederci.}{}{5}{}{0}{}
+{62}{Uh... Grassie.}{}{-4}{}{0}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{La prego, signore! Desidero restare solo con il mio bicchiere! Buona serata!}{La prego, madama! Questa sera preferisco di gran lunga la compagnia dei miei bicchieri. Non ho alcun bisogno delle sue lusinghe femminili, in questo momento!}{}{}{}{}

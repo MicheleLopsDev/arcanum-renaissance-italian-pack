@@ -1,0 +1,21 @@
+{1}{[Sussurando.] Vi prego! Aiutatemi!}{[Sussurando.] Vi prego! Aiutatemi!}{}{}{}{}
+{2}{Mi mandano gli elfi... che sta succedendo qui?}{}{5}{}{4}{}
+{4}{Questi uomini lucertola mi hanno catturato e intrappolato qui! Non so cosa abbiano in mente di fare con me, ma credo di non volerlo scoprire...}{Questi uomini lucertola mi hanno catturato e intrappolato qui! Non so cosa abbiano in mente di fare con me, ma credo di non volerlo scoprire...}{}{}{}{}
+{5}{C'è stata una battaglia? Avete provocato voi queste creature?}{}{5}{}{7}{}
+{7}{No... stavo semplicemente cacciando quando ci sono piombati addosso. Mi hanno chiamato assassino e traditore... ho cercato di ragionare con loro, ma non volevano sentire ragioni! Mi hanno legato e portato qui... vi prego! Fatemi uscire da questa fossa!}{No... stavo semplicemente cacciando quando ci sono piombati addosso. Mi hanno chiamato assassino e traditore... ho cercato di ragionare con loro, ma non volevano sentire ragioni! Mi hanno legato e portato qui... vi prego! Fatemi uscire da questa fossa!}{}{}{}{}
+{8}{Calmati. Hanno messo delle guardie... che cosa consigli di fare?}{}{5}{}{10}{}
+{10}{Se sei un mago, potresti avere qualche incantesimo per liberarmi. Altrimenti, potresti procurarti una sorta di corda così potrei arrampicarmi fuori di qui, ma dovrai fare qualcosa riguardo alle guardie...}{Se sei un mago, potresti avere qualche incantesimo per liberarmi. Altrimenti, potresti procurarti una sorta di corda così potrei arrampicarmi fuori di qui, ma dovrai fare qualcosa riguardo alle guardie...}{}{}{}{}
+{11}{Forse parlerò con il loro capo per risolvere la questione...}{}{5}{}{13}{}
+{12}{Meno male che ho della corda qui con me adesso...}{}{5}{in 5640}{-6}{}
+{13}{Non lo so... sembrano piuttosto ostili nei confronti di quelli che chiamano "sanguemisto"... chiunque non sia una lucertola come loro. Fate attenzione e muovetevi con cautela...}{Non lo so... sembrano piuttosto ostili nei confronti di quelli che chiamano "sanguemisto"... chiunque non sia una lucertola come loro. Fate attenzione e muovetevi con cautela...}{}{}{}{}
+{14}{Farò così. Resisti... ti farò uscire di lì, vedrai...}{}{5}{}{0}{lf1 1}
+{16}{Eccoti... mi hai portato un po' di corda?}{Eccoti... mi hai portato un po' di corda?}{}{}{}{}
+{17}{No... non ne ho...}{}{5}{ni 5640}{}{fl 21}
+{18}{Sì... ne ho trovata un po'...}{}{5}{in 5640}{-6}{}
+{21}{Sbrigatevi, vi prego! Questi selvaggi mi ammazzeranno! Ne sono sicuro!}{Sbrigatevi, vi prego! Questi selvaggi mi ammazzeranno! Ne sono sicuro!}{}{}{}{}
+{23}{Grazie, ma le guardie sono ancora qui... sbarazzatevi di loro in qualche modo e poi tornate ad aiutarmi a uscire di qui...!}{Grazie, ma le guardie sono ancora qui... sbarazzatevi di loro in qualche modo e poi tornate ad aiutarmi a uscire di qui...!}{}{}{}{}
+{24}{Lo farò...}{}{5}{}{0}{}
+{40}{Grazie mille! E vi siete sbarazzato anche delle guardie! Potete passarmi la corda...?}{Grazie mille! E vi siete sbarazzato anche delle guardie! Potete passarmi la corda...?}{}{}{}{}
+{41}{Tieni...}{}{5}{}{-16}{}
+{43}{Ti ringrazio, straniero. Me ne torno a Qintarra... ti consiglio di fare lo stesso...}{Ti ringrazio, straniero. Me ne torno a Qintarra... ti consiglio di fare lo stesso...}{}{}{}{}
+{44}{Farò proprio così. Buona giornata...}{}{5}{}{-21}{}

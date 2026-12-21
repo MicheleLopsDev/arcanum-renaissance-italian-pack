@@ -1,0 +1,241 @@
+{1}{[Vedi uno spirito davanti a te. È uno scheletro vestito di stracci logori, con un grande cappello nero e una sciabola dall'aspetto sinistro. I suoi occhi brillano di una luce empia.] Arrgghh... chi osa calpestare la mia tomba? Chi cerca di mettere le mani sul mio tesoro? Preparati a morire, lurido caprone terricolo... nessuno guarda il malocchio del vecchio Stringy Pete e sopravvive!}{[Vedi uno spirito davanti a te. È uno scheletro vestito di stracci logori, con un grande cappello nero e una sciabola dall'aspetto sinistro. I suoi occhi brillano di una luce empia.] Arrgghh... chi osa calpestare la mia tomba? Chi cerca di mettere le mani sul mio tesoro? Preparati a morire, lurido caprone terricolo... nessuno guarda il malocchio del vecchio Stringy Pete e sopravvive!}{}{}{}{}
+{2}{Aspetta! Non sono qui per prendere nulla! Voglio solo parlare!}{}{5}{}{9}{}
+{3}{Ehm... quello sarei IO che profano i tuoi patetici resti...}{}{5}{}{216}{}
+{4}{Forse non è il momento adatto. Sarà meglio che me ne vada...}{}{5}{}{}{lf15 1, fl 206}
+{5}{Aspetta, Piedi Puzzolenti! Io deve parlare!}{}{-4}{}{9}{}
+{6}{Io! Io smuovere tue ossa!}{}{-4}{}{216}{}
+{7}{Eh... io deve andare!}{}{-4}{}{}{lf15 1, fl 206}
+{9}{Parlare? Di cosa vorrebbe parlare un pesce di sentina dalle gambe molli come te con il fantasma di Pete il Secco? Solco i mari di Arcanum da più di duecento anni, bevo birra di sangue e rosicchio le ossa di preti e fanciulle! Non ho nessuna voglia di chiacchierare...!}{Parlare? Di cosa vorrebbe parlare un pesce di sentina dalle gambe molli come te con il fantasma di Pete il Secco? Solco i mari di Arcanum da più di duecento anni, bevo birra di sangue e rosicchio le ossa di preti e fanciulle! Non ho nessuna voglia di chiacchierare...!}{}{}{}{}
+{10}{Hai finito di masticare uomini di chiesa, Pete...}{}{5}{}{208}{}
+{11}{Ti prego, dammi solo un momento per spiegare...}{}{5}{}{17}{}
+{12}{Capisco. Allora mi congedo da te...}{}{5}{}{}{lf15 1, fl 206}
+{13}{Io uccide te, Piedi Puzzolenti!}{}{-4}{}{208}{}
+{14}{Aspetta... niente botte! Solo devo s-p-i-e-g-a-r-e...}{}{-4}{}{17}{}
+{15}{Eh... io va via ora...}{}{-4}{}{}{lf15 1, fl 206}
+{17}{Spiegare? Cosa avresti da spiegare, amico mio? Stavi scavando tra le mie ossa cercando il mio tesoro! Per un pirata, è peggio che beccarti a usare mia moglie come esca all'amo!}{Spiegare? Cosa avresti da spiegare, ragazza mia? Stavi scavando tra le mie ossa cercando il mio tesoro! Per un pirata, è peggio che beccarti a usare mia moglie come esca all'amo!}{}{}{}{}
+{18}{Senti, sono qui solo perché ho bisogno della tua barca!}{}{5}{}{25}{}
+{19}{Non c'è dubbio che non servisse ad altro...}{}{5}{}{224}{}
+{20}{Forse dovremmo continuare più tardi...}{}{5}{}{}{lf15 1, fl 206}
+{21}{Piedi Puzzolenti! A me serve barca!}{}{-4}{}{25}{}
+{22}{Tua moglie puzzolente pure lei!}{}{-4}{}{224}{}
+{23}{Io ora vado.}{}{-4}{}{}{lf15 1, fl 206}
+{25}{La mia barca! Mi importava meno di mia moglie che di questa barca! Perché mai, in nome di tutto ciò che è empio, dovrei darti la mia barca? Stai farneticando, e ne ho già le orecchie piene... un'anima tormentata come la mia ha ben poca pazienza per i piagnistei dei vivi...}{La mia barca! Mi importava meno di mia moglie che di questa barca! Perché mai, in nome di tutto ciò che è empio, dovrei darti la mia barca? Stai farneticando, e ne ho già le orecchie piene... un'anima tormentata come la mia ha ben poca pazienza per i piagnistei dei vivi...}{}{}{}{}
+{26}{Non lo sentirai mai più. Sto liberando il mondo dalla tua maledizione...}{}{5}{}{232}{lf14 1}
+{27}{Tormentato? Non ti diverti a essere un fantasma pirata assetato di sangue?}{}{5}{}{32}{}
+{28}{Tu fa arrabbiare me... io pensa che spacca te...}{}{-4}{}{232}{lf14 1}
+{29}{A te non piace essere fantasma pauroso?}{}{-4}{}{32}{}
+{32}{Se mi piace? [Lo spettro sembra un po' sorpreso dalla domanda, e il fuoco nei suoi occhi si affievolisce leggermente.] Sei uscito di senno, compare? Ero il pirata più scorbutico, perfido e assetato di sangue mai vissuto, e nulla di ciò che ho fatto da vivo è paragonabile alle cose che ho visto da morto...}{Se mi piace? [Lo spettro sembra un po' sorpreso dalla domanda, e il fuoco nei suoi occhi si affievolisce leggermente.] Sei uscita di senno, signorina? Ero il pirata più scorbutico, perfido e assetato di sangue mai vissuto, e nulla di ciò che ho fatto da vivo è paragonabile alle cose che ho visto da morto...}{}{}{}{}
+{33}{Non capisco... non VUOI essere qui?}{}{5}{lf1 0}{38}{lf1 1}
+{34}{Cosa hai visto?}{}{5}{lf2 0}{46}{lf2 1}
+{35}{Tu non vuole stare qui, Piedi Puzzolenti?}{}{-4}{lf1 0}{38}{lf1 1}
+{36}{Cosa tu visto?}{}{-4}{lf2 0}{46}{lf2 1}
+{38}{No! Ma non ho scelta! Sono stato maledetto, amico mio, maledetto dal giorno in cui sono morto a solcare i mari per l'eternità, a perseguitare chi pronuncia il mio nome invano, a gettare il terrore nei puri di cuore, a dare gli incubi ai piccini...}{No! Ma non ho scelta! Sono stato maledetto, ragazza mia, maledetto dal giorno in cui sono morto a solcare i mari per l'eternità, a perseguitare chi pronuncia il mio nome invano, a gettare il terrore nei puri di cuore, a dare gli incubi ai piccini...}{}{}{}{ru 2086}
+{39}{Maledetto? Maledetto da chi?}{}{5}{lf3 0}{54}{lf3 1}
+{40}{E che cosa hai visto?}{}{5}{lf2 0}{46}{lf2 1}
+{41}{C'è un modo per spezzare questa maledizione?}{}{5}{lf1 1, lf2 1, lf3 1}{62}{}
+{42}{Chi maledetto te?}{}{-4}{lf3 0}{54}{lf3 1}
+{43}{Che cose tu visto, Puzzone?}{}{-4}{lf2 0}{46}{lf2 1}
+{44}{Come tu togliere maledizione?}{}{-4}{lf1 1, lf2 1, lf3 1}{62}{}
+{46}{Vedo tutte le anime dei morti che camminano su questo mondo, e vedo le anime di tutte le mie vittime, che mi tormentano proprio come io continuo a tormentare i vivi... ed è il loro dolore che provo ogni giorno e ogni notte su questi mari vitrei, e sono i loro occhi morti che mi fissano dalle loro torbide profondità...}{Vedo tutte le anime dei morti che camminano su questo mondo, e vedo le anime di tutte le mie vittime, che mi tormentano proprio come io continuo a tormentare i vivi... ed è il loro dolore che provo ogni giorno e ogni notte su questi mari vitrei, e sono i loro occhi morti che mi fissano dalle loro torbide profondità...}{}{}{}{}
+{47}{Capisco. E chi ti ha maledetto, condannandoti a un simile destino?}{}{5}{lf3 0}{54}{lf3 1}
+{48}{Quindi stai dicendo che non vuoi stare qui...?}{}{5}{lf1 0}{38}{lf1 1}
+{49}{C'è un modo per spezzare questa maledizione?}{}{5}{lf1 1, lf2 1, lf3 1}{62}{}
+{50}{Chi maledetto te?}{}{-4}{lf3 0}{54}{lf3 1}
+{51}{Tu no vuole stare qui?}{}{-4}{lf1 0}{38}{lf1 1}
+{52}{Come tu togliere maledizione?}{}{-4}{lf1 1, lf2 1, lf3 1}{62}{}
+{54}{Mi sono maledetto da solo! Ho versato il sangue di innocenti, profanato luoghi sacri e... la cosa peggiore che abbia mai fatto... ho infranto un giuramento di sangue tra pirati. Anche senza le prime due colpe, mi sono meritato ciò che mi è toccato per colpa dell'ultima. Non dovrei nemmeno definirmi un pirata, dopo quello che ho fatto...}{Mi sono maledetto da solo! Ho versato il sangue di innocenti, profanato luoghi sacri e... la cosa peggiore che abbia mai fatto... ho infranto un giuramento di sangue tra pirati. Anche senza le prime due colpe, mi sono meritato ciò che mi è toccato per colpa dell'ultima. Non dovrei nemmeno definirmi un pirata, dopo le cose che ho fatto...}{}{}{}{}
+{55}{E che genere di cose hai visto?}{}{5}{lf2 0}{46}{lf2 1}
+{56}{Quindi stai dicendo che non vuoi stare qui...?}{}{5}{lf1 0}{38}{lf1 1}
+{57}{C'è un modo per spezzare questa maledizione?}{}{5}{lf1 1, lf2 1, lf3 1}{62}{}
+{58}{Che cose tu visto, Puzzone?}{}{-4}{lf2 0}{46}{lf2 1}
+{59}{Tu no vuole stare qui?}{}{-4}{lf1 0}{38}{lf1 1}
+{60}{Come tu togliere maledizione?}{}{-4}{lf1 1, lf2 1, lf3 1}{62}{}
+{62}{Spezzare la maledizione? [Lo spettro resta in silenzio per un momento, riflettendo.] E perché dovresti volerlo fare, compare? Perché uno come te vorrebbe aiutare il malvagio fantasma del vecchio Pete lo Smilzo?}{Spezzare la maledizione? [Lo spettro resta in silenzio per un momento, riflettendo.] E perché dovresti volerlo fare, ragazza? Perché una come te vorrebbe aiutare il malvagio fantasma del vecchio Pete lo Smilzo?}{}{}{}{}
+{63}{La tua nave, Capitano. Ho bisogno della tua nave... [Raccontagli la tua storia.]}{}{5}{}{67}{}
+{64}{Io serve barca! Io serve barca!}{}{-4}{}{67}{}
+{67}{È davvero una bella storia... e non sarei stato propenso a crederci quando ero in carne e ossa. Ma che mi si spezzi il becco di calamaro se da allora non ho visto cose ancora più strane. Forse c'è qualcosa che possiamo fare...}{È davvero una bella storia... e non sarei stato propenso a crederci quando ero in carne e ossa. Ma che mi si spezzi il becco di calamaro se da allora non ho visto cose ancora più strane. Forse c'è qualcosa che possiamo fare...}{}{}{}{}
+{68}{Qualsiasi aiuto potresti offrirmi sarebbe molto apprezzato, Capitano.}{}{5}{}{72}{}
+{69}{Io serve aiuto, Puzzolente...}{}{-4}{}{72}{}
+{72}{Beh, non posso cedere questa barca per via della maledizione... è il mio destino navigare su queste vecchie assi fino alla fine dei tempi. Ma conosco un modo per spezzare la maledizione, se hai voglia di darti un po' da fare...}{Beh, non posso cedere questa barca per via della maledizione... è il mio destino navigare su queste vecchie assi fino alla fine dei tempi. Ma conosco un modo per spezzare la maledizione, se hai voglia di darti un po' da fare...}{}{}{}{}
+{73}{Potrei... che cosa bisogna fare?}{}{5}{}{77}{}
+{74}{Cosa tu vuole io fare?}{}{-4}{}{77}{}
+{75}{E:}{}{1}{}{}{lf16 1, fl 252}
+{77}{Beh, ci sono tre cose da fare, se i miei sospetti sono giusti. Tre torti da riparare, e la maledizione sarà spezzata...}{Beh, ci sono tre cose da fare, se i miei sospetti sono giusti. Tre torti da riparare, e la maledizione sarà spezzata...}{}{}{}{}
+{78}{Parlamene...}{}{5}{}{82}{}
+{79}{Tu dire me cose che io deve fare...}{}{-4}{}{82}{}
+{80}{E:}{}{1}{}{}{lf16 1, fl 252}
+{82}{Di quale vuoi sentire parlare?}{Di quale vuoi sentire parlare?}{}{}{}{}
+{83}{Il primo compito...}{}{5}{gf2748 0}{94}{}
+{84}{Il secondo compito...}{}{5}{lf9 0}{117}{}
+{85}{Il terzo compito...}{}{5}{}{135}{}
+{86}{Li ho sentiti tutti... c'è qualcos'altro?}{}{5}{lf6 1, lf7 1, lf8 1}{190}{}
+{87}{Devo andare. Forse tornerò più tardi...}{}{5}{}{}{lf16 1, fl 252}
+{88}{Il primo! Il primo!}{}{-4}{}{94}{}
+{89}{E numero due?}{}{-4}{lf9 0}{117}{}
+{90}{Tre cosa! Tre cosa!}{}{-4}{}{135}{}
+{91}{Io sentito tutti! Che altro?}{}{-4}{lf6 1, lf7 1, lf8 1}{190}{}
+{92}{Io devo andare! Forse torna dopo!}{}{-4}{}{}{lf16 1, fl 252}
+{94}{Il primo è un compito facile. Te l'ho detto, ai miei tempi ho ucciso molti innocenti, tra cui un uomo buono e puro di nome Jonas Williamson. L'ho ammazzato per le fibbie d'argento dei suoi stivali, ma soprattutto per puro diletto. Ridevo mentre moriva dissanguato nel rigagnolo, implorandomi di risparmiare la sua famiglia...}{Il primo è un compito facile. Te l'ho detto, ai miei tempi ho ucciso molti innocenti, tra cui un uomo buono e puro di nome Jonas Williamson. L'ho ammazzato per le fibbie d'argento dei suoi stivali, ma soprattutto per puro diletto. Ridevo mentre moriva dissanguato nel rigagnolo, implorandomi di risparmiare la sua famiglia...}{}{}{}{}
+{95}{È piuttosto feroce, Pete. Come si rimedia a una cosa del genere?}{}{5}{}{99}{}
+{96}{Eh... io confuso...}{}{-4}{}{99}{}
+{97}{E:}{}{1}{}{}{lf16 1, fl 252}
+{99}{Beh... la sua famiglia... cadde in miseria senza di lui, e da allora i Williamson sono sempre stati poveri. Dovrai dissotterrare il mio tesoro, comprese quelle fibbie d'argento, e darlo a chiunque sia rimasto dei Williamson... il mio tesoro è sepolto poco più a nord di qui... [Indica una zona appena a nord di dove ti trovi.]}{Beh... la sua famiglia... cadde in miseria senza di lui, e da allora i Williamson sono sempre stati poveri. Dovrai dissotterrare il mio tesoro, comprese quelle fibbie d'argento, e darlo a chiunque sia rimasto dei Williamson... il mio tesoro è sepolto poco più a nord di qui... [Indica una zona appena a nord di dove ti trovi.]}{}{}{}{mm 29, qu1054 1}
+{100}{Dove si trovano i Williamson?}{}{5}{}{105}{}
+{101}{Non mi interessa più occuparmi di questa faccenda. Me ne vado...}{}{5}{}{}{lf16 1, fl 252}
+{102}{Dove tesoro? Dove Uilliamson?}{}{-4}{}{105}{}
+{103}{Io annoiato... vado via...}{}{-4}{}{}{lf16 1, fl 252}
+{105}{Ecco... ti mostro sulla tua mappa. [Il dito spettrale indica un luogo sulla costa orientale di Arcanum.] So che vivono ancora là. Ci ho navigato davanti negli anni dopo la mia morte... non è un bel posto...}{Ecco... ti mostro sulla tua mappa. [Il dito spettrale indica un luogo sulla costa orientale di Arcanum.] So che vivono ancora là. Ci ho navigato davanti negli anni dopo la mia morte... non è un bel posto...}{}{}{}{mm 25}
+{106}{Capisco. C'è qualcos'altro?}{}{5}{}{109}{}
+{107}{Eh...}{}{-4}{}{109}{}
+{109}{Sì... e non ti mettere in testa di tenere parte del tesoro per te... queste maledizioni sono antiche e scaltre, e se provi a imbrogliarle, io continuerò a solcare questi mari e verrò a cercarti. Capito bene, marinaio?}{Sì... e non pensare di poterti tenere una parte del tesoro per te... queste maledizioni sono antiche e scaltre, e se provi a imbrogliarle, allora io continuerò a solcare questi mari, e verrò a cercarti. Capito bene, ragazza mia?}{}{}{}{lf6 1}
+{110}{Certamente... e gli altri compiti?}{}{5}{}{82}{}
+{111}{È tutto terribilmente complicato. Forse farò prima a distruggerti.}{}{5}{}{232}{lf12 1}
+{112}{Ne ho abbastanza di questa storia. Tornerò più tardi...}{}{5}{}{}{lf16 1, fl 252}
+{113}{E le altre cose da fare?}{}{-4}{}{82}{}
+{114}{Questo troppo difficile... io pensa io solo uccidere te...}{}{-4}{}{232}{lf12 1}
+{115}{Io va via ora}{}{-4}{}{}{lf16 1, fl 252}
+{117}{Il secondo compito... quello potrebbe essere un po' più complicato. C'è un tempio tra le colline appena fuori dal Golfo di Morbihan, in una cittadina chiamata Vooriden. Molti anni fa stavo saccheggiando le campagne circostanti, feci irruzione in quel posto, rubai alcune reliquie sacre e profanai il loro altare consacrato. E puntualmente, quei vecchi monaci mi scagliarono addosso una maledizione...}{Il secondo compito... quello potrebbe essere un po' più complicato. C'è un tempio tra le colline appena fuori dal Golfo di Morbihan, in una cittadina chiamata Vooriden. Molti anni fa stavo saccheggiando le campagne circostanti, feci irruzione in quel posto, rubai alcune reliquie sacre e profanai il loro altare consacrato. E puntualmente, quei vecchi monaci mi scagliarono addosso una maledizione...}{}{}{}{}
+{118}{Cosa bisogna fare...?}{}{5}{}{122}{}
+{119}{Eh... cosa io deve fare?}{}{-4}{}{122}{}
+{122}{Non gli importava delle reliquie sacre, ma credo che si siano scaldati parecchio per via dell'altare. Vedi, ci ho rovesciato sopra del vino e della birra, e potrei persino essermi svuotato lì sopra. Era stata una lunga notte, sai com'è...}{Non gli importava delle reliquie sacre, ma credo che si siano scaldati parecchio per via dell'altare. Vedi, ci ho rovesciato sopra del vino e della birra, e potrei persino essermi svuotato lì sopra. Era stata una lunga notte, sai com'è...}{}{}{}{}
+{123}{Capisco perché potrebbe non essere andato loro a genio...}{}{5}{}{125}{}
+{124}{Monaci arrabbiati, eh?}{}{-4}{}{125}{}
+{125}{Già, non stavano certo cantando inni quando ce ne siamo andati. Comunque... quell'altare... credo che vada sostituito... dovrai parlare con i monaci laggiù per scoprire cosa bisogna fare... capito? Ecco dov'è il tempio... [Te lo mostra sulla tua mappa.]}{Già, non stavano certo cantando inni quando ce ne siamo andati. Comunque... quell'altare... credo che vada sostituito... dovrai parlare con i monaci laggiù per scoprire cosa bisogna fare... capito? Ecco dov'è il tempio... [Te lo mostra sulla tua mappa.]}{}{}{}{mm 26, lf7 1}
+{126}{L'ho già fatto... [Raccontagli di Edwin Wallows.]}{}{5}{gf2435 1}{295}{lf9 1}
+{127}{Io già fatto! [Raccontagli di Edwin Wallows.]}{}{-4}{gf2435 1}{295}{lf9 1}
+{128}{E gli altri incarichi?}{}{5}{gf2435 0}{82}{qu1055 1}
+{129}{Credo che tutto questo sia troppo. Forse mi limiterò a distruggerti.}{}{5}{gf2435 0}{232}{lf13 1, qu1055 1}
+{130}{Ne ho abbastanza di questa storia. Tornerò più tardi...}{}{5}{gf2435 0}{}{qu1055 1, lf16 1, fl 252}
+{131}{E altre cose da fare?}{}{-4}{gf2435 0}{82}{qu1055 1}
+{132}{Questo troppo confuso... io solo uccidere te...}{}{-4}{gf2435 0}{232}{lf13 1, qu1055 1}
+{133}{Io meglio andare...}{}{-4}{gf2435 0}{}{qu1055 1, lf16 1, fl 252}
+{135}{L'ultimo compito sarà il più difficile. Vedi, man mano che invecchiavo, non c'era nulla che non avessi fatto, nessun luogo verso cui non avessi navigato e nessun tesoro su cui non avessi messo le mani. C'era solo una cosa che desideravo, e non ero nemmeno sicuro che esistesse, così mi misi in testa di scoprirlo...}{L'ultimo compito sarà il più difficile. Vedi, man mano che invecchiavo, non c'era nulla che non avessi fatto, nessun luogo verso cui non avessi navigato e nessun tesoro su cui non avessi messo le mani. C'era solo una cosa che desideravo, e non ero nemmeno sicuro che esistesse, così mi misi in testa di scoprirlo...}{}{}{}{}
+{136}{Che cos'era?}{}{5}{}{139}{}
+{137}{Cosa?}{}{-4}{}{139}{}
+{139}{Il Flagello Bangelliano.}{Il Flagello Bangelliano.}{}{}{}{}
+{140}{E che cos'è il Flagello Bangelliano?}{}{5}{}{144}{}
+{141}{Bang-elll-ehm... che?}{}{-4}{}{144}{}
+{142}{E:}{}{1}{}{}{lf16 1, fl 252}
+{144}{Il Flagello Bangelliano è l'arma più malvagia mai impugnata da anima viva nella terra di Arcanum. La leggenda narra che sia stata forgiata nei fuochi di sangue degli Abissi Bangelliani, e che vergini e bambini venissero gettati tra le fiamme per tenerle vive...}{Il Flagello Bangelliano è l'arma più malvagia mai impugnata da anima viva nella terra di Arcanum. La leggenda narra che sia stata forgiata nei fuochi di sangue degli Abissi Bangelliani, e che vergini e bambini venissero gettati tra le fiamme per tenerle vive...}{}{}{}{}
+{145}{È orribile...}{}{5}{}{150}{lf10 1}
+{146}{Interessante...}{}{5}{}{155}{lf11 1}
+{147}{Quello è o-o-r-rri-bile...}{}{-4}{}{150}{}
+{148}{E:}{}{1}{}{}{lf16 1, fl 252}
+{150}{Orribile non rende neanche l'idea. Si dice anche che la Rovina di Kree abbia falciato con esso un intero battaglione di guerrieri elfici prima del suo esilio, che Lorek lo abbia impugnato durante le Guerre dei Clan dei Nani, e che chiunque, tranne i più malvagi fra tutti, muoia alla sua sola vista...}{Orribile non rende neanche l'idea. Si dice anche che la Rovina di Kree abbia falciato con esso un intero battaglione di guerrieri elfici prima del suo esilio, che Lorek lo abbia impugnato durante le Guerre dei Clan dei Nani, e che chiunque, tranne i più malvagi fra tutti, muoia alla sua sola vista...}{}{}{}{}
+{151}{Sembra una lama malvagia...}{}{5}{}{160}{lf10 1}
+{152}{Sembra proprio il mio genere di arma...}{}{5}{}{165}{lf11 1}
+{153}{Spada cattiva!}{}{-4}{}{160}{}
+{155}{[Il fantasma esita un istante, sembrando fissarti dalle orbite cieche del suo teschio.] Si narra che Bane di Kree ci abbia falciato un intero battaglione di guerrieri elfici prima di essere bandito, che Lorek l'abbia brandita durante le Guerre dei Clan nanici, e che chiunque non sia del tutto malvagio muoia alla sola vista di essa...}{[Il fantasma esita un istante, sembrando fissarti dalle orbite cieche del suo teschio.] Si narra che Bane di Kree ci abbia falciato un intero battaglione di guerrieri elfici prima di essere bandito, che Lorek l'abbia brandita durante le Guerre dei Clan nanici, e che chiunque non sia del tutto malvagio muoia alla sola vista di essa...}{}{}{}{}
+{156}{Sembra una lama malvagia...}{}{5}{}{160}{lf10 1}
+{157}{Sembra proprio il mio genere di arma...}{}{5}{}{165}{lf11 1}
+{160}{Sì, amico mio... ed è una lama malvagia. La desideravo più di ogni altra cosa in tutta Arcanum. E avevo intenzione di metterci le mani sopra...}{Sì, signorina... ed è una lama malvagia. La desideravo più di ogni altra cosa in tutta Arcanum. E avevo intenzione di metterci le mani sopra...}{}{}{}{}
+{161}{Cosa è successo?}{}{5}{}{170}{}
+{162}{Cosa tu fatto?}{}{-4}{}{170}{}
+{163}{E:}{}{1}{}{}{lf16 1, fl 252}
+{165}{Come? Hai la testa piena di schiuma di mare? Quella lama è una maledizione per chiunque la tocchi! Stammi a sentire, e presta ascolto alle parole del vecchio Pete il Secco!}{Come? Hai la testa piena di schiuma di mare? Quella lama è una maledizione per chiunque la tocchi! Stammi a sentire, e presta ascolto alle parole del vecchio Pete il Secco!}{}{}{}{}
+{166}{Vi prego, continuate...}{}{5}{}{170}{}
+{167}{Questa faccenda mi stanca. Forse tornerò più tardi...}{}{5}{}{}{lf16 1, fl 252}
+{170}{A quel tempo avevo una ciurma di sette tra i pirati più malvagi e senz'anima che esistessero, e furono tutti d'accordo che fosse un gran bel tesoro a cui dare la caccia; così facemmo un giuramento di sangue tra pirati di sostenerci l'un l'altro e spartirci il bottino. E così lo cercammo per tutto Arcanum, e un bel giorno lo trovammo davvero... negli acquitrini delle Paludi Oscure, giù nelle Profondità Bangelliane...}{A quel tempo avevo una ciurma di sette tra i pirati più malvagi e senz'anima che esistessero, e furono tutti d'accordo che fosse un gran bel tesoro a cui dare la caccia; così facemmo un giuramento di sangue tra pirati di sostenerci l'un l'altro e spartirci il bottino. E così lo cercammo per tutto Arcanum, e un bel giorno lo trovammo davvero... negli acquitrini delle Paludi Oscure, giù nelle Profondità Bangelliane...}{}{}{}{}
+{171}{E poi?}{}{5}{}{175}{}
+{172}{Eh...}{}{-4}{}{175}{}
+{173}{E:}{}{1}{}{}{lf16 1, fl 252}
+{175}{Era rimasta sepolta laggiù per secoli... uno spettacolo meraviglioso... la lama nera come l'onice, incisa con antiche rune... e quando l'ho stretta tra le mani, mi ha CHIAMATO...}{Era rimasta sepolta laggiù per secoli... uno spettacolo meraviglioso... la lama nera come l'onice, incisa con antiche rune... e quando l'ho stretta tra le mani, mi ha CHIAMATO...}{}{}{}{}
+{176}{Che cosa ne avete fatto?}{}{5}{}{180}{}
+{177}{Cosa fatto pirati con spada cattiva?}{}{-4}{}{180}{}
+{178}{E:}{}{1}{}{}{lf16 1, fl 252}
+{180}{Non abbiamo fatto proprio niente, amico mio. Quella notte, mentre tutti dormivano, quella lama maledetta mi contorse la mente e mi sussurrò che la mia ciurma si stava ammutinando e cercava di sbarazzarsi di me. Così li uccisi tutti nel sonno, compare... tagliai loro la gola da orecchio a orecchio. Quando mi svegliai al mattino e vidi ciò che avevo fatto, gettai a terra la lama e corsi via a gambe levate...}{Non abbiamo fatto proprio niente, ragazza mia. Quella notte, mentre tutti dormivano, quella lama maledetta mi contorse la mente e mi sussurrò che la mia ciurma si stava ammutinando e cercava di sbarazzarsi di me. Così li uccisi tutti nel sonno, signorina... tagliai loro la gola da orecchio a orecchio. Quando mi svegliai al mattino e vidi ciò che avevo fatto, gettai a terra la lama e corsi via a gambe levate...}{}{}{}{}
+{181}{E il Flagello Bangelliano?}{}{5}{lf10 1, lf11 0}{185}{}
+{182}{E il Flagello Bangelliano?}{}{5}{lf11 1, lf10 0}{185}{}
+{183}{E il Flagello Bangelliano?}{}{5}{lf11 1, lf10 1}{185}{}
+{184}{E spada cattiva?}{}{-4}{}{185}{}
+{185}{Giace ancora laggiù, per quanto ne so. Tra le ossa della mia ciurma assassinata. Devi distruggere quella lama malvagia... sul fondo della caverna in cui l'abbiamo trovata c'è una grande fornace. Gettala là dentro e fa' che il mondo ne sia finalmente libero. Ecco dove si trovano le Profondità... [Indica una zona sulla tua mappa, nella parte più settentrionale di Arcanum.]}{Giace ancora laggiù, per quanto ne so. Tra le ossa della mia ciurma assassinata. Devi distruggere quella lama malvagia... sul fondo della caverna in cui l'abbiamo trovata c'è una grande fornace. Gettala là dentro e fa' che il mondo ne sia finalmente libero. Ecco dove si trovano le Profondità... [Indica una zona sulla tua mappa, nella parte più settentrionale di Arcanum.]}{}{}{}{mm 27, lf8 1, qu1056 1 }
+{186}{E gli altri incarichi?}{}{5}{gf2599 0}{82}{}
+{187}{Non mi interessa più occuparmi di questa faccenda. Me ne vado...}{}{5}{gf2599 1}{82}{qu1056 4}
+{188}{E le altre cose?}{}{-4}{gf2599 0}{82}{}
+{189}{Io va ora...}{}{-4}{gf2599 1}{82}{qu1056 4}
+{190}{Questo è tutto, amico mio. Mi aiuterai? Se farai queste cose, ti do la mia parola di pirata che ti cederò la mia nave. È vecchia, ma non esiste vascello migliore che abbia mai solcato i mari di Arcanum...}{Questo è tutto, ragazza mia. Mi aiuterai? Se farai queste cose, ti do la mia parola di pirata che ti cederò la mia nave. È vecchia, ma non esiste vascello migliore che abbia mai solcato i mari di Arcanum...}{}{}{}{}
+{191}{Dovrò pensarci su... forse tornerò più tardi...}{}{5}{lf9 0}{}{qu1054 1, qu1055 1, qu1056 1, lf16 1, fl 252}
+{192}{Dovrò pensarci su... forse tornerò più tardi...}{}{5}{lf9 1}{}{qu1054 1, qu1056 1, lf16 1, fl 252}
+{193}{Lo farò.}{}{5}{lf9 0}{202}{qu1054 2, qu1055 2, qu1056 2, lf18 1}
+{194}{Lo farò.}{}{5}{lf9 1}{202}{qu1054 2, qu1056 2, lf18 1}
+{195}{Eh... forse. Io torna dopo...}{}{-4}{lf9 0}{}{qu1054 1, qu1055 1, qu1056 1, lf16 1, fl 256}
+{196}{Eh... forse. Io torna dopo...}{}{-4}{lf9 1}{}{qu1054 1, qu1056 1, lf16 1, fl 256}
+{197}{Sì! Io lo fare, Puzzone!}{}{-4}{lf9 0}{202}{qu1054 2, qu1055 2, qu1056 2, lf18 1}
+{198}{Sì! Io lo fare, Puzzone!}{}{-4}{lf9 1}{202}{qu1054 2, qu1056 2, lf18 1}
+{202}{Ti auguro buona fortuna nelle tue imprese, compare. Se porterai a termine questi incarichi, torna qui... ti darò la mia barca, e la mia gratitudine...}{Ti auguro buona fortuna nelle tue imprese, ragazza. Se porterai a termine questi incarichi, torna qui... ti darò la mia barca, e la mia gratitudine...}{}{}{}{ru 2087}
+{203}{Lo farò, Pete...}{}{5}{}{0}{}
+{204}{Va benissimo, Piedi Puzzolenti!}{}{-4}{}{0}{}
+{206}{Sì, faresti meglio a toglierti di torno... vattene subito, o ti faccio a pezzi per usarli come esca e ti do in pasto agli squali...!}{Sì, faresti meglio a toglierti di torno... vattene subito, o ti faccio a pezzi per usarli come esca e ti do in pasto agli squali...!}{}{}{}{}
+{208}{Come? Stai minacciando il fantasma del più terribile pirata mai vissuto? Ti infilzo per colazione e ti do in pasto ai gabbiani!}{Come? Stai minacciando il fantasma del più terribile pirata mai vissuto? Ti infilzo per colazione e ti do in pasto ai gabbiani!}{}{}{}{}
+{209}{Forse ho parlato un po' troppo in fretta! Senti, ho bisogno della tua barca!}{}{5}{}{25}{}
+{210}{Minacciarti? Certo che no! Sto per ucciderti!}{}{5}{}{}{gf2729 1, co, fl 250}
+{211}{Forse farei meglio ad andarmene...}{}{5}{}{}{lf15 1, fl 206}
+{212}{Aspetta! Io serve barca! Barca!}{}{-4}{}{25}{}
+{213}{No! Io solo uccidere te!}{}{-4}{}{}{gf2729 1, co, fl 250}
+{214}{Io meglio andare...}{}{-4}{}{}{lf15 1, fl 206}
+{216}{Te la stai proprio cercando una spadata nella pancia, serpente di mare dalle labbra livide e piagnucoloso! Ti trapasso da parte a parte proprio qui!}{Te la stai proprio cercando una spadata nella pancia, arpia di mare dalle labbra livide e piagnucolosa! Ti trapasso da parte a parte proprio qui!}{}{}{}{}
+{217}{Potresti anche SCAPPARE, Pete...}{}{5}{}{}{gf2729 1, co, fl 250}
+{218}{Aspetta! Ho bisogno della tua barca, Capitano!}{}{5}{}{25}{}
+{219}{Forse farei meglio ad andarmene...}{}{5}{}{}{lf15 1, fl 206}
+{220}{Tu sembra scemo e dice cose sceme, Puzzone! Io spacca te ora!}{}{-4}{}{}{gf2729 1, co, fl 250}
+{221}{Aspetta! Io serve barca! Barca!}{}{-4}{}{25}{}
+{222}{Io meglio andare...}{}{-4}{}{}{lf15 1, fl 206}
+{224}{Sei impazzito, compare? NESSUNO parla male della mia vecchia Madeleine! Userò le tue budella come sartiame!}{Sei impazzita, ragazza? NESSUNO parla male della mia vecchia Madeleine! Userò le tue budella come sartiame!}{}{}{}{}
+{225}{Avevo sentito dire che TUTTI avevano qualcosa da dire su di lei...}{}{5}{}{}{gf2729 1, co, fl 250}
+{226}{Aspetta! Ho bisogno della tua barca, Capitano!}{}{5}{}{25}{}
+{227}{Forse farei meglio ad andarmene...}{}{5}{}{}{lf15 1, fl 206}
+{228}{Tua moglie... lei brutta come te!}{}{-4}{}{}{gf2729 1, co, fl 250}
+{229}{Aspetta! Io serve barca! Barca!}{}{-4}{}{25}{}
+{230}{Io meglio andare...}{}{-4}{}{}{lf15 1, fl 206}
+{232}{[Il fuoco empio nelle orbite di Pete arde ancora più intensamente.] Credi d'avere la stoffa per scontrarti col vecchio Stringy Pete, marinaio? Se è così, apri ancora una volta quella boccaccia...}{[Il fuoco empio nelle orbite di Pete arde ancora più intensamente.] Credi d'avere la stoffa per scontrarti col vecchio Stringy Pete, ragazza? Se è così, apri ancora una volta quella boccaccia...}{}{}{}{}
+{233}{Eri un codardo in vita... non vedo alcuna differenza adesso.}{}{5}{lf14 1}{}{gf2729 1, co, fl 250}
+{234}{D'accordo, d'accordo... ma non ti diverti a essere un fantasma assetato di sangue?}{}{5}{lf14 1}{32}{lf14 0}
+{235}{Non avrò alcuna difficoltà a sbarazzarmi di te, Pete...}{}{5}{lf12 1}{}{gf2729 1, co, fl 250}
+{236}{No, no... e gli altri compiti?}{}{5}{lf12 1}{82}{lf12 0}
+{237}{Forse è meglio che me ne vada...}{}{5}{lf12 1}{}{lf16 1, lf12 0, fl 252}
+{238}{Ho conosciuto donnette più spaventose...}{}{5}{lf13 1}{}{gf2729 1, co, fl 250}
+{239}{No, stavo solo scherzando... che mi dici degli altri compiti?}{}{5}{lf13 1}{82}{lf13 0}
+{240}{Forse è meglio che me ne vada...}{}{5}{lf13 1}{}{lf16 1, lf13 0, fl 252}
+{241}{Ah! Tu buffo! Io spacca ossa buffe!}{}{-4}{lf14 1}{}{gf2729 1, co, fl 250}
+{242}{Aspetta! A te non piace essere fantasma pauroso?}{}{-4}{lf14 1}{32}{lf14 0}
+{243}{Tu fa arrabbiare me. Io ammazza te ora...}{}{-4}{lf12 1}{}{gf2729 1, co, fl 250}
+{244}{Eh... no! Tu dire me altre cose!}{}{-4}{lf12 1}{82}{lf12 0}
+{245}{Io ora vado.}{}{-4}{lf12 1}{}{lf16 1, lf12 0, fl 252}
+{246}{Tu no fa paura! Tu stupido! Stupido fantasma!}{}{-4}{lf13 1}{}{gf2729 1, co, fl 250}
+{247}{Eh... no! Tu dire me altre cose!}{}{-4}{lf13 1}{82}{lf13 0}
+{248}{Io ora vado.}{}{-4}{lf13 1}{}{lf16 1, lf13 0, fl 252}
+{250}{E così sia, compare! Te la vedrai con me e con la mia dannata ciurma di pirati!}{E così sia, compare! Te la vedrai con me e con la mia dannata ciurma di pirati!}{}{}{}{}
+{252}{Fai pure, marinaio. La mia nave ti aspetterà, se dovessi cambiare idea...}{Fai pure, ragazza. La mia nave ti aspetterà, se dovessi cambiare idea...}{}{}{}{}
+{254}{Arrggghhh! Non ti avevo forse detto di non tornare mai più alla mia tomba? Stai mettendo alla prova la mia pazienza, brutto fifone dal cervello di sentina!}{Arrggghhh! Non ti avevo forse detto di non tornare mai più alla mia tomba? Stai mettendo alla prova la mia pazienza, brutto fifone dal cervello di sentina!}{}{}{}{}
+{255}{Sono qui solo per prendere in prestito la tua barca...}{}{5}{}{25}{}
+{256}{A quanto pare ti ho colto in un brutto momento. Forse tornerò più tardi...}{}{5}{}{}{fl 206}
+{257}{Io serve barca! Barca!}{}{-4}{}{25}{}
+{258}{Io meglio andare...}{}{-4}{}{}{fl 206}
+{260}{Allora sei tornato, amico mio. Hai deciso di aiutarmi a liberarmi di questa dannata maledizione?}{Allora sei tornata, ragazza mia. Hai deciso di aiutarmi a liberarmi di questa dannata maledizione?}{}{}{}{}
+{261}{Forse. Potresti parlarmi di nuovo dei compiti?}{}{5}{}{82}{}
+{262}{Sì. Ho sentito parlare di tutti i compiti. C'è qualcos'altro?}{}{5}{lf6 1, lf7 1, lf8 1}{190}{qu1054 2, qu1055 2, qu1056 2, lf18 1}
+{263}{N:}{}{1}{}{0}{lf16 1, fl 252}
+{264}{Eh... sì! Dire me cosa io deve fare di nuovo...}{}{-4}{}{82}{}
+{265}{Io sa cose... cos'altro io deve sapere?}{}{-4}{lf6 1, lf7 1, lf8 1}{190}{}
+{266}{Eh... no. Io andare ora...}{}{1}{gf2748 1, gf2435 1, gf2599 1, qb1151 4, lf9 1}{290}{}
+{267}{Eh... no. Io andare ora...}{}{1}{gf2748 1, gf2435 1, gf2599 1, qb1151 4, lf9 0}{276}{}
+{268}{Ehilà, compare! Sei riuscito a portare a termine i tuoi incarichi?}{Ehilà, ragazza! Sei riuscita a portare a termine i tuoi incarichi?}{}{}{}{}
+{269}{N:}{}{1}{}{}{fl 274}
+{270}{Sì, ho fatto ciò che andava fatto...}{}{5}{gf2748 1, gf2435 1, gf2599 1, qb1151 4, lf9 1}{290}{}
+{271}{Sì! Io fatto cose!}{}{-4}{gf2748 1, gf2435 1, gf2599 1, qb1151 4, lf9 1}{290}{}
+{272}{Sì, ho fatto ciò che andava fatto...}{}{5}{gf2748 1, gf2435 1, gf2599 1, qb1151 4, lf9 0}{276}{}
+{273}{Sì! Io fatto cose!}{}{-4}{gf2748 1, gf2435 1, gf2599 1, qb1151 4, lf9 0}{276}{}
+{274}{Allora torna qui quando avrai fatto... la mia barca sarà ad aspettarti...}{Allora torna qui quando avrai fatto... la mia barca sarà ad aspettarti...}{}{}{}{}
+{276}{È straordinario, ragazzo mio! Non avrei mai pensato che ce l'avresti fatta... non avrei mai pensato che un giorno mi sarei liberato di questa dannata maledizione! Grazie, dal profondo del mio cuore da pirata...}{È straordinario, ragazza mia! Non avrei mai pensato che ce l'avresti fatta... non avrei mai pensato che un giorno mi sarei liberato di questa dannata maledizione! Grazie, dal profondo del mio cuore da pirata...}{}{}{}{qu1054 4, qu1055 4, qu1056 4}
+{277}{Non è stato nulla, Pete. Ora, riguardo a quella barca...}{}{5}{}{282}{}
+{278}{Certo Puzzone! E barca?}{}{-4}{}{282}{}
+{282}{Sì... certo, marinaio! È tutta tua! Portala pure dove ti pare... dove sto andando io non mi servirà più...}{Sì... certo, ragazza! È tutta tua! Portala pure dove ti pare... dove sto andando io non mi servirà più...}{}{}{}{gf2550 1}
+{283}{Grazie, Pete... e buona fortuna...}{}{5}{}{-11}{}
+{284}{Va benissimo, Puzzone! Ciao-ciao!}{}{-4}{}{-11}{}
+{287}{E a te, compare... e a te...}{E a te, ragazza... e a te...}{}{}{}{}
+{290}{È straordinario, ragazzo mio! Non avrei mai pensato che ce l'avresti fatta... non avrei mai pensato che un giorno mi sarei liberato di questa dannata maledizione! Grazie, dal profondo del mio cuore da pirata...}{È straordinario, ragazzo mio! Non avrei mai pensato che ce l'avresti fatta... non avrei mai pensato che un giorno mi sarei liberato di questa dannata maledizione! Grazie, dal profondo del mio cuore da pirata...}{}{}{}{qu1054 4, qu1056 4}
+{291}{Non è stato nulla, Pete. Ora, riguardo a quella barca...}{}{5}{}{282}{}
+{292}{Certo Puzzone! E barca?}{}{-4}{}{282}{}
+{295}{Davvero! Sembra che le stelle sorridano a questo vecchio pirata malvagio per una volta, amico mio! È una cosa in meno che devi fare!}{Davvero! Sembra che le stelle sorridano a questo vecchio pirata malvagio per una volta, ragazza mia! È una cosa in meno che devi fare!}{}{}{}{}
+{296}{Bene, Pete. Ora, gli altri incarichi...}{}{5}{}{82}{}
+{297}{Va bene! E altre cose?}{}{-4}{}{82}{}

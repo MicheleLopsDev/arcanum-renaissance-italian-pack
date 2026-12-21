@@ -1,0 +1,278 @@
+{1}{Oh, salve amore... [si lecca le labbra in segno di attesa]}{Oh, salve amore... [si lecca le labbra in segno di attesa]}{}{}{}{re 65}
+{2}{Salve. Come ti chiami?}{}{5}{ra 1, lf1 0}{29}{}
+{3}{Salve. Come ti chiami?}{}{5}{ra 2, lf1 0}{35}{}
+{4}{Salve. Come ti chiami?}{}{5}{ra 3, lf1 0}{41}{}
+{5}{Salve. Come ti chiami?}{}{5}{ra 4, lf1 0}{47}{}
+{6}{Salve. Come ti chiami?}{}{5}{ra 5, lf1 0}{53}{}
+{7}{Salve. Come ti chiami?}{}{5}{ra 6, lf1 0}{59}{}
+{8}{Salve. Come ti chiami?}{}{5}{ra 7, lf1 0}{65}{}
+{9}{Salve. Come ti chiami?}{}{5}{ra 8, lf1 0}{71}{}
+{10}{Uh... Salve. Come ti chiami?}{}{-4}{ra 1, lf1 0}{29}{}
+{11}{Uh... Salve. Come ti chiami?}{}{-4}{ra 2, lf1 0}{35}{}
+{12}{Uh... Salve. Come ti chiami?}{}{-4}{ra 3, lf1 0}{41}{}
+{13}{Uh... Salve. Come ti chiami?}{}{-4}{ra 4, lf1 0}{47}{}
+{14}{Uh... Salve. Come ti chiami?}{}{-4}{ra 5, lf1 0}{53}{}
+{15}{Uh... Salve. Come ti chiami?}{}{-4}{ra 6, lf1 0}{59}{}
+{16}{Uh... Salve. Come ti chiami?}{}{-4}{ra 7, lf1 0}{65}{}
+{17}{Uh... Salve. Come ti chiami?}{}{-4}{ra 8, lf1 0}{71}{}
+{18}{Penso di avere voglia di divertirmi un po', Bunny...}{}{5}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{107}{}
+{19}{Io vuole divertimento ora...}{}{-4}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{107}{}
+{20}{Penso di avere voglia di divertirmi un po', Bunny...}{}{5}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{137}{}
+{21}{Io vuole divertimento ora...}{}{-4}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{137}{}
+{22}{Penso di avere voglia di divertirmi un po', Bunny...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{167}{}
+{23}{Io vuole divertimento ora...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{167}{}
+{24}{Penso di avere voglia di divertirmi un po', Bunny...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{179}{}
+{25}{Io vuole divertimento ora...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{179}{}
+{26}{Penso di avere voglia di divertirmi un po', Bunny...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{191}{}
+{27}{Io vuole divertimento ora...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{191}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Sono Bunny. Ti va di giocare con me? ...Sono davvero molto divertente...}{Sono Bunny. Ti va di giocare con me? ...Sono davvero molto divertente...}{}{}{}{}
+{30}{Uh... mm... parlami di te, Coniglietta.}{}{5}{}{77}{}
+{31}{Come ti piace giocare, Bunny?}{}{5}{}{77}{}
+{32}{Uh... Mm... Che tu fare, Coniglietta?}{}{-4}{}{77}{}
+{33}{Uh... A cosa tu volere giocare, Coniglietta?}{}{-4}{}{77}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Oh! Adoro un uomo con la barba... Sono Bunny... Ti va di giocare con me?}{Oh! Adoro una donna con la barba... Sono Bunny... Ti va di giocare con me?}{}{}{}{}
+{36}{Uh... mm... parlami di te, Coniglietta.}{}{5}{}{77}{}
+{37}{Come ti piace giocare, Bunny?}{}{5}{}{77}{}
+{38}{Uh... Mm... Che tu fare, Coniglietta?}{}{-4}{}{77}{}
+{39}{Uh... A cosa tu volere giocare, Coniglietta?}{}{-4}{}{77}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Sono Bunny. Ti va di giocare con me? Gli elfi mi accendono davvero...}{Sono Bunny. Ti va di giocare con me? Gli elfi mi accendono davvero... Soprattutto le femmine...}{}{}{}{}
+{42}{Uh... mm... parlami di te, Coniglietta.}{}{5}{}{77}{}
+{43}{Come ti piace giocare, Bunny?}{}{5}{}{77}{}
+{44}{Uh... Mm... Che tu fare, Coniglietta?}{}{-4}{}{77}{}
+{45}{Uh... A cosa tu volere giocare, Coniglietta?}{}{-4}{}{77}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Sono Bunny. Ti va di giocare con me? ...So che passeremmo dei momenti magici insieme...}{Sono Bunny. Ti va di giocare con me, piccolina? ...So che passeremmo dei momenti magici insieme...}{}{}{}{}
+{48}{Uh... mm... parlami di te, Coniglietta.}{}{5}{}{77}{}
+{49}{Come ti piace giocare, Bunny?}{}{5}{}{77}{}
+{50}{Uh... Mm... Che tu fare, Coniglietta?}{}{-4}{}{77}{}
+{51}{Uh... A cosa tu volere giocare, Coniglietta?}{}{-4}{}{77}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Sono Bunny. Ti va di giocare con me, gnomo? Ho nascosto una moneta in un posticino speciale... È tua se riesci a trovarla...}{Sono Bunny. Ti va di giocare con me, gnoma? Ho nascosto una moneta in un posticino speciale solo per te... È tua se riesci a trovarla. Ma niente mani...}{}{}{}{}
+{54}{Uh... mm... parlami di te, Coniglietta.}{}{5}{}{77}{}
+{55}{Intrigante... A cosa ti piacerebbe giocare, Bunny?}{}{5}{}{77}{}
+{56}{Uh... Mm... Che tu fare, Coniglietta?}{}{-4}{}{77}{}
+{57}{Uh... A cosa tu volere giocare, Coniglietta?}{}{-4}{}{77}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{Oh, salve piccolino... Sono Coniglietta. Ti andrebbe di giocare con me? Sarò la cosa migliore che ti sia mai capita...}{Oh, salve ragazzina... Sono Coniglietta. Ti andrebbe di giocare con me? Sarò la cosa migliore che ti sia mai capita...}{}{}{}{}
+{60}{Uh... mm... parlami di te, Coniglietta.}{}{5}{}{77}{}
+{61}{Come ti piace giocare, Bunny?}{}{5}{}{77}{}
+{62}{Uh... Mm... Che tu fare, Coniglietta?}{}{-4}{}{77}{}
+{63}{Uh... A cosa tu volere giocare, Coniglietta?}{}{-4}{}{77}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Sono Bunny. Ti va di giocare con me? ...Puoi anche andarci pesante... Dai... mostrami il tuo lato orchesco selvaggio...}{Sono Bunny. Ti va di giocare con me? ...Puoi anche andarci pesante... Dai... mostrami quanto può renderti selvaggia quel sangue orchesco.}{}{}{}{}
+{66}{Uh... mm... parlami di te, Coniglietta.}{}{5}{}{77}{}
+{67}{Come ti piace giocare, Bunny?}{}{5}{}{77}{}
+{68}{Uh... Mm... Che tu fare, Coniglietta?}{}{-4}{}{77}{}
+{69}{Uh... A cosa tu volere giocare, Coniglietta?}{}{-4}{}{77}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Oh, salve bel ragazzo... Sono Coniglietta. Ti andrebbe di giocare con me?}{Oh, salve bella ragazza... Sono Coniglietta. Ti andrebbe di giocare con me? ...Adoro giocare con le donne grandi e forti...}{}{}{}{}
+{72}{Uh... mm... parlami di te, Coniglietta.}{}{5}{}{77}{}
+{73}{Come ti piace giocare, Bunny?}{}{5}{}{77}{}
+{74}{Uh... Mm... Che tu fare, Coniglietta?}{}{-4}{}{77}{}
+{75}{Uh... A cosa tu volere giocare, Coniglietta?}{}{-4}{}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Dimmi cosa vuoi... Farò qualsiasi cosa. Sono insaziabile. Non crederai alle cose che posso farti... Hai portato degli amici con te? Possono guardare... se ti va. Forza... sei pronto per un bel passatempo?}{Dimmi cosa vuoi... Farò qualsiasi cosa. Sono insaziabile. Non crederai alle cose che posso farti... Hai portato degli amici con te? Possono guardare... se ti va. Forza... sei pronto per un bel passatempo?}{}{}{}{lf1 1}
+{78}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{79}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{80}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{81}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{82}{Vuoi fare l'ingenua giovinetta per me, Coniglietta?}{}{5}{}{203}{}
+{83}{Capisco perché ti chiamano Bunny...}{}{5}{ra1, lf6 0}{243}{}
+{84}{Capisco perché ti chiamano Bunny...}{}{5}{ra2, lf6 0}{247}{}
+{85}{Bunny sembra proprio un nome adatto a te...}{}{5}{ra3, lf6 0}{251}{}
+{86}{Capisco perché ti chiamano Bunny...}{}{5}{ra4, lf6 0}{255}{}
+{87}{Capisco perché ti chiamano Bunny...}{}{5}{ra5, lf6 0}{259}{}
+{88}{Capisco perché ti chiamano Bunny...}{}{5}{ra6, lf6 0}{263}{}
+{89}{Capisco perché ti chiamano Bunny...}{}{5}{ra7, lf6 0}{267}{}
+{90}{Capisco perché ti chiamano Bunny...}{}{5}{ra8, lf6 0}{271}{}
+{91}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{92}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{93}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{94}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{95}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{96}{Tu essere giovane e dolce ragazza, Coniglietta?}{}{-4}{}{203}{}
+{97}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra1, lf6 0}{243}{}
+{98}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra2, lf6 0}{247}{}
+{99}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra3, lf6 0}{251}{}
+{100}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra4, lf6 0}{255}{}
+{101}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra5, lf6 0}{259}{}
+{102}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra6, lf6 0}{263}{}
+{103}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra7, lf6 0}{267}{}
+{104}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra8, lf6 0}{271}{}
+{105}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{106}{T:11}{}{1}{}{107}{}
+{107}{Oh, sì! Credevo che non me l'avresti mai chiesto! Vuoi vivere i momenti più sfrenati della tua vita?}{Oh, sì! Credevo che non me l'avresti mai chiesto! Vuoi vivere i momenti più sfrenati della tua vita?}{}{}{}{lf 2 1}
+{108}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{109}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{110}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{111}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{112}{Vuoi fare l'ingenua giovinetta per me, Coniglietta?}{}{5}{}{203}{}
+{113}{Capisco perché ti chiamano Bunny...}{}{5}{ra1, lf6 0}{243}{}
+{114}{Capisco perché ti chiamano Bunny...}{}{5}{ra2, lf6 0}{247}{}
+{115}{Bunny sembra proprio un nome adatto a te...}{}{5}{ra3, lf6 0}{251}{}
+{116}{Capisco perché ti chiamano Bunny...}{}{5}{ra4, lf6 0}{255}{}
+{117}{Capisco perché ti chiamano Bunny...}{}{5}{ra5, lf6 0}{259}{}
+{118}{Capisco perché ti chiamano Bunny...}{}{5}{ra6, lf6 0}{263}{}
+{119}{Capisco perché ti chiamano Bunny...}{}{5}{ra7, lf6 0}{267}{}
+{120}{Capisco perché ti chiamano Bunny...}{}{5}{ra8, lf6 0}{271}{}
+{121}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{122}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{123}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{124}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{125}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{126}{Tu essere giovane e dolce ragazza, Coniglietta?}{}{-4}{}{203}{}
+{127}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra1, lf6 0}{243}{}
+{128}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra2, lf6 0}{247}{}
+{129}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra3, lf6 0}{251}{}
+{130}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra4, lf6 0}{255}{}
+{131}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra5, lf6 0}{259}{}
+{132}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra6, lf6 0}{263}{}
+{133}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra7, lf6 0}{267}{}
+{134}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra8, lf6 0}{271}{}
+{135}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{136}{T:11}{}{1}{}{107}{}
+{137}{Oh, @pcname@... L'ultima volta mi hai quasi sfinita... Vuoi farlo di nuovo?}{Oh, @pcname@... L'ultima volta mi hai quasi sfinita... Vuoi farlo di nuovo?}{}{}{}{lf3 1}
+{138}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{139}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{140}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{141}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{142}{Vuoi fare l'ingenua giovinetta per me, Coniglietta?}{}{5}{}{203}{}
+{143}{Capisco perché ti chiamano Bunny...}{}{5}{ra1, lf6 0}{243}{}
+{144}{Capisco perché ti chiamano Bunny...}{}{5}{ra2, lf6 0}{247}{}
+{145}{Bunny sembra proprio un nome adatto a te...}{}{5}{ra3, lf6 0}{251}{}
+{146}{Capisco perché ti chiamano Bunny...}{}{5}{ra4, lf6 0}{255}{}
+{147}{Capisco perché ti chiamano Bunny...}{}{5}{ra5, lf6 0}{259}{}
+{148}{Capisco perché ti chiamano Bunny...}{}{5}{ra6, lf6 0}{263}{}
+{149}{Capisco perché ti chiamano Bunny...}{}{5}{ra7, lf6 0}{267}{}
+{150}{Capisco perché ti chiamano Bunny...}{}{5}{ra8, lf6 0}{271}{}
+{151}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{152}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{153}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{154}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{155}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{156}{Tu essere giovane e dolce ragazza, Coniglietta?}{}{-4}{}{203}{}
+{157}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra1, lf6 0}{243}{}
+{158}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra2, lf6 0}{247}{}
+{159}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra3, lf6 0}{251}{}
+{160}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra4, lf6 0}{255}{}
+{161}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra5, lf6 0}{259}{}
+{162}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra6, lf6 0}{263}{}
+{163}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra7, lf6 0}{267}{}
+{164}{Io capisce perché loro chiama te Bunni...}{1}{-4}{ra8, lf6 0}{271}{}
+{165}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{166}{T:11}{}{1}{}{107}{}
+{167}{Oh, @pcname@... Non crederai a cosa ho voglia di farti adesso... Vuoi venire con me a farti mostrare?}{Oh, @pcname@... Non crederai a cosa ho voglia di farti adesso... Vuoi venire con me a farti mostrare?}{}{}{}{lf4 1}
+{168}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{169}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{170}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{171}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{172}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{173}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{174}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{175}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{176}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{177}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{178}{T:11}{}{1}{}{107}{}
+{179}{Ti mostrerò un piacere che hai solo potuto sognare, tesoro... Se stavolta hai portato dei compagni, falli venire a guardare... La cosa mi eccita parecchio! Vogliamo cominciare?}{Ti mostrerò un piacere che hai solo potuto sognare, tesoro... Se stavolta hai portato dei compagni, falli venire a guardare... La cosa mi eccita parecchio! Vogliamo cominciare?}{}{}{}{lf5 1}
+{180}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{181}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{182}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{183}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{184}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{185}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{186}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{187}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{188}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{189}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{190}{T:11}{}{1}{}{107}{}
+{191}{Oh, tesoro... Non ho mai desiderato un uomo quanto desidero te in questo momento... Ti prego... vuoi soddisfarmi?}{Oh, tesoro... Non ho mai desiderato una donna quanto desidero te in questo momento... Ti prego... vuoi soddisfarmi?}{}{}{}{lf2 0, lf3 0, lf4 0, lf5 0}
+{192}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{193}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{194}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{195}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{196}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{197}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{198}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{199}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{200}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{201}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{202}{T:11}{}{1}{}{107}{}
+{203}{Beh... Lo farò se è quello che vuoi davvero che sia... Ma Willow è molto più abile in quel campo. Forse dovresti parlare con lei...}{Beh... Lo farò se è quello che vuoi davvero che sia... Ma Willow è molto più abile in quel campo. Forse dovresti parlare con lei...}{}{}{}{}
+{204}{Grazie. Lo farò.}{}{5}{}{0}{}
+{205}{No... preferirei che lo facessi tu.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{206}{No... preferirei che lo facessi tu.}{}{5}{gf2335 1}{218}{}
+{207}{No... preferirei che lo facessi tu.}{}{5}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{208}{No... preferirei che lo facessi tu.}{}{5}{gf2336 1}{220}{}
+{209}{Uh... Va bene. Io va vedere lei.}{}{-4}{}{0}{}
+{210}{Uh... Io volere Coniglietta.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{211}{Uh... Io volere Coniglietta.}{}{-4}{gf2335 1}{218}{}
+{212}{Uh... Io volere Coniglietta.}{}{-4}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
+{213}{Uh... Io volere Coniglietta.}{}{-4}{gf2336 1}{220}{}
+{214}{Va bene amante... Sarò tutto per te... ma prima devi pagare Madam Lil, poi potremo divertirci. Sbrigliati... ho bisogno di te.}{Va bene amante... Sarò tutto per te... ma prima devi pagare Madam Lil, poi potremo divertirci. Sbrigliati... ho bisogno di te.}{}{}{}{}
+{215}{Oh... va bene. Torno molto presto.}{}{5}{}{0}{}
+{216}{Uh... Va bene. Io torna.}{}{-4}{}{0}{}
+{217}{Tu aspetta qui... Torno subito!}{}{5}{}{0}{}
+{218}{Scusa @pcname@... Ma hai pagato Madam Lil per Belle... Sono così gelosa! Perché un animale da fattoria dovrebbe godersi tutto il divertimento?}{Scusa @pcname@... Ma hai pagato Madam Lil per Belle... Posso solo immaginare cosa le farai... Sono così gelosa!}{}{}{}{}
+{219}{E:}{}{1}{}{0}{}
+{220}{Ti becchi due ragazze, eh... Oh, che emozione! Penso che Willow sia la ragazza più sensuale da aggiungere al nostro gruppetto... Che ne pensi?}{Ti becchi due ragazze, eh... Oh, che emozione! Penso che Willow sia la ragazza più sensuale da aggiungere al nostro gruppetto... Che ne pensi?}{}{}{}{gf 2445 1}
+{221}{Sì. Willow è esattamente ciò di cui abbiamo bisogno. Forza...}{}{5}{}{-24}{}
+{222}{Oh, sì! Andiamo!}{}{5}{}{-24}{}
+{223}{Uh... Non sono sicuro... Forse una delle altre ragazze?}{}{5}{}{229}{}
+{224}{No... Non Willow...}{}{5}{}{229}{}
+{225}{Sì! Io volere Willo... Forza! Noi andare.}{}{-4}{}{-24}{}
+{226}{Uh... Sì! Noi va!}{}{-4}{}{-24}{}
+{227}{Uh... No... Forse l'altra...}{}{-4}{}{229}{}
+{228}{No... No Willo...}{}{-4}{}{229}{}
+{229}{Qualsiasi cosa per voi... Chi volete che si unisca a noi?}{Qualsiasi cosa per voi... Chi volete che si unisca a noi?}{}{}{}{}
+{230}{Willow}{}{5}{}{-24}{}
+{231}{Cassie}{}{5}{}{-27}{}
+{232}{Alice}{}{5}{}{-30}{}
+{233}{Laura}{}{5}{gf2337 1}{-33}{}
+{234}{Willo}{}{-4}{}{-24}{}
+{235}{Kassee}{}{-4}{}{-27}{}
+{236}{Aliss}{}{-4}{}{-30}{}
+{237}{Lara}{}{-4}{gf2337 1}{-33}{}
+{238}{}{}{}{}{}{}
+{239}{Oh, dolcezza... Noi due ti regaleremo ore di sensuale piacere. Ti senti all'altezza?}{Oh, dolcezza... Noi due ti regaleremo ore di sensuale piacere. Ti senti all'altezza?}{}{}{}{}
+{240}{Oh, sì! Andiamo!}{}{5}{}{-2}{lf13 1, lf2 1, gf 2445 1}
+{241}{Uh... Sì! Noi va!}{}{-4}{}{-2}{lf13 1, lf2 1, gf 2445 1}
+{242}{}{}{}{}{}{}
+{243}{Non hai idea, umano... Vuoi vedere quanto sono all'altezza del mio nome?}{Non hai idea, umano... Vuoi vedere quanto sono all'altezza del mio nome?}{}{}{}{lf6 1}
+{244}{Oh, sì... Credo proprio di sì.}{}{5}{}{107}{}
+{245}{Uh... Sì!}{}{-4}{}{107}{}
+{246}{F:}{}{1}{}{0}{}
+{247}{Non hai idea, nano... Perché non vieni a solleticarni con la tua barba? Ti mostrerò quanto sono all'altezza del mio nome.}{Non hai idea, nano... Perché non vieni a solleticarni con la tua barba? Ti mostrerò quanto sono all'altezza del mio nome.}{}{}{}{lf6 1}
+{248}{Penso proprio che accetterò l'offerta, donna.}{}{5}{}{107}{}
+{249}{Uh... Va bene!}{}{-4}{}{107}{}
+{250}{F:}{}{1}{}{0}{}
+{251}{Non hai idea, elfo... Inondami della tua magia... e ti mostrerò quanto sono all'altezza del mio nome.}{Non hai idea, elfo... Inondami della tua magia... e ti mostrerò quanto sono all'altezza del mio nome.}{}{}{}{lf6 1}
+{252}{Mmm... potresti essere proprio ciò di cui ho bisogno.}{}{5}{}{107}{}
+{253}{Uh... Va bene!}{}{-4}{}{107}{}
+{254}{F:}{}{1}{}{0}{}
+{255}{Non hai ancora visto nulla, tesoro... Vieni con me, ti mostrerò un po' di vera magia, mezzelfo.}{Non hai ancora visto nulla, tesoro... Vieni con me, ti mostrerò un po' di vera magia, mezzelfo.}{}{}{}{lf6 1}
+{256}{Sono a tua completa disposizione, bellezza.}{}{5}{}{107}{}
+{257}{Uh... Sì! Io andare!}{}{-4}{}{107}{}
+{258}{F:}{}{1}{}{0}{}
+{259}{Non hai idea, gnomo... Perché non vieni a giocare con me? Ti mostrerò come ho ottenuto il mio nome...}{Non hai idea, gnomo... Perché non vieni a giocare con me? Ti mostrerò come ho ottenuto il mio nome...}{}{}{}{lf6 1}
+{260}{Oh, sì! Andiamo!}{}{5}{}{107}{}
+{261}{Uh... Va bene!}{}{-4}{}{107}{}
+{262}{F:}{}{1}{}{0}{}
+{263}{Dai, lascia che ti mostri perché mi chiamano Bunny. Con dei piedi grandi come i tuoi... so che ci divertiremo moltissimo.}{Vieni a scoprire perché mi chiamano Bunny. Con dei piedi grandi come i tuoi... so che ci divertiremo moltissimo.}{}{}{}{lf6 1}
+{264}{Oh, sì! Andiamo!}{}{5}{}{107}{}
+{265}{Uh... Va bene!}{}{-4}{}{107}{}
+{266}{F:}{}{1}{}{0}{}
+{267}{Scommetto di sì. Vieni, @pcname@... Sono sicura che l'orco che è in te apprezzerà davvero il mio lato animalesco...}{Scommetto di sì. Vieni, @pcname@... Sono sicura che l'orco che è in te apprezzerà davvero il mio lato animalesco...}{}{}{}{lf6 1}
+{268}{Sì! Andiamo!}{}{5}{}{107}{}
+{269}{Uh... Va bene!}{}{-4}{}{107}{}
+{270}{F:}{}{1}{}{0}{}
+{271}{Scommetto di sì, ragazzone. Vieni... Lascia che ti presenti la mia natura insaziabile...}{Scommetto di sì, ragazzone. Vieni... Lascia che ti presenti la mia natura insaziabile...}{}{}{}{lf6 1}
+{272}{Credo che la cosa mi piacerà davvero molto...}{}{5}{}{107}{}
+{273}{Uh... Va bene!}{}{-4}{}{107}{}
+{274}{F:}{}{1}{}{0}{}
+{275}{Dai, tesoro... Mettiamoci a saltellare!}{Dai, tesoro... Mettiamoci a saltellare!}{}{}{}{lf13 0, gf2347 0, gv 1040 0, gf 2445 0, gf 2338 0}
+{276}{Un altro cliente soddisfatto!}{Un altro cliente soddisfatto!}{}{}{}{lf13 0 }
+{277}{Abbi pazienza, tesoro! Bunny si prenderà cura di te.}{Abbi pazienza, tesoro! Bunny si prenderà cura di te.}{}{}{}{}
+{278}{Faresti meglio a sbrigarti! Il divertimento sta per cominciare senza di te!}{Faresti meglio a sbrigarti! Il divertimento sta per cominciare senza di te!}{}{}{}{}

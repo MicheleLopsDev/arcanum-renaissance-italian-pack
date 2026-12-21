@@ -1,0 +1,26 @@
+{1}{Salve, signore. Posso parlarvi un momento?}{Salve, signora. Posso parlarvi un momento?}{}{}{}{}
+{2}{Naturalmente...}{}{5}{}{5}{}
+{3}{No... devo andare immediatamente nelle stanze dei consiglieri...}{}{5}{}{8}{}
+{4}{}{}{}{}{}{}
+{5}{[Si inchina leggermente.] Siete un vero gentiluomo, signore. Non vi porterò via molto del vostro prezioso tempo. Sono un membro del Parlamento di Caladon...}{[Si inchina leggermente.] Siete una vera signora, signora. Non vi porterò via molto del vostro prezioso tempo. Sono un membro del Parlamento di Caladon...}{}{}{}{}
+{6}{Come posso aiutarti?}{}{5}{}{15}{}
+{7}{}{}{}{}{}{}
+{8}{Capisco. Penso che potreste voler riconsiderare, signore. Non ci vorrà molto...}{Capisco. Penso che potreste voler riconsiderare, signora. Non ci vorrà molto...}{}{}{}{}
+{9}{Molto bene. Continuate...}{}{5}{}{5}{}
+{10}{Te l'ho detto... non ho tempo per cose del genere...}{}{5}{}{12}{}
+{11}{}{}{}{}{}{}
+{12}{Sì, naturalmente. Ma sarò qui se cambierete idea prima dei procedimenti, signore...}{Sì, naturalmente. Ma sarò qui se cambierete idea prima dei procedimenti, signora...}{}{}{}{}
+{13}{}{}{}{}{}{}
+{14}{}{}{}{}{}{}
+{15}{Come sapete, Caladon è una monarchia, ma abbiamo un Parlamento eletto dai poteri limitati. Sappiamo anche che il Regno Unito ha un Parlamento, e che ciascun membro possiede un certo numero di voti, in base alle dimensioni e all'anzianità. Se potessimo persuadervi al nostro punto di vista, la cosa potrebbe avvantaggiarci entrambi...}{Come sapete, Caladon è una monarchia, ma abbiamo un Parlamento eletto dai poteri limitati. Sappiamo anche che il Regno Unito ha un Parlamento, e che ciascun membro possiede un certo numero di voti, in base alle dimensioni e all'anzianità. Se potessimo persuadervi al nostro punto di vista, la cosa potrebbe avvantaggiarci entrambi...}{}{}{}{gf2245 1}
+{16}{E qual è il vostro modo di pensare, signore?}{}{5}{}{18}{}
+{17}{}{}{}{}{}{}
+{18}{Riteniamo che Caladon debba avere 4 voti fin dall'inizio. Comprendiamo che si tratti dello stesso numero di Tarant, ma dobbiamo considerare l'importanza per il Regno Unito di un regno potente come Caladon. Se siete d'accordo, e potete assicurarvi che ciò venga inserito nell'accordo, allora possiamo assicurarci che vi vengano date 900 monete d'oro. Chiamatele spese di viaggio...}{Riteniamo che Caladon debba avere 4 voti fin dall'inizio. Comprendiamo che si tratti dello stesso numero di Tarant, ma dobbiamo considerare l'importanza per il Regno Unito di un regno potente come Caladon. Se siete d'accordo, e potete assicurarvi che ciò venga inserito nell'accordo, allora possiamo assicurarci che vi vengano date 900 monete d'oro. Chiamatele spese di viaggio...}{}{}{}{}
+{19}{Forse. Ci penserò.}{}{5}{}{}{lf1 1, fl 21}
+{20}{}{}{}{}{}{}
+{21}{Attenderemo con ansia l'esito dei negoziati. Tornate qui se avrete successo...}{Attenderemo con ansia l'esito dei negoziati. Tornate qui se avrete successo...}{}{}{}{}
+{22}{}{}{}{}{}{}
+{23}{Eccolo! Avete fatto un ottimo lavoro, signore! Le mie congratulazioni e i miei ringraziamenti! [Vi porge 900 monete d'oro.] Vi auguro la migliore fortuna in tutte le vostre imprese...}{Eccola! Avete fatto un ottimo lavoro, signora! Le mie congratulazioni e i miei ringraziamenti! [Vi porge 900 monete d'oro.] Vi auguro la migliore fortuna in tutte le vostre imprese...}{}{}{}{$$900}
+{24}{Grazie, e buona giornata...}{}{5}{}{0}{lf2 1}
+{25}{}{}{}{}{}{}
+{26}{Il Parlamento vi renderà onore per gli anni a venire, signore..!}{Il Parlamento vi renderà onore per gli anni a venire, signora..!}{}{}{}{}

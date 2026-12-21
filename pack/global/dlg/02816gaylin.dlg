@@ -1,0 +1,191 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{ta -69, ma -69}{82}{}
+{3}{T:10}{}{1}{ta -69, ma -69}{82}{}
+{7}{Possiamo fare affari?}{}{5}{re 41, me0, ma 70}{34}{}
+{8}{E stato scortese. ...Possiamo fare affari?}{}{5}{re -40, me0, ma 70}{46}{}
+{9}{Possiamo fare affari?}{}{5}{re 41, me1, ma 70}{41}{}
+{10}{E stato scortese. ...Possiamo fare affari?}{}{5}{re -40, me1, ma 70}{53}{}
+{11}{Possiamo fare affari?}{}{5}{re 41, me0, ta 70}{58}{}
+{12}{E stato scortese. ...Possiamo fare affari?}{}{5}{re -40, me0, ta 70}{65}{}
+{13}{Possiamo fare affari?}{}{5}{re 41, me1, ta 70}{70}{}
+{14}{E stato scortese. ...Possiamo fare affari?}{}{5}{re -40, me1, ta 70}{77}{}
+{16}{Noi scambiare cose.}{}{-4}{re 41, me0, ma 70}{34}{}
+{17}{Questo non è bello. Uh... Noi scambia roba.}{}{-4}{re -40, me0, ma 70}{46}{}
+{18}{Noi scambiare cose.}{}{-4}{re 41, me1, ma 70}{41}{}
+{19}{Questo non è bello. Uh... Noi scambia roba.}{}{-4}{re -40, me1, ma 70}{53}{}
+{20}{Noi scambiare cose.}{}{-4}{re 41, me0, ta 70}{58}{}
+{21}{Questo non è bello. Uh... Noi scambia roba.}{}{-4}{re -40, me0, ta 70}{65}{}
+{22}{Uh... Noi scambiare roba.}{}{-4}{re 41, me1, ta 70}{70}{}
+{23}{Questo non è bello. Uh... Noi scambia roba.}{}{-4}{re -40, me1, ta 70}{77}{}
+{24}{Ho trovato il tuo amuleto!}{}{5}{in 2864, qa1160 1}{129}{}
+{25}{Io preso amuleto!}{}{-4}{in 2864, qa1160 1}{129}{}
+{26}{Potete addestrarmi per diventare un Guaritore Esperto?}{}{5}{tr10 -1}{82}{et10 102}
+{27}{Io vole esse guaritor' espert'...}{}{-4}{tr10 -1}{82}{et10 102}
+{28}{Sto cercando lavoro. Hai bisogno di assistenza per qualcosa?}{}{5}{qu1160 0}{113}{}
+{29}{Io vuole lavoro. Tu vuole me?}{}{-4}{qu1160 0}{113}{}
+{30}{H:}{}{1}{}{82}{}
+{32}{C:}{}{1}{qu1160 4, ss8, ss-8}{82}{}
+{34}{Sento che sei un grande mago. Sono onorata di essere in tua presenza. Come posso esserti utile?}{Sento che sei un grande mago. Sono onorata di essere in tua presenza. Come posso esserti utile?}{}{}{}{}
+{35}{T:10}{}{1}{}{82}{}
+{36}{H:}{}{1}{}{82}{}
+{37}{Per favore, quali merci porti?}{}{5}{lf1 0}{96}{}
+{38}{Che roba hai?}{}{-4}{lf1 0}{96}{}
+{39}{B:}{}{1}{}{82}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Ci incontriamo di nuovo, o grande. In cosa posso esservi utile?}{Ci incontriamo di nuovo, o grande. In cosa posso esservi utile?}{}{}{}{}
+{42}{T:10}{}{1}{}{82}{}
+{43}{H:}{}{1}{}{82}{}
+{44}{B:}{}{1}{}{82}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Perdona il mio pregiudizio... Sento che sei un grande mago. Sono onorata di essere in tua presenza. Come posso esserti utile?}{Perdona il mio pregiudizio... Sento che sei un grande mago. Sono onorata di essere in tua presenza. Come posso esserti utile?}{}{}{}{}
+{47}{T:10}{}{1}{}{82}{}
+{48}{H:}{}{1}{}{82}{}
+{49}{Per favore, quali merci porti?}{}{5}{lf1 0}{96}{}
+{50}{Che roba hai?}{}{-4}{lf1 0}{96}{}
+{51}{B:}{}{1}{}{82}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Oh! Sei tu... Mie scuse. In cosa posso aiutarti, grande?}{Oh! Sei tu... Mie scuse. In cosa posso aiutarti, grande?}{}{}{}{}
+{54}{T:10}{}{1}{}{82}{}
+{55}{H:}{}{1}{}{82}{}
+{56}{B:}{}{1}{}{82}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Sento una grande aura tecnologica attorno a te. Sono onorata di fare la tua conoscenza. Come posso esserti utile?}{Sento una grande aura tecnologica attorno a te. Sono onorata di fare la tua conoscenza. Come posso esserti utile?}{}{}{}{}
+{59}{T:10}{}{1}{}{82}{}
+{60}{H:}{}{1}{}{82}{}
+{61}{Per favore, quali merci porti?}{}{5}{lf1 0}{96}{}
+{62}{Che roba hai?}{}{-4}{lf1 0}{96}{}
+{63}{B:}{}{1}{}{82}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Ci incontriamo di nuovo, o grande. In cosa posso esservi utile?}{Ci incontriamo di nuovo, o grande. In cosa posso esservi utile?}{}{}{}{}
+{66}{T:10}{}{1}{}{82}{}
+{67}{H:}{}{1}{}{82}{}
+{68}{B:}{}{1}{}{82}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{Perdona il mio pregiudizio... Sento una grande aura tecnologica attorno a te. Sono onorata di fare la tua conoscenza. Come posso esserti utile?}{Perdona il mio pregiudizio... Sento una grande aura tecnologica attorno a te. Sono onorata di fare la tua conoscenza. Come posso esserti utile?}{}{}{}{}
+{71}{T:10}{}{1}{}{82}{}
+{72}{H:}{}{1}{}{82}{}
+{73}{Per favore, quali merci porti?}{}{5}{lf1 0}{96}{}
+{74}{Che roba hai?}{}{-4}{lf1 0}{96}{}
+{75}{B:}{}{1}{}{82}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Oh! Sei tu... Mie scuse, @pcname@. In cosa posso aiutarti?}{Oh! Sei tu... Mie scuse, @pcname@. In cosa posso aiutarti?}{}{}{}{}
+{78}{T:10}{}{1}{}{82}{}
+{79}{H:}{}{1}{}{82}{}
+{80}{B:}{}{1}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Vi serve altro?}{Vi serve altro?}{}{}{}{}
+{83}{T:10}{}{1}{}{82}{}
+{84}{H:}{}{1}{}{82}{}
+{85}{Sto cercando lavoro. Hai bisogno di assistenza per qualcosa?}{}{5}{qu1160 0}{113}{}
+{86}{Io vuole lavoro. Tu vuole me?}{}{-4}{qu1160 0}{113}{}
+{87}{C:}{}{1}{qa1160 1, qb1160 3}{82}{}
+{88}{C:}{}{1}{qu1160 4, ss8, ss-8}{82}{ss9}
+{89}{B:}{}{1}{}{82}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{Cosa vuoi, vagabondo?}{Cosa vuoi, trovatella?}{}{}{}{}
+{92}{T:10}{}{1}{}{82}{}
+{93}{H:}{}{1}{}{82}{}
+{94}{B:}{}{1}{}{82}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Porto rare erbe curative e pozioni infuse. Troverai grande forza nei miei medicinali poiché sono creati da ricette di famiglia antichissime, tramandatemi da mia madre elfica.}{Porto rare erbe curative e pozioni infuse. Troverai grande forza nei miei medicinali poiché sono creati da ricette di famiglia antichissime, tramandatemi da mia madre elfica.}{}{}{}{lf1 1}
+{97}{T:10}{}{1}{}{82}{}
+{98}{Sto cercando lavoro. Hai bisogno di assistenza per qualcosa?}{}{5}{qu1160 0}{113}{}
+{99}{Io vuole lavoro. Tu vuole me?}{}{-4}{qu1160 0}{113}{}
+{100}{B:}{}{1}{}{82}{}
+{101}{E:}{}{1}{}{0}{}
+{102}{Posso addestrarti a diventare un guaritore esperto, ma ti costerà... 500 monete è ciò che chiedo. Che ne dici? La mia conoscenza vale le tue monete?}{Posso addestrarti a diventare un guaritore esperto, ma ti costerà... 500 monete è ciò che chiedo. Che ne dici? La mia conoscenza vale le tue monete?}{}{}{}{}
+{103}{Lo è. Ecco. Possiamo iniziare immediatamente?}{}{5}{$$500}{108}{}
+{104}{Sono a corto di monete. Tornerò con altre più tardi.}{}{5}{$$-499}{82}{}
+{105}{Uh... già. Ecco moneta. (le porgi le 500 monete)}{}{-4}{$$500}{108}{}
+{106}{Io non ho così tanto. Non posso farlo ora. Io torno.}{}{-4}{$$-499}{82}{}
+{107}{F:}{}{1}{}{0}{}
+{108}{Ti ringrazio, signore. [prende la moneta da te e spende del tempo a istruirti sulle vie della guarigione] La tua conoscenza è cresciuta fino a eguagliare la mia e ora puoi definirti Esperto, @pcname@. ...Se mai dovessi desiderare di diventare un Maestro Guaritore, dovrai cercare Fawn, a Qintarra. Che gli dèi sorridano su di te nei tuoi viaggi.}{Ti ringrazio, signora. [prende la moneta da te e spende del tempo a istruirti sulle vie della guarigione] La tua conoscenza è cresciuta fino a eguagliare la mia e ora puoi definirti Esperta, @pcname@. ...Se mai dovessi desiderare di diventare un Maestro Guaritore, dovrai cercare Fawn, a Qintarra. Che gli dèi sorridano su di te nei tuoi viaggi.}{}{}{}{$$-500, tr10 2, ru2170}
+{109}{Grazie.}{}{5}{}{82}{}
+{110}{A:}{}{5}{}{82}{}
+{111}{Uh... Grassie.}{}{-4}{}{82}{}
+{112}{E:}{}{-4}{}{0}{}
+{113}{Questa città è piccola e i miei bisogni sono pochi. Non c'è nulla che io abbia bisogno che uno straniero faccia per me. [ti guarda da capo a piedi, sembrando distante e pensierosa per un momento] Sembri un viaggiatore. Dimmi, viaggi molto lontano?}{Questa città è piccola e i miei bisogni sono pochi. Non c'è nulla che io abbia bisogno che uno straniero faccia per me. [ti guarda da capo a piedi, sembrando distante e pensierosa per un momento] Sembri un viaggiatore. Dimmi, viaggi molto lontano?}{}{}{}{}
+{114}{Sono nuovo in questa terra, ma sospetto che i miei viaggi mi porteranno lontano.}{}{5}{}{119}{}
+{115}{Sto solo iniziando il mio viaggio. Non so quanto lontano andrò.}{}{5}{}{119}{}
+{116}{Sì.}{}{5}{}{119}{}
+{117}{Io nuovo qui. Io non so dove vado.}{}{-4}{}{119}{}
+{118}{Uh... sì.}{}{-4}{}{119}{}
+{119}{Beh, allora. Se nei tuoi vagabondaggi ti capita di imbatterti in un amuleto elfico inciso con il nome N'Tala sulla sua faccia, ti chiederei di riportarmelo. È un vecchio cimelio di famiglia, rubato una generazione fa.}{Beh, allora. Se nei tuoi vagabondaggi ti capita di imbatterti in un amuleto elfico inciso con il nome N'Tala sulla sua faccia, ti chiederei di riportarmelo. È un vecchio cimelio di famiglia, rubato una generazione fa.}{}{}{}{qu1160 1}
+{120}{Dove pensi che possa essere?}{}{5}{}{122}{}
+{121}{Uh... tu forse no sa dove è?}{}{-4}{}{122}{}
+{122}{Non ho la benché minima idea di dove si trovi. [sembrando leggermente perplessa] Non riesco a capacitarmi del perché te ne abbia persino parlato... forse questi lunghi anni hanno confuso la mia mente. Beh, non importa. "Se" dovesse capitarti di trovarlo, ti ricompenserò generosamente. Ora... c'è nient'altro che possa fare per te?}{Non ho la benché minima idea di dove si trovi. [sembrando leggermente perplessa] Non riesco a capacitarmi del perché te ne abbia persino parlato... forse questi lunghi anni hanno confuso la mia mente. Beh, non importa. "Se" dovesse capitarti di trovarlo, ti ricompenserò generosamente. Ora... c'è nient'altro che possa fare per te?}{}{}{}{}
+{123}{T:10}{}{1}{}{82}{}
+{124}{H:}{}{1}{}{82}{}
+{125}{Potete addestrarmi per diventare un Guaritore Esperto?}{}{5}{tr10 1, tr10 -1, sk10 9}{102}{}
+{126}{Io vole esse guaritor' espert'...}{}{-4}{tr10 1, tr10 -1, sk10 9}{102}{}
+{127}{B:}{}{1}{}{82}{}
+{128}{E:}{}{1}{}{0}{}
+{129}{[sembrando sia scioccata che esultante] Hai l'Amuleto di N'Tala?}{[sembrando sia scioccata che esultante] Hai l'Amuleto di N'Tala?}{}{}{}{}
+{130}{Ci sono riuscito. Un elfo ad Acquachiara lo aveva in suo possesso.}{}{5}{}{132}{}
+{131}{Sì... Io preso da elfo in Acquachiara.}{}{-4}{}{132}{}
+{132}{[prende l'amuleto da te stringendolo con amore] Oh grazie! Pensavo fosse perduto per sempre! Mia madre proveniva da una famiglia di guaritori. Questo amuleto era stato tramandato per generazioni, finché non fu rubato quasi 70 anni fa! Ecco 1000 monete... mi rendo conto che vale molto di più, ma è tutto ciò che ho. Grazie mille @pcname@!}{[prende l'amuleto da te stringendolo con amore] Oh grazie! Pensavo fosse perduto per sempre! Mia madre proveniva da una famiglia di guaritori. Questo amuleto era stato tramandato per generazioni, finché non fu rubato quasi 70 anni fa! Ecco 1000 monete... mi rendo conto che vale molto di più, ma è tutto ciò che ho. Grazie mille @pcname@!}{}{}{}{in2864, $$1000, qu1160 4}
+{133}{Il mio piacere. Conosceresti per caso l'ubicazione di Qintarra?}{}{5}{ss9}{139}{}
+{134}{Uh... già. Mmm... tu no sa dove è Keentarra, forse?}{}{-4}{ss9}{139}{}
+{135}{Il mio piacere. Conosceresti per caso l'ubicazione di Qintarra?}{}{5}{ss8, ss-8}{139}{ss9}
+{136}{Uh... già. Mmm... tu no sa dove è Keentarra, forse?}{}{-4}{ss8, ss-8}{139}{ss9}
+{137}{Il mio piacere. Conosceresti per caso l'ubicazione di Qintarra?}{}{5}{ss-7}{139}{}
+{138}{Uh... già. Mmm... tu no sa dove è Keentarra, forse?}{}{-4}{ss-7}{139}{}
+{139}{Qintarra? [sembra pensierosa per un momento] La sua ubicazione è un segreto custodito... ma hai fatto un tale servizio restituendomi questo, che te lo dirò. Ecco. Questa è l'ubicazione di Qintarra. [indica la posizione sulla tua mappa]}{Qintarra? [sembra pensierosa per un momento] La sua ubicazione è un segreto custodito... ma hai fatto un tale servizio restituendomi questo, che te lo dirò. Ecco. Questa è l'ubicazione di Qintarra. [indica la posizione sulla tua mappa]}{}{}{}{mm6, mm17}
+{140}{Grazie, Gaylin! Vado a continuare i miei viaggi. Addio!}{}{5}{}{0}{}
+{141}{Grazie Gayleen! Io va ora. Ciao ciao.}{}{-4}{}{0}{}
+{142}{E:}{}{1}{}{0}{}
+{143}{}{}{}{}{}{}
+{144}{}{}{}{}{}{}
+{145}{}{}{}{}{}{}
+{146}{}{}{}{}{}{}
+{147}{}{}{}{}{}{}
+{148}{G:}{}{}{}{}{}
+{149}{Dimmi come arrivare a Qintarra!}{}{5}{ss8, ss-8}{154}{}
+{150}{Dimmi dove sta Keentarra!}{}{-4}{ss8, ss-8}{154}{}
+{151}{È ora di morire...}{}{5}{}{}{co, fl 164}
+{152}{Tu muori ora signora!}{}{-4}{}{}{co, fl 164}
+{153}{F:}{}{1}{}{0}{}
+{154}{Qu.. Qu.. Qintarra? [I suoi occhi sono sgranati per lo spavento.] La sua ubicazione è un segreto custodito...}{Qu.. Qu.. Qintarra? [I suoi occhi sono sgranati per lo spavento.] La sua ubicazione è un segreto custodito...}{}{}{}{}
+{155}{Dimmi dov'è, donna! ...o te ne pentirai.}{}{5}{}{158}{ss9}
+{156}{Parla ora! O tu farsi molto male!}{}{-4}{}{158}{ss9}
+{157}{F:}{}{1}{}{0}{}
+{158}{Va bene. [La sua mano trema per la paura mentre indica un luogo sulla tua mappa.] Ti ho dato quello che volevi... Ora mostra pietà... Ti scongiuro...}{Va bene. [La sua mano trema per la paura mentre indica un luogo sulla tua mappa.] Ti ho dato quello che volevi... Ora mostra pietà... Ti scongiuro...}{}{}{}{mm6, mm17}
+{159}{Posso essere clemente... Grazie per l'informazione, Gaylin.}{}{5}{}{0}{}
+{160}{Uh... va bene. Grasie.}{}{-4}{}{0}{}
+{161}{[La guardi con disprezzo.] Penso che ti ucciderò comunque...}{}{5}{}{}{co, fl 164}
+{162}{[La guardi con disprezzo.] Tu essere debole! Io no piace debole...}{}{-4}{}{}{co, fl 164}
+{163}{E:}{}{1}{}{0}{}
+{164}{Agh! Noooo!}{Agh! Noooo!}{}{}{}{}
+{165}{}{}{}{}{}{}
+{166}{}{}{}{}{}{}
+{167}{}{}{}{}{}{}
+{168}{}{}{}{}{}{}
+{169}{}{}{}{}{}{}
+{170}{No! Augh! Il dolore... Perché mi hai riportato in vita? [Geme come se fosse nel dolore.]}{No! Augh! Il dolore... Perché mi hai riportato in vita? [Geme come se fosse nel dolore.]}{}{}{}{}
+{171}{Dimmi come arrivare a Qintarra!}{}{5}{ss8, ss-8}{178}{}
+{172}{Dimmi dove sta Keentarra!}{}{-4}{ss8, ss-8}{178}{}
+{173}{Cosa ci fai nelle Tristi Colline, elfo?}{}{5}{ss-7}{188}{}
+{174}{Perché elfo sta in Tristi Colline?}{}{-4}{ss-7}{188}{}
+{175}{Aha! Ti ho uccisa ancora una volta, Gaylin!}{}{5}{ss 9}{}{fl 197}
+{176}{Ah ah! Tu essere morto n'altra volta Gayleen!}{}{-4}{ss 9}{}{fl 197}
+{177}{F:}{}{1}{}{0}{}
+{178}{Noooo! Non posso! [Geme di nuovo, come se il suo dolore fosse aumentato.] La sua ubicazione... È un segreto custodito... Non devo dire...}{Noooo! Non posso! [Geme di nuovo, come se il suo dolore fosse aumentato.] La sua ubicazione... È un segreto custodito... Non devo dire...}{}{}{}{}
+{179}{Dimmi dov'è, donna! ...o non ti lascerò mai riposare!}{}{5}{}{182}{ss9}
+{180}{Parla ora! O io non ti lascio andare!}{}{-4}{}{182}{ss9}
+{181}{F:}{}{1}{}{0}{}
+{182}{No! Non puoi farlo! Non oseresti... [Grida e geme per qualche istante in grande agonia.] Te lo dirò! [Spiega come arrivare a Qintarra e tu segni le istruzioni sulla tua mappa.] Ti ho dato quello che volevi... Ora mostra pietà... Ti scongiuro... Liberami!}{No! Non puoi farlo! Non oseresti... [Grida e geme per qualche istante in grande agonia.] Te lo dirò! [Spiega come arrivare a Qintarra e tu segni le istruzioni sulla tua mappa.] Ti ho dato quello che volevi... Ora mostra pietà... Ti scongiuro... Liberami!}{}{}{}{mm6, mm17}
+{183}{Posso essere clemente... Addio, Gaylin.}{}{5}{}{0}{}
+{184}{Uh... va bene. Grasie.}{}{-4}{}{0}{}
+{185}{[La guardi con disprezzo.] Sì... puoi morire adesso.}{}{5}{}{0}{}
+{186}{[La guardi con disprezzo.] Tu essere debole! Torna a essere morta!}{}{-4}{}{0}{}
+{187}{E:}{}{1}{}{0}{}
+{188}{[Sembra confusa per un momento.] Tristi Colline? [Un gemito di dolore le sfugge.] No... Sono a... Bella... Qintarra. Mia nonna... Grande guaritrice elfa... Qintarra... così bella...}{[Sembra confusa per un momento.] Tristi Colline? [Un gemito di dolore le sfugge.] No... Sono a... Bella... Qintarra. Mia nonna... Grande guaritrice elfa... Qintarra... così bella...}{}{}{}{}
+{189}{Qintarra? Dov'è?}{}{5}{}{192}{}
+{190}{Keentarra? Dove sta quello?}{}{-4}{}{192}{}
+{191}{E:}{}{1}{}{0}{}
+{192}{[Urla di dolore.] No! Non te lo svelerò! [Urla di nuovo.] Non può essere rivelato a nessuno!}{[Urla di dolore.] No! Non te lo svelerò! [Urla di nuovo.] Non può essere rivelato a nessuno!}{}{}{}{}
+{193}{Dimmi!}{}{5}{}{}{fl 196}
+{194}{Tu parla!}{}{-4}{}{}{fl 196}
+{195}{F:}{}{1}{}{0}{}
+{196}{[Urla di dolore.] No! Non lo rivelerò! [Urla di nuovo.] Mai! [Il suo spirito svanisce.]}{[Urla di dolore.] No! Non lo rivelerò! [Urla di nuovo.] Mai! [Il suo spirito svanisce.]}{}{}{}{}
+{197}{[Urla di dolore.] No! Sei un abominio malvagio! [Urla di nuovo in assoluta agonia e il suo spirito svanisce.]}{[Urla di dolore.] No! Sei un abominio malvagio! [Urla di nuovo in assoluta agonia e il suo spirito svanisce.]}{}{}{}{}

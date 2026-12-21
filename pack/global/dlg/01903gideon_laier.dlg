@@ -1,0 +1,117 @@
+{1}{So chi sei. [L'uomo di fronte a te è magro, scattante, con occhi grigi e ferini. Si sfiora un pugnale alla cintura.]}{So chi sei. [L'uomo di fronte a te è magro, scattante, con occhi grigi e ferini. Si sfiora un pugnale alla cintura.]}{}{}{}{gf2600 1}
+{2}{Scusa? Di cosa stai parlando?}{}{5}{}{-4}{}
+{3}{Uh... cossa?}{}{-4}{}{-4}{}
+{5}{Che intendi dire? Ti trovi nel bel mezzo del villaggio degli Elfi Scuri, e qui non c'è nessuno che non dovrebbe esserci. Quindi perché non dovrei sapere chi sei...?}{Che intendi dire? Ti trovi nel bel mezzo del villaggio degli Elfi Scuri, e qui non c'è nessuno che non dovrebbe esserci. Quindi perché non dovrei sapere chi sei...?}{}{}{}{}
+{6}{Sì, certo signore. Mi dispiace tanto, signore...}{}{5}{}{17}{}
+{7}{Togliti di mezzo, straniero. Ho delle cose da fare...}{}{5}{}{23}{}
+{8}{Devo proprio andare...}{}{5}{}{26}{}
+{9}{Eh...}{}{-4}{}{29}{}
+{11}{[L'uomo ride.] Indossi l'amuleto della Mano Molocheana. Non mostri alcun rispetto per il tuo padrone?}{[L'uomo ride.] Indossi l'amuleto della Mano Molocheana. Non mostri alcun rispetto per il tuo padrone?}{}{}{}{}
+{12}{Sì, certo signore. Mi dispiace tanto, signore...}{}{5}{}{17}{}
+{13}{Non ho padroni. È evidente che non sai nulla delle tradizioni della Mano...}{}{5}{}{23}{}
+{14}{Devo proprio andare...}{}{5}{}{26}{}
+{15}{Eh...}{}{-4}{}{29}{}
+{17}{Troppo tardi per questo. Pensi che la Mano non riconosca i suoi? O... [ti lancia un'occhiata significativa]... non riconosca la sua preda?}{Troppo tardi per questo. Pensi che la Mano non riconosca i suoi? O... [ti lancia un'occhiata significativa]... non riconosca la sua preda?}{}{}{}{}
+{21}{Dunque. Tu sai chi sono. Tu chi sei?}{}{5}{}{32}{}
+{23}{Ah ah ah ah! Un tentativo coraggioso, amico mio! Avrei fatto lo stesso al tuo posto. [Il suo volto si fa impassibile.] E a quel punto capirei che il mio stratagemma non ha funzionato. Credevi davvero che la Mano non avrebbe riconosciuto la sua preda? Ti stavamo cercando da molto tempo, straniero...}{Ah ah ah ah! Un tentativo coraggioso, amico mio! Avrei fatto lo stesso al tuo posto. [Il suo volto si fa impassibile.] E a quel punto capirei che il mio stratagemma non ha funzionato. Credevi davvero che la Mano non avrebbe riconosciuto la sua preda? Ti stavamo cercando da molto tempo, straniero...}{}{}{}{}
+{24}{Dunque. Tu sai chi sono. Tu chi sei?}{}{5}{}{32}{}
+{26}{No, temo non sia possibile, amico mio. Ti ho detto che so chi sei, e lo so. Credevi forse che la Mano Molocheana non avrebbe riconosciuto la sua preda se le fosse camminata proprio davanti?}{No, temo non sia possibile, amico mio. Ti ho detto che so chi sei, e lo so. Credevi forse che la Mano Molocheana non avrebbe riconosciuto la sua preda se le fosse camminata proprio davanti?}{}{}{}{}
+{27}{Dunque. Tu sai chi sono. Tu chi sei?}{}{5}{}{32}{}
+{29}{Capisco. Sei un po' lento di comprendonio, mio amico? Forse devo essere un po' più chiaro. Faccio parte della Mano Molocheana. Tu sei chi stiamo cercando. E ora ti sei consegnato a noi...}{Capisco. Sei un po' lento di comprendonio, mio amico? Forse devo essere un po' più chiaro. Faccio parte della Mano Molocheana. Tu sei chi stiamo cercando. E ora ti sei consegnato a noi...}{}{}{}{}
+{30}{Uh... chi tu?}{}{-4}{}{32}{}
+{32}{[Inchina leggermente il capo.] Sono Gideon Laier, Prima Lama della Mano Molocheana. Ti cerco da molto tempo. Ed eccoti qui, dritto tra le mie braccia. Davvero interessante...}{[Inchina leggermente il capo.] Sono Gideon Laier, Prima Lama della Mano Molocheana. Ti cerco da molto tempo. Ed eccoti qui, dritto tra le mie braccia. Davvero interessante...}{}{}{}{}
+{33}{Sì, davvero. Sono curioso... perché la Mano Molocheana vuole uccidermi?}{}{5}{}{43}{}
+{34}{Trovo interessante che tu sia un mero capro espiatorio per gli Elfi Oscuri...}{}{5}{}{39}{re -5}
+{35}{Non m'importa. Togliti di mezzo, o trasformo questo posto in un bagno di sangue...}{}{5}{}{}{co, fl 80}
+{36}{Uh... perché vuoi uccidermi?}{}{-4}{}{43}{}
+{37}{Credo proprio che ti ammazzo. Ti spacco la testa...}{}{-4}{}{}{co, fl 80}
+{39}{[Ride, ma i suoi occhi tradiscono la sua rabbia.] La Mano non serve nessuno, straniero. Gli Elfi Scuri sono i nostri datori di lavoro più recenti, e niente di più. Ti suggirisco di tenere a freno la lingua...}{[Ride, ma i suoi occhi tradiscono la sua rabbia.] La Mano non serve nessuno, straniero. Gli Elfi Scuri sono i nostri datori di lavoro più recenti, e niente di più. Ti suggirisco di tenere a freno la lingua...}{}{}{}{}
+{40}{Va bene. Ma perché la Mano Molochea sta cercando di uccidermi?}{}{5}{}{43}{}
+{41}{Ti suggerisco di estrarre quel pugnale, codardo...}{}{5}{}{}{co, fl 80}
+{43}{Per cos'altro? Siamo assassini, amico mio. Siamo stati ingaggiati per ucciderti. C'è qualcos'altro da dire?}{Per cos'altro? Siamo assassini, amico mio. Siamo stati ingaggiati per ucciderti. C'è qualcos'altro da dire?}{}{}{}{}
+{44}{Ma perché? Che cosa ho fatto?}{}{5}{}{49}{}
+{45}{Sì. Tra un momento reciterò le tue preghiere funebri...}{}{5}{}{}{co, fl 80}
+{46}{Perché? Cosa ho fatto di sbagliato?}{}{-4}{}{49}{}
+{47}{Tu scemo. Io uccido te adesso.}{}{-4}{}{}{co, fl 80}
+{49}{Tristemente, non hai fatto assolutamente nulla. Il contratto originale era per un nano di nome Stennar Tagliapietre, che fingeva di essere uno gnomo quando si imbarcò sull'IFS Zephyr. Hai parlato con il nano, e così ti sei immischiato nei suoi affari. Ti stiamo cacciando da allora...}{Tristemente, non hai fatto assolutamente nulla. Il contratto originale era per un nano di nome Stennar Tagliapietre, che fingeva di essere uno gnomo quando si imbarcò sull'IFS Zephyr. Hai parlato con il nano, e così ti sei immischiato nei suoi affari. Ti stiamo cacciando da allora...}{}{}{}{}
+{50}{Perché gli Elfi Scuri volevano uccidere Stennar Tagliapietre...?}{}{5}{}{64}{}
+{51}{Quindi, mi sono semplicemente trovato nel posto sbagliato al momento sbagliato...}{}{5}{}{55}{}
+{52}{Beh, la tua caccia è finita, cretino. Preparati a morire...}{}{5}{}{}{co, fl 80}
+{53}{Tu sai perché Elfi Scuri vogliono nano morto?}{}{-4}{}{64}{}
+{55}{Sembrerebbe di sì.}{Sembrerebbe di sì.}{}{}{}{}
+{56}{Beh, la Mano è sciatta. Non ho avuto problemi con i tuoi pietosi assassini.}{}{5}{}{60}{re -5}
+{57}{Eppure non ti chiedi perché gli Elfi Oscuri volessero morto Stennar?}{}{5}{}{64}{}
+{60}{[Gideon sorride appena.] Forse ti andrebbe di provare con me, allora...}{[Gideon sorride appena.] Forse ti andrebbe di provare con me, allora...}{}{}{}{lf3 1}
+{61}{Quando sei pronto...}{}{5}{}{}{co, fl 80}
+{62}{Perché gli Elfi Scuri volevano uccidere Stennar Tagliapietre...?}{}{5}{}{64}{}
+{64}{Questo non è importante per me. La Mano è composta da assassini. Forniamo un servizio che eseguiamo molto bene, e veniamo pagati per quel servizio al completamento del nostro contratto. Nient'altro è importante, amico mio. La Mano non ha coscienza né moralità. Noi siamo la morte. Questa morte è ora arrivata a te...}{Questo non è importante per me. La Mano è composta da assassini. Forniamo un servizio che eseguiamo molto bene, e veniamo pagati per quel servizio al completamento del nostro contratto. Nient'altro è importante, amico mio. La Mano non ha coscienza né moralità. Noi siamo la morte. Questa morte è ora arrivata a te...}{}{}{}{}
+{65}{La Mano non è sempre stata così...}{}{5}{gf2309 1}{82}{lf1 1}
+{66}{Capisco. Quindi la Mano adora Arronax?}{}{5}{gf2309 0}{124}{}
+{67}{Lo trovo divertente. Ho ucciso ciascuno dei vostri incompetenti assassini...}{}{5}{lf3 0}{75}{}
+{68}{Sì. La morte ed io siamo vecchi amici. Permetti che vi presenti...}{}{5}{}{}{co, fl 80}
+{69}{Allora... uh... mmmm}{}{-4}{}{71}{}
+{71}{Questa è una perdita di tempo. Addio, mio amico ottuso. Per quel che vale, sei stato un avversario piuttosto degno. Ma aspetta un momento... non mi hai mai detto cosa ci fai qui. Che ragione mai potresti avere per trovarti QUI?}{Questa è una perdita di tempo. Addio, mio amico ottuso. Per quel che vale, sei stato un avversario piuttosto degno. Ma aspetta un momento... non mi hai mai detto cosa ci fai qui. Che ragione mai potresti avere per trovarti QUI?}{}{}{}{}
+{72}{Uh... Arronax cerca di uccidermi! Elfi Scuri lo aiutano!}{}{-4}{}{124}{}
+{73}{Uh... Io non dico niente. Ammazzo te invece...}{}{-4}{}{}{co, fl 80}
+{75}{[Gideon sorride appena.] Forse ti andrebbe di provare con me, allora...}{[Gideon sorride appena.] Forse ti andrebbe di provare con me, allora...}{}{}{}{}
+{76}{No, ma mi sorprende la tua lealtà. La Mano è cambiata molto...}{}{5}{gf2309 1}{82}{}
+{77}{Forse più tardi. Quando ha iniziato la Mano a servire Arronax?}{}{5}{gf2309 0}{124}{}
+{78}{Quando sei pronto...}{}{5}{}{}{co, fl 80}
+{80}{Sì. Questo è il modo migliore...}{Sì. Questo è il modo migliore...}{}{}{}{}
+{82}{[Ti rivolge uno sguardo severo.] Cosa puoi mai sapere della Mano, straniero? Siamo assassini da più di 1000 anni. La nostra fedina è immacolata, le nostre tecniche quelle dei più antichi maestri. Non ci conosci affatto...}{[Ti rivolge uno sguardo severo.] Cosa puoi mai sapere della Mano, straniero? Siamo assassini da più di 1000 anni. La nostra fedina è immacolata, le nostre tecniche quelle dei più antichi maestri. Non ci conosci affatto...}{}{}{}{}
+{83}{Conosco i Derian-Ka, Gideon. So perché la Mano li ha lasciati...}{}{5}{}{85}{}
+{85}{Cosa? Come hai potuto...? Non sai niente! Un mero frammento di informazione... un vecchio nome...! Non hai la benché minima idea di cosa stai parlando!}{Cosa? Come hai potuto...? Non sai niente! Un mero frammento di informazione... un vecchio nome...! Non hai la benché minima idea di cosa stai parlando!}{}{}{}{}
+{86}{Sì, Gideon. Lo so. [Gli parli del libro che Joachim ti ha mandato.]}{}{5}{}{88}{}
+{88}{[Rimane in silenzio per molto tempo.] Dunque, conosci la nostra storia. Potresti benissimo essere l'unica persona vivente, al di fuori della Mano, a sapere queste cose. Che un tempo servissimo fini così malvagie è per noi motivo di vergogna...}{[Rimane in silenzio per molto tempo.] Dunque, conosci la nostra storia. Potresti benissimo essere l'unica persona vivente, al di fuori della Mano, a sapere queste cose. Che un tempo servissimo fini così malvagie è per noi motivo di vergogna...}{}{}{}{}
+{89}{Perché la Mano è stata così disonorata?}{}{5}{}{91}{}
+{91}{Hai idea di che razza di mostro fosse Kerghan il Terribile? Scoprì tutte le oscure arti negromantiche. Conduceva esperimenti sulle anime vive, uccidendole per poi risollevarle dai morti. I Derian-Ka erano il suo malvagio prodigio, e noi li servimmo senza fare domande per 500 anni. Non ci era mai stato detto ciò che Kerghan aveva fatto...}{Hai idea di che razza di mostro fosse Kerghan il Terribile? Scoprì tutte le oscure arti negromantiche. Conduceva esperimenti sulle anime vive, uccidendole per poi risollevarle dai morti. I Derian-Ka erano il suo malvagio prodigio, e noi li servimmo senza fare domande per 500 anni. Non ci era mai stato detto ciò che Kerghan aveva fatto...}{}{}{}{}
+{92}{E poi il vostro capo, Trellian, trovò qualcosa...}{}{5}{}{94}{}
+{94}{Sì... si dice che abbia trovato gli scritti di Kerghan, che descrivevano in dettaglio gli esperimenti che soleva compiere sulle sue vittime. Ciò fece venire la nausea a Trellian per il ribrezzo e la disperazione. Giurò di distruggere i Derian-Ka, a qualunque costo...}{Sì... si dice che abbia trovato gli scritti di Kerghan, che descrivevano in dettaglio gli esperimenti che soleva compiere sulle sue vittime. Ciò fece venire la nausea a Trellian per il ribrezzo e la disperazione. Giurò di distruggere i Derian-Ka, a qualunque costo...}{}{}{}{}
+{95}{Aspetta un momento. In effetti potrei avere il diario di Kerghan...}{}{5}{in 5244, gf2382 1}{99}{}
+{96}{Penso di aver letto il diario di Kerghan...}{}{5}{ni 5244, gf2382 1}{99}{}
+{97}{Eppure eccoti qui, a commettere di nuovo gli stessi errori...}{}{5}{}{121}{}
+{99}{Cosa? Dove l'hai trovato...?}{Cosa? Dove l'hai trovato...?}{}{}{}{}
+{100}{Ero nelle caverne del Clan Tagliapietre... [Glielo racconti.]}{}{5}{}{102}{re +5}
+{102}{Interessante. Sembri saperne molto. [Gideon sembra turbato.] Dimmi... cosa ci fai qui? Cosa ti porta nel villaggio degli Elfi Scuri? Sembrerebbe l'ultimo posto in cui vorresti trovarti...}{Interessante. Sembri saperne molto. [Gideon sembra turbato.] Dimmi... cosa ci fai qui? Cosa ti porta nel villaggio degli Elfi Scuri? Sembrerebbe l'ultimo posto in cui vorresti trovarti...}{}{}{}{}
+{103}{È una bella storia... [Glielo racconti.]}{}{5}{}{115}{re +5}
+{104}{Questo non ha importanza. Ma TU stai facendo lo stesso errore di prima...}{}{5}{}{121}{}
+{105}{Non sono affari tuoi, Laier. E tu hai molto di cui rispondere...}{}{5}{}{111}{re -5}
+{106}{Scusa, ma devo proprio andare...}{}{5}{}{108}{}
+{108}{[Gideon ci pensa un momento. Poi annuisce.] Bene. Sei libero di andare. Verificherò le cose che hai detto. Se menti, sarai morto. E se dici la verità, beh, potresti essere morto comunque. Addio...}{[Gideon ci pensa un momento. Poi annuisce.] Bene. Sei libero di andare. Verificherò le cose che hai detto. Se menti, sarai morto. E se dici la verità, beh, potresti essere morto comunque. Addio...}{}{}{}{}
+{109}{E:}{}{1}{}{0}{}
+{111}{[La sua fronte si corruga.] Ammetto di essermi potuto sbagliare, ma non tirare troppo la corda, amico. Una mia sola parola e saresti morto prima ancora di averla sentita. È chiaro?}{[La sua fronte si corruga.] Ammetto di essermi potuto sbagliare, ma non tirare troppo la corda, amico. Una mia sola parola e saresti morto prima ancora di averla sentita. È chiaro?}{}{}{}{}
+{112}{Scusa per quello. Ma stai FACENDO lo stesso errore di prima...}{}{5}{}{121}{}
+{113}{Le tue minacce fanno ridere. Preparati a morire, assassino...}{}{1}{}{}{co, fl 80}
+{115}{Quindi... Arronax sta tornando, e sembra che gli Elfi Scuri lo stiano aiutando a farlo. [La rabbia divampa nei suoi occhi.] E ancora una volta, la Mano viene usata per scopi malvagi. Le cose non staranno più così. [Lancia un'occhiata verso la casa di M'in Gorad.] E quanto a te. Mi dispiace profondamente. La Mano non ti disturberà più...}{Quindi... Arronax sta tornando, e sembra che gli Elfi Scuri lo stiano aiutando a farlo. [La rabbia divampa nei suoi occhi.] E ancora una volta, la Mano viene usata per scopi malvagi. Le cose non staranno più così. [Lancia un'occhiata verso la casa di M'in Gorad.] E quanto a te. Mi dispiace profondamente. La Mano non ti disturberà più...}{}{}{}{rp 1024, gf2476 1, gf2626 0}
+{116}{Grazie, Gideon...}{}{5}{pa 6614}{142}{}
+{117}{Grazie, Gideon...}{}{5}{pa -6614}{148}{}
+{118}{Grazie, Gideon!}{}{-4}{pa 6614}{142}{}
+{119}{Grazie, Gideon!}{}{-4}{pa -6614}{148}{}
+{121}{Cosa? Che intendi?}{Cosa? Che intendi?}{}{}{}{}
+{122}{Se pensavi che Kerghan fosse malvagio, che mi dici di Arronax?}{}{5}{}{124}{}
+{124}{Arronax? Che diavolo c'entra Arronax con tutto questo?}{Arronax? Che diavolo c'entra Arronax con tutto questo?}{}{}{}{}
+{125}{Sta tornando. Gli Elfi Oscuri sono coinvolti... [Raccontagli tutto.]}{}{5}{lf1 1}{138}{}
+{126}{Sta tornando. Gli Elfi Oscuri sono coinvolti... [Raccontagli tutto.]}{}{5}{lf1 0}{129}{}
+{127}{Uh... Lui sta per tornare! [Gli racconti tutto.]}{}{-4}{}{129}{}
+{129}{Interessante. [Puoi vedere che Gideon non è del tutto sicuro di crederti.] Sembra che forse dovrei verificare alcune cose. [Lancia un'occhiata verso la casa di M'in Gorad.] E quanto a te. Non sono sicuro di cosa fare con te...}{Interessante. [Puoi vedere che Gideon non è del tutto sicuro di crederti.] Sembra che forse dovrei verificare alcune cose. [Lancia un'occhiata verso la casa di M'in Gorad.] E quanto a te. Non sono sicuro di cosa fare con te...}{}{}{}{}
+{130}{Credimi, stai lavorando per la fazione sbagliata, Gideon...}{}{5}{}{135}{}
+{131}{Posso dirti io cosa farò di TE, codardo...}{}{5}{}{}{co, fl 80}
+{132}{Magari mi lasci vivere...?}{}{-4}{}{135}{}
+{133}{Tu urlerai quando ti strappo la testa...}{}{-4}{}{}{co, fl 80}
+{135}{Forse. [Ci pensa un momento.] Non ti ucciderò oggi. Vedrò se c'è del vero in quello che dici. In caso contrario... sarai morto in poco tempo. E se è vero, beh, potresti finire per morire comunque. Ti concedo oggi, e solo oggi. Addio...}{Forse. [Ci pensa un momento.] Non ti ucciderò oggi. Vedrò se c'è del vero in quello che dici. In caso contrario... sarai morto in poco tempo. E se è vero, beh, potresti finire per morire comunque. Ti concedo oggi, e solo oggi. Addio...}{}{}{}{}
+{136}{E:}{}{1}{}{-18}{lf2 1}
+{138}{Capisco. [La rabbia divampa negli occhi di Gideon.] Ci hanno mentito, ancora una volta. Qualcuno ne risponderà a suo tempo. [Lancia un'occhiata verso la casa di M'in Gorad.] E quanto a te. Mi dispiace profondamente. La Mano non ti disturberà più...}{Capisco. [La rabbia divampa negli occhi di Gideon.] Ci hanno mentito, ancora una volta. Qualcuno ne risponderà a suo tempo. [Lancia un'occhiata verso la casa di M'in Gorad.] E quanto a te. Mi dispiace profondamente. La Mano non ti disturberà più...}{}{}{}{rp 1024, gf2476 1, gf2626 0}
+{139}{Grazie, Gideon...}{}{5}{pa 6614}{142}{}
+{140}{Grazie, Gideon...}{}{5}{pa -6614}{148}{}
+{142}{E Vollinger... la tua missione è compiuta. Puoi tornare ai tuoi precedenti incarichi...}{E Vollinger... la tua missione è compiuta. Puoi tornare ai tuoi precedenti incarichi...}{}{}{}{}
+{143}{Cosa? Vollinger! Fai parte della Mano Molocheana?}{}{5}{}{-6}{}
+{145}{...se ti fosse concesso di proseguire il viaggio con il nostro amico qui presente? Stavo pensando esattamente la stessa cosa. Sì... puoi restare con lui finché lo riterrà necessario. È il minimo che la Mano possa fare per i guai che ti ha causato...}{...se ti fosse concesso di proseguire il viaggio con il nostro amico qui presente? Stavo pensando esattamente la stessa cosa. Sì... puoi restare con lui finché lo riterrà necessario. È il minimo che la Mano possa fare per i guai che ti ha causato...}{}{}{}{}
+{146}{Grazie. Immagino sia meglio che mi metta in cammino...}{}{5}{}{148}{}
+{148}{Buona fortuna... non ci rivedremo più. [Si guarda intorno con aria furtiva.] Ti consiglio di lasciare questo posto non appena avrai sbrigato i tuoi affari...}{Buona fortuna... non ci rivedremo più. [Si guarda intorno con aria furtiva.] Ti consiglio di lasciare questo posto non appena avrai sbrigato i tuoi affari...}{}{}{}{}
+{149}{Addio, Gideon...}{}{5}{}{-18}{lf3 1}
+{151}{La nostra conversazione è finita...}{La nostra conversazione è finita...}{}{}{}{}
+{152}{La Mano non ti disturberà più, amico...}{La Mano non ti disturberà più, amico...}{}{}{}{}
+{153}{}{}{}{}{}{}
+{154}{}{}{}{}{}{}
+{155}{}{}{}{}{}{}
+{156}{}{}{}{}{}{}

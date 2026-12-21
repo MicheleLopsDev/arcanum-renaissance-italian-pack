@@ -1,0 +1,117 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve, Maestro. Posso chiedervi quale collegio padroneggiate?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Di quale collegio siete maestra, grande maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Quindi di cosa sei la maestra, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonate la mia eventuale offesa grande maga. Posso chiedere il vostro nome?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh... posso chiedere il vostro nome, signore?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Abbastanza scortese per una "maestra". Voi chi siete, comunque?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Ho una domanda.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Maestro Terrin? Posso farvi una domanda?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Posso avere un momento del vostro tempo, Addo?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Uff! ...ho una domanda... "maestra".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Vi prego di perdonare la mia intrusione, Addo. Posso farvi una domanda?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Posso chiedervi cortesemente un momento del vostro tempo, Addo?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Ehm... Quale tuo nome?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Ehm... quale tuo nome, cattiva?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Ehm... Io chiede cosa, cattiva?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Ho migliorato le mie capacità nella magia della terra, Maestro Terrin.}{}{5}{lf4 1, sc3 5, lf5 0}{78}{}
+{19}{Ho potenziato la mia aura magica, Maestro Terrin.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Mi interessa ottenere la maestria della terra.}{}{5}{gf2411 0, ma30, lf1 1, sc3 5}{101}{}
+{21}{Non ho ancora completato la prova per la maestria, Addo.}{}{5}{LF7 1, gf2415 0}{115}{}
+{22}{Ho completato la prova e ho ottenuto la maestria della terra!}{}{5}{gf2415 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Sono Addo Terrin, Maestro della Terra. Posso esservi d'aiuto?}{Sono Addo Terrin, Maestro della Terra. Posso esservi d'aiuto?}{}{}{}{lf1 1}
+{29}{Sono onorato di conoscervi, signore.}{}{5}{sc3 1, sc3 -4, lf4 0}{73}{}
+{30}{Sono onorato di conoscervi, signore.}{}{5}{sc3 5, lf5 0}{78}{}
+{31}{Ritenete che la proliferazione della tecnologia sia una minaccia per Tulla?}{}{5}{sc3 0, lf3 0}{65}{}
+{32}{Vi prego di spiegarmi il collegio della terra.}{}{5}{sc3 0, lf2 0}{57}{}
+{33}{Che è tera?}{}{-4}{sc3 0, lf2 0}{57}{}
+{34}{Tu pensa tecnulogia fa male a Tula?}{}{-4}{sc3 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc3 0}{0}{}
+{36}{Sì, certamente. Come posso aiutarvi?}{Certamente. Come posso illuminarti?}{}{}{}{}
+{37}{Ho migliorato le mie capacità nella magia della terra, Maestro Terrin.}{}{5}{lf4 1, sc3 5, lf5 0}{78}{}
+{38}{Ho potenziato la mia aura magica, Maestro Terrin.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Mi interessa ottenere la maestria della terra.}{}{5}{gf2411 0, ma30, sc3 5}{101}{}
+{40}{Ritenete che la proliferazione della tecnologia sia una minaccia per Tulla?}{}{5}{lf3 0}{65}{}
+{41}{Vi prego di spiegarmi il collegio della terra.}{}{5}{lf2 0}{57}{}
+{42}{Che è tera?}{}{-4}{lf2 0}{57}{}
+{43}{Tu pensa tecnulogia fa male a Tula?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{...Vi occorre qualcos'altro?}{...Vi occorre qualcos'altro?}{}{}{}{}
+{47}{Ho migliorato le mie capacità nella magia della terra, Maestro Terrin.}{}{5}{lf4 1, sc3 5, lf5 0}{78}{}
+{48}{Ho potenziato la mia aura magica, Maestro Terrin.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Mi interessa ottenere la maestria della terra.}{}{5}{gf2411 0, ma30, sc3 5}{101}{}
+{50}{Ritenete che la proliferazione della tecnologia sia una minaccia per Tulla?}{}{5}{lf3 0}{65}{}
+{51}{Vi prego di spiegarmi il collegio della terra.}{}{5}{lf2 0}{57}{}
+{52}{No. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{53}{Che è tera?}{}{-4}{lf2 0}{57}{}
+{54}{Tu pensa tecnulogia fa male a Tula?}{}{-4}{lf3 0}{65}{}
+{55}{No. Grazie.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Il collegio della terra tratta la forza vitale che emana dalla terra sotto i nostri piedi. Raccogliamo questa forza in noi, piegandola al nostro volere e spingendola ad agire secondo il nostro comando. Per coloro che eccellono negli studi, le pietre stesse prendono vita al loro cenno.}{Il collegio della terra tratta la forza vitale che emana dalla terra sotto i nostri piedi. Raccogliamo questa forza in noi, piegandola al nostro volere e spingendola ad agire secondo il nostro comando. Per coloro che eccellono negli studi, le pietre stesse prendono vita al loro cenno.}{}{}{}{lf2 1}
+{58}{Una forma di magia davvero sbalorditiva, signore!}{}{5}{}{46}{re+2}
+{59}{Piuttosto intrigante...}{}{5}{}{46}{}
+{60}{Non è nulla. Io ho visto una pistola prendere vita al "mio" comando.}{}{5}{ma-29}{46}{re-2}
+{61}{Ritenete che la proliferazione della tecnologia sia una minaccia per Tulla?}{}{5}{lf3 0}{65}{}
+{62}{Tu pensa tecnulogia fa male a Tula?}{}{-4}{lf3 0}{65}{}
+{63}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{[appare sorpreso] Una minaccia? Nulla di insignificante quanto la tecnologia potrà mai minacciare la grande Città dei Maghi. No. Qui non troverete alcun timore per le mode passeggere, @pcname@.}{[appare sorpreso] Una minaccia? Nulla di insignificante quanto la tecnologia potrà mai minacciare la grande Città dei Maghi. No. Qui non troverete alcun timore per le mode passeggere, @pcname@.}{}{}{}{lf3 1}
+{66}{Sì. Siete molto saggio, Maestro Terrin, a scorgere tale verità.}{}{5}{}{46}{re+3}
+{67}{Siete incredibilmente ingenua, se è "questo" ciò che credete, maga.}{}{5}{ma-29}{46}{re-3}
+{68}{Hmm... Un'opinione interessante. Grazie per averla condivisa con me.}{}{5}{}{46}{}
+{69}{Vi prego di spiegarmi il collegio della terra.}{}{5}{lf2 0}{57}{}
+{70}{Che è tera?}{}{-4}{lf2 0}{57}{}
+{71}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ahh... Percepisco che avete studiato le magie della terra. Una scelta davvero eccellente, signore. Anch'io sono onorato di conoscervi, @pcname@.}{Ahh... Percepisco che avete studiato le magie della terra. Una scelta davvero eccellente, signora. Anch'io sono onorato di conoscervi, @pcname@.}{}{}{}{lf4 1}
+{74}{Ritenete che la proliferazione della tecnologia sia una minaccia per Tulla?}{}{5}{lf3 0}{65}{}
+{75}{Grazie, signore. Potete spiegarmi il vostro collegio un po' più a fondo?}{}{5}{lf2 0}{57}{}
+{76}{Grazie, maestra.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Vedo che padroneggiate tutti gli incantesimi della terra. Vi porgo i miei complimenti. So che avete faticato molto per comandare un tale potere. Avete trovato difficile acquisire dimestichezza nell'evocare un elementale?}{Vedo che padroneggiate tutti gli incantesimi della terra. Vi porgo i miei complimenti. So che avete faticato molto per comandare un tale potere. Avete trovato difficile acquisire dimestichezza nell'evocare un elementale?}{}{}{}{lf5 1}
+{79}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{È stato naturale per me, signore.}{}{5}{gf2411 1}{46}{}
+{86}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Avete raggiunto la padronanza a tutti i livelli del collegio terreno, eppure percepisco che la vostra aura magica rimane debole. Forse avete trascorso troppo tempo tra i tecnologi. ...Qualora doveste accrescere le vostre capacità magiche, tornate a Tulla. C'è sempre altro da imparare...}{Avete raggiunto la padronanza a tutti i livelli del collegio terreno, eppure percepisco che la vostra aura magica rimane debole. Forse avete trascorso troppo tempo tra i tecnologi. ...Qualora doveste accrescere le vostre capacità magiche, tornate a Tulla. C'è sempre altro da imparare...}{}{}{}{lf8 1}
+{90}{Ritenete che la proliferazione della tecnologia sia una minaccia per Tulla?}{}{5}{lf3 0}{65}{}
+{91}{Preferisco percorrere una strada equilibrata tra le due.}{}{5}{}{46}{re-2}
+{92}{Penso che la tecnologia diventerà la norma, col tempo.}{}{5}{}{46}{re-5}
+{93}{Sto lavorando per migliorare le mie capacità magiche, signore.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Mmm... Avete davvero una forte aura magica intorno a voi... Mi chiedo se vi interesserebbe ottenere la maestria nelle magie terrene?}{Mmm... Avete davvero una forte aura magica intorno a voi... Mi chiedo se vi interesserebbe ottenere la maestria nelle magie terrene?}{}{}{}{lf6 1}
+{96}{Un maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{101}{}
+{97}{Cosa devo fare?}{}{5}{}{101}{}
+{98}{Per il momento no, grazie.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Per ottenere la maestria, dovete prima superare una prova difficile e pericolosa. Chi vi riesce viene ricompensato con un grande dono... lo sforzo necessario per lanciare ogni incantesimo del collegio padroneggiato diminuisce grandemente! ...Vi interesserebbe tentare la prova?}{Per ottenere la maestria, dovete prima superare una prova difficile e pericolosa. Chi vi riesce viene ricompensato con un grande dono... lo sforzo necessario per lanciare ogni incantesimo del collegio padroneggiato diminuisce grandemente! ...Vi interesserebbe tentare la prova?}{}{}{}{}
+{102}{Sì, lo sono, signore.}{}{5}{}{106}{}
+{103}{Sì.}{}{5}{}{106}{}
+{104}{Per il momento no, grazie.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Devo però avvertirvi... Potete ottenere la maestria in un solo collegio di magia. Desiderate padroneggiare il collegio della terra, rinunciando a tutti gli altri?}{Devo però avvertirvi... Potete ottenere la maestria in un solo collegio di magia. Desiderate padroneggiare il collegio della terra, rinunciando a tutti gli altri?}{}{}{}{}
+{107}{Sì, lo vorrei.}{}{5}{}{111}{}
+{108}{Ci rifletterò.}{}{5}{}{46}{}
+{109}{Per il momento no, grazie.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Un'ottima scelta. Ecco. [Si toglie il medaglione dal collo.] Prendete questo medaglione. Quando riterrete di aver raggiunto la preparazione necessaria per affrontare la prova, indossatelo e passate sopra il portale situato al centro della nostra sala. Così avrà inizio la prova. Vi auguro buona fortuna, @pcname@.}{Un'ottima scelta. Ecco. [Si toglie il medaglione dal collo.] Prendete questo medaglione. Quando riterrete di aver raggiunto la preparazione necessaria per affrontare la prova, indossatelo e passate sopra il portale situato al centro della nostra sala. Così avrà inizio la prova. Vi auguro buona fortuna, @pcname@.}{}{}{}{in-2835, lf7 1, gf2411 1}
+{112}{Grazie.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{}{}{}{}
+{116}{Completerò i miei preparativi ed eseguirò la prova. Addio.}{}{5}{}{0}{}
+{117}{Vado a diventare un maestro! Addio.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Ben fatto! Davvero ben fatto, @pcname@! Sono ben pochi coloro con cui ho avuto il piacere di congratularmi per un simile traguardo. Scoprirete che la vostra forza nel nostro collegio è raddoppiata. ...Ora sentirete solo metà dello sfinimento quando lancerete un incantesimo della terra. Di nuovo, le mie congratulazioni.}{Ben fatto! Davvero ben fatto, @pcname@! Sono ben pochi coloro con cui ho avuto il piacere di congratularmi per un simile traguardo. Scoprirete che la vostra forza nel nostro collegio è raddoppiata. ...Ora sentirete solo metà dello sfinimento quando lancerete un incantesimo della terra. Di nuovo, le mie congratulazioni.}{}{}{}{lf9 1}
+{120}{Grazie, maestra.}{}{5}{}{0}{}
+{121}{Grazie, Addo. Posso chiedervi qualcos'altro?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}

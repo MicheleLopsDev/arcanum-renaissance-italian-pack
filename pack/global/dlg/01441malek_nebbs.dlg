@@ -1,0 +1,35 @@
+{1}{Ehi tu, ragazzo... che cosa credi di stare facendo?}{Ehi tu, signorina... che cosa credi di stare facendo?}{}{}{}{}
+{2}{Sto ritirando del whiskey per Caleb Malloy...}{}{5}{in 5647, rp 1002}{11}{}
+{3}{Sto ritirando del whiskey per Caleb Malloy...}{}{5}{in 5647, rp 1003}{}{co, fl 34}
+{4}{Sto ritirando del whiskey per Caleb Malloy...}{}{5}{in 5647, rp -1003, rp -1002}{36}{}
+{5}{Niente, sono solo di passaggio...}{}{5}{ni 5647}{42}{}
+{6}{Io qui per prendere uischi per Caleb...}{}{-4}{in 5647, rp 1002}{11}{}
+{7}{Io qui per prendere uischi per Caleb...}{}{-4}{in 5647, rp 1003}{}{co, fl 34}
+{8}{Io qui per prendere uischi per Caleb...}{}{-4}{in 5647, rp -1003, rp -1002}{36}{}
+{9}{Uh... niente...}{}{-4}{ni 5647}{42}{}
+{11}{Aspetta un momento... sei dei nostri! Del Clan Maug! Che ci fai qui? Sono Malek Nebbs e questo è il mio territorio. Devi essere qui da poco, quindi ti perdonerò lo sbaglio... per questa volta. Dammi il whiskey e sparisci...}{Aspetta un momento... sei dei nostri! Del Clan Maug! Che ci fai qui? Sono Malek Nebbs e questo è il mio territorio. Devi essere qui da poco, quindi ti perdonerò lo sbaglio... per questa volta. Dammi il whiskey e sparisci...}{}{}{}{}
+{12}{Certo. Scusa per l'errore, Malek...}{}{5}{}{17}{gf2179 1, in 5647}
+{13}{Forse non mi hai sentito. Sono IO qui per prendere il whiskey.}{}{5}{}{-4}{}
+{14}{Certo! Scusa! Ecco uischi!}{}{-4}{}{17}{gf2179 1, in 5647}
+{15}{Uh... no. MIO uischi...}{}{-4}{}{-4}{}
+{17}{Nessun problema, amico. Basta che non succeda più. Avrai la tua parte dei profitti, ragazzo... abbi solo pazienza...}{Nessun problema, signorina. Basta che non succeda più. Avrai la tua parte dei profitti, ragazza... abbi solo pazienza...}{}{}{}{}
+{18}{E:}{}{1}{}{-16}{}
+{21}{Uh... giusto. Non cerco guai. Ho s-s-solo pensato che, visto che lavoreremo insieme, f-f-forse mi avresti lasciato tenere questo piccolo t-t-territorio. Ma è tuo, signore! Non sono così stupido da mettermi contro di te...}{Uh... giusto. Non cerco guai. Ho s-s-solo pensato che, visto che lavoreremo insieme, f-f-forse mi avresti lasciato tenere questo piccolo t-t-territorio. Ma è tuo, signorina! Non sono così stupido da mettermi contro di te...}{}{}{}{}
+{22}{Ricordatelo, Malek. Buona giornata...}{}{5}{}{-7}{}
+{23}{Sì. Va' via.}{}{-4}{}{-7}{}
+{25}{Cosa? Non sai quello che dici, ragazzo. Non puoi entrare nel Clan Maug e metterti a dare ordini. C'è una catena di comando, e in questo momento tu sei all'ultimo gradino. Dammi quel whiskey, o qui le cose si metteranno male per te...}{Cosa? Non sai quello che dici, signorina. Non puoi entrare nel Clan Maug e metterti a dare ordini. C'è una catena di comando, e in questo momento tu sei all'ultimo gradino. Dammi quel whiskey, o qui le cose si metteranno male per te...}{}{}{}{}
+{26}{Va bene... prendilo.}{}{5}{}{17}{gf2179 1, in 5647}
+{27}{NESSUNO mi dice cosa devo fare, galoppino.}{}{5}{}{}{co, fl 32}
+{28}{Uh... va bene. Ecco uischi...}{}{-4}{}{17}{gf2179 1, in 5647}
+{29}{Io uccide te perché tu dice cose stupide...}{}{-4}{}{}{co, fl 32}
+{32}{A quanto pare impari solo con le cattive, ragazzo...}{A quanto pare impari solo con le cattive, ragazza...}{}{}{}{}
+{34}{Ehi! Sei della Banda di Pollock! Fatelo fuori, ragazzi!}{Ehi! Sei della Banda di Pollock! Fatelo fuori, ragazzi!}{}{}{}{}
+{36}{Beh, questo è un bel problema, ragazzo. Vedi... questo è il mio territorio, e nessuno trasporta whiskey nel territorio di Malek Nebbs senza chiedermelo prima. Credo proprio che dovrò prenderti quel whiskey, ragazzo...}{Beh, questo è un bel problema, signorina. Vedi... questo è il mio territorio, e nessuno trasporta whiskey nel territorio di Malek Nebbs senza chiedermelo prima. Credo proprio che dovrò prenderti quel whiskey...}{}{}{}{}
+{37}{Certo... non volevo disturbare. Ecco qui...}{}{5}{}{42}{gf2179 1, in 5647}
+{38}{Non credo proprio, signor Nebbs. È meglio che sia TU a toglierti di mezzo...}{}{5}{}{}{co, fl 32}
+{39}{Certo! Prendi uischi!}{}{-4}{}{42}{gf2179 1, in 5647}
+{40}{Uh... io prende uischi. Tu va via ADESSO.}{}{-4}{}{}{co, fl 32}
+{42}{Bravo ragazzo. Ora fila a casa... abbiamo degli affari da sbrigare...}{Brava ragazza. Ora fila a casa... abbiamo degli affari da sbrigare...}{}{}{}{}
+{43}{E:}{}{1}{}{-16}{}
+{46}{Fatti gli affari tuoi, ragazzo...}{Fatti gli affari tuoi, ragazza...}{}{}{}{}
+{48}{Fa' il bravo ragazzo e tieni la bocca chiusa...}{Fa' la brava ragazza e tieni la bocca chiusa...}{}{}{}{}

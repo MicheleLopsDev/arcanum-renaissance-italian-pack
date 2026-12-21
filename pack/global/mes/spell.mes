@@ -1,0 +1,502 @@
+{0}{Disarma}
+{1}{Sortilegio di apertura}
+{2}{Forza invisibile}
+{3}{Distorsione spaziale}
+{4}{Teletrasporto}
+{5}{Percepisci allineamento}
+{6}{Vedi contenuto}
+{7}{Leggi aura}
+{8}{Senti nascosto}
+{9}{Magia Divina}
+{10}{Vitalità dell'aria}
+{11}{Vapori velenosi}
+{12}{Richiamo dei venti}
+{13}{Corpo d'aria}
+{14}{Evoca elementale dell'aria}
+{15}{Forza della terra}
+{16}{Lancio di pietra}
+{17}{Muro di pietra}
+{18}{Corpo di pietra}
+{19}{Evoca elementale della terra}
+{20}{Agilità del fuoco}
+{21}{Muro di fuoco}
+{22}{Lampo di fuoco}
+{23}{Corpo di fuoco}
+{24}{Evoca elementale del fuoco}
+{25}{Purezza dell'acqua}
+{26}{Evoca nebbia}
+{27}{Raffica di ghiaccio}
+{28}{Corpo d'acqua}
+{29}{Evoca elementale dell'acqua}
+{30}{Scudo di protezione}
+{31}{Scossa}
+{32}{Muro di forza}
+{33}{Saetta}
+{34}{Disintegrazione}
+{35}{Ammaliamento}
+{36}{Stordimento}
+{37}{Risucchia volontà}
+{38}{Incubo}
+{39}{Domina volontà}
+{40}{Resistenza alla magia}
+{41}{Dissolvi magia}
+{42}{Scudo di Dweomer}
+{43}{Vincoli magici}
+{44}{Scudo riflettente}
+{45}{Mani indurite}
+{46}{Indebolimento}
+{47}{Rimpicciolimento}
+{48}{Carne in pietra}
+{49}{Metamorfosi}
+{50}{Ammalia bestia}
+{51}{Intralcio}
+{52}{Controlla bestia}
+{53}{Soccorso della bestia}
+{54}{Rigenerazione}
+{55}{Ferire}
+{56}{Evoca spirito}
+{57}{Evoca non-morto}
+{58}{Crea non-morto}
+{59}{Estingui vita}
+{60}{Guarigione minore}
+{61}{Arresta veleno}
+{62}{Guarigione maggiore}
+{63}{Santuario}
+{64}{Resurrezione}
+{65}{Illumina}
+{66}{Lampi}
+{67}{Offusca vista}
+{68}{Demone fantastico}
+{69}{Invisibilità}
+{70}{Piaga d'insetti}
+{71}{Campione orchesco}
+{72}{Ogre guardiano}
+{73}{Varco infernale}
+{74}{Famiglio}
+{75}{Serratura magica}
+{76}{Congela tempo}
+{77}{Accelera}
+{78}{Stasi}
+{79}{Tempus Fugit}
+{80}{MI: Rigenerazione ***}
+{81}{MI: Drena vita ***}
+{82}{MI: Scudo di Fuoco (Passivo: Genitore Danneggiato)}
+{83}{MI: Scudo (Durata)}
+{84}{MI: Invisibilità}
+{85}{MI: Armatura Demoniaca: Base (Passivo: Impugna)}
+{86}{MI: Armatura Demoniaca: Scudo (Passivo: Genitore Danneggiato)}
+{87}{MI: Scudo Elettrico (Passivo: Genitore Danneggiato)}
+{88}{MI: Forma di Serpente (Incantesimo Script)}
+{89}{MI: Terremoto (Passivo: Genitore Attacca Bersaglio)}
+{90}{MI: Ferisci Non-Morto}
+{91}{MI: Paura ad Area Non-Morti ***}
+{92}{MI: Punizione Sacra}
+{93}{MI: Forza Mortale (Passivo: Genitore Atterra o Colpito da Bersaglio)}
+{94}{MI: Martello della Terra (Passivo: Impugna)}
+{95}{MI: Ascia dei Venti (Passivo: Impugna)}
+{96}{MI: Pugnale del Dolore (Passivo: Impugna)}
+{97}{MI: Anima Cadavere ***}
+{98}{MI: Dissolvi Incantesimo ***}
+{99}{MI: Sfondamento ***}
+{100}{MI: Protezione vitale *}
+{101}{MI: Catena di fulmini ***}
+{102}{MI: Guarigione superiore ***}
+{103}{MI: Furto di vita *}
+{104}{MI: Distorsione mentale ***}
+{105}{MI: Non-morti non rianimabili}
+{106}{MI: Paura ad area ***}
+{107}{MI: Fatica ad area ***}
+{108}{MI: Paura ad area (Animali) ***}
+{109}{MI: Rianimazione ad area *}
+{110}{MI: Forma di lupo ***}
+{111}{MI: Ritorno ***}
+{112}{MI: Bastone del Negromante}
+{113}{MI: Paralisi (Malvagi) ***}
+{114}{MI: Profumo elfico}
+{115}{MI: Cura leggera (Fuoco fatuo)}
+{116}{MI: Luce pedana 1 (NON UN INCANTESIMO)}
+{117}{MI: Luce pedana 2 (NON UN INCANTESIMO)}
+{118}{MI: Luce pedana 3 (NON UN INCANTESIMO)}
+{119}{MI: Luce pedana 4 (NON UN INCANTESIMO)}
+{120}{MI: Luce pedana 5 (NON UN INCANTESIMO)}
+{121}{MI: SuperGuarigione (Incantesimo script)}
+{122}{MI: Proiettile di Araya}
+{123}{MI: Evoca Furente}
+{124}{MI: Evoca Ratto mannaro}
+{125}{MI: Evoca Wargun}
+{126}{MI: Evoca Segugio funesto}
+{127}{MI: Carne in pietra (Durata)}
+{128}{MI: Rallenta gruppo ***}
+{129}{MI: Veleno nel tempo ***}
+{130}{MI: Fatica nel tempo ***}
+{131}{MI: Richiamo dei venti (Tutti)}
+{132}{MI: Forza invisibile (Tutti)}
+{133}{MI: Stasi (Durata)}
+{134}{MI: Congelamento}
+{135}{MI: Evoca Non-morto}
+{136}{MI: Evoca Spirito II}
+{137}{MI: Pozione curativa}
+{138}{MI: Stivali della rapidità}
+{139}{MI: 60}
+{140}{Tec: Trappola}
+{141}{Tec: Stimolatore cerebrale}
+{142}{Tec: Suggestione ipnotica}
+{143}{Tec: Effetto paralisi base}
+{144}{Tec: Sviluppatore muscolare}
+{145}{Tec: Potenziatore destrezza}
+{146}{Tec: Individuazione magia}
+{147}{Tec: Scossa}
+{148}{Tec: Esplosione (Allucinazione)}
+{149}{Tec: Rigenerazione curativa}
+{150}{Tec: Cura ferite leggere}
+{151}{Tec: Ripristino fatica}
+{152}{Tec: Cura veleno}
+{153}{Tec: Limitatore di fatica}
+{154}{Tec: Acceleratore di guarigione}
+{155}{Tec: Farmaco prodigioso}
+{156}{Tec: Cura totale}
+{157}{Tec: Potenzia Intelligenza}
+{158}{Tec: Potenzia Forza}
+{159}{Tec: Potenzia Percezione}
+{160}{Tec: Potenzia Destrezza}
+{161}{Tec: Potenzia mente}
+{162}{Tec: Potenzia fisico}
+{163}{Tec: Potenzia tutto}
+{164}{Tec: Veleno}
+{165}{Tec: Allucinazione}
+{166}{Tec: Acido}
+{167}{Tec: Odore animale}
+{168}{Tec: Rigenerazione caricata}
+{169}{Tec: Tossina}
+{170}{Tec: Detergente}
+{171}{Tec: Veleno potente}
+{172}{Tec: Vino}
+{173}{Tec: Acquavite}
+{174}{Tec: Scudo elettrico}
+{175}{Tec: Esplosione}
+{176}{Tec: Dinamite}
+{177}{Tec: Esplosione (Lampo)}
+{178}{Tec: Esplosione (Fumo)}
+{179}{Tec: Esplosione (Stordimento)}
+{180}{Tec: Esplosione (Fuoco)}
+{181}{Tec: Alcol}
+{182}{Tec: Inversione magnetica}
+{183}{Tec: Esca per animali}
+{184}{Tec: Scatta-trappole}
+{185}{Tec: Esplosione (Veleno)}
+{186}{Tec: Lampo}
+{187}{Tec: Carica a inversione magnetica}
+{188}{Tec: Innesca/Disinnesca}
+{189}{Tec: Rinvigorente}
+{190}{Tec: Rianimatore}
+{191}{Tec: Iniezione curativa}
+{192}{Tec: Cura miracolosa}
+{193}{Tec: Inibitore mentale}
+{194}{Tec: Necromizzatore}
+{195}{Tec: Fortificante}
+{196}{Tec: Sonnifero}
+{197}{Tec: Pozione di paralisi}
+{198}{Tec: Gas stordente}
+{199}{Tec: Esplosione (Elettrica)}
+{200}{Tec: Gas mostarda}
+{201}{Tec: Esplosione (Concussione)}
+{202}{Tec: Esplosione (Paralisi)}
+{203}{Tec: Lanciagranate}
+{204}{Tec: Fucile tranquillante}
+{205}{Tec: Esplosione (Lanciagranate)}
+{206}{Tec: Vivificante}
+{207}{MI2: Incantesimo di morte di Kerghan}
+{208}{MI2: Incantesimo d'attacco di Kerghan}
+{209}{MI2: Incantesimo di cura di Kerghan}
+{210}{MI2: Pozione rallenta-fatica}
+{211}{MI2: Pozione di essenza d'intelletto}
+{212}{MI2: Pozione di rapidità}
+{213}{MI2: Liquido ispessente}
+{214}{MI2: Pozione del veleno di Kalispi}
+{215}{MI2: Pozione ricostituente}
+{216}{MI2: Evoca spirito permanente}
+{217}{MI2: Morte del cavaliere fantasma}
+{218}{Esci}
+{219}{Bottiglia Molotov}
+{220}{Bomba a Orologeria}
+{221}{Estingui vita}
+{222}{Forma di lupo (Permanente)}
+{500}{Traslazione}
+{501}{Divinazione}
+{502}{Aria}
+{503}{Terra}
+{504}{Fuoco}
+{505}{Acqua}
+{506}{Forza}
+{507}{Mentale}
+{508}{Meta}
+{509}{Morfosi}
+{510}{Natura}
+{511}{Negromanzia nera}
+{512}{Negromanzia bianca}
+{513}{Illusione}
+{514}{Evocazione}
+{515}{Temporale}
+{600}{Energia insufficiente.}
+{601}{Mantenimento interrotto.}
+{602}{Hai perso la concentrazione.}
+{603}{L'effetto è annullato.}
+{604}{Non riesci a vedere il bersaglio.}
+{605}{Questa vita non può essere reintegrata.}
+{606}{Il bersaglio è già completamente guarito.}
+{700}{L'arma del bersaglio viene fatta saltare di mano, se fallisce il tiro salvezza.}
+{701}{Il bersaglio è sbloccato (ma non aperto).}
+{702}{Il bersaglio viene respinto di diversi riquadri, direttamente lontano dall'incantatore.}
+{703}{L'incantatore viene trasportato magicamente in qualsiasi casella vuota a sua scelta.}
+{704}{L'incantesimo permette all'incantatore e al suo gruppo di teletrasportarsi in un luogo noto.}
+{705}{Questo incantesimo rivelerà l'allineamento di tutte le creature nelle vicinanze dell'incantatore.}
+{706}{Questo incantesimo rivelerà il contenuto di un contenitore.}
+{707}{Questo incantesimo rivelerà gli attributi fondamentali della creatura bersaglio.}
+{708}{Questo incantesimo rivelerà tutte le creature e gli oggetti invisibili, nonché trappole e oggetti intrappolati nelle vicinanze.}
+{709}{Questo incantesimo determinerà tutte le proprietà magiche di un oggetto nell'inventario dell'incantatore.}
+{710}{Questo incantesimo aumenta la Costituzione della creatura bersaglio.}
+{711}{Questo incantesimo crea una grande nube di gas caustico centrata sulla tessera bersaglio.}
+{712}{Questo incantesimo crea una folata di vento, centrata sull'incantatore e che soffia via in tutte le direzioni.}
+{713}{Questo incantesimo trasforma il corpo del bersaglio in aria, rendendolo traslucido, immateriale e capace di galleggiare.}
+{714}{Questo incantesimo evoca un Elementale dell'Aria, che apparirà nella casella bersaglio e attaccherà immediatamente i nemici dell'incantatore.}
+{715}{Questo incantesimo aumenta la Forza della creatura bersaglio.}
+{716}{Questo incantesimo crea un missile di pietra che viaggia infallibilmente dall'incantatore al bersaglio.}
+{717}{Questo incantesimo crea un blocco di pietra nella casella vuota indicata dall'incantatore.}
+{718}{Questo incantesimo trasforma il bersaglio in pietra. Ottiene resistenza ai danni e danni extra, ma la Velocità è ridotta.}
+{719}{Questo incantesimo evoca un Elementale della Terra, che apparirà nella casella bersaglio e attaccherà immediatamente i nemici dell'incantatore.}
+{720}{Questo incantesimo aumenta la Destrezza della creatura bersaglio.}
+{721}{Questo incantesimo crea un muro di fuoco attraverso la casella vuota specificata.}
+{722}{Questo incantesimo crea una sfera di plasma surriscaldato, che saetta verso la casella specificata ed esplode.}
+{723}{Questo incantesimo immola la creatura bersaglio, che ottiene resistenza al fuoco e danni da fuoco extra con qualsiasi attacco disarmato.}
+{724}{Questo incantesimo evoca un Elementale del Fuoco, che apparirà nella casella bersaglio e attaccherà immediatamente i nemici dell'incantatore.}
+{725}{Questo incantesimo aumenta la Bellezza della creatura bersaglio.}
+{726}{Questo incantesimo crea una nebbia fluttuante, centrata sulla tessera bersaglio.}
+{727}{Questo incantesimo crea una tempesta di ghiaccio e nevischio centrata sulla tessera bersaglio.}
+{728}{Questo incantesimo liquefà la creatura bersaglio, rendendola traslucida e capace di muoversi nell'acqua.}
+{729}{Questo incantesimo evoca un Elementale dell'Acqua, che apparirà nella casella bersaglio e attaccherà immediatamente i nemici dell'incantatore.}
+{730}{Questo incantesimo crea uno schermo energetico deflettore attorno al bersaglio, aumentandone la classe armatura e le resistenze.}
+{731}{Questo incantesimo provoca un flusso di elettricità che si riversa su tutte le creature a brevissima distanza.}
+{732}{Questo incantesimo crea un muro di forza scintillante nella casella vuota specificata.}
+{733}{Questo incantesimo crea un fulmine dall'incantatore alla creatura bersaglio.}
+{734}{Questo incantesimo elimina la forza di legame tra gli atomi, disperdendo il bersaglio come particelle costituenti.}
+{735}{Questo incantesimo fa sì che il bersaglio sia amichevole nei confronti dell'incantatore, se non viene effettuato un tiro salvezza.}
+{736}{Questo incantesimo stordirà il bersaglio per pochi secondi, se non viene effettuato un tiro salvezza.}
+{737}{Questo incantesimo fa scendere la forza di volontà della creatura bersaglio della metà per 1-2 ore, se non viene effettuato un tiro salvezza.}
+{738}{Questo incantesimo fa sì che tutte le creature nelle vicinanze dell'incantatore salvino o fuggano terrorizzate.}
+{739}{Questo incantesimo pone la mente del bersaglio sotto il controllo dell'incantatore, a meno che non venga effettuato un tiro salvezza.}
+{740}{Il bersaglio ottiene resistenza alla magia.}
+{741}{Questo incantesimo cancella gli effetti magici esistenti sul bersaglio.}
+{742}{Questo incantesimo impedisce alla magia di operare sul bersaglio.}
+{743}{Questo incantesimo impedisce alla creatura bersaglio di lanciare qualsiasi incantesimo.}
+{744}{L'incantatore è circondato da una barriera che fa sì che qualsiasi incantesimo venga riflesso sul suo incantatore, a costo aggiuntivo.}
+{745}{Questo incantesimo fa sì che le mani della creatura bersaglio infliggano più danni.}
+{746}{Questo incantesimo indebolisce la sostanza del bersaglio, riducendone la resistenza ai danni per la durata dell'incantesimo.}
+{747}{Questo incantesimo riduce una creatura alla metà delle sue dimensioni.}
+{748}{Questo incantesimo converte temporaneamente la carne in pietra.}
+{749}{Questo incantesimo trasforma la creatura bersaglio in una pecora per tutta la durata del mantenimento dell'incantesimo.}
+{750}{Questo incantesimo fa sì che ogni animale nelle vicinanze ottenga una reazione positiva verso il giocatore.}
+{751}{Questo incantesimo infonde di movimento una chiazza di vegetazione, impedendo alla creatura bersaglio di camminare.}
+{752}{Questo incantesimo pone la mente dell'animale sotto il controllo dell'incantatore, a meno che non venga effettuato un tiro salvezza.}
+{753}{Questo incantesimo evoca un animale, che apparirà nella casella bersaglio e attaccherà immediatamente i nemici dell'incantatore.}
+{754}{Questo incantesimo aumenta notevolmente la velocità di guarigione dell'incantatore e di tutti i seguaci.}
+{755}{Questo incantesimo infligge danni alla creatura bersaglio.}
+{756}{Questo incantesimo permette all'incantatore di parlare con lo spirito del cadavere bersaglio su cui viene lanciato.}
+{757}{Questo incantesimo evoca un mostro non-morto che attaccherà qualsiasi cosa.}
+{758}{Questo incantesimo anima il cadavere bersaglio, che seguirà l'incantatore.}
+{759}{Questo incantesimo uccide la creatura bersaglio, a meno che non salvi con successo.}
+{760}{Questo incantesimo cura un piccolo numero di punti ferita di danno al bersaglio.}
+{761}{Questo incantesimo riduce il fattore di veleno del bersaglio.}
+{762}{Questo incantesimo cura un grande numero di punti ferita di danno al bersaglio.}
+{763}{Questo incantesimo protegge l'incantatore dai Non-morti.}
+{764}{Questo incantesimo riporta in vita la creatura bersaglio, con tutti i punti ferita e un livello di veleno pari a zero.}
+{765}{Questo incantesimo aumenta il livello di luce in un'area che circonda la creatura bersaglio.}
+{766}{Questo incantesimo acceca temporaneamente il bersaglio.}
+{767}{Questo incantesimo rende l'incantatore più difficile da vedere e da colpire.}
+{768}{Questo incantesimo crea l'illusione di un mostro formidabile.}
+{769}{Il bersaglio diventa invisibile tranne quando attacca.}
+{770}{Questo incantesimo evoca uno sciame di insetti, che circonda e rallenta la creatura bersaglio.}
+{771}{Questo incantesimo evoca un orco nella casella vuota specificata.}
+{772}{Questo incantesimo evoca un orco nella casella vuota specificata.}
+{773}{Questo incantesimo evoca un demone nella casella vuota specificata.}
+{774}{Questo incantesimo evoca un famiglio per l'incantatore.}
+{775}{Questo incantesimo blocca qualsiasi portale. La porta o la finestra non possono essere scassinate.}
+{776}{Questo incantesimo dimezza la Velocità di tutte le creature nelle vicinanze dell'incantatore che falliscono il tiro salvezza.}
+{777}{Questo incantesimo raddoppia la Velocità della creatura bersaglio.}
+{778}{Questo incantesimo paralizza la creatura bersaglio, a meno che non effettui il suo tiro salvezza.}
+{779}{Questo potente incantesimo velocizza l'incantatore e l'intero gruppo, rallentando al contempo ogni altra creatura nel mondo.}
+{780}{Chi lo impugna rigenererà i punti ferita a un ritmo accelerato.}
+{782}{L'oggetto drenerà parte della salute da un bersaglio colpito e la darà a chi lo impugna.}
+{783}{Chi lo indossa è circondato da uno scudo di fuoco che danneggia chiunque lo colpisca.}
+{784}{Chi lo impugna è circondato da uno scudo mistico.}
+{785}{Chi lo impugna diventa invisibile.}
+{786}{Chi lo impugna ottiene diverse abilità. Vi è una vena di malvagità associata ad esse.}
+{787}{Chi lo impugna è circondato da uno scudo di fuoco demoniaco che danneggia chiunque lo colpisca.}
+{788}{Chi lo indossa è circondato da uno scudo elettrico che danneggia chiunque lo colpisca.}
+{789}{L'incantatore si trasforma in un Uomo-Serpente.}
+{790}{L'arma a volte provoca piccoli terremoti, che possono infliggere danni alle creature vicine.}
+{791}{L'arma è appositamente costruita per causare danni alle creature Non-morte.}
+{792}{Tutti i Non-morti nell'area saranno colpiti da paura.}
+{793}{L'arma è appositamente costruita per causare danni alle creature Malvagie.}
+{794}{L'arma rinvigorisce chi la impugna ogni volta che combatte i Non-morti.}
+{795}{Questo aumenta le prodezze fisiche di chi lo impugna, a scapito delle sue abilità mentali.}
+{796}{Chi lo impugna è più veloce.}
+{797}{Questo oggetto fa sembrare chi lo impugna in qualche modo indesiderabile.}
+{798}{Questo oggetto rianimerà temporaneamente una creatura uccisa da esso.}
+{799}{Questo oggetto potrebbe spezzare gli incantesimi su un oggetto colpito.}
+{800}{Questo oggetto ha una maggiore probabilità di stordire un avversario colpito con esso.}
+{801}{Questo oggetto proteggerà la vita del possessore, resuscitandolo una volta quando muore.}
+{802}{Questo incantesimo lancia fulmini contro i nemici in tutte le direzioni.}
+{803}{Questo incantesimo cura tutti i danni e rimuove tutti i veleni per una creatura e i suoi seguaci.}
+{804}{Questo oggetto drena l'energia vitale delle creature uccise con esso, attirando temporaneamente tale energia sul suo utilizzatore}
+{805}{Questo oggetto può distorcere temporaneamente la mente di un avversario che colpisce, inducendolo a combattere per il suo proprietario.}
+{806}{I non-morti distrutti da quest'arma vengono fatti a pezzi, impedendo loro di essere rianimati.}
+{807}{Tutte le creature vicine all'incantatore fuggiranno da esso a meno che non superino un tiro salvezza.}
+{808}{Tutte le creature vicine all'incantatore sentiranno la loro energia prosciugarsi costantemente.}
+{809}{Tutti gli animali intorno all'utilizzatore fuggiranno per la paura.}
+{810}{Qualsiasi creatura morta vicino all'incantatore verrà temporaneamente rianimata al servizio dell'incantatore.}
+{811}{L'incantatore si trasformerà in un lupo.}
+{812}{L'oggetto tornerà dal suo utilizzatore.}
+{813}{Questo oggetto conferisce una maggiore resistenza al veleno.}
+{814}{Questo oggetto può paralizzare brevemente un avversario. Tuttavia, si comporta male se usato da creature Buone.}
+{815}{MI: Questo oggetto odora di fiori.}
+{816}{MI: Questo oggetto brilla stranamente.}
+{817}{MI: Pad Illuminazione1}
+{818}{MI: Pad Illuminazione2}
+{819}{MI: Pad Illuminazione3}
+{820}{MI: Pad Illuminazione4}
+{821}{MI: Pad Illuminazione5}
+{822}{MI: SuperCura}
+{823}{MI: Proiettile di Araya}
+{824}{MI: Evoca Furente}
+{825}{MI: Evoca Ratto mannaro}
+{826}{MI: Evoca Wargun}
+{827}{MI: Evoca Segugio funesto}
+{828}{MI: Carne in pietra (Durata)}
+{829}{MI: Rallenta Gruppo}
+{830}{MI: Veleno DOT}
+{831}{MI: Fatica DOT}
+{832}{MI: Richiamo dei venti (Tutti)}
+{833}{MI: Forza invisibile (Tutti)}
+{834}{MI: Stasi (Durata)}
+{835}{MI: Congelamento}
+{836}{MI: Evoca Non-morto}
+{837}{MI: Evoca Spirito II}
+{838}{MI: Pozione curativa}
+{839}{MI: Stivali della rapidità}
+{840}{MI: 60}
+{841}{Tec: Trappola}
+{842}{Tec: Stimolatore cerebrale}
+{843}{Tec: Suggestione ipnotica}
+{844}{Tec: Effetto paralisi base}
+{845}{Tec: Sviluppatore muscolare}
+{846}{Tec: Potenziatore destrezza}
+{847}{Tec: Individuazione magia}
+{848}{Tec: Scossa}
+{849}{Tec: Esplosione (Allucinazione)}
+{850}{Tec: Rigenerazione curativa}
+{851}{Tec: Cura ferite leggere}
+{852}{Tec: Ripristino fatica}
+{853}{Tec: Cura veleno}
+{854}{Tec: Limitatore di fatica}
+{855}{Tec: Acceleratore di guarigione}
+{856}{Tec: Farmaco prodigioso}
+{857}{Tec: Cura totale}
+{858}{Tec: Potenzia Intelligenza}
+{859}{Tec: Potenzia Forza}
+{860}{Tec: Potenzia Percezione}
+{861}{Tec: Potenzia Destrezza}
+{862}{Tec: Potenzia mente}
+{863}{Tec: Potenzia fisico}
+{864}{Tec: Potenzia tutto}
+{865}{Tec: Veleno}
+{866}{Tec: Allucinazione}
+{867}{Tec: Acido}
+{868}{Tec: Odore animale}
+{869}{Tec: Rigenerazione caricata}
+{870}{Tec: Tossina}
+{871}{Tec: Detergente}
+{872}{Tec: Veleno potente}
+{873}{Tec: Vino}
+{874}{Tec: Acquavite}
+{875}{Tec: Scudo elettrico}
+{876}{Tec: Esplosione}
+{877}{Tec: Dinamite}
+{878}{Tec: Esplosione (Lampo)}
+{879}{Tec: Esplosione (Fumo)}
+{880}{Tec: Esplosione (Stordimento)}
+{881}{Tec: Esplosione (Fuoco)}
+{882}{Tec: Alcol}
+{883}{Tec: Inversione magnetica}
+{884}{Tec: Esca per animali}
+{885}{Tec: Scatta-trappole}
+{886}{Tec: Esplosione (Veleno)}
+{887}{Tec: Lampo}
+{888}{Tec: Carica a inversione magnetica}
+{889}{Tec: Potenziasione Abilità Trappole}
+{890}{Tec: Rinvigorente}
+{891}{Tec: Rianimatore}
+{892}{Tec: Iniezione curativa}
+{893}{Tec: Cura miracolosa}
+{894}{Tec: Inibitore mentale}
+{895}{Tec: Necromizzatore}
+{896}{Tec: Fortificante}
+{897}{Tec: Sonnifero}
+{898}{Tec: Pozione di paralisi}
+{899}{Tec: Gas stordente}
+{900}{Tec: Esplosione (Elettrica)}
+{901}{Tec: Gas mostarda}
+{902}{Tec: Esplosione (Concussione)}
+{903}{Tec: Esplosione (Paralisi)}
+{904}{Tec: Lanciagranate}
+{905}{Tec: Fucile tranquillante}
+{906}{Tec: Esplosione (Lanciagranate)}
+{907}{Tec: Vivificante}
+{908}{MI2: Incantesimo di morte di Kerghan}
+{909}{MI2: Incantesimo d'attacco di Kerghan}
+{910}{MI2: Incantesimo di cura di Kerghan}
+{911}{MI2: Pozione rallenta-fatica}
+{912}{MI2: Pozione di essenza d'intelletto}
+{913}{MI2: Pozione di rapidità}
+{914}{MI2: Liquido ispessente}
+{915}{MI2: Pozione del veleno di Kalispi}
+{916}{MI2: Pozione ricostituente}
+{917}{MI2: Evoca spirito permanente}
+{918}{MI2: Morte del cavaliere fantasma}
+{919}{Teleporta l'incantatore al punto d'ingresso dell'area corrente.}
+{920}{Bottiglia Molotov}
+{921}{Bomba a Orologeria}
+{922}{Estingui vita}
+{923}{Forma di lupo (Permanente)}
+{8000}{Il college della Convezione racchiude incantesimi che hanno a che fare con il movimento e il trasporto.}
+{8001}{Il college della Divinazione si occupa della raccolta di conoscenze attraverso mezzi magici.}
+{8002}{Il College dell'Aria racchiude gli incantesimi che manipolano il primo materiale elementale, quello dell'aria e del vento.}
+{8003}{Il College della Terra racchiude gli incantesimi che manipolano il secondo materiale elementale, quello della terra e della pietra.}
+{8004}{Il College del Fuoco racchiude gli incantesimi che manipolano il terzo materiale elementale, quello del fuoco e del calore.}
+{8005}{Il Collegio dell'Acqua contiene gli incantesimi che manipolano il quarto materiale elementale, quello dell'acqua e del ghiaccio.}
+{8006}{Il Collegio della Forza contiene gli incantesimi che manipolano e dirigono l'energia pura.}
+{8007}{Il Collegio Mentale contiene gli incantesimi che influenzano e controllano la mente dei loro bersagli.}
+{8008}{Il Collegio Meta contiene gli incantesimi che influenzano altri incantesimi.}
+{8009}{Il Collegio della Morfologia contiene gli incantesimi che cambiano la sostanza del bersaglio.}
+{8010}{Il Collegio della Natura contiene gli incantesimi che controllano piante, animali e forze naturali.}
+{8011}{Il Collegio della Negromanzia Nera contiene gli incantesimi che influenzano negativamente la forza vitale di una creatura.}
+{8012}{Il Collegio della Negromanzia Bianca contiene gli incantesimi che influenzano positivamente la forza vitale di una creatura.}
+{8013}{Il Collegio dell'Illusionismo contiene gli incantesimi che riguardano il controllo della luce e dell'illusione.}
+{8014}{Il Collegio dell'Evocazione contiene gli incantesimi che riguardano l'evocazione di creature di potenza progressiva.}
+{8015}{Il Collegio Temporale riguarda gli incantesimi che controllano il flusso del tempo.}
+{9000}{Sei il Maestro di tutti gli incantesimi che hanno a che fare con il movimento e il trasporto.}
+{9001}{Sei il Maestro di tutti gli incantesimi che riguardano la raccolta di conoscenza tramite mezzi magici.}
+{9002}{Sei il Maestro di tutti gli incantesimi che manipolano il primo materiale elementale, quello dell'aria e del vento.}
+{9003}{Sei il Maestro di tutti gli incantesimi che manipolano il secondo materiale elementale, quello della terra e della pietra.}
+{9004}{Sei il Maestro di tutti gli incantesimi che manipolano il terzo materiale elementale, quello del fuoco e del calore.}
+{9005}{Sei il Maestro di tutti gli incantesimi che manipolano il quarto materiale elementale, quello dell'acqua e del ghiaccio.}
+{9006}{Sei il Maestro di tutti gli incantesimi che manipolano e dirigono l'energia pura.}
+{9007}{Sei il Maestro di tutti gli incantesimi che influenzano e controllano la mente dei loro bersagli.}
+{9008}{Sei il Maestro di tutti gli incantesimi che influenzano altri incantesimi.}
+{9009}{Sei il Maestro di tutti gli incantesimi che cambiano la sostanza del bersaglio.}
+{9010}{Sei il Maestro di tutti gli incantesimi che controllano piante, animali e forze naturali.}
+{9011}{Sei il Maestro di tutti gli incantesimi che influenzano negativamente la forza vitale di una creatura.}
+{9012}{Sei il Maestro di tutti gli incantesimi che influenzano positivamente la forza vitale di una creatura.}
+{9013}{Sei il Maestro di tutti gli incantesimi che riguardano il controllo della luce e dell'illusione.}
+{9014}{Sei il Maestro di tutti gli incantesimi che riguardano l'evocazione di creature di potenza progressiva.}
+{9015}{Sei il Maestro di tutti gli incantesimi che controllano il flusso del tempo.}
+{10000}{Questo luogo sembra bloccare il tuo tentativo di teletrasporto.}

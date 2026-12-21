@@ -1,0 +1,75 @@
+{1}{Saluti, cittadino.}{Saluti, cittadino.}{}{}{}{ }
+{2}{Il Capitano Wheeler mi ha detto di venire a parlare con voi.}{}{5}{gf2429 1, qu1144 0, qu1145 0, qu1146 0}{15}{ }
+{3}{Che cosa sta succedendo qui?}{}{5}{qu1146 0}{155}{ }
+{4}{Che succedere qui?}{}{-4}{lf1 0}{155}{lf1 1 }
+{5}{Il Capitano Wheeler mi ha detto di venire a parlare con voi.}{}{5}{gf2429 1, qa1144 1, qb1144 2, qu1145 0, qu1146 0}{15}{lf3 1 }
+{6}{Il Capitano Wheeler mi ha detto di venire a parlare con voi.}{}{5}{gf2429 1, qa1145 1, qb1145 2, qu1146 0}{15}{lf3 1 }
+{7}{L'ho convinto a fuggire. Ha detto che vi incontrerà più tardi.}{}{5}{gf2433 1, qb1146 3}{197}{gf2432 1, qu1146 4 }
+{8}{Non ce l'ho fatta a convincerlo ad ascoltare il vostro piano. Che cosa posso fare?}{}{5}{qu1146 6}{135}{ }
+{10}{Mi stavate parlando della situazione qui?}{}{5}{lf2 1, qu1144 0, qu1145 0}{65}{lf2 0 }
+{11}{Che cosa stavate dicendo riguardo al signor Throgg?}{}{5}{lf6 1, qu1144 0, qu1145 0}{95}{lf6 0 }
+{12}{Ci ho ripensato riguardo al fare da vostro emissario. Che cosa devo fare?}{}{5}{lf4 1, qu1144 0, qu1145 0}{115}{lf4 0, qu1146 2 }
+{13}{Siete certo che non ci sia nulla che si possa fare per aiutare qui?}{}{5}{lf5 1}{185}{lf5 0 }
+{14}{E:}{}{1}{}{0}{ }
+{15}{E perché vi ha detto questo?}{E perché vi ha detto questo?}{}{}{}{ }
+{16}{Stavo difendendo i diritti degli orchi. Non l'ha trovato divertente.}{}{5}{}{25}{ }
+{25}{Ah! Ne sono certo. Egli crede che gli orchi non siano degni di vivere, figurarsi di avere dei diritti. È di questo che si tratta: tutto ciò che gli orchi vogliono è il diritto di sindacalizzarsi. Sto cercando di evitare che la situazione degeneri in... beh, in ciò che è accaduto l'ultima volta.}{Ah! Ne sono certo. Egli crede che gli orchi non siano degni di vivere, figurarsi di avere dei diritti. È di questo che si tratta: tutto ciò che gli orchi vogliono è il diritto di sindacalizzarsi. Sto cercando di evitare che la situazione degeneri in... beh, in ciò che è accaduto l'ultima volta.}{}{}{}{ }
+{26}{Che cosa è successo l'ultima volta?}{}{5}{}{35}{ }
+{35}{Fu un massacro! Il Cap. Wheeler falciò i manifestanti con un'arma meccanizzata, fu orribile. Suppongo sia per questo che stavolta hanno scelto di barricarsi dentro una fabbrica invece di protestare all'aperto. Perché Wheeler possa entrare, dovrebbe sacrificare alcuni uomini, e questo lo metterebbe in cattiva luce.}{Fu un massacro! Il Cap. Wheeler falciò i manifestanti con un'arma meccanizzata, fu orribile. Suppongo sia per questo che stavolta hanno scelto di barricarsi dentro una fabbrica invece di protestare all'aperto. Perché Wheeler possa entrare, dovrebbe sacrificare alcuni uomini, e questo lo metterebbe in cattiva luce.}{}{}{}{gf2428 1 }
+{36}{Che cosa è successo a Wheeler dopo che ha ucciso i manifestanti?}{}{5}{}{45}{ }
+{37}{È davvero angosciante.}{}{5}{}{55}{ }
+{38}{È piuttosto coraggioso da parte degli orchi riprovarci dopo una cosa simile.}{}{5}{}{65}{ }
+{44}{E:}{}{5}{}{0}{lf2 1 }
+{45}{Nulla. Alcuni membri del consiglio volevano persino dargli una medaglia!}{Nulla. Alcuni membri del consiglio volevano persino dargli una medaglia!}{}{}{}{ }
+{46}{È sconvolgente!}{}{5}{}{55}{ }
+{55}{Sì, lo è. E per di più, ritengo che sia direttamente responsabile della situazione che si è creata qui oggi.}{Sì, lo è. E per di più, ritengo che sia direttamente responsabile della situazione che si è creata qui oggi.}{}{}{}{ }
+{56}{E perché mai?}{}{5}{}{65}{ }
+{65}{Gli orchi sentono di dover ricorrere a gesti simili per attirare l'attenzione sulla loro condizione. Ritengono di non poter ottenere alcun cambiamento per vie politiche, finché vengono considerati bestie sacrificabili. È un peccato ancor più grande, poiché il signor Throgg potrebbe essere proprio l'uomo che stiamo cercando.}{Gli orchi sentono di dover ricorrere a gesti simili per attirare l'attenzione sulla loro condizione. Ritengono di non poter ottenere alcun cambiamento per vie politiche, finché vengono considerati bestie sacrificabili. È un peccato ancor più grande, poiché il signor Throgg potrebbe essere proprio l'uomo che stiamo cercando.}{}{}{}{ }
+{66}{Il signor Throgg? L'uomo che state cercando?}{}{5}{}{75}{ }
+{74}{Vi auguro buona fortuna nella vostra impresa. Buona giornata.}{}{5}{}{0}{ }
+{75}{Donn Throgg è il leader degli orchi. Poiché possiede sangue umano, possiamo avanzare una causa per i suoi diritti sindacali davanti al consiglio. Non c'è mai stato un precedente per stabilire i diritti di un mezzorco secondo la legge. Se un mezzorco riesce a passare per umano, di solito "sta basso con la testa" affinché gli altri non lo considerino un orco. E se invece sembrano orchi, be'...}{Donn Throgg è il leader degli orchi. Poiché possiede sangue umano, possiamo avanzare una causa per i suoi diritti sindacali davanti al consiglio. Non c'è mai stato un precedente per stabilire i diritti di un mezzorco secondo la legge. Se un mezzorco riesce a passare per umano, di solito "sta basso con la testa" affinché gli altri non lo considerino un orco. E se invece sembrano orchi, be'...}{}{}{}{ }
+{76}{Capisco. Quindi il signor Throgg sembrerebbe essere umano?}{}{5}{}{85}{ }
+{85}{Egli è unico poiché i suoi tratti hanno una spiccata impronta orchesca, ma invece di farlo sembrare un bruto ottuso, gli conferisce quasi l'aspetto di un mariuolo moro. E non ho mai incontrato un mezzorco dotato del carisma che possiede lui, o quasi chiunque altro, del resto.}{Egli è unico poiché i suoi tratti hanno una spiccata impronta orchesca, ma invece di farlo sembrare un bruto ottuso, gli conferisce quasi l'aspetto di un mariuolo moro. E non ho mai incontrato un mezzorco dotato del carisma che possiede lui, o quasi chiunque altro, del resto.}{}{}{}{ }
+{86}{Quindi, cosa si può fare per disinnescare questa situazione?}{}{5}{ps12, lf3 0}{95}{ }
+{87}{Quindi, cosa si può fare per disinnescare questa situazione?}{}{5}{ps-11}{135}{ }
+{88}{Quindi, cosa si può fare per disinnescare questa situazione?}{}{5}{ps12, lf3 1}{135}{ }
+{94}{È tutto molto affascinante, ma devo proprio andare.}{}{5}{}{0}{lf6 1 }
+{95}{Donn Throgg deve essere convinto a desistere da questa follia e a collaborare con noi. La via che ha scelto conduce alla morte. Il Capitano Wheeler non gli permetterà di uscire vivo da quell'edificio se ne avrà la facoltà, perciò la scelta non deve spettare a lui. Il signor Throgg deve sgattaiolare via nella notte per essere sicuro di poter vivere e lottare un altro giorno!}{Donn Throgg deve essere convinto a desistere da questa follia e a collaborare con noi. La via che ha scelto conduce alla morte. Il Capitano Wheeler non gli permetterà di uscire vivo da quell'edificio se ne avrà la facoltà, perciò la scelta non deve spettare a lui. Il signor Throgg deve sgattaiolare via nella notte per essere sicuro di poter vivere e lottare un altro giorno!}{}{}{}{ }
+{96}{Perché non entrate voi lì dentro e gli proponete il vostro piano?}{}{5}{ra7}{105}{ }
+{97}{Perché non entrate voi lì dentro e gli proponete il vostro piano?}{}{5}{ra-7}{125}{ }
+{104}{Vi ringrazio per lo stimolante discorso, ma devo andare.}{}{5}{}{0}{lf6 1 }
+{105}{Perché, in quanto membro del consiglio, rappresento l'ordine costituito che lo opprime. Non vorrà parlare con me. Un mezzorco come voi, tuttavia, potrebbe facilmente ottenere il suo ascolto.}{Perché, in quanto membro del consiglio, rappresento l'ordine costituito che lo opprime. Non vorrà parlare con me. Un mezzorco come voi, tuttavia, potrebbe facilmente ottenere il suo ascolto.}{}{}{}{ }
+{106}{D'accordo, parlerò con lui per voi. Che cosa devo fare?}{}{5}{}{115}{qu1146 2 }
+{114}{Non mi interessa fare da vostro emissario. Buona giornata.}{}{5}{}{0}{lf4 1 }
+{115}{Entrate lì dentro e proponetegli semplicemente il mio piano. Sono certo che ascolterà la ragione. [Ti porge una chiave.] Si sono chiusi dentro, ma ho convinto il proprietario a darmi la chiave.}{Entrate lì dentro e proponetegli semplicemente il mio piano. Sono certo che ascolterà la ragione. [Ti porge una chiave.] Si sono chiusi dentro, ma ho convinto il proprietario a darmi la chiave.}{}{}{}{in-4418 }
+{116}{Tornerò dopo averlo convinto.}{}{5}{}{0}{ }
+{125}{Perché, in quanto membro del consiglio, rappresento l'ordine costituito che lo opprime. Non vorrà parlare con me. Un forestiero come voi, tuttavia, potrebbe facilmente ottenere il suo ascolto.}{Perché, in quanto membro del consiglio, rappresento l'ordine costituito che lo opprime. Non vorrà parlare con me. Un forestiero come voi, tuttavia, potrebbe facilmente ottenere il suo ascolto.}{}{}{}{ }
+{126}{D'accordo, parlerò con lui per voi. Che cosa devo fare?}{}{5}{}{115}{qu1146 2 }
+{134}{Non mi interessa fare da vostro emissario. Buona giornata.}{}{5}{}{0}{lf4 1 }
+{135}{Nulla, temo. Pare che il signor Throgg sia giunto alla fine dei suoi giorni.}{Nulla, temo. Pare che il signor Throgg sia giunto alla fine dei suoi giorni.}{}{}{}{ }
+{136}{Non ne avrei tanta certezza. Lo convincerò ad arrendersi.}{}{5}{qu1145 2}{145}{ }
+{144}{È un vero peccato. Immagino che proseguirò per la mia strada, allora.}{}{5}{}{0}{lf5 1 }
+{145}{Anche se riusciste a convinto, Wheeler non gli permetterà di uscire vivo da quell'edificio, come vi ho già detto.}{Anche se riusciste a convinto, Wheeler non gli permetterà di uscire vivo da quell'edificio, come vi ho già detto.}{}{}{}{ }
+{146}{Staremo a vedere.}{}{5}{}{0}{lf5 1 }
+{155}{Quel totalitario del Cap. Wheeler tiene intrappolati in questa fabbrica alcuni nobili orchi che stanno scioperando per i loro diritti.}{Quel totalitario del Cap. Wheeler tiene intrappolati in questa fabbrica alcuni nobili orchi che stanno scioperando per i loro diritti.}{}{}{}{ }
+{156}{Il Capitano Wheeler? Cosa potete dirmi di lui?}{}{5}{qu1144 0, qu1145 0}{165}{ }
+{157}{Mi ha mandato lui a parlarvi.}{}{5}{gf2429 1, qa1144 1, qb1144 2, qu1145 0}{15}{lf3 1 }
+{158}{Mi ha mandato lui a parlarvi.}{}{5}{gf2429 1, qa1145 1, qb1145 2}{15}{lf3 1 }
+{159}{Capin Whooler? Tobalipariano?}{}{-4}{}{175}{ }
+{160}{Considerate forse nobile lo sciopero?}{}{5}{qa1145 1}{65}{lf3 1 }
+{161}{Considerate forse nobile lo sciopero?}{}{5}{qa1144 1}{65}{lf3 1 }
+{165}{È il Capitano della Guardia di Tarant. Crede che gli orchi non siano degni di vivere, figuriamoci di avere dei diritti. È questo il punto: tutto ciò che gli orchi vogliono è il diritto di sindacalizzarsi. Sto cercando di evitare che la situazione degeneri in... beh, in quel che accadde l'ultima volta.}{È il Capitano della Guardia di Tarant. Crede che gli orchi non siano degni di vivere, figuriamoci di avere dei diritti. È questo il punto: tutto ciò che gli orchi vogliono è il diritto di sindacalizzarsi. Sto cercando di evitare che la situazione degeneri in... beh, in quel che accadde l'ultima volta.}{}{}{}{ }
+{166}{Che cosa è successo l'ultima volta?}{}{5}{}{35}{ }
+{175}{Oh, cielo. Siete un completo imbecille, vero? Mi spiace, al momento non ho tempo da dedicarvi, ma eccovi cinque monete per aiutarvi.}{Oh, cielo. Siete un completo imbecille, vero? Mi spiace, al momento non ho tempo da dedicarvi, ma eccovi cinque monete per aiutarvi.}{}{}{}{$$5 }
+{176}{Grassie.}{}{-4}{}{0}{ }
+{185}{Purtroppo, temo che la situazione sia proprio questa.}{Purtroppo, temo che la situazione sia proprio questa.}{}{}{}{ }
+{186}{E:}{}{5}{}{0}{ }
+{195}{Spero siate soddisfatto di voi, cretino! Consegnare alla morte un essere onorevole come il signor Throgg! Vi sputo addosso! [Ti sputa addosso.]}{Spero siate soddisfatto di voi, cretino! Consegnare alla morte un essere onorevole come il signor Throgg! Vi sputo addosso! [Ti sputa addosso.]}{}{}{}{ }
+{196}{Spero siate soddisfatto di voi, cretino! Uccidere un essere onorevole come il signor Throgg! Vi sputo addosso! [Ti sputa addosso.]}{Spero siate soddisfatto di voi, cretino! Uccidere un essere onorevole come il signor Throgg! Vi sputo addosso! [Ti sputa addosso.]}{}{}{}{ }
+{197}{Splendido! Splendido! Vi ringrazio davvero infinitamente per il vostro aiuto. Avete reso un grande servigio alla città di Tarant.}{Splendido! Splendido! Vi ringrazio davvero infinitamente per il vostro aiuto. Avete reso un grande servigio alla città di Tarant.}{}{}{}{ }
+{198}{Grazie. Buona giornata.}{}{5}{}{0}{ }
+{205}{Vi prego, dovete ascoltarmi. Avete a che fare con esseri nobili, non con dei selvaggi!}{Vi prego, dovete ascoltarmi. Avete a che fare con esseri nobili, non con dei selvaggi!}{}{}{}{ }
+{206}{Voi cosa fareste se vi avessero strappato dalla vostra dimora naturale e vi costringessero a lavorare in queste condizioni?}{Voi cosa fareste se vi avessero strappato dalla vostra dimora naturale e vi costringessero a lavorare in queste condizioni?}{}{}{}{ }
+{207}{Questa situazione richiede compassione e moderazione! Vi prego!}{Questa situazione richiede compassione e moderazione! Vi prego!}{}{}{}{ }
+{208}{La vostra presenza qui sta esasperando la situazione! Se ve ne andate, potrò portare questa vicenda a una conclusione soddisfacente!}{La vostra presenza qui sta esasperando la situazione! Se ve ne andate, potrò portare questa vicenda a una conclusione soddisfacente!}{}{}{}{ }
+{210}{No! Vi prego, fermatevi! Per gli dèi, possiamo risolvere la questione! Siamo esseri civilizzati!}{No! Vi prego, fermatevi! Per gli dèi, possiamo risolvere la questione! Siamo esseri civilizzati!}{}{}{}{ }

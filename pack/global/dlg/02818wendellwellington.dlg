@@ -1,0 +1,181 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1}
+{3}{Devo averti sentito male...}{}{5}{re-40, ch10}{140}{re50}
+{4}{La prego, perdoni la mia presenza, signore. Non intendo offenderla.}{}{5}{re-40, ch-9}{150}{}
+{5}{Parlami di nuovo in quel modo e te ne pentirai amaramente.}{}{5}{re-40, sk2 8, lf1 0}{210}{lf1 1, re-5}
+{6}{W:}{}{-4}{lf1 0}{240}{lf1 1}
+{7}{Desidero parlarLe ancora della Sua... "offerta".}{}{5}{lf2 1}{130}{}
+{8}{Io vuole parlare a te di roba che tu dice.}{}{-4}{lf2 1}{290}{}
+{19}{E:}{}{1}{}{0}{}
+{20}{[Questo tipo piuttosto viscido ti afferra la mano e quasi ci sbava sopra mentre la bacia.] Signora... lieto di fare la Sua conoscenza. Wendell Wellington, proprietario del celebre club per gentiluomini Wellington, al Suo servizio.}{[Questo tipo piuttosto viscido ti afferra la mano e quasi ci sbava sopra mentre la bacia.] Signora... lieto di fare la Sua conoscenza. Wendell Wellington, proprietario del celebre club per gentiluomini Wellington, al Suo servizio.}{}{}{}{}
+{21}{Ho bisogno di accedere al Suo club, signore.}{}{5}{gf2379 1}{30}{}
+{27}{Club per gentiluomini? Devo dedurre che le donne non siano benvenute?}{}{5}{gf2379 0}{30}{}
+{30}{Beh, di norma le donne non sono ammesse tra quelle mura, ma ci sono sempre delle eccezioni, eh? [Ti strizza l'occhio.] Sono abbastanza fiducioso che si possa trovare un accordo...}{Beh, di norma le donne non sono ammesse tra quelle mura, ma ci sono sempre delle eccezioni, eh? [Ti strizza l'occhio.] Sono abbastanza fiducioso che si possa trovare un accordo...}{}{}{}{}
+{31}{Cosa avevi in mente?}{}{5}{re81}{40}{}
+{32}{Cosa avevi in mente?}{}{5}{re-80, re61}{50}{}
+{33}{Cosa avevi in mente?}{}{5}{re-59}{60}{}
+{40}{[Ti prende rapidamente la mano e inizia ad accarezzarla in modo allusivo.] Potrei lasciarmi... "persuadere" a darLe un invito personale per il club, se accettasse di... trascorrere un po' di tempo con me, per, ehm, mostrarmi la Sua gratitudine...}{[Ti prende rapidamente la mano e inizia ad accarezzarla in modo allusivo.] Potrei lasciarmi... "persuadere" a darLe un invito personale per il club, se accettasse di... trascorrere un po' di tempo con me, per, ehm, mostrarmi la Sua gratitudine...}{}{}{}{}
+{41}{Se proprio devo... facciamola finita in fretta.}{}{5}{}{-10}{}
+{42}{Certamente, signore, sarà un piacere.}{}{5}{}{-10}{}
+{45}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 8}{80}{re-10}
+{46}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 -7}{90}{}
+{47}{Oh, mi piacerebbe molto, ma ho altre questioni urgenti...}{}{5}{ps4}{330}{}
+{48}{Oh, mi piacerebbe molto, ma ho altre questioni urgenti...}{}{5}{ps-3}{320}{}
+{49}{Dovrò riflettere sulla Sua... "generosa" proposta. Buongiorno.}{}{5}{}{0}{lf2 1}
+{50}{Una vera miseria, diciamo 100 monete, basterà a procurarle un invito che la farà entrare nel mio circolo... [ti prende la mano e inizia ad accarezzarla in modo allusivo.] ...e, naturalmente, mi aspetterei che mi mostrasse la sua, ehm, "gratitudine"...}{Una vera miseria, diciamo 100 monete, basterà a procurarle un invito che la farà entrare nel mio circolo... [ti prende la mano e inizia ad accarezzarla in modo allusivo.] ...e, naturalmente, mi aspetterei che mi mostrasse la sua, ehm, "gratitudine"...}{}{}{}{}
+{51}{Se proprio devo... facciamola finita in fretta.}{}{5}{$$100}{-10}{$$-100}
+{52}{Certamente, signore, sarà un piacere.}{}{5}{$$100}{-10}{$$-100}
+{55}{Al momento non ho 100 monete.}{}{5}{$$-99}{0}{lf2 1, fl 120}
+{56}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 8}{80}{re-10}
+{57}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 -7}{100}{re-10}
+{58}{Dovrò riflettere sulla Sua... "generosa" proposta. Buongiorno.}{}{5}{}{0}{lf2 1}
+{59}{100 monete E mostrarle la mia gratitudine?! Mai! Buona giornata!}{}{5}{}{0}{lf2 1, re-5}
+{60}{Una vera miseria, diciamo 200 monete, basterà a procurarle un invito che la farà entrare nel mio circolo... [ti prende la mano e inizia ad accarezzarla in modo allusivo.] ...e, naturalmente, mi aspetterei che mi mostrasse la sua, ehm, "gratitudine"...}{Una vera miseria, diciamo 200 monete, basterà a procurarle un invito che la farà entrare nel mio circolo... [ti prende la mano e inizia ad accarezzarla in modo allusivo.] ...e, naturalmente, mi aspetterei che mi mostrasse la sua, ehm, "gratitudine"...}{}{}{}{}
+{61}{Se proprio devo... facciamola finita in fretta.}{}{5}{$$200}{-10}{$$-200}
+{62}{Certamente, signore, sarà un piacere.}{}{5}{$$200}{-10}{$$-200}
+{65}{Al momento non ho 200 monete.}{}{5}{$$-199}{0}{lf2 1, fl 120}
+{66}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 8}{80}{re-10}
+{67}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 -7}{110}{}
+{68}{Dovrò riflettere sulla Sua... "generosa" proposta. Buongiorno.}{}{5}{}{0}{lf2 1}
+{69}{200 monete E mostrarle la mia gratitudine?! Mai! Buona giornata!}{}{5}{}{0}{lf2 1, re-5}
+{70}{Ahhh, sì... è stato davvero... rinfrescante. [Ti squadra con sguardo lascivo e disgustoso.] Ecco il suo invito, che le consentirà l'accesso al mio circolo. La prego, si senta libera di venirmi a trovare in qualsiasi momento. [Ti fa l'occhiolino.]}{Ahhh, sì... è stato davvero... rinfrescante. [Ti squadra con sguardo lascivo e disgustoso.] Ecco il suo invito, che le consentirà l'accesso al mio circolo. La prego, si senta libera di venirmi a trovare in qualsiasi momento. [Ti fa l'occhiolino.]}{}{}{}{in-5231}
+{71}{Ehm... buongiorno, signore.}{}{5}{}{0}{lf3 1}
+{72}{Ora che mi hai messo addosso le tue mani unte, devi morire.}{}{5}{}{0}{fl 368 ,co}
+{73}{Giammai, cane disgustoso! Buongiorno, signore!!}{}{5}{}{0}{re-15, lf3 1}
+{74}{Va bene! Ciao!}{}{-4}{}{0}{lf3 1}
+{75}{Io mena te per divertimento lo stesso!}{}{-4}{}{0}{fl 368 ,co}
+{80}{Perbacco! Non ho mai sentito una donna parlare così! Non può fare sul serio, signora... [vede dallo sguardo nei tuoi occhi che fai davvero sul serio] ...eh... eh... stavo solo scherzando, naturalmente. La prego, prenda questo invito con la mia benedizione. [Ti porge l'invito, poi tira fuori un fazzoletto e si asciuga la fronte improvvisamente madida di sudore.]}{Perbacco! Non ho mai sentito una donna parlare così! Non può fare sul serio, signora... [vede dallo sguardo nei tuoi occhi che fai davvero sul serio] ...eh... eh... stavo solo scherzando, naturalmente. La prego, prenda questo invito con la mia benedizione. [Ti porge l'invito, poi tira fuori un fazzoletto e si asciuga la fronte improvvisamente madida di sudore.]}{}{}{}{in-5231}
+{81}{È stato un piacere fare affari. Buongiorno, signore.}{}{5}{}{0}{lf5 1}
+{82}{Ho cambiato idea. Non sei degno di vivere.}{}{5}{}{0}{fl 368 ,co}
+{83}{Evviva! Io ha l'invisto!}{}{-4}{}{0}{lf5 1}
+{84}{Io mena te per divertimento lo stesso!}{}{-4}{}{0}{fl 368 ,co}
+{90}{Eh, eh! Adoro le donne focose! La prego, mi permetta di mostrarLe quanto!}{Eh, eh! Adoro le donne focose! La prego, mi permetta di mostrarLe quanto!}{}{}{}{}
+{91}{Ti prego, permettimi di trapassarti le budella con la mia spada!}{}{5}{}{0}{fl 368 ,co}
+{92}{Se proprio devo... facciamola finita in fretta.}{}{5}{}{-10}{}
+{100}{[Ti getta via la mano con disgusto.] Ma... non sono mai stato così insultato in vita mia, sgualdrina! Il prezzo è appena salito a 200 monete, oltre a soddisfare i miei bisogni!}{[Ti getta via la mano con disgusto.] Ma... non sono mai stato così insultato in vita mia, sgualdrina! Il prezzo è appena salito a 200 monete, oltre a soddisfare i miei bisogni!}{}{}{}{}
+{101}{Preferisco occuparmi del tuo funerale, porco!}{}{5}{}{0}{fl 368 ,co}
+{102}{Se proprio devo... facciamola finita in fretta.}{}{5}{$$200}{-10}{$$-200}
+{103}{Certamente, signore, sarà un piacere.}{}{5}{$$200}{-10}{$$-200}
+{106}{Al momento non ho 200 monete.}{}{5}{$$-199}{0}{lf2 1, fl 120}
+{109}{200 monete E "servirla"?! Mai! Buona giornata!}{}{5}{}{0}{lf2 1, re-5}
+{110}{[Ti getta via la mano con disgusto.] Ma... non sono mai stato così insultato in vita mia, sgualdrina! Il prezzo è appena salito a 300 monete, oltre a soddisfare i miei bisogni!}{[Ti getta via la mano con disgusto.] Ma... non sono mai stato così insultato in vita mia, sgualdrina! Il prezzo è appena salito a 300 monete, oltre a soddisfare i miei bisogni!}{}{}{}{}
+{111}{Preferisco occuparmi del tuo funerale, porco!}{}{5}{}{0}{fl 368 ,co}
+{112}{Se proprio devo... facciamola finita in fretta.}{}{5}{$$300}{-10}{$$-300}
+{113}{Certamente, signore, sarà un piacere.}{}{5}{$$300}{-10}{$$-300}
+{116}{Al momento non ho 300 monete.}{}{5}{$$-299}{0}{lf2 1, fl 120}
+{119}{300 monete E "servirla"?! Mai! Buona giornata!}{}{5}{}{0}{lf2 1, re-5}
+{120}{È un vero peccato. Dovrà tornare quando si sarà procurata i fondi necessari, così potremo completare la nostra... "transazione".}{È un vero peccato. Dovrà tornare quando si sarà procurata i fondi necessari, così potremo completare la nostra... "transazione".}{}{}{}{}
+{130}{[Ti lancia un'occhiata allusiva e lasciva.] Sì?}{[Ti lancia un'occhiata allusiva e lasciva.] Sì?}{}{}{}{}
+{131}{Quali erano le condizioni che mi aveva proposto?}{}{5}{re81}{40}{}
+{132}{Quali erano le condizioni che mi aveva proposto?}{}{5}{re-80, re61}{50}{}
+{133}{Quali erano le condizioni che mi aveva proposto?}{}{5}{re-59, re41}{60}{}
+{134}{Quali erano le condizioni che mi aveva proposto?}{}{5}{re-40}{190}{}
+{139}{Ho cambiato idea. Me ne vado, ora.}{}{5}{}{0}{}
+{140}{Oh, la prego, scusi la mia scortesia... non avevo capito che fosse una donna di... classe [in qualche modo, riesce a far suonare la parola classe come qualcosa di disgustoso].}{Oh, la prego, scusi la mia scortesia... non avevo capito che fosse una donna di... classe [in qualche modo, riesce a far suonare la parola classe come qualcosa di disgustoso].}{}{}{}{}
+{141}{Desidero parlarLe ancora della Sua... "offerta".}{}{5}{lf2 1}{130}{}
+{142}{W:}{}{5}{lf1 0}{20}{lf1 1}
+{149}{Devo proprio andare. Buona giornata.}{}{5}{}{0}{}
+{150}{Behhh... immagino non sia colpa Sua se risulta ripugnante a una persona colta e rispettata come me. Che cosa posso fare per Lei?}{Behhh... immagino non sia colpa Sua se risulta ripugnante a una persona colta e rispettata come me. Che cosa posso fare per Lei?}{}{}{}{}
+{151}{Posso chiedere il vostro nome?}{}{5}{lf1 0}{160}{lf1 1}
+{152}{Desidero parlarLe ancora della Sua... "offerta".}{}{5}{lf2 1}{130}{}
+{153}{Puoi darmi dimostrazione di come muore una persona colta!}{}{5}{}{0}{fl 368 ,co}
+{159}{Devo proprio andare. Buona giornata.}{}{5}{}{0}{}
+{160}{Wendell Wellington, proprietario del celebre club per gentiluomini Wellington. [Questo tipo viscido assume quella che deve credere sia una posa eroica.]}{Wendell Wellington, proprietario del celebre club per gentiluomini Wellington.}{}{}{}{}
+{161}{Ho bisogno di accedere al Suo club, signore.}{}{5}{gf2379 1}{170}{}
+{167}{Club per gentiluomini? Devo dedurre che le donne non siano benvenute?}{}{5}{gf2379 0}{380}{}
+{170}{Ah! È altamente improbabile! Le donne non sono ammesse, e punto e basta!}{Ah! È altamente improbabile! Le donne non sono ammesse, e punto e basta!}{}{}{}{}
+{171}{Davvero? Quanto costerebbe farLe cambiare idea?}{}{5}{}{180}{}
+{180}{Vedo che non ignora come va il mondo... [cerca di assumere un'aria pensierosa per un istante]. 500 monete, per una come Lei. Con 500 otterrà un invito che Le garantirà l'accesso al mio club. [Ti lancia un'occhiata lasciva.] E, naturalmente, mi aspetterei che mi dimostrasse la Sua, ehm, "gratitudine"...}{Vedo che non ignora come va il mondo... [cerca di assumere un'aria pensierosa per un istante]. 500 monete, per una come Lei. Con 500 otterrà un invito che Le garantirà l'accesso al mio club. [Ti lancia un'occhiata lasciva.] E, naturalmente, mi aspetterei che mi dimostrasse la Sua, ehm, "gratitudine"...}{}{}{}{}
+{181}{"Mostrarle la mia gratitudine"? Pensavo di disgustarla?}{}{5}{}{310}{}
+{182}{Se proprio devo... facciamola finita in fretta.}{}{5}{$$500}{-10}{$$-500}
+{183}{Certamente, signore, sarà un piacere.}{}{5}{$$500}{-10}{$$-500}
+{184}{Al momento non ho 500 monete.}{}{5}{$$-499}{0}{lf2 1, fl 120}
+{185}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 8}{80}{re-10}
+{186}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 -7}{200}{re-10}
+{187}{Dovrò riflettere sulla Sua... "generosa" proposta. Buongiorno.}{}{5}{}{0}{lf2 1}
+{188}{500 monete E mostrarle la mia gratitudine?! Mai! Buona giornata!}{}{5}{}{0}{lf2 1, re-5}
+{190}{500 monete, per una come lei. Con 500 otterrà un invito che le darà accesso al mio circolo. [Ti squadra con sguardo lascivo.] E, naturalmente, mi aspetterei che mi mostrasse la sua, ehm, "gratitudine"...}{500 monete, per una come lei. Con 500 otterrà un invito che le darà accesso al mio circolo. [Ti squadra con sguardo lascivo.] E, naturalmente, mi aspetterei che mi mostrasse la sua, ehm, "gratitudine"...}{}{}{}{}
+{191}{Se proprio devo... facciamola finita in fretta.}{}{5}{$$500}{-10}{$$-500}
+{192}{Certamente, signore, sarà un piacere.}{}{5}{$$500}{-10}{$$-500}
+{193}{Al momento non ho 500 monete.}{}{5}{$$-499}{0}{lf2 1, fl 120}
+{194}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 8}{80}{re-10}
+{195}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 -7}{200}{re-10}
+{196}{Dovrò riflettere sulla Sua... "generosa" proposta. Buongiorno.}{}{5}{}{0}{lf2 1}
+{197}{500 monete E mostrarle la mia gratitudine?! Mai! Buona giornata!}{}{5}{}{0}{lf2 1, re-5}
+{200}{Ma... non sono mai stato così insultato in vita mia, sgualdrina! Il prezzo è appena salito a 600 monete, oltre a soddisfare i miei bisogni!}{Ma come, non sono mai stato insultato così in tutta la mia vita, sgualdrina! Il prezzo è appena salito a 600 monete, oltre a soddisfare i miei bisogni!}{}{}{}{}
+{201}{Preferisco occuparmi del tuo funerale, porco!}{}{5}{}{0}{co}
+{202}{Se proprio devo... facciamola finita in fretta.}{}{5}{$$600}{-10}{$$-600}
+{203}{Certamente, signore, sarà un piacere.}{}{5}{$$600}{-10}{$$-600}
+{206}{Al momento non ho 600 monete.}{}{5}{$$-599}{0}{lf2 1, fl 120}
+{209}{600 monete E "servirla"?! Mai! Buona giornata!}{}{5}{}{0}{lf2 1, re-5}
+{210}{Perbacco! Non ho mai sentito una donna parlare così! Non può fare sul serio, signora... [vede dallo sguardo nei tuoi occhi che fai davvero sul serio] ...eh... eh... stavo solo scherzando, naturalmente. I... il mio nome è Wendell Wellington, Wendell Wellington, proprietario del celebre club per gentiluomini Wellington. Che cosa vuole da me?}{Perbacco! Non ho mai sentito una donna parlare così! Non può fare sul serio, signora... [vede dallo sguardo nei tuoi occhi che fai davvero sul serio] ...eh... eh... stavo solo scherzando, naturalmente. I... il mio nome è Wendell Wellington, Wendell Wellington, proprietario del celebre club per gentiluomini Wellington. Che cosa vuole da me?}{}{}{}{}
+{211}{Devo entrare nel Suo club... subito!}{}{5}{gf2379 1}{220}{}
+{217}{Club per gentiluomini? Devo dedurre che le donne non siano benvenute?}{}{5}{gf2379 0}{230}{}
+{220}{Aaak! Voglio dire, ehm, sì, certamente... la prego, prenda questo invito con la mia benedizione. [Ti porge l'invito, poi estrae un fazzoletto e si asciuga la fronte improvvisamente madida di sudore.]}{Aaak! Voglio dire, ehm, sì, certamente... la prego, prenda questo invito con la mia benedizione. [Ti porge l'invito, poi estrae un fazzoletto e si asciuga la fronte improvvisamente madida di sudore.]}{}{}{}{in-5231}
+{221}{È stato un piacere fare affari. Buongiorno, signore.}{}{5}{}{0}{lf5 1}
+{222}{Ho cambiato idea. Non sei degno di vivere.}{}{5}{}{0}{co}
+{230}{Ehm... in, ehm, circostanze normali sì, ma, ehm, sembra un'idea così antiquata, un club "per soli gentiluomini"! Che cosa superata! Sì, beh, provvederò, ehm, a rettificare subito la situazione! La prego, prenda questo invito con la mia benedizione. [Ti porge l'invito, poi tira fuori un fazzoletto e si asciuga la fronte improvvisamente madida di sudore.]}{Ehm... in, ehm, circostanze normali sì, ma, ehm, sembra un'idea così antiquata, un club "per soli gentiluomini"! Che cosa superata! Sì, beh, provvederò, ehm, a rettificare subito la situazione! La prego, prenda questo invito con la mia benedizione. [Ti porge l'invito, poi tira fuori un fazzoletto e si asciuga la fronte improvvisamente madida di sudore.]}{}{}{}{in-5231}
+{231}{È stato un piacere fare affari. Buongiorno, signore.}{}{5}{}{0}{lf5 1}
+{232}{Ho cambiato idea. Non sei degno di vivere.}{}{5}{}{0}{co}
+{240}{Sono Wendell Wellington, proprietario del celebre club per gentiluomini Wellington, e non ho tempo per intrattenere gli idioti. Che cosa vuoi da me?}{Sono Wendell Wellington, proprietario del celebre club per gentiluomini Wellington, e non ho tempo per intrattenere gli idioti. Che cosa vuoi da me?}{}{}{}{}
+{241}{Io deve entrare in tuo club...}{}{-4}{gf2379 1, re81}{250}{}
+{242}{Io deve entrare in tuo club...}{}{-4}{gf2379 1, re-80}{270}{}
+{248}{Gentilomi? Io può entrare?}{}{-4}{gf2379 0}{300}{}
+{249}{Io no idiota! Io ammazza te!}{}{-4}{}{0}{co}
+{250}{Beh, persino gli idioti hanno i loro... lati positivi, eh? [Ti squadra con uno sguardo lascivo.] Sono certo che potrei trovare un invito qui in giro per farti accedere al mio club, se fossi disposta a dimostrarmi... la tua gratitudine.}{Beh, persino gli idioti hanno i loro... lati positivi, eh? [Ti squadra con uno sguardo lascivo.] Sono certo che potrei trovare un invito qui in giro per farti accedere al mio club, se fossi disposta a dimostrarmi... la tua gratitudine.}{}{}{}{}
+{251}{Eh?}{}{-4}{}{260}{}
+{260}{TU DIVERTE CON ME, IO FA ENTRARE TE IN CLUB!}{TU DIVERTE CON ME, IO FA ENTRARE TE IN CLUB!}{}{}{}{}
+{261}{Capito!}{}{-4}{}{-10}{}
+{262}{Io picchia te! Bello questo!}{}{-4}{sk2 8}{80}{}
+{269}{Io no vuole! Io va via!}{}{-4}{}{0}{lf2 1}
+{270}{Beh, persino gli idioti hanno i loro... lati positivi, eh? [Ti squadra con uno sguardo lascivo.] Sono certo che potrei trovare un invito qui in giro per farti accedere al mio club per, diciamo, 500 monete... e, naturalmente, dovresti dimostrarmi la tua... gratitudine.}{Beh, persino gli idioti hanno i loro... lati positivi, eh? [Ti squadra con uno sguardo lascivo.] Sono certo che potrei trovare un invito qui in giro per farti accedere al mio club per, diciamo, 500 monete... e, naturalmente, dovresti dimostrarmi la tua... gratitudine.}{}{}{}{}
+{271}{Eh?}{}{-4}{}{280}{}
+{280}{TU DAI A ME 500 MONETE E UN PO' DI DIVERTIMENTO, IO FA ENTRARE TE IN CLUB!}{TU DAI A ME 500 MONETE E UN PO' DI DIVERTIMENTO, IO FA ENTRARE TE IN CLUB!}{}{}{}{}
+{281}{Capito!}{}{-4}{$$500}{-10}{$$-500}
+{282}{Io picchia te! Bello questo!}{}{-4}{sk2 8}{80}{}
+{283}{Io no ha 500!}{}{-4}{$$-499}{0}{lf2 1, fl 120}
+{289}{Io no vuole! Io va via!}{}{-4}{}{0}{lf2 1}
+{290}{[Ti lancia un'occhiata allusiva e lasciva.] Sì?}{[Ti lancia un'occhiata allusiva e lasciva.] Sì?}{}{}{}{}
+{291}{Cosa tu dice che io deve fare per entrare in club?}{}{-4}{re81}{260}{}
+{292}{Cosa tu dice che io deve fare per entrare in club?}{}{-4}{re-80}{280}{}
+{299}{E:}{}{1}{}{0}{}
+{300}{No, sciocca, sei una DONNA, non un GENTILUOMO! CAPISCI?}{No, sciocca, sei una DONNA, non un GENTILUOMO! CAPISCI?}{}{}{}{}
+{301}{Peeeeer favore?}{}{-4}{re81}{250}{}
+{302}{Peeeeer favore?}{}{-4}{re-80}{270}{}
+{303}{Io entra o io picchia te!}{}{-4}{sk2 8}{80}{}
+{310}{Può darsi, ma sono un uomo, e gli uomini hanno pur sempre i loro bisogni...}{Può darsi, ma sono un uomo, e gli uomini hanno pur sempre i loro bisogni...}{}{}{}{}
+{311}{Mi fai schifo, ma se proprio devo... facciamola finita in fretta.}{}{5}{$$500}{-10}{$$-500}
+{312}{Capisco. Sarà un piacere aiutarLa.}{}{5}{$$500}{-10}{$$-500}
+{313}{Al momento non ho 500 monete.}{}{5}{$$-499}{0}{lf2 1, fl 120}
+{314}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 8}{80}{re-10}
+{315}{Che ne dici se ti lascio vivere, invece di strapparti la gola?}{}{5}{sk2 -7}{200}{re-10}
+{316}{Dovrò riflettere sulla Sua... "generosa" proposta. Buongiorno.}{}{5}{}{0}{lf2 1}
+{317}{Sei un rospo immondo e disgustoso! Buongiorno!}{}{5}{}{0}{lf2 1, re-10}
+{320}{Beh, allora si assicuri di passare a trovarmi quando avrà finito...}{Beh, allora si assicuri di passare a trovarmi quando avrà finito...}{}{}{}{}
+{321}{Beh, immagino di poterLe concedere qualche minuto.}{}{5}{}{-10}{}
+{322}{Ho deciso: mi darai un invito, o morirai!}{}{5}{sk2 8}{80}{re-10}
+{329}{Buona giornata, allora.}{}{5}{}{0}{}
+{330}{[Appare piuttosto abbattuto alla notizia.] Oh... ma tornerà, vero? Voglio dire, mi piacerebbe molto mostrarLe le mie incisioni, se capisce cosa intendo...}{[Appare piuttosto abbattuto alla notizia.] Oh... ma tornerà, vero? Voglio dire, mi piacerebbe molto mostrarLe le mie incisioni, se capisce cosa intendo...}{}{}{}{}
+{331}{Certamente... ma ho bisogno dell'invito adesso, se non Le dispiace.}{}{5}{}{340}{}
+{332}{Se avrò tempo. Potrei avere l'invito da Lei, ora, per favore?}{}{5}{}{350}{}
+{340}{Certamente, certamente! La prego, si sbrighi a tornare! [Ti porge l'invito e ti strizza l'occhio.]}{Certamente, certamente! La prego, si sbrighi a tornare! [Ti porge l'invito e ti strizza l'occhio.]}{}{}{}{in-5231}
+{349}{Buona giornata, signore.}{}{5}{}{0}{lf4 1}
+{350}{No, credo che lo terrò con me finché non tornerà. [Fa un sorriso falso.]}{No, credo che lo terrò con me finché non tornerà. [Fa un sorriso falso.]}{}{}{}{}
+{351}{D'accordo, allora, facciamola finita in fretta.}{}{5}{}{-10}{}
+{352}{Me lo darai, o troverai difficile sorridere senza faccia!}{}{5}{sk2 8}{80}{re-10}
+{359}{Tornerò più tardi, allora.}{}{5}{}{0}{}
+{360}{Ahh, mia cara... è tornata per completare la nostra transazione? C'è qualcosa... che mi è dovuto, credo.}{Ahh, mia cara... è tornata per completare la nostra transazione? C'è qualcosa... che mi è dovuto, credo.}{}{}{}{}
+{361}{Sì, mantengo la parola data... per quanto disgustoso possa essere.}{}{5}{}{-15}{}
+{362}{Non ti toccherei mai, lurido rospo!}{}{5}{}{0}{fl 368 ,co}
+{368}{Come osi prendermi in giro! Morirai per questo!}{Come osi prendermi in giro! Morirai per questo!}{}{}{}{}
+{369}{Ahhh, sì... è stato davvero... rinfrescante. [Ti squadra con sguardo lascivo e disgustoso.] La prego, si senta libera di venirmi a trovare in qualsiasi momento. [Ti fa l'occhiolino.]}{Ahhh, sì... è stato davvero... rinfrescante. [Ti squadra con sguardo lascivo e disgustoso.] La prego, si senta libera di venirmi a trovare in qualsiasi momento. [Ti fa l'occhiolino.]}{}{}{}{}
+{370}{È tornata per un'altra porzione delle delizie di Wellington, mmm?}{È tornata per un'altra porzione delle delizie di Wellington, mmm?}{}{}{}{}
+{371}{Certamente, se vuole assecondarmi.}{}{5}{}{-15}{}
+{372}{Eccomi di ritorno per ucciderti, per avermi fatto mettere le mani su di te!}{}{5}{}{0}{fl 368 ,co}
+{373}{Capito!}{}{-4}{}{-15}{}
+{374}{No, io vuole uccidere te! Tu no piace a me!}{}{-4}{}{0}{fl 368 ,co}
+{378}{E:}{}{1}{}{0}{}
+{379}{Ehm, no. Devo andare.}{}{5}{}{0}{}
+{380}{Certamente no! Cosa direbbero i miei clienti? È sempre stato, e sempre sarà, un club esclusivo per gentiluomini!}{Certamente no! Cosa direbbero i miei clienti? È sempre stato, e sempre sarà, un club esclusivo per gentiluomini!}{}{}{}{}
+{381}{Davvero? Quanto costerebbe farLe cambiare idea?}{}{5}{}{180}{}
+{389}{La prego, mi lasci in pace. Non voglio guai, signora.}{La prego, mi lasci in pace. Non voglio guai, signora.}{}{}{}{}

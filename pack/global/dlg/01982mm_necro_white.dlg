@@ -1,0 +1,118 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salute a voi, Signore. Posso chiedere di quale collegio avete ottenuto la Maestria?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Di quale collegio siete Maestro, grande mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{E di cosa sareste Maestro, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonatemi per qualsiasi offesa, grande mago. Posso chiedervi il vostro nome?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh... posso chiedere il vostro nome, signore?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Piuttosto scortese per un "Maestro". Chi siete, comunque?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Ho una domanda, signore.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Maestro Gavin? Posso farvi una domanda?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Posso avere un momento del vostro tempo, Maestro Gavin?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Umpf! ...Ho una domanda... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Perdonate la mia intrusione, Maestro Gavin. Posso farvi una domanda?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Posso avere un momento del vostro tempo, Maestro Gavin?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Ehm... Quale tuo nome?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Ehm... quale tuo nome, cattiva?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Ehm... Io chiede cosa, cattiva?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Ho migliorato le mie abilità di Necromanzia Bianca, Maestro Gavin.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{19}{Ho accresciuto la mia aura magica, Maestro Gavin.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Sono interessato a diventare un Maestro di Necromanzia Bianca.}{}{5}{gf2411 0, ma30, lf1 1, sc12 5}{101}{}
+{21}{Non ho ancora completato la prova per la Maestria, Maestro Gavin.}{}{5}{LF7 1, gf2424 0}{115}{}
+{22}{Signore, ho completato la prova di Maestria per la Necromanzia Bianca!}{}{5}{gf2424 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Io sono Bilko Gavin, Maestro di Necromanzia Bianca. Come posso esservi utile?}{Io sono Bilko Gavin, Maestro di Necromanzia Bianca. Come posso esservi utile?}{}{}{}{lf1 1}
+{29}{Sono onorato di conoscervi, signore.}{}{5}{sc12 1, sc12 -4, lf4 0}{73}{}
+{30}{È un onore fare la vostra conoscenza, buon signore.}{}{5}{sc12 5, lf5 0}{78}{}
+{31}{Considerate la tecnologia una minaccia per la magia?}{}{5}{sc12 0, lf3 0}{65}{}
+{32}{Vi prego, spiegatemi la Necromanzia Bianca, signore.}{}{5}{sc12 0, lf2 0}{57}{}
+{33}{Cos'è Nekke-ruh-man-tik Whyt?}{}{-4}{sc12 0, lf2 0}{57}{}
+{34}{Tu pensi che teknawlugy fa male alla magia?}{}{-4}{sc12 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc12 0}{0}{}
+{36}{Come posso aiutarvi, @pcname@?}{Come posso aiutarvi, @pcname@?}{}{}{}{}
+{37}{Ho migliorato le mie abilità di Necromanzia Bianca, Maestro Gavin.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{38}{Ho accresciuto la mia aura magica, Maestro Gavin.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Sono interessato a diventare un Maestro di Necromanzia Bianca.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
+{40}{Considerate la tecnologia una minaccia per la magia?}{}{5}{lf3 0}{65}{}
+{41}{Vi prego, spiegatemi la necromanzia bianca, Maestro Gavin.}{}{5}{lf2 0}{57}{}
+{42}{Cos'è Nekke-ruh-man-tik Whyt?}{}{-4}{lf2 0}{57}{}
+{43}{Tu pensi che teknawlugy fa male alla magia?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{...Vi serve qualcos'altro, @pcname@?}{...Vi serve qualcos'altro, @pcname@?}{}{}{}{}
+{47}{Ho migliorato le mie abilità di Necromanzia Bianca, Maestro Gavin.}{}{5}{lf4 1, sc12 5, lf5 0}{78}{}
+{48}{Ho accresciuto la mia aura magica, Maestro Gavin.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Sono interessato a diventare un Maestro di Necromanzia Bianca.}{}{5}{gf2411 0, ma30, sc12 5}{101}{}
+{50}{Considerate la tecnologia una minaccia per la magia?}{}{5}{lf3 0}{65}{}
+{51}{Vi prego, spiegatemi la necromanzia bianca, Maestro Gavin.}{}{5}{lf2 0}{57}{}
+{52}{No, signore. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{53}{Cos'è Nekke-ruh-man-tik Whyt?}{}{-4}{lf2 0}{57}{}
+{54}{Tu pensi che teknawlugy fa male alla magia?}{}{-4}{lf3 0}{65}{}
+{55}{Gnò.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{La scuola di Necromanzia Bianca usa la magia per eseguire cure istantanee. È una magia di potenza senza pari, poiché può superare le fragilità dei corpi mortali, arrivando a vincere la morte stessa.}{La scuola di Necromanzia Bianca usa la magia per eseguire cure istantanee. È una magia di potenza senza pari, poiché può superare le fragilità dei corpi mortali, arrivando a vincere la morte stessa.}{}{}{}{lf2 1}
+{58}{Un'impresa sbalorditiva! Di gran lunga la più grande di tutte le magie, signore.}{}{5}{}{46}{re+2}
+{59}{Molto interessante...}{}{5}{}{46}{}
+{60}{Ha! Non ho bisogno di usare la magia per guarire... Hai mai sentito parlare di medicina?}{}{5}{ma-29}{46}{re-2}
+{61}{Considerate la tecnologia una minaccia per la magia?}{}{5}{lf3 0}{65}{}
+{62}{Tu pensi che teknawlugy fa male alla magia?}{}{-4}{lf3 0}{65}{}
+{63}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Niente affatto, @pcname@. Per quanto attraente, la tecnologia non sarà mai in grado di curare il corpo allo stesso livello della magia... Quando la gente se ne renderà conto, tornerà ad accettare la magia come l'unico vero metodo di guarigione, lasciando la tecnologia molto indietro.}{Niente affatto, @pcname@. Per quanto attraente, la tecnologia non sarà mai in grado di curare il corpo allo stesso livello della magia... Quando la gente se ne renderà conto, tornerà ad accettare la magia come l'unico vero metodo di guarigione, lasciando la tecnologia molto indietro.}{}{}{}{lf3 1}
+{66}{Sì. Concordo pienamente con voi, Maestro Gavin.}{}{5}{}{46}{re+3}
+{67}{Vi suggerisco di approfondire la questione, poiché vi state sbagliando.}{}{5}{ma-29}{46}{re-3}
+{68}{Hmm... Un'opinione interessante. Grazie per averla condivisa con me.}{}{5}{}{46}{}
+{69}{Signore, vi prego di spiegarmi la Necromanzia Bianca.}{}{5}{lf2 0}{57}{}
+{70}{Cos'è Nekke-ruh-man-tik Whyt?}{}{-4}{lf2 0}{57}{}
+{71}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Sono lieto di vedere che siete uno studente di Necromanzia Bianca. È di gran lunga la magia più benefica. È un onore anche per me fare la vostra conoscenza, @pcname@.}{Sono lieto di vedere che siete uno studente di Necromanzia Bianca. È di gran lunga la magia più benefica. È un onore anche per me fare la vostra conoscenza, @pcname@.}{}{}{}{lf4 1}
+{74}{Grazie... Considerate la tecnologia una minaccia per la magia?}{}{5}{lf3 0}{65}{}
+{75}{Grazie, signore. Potreste spiegarmi meglio la Necromanzia Bianca?}{}{5}{lf2 0}{57}{}
+{76}{Grazie, Maestro Gavin.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Sono lieto di vedere che padroneggiate tutti gli incantesimi di Necromanzia Bianca. Mi congratulo con voi per un simile traguardo. Il vostro potere come guaritore deve essere molto richiesto. Se posso chiedere, avete trovato difficile imparare l'incantesimo Resurrezione?}{Sono lieto di vedere che padroneggiate tutti gli incantesimi di Necromanzia Bianca. Mi congratulo con voi per un simile traguardo. Il vostro potere come guaritore deve essere molto richiesto. Se posso chiedere, avete trovato difficile imparare l'incantesimo Resurrezione?}{}{}{}{lf5 1}
+{79}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Estremamente difficile, signore. Tuttavia, credo che i miei sforzi siano stati ripagati.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{C'è voluto del tempo, ma credo ne sia valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Estremamente difficile, signore. Tuttavia i miei sforzi sembrano essere stati ripagati.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{Oh, avevo una dote naturale, signore.}{}{5}{gf2411 1}{46}{}
+{86}{C'è voluto del tempo, ma sento che ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Estremamente difficile, signore. Tuttavia, sembra che i miei sforzi abbiano dato i loro frutti.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Sebbene abbiate padroneggiato ogni incantesimo della Negromanzia Bianca, percepisco una debolezza nella vostra aura magica. Presumo che abbiate studiato anche la tecnologia. [assume un'espressione lievemente contrariata] Qualora decideste di accrescere le vostre capacità magiche, tornate da me. Potrebbe esserci altro da imparare.}{Sebbene abbiate padroneggiato ogni incantesimo della Negromanzia Bianca, percepisco una debolezza nella vostra aura magica. Presumo che abbiate studiato anche la tecnologia. [assume un'espressione lievemente contrariata] Qualora decideste di accrescere le vostre capacità magiche, tornate da me. Potrebbe esserci altro da imparare.}{}{}{}{lf8 1}
+{90}{Considerate la tecnologia una minaccia per la magia?}{}{5}{lf3 0}{65}{}
+{91}{Preferisco percorrere una strada equilibrata tra le due, Maestro Gavin,}{}{5}{}{46}{re-2}
+{92}{Signore, col tempo la tecnologia diventerà la via principale, ne sono convinto.}{}{5}{}{46}{re-5}
+{93}{Sto lavorando per migliorare le mie capacità magiche, signore.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Vedo che la vostra magia è forte, @pcname@... Mi chiedo se potreste essere interessato a diventare un Maestro di Necromanzia Bianca.}{Vedo che la vostra magia è forte, @pcname@... Mi chiedo se potreste essere interessato a diventare un Maestro di Necromanzia Bianca.}{}{}{}{lf6 1}
+{96}{Un Maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{101}{}
+{97}{Cosa devo fare?}{}{5}{}{101}{}
+{98}{Non mi sento pronto, Maestro Gavin.}{}{5}{}{46}{}
+{99}{F:}{}{1}{}{0}{re-2}
+{100}{E:}{}{1}{}{0}{}
+{101}{La Maestria richiede che voi superiate prima una prova molto difficile. Se la supererete, verrete ricompensati con la capacità di lanciare qualsiasi incantesimo di Necromanzia Bianca usando solo la metà dello sforzo che impiegate attualmente. ...Volete tentare la prova, @pcname@?}{La Maestria richiede che voi superiate prima una prova molto difficile. Se la supererete, verrete ricompensati con la capacità di lanciare qualsiasi incantesimo di Necromanzia Bianca usando solo la metà dello sforzo che impiegate attualmente. ...Volete tentare la prova, @pcname@?}{}{}{}{}
+{102}{Sì, lo sono, signore.}{}{5}{}{106}{}
+{103}{Sì!}{}{5}{}{106}{}
+{104}{Non credo, signore.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Tuttavia devo avvertirvi... Potete ottenere la Maestria in una sola scuola di magia. Desiderate scegliere la scuola di Necromanzia Bianca, sopra ogni altra?}{Tuttavia devo avvertirvi... Potete ottenere la Maestria in una sola scuola di magia. Desiderate scegliere la scuola di Necromanzia Bianca, sopra ogni altra?}{}{}{}{}
+{107}{Sì, signore, lo vorrei.}{}{5}{}{111}{}
+{108}{Ci devo pensare, signore.}{}{5}{}{46}{}
+{109}{No, grazie, signore.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2844, lf7 1, gf2411 1}
+{112}{Mille grazie, Maestro Gavin.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{}{}{}{}
+{116}{Completerò i miei preparativi e affronterò la prova. Grazie.}{}{5}{}{0}{}
+{117}{Vado a diventare un maestro! Addio!}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Ottimo lavoro! Ottimo lavoro davvero, @pcname@! Ho avuto il piacere di congratularmi con pochissimi per un simile traguardo. Scoprirete che la vostra forza nella nostra scuola è raddoppiata. Possa la magia circondarvi di gioia e buona salute fino alla fine dei vostri giorni.}{Ottimo lavoro! Ottimo lavoro davvero, @pcname@! Ho avuto il piacere di congratularmi con pochissimi per un simile traguardo. Scoprirete che la vostra forza nella nostra scuola è raddoppiata. Possa la magia circondarvi di gioia e buona salute fino alla fine dei vostri giorni.}{}{}{}{lf9 1}
+{120}{Grazie, Maestro Gavin.}{}{5}{}{0}{}
+{121}{Grazie, Maestro Gavin. Posso chiedervi qualcos'altro?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}

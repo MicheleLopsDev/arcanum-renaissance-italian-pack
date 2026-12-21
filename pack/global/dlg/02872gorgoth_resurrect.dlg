@@ -1,0 +1,14 @@
+{1}{Gorgoth no piace essere morto!}{Gorgoth no piace essere morto!}{}{}{}{re 60}
+{2}{Certo, Gorgoth. Ti piacerebbe unirti di nuovo a me?}{}{5}{}{11}{lf30 1, jo 0 5}
+{3}{Tu vuoi unirti?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{4}{E:}{}{1}{}{0}{}
+{5}{Sì! Gorgoth uccide! Ma Gorgoth viene di nuovo fame!}{Sì! Gorgoth uccide! Ma Gorgoth viene di nuovo fame!}{}{}{}{}
+{6}{E:}{}{1}{}{-10}{}
+{7}{Eh?}{Eh?}{}{}{}{}
+{8}{Mi chiedevo se volessi unirti di nuovo a me, Gorgoth...}{}{5}{}{11}{lf30 1, jo 0 5}
+{9}{Tu vuoi unirti?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{10}{E:}{}{1}{}{0}{}
+{11}{Grrrrr...}{Grrrrr...}{}{}{}{}
+{12}{E:}{}{1}{}{0}{}
+{16}{Eh? Gorgoth morto! E Gorgoth no ha più fame! Gorgoth no sa che fare! Gorgoth vuole spaccare, UCCIDERE, MANGIARE!!!! Riporta indietro Gorgoth!}{Eh? Gorgoth morto! E Gorgoth no ha più fame! Gorgoth no sa che fare! Gorgoth vuole spaccare, UCCIDERE, MANGIARE!!!! Riporta indietro Gorgoth!}{}{}{}{}
+{17}{AH!!! Gorgoth felice di essere vivo! UCCIDERE! SPACCARE! MANGIARE!!!!}{AH!!! Gorgoth felice di essere vivo! UCCIDERE! SPACCARE! MANGIARE!!!!}{}{}{}{}

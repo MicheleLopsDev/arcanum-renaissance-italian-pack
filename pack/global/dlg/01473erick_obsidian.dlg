@@ -1,0 +1,109 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. E lei chi sarebbe?}{}{5}{me 0, re 41}{27}{}
+{3}{Salve, Erick. Avete un momento?}{}{5}{me 1, re 41}{104}{}
+{4}{Mi scusi, signore! Cos'ho fatto per meritare un simile trattamento?}{}{5}{me 0, re -40}{11}{}
+{5}{Erick! Perché mi insultate in questo modo?}{}{5}{me 1, re -40}{11}{}
+{7}{Ciao! Tu chi essere?}{}{-4}{me 0}{27}{}
+{8}{Ehi Erick! Tu parla con me...?}{}{-4}{me 1}{104}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[Il nano davanti a voi non mostra alcuna emozione, eppure le sue parole suonano cupe, sinistre. I suoi occhi sono quasi neri.] Vi consiglio di andarvene da qui, amico. Non ho alcun desiderio di parlare con gente della vostra risma.}{[Il nano davanti a voi non mostra alcuna emozione, eppure le sue parole suonano cupe, sinistre. I suoi occhi sono quasi neri.] Vi consiglio di andarvene da qui, amico. Non ho alcun desiderio di parlare con gente della vostra risma.}{}{}{}{}
+{12}{Mi sbagliavo dunque? Ho sempre presunto che i nani fossero pazienti e saggi...}{}{5}{me 0}{23}{re +10}
+{13}{Erick... cosa dobbiamo fare per appianare le divergenze tra noi?}{}{5}{me 1}{23}{re +10}
+{14}{Parlare non sarà più un vostro problema. I nani morti non parlano...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{[Il suo volto è imperturbabile.] Non sono un guerriero assetato di sangue, ma se desiderate mettere alla prova il vostro valore contro di me, sarò ben lieto di accontentarvi...}{[Il suo volto è imperturbabile.] Non sono un guerriero assetato di sangue, ma se desiderate mettere alla prova il vostro valore contro di me, sarò ben lieto di accontentarvi...}{}{}{}{}
+{17}{Smettiamo di parlare di certe cose. Vi prego, accettate le mie scuse...}{}{5}{}{23}{re +10}
+{18}{Vi pentirete di questo giorno, nano. Preparatevi a morire...}{}{5}{ra -2}{}{co, fl 21}
+{19}{Mi vergogno persino di appartenere alla vostra stessa razza. Preparatevi a morire...}{}{5}{ra 2}{}{co, fl 21}
+{20}{E:}{}{5}{}{0}{}
+{21}{È un peccato che si debba arrivare a questo. La morte giunge per tutti noi...}{È un peccato che si debba arrivare a questo. La morte giunge per tutti noi...}{}{}{}{}
+{23}{[Di nuovo, nessuna emozione. Ma i suoi occhi scuri sembrano scintillare.] No... accettate le mie. Siete nostro ospite qui. Vi prego, parliamo pure...}{[Di nuovo, nessuna emozione. Ma i suoi occhi scuri sembrano scintillare.] No... accettate le mie. Siete nostro ospite qui. Vi prego, parliamo pure...}{}{}{}{}
+{24}{Ne sarei lieto. Potrei chiederle chi è?}{}{5}{me 0}{27}{re +5}
+{25}{Sembra magnifico, Erick. Potrei disturbarvi un momento...?}{}{5}{me 1}{104}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Il mio nome è Erick Obsidian... è un piacere conoscervi...}{Il mio nome è Erick Obsidian... è un piacere conoscervi...}{}{}{}{}
+{28}{Ben trovato, Erick. Avrei qualche domanda, se non vi dispiace...}{}{5}{}{104}{}
+{30}{Ciao Erick! Io fa domande a te?}{}{-4}{}{104}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Io? Sono uno storico... studio il passato di noi nani, rifletto sui sentieri che abbiamo percorso, raccolgo oggetti di rilevanza e valore storico. [Lo vedete quasi sorridere.] Quando posso, cerco di raccontare la nostra storia e di raccontarla con sincerità... posso solo sperare di essere uno specchio dell'animo nanico...}{Io? Sono uno storico... studio il passato di noi nani, rifletto sui sentieri che abbiamo percorso, raccolgo oggetti di rilevanza e valore storico. [Lo vedete quasi sorridere.] Quando posso, cerco di raccontare la nostra storia e di raccontarla con sincerità... posso solo sperare di essere uno specchio dell'animo nanico...}{}{}{}{}
+{34}{Cosa state studiando in questo momento, Erick?}{}{5}{}{40}{}
+{37}{Ehm... va bene. Su cosa lavori adesso?}{}{-4}{}{40}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Al momento sto studiando le leggende e la mitologia nanica. E di recente mi sono imbattuto in qualcosa di molto interessante... davvero molto interessante... [Sembra perso nei suoi pensieri.]}{Al momento sto studiando le leggende e la mitologia nanica. E di recente mi sono imbattuto in qualcosa di molto interessante... davvero molto interessante... [Sembra perso nei suoi pensieri.]}{}{}{}{}
+{41}{Cosa, Erick? Cos'avete trovato...?}{}{5}{}{46}{}
+{43}{Coz'è, Erick? Coza hai trovato?}{}{-4}{}{46}{}
+{44}{E:}{}{1}{}{0}{}
+{46}{[Scuote la testa.] Perdonatemi... le possibilità sono così esaltanti... forse dovrei essere più esplicito. La mitologia nanica narra di un'antica stirpe di nani, la cui civiltà era colma di meraviglie quali il mondo non ha mai più conosciuto, né prima né dopo. Erano noti come il Clan del Ferro...}{[Scuote la testa.] Perdonatemi... le possibilità sono così esaltanti... forse dovrei essere più esplicito. La mitologia nanica narra di un'antica stirpe di nani, la cui civiltà era colma di meraviglie quali il mondo non ha mai più conosciuto, né prima né dopo. Erano noti come il Clan del Ferro...}{}{}{}{lf1 1}
+{47}{Il Clan del Ferro? Esistevano davvero? Che fine hanno fatto?}{}{5}{}{54}{}
+{49}{Ehm... dov'è Clan Ferro?}{}{-4}{}{54}{}
+{50}{E:}{}{1}{}{0}{}
+{54}{Be', nessuno sa davvero se esistessero, o cosa ne sia stato di loro qualora fossero esistiti, perché non abbiamo trovato alcuna prova. MA! Qualche settimana fa uno dei nostri minatori ha dissepolto una vecchia mazza nanica... il manico di quell'ascia era cavo, e al suo interno c'era questo... [Vi mostra quello che sembra essere un antico schema.]}{Be', nessuno sa davvero se esistessero, o cosa ne sia stato di loro qualora fossero esistiti, perché non abbiamo trovato alcuna prova. MA! Qualche settimana fa uno dei nostri minatori ha dissepolto una vecchia mazza nanica... il manico di quell'ascia era cavo, e al suo interno c'era questo... [Vi mostra quello che sembra essere un antico schema.]}{}{}{}{}
+{55}{Cosa c'è, Erick?}{}{5}{}{60}{}
+{57}{Ehm... cos'è?}{}{-4}{}{60}{}
+{58}{E:}{}{1}{}{0}{}
+{60}{Sembra essere lo schema di una chiave. Qui c'è del testo che pare suggerire che sia la prima di molte chiavi, chiavi che aprono il 'Luogo del Ferro dove giace la Pietra'... avete idea di cosa possa significare?}{Sembra essere lo schema di una chiave. Qui c'è del testo che pare suggerire che sia la prima di molte chiavi, chiavi che aprono il 'Luogo del Ferro dove giace la Pietra'... avete idea di cosa possa significare?}{}{}{}{}
+{61}{No... cosa? Cosa significa?}{}{5}{}{64}{}
+{62}{Ehm... di cosa parli?}{}{-4}{}{64}{}
+{64}{La 'Pietra' cui fa riferimento potrebbe essere la celebre Pietra di Durin, sulla quale si narra sia incisa la filosofia nanica della Forma e della Pietra! Il recupero di un simile manufatto avrebbe un valore inestimabile per la razza nanica... una scoperta senza pari che rispecchia la nostra cultura e la nostra storia...}{La 'Pietra' cui fa riferimento potrebbe essere la celebre Pietra di Durin, sulla quale si narra sia incisa la filosofia nanica della Forma e della Pietra! Il recupero di un simile manufatto avrebbe un valore inestimabile per la razza nanica... una scoperta senza pari che rispecchia la nostra cultura e la nostra storia...}{}{}{}{lf3 1}
+{65}{Cosa intendete con 'la Forma e la Pietra'?}{}{5}{ra 2}{72}{}
+{66}{Cosa intendete con 'la Forma e la Pietra'?}{}{5}{ra -2}{78}{}
+{67}{Perché non siete andato a cercarli?}{}{5}{}{84}{}
+{69}{Ehm... perché tu non cerca Clan Ferro?}{}{-4}{}{84}{}
+{70}{E:}{}{1}{}{0}{}
+{72}{Non lo sapete, pur essendo un nano? [Vi osserva in modo strano.] Non sono io a dovervi parlare di tali cose. La Forma e la Pietra sono la vita per un nano... forse un giorno potrete impararle.}{Non lo sapete, pur essendo un nano? [Vi osserva in modo strano.] Non sono io a dovervi parlare di tali cose. La Forma e la Pietra sono la vita per un nano... forse un giorno potrete impararle.}{}{}{}{}
+{73}{Capisco. E perché non siete andato a cercare il Clan del Ferro?}{}{5}{qb1093 1}{84}{}
+{74}{K:}{}{5}{lf3 1}{104}{}
+{75}{E:}{}{5}{}{0}{}
+{78}{Mi spiace, amico mio, ma la Forma e la Pietra appartengono all'animo nanico. Non spetta a me rivelarvi tali cose...}{Mi spiace, amico mio, ma la Forma e la Pietra appartengono all'animo nanico. Non spetta a me rivelarvi tali cose...}{}{}{}{}
+{79}{Capisco. E perché non siete andato a cercare il Clan del Ferro?}{}{5}{qb1093 1}{84}{}
+{80}{K:}{}{5}{lf3 1}{104}{}
+{81}{E:}{}{5}{}{0}{}
+{84}{[Per un attimo, Erick sembra quasi triste.] Non ne ho il tempo, amico. C'è così tanto qui che è reale e noto, che non posso inseguire fantasmi per tutta Arcanum. Forse un giorno troverò il tempo di forgiare questa chiave e vedere dove mi conduce...}{[Per un attimo, Erick sembra quasi triste.] Non ne ho il tempo, amico. C'è così tanto qui che è reale e noto, che non posso inseguire fantasmi per tutta Arcanum. Forse un giorno troverò il tempo di forgiare questa chiave e vedere dove mi conduce...}{}{}{}{lf4 1}
+{85}{Cosa intendevate con 'la Forma e la Pietra'?}{}{5}{ra 2}{72}{}
+{86}{Cosa intendevate con 'la Forma e la Pietra'?}{}{5}{ra -2}{78}{}
+{87}{Forse potrei provare a cercarli per voi...}{}{5}{}{94}{}
+{90}{Magari io trova Clan Ferro!}{}{-4}{}{94}{}
+{92}{E:}{}{1}{}{0}{}
+{94}{Sì... suppongo che non faccia alcun male. Ho una copia dello schema, quindi se non riusciste a trovare il 'Luogo del Ferro', potrei sempre mettermi alla ricerca io stesso. E se lo trovaste, e la Pietra di Durin fosse lì, portatemela... sarebbe priva di valore per chiunque non sia un nano, ma preziosissima per me. Non avrei altro da offrirvi che la mia gratitudine... temo che uno storico possegga ben pochi beni terreni...}{Sì... suppongo che non faccia alcun male. Ho una copia dello schema, quindi se non riusciste a trovare il 'Luogo del Ferro', potrei sempre mettermi alla ricerca io stesso. E se lo trovaste, e la Pietra di Durin fosse lì, portatemela... sarebbe priva di valore per chiunque non sia un nano, ma preziosissima per me. Non avrei altro da offrirvi che la mia gratitudine... temo che uno storico possegga ben pochi beni terreni...}{}{}{}{qu1093 1}
+{95}{Sarei onorato di intraprendere questo viaggio, con o senza compenso...}{}{5}{}{100}{qu1093 2}
+{96}{Ci penserò. Buona giornata...}{}{5}{}{0}{}
+{97}{Certo! Io fa gratis!}{}{-4}{}{100}{qu1093 2}
+{98}{Uh... noi parla dopo...}{}{-4}{}{0}{}
+{100}{Splendido. [Sorride appena.] Ecco lo schema... vi auguro la migliore fortuna.}{Splendido. [Sorride appena.] Ecco lo schema... vi auguro la migliore fortuna.}{}{}{}{in -5225}
+{101}{E:}{}{1}{}{0}{}
+{104}{Come posso aiutarvi...?}{Come posso aiutarvi...?}{}{}{}{}
+{105}{Di cosa vi occupate qui nel Clan della Ruota, Erick...?}{}{5}{qu1093 0, ni 5649}{33}{}
+{106}{Parlatemi del Clan del Ferro...}{}{5}{ni 5649, lf1 1, qb1032 1}{132}{}
+{107}{Cos'è la Pietra di Durin?}{}{5}{ni 5649, lf3 1}{144}{}
+{108}{Forse potrei cercare una prova dell'esistenza del Clan del Ferro?}{}{5}{qu1093 1, ni 5649}{94}{}
+{109}{Sto ancora cercando il Clan del Ferro e la Pietra di Durin...}{}{5}{qu1093 2, ni 5649}{120}{}
+{110}{Ho trovato il Clan del Ferro... ecco la Pietra di Durin...}{}{5}{qu1093 2, in 5649}{125}{in 5649}
+{112}{Cosa tu fa qui, Erick...?}{}{-4}{qu1093 0, ni 5649}{33}{}
+{113}{Parlami di Clan Ferro...}{}{-4}{ni 5649, lf1 1}{132}{}
+{114}{Ehm... cosa è P-p-pietra di D-d-durin?}{}{-4}{ni 5649, lf3 1}{144}{}
+{115}{Magari io cerca Clan Ferro!}{}{-4}{qu1093 1, ni 5649}{94}{}
+{116}{Ehm... io ancora non trova Clan Ferro e P-pietra di D-d-durin...}{}{-4}{qu1093 2, ni 5649}{120}{}
+{117}{Io trovato Clan Ferro... ecco P-p-pietra di D-d-durin...}{}{-4}{qu1093 2, in 5649}{125}{in 5649}
+{118}{E:}{}{1}{}{0}{}
+{120}{Tornate il prima possibile, qualora ci riusciste... sarei davvero interessato a sentire cos'avreste da raccontare...}{Tornate il prima possibile, qualora ci riusciste... sarei davvero interessato a sentire cos'avreste da raccontare...}{}{}{}{}
+{121}{K:}{}{1}{}{104}{}
+{122}{E:}{}{1}{}{0}{}
+{125}{Davvero?! Santo cielo! Non avrei mai sognato... voglio dire, erano reali... la Pietra... è meravigliosa. [Rimane in silenzio a lungo, rigirandosi la pietra tra le mani.] E che mi dite del Clan del Ferro? Cosa avete visto?}{Davvero?! Santo cielo! Non avrei mai sognato... voglio dire, erano reali... la Pietra... è meravigliosa. [Rimane in silenzio a lungo, rigirandosi la pietra tra le mani.] E che mi dite del Clan del Ferro? Cosa avete visto?}{}{}{}{qu1093 4}
+{126}{[Diglielo.]}{}{1}{}{128}{}
+{128}{È più di quanto abbia mai sperato o sognato. Sembra che fossero davvero progrediti, ben oltre ciò che chiunque avrebbe potuto immaginare. Non vedo l'ora di visitare le caverne del Clan del Ferro e di apprendere le loro usanze. Grazie, amico mio. Non avete idea del dono che avete elargito a tutti noi...}{È più di quanto abbia mai sperato o sognato. Sembra che fossero davvero progrediti, ben oltre ciò che chiunque avrebbe potuto immaginare. Non vedo l'ora di visitare le caverne del Clan del Ferro e di apprendere le loro usanze. Grazie, amico mio. Non avete idea del dono che avete elargito a tutti noi...}{}{}{}{}
+{129}{E:}{}{1}{}{0}{lf5 1}
+{132}{Il Clan del Ferro? Erano una stirpe di nani vissuta migliaia di anni fa... alcuni nani li ritengono soltanto un mito. Si dice che la loro civiltà fosse molto avanzata, capace di creare oggetti meravigliosi per bellezza e potere. Purtroppo non abbiamo prove della loro esistenza, quindi ogni notizia che li riguarda è pura speculazione...}{Il Clan del Ferro? Erano una stirpe di nani vissuta migliaia di anni fa... alcuni nani li ritengono soltanto un mito. Si dice che la loro civiltà fosse molto avanzata, capace di creare oggetti meravigliosi per bellezza e potere. Purtroppo non abbiamo prove della loro esistenza, quindi ogni notizia che li riguarda è pura speculazione...}{}{}{}{}
+{133}{Esistono davvero? E avevate detto di aver trovato qualcosa...}{}{5}{lf1 1, lf3 0, qb1093 1}{54}{}
+{134}{Perché non siete andato a cercarli, Erick?}{}{5}{lf3 1, lf4 0, qb1093 1}{84}{}
+{135}{Capisco. Forse potrei aiutarvi a trovare il Clan del Ferro...?}{}{5}{lf4 1, qb1093 1}{94}{}
+{138}{Dov'è Clan Ferro? Tu dice che trovato qualcosa...?}{}{-4}{lf1 1, lf3 0, qb1093 1}{54}{}
+{139}{Perché tu non cerca Clan Ferro, Erick?}{}{-4}{lf3 1, lf4 0, qb1093 1}{84}{}
+{140}{Magari io aiuta te a trovare Clan Ferro...?}{}{-4}{lf4 1, qb1093 1}{94}{}
+{141}{K:}{}{1}{}{104}{}
+{142}{E:}{}{1}{}{0}{}
+{144}{La Pietra di Durin? È un antico manufatto, sul quale è incisa la Forma e la Pietra, una sorta di filosofia nanica. Secondo lo schema che ho trovato, la Pietra di Durin giace nel 'Luogo del Ferro', forse i campi funebri del Clan del Ferro...}{La Pietra di Durin? È un antico manufatto, sul quale è incisa la Forma e la Pietra, una sorta di filosofia nanica. Secondo lo schema che ho trovato, la Pietra di Durin giace nel 'Luogo del Ferro', forse i campi funebri del Clan del Ferro...}{}{}{}{}
+{145}{Cosa intendevate con 'la Forma e la Pietra'?}{}{5}{ra 2}{72}{}
+{146}{Cosa intendevate con 'la Forma e la Pietra'?}{}{5}{ra -2}{78}{}
+{147}{K:}{}{1}{}{104}{}
+{148}{E:}{}{1}{}{0}{}
+{152}{Grazie ancora, amico. Vi saremo per sempre debitori...}{Grazie ancora, amico. Vi saremo per sempre debitori...}{}{}{}{}

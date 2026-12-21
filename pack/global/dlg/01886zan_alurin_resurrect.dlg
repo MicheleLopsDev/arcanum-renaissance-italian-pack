@@ -1,0 +1,14 @@
+{1}{Grazie, amica mia, per avermi riportata dalle terre dei morti. È stata un'esperienza spaventosa, e sono felice di essere tornata tra i vivi...}{Grazie, amica mia, per avermi riportata dalle terre dei morti. È stata un'esperienza spaventosa, e sono felice di essere tornata tra i vivi...}{}{1}{}{}
+{2}{Prego, Z'an Al'urin. Ti andrebbe di unirti di nuovo a me?}{}{5}{}{11}{lf30 1, jo 0 5}
+{3}{Tu vuoi unirti?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{4}{E:}{}{1}{}{0}{}
+{5}{Sì... Credo proprio che mi piacerebbe molto. Continuiamo...}{Sì... Credo proprio che mi piacerebbe molto. Continuiamo...}{}{2}{}{}
+{6}{E:}{}{1}{}{-10}{}
+{7}{Salute...}{Salute...}{}{3}{}{}
+{8}{Mi chiedevo se ti andrebbe di unirti di nuovo a me, Z'an Al'urin...}{}{5}{}{11}{lf30 1, jo 0 5}
+{9}{Tu vuoi unirti?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{10}{E:}{}{1}{}{0}{}
+{11}{C'è altro?}{C'è altro?}{}{4}{}{}
+{12}{N:}{}{1}{}{0}{}
+{16}{Ah... Capisco. Sono stata uccisa, e ora la mia visione è quella dei morti. C'è così tanto dolore qui. Così tanto dispiacere. Per favore... non lasciarmi qui... Ho ancora così tanto da fare...}{Ah... Capisco. Sono stata uccisa, e ora la mia visione è quella dei morti. C'è così tanto dolore qui. Così tanto dispiacere. Per favore... non lasciarmi qui... Ho ancora così tanto da fare...}{}{5}{}{}
+{17}{Grazie per avermi riportata in vita. Ti sono debitrice, amica mia...}{Grazie per avermi riportata in vita. Ti sono debitrice, amica mia...}{}{6}{}{}

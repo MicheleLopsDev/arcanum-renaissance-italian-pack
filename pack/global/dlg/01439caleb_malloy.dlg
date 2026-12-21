@@ -1,0 +1,147 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Forse. Posso chiedere chi siete, signore?}{}{5}{me 0, re 41}{27}{}
+{3}{Salve, Caleb. Avete un momento?}{}{5}{me 1, re 41}{84}{}
+{4}{Signore! Cosa ho fatto per meritare un simile trattamento?}{}{5}{me 0, re -40}{11}{}
+{5}{Che c'è che non va, Caleb? Ho fatto qualcosa per offendervi?}{}{5}{me 1, re -40}{11}{}
+{7}{Uh... io non molto sveglio. Tu chi?}{}{-4}{me 0}{27}{}
+{8}{Ciao, Caleb! Ho domande...}{}{-4}{me 1}{84}{}
+{9}{E:}{}{-4}{}{0}{}
+{11}{Molto semplicemente, non mi piacete, forestiero. Questo è tutto ciò che ho da dire al riguardo.}{Molto semplicemente, non mi piacete, forestiera. Questo è tutto ciò che ho da dire al riguardo.}{}{}{}{}
+{12}{Non cerco guai, vorrei solo parlarvi...}{}{5}{me 0}{23}{re +10}
+{13}{Caleb! Non siamo forse al di sopra di questo genere di cose?}{}{5}{me 1}{23}{re +10}
+{14}{Vi consiglierei di frenare la lingua, oste...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{[Corruga la fronte. In qualche modo, la sua espressione torva si incupisce.] Ho sentito bene? Mi stai sfidando nel mio stesso locale, ragazzo? Non sai che terribile errore hai appena commesso...}{[Corruga la fronte. In qualche modo, la sua espressione torva si incupisce.] Ho sentito bene? Mi stai sfidando nel mio stesso locale, ragazza? Non sai che terribile errore hai appena commesso...}{}{}{}{}
+{17}{Forse ho parlato troppo presto. Accettate le mie scuse, signore...}{}{5}{}{23}{re +10}
+{18}{Questo posto sarebbe vostro? Che autentico letamaio...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{Adesso basta, ragazzo. Nessuno parla in questo modo a Caleb Malloy...}{Adesso basta, ragazza. Nessuno parla in questo modo a Caleb Malloy...}{}{}{}{}
+{23}{[Si strofina il mento, strizzando un occhio verso di te.] Beh, forse non sei poi così male dopotutto, ragazzo. Di cosa hai bisogno?}{[Si strofina il mento, strizzando un occhio verso di te.] Beh, forse non sei poi così male dopotutto, ragazza. Di cosa hai bisogno?}{}{}{}{}
+{24}{Potrei cominciare col chiedervi chi siete?}{}{5}{me 0}{27}{re +5}
+{25}{Magnifico, Caleb. Potrei farvi qualche domanda?}{}{5}{me 1}{84}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{[L'uomo davanti a te è tarchiato, dal torace possente, indossa un grembiule e quella che sembra un'espressione torva permanente. Ti osserva con calma.] Mi chiamano Malloy... Caleb Malloy, e questa è la mia taverna.}{[L'uomo davanti a te è tarchiato, dal torace possente, indossa un grembiule e quella che sembra un'espressione torva permanente. Ti osserva con calma.] Mi chiamano Malloy... Caleb Malloy, e questa è la mia taverna.}{}{}{}{}
+{28}{Piacere di conoscervi, Caleb.}{}{5}{}{33}{}
+{30}{Ciao, Caleb!}{}{-4}{}{33}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Piacere di conoscervi, ragazzo. [Si guarda intorno, poi si sporge un po'.] Siete nuovo da queste parti... un uomo lo capisce subito a guardarvi chi conosce il Marciume e chi no. Questo non è un bel posto da visitare, specialmente quando non conoscete la zona...}{Piacere di conoscervi, signorina. [Si guarda intorno, poi si sporge un po'.] Siete nuova da queste parti... un uomo lo capisce subito a guardarvi chi conosce il Marciume e chi no. Questo non è un bel posto da visitare, specialmente quando non conoscete la zona...}{}{}{}{}
+{34}{Cosa intendete dire con 'il Bubbone'?}{}{5}{lf1 0}{41}{}
+{35}{Grazie per il consiglio, ma credo di potermela cavare...}{}{5}{}{191}{re -5}
+{37}{Ehm... che vuol dire 'Bubbone'?}{}{-4}{}{41}{}
+{38}{E:}{}{1}{}{0}{}
+{41}{Il Bubbone... ecco come si chiama questo lurido quartiere. [Ride, pulendo il bancone.] Un maledetto covo di ladri, briganti e assassini. Qualche povera famiglia qua e là... che cerca per lo più di tirare a campare e stare alla larga dal Clan Maug e dalla banda di Pollock...}{Il Bubbone... ecco come si chiama questo lurido quartiere. [Ride, pulendo il bancone.] Un maledetto covo di ladri, briganti e assassini. Qualche povera famiglia qua e là... che cerca per lo più di tirare a campare e stare alla larga dal Clan Maug e dalla banda di Pollock...}{}{}{}{}
+{42}{Il Clan Maug e la gang di Pollock... chi sono?}{}{5}{lf1 0}{159}{}
+{43}{Potete dirmi nient'altro sul Marciume?}{}{5}{lf1 0}{145}{}
+{44}{Sto cercando lavoro...}{}{5}{}{54}{}
+{45}{Ehm... chi essere Clan Mog e Banda di Po-o-ll-a-k...?}{}{-4}{}{159}{}
+{53}{Me serve lavoro...}{}{-4}{}{54}{}
+{54}{Beh... potresti parlare con qualcuno dei ragazzi qui al bar. Certo, vorrebbe dire dover scegliere a quale banda unirti... quella di Maug o quella di Pollock... e poi l'altra banda vorrà farti la pelle. Qui fuori le cose si fanno parecchio sporche... [Ridacchia tra sé.]}{Beh... potresti parlare con qualcuno dei ragazzi qui al bar. Certo, vorrebbe dire dover scegliere a quale banda unirti... quella di Maug o quella di Pollock... e poi l'altra banda vorrà farti la pelle. Qui fuori le cose si fanno parecchio sporche... [Ridacchia tra sé.]}{}{}{}{}
+{55}{Chi sono Maug e Pollock?}{}{5}{lf1 0}{159}{}
+{56}{Ci sono altre alternative?}{}{5}{}{60}{}
+{57}{Chi essere Mog e Po-o-ll-a-k?}{}{-4}{}{159}{}
+{58}{Cos'altro io fa, Caleb?}{}{-4}{}{60}{}
+{60}{Mh. [Vi scruta.] Ho un lavoro da sbrigare. Potrebbe essere facile, o potrebbe farsi complicato. Non si sa mai qui nel Marciume...}{Mh. [Vi scruta.] Ho un lavoro da sbrigare. Potrebbe essere facile, o potrebbe farsi complicato. Non si sa mai qui nel Marciume...}{}{}{}{}
+{61}{Sarei interessato ad ascoltare la faccenda...}{}{5}{}{68}{}
+{62}{Che lavoro?}{}{-4}{}{68}{}
+{63}{K:}{}{1}{}{84}{}
+{64}{E:}{}{1}{}{0}{}
+{68}{Beh, ricevo una spedizione di whiskey abbastanza regolare ogni settimana. Solo che ultimamente una delle bande me lo sta rubando. Di solito non mi danno fastidio, e nessuna delle due si fa avanti ad ammetterlo perché sanno che qualcuno si ritroverà col cranio fracassato quando scoprirò chi è stato...}{Beh, ricevo una spedizione di whiskey abbastanza regolare ogni settimana. Solo che ultimamente una delle bande me lo sta rubando. Di solito non mi danno fastidio, e nessuna delle due si fa avanti ad ammetterlo perché sanno che qualcuno si ritroverà col cranio fracassato quando scoprirò chi è stato...}{}{}{}{}
+{69}{Capisco. Che cosa vi serve da me?}{}{5}{}{74}{}
+{70}{Preferirei non essere coinvolto. Posso farvi qualche domanda?}{}{5}{}{0}{}
+{71}{Cosa tu vuole che io fa, Caleb?}{}{-4}{}{74}{}
+{72}{Ehm... a me non piace questo. Io fa altre domande!}{}{-4}{}{0}{}
+{74}{Beh, ho bisogno di qualcuno che vada a ritirare il whiskey per me. Sono quasi a secco. Vai a prenderlo, e quando lo riporti qui ti darò 500 monete d'oro. Che ne dici?}{Beh, ho bisogno di qualcuno che vada a ritirare il whiskey per me. Sono quasi a secco. Vai a prenderlo, e quando lo riporti qui ti darò 500 monete d'oro. Che ne dici?}{}{}{}{qu1086 1}
+{75}{Sembra una buona idea. Cosa devo fare?}{}{5}{}{80}{qu1086 2, gf2178 1}
+{76}{Non sono interessato. Qualche altra domanda...}{}{5}{}{84}{}
+{77}{Certo! Dove io prende?}{}{-4}{}{80}{qu1086 2, gf2178 1}
+{78}{Io non fa quello... ma ho altre domande...}{}{-4}{}{84}{}
+{80}{L'uomo si chiama Biggs. Ti aspetterà in mezzo al Ponte Garrillon, vicino alle torri. Manderò un ragazzo laggiù per dirgli di aspettarti. Stai attento, ragazzo... il Bubbone non è un posto dove abbassare la guardia, mi hai sentito?}{L'uomo si chiama Biggs. Ti aspetterà in mezzo al Ponte Garrillon, vicino alle torri. Manderò un ragazzo laggiù per dirgli di aspettarti. Stai attenta, ragazza... il Bubbone non è un posto dove abbassare la guardia, mi hai sentito?}{}{}{}{}
+{81}{E:}{}{1}{}{0}{}
+{84}{Certamente. Come posso esservi utile...?}{Certamente. Come posso esservi utile...?}{}{}{}{}
+{86}{Cosa potete dirmi riguardo al 'Bubbone'?}{}{5}{lf1 0}{145}{}
+{87}{C'è del lavoro da sbrigare da queste parti?}{}{5}{qu1086 0}{54}{}
+{88}{Dicevate che potreste avere un lavoro per ritirare del whiskey...?}{}{5}{qu1086 1}{68}{}
+{90}{Devo ancora prendere il vostro whiskey, Caleb...}{}{5}{qu1086 2, ni 5647, gf2179 0}{104}{}
+{91}{Ho preso il vostro whiskey, Caleb... eccolo qui...}{}{5}{qu1086 2, in 5647}{109}{in 5647}
+{92}{Ho cercato di prendere il whiskey, ma sono stato aggredito...}{}{5}{qu1086 2, gf2179 1, ni 5647}{114}{}
+{94}{Dimmi di "Bubbone", Caleb!}{}{-4}{}{145}{}
+{95}{Me serve lavoro, Caleb...}{}{-4}{qu1086 0}{54}{}
+{96}{Tu dice che hai lavoro per me, Caleb...?}{}{-4}{qu1086 1}{68}{}
+{97}{Io no prende uischi, Caleb...}{}{-4}{qu1086 2, ni 5647, gf2179 0}{104}{}
+{98}{Io portato uischi, Caleb! Ecco tieni...!}{}{-4}{qu1086 2, in 5647}{109}{in 5647}
+{99}{Io provato a prende uischi, ma brutti ceffi preso quello...!}{}{-4}{qu1086 2, gf2179 1, ni 5647}{114}{}
+{100}{E:}{}{1}{}{0}{}
+{104}{Prima lo fai, meglio è, ragazzo. Ai tipi qui dentro non piace quando il vecchio Caleb rimane senza whiskey...}{Prima lo fai, meglio è, ragazza. Ai tipi qui dentro non piace quando il vecchio Caleb rimane senza whiskey...}{}{}{}{}
+{105}{K:}{}{1}{}{84}{}
+{106}{E:}{}{1}{}{0}{}
+{109}{Davvero! È grandioso, ragazzo. Grazie mille per l'aiuto. Ecco i tuoi soldi... [Ti porge una manciata d'oro.] Sei il benvenuto da Malloy in qualsiasi momento...}{Davvero! È grandioso, ragazza. Grazie mille per l'aiuto. Ecco i tuoi soldi... [Ti porge una manciata d'oro.] Sei la benvenuta da Malloy in qualsiasi momento...}{}{}{}{qu1086 4, $$500}
+{110}{K:}{}{1}{}{84}{}
+{111}{E:}{}{1}{}{0}{}
+{114}{Davvero? È un peccato, ragazzo. Immaginavo che sarebbe successo qualcosa del genere. Hai visto bene chi è stato?}{Davvero? È un peccato, ragazza. Immaginavo che sarebbe successo qualcosa del genere. Hai visto bene chi è stato?}{}{}{}{qu1086 6}
+{115}{No... uh, non hanno detto...}{}{5}{}{120}{}
+{116}{Sì... era Malek Nebbs, del Clan Maug...}{}{5}{}{125}{gf2180 1}
+{117}{Uh... io non sa...}{}{-4}{}{120}{}
+{118}{Sì! Uomo chiama Ka-a-l-le-bb Ne-e-bb-bs?}{}{-4}{}{125}{gf2180 1}
+{120}{Mi dispiace molto, ragazzo. Grazie per aver cercato di aiutarmi comunque... ecco 100 monete d'oro per il disturbo...}{Mi dispiace molto, signorina. Grazie per aver cercato di aiutarmi comunque... ecco 100 monete d'oro per il disturbo...}{}{}{}{$$100}
+{121}{K:}{}{1}{}{84}{}
+{122}{E:}{}{1}{}{0}{}
+{125}{Nebbs! Quel figlio di... lo ammazzerò! Lo giuro!}{Nebbs! Quel figlio di... lo ammazzerò! Lo giuro!}{}{}{}{}
+{126}{Shhh! Caleb! Abbassate la voce!}{}{5}{}{135}{}
+{127}{Sono d'accordo! Sono con voi, Caleb... ammazziamo quel bastardo!}{}{5}{}{-2}{}
+{128}{Forse farei meglio ad andarmene... buona giornata, Caleb...}{}{5}{}{-2}{}
+{130}{Caleb! Sta' zitto! Brutti ceffi qui...}{}{-4}{}{135}{}
+{132}{Sì! Spacca Nebbs!}{}{-4}{}{-2}{}
+{133}{E:}{}{-4}{}{-2}{}
+{134}{}{}{}{}{}{}
+{135}{Non ho paura di nessuno di questi giovanotti! Caleb Malloy non è un uomo da cui andare a rubare! Nebbs ha appena fatto un grosso errore!}{Non ho paura di nessuno di questi giovanotti! Caleb Malloy non è un uomo da cui andare a rubare! Nebbs ha appena fatto un grosso errore!}{}{}{}{}
+{136}{Ne ho abbastanza... buona giornata, Caleb...}{}{5}{}{-2}{}
+{137}{Ehm... io deve andare! Cia-ciao!}{}{-4}{}{-2}{}
+{138}{Il vecchio Nebbs è fortunato a non essere qui. La prossima volta che lo vedo, è un uomo morto! Che il Clan Maug sia maledetto!}{Il vecchio Nebbs è fortunato a non essere qui. La prossima volta che lo vedo, è un uomo morto! Che il Clan Maug sia maledetto!}{}{}{}{}
+{139}{K:}{}{1}{}{84}{}
+{140}{E:}{}{1}{}{0}{}
+{143}{Eccoti lì, Nebbs! Ti spezzerò quel collo striminzito!}{Eccoti lì, Nebbs! Ti spezzerò quel collo striminzito!}{}{}{}{}
+{145}{Cosa vuoi sapere sul Bubbone?}{Cosa vuoi sapere sul Bubbone?}{}{}{}{}
+{146}{Chi sono il Clan Maug e la Banda di Pollock?}{}{5}{}{159}{}
+{147}{Ci sono negozi nel Marciume?}{}{5}{}{175}{}
+{148}{Dove può alloggiare un uomo nel Bubbone?}{1}{5}{}{183}{}
+{149}{Dove può alloggiare una donna nel Bubbone?}{0}{5}{}{183}{}
+{150}{Ho altre domande di carattere generale...}{}{5}{}{84}{}
+{152}{Ehm... chi essere Clan Mog e Banda di Po-o-ll-a-k...?}{}{-4}{}{159}{}
+{153}{Dove io compra cose in Bubbone?}{}{-4}{}{175}{}
+{154}{Dove io dorme in Bubbone?}{}{-4}{}{183}{}
+{155}{Ehm... altre domande...}{}{-4}{}{84}{}
+{156}{E:}{}{1}{}{0}{}
+{159}{Pollock è un mezzogre che comanda un'accozzaglia di teppisti qui al Bubbone... non troppo organizzati, intendiamoci, ma feroci e crudeli.}{Pollock è un mezzogre che comanda un'accozzaglia di teppisti qui al Bubbone... non troppo organizzati, intendiamoci, ma feroci e crudeli.}{}{}{}{}
+{160}{E il Clan Maug?}{}{5}{}{163}{}
+{161}{E che mi dici del Clan Maug?}{}{-4}{}{163}{}
+{163}{Il clan di Darian Maug è composto soprattutto da orchi e mezzorchi. Ci va un po' più cauto, ma non ci si può fidare di lui più che di una vipera bangelliana.}{Il clan di Darian Maug è composto soprattutto da orchi e mezzorchi. Ci va un po' più cauto, ma non ci si può fidare di lui più che di una vipera bangelliana. In ogni caso, se vi mettete nei guai con uno, l'altra gang vi darà la caccia. Un uomo deve stare attento a per chi lavora nel Marciume...}{}{}{}{}
+{164}{Per quale delle due bande conviene lavorare?}{}{5}{}{167}{}
+{165}{Chi meglio per lavorare?}{}{-4}{}{167}{}
+{167}{Beh, è difficile a dirsi, ragazzo. Se ti metti in affari con una, l'altra banda ti darà la caccia. Un uomo deve stare attento a per chi lavora nel Bubbone... una volta fatta la scelta, non si torna indietro...}{Beh, è difficile a dirsi, ragazza. Se ti metti in affari con una, l'altra banda ti darà la caccia. Bisogna stare attenti a per chi si lavora nel Bubbone... una volta fatta la scelta, non si torna indietro...}{}{}{}{}
+{168}{Capisco. Qualche altra domanda sul Marciume...}{}{5}{}{145}{}
+{169}{Ancora qualche domanda generale...}{}{5}{}{84}{}
+{171}{Va bene! Altre domande su Bubbone...}{}{-4}{}{145}{}
+{172}{Ehm... altre domande...}{}{-4}{}{84}{}
+{173}{E:}{}{1}{}{0}{}
+{175}{Non c'è molto da comprare da queste parti. Il vecchio Mellin Bungerton, l'halfling, ha un carro parcheggiato da qualche parte qui intorno. Di solito ha qualcosa da vendere, per lo più roba rubata...}{Non c'è molto da comprare da queste parti. Il vecchio Mellin Bungerton, l'halfling, ha un carro parcheggiato da qualche parte qui intorno. Di solito ha qualcosa da vendere, per lo più roba rubata...}{}{}{}{}
+{176}{Capisco. Qualche altra domanda sul Marciume...}{}{5}{}{145}{}
+{177}{Ancora qualche domanda generale...}{}{5}{}{84}{}
+{179}{Va bene! Altre domande su Bubbone...}{}{-4}{}{145}{}
+{180}{Ehm... altre domande...}{}{-4}{}{84}{}
+{181}{E:}{}{1}{}{0}{}
+{183}{Non ci sono molti posti dove uno straniero possa posare la testa qui nel Marciume, ragazzo. Potreste provare dalla vecchia Madre Tilley... ha una baracca appena a ovest di qui. A volte ospita qualche forestiero, se si fida di loro...}{Non ci sono molti posti dove una forestiera possa posare il capo qui al Bubbone, ragazza. Potresti provare dalla vecchia Madre Tilley... ha una baracca proprio a ovest di qui. A volte prende un paio di pensionanti, se si fida di loro...}{}{}{}{}
+{184}{Capisco. Qualche altra domanda sul Marciume...}{}{5}{}{145}{}
+{185}{Ancora qualche domanda generale...}{}{5}{}{84}{}
+{187}{Va bene! Altre domande su Bubbone...}{}{-4}{}{145}{}
+{188}{Ehm... altre domande...}{}{-4}{}{84}{}
+{189}{E:}{}{1}{}{0}{}
+{191}{[Ti guarda con un sorrisetto beffardo.] Ma davvero? Credi di saperci fare nel Bubbone, eh? Immagino che non avrai bisogno dei miei consigli, allora. Immagino che terrò la bocca chiusa su ciò che succede da queste parti...}{[Ti guarda con un sorrisetto beffardo.] Ma davvero? Credi di saperci fare nel Bubbone, eh? Immagino che non avrai bisogno dei miei consigli, allora. Immagino che terrò la bocca chiusa su ciò che succede da queste parti...}{}{}{}{}
+{192}{Proprio come piace a me. Ora, c'è qualche lavoro da fare qui?}{}{5}{}{54}{lf1 1}
+{193}{Aspettate! Forse ho parlato troppo presto, Caleb...}{}{5}{}{196}{re +5}
+{194}{E:}{}{5}{}{0}{}
+{196}{[Ride, battendo una mano sul bancone.] Forse non sei così stupido come sembri, ragazzo. Potresti fare molto di peggio che ascoltare ciò che il vecchio Caleb ha da dire sul Bubbone...}{[Ride, battendo una mano sul bancone.] Forse non sei così stupida come sembri, ragazza. Potresti fare molto di peggio che ascoltare ciò che il vecchio Caleb ha da dire sul Bubbone...}{}{}{}{}
+{197}{K:}{}{5}{}{84}{}
+{198}{E:}{}{5}{}{0}{}
+{200}{[Caleb guarda verso il cadavere di Nebbs.] Eh. Sembra che qualcuno si sia già occupato di lui. Ben gli sta a quel bastardo...}{[Caleb guarda verso il cadavere di Nebbs.] Eh. Sembra che qualcuno si sia già occupato di lui. Ben gli sta a quel bastardo...}{}{}{}{}
+{201}{K:}{}{5}{}{84}{}
+{202}{E:}{}{5}{}{0}{}

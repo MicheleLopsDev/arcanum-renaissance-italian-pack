@@ -1,0 +1,107 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Scusate, stavate parlando con me?}{}{5}{re-40, ch10}{240}{re50 }
+{4}{La prego, scusi la mia presenza, signora. Non intendo arrecare offesa.}{}{5}{re-40, ch-9}{250}{re41 }
+{5}{Parlami di nuovo in quel modo e te ne pentirai amaramente.}{}{5}{re-40, sk2 8}{260}{re41 }
+{6}{K:}{}{5}{lf1 1}{120}{ }
+{7}{Urgh.}{}{-4}{lf1 0}{270}{lf1 1 }
+{8}{Vi ho portato l'atto di proprietà della miniera. [Dategli l'atto.]}{}{5}{in6698, lf1 1}{-7}{in6698, gf2586 1, qu1152 4, rp1047, al+25 }
+{9}{Ho recuperato l'atto di proprietà per vostro fratello.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 230}
+{10}{Non credo ci sia alcun motivo per parlarmi in questo modo.}{}{5}{re-40, sk2 8}{240}{re45 }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Il mio nome è Sarah Toone. Lieta di fare la sua conoscenza.}{Il mio nome è Sarah Toone. Lieta di fare la sua conoscenza.}{}{}{}{ }
+{21}{Altrettanto, senza dubbio. È lei la figlia di Bessie?}{}{5}{}{30}{ }
+{30}{[Assume improvvisamente un'espressione molto triste.] Sì, sì lo sono. Perché lo chiede?}{[Assume improvvisamente un'espressione molto triste.] Sì, sì lo sono. Perché lo chiede?}{}{}{}{ }
+{31}{Sto cercando un modo per liberare il fantasma di vostra madre.}{}{5}{}{40}{ }
+{40}{Oh? E perché mai, se posso chiedere, lo sta facendo?}{Oh? E perché mai, se posso chiedere, lo sta facendo?}{}{}{}{ }
+{41}{Suo fratello è piuttosto turbato, comprensibilmente. Ho offerto il mio aiuto.}{}{5}{}{50}{ }
+{50}{Mio fratello? Turbato? Perché? Dovrebbe essere felice, quel cane! Ha ottenuto ciò che voleva, dopotutto.}{Mio fratello? Turbato? Perché? Dovrebbe essere felice, quel cane! Ha ottenuto ciò che voleva, dopotutto.}{}{}{}{ }
+{51}{Mi ha detto che non vi sta simpatico.}{}{5}{}{60}{ }
+{52}{Il fantasma di sua madre ha "guastato" il minerale, e lui teme per la propria vita.}{}{5}{}{70}{ }
+{60}{"Non è da lui"? È un eufemismo. Sapete cosa ha fatto? Ha convinto mia madre a intestargli la miniera, e poi l'ha venduta a quei teppisti di Tarant! Lei si è suicidata per questo!}{"Non è da lui"? È un eufemismo. Sapete cosa ha fatto? Ha convinto mia madre a intestargli la miniera, e poi l'ha venduta a quei teppisti di Tarant! Lei si è suicidata per questo!}{}{}{}{ }
+{61}{Come ha fatto a convincerla a firmare?}{}{5}{}{90}{ }
+{62}{Perché si è tolta la vita per la miniera?}{}{5}{}{100}{ }
+{70}{Mi perdoni mentre verso una lacrima per il mio "caro" fratello. Come ho detto, sta avendo ciò che si merita.}{Mi perdoni mentre verso una lacrima per il mio "caro" fratello. Come ho detto, sta avendo ciò che si merita.}{}{}{}{ }
+{71}{Perché è così ostile nei suoi confronti?}{}{5}{}{80}{ }
+{80}{"Ostile nei suoi confronti"? È un eufemismo. Sapete cosa ha fatto? Ha convinto mia madre a intestargli la miniera, e poi l'ha venduta a quei teppisti di Tarant! Lei si è suicidata per questo!}{"Ostile nei suoi confronti"? È un eufemismo. Sapete cosa ha fatto? Ha convinto mia madre a intestargli la miniera, e poi l'ha venduta a quei teppisti di Tarant! Lei si è suicidata per questo!}{}{}{}{ }
+{81}{Come ha fatto a convincerla a firmare?}{}{5}{}{90}{ }
+{82}{Perché si è tolta la vita per la miniera?}{}{5}{}{100}{ }
+{90}{Ha sempre voluto che fossi io a gestirla, poiché mio fratello era noto per combinare guai. La convinse che "per ragioni legali" dovesse essere intestata a lui, dato che lei stava invecchiando e io non ero ancora maggiorenne. All'inizio resistette, ma mio fratello è sempre stato capace di logorarla. Era subdolo in questo.}{Ha sempre voluto che fossi io a gestirla, poiché mio fratello era noto per combinare guai. La convinse che "per ragioni legali" dovesse essere intestata a lui, dato che lei stava invecchiando e io non ero ancora maggiorenne. All'inizio resistette, ma mio fratello è sempre stato capace di logorarla. Era subdolo in questo.}{}{}{}{ }
+{91}{Ma perché si è suicidata per il fatto che l'avesse venduta?}{}{5}{}{100}{ }
+{92}{Sapevate che sta chiamando il vostro nome? Come mai?}{}{5}{}{280}{ }
+{100}{Il suo unico desiderio era che la miniera rimanesse alla nostra famiglia, come era stato per più di tre generazioni. Era la nostra eredità. Mi diceva spesso che avrebbe preferito morire piuttosto che farla gestire da chiunque altro che non fosse un Toone.}{Il suo unico desiderio era che la miniera rimanesse alla nostra famiglia, come era stato per più di tre generazioni. Era la nostra eredità. Mi diceva spesso che avrebbe preferito morire piuttosto che farla gestire da chiunque altro che non fosse un Toone.}{}{}{}{ru2206 }
+{101}{Potete dirmi chi possiede adesso la miniera della vostra famiglia?}{}{5}{}{110}{ }
+{102}{Sapevate che sta chiamando il vostro nome? Come mai?}{}{5}{}{280}{ }
+{109}{E:}{}{1}{}{0}{ }
+{110}{Non ricordo su due piedi, ma credo di averlo scritto da qualche parte... [sfoglia alcune carte]. Sì, eccolo qui. Importazioni Stanton, Circolo di Lion's Head 25, Tarant.}{Non ricordo su due piedi, ma credo di averlo scritto da qualche parte... [sfoglia alcune carte]. Sì, eccolo qui. Importazioni Stanton, Circolo di Lion's Head 25, Tarant.}{}{}{}{ru2207 }
+{111}{K:}{}{5}{}{120}{ }
+{118}{}{}{}{}{}{ }
+{119}{E:}{}{1}{}{0}{ }
+{120}{Sì, che c'è?}{Sì, che c'è?}{}{}{}{ }
+{121}{Perché si è trasferita qui? Questo posto ha visto tempi migliori.}{}{5}{}{200}{ }
+{122}{Potete dirmi chi possiede adesso la miniera della vostra famiglia?}{}{5}{ru-2207}{110}{ }
+{123}{Qual è stata la scusa di suo fratello per vendere la miniera?}{}{5}{}{190}{ }
+{124}{Le interesserebbe tornare a essere proprietaria della miniera?}{}{5}{lf2 0}{130}{lf2 1 }
+{125}{Sapevate che sta chiamando il vostro nome? Come mai?}{}{5}{}{280}{ }
+{129}{E:}{}{1}{}{0}{ }
+{130}{Certo che mi interesserebbe... ma pensavo che stesse lavorando per mio fratello.}{Certo che mi interesserebbe... ma pensavo che stesse lavorando per mio fratello.}{}{}{}{qu1163 1 }
+{131}{Sì, lo stavo facendo, ma non credo che mi piaccia più molto.}{}{5}{}{140}{re+10 }
+{132}{Non ho ancora deciso per chi lavoro. Cosa potete offrirmi in cambio?}{}{5}{}{170}{ }
+{139}{Ha ragione. Me ne vado subito.}{}{5}{}{0}{lf2 0 }
+{140}{Ah! Benvenuto nel club. Sapete, sto iniziando a simpatizzare per voi. [Sospira.] Non posso pagarvi per il vostro aiuto, sapete.}{Ah! Benvenuto nel club. Sapete, sto iniziando a simpatizzare per voi. [Sospira.] Non posso pagarvi per il vostro aiuto, sapete.}{}{}{}{ }
+{141}{Non c'è problema. Voglio aiutarla.}{}{5}{}{160}{gf2584 1, qu1163 2 }
+{142}{Vorrei aiutarla, ma mi farebbe comodo il denaro che ha offerto suo fratello.}{}{5}{}{150}{re-5 }
+{143}{Beh, allora non avrà alcun aiuto da me. Lavoro solo per denaro.}{}{5}{}{180}{re-10 }
+{150}{[Abbassa lo sguardo a terra.] Capisco. Tutti dobbiamo fare ciò che possiamo per sopravvivere. La ringrazio comunque per avermi parlato.}{[Abbassa lo sguardo a terra.] Capisco. Tutti dobbiamo fare ciò che possiamo per sopravvivere. La ringrazio comunque per avermi parlato.}{}{}{}{ }
+{151}{Va bene, va bene. La aiuterò.}{}{5}{}{160}{ }
+{159}{E:}{}{1}{}{0}{ }
+{160}{La ringrazio per questo... ma mi rendo conto del forte richiamo del denaro. Voglio che sappia che non le serberei alcun rancore se decidesse invece di aiutare mio fratello.}{La ringrazio per questo... ma mi rendo conto del forte richiamo del denaro. Voglio che sappia che non le serberei alcun rancore se decidesse invece di aiutare mio fratello.}{}{}{}{ }
+{161}{K:}{}{5}{}{120}{ }
+{169}{Spero di tornare presto con notizie...}{}{5}{}{0}{ }
+{170}{Temo di non avere nulla con cui pagarvi per il vostro aiuto. Guardate dove vivo. Forse dovreste continuare a lavorare per mio fratello...}{Temo di non avere nulla con cui pagarvi per il vostro aiuto. Guardate dove vivo. Forse dovreste continuare a lavorare per mio fratello...}{}{}{}{ }
+{171}{Vorrei aiutarla, ma mi farebbe comodo il denaro che ha offerto suo fratello.}{}{5}{}{150}{re-5 }
+{172}{Ho cambiato idea. Vi aiuterò gratis.}{}{5}{}{160}{gf2584 1, re+10, qu1163 2 }
+{179}{Ha ragione. Me ne vado subito.}{}{5}{}{0}{lf2 0 }
+{180}{Se il denaro è tutto ciò che le importa, allora le suggerisco di lavorare per mio fratello.}{Se il denaro è tutto ciò che le importa, allora le suggerisco di lavorare per mio fratello.}{}{}{}{ }
+{181}{Ho cambiato idea. Vi aiuterò gratis.}{}{5}{}{160}{gf2584 1, re+5, qu1163 2 }
+{189}{Ha ragione. Me ne vado subito.}{}{5}{}{0}{lf2 0 }
+{190}{Ha inventato una storia sul fatto che gli acquirenti minacciavano di ucciderlo se non avesse venduto. In realtà credo che dovesse loro dei soldi, ma non lo ammetterebbe mai.}{Ha inventato una storia sul fatto che gli acquirenti minacciavano di ucciderlo se non avesse venduto. In realtà credo che dovesse loro dei soldi, ma non lo ammetterebbe mai.}{}{}{}{ }
+{191}{K:}{}{5}{}{120}{ }
+{199}{E:}{}{1}{}{0}{ }
+{200}{Sapevo cosa avrebbe fatto mio fratello non appena ha "rubato" la miniera a me e a mia madre. Non riuscivo a sopportare di vederlo. Ho cercato di convincere mia madre a venire con me, ma lei non voleva lasciare la sua casa. Mi sono trasferita qui perché non avevo nulla... Non possiedo nemmeno questo posto, era deserto.}{Sapevo cosa avrebbe fatto mio fratello non appena ha "rubato" la miniera a me e a mia madre. Non riuscivo a sopportare di vederlo. Ho cercato di convincere mia madre a venire con me, ma lei non voleva lasciare la sua casa. Mi sono trasferita qui perché non avevo nulla... Non possiedo nemmeno questo posto, era deserto.}{}{}{}{ }
+{201}{Suo fratello non ha voluto aiutarla? Sembra essere benestante.}{}{5}{}{210}{ }
+{202}{K:}{}{5}{}{120}{ }
+{209}{E:}{}{1}{}{0}{ }
+{210}{State scherzando? Non chiederei mai il suo aiuto.}{State scherzando? Non chiederei mai il suo aiuto.}{}{}{}{ }
+{211}{K:}{}{5}{}{120}{ }
+{219}{E:}{}{5}{}{0}{ }
+{220}{Oh grazie, è una notizia meravigliosa! Non la ringrazierò mai abbastanza. [Osserva l'atto di proprietà per un momento, poi sembra ricordarsi improvvisamente di qualcosa.] Aspetti... c'è qualcosa che posso darle. Non credo valga granché, non l'ho mai fatto identificare, ma so che quantomeno è magico... [ti porge una spada].}{Oh grazie, è una notizia meravigliosa! Non la ringrazierò mai abbastanza. [Osserva l'atto di proprietà per un momento, poi sembra ricordarsi improvvisamente di qualcosa.] Aspetti... c'è qualcosa che posso darle. Non credo valga granché, non l'ho mai fatto identificare, ma so che quantomeno è magico... [ti porge una spada].}{}{}{}{xp1, qu1163 4 }
+{221}{Grazie. Buona giornata.}{}{5}{}{0}{lf3 1 }
+{229}{Grazie ancora per avermi restituito la miniera...}{Grazie ancora per avermi restituito la miniera...}{}{}{}{ }
+{230}{Mi dispiace sentirlo, ma immagino che abbiate fatto ciò che dovevate fare. Se per favore voleste lasciarmi in pace, adesso.}{Mi dispiace sentirlo, ma immagino che abbiate fatto ciò che dovevate fare. Se per favore voleste lasciarmi in pace, adesso.}{}{}{}{ }
+{231}{La prego di lasciarmi sola. Non ho voglia di parlare con lei.}{La prego di lasciarmi sola. Non ho voglia di parlare con lei.}{}{}{}{ }
+{240}{La prego di scusare la mia scortesia, signore, devo averla scambiato per uno dei ceti inferiori.}{La prego di scusare la mia scortesia, signora, devo averla scambiata per una dei ceti inferiori.}{}{}{}{ }
+{241}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{242}{K:}{}{5}{lf1 1}{120}{ }
+{243}{Vi ho portato l'atto di proprietà della miniera. [Dategli l'atto.]}{}{5}{in6698}{-7}{in6698, gf2586 1, qu1152 4, rp1047 }
+{244}{Ho recuperato l'atto di proprietà per vostro fratello.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 465}
+{249}{E:}{}{1}{}{0}{ }
+{250}{No, devo porgerle le mie scuse. Non c'era motivo che la trattassi in quel modo, chiunque lei sia.}{No, devo porgerle le mie scuse. Non c'era motivo che la trattassi in quel modo, chiunque lei sia.}{}{}{}{ }
+{251}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{252}{K:}{}{5}{lf1 1}{120}{ }
+{253}{Vi ho portato l'atto di proprietà della miniera. [Dategli l'atto.]}{}{5}{in6698}{-7}{in6698, gf2586 1, qu1152 4, rp1047 }
+{254}{Ho recuperato l'atto di proprietà per vostro fratello.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 475}
+{255}{È troppo tardi per questo, sgualdrina! Preparati a morire!}{}{5}{}{0}{co }
+{259}{E:}{}{1}{}{0}{ }
+{260}{[Ti sorride apertamente.] Ah! Mi piace. [Ti rivolge un inchino teatrale.] La prego di perdonarmi, signore.}{[Ti sorride apertamente.] Ah! Mi piace. [Ti rivolge un inchino teatrale.] La prego di perdonarmi, signora.}{}{}{}{ }
+{261}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{262}{K:}{}{5}{lf1 1}{120}{ }
+{263}{Vi ho portato l'atto di proprietà della miniera. [Dategli l'atto.]}{}{5}{in6698}{-7}{in6698, gf2586 1, qu1152 4, rp1047 }
+{264}{Ho recuperato l'atto di proprietà per vostro fratello.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 485}
+{265}{È troppo tardi per questo, sgualdrina! Preparati a morire!}{}{5}{}{0}{co }
+{269}{E:}{}{1}{}{0}{ }
+{270}{[Ti sfiora una guancia.] Oh, mi dispiace tanto, ma oggi non ho nulla da darti, mio imbecille amico.}{[Ti sfiora una guancia.] Oh, mi dispiace tanto, ma oggi non ho nulla da darti, mio imbecille amico.}{}{}{}{ }
+{271}{E:}{}{1}{}{0}{ }
+{280}{Sì, l'avevo sentito dire... Non so perché. Credo si sia resa conto che ero l'unica persona di cui potesse fidarsi. Forse vorrebbe essere venuta con me... o... [trattiene le lacrime]... o sente che l'ho abbandonata quando aveva bisogno di me... Semplicemente non potevo sopportare di vederle strappare via la vita.}{Sì, l'avevo sentito dire... Non so perché. Credo si sia resa conto che ero l'unica persona di cui potesse fidarsi. Forse vorrebbe essere venuta con me... o... [trattiene le lacrime]... o sente che l'ho abbandonata quando aveva bisogno di me... Semplicemente non potevo sopportare di vederle strappare via la vita.}{}{}{}{ }
+{282}{K:}{}{5}{}{120}{ }
+{289}{E:}{}{1}{}{0}{ }

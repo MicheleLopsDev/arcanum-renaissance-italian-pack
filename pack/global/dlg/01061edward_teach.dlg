@@ -1,0 +1,365 @@
+{1}{G:1 3,2 8,3 13,4 18,5 23,6 28,7 33,8 38,9 43}{G:1 3,2 6,3 9,4 12,5 15,6 18,7 21,8 24,9 27}{}{}{}{}
+{3}{Ehilà. Hai una compagnia piuttosto bizzarra, ma gente così l'ho già vista...}{Ehilà. Hai una compagnia piuttosto bizzarra, ma gente così l'ho già vista...}{}{}{}{}
+{4}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{5}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
+{6}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
+{7}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
+{8}{Sì, sì... i maledetti maghi imbroglioni come te valgono un rame alla dozzina, e la maggior parte di voi finisce dalla parte sbagliata di una picca. Come posso aiutarti?}{Sì, sì... i maledetti maghi imbroglioni come te valgono un rame alla dozzina, e la maggior parte di voi finisce dalla parte sbagliata di una picca. Come posso aiutarti?}{}{}{}{}
+{9}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{10}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
+{11}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
+{12}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
+{13}{Che bel costume che ti porti. Non me ne importa un accidente finché le tue monete son d'oro... come posso aiutarti?}{Che bel costume che ti porti. Non me ne importa un accidente finché le tue monete son d'oro... come posso aiutarti?}{}{}{}{}
+{14}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{15}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
+{16}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
+{17}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
+{18}{Potresti trovarti nei guai, essendo una pecora e tutto il resto, con alcuni di quei bugger spelacchiati da queste parti! Che cosa vuoi?}{Potresti trovarti nei guai, essendo una pecora e tutto il resto, con alcuni di quei bugger spelacchiati da queste parti! Che cosa vuoi?}{}{}{}{}
+{19}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{20}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
+{21}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
+{22}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
+{23}{Non m'importa chi di voi comandi, finché il denaro è buono. Come può aiutarvi il vecchio Teach?}{Non m'importa chi di voi comandi, finché il denaro è buono. Come può aiutarvi il vecchio Teach?}{}{}{}{}
+{24}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{25}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
+{26}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
+{27}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
+{28}{Che scoiattolo tascabile che sei! Ho visto vongole con meno probabilità di essere schiacciate! Ha! Che cosa può fare il vecchio Teach per te?}{Che scoiattolo tascabile che sei! Ho visto vongole con meno probabilità di essere schiacciate! Ha! Che cosa può fare il vecchio Teach per te?}{}{}{}{}
+{29}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{30}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
+{31}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
+{32}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
+{33}{Mille diavoli marini! Mettiti addosso dei vestiti! Nessun marinaio che si rispetti vuole farsi vedere con un terricolo seminudo! Che posso fare per te?}{Mille diavoli marini! Mettiti addosso dei vestiti! Nessun marinaio che si rispetti vuole farsi vedere con un terricolo seminudo! Che posso fare per te?}{}{}{}{}
+{34}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{35}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
+{36}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
+{37}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
+{38}{Già, se ne vedono parecchi di barbari svitati come te da queste parti. Al vecchio Teach non importa, purché le tue monete siano d'oro buono. Come posso aiutarti?}{Già, se ne vedono parecchi di barbari svitati come te da queste parti. Al vecchio Teach non importa, purché le tue monete siano d'oro buono. Come posso aiutarti?}{}{}{}{}
+{39}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{40}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
+{41}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
+{42}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
+{43}{Ehilà, amico. Cosa può fare per te il vecchio Teach?}{Ehilà, ragazza. Cosa può fare per te il vecchio Teach?}{}{}{}{}
+{44}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{45}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
+{46}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
+{47}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
+{51}{Già, proprio così. Sono il Capitano Edward Teach, vecchio lupo di mare e capitano dell'Ombra della Zingara... il vascello più ruvido e affidabile da questa parte di Capo del Rasoio. Piacere di fare la tua conoscenza...}{Già, proprio così. Sono il Capitano Edward Teach, vecchio lupo di mare e capitano dell'Ombra della Zingara... il vascello più ruvido e affidabile da questa parte di Capo del Rasoio. Piacere di fare la tua conoscenza...}{}{}{}{}
+{52}{E il piacere è mio di fare la vostra conoscenza, Capitano. Avrei una o due domande...}{}{5}{}{61}{}
+{53}{Il piacere è mio, ma devo proprio andare...}{}{5}{}{0}{}
+{61}{Certo, compare...}{Certo, giovinotta...}{}{}{}{}
+{62}{Parliamo dei vostri affari, capitano...}{}{5}{}{236}{}
+{63}{Cosa puoi dirmi di Ashbury?}{}{5}{}{550}{}
+{64}{Ho bisogno di un passaggio per l'Isola della Disperazione...}{}{5}{qa1015 1, gf1008 0, gf1009 0, lf5 0, gf2094 0, lf6 0}{82}{}
+{65}{Ho bisogno di un passaggio per l'Isola della Disperazione...}{}{5}{qa1015 1, gf1008 1, gf1009 0, lf5 0, gf2094 0, lf6 0}{107}{}
+{66}{Ho bisogno di un passaggio per l'Isola della Disperazione...}{}{5}{qa1015 1, gf1008 1, gf1009 1, lf5 0, gf2094 0, lf6 0}{117}{}
+{67}{Ho bisogno di un passaggio per l'Isola della Disperazione...}{}{5}{qa1015 1, gf1008 0, gf1009 1, lf5 0, gf2094 0, lf6 0}{206}{}
+{68}{Ho bisogno di un passaggio per l'Isola della Disperazione...}{}{5}{qa1015 1, gf1008 1, gf1009 0, gf2094 1, lf5 0, lf6 0}{137}{}
+{69}{Ho bisogno di un passaggio per l'Isola della Disperazione...}{}{5}{qa1015 1, gf1008 0, gf1009 0, gf2094 1, lf5 0, lf6 0}{152}{}
+{70}{Ho bisogno di un passaggio per l'Isola della Disperazione...}{}{5}{qa1015 1, gf1008 0, gf1009 1, gf2094 1, lf5 0, lf6 0}{206}{}
+{71}{Sono tornato con i soldi per il passaggio. Eccoli qui...}{}{5}{ lf1 1, $$450, lf6 0}{196}{$$ -450}
+{72}{Tornerò presto con le 450 monete d'oro pattuite...}{}{5}{ lf1 1, $$ -449, lf6 0}{0}{}
+{73}{Sono tornato con i soldi per il passaggio. Eccoli qui...}{}{5}{lf2 1, $$425, lf6 0}{196}{$$ -425}
+{74}{Tornerò presto con le 425 monete d'oro pattuite...}{}{5}{lf2 1, $$ -424, lf6 0}{0}{}
+{75}{Sono tornato con i soldi per il passaggio. Eccoli qui...}{}{5}{lf3 1, $$400, lf6 0}{196}{$$ -400}
+{76}{Tornerò presto con le 400 monete d'oro pattuite...}{}{5}{lf3 1, $$ -399, lf6 0}{0}{}
+{77}{Sono tornato con i soldi per il passaggio. Eccoli qui...}{}{5}{lf4 1, $$500, lf6 0}{196}{$$ -500}
+{78}{Tornerò presto con le 500 monete d'oro pattuite...}{}{5}{lf4 1, $$ -499, lf6 0}{0}{}
+{79}{Sono pronto a partire per l'Isola della Disperazione, capitano.}{}{5}{lf6 1}{231}{}
+{80}{Devo proprio andare.}{}{5}{}{0}{}
+{82}{Meno male, giovanotto, dato che passo spesso da quel pezzo di terra dimenticato dagli dei...}{Meno male, signorina, dato che passo spesso da quel pezzo di terra dimenticato dagli dei...}{}{}{}{}
+{83}{Meraviglioso! Quindi mi concederai il passaggio sull'Ombra della Zingara?}{}{5}{}{86}{}
+{84}{Ora prenderò congedo da voi.}{}{5}{}{0}{}
+{86}{Ora tienti forte alle tue balaniere... ho detto di aver navigato vicino all'isola, ma quanto a salire a bordo della mia nave, questa è un'altra storia. Ho quello che potreste chiamare un datore di lavoro... ed è lui a prendere le decisioni riguardo all'Ombra della Zingara...}{Ora tienti forte alle tue balaniere... ho detto di aver navigato vicino all'isola, ma quanto a salire a bordo della mia nave, questa è un'altra storia. Ho quello che potreste chiamare un datore di lavoro... ed è lui a prendere le decisioni riguardo all'Ombra della Zingara...}{}{}{}{}
+{87}{Capisco. Quindi devo parlare con questo individuo?}{}{5}{}{90}{}
+{88}{Che peccato. Allora vi lascio...}{}{5}{}{0}{}
+{90}{Sì, hai bisogno di parlare con IL signor Gilbert Bates, e nessun altro. Se dà il suo benestare, ti farò salire a bordo della mia nave e ti porterò dove ritiene opportuno...}{Sì, hai bisogno di parlare con IL signor Gilbert Bates, e nessun altro. Se dà il suo benestare, ti farò salire a bordo della mia nave e ti porterò dove ritiene opportuno...}{}{}{}{}
+{91}{Gilbert Bates? Qual è il vostro legame con lui, Capitano?}{}{5}{}{95}{}
+{92}{Dove posso trovare il signor Bates?}{}{5}{}{99}{}
+{93}{Lo farò. Vi ringrazio per il vostro tempo, Capitano...}{}{5}{}{0}{}
+{95}{Non parlerò del mio legame con il signor Bates, amico. Diciamo solo che gli devo qualche favore, e finisce qui...}{Non parlerò del mio legame con il signor Bates, amico. Diciamo solo che gli devo qualche favore, e finisce qui...}{}{}{}{}
+{96}{Comprendo. E dove posso trovarlo?}{}{5}{}{99}{}
+{97}{Certamente. Tornerò non appena gli avrò parlato.}{}{5}{}{0}{}
+{99}{Immagino si trovi a casa sua a Tarant, se non altrove. Non è tipo da grandi avventure, almeno di questi tempi...}{Immagino si trovi a casa sua a Tarant, se non altrove. Non è tipo da grandi avventure, almeno di questi tempi...}{}{}{}{}
+{100}{Grazie, capitano. Tornerò non appena gli avrò parlato.}{}{5}{}{0}{}
+{107}{Già, ho appena ricevuto un messaggio dal signor Bates che mi avvisava del tuo arrivo. Diceva che avresti chiesto un passaggio per quel posto infernale e che avrei dovuto portartici. Non mi piacciono granché né quelle acque né la gente di laggiù, ma per Bates lo farò...}{Già, ho appena ricevuto un messaggio dal signor Bates che mi avvisava del tuo arrivo. Diceva che avresti chiesto un passaggio per quel posto infernale e che avrei dovuto portartici. Non mi piacciono granché né quelle acque né la gente di laggiù, ma per Bates lo farò...}{}{}{}{}
+{108}{Grazie, capitano. Partiamo subito?}{}{5}{}{111}{}
+{109}{Tornerò più tardi.}{}{5}{}{0}{lf6 1}
+{110}{}{}{}{}{}{}
+{111}{Questo è il momento perfetto quanto un altro. C'è un forte vento da est, e le acque sono lisce come non le vedevo da tempo. Non sono tipo superstizioso, ma sarei tentato di dire che è un buon auspicio...}{Questo è il momento perfetto quanto un altro. C'è un forte vento da est, e le acque sono lisce come non le vedevo da tempo. Non sono tipo superstizioso, ma sarei tentato di dire che è un buon auspicio...}{}{}{}{gf1029 1}
+{112}{Mi fa piacere che tu la pensi così. Andiamo...}{}{5}{}{-15}{ss 6, mm19}
+{117}{Già, avevo ricevuto un messaggio da Bates che mi avvisava del tuo arrivo, poco prima di scoprire che era stato ucciso. Una brutta faccenda, davvero. Ne sai qualcosa?}{Già, avevo ricevuto un messaggio da Bates che mi avvisava del tuo arrivo, poco prima di scoprire che era stato ucciso. Una brutta faccenda, davvero. Ne sai qualcosa?}{}{}{}{}
+{118}{Il giornale diceva che l'assassino era un umano, ma poco altro...}{}{5}{ra 1}{558}{}
+{119}{Il giornale diceva che l'assassino era un nano, ma poco altro...}{}{5}{ra 2}{558}{}
+{120}{Il giornale diceva che l'assassino era un elfo, ma poco altro...}{}{5}{ra 3}{558}{}
+{121}{Il giornale diceva che l'assassino era un mezzelfo, ma poco altro...}{}{5}{ra 4}{558}{}
+{122}{Il giornale diceva che l'assassino era uno gnomo, ma poco altro...}{}{5}{ra 5}{558}{}
+{123}{Il giornale diceva che l'assassino era un halfling, ma poco altro...}{}{5}{ra 6}{558}{}
+{124}{Il giornale diceva che l'assassino era un mezzorco, ma poco altro...}{}{5}{ra 7}{558}{}
+{125}{Il giornale diceva che l'assassino era un mezzogre, ma poco altro...}{}{5}{ra 8}{558}{}
+{126}{Il giornale diceva che l'assassino era un elfo oscuro, ma non molto altro...}{}{5}{ra 9}{558}{}
+{127}{Il giornale diceva che l'assassino era un ogre, ma non molto altro...}{}{5}{ra 10}{558}{}
+{128}{Il giornale diceva che l'assassino era un orco, ma non molto altro...}{}{5}{ra 11}{558}{}
+{129}{Ne parliamo più tardi. Devo andare...}{}{5}{}{0}{}
+{132}{Questo è il momento buono quanto un altro. Ma ti avverto... non tollererò alcuna sciocchezza né da te né da nessun altro a bordo dell'Ombra della Zingara, intesi? Ti scuierei vivo piuttosto che farti fare guai sui miei ponti...}{Questo è il momento buono quanto un altro. Ma ti avverto... non tollererò alcuna sciocchezza né da te né da nessun altro a bordo dell'Ombra della Zingara, intesi? Ti scuierei vivo piuttosto che farti fare guai sui miei ponti...}{}{}{}{gf1029 1}
+{133}{Comprendo. Mettiamoci in viaggio...}{}{5}{}{-15}{ss 6, mm19}
+{137}{Ho appena ricevuto notizie dal signor Bates sul tuo conto... diceva di portarti ovunque tu voglia andare. E così farò, sulla mia solenne parola data al signor Bates. Ma ho anche sentito certe strane voci arrivare da Tarant sul signor Bates... la gente dice che qualche diavolo stia spargendo menzogne sul suo conto.}{Ho appena ricevuto notizie dal signor Bates sul tuo conto... diceva di portarti ovunque tu voglia andare. E così farò, sulla mia solenne parola data al signor Bates. Ma ho anche sentito certe strane voci arrivare da Tarant sul signor Bates... la gente dice che qualche diavolo stia spargendo menzogne sul suo conto.}{}{}{}{}
+{138}{Uh... ho sentito qualcosa al riguardo... uno scandalo o qualcosa del genere...?}{}{5}{}{140}{}
+{140}{Scandalo, sangue e acqua di sentina! Se solo mettessi le mani su quel bastardo traditore che ha tradito il signor Bates... beh, ci vorrebbe la mano dello stesso Kerghan per impedirmi di fargli passare la voglia. Beh, immagino non ci sia altra scelta... sei pronto a salpare?}{Scandalo, sangue e acqua di sentina! Se solo mettessi le mani su quel bastardo traditore che ha tradito il signor Bates... beh, ci vorrebbe la mano dello stesso Kerghan per impedirmi di fargli passare la voglia. Beh, immagino non ci sia altra scelta... sei pronto a salpare?}{}{}{}{}
+{141}{Quando vuoi, Capitano...}{}{5}{}{144}{}
+{142}{Tornerò a breve...}{}{5}{}{0}{lf6 1}
+{144}{Questo è il momento buono quanto un altro. Ma ti avverto... non tollererò alcuna sciocchezza né da te né da nessun altro a bordo dell'Ombra della Zingara, intesi? Ti scuierei vivo piuttosto che farti fare guai sui miei ponti...}{Questo è il momento buono quanto un altro. Ma ti avverto... non tollererò alcuna sciocchezza né da te né da nessun altro a bordo dell'Ombra della Zingara, intesi? Ti scuierei vivo piuttosto che farti fare guai sui miei ponti...}{}{}{}{gf1029 1}
+{145}{Come dici tu, sei tu il Capitane. Andiamo...}{}{5}{}{-15}{ss 6, mm19}
+{152}{Già, ci navigo laggiù di tanto in tanto. Di solito non prendo ingaggi, ma il mio vecchio datore di lavoro, un certo signor Gilbert Bates, è sparito nel nulla. Qualche faccenda cittadina di cui non so molto...}{Già, ci navigo laggiù di tanto in tanto. Di solito non prendo ingaggi, ma il mio vecchio datore di lavoro, un certo signor Gilbert Bates, è sparito nel nulla. Qualche faccenda cittadina di cui non so molto...}{}{}{}{}
+{153}{Uh... ho sentito qualcosa al riguardo... uno scandalo o qualcosa del genere...?}{}{5}{}{155}{}
+{155}{Scandalo, sangue e acqua di sentina! Se solo mettessi le mani su quel bastardo traditore che ha tradito il signor Bates... beh, ci vorrebbe la mano dello stesso Kerghan per impedirmi di fargli passare la voglia. Beh, immagino non ci sia altra scelta. L'Ombra della Zingara può portarti lì, se hai la moneta per farlo...}{Scandalo, sangue e acqua di sentina! Se solo mettessi le mani su quel bastardo traditore che ha tradito il signor Bates... beh, ci vorrebbe la mano dello stesso Kerghan per impedirmi di fargli passare la voglia. Beh, immagino non ci sia altra scelta. L'Ombra della Zingara può portarti lì, se hai la moneta per farlo...}{}{}{}{}
+{156}{Quanto chiedi per il passaggio?}{}{5}{}{159}{}
+{157}{Devo andare.}{}{5}{}{0}{}
+{159}{Il prezzo per il passaggio verso quell'isola maledetta è di 500 monete d'oro, né una di meno. Hai la moneta?}{Il prezzo per il passaggio verso quell'isola maledetta è di 500 monete d'oro, né una di meno. Hai la moneta?}{}{}{}{}
+{160}{Affare fatto. Pago subito.}{}{5}{$$500}{196}{$$ -500}
+{161}{Affare fatto. Tornerò con il denaro appena l'avrò...}{}{5}{$$ -499}{0}{lf4 1}
+{162}{Forse potremmo trattare sul prezzo...?}{}{5}{lf4 0}{165}{}
+{165}{Il Cap'n Teach non è uno che si vende per quattro soldi di bronzo, ragazzo. A che prezzo stavi pensando?}{Il Cap'n Teach non è uno che si vende per quattro soldi di bronzo, ragazza. A che prezzo stavi pensando?}{}{}{}{lf5 1}
+{166}{450 monete d'oro.}{}{5}{ha 8}{174}{}
+{167}{450 monete d'oro.}{}{5}{ha -7}{189}{}
+{168}{425 monete d'oro mi sembrano più adeguate...}{}{5}{ha 9}{179}{}
+{169}{425 monete d'oro mi sembrano più adeguate...}{}{5}{ha -8}{189}{}
+{170}{Non potrei pagarvi più di 400 monete d'oro.}{}{5}{ha 10}{184}{}
+{171}{Non potrei pagarvi più di 400 monete d'oro.}{}{5}{ha -9}{189}{}
+{174}{Direi che ci sei andato vicino, amico. Affare fatto!}{Direi che ci sei andata vicino, signorina. Affare fatto!}{}{}{}{lf1 1}
+{175}{Grazie. Ecco il tuo oro.}{}{5}{$$ 450}{196}{$$ -450}
+{176}{D'accordo. Tornerò quando avrò abbastanza oro.}{}{5}{$$ -449}{0}{}
+{177}{E:}{}{5}{}{0}{}
+{179}{Non sono molti i lupi di mare capaci di abbassare il prezzo di Teach, ma... Fatto!}{Non sono molti i lupi di mare capaci di abbassare il prezzo di Teach, ma... Fatto!}{}{}{}{lf2 1}
+{180}{Grazie. Ecco il tuo oro.}{}{5}{$$ 425}{196}{$$ -425}
+{181}{Giusto. Tornerò quando avrò abbastanza oro.}{}{5}{$$ -424}{0}{}
+{182}{E:}{}{5}{}{0}{}
+{184}{Salsedine, ossa e puzza di squalo! Sai trattare duro sul prezzo! Affare fatto!}{Salsedine, ossa e puzza di squalo! Sai trattare duro sul prezzo! Affare fatto!}{}{}{}{lf3 1}
+{185}{Grazie. Ecco il tuo oro.}{}{5}{$$ 400}{196}{$$ -400}
+{186}{Splendido. Tornerò quando avrò abbastanza oro.}{}{5}{$$ -399}{0}{}
+{187}{E:}{}{5}{}{0}{}
+{189}{Te l'ho detto... il prezzo era 500, e non un soldo di meno.}{Te l'ho detto... il prezzo era 500, e non un soldo di meno.}{}{}{}{lf4 1}
+{190}{D'accordo. Ecco il vostro oro.}{}{5}{$$ 500}{196}{$$ -500}
+{191}{D'accordo. Tornerò quando avrò abbastanza oro.}{}{5}{$$ -499}{0}{}
+{192}{Direi proprio di no. Buona giornata, signore.}{}{5}{}{0}{}
+{196}{Ora che il prezzo è sistemato, possiamo salpare quando sei pronto.}{Ora che il prezzo è sistemato, possiamo salpare quando sei pronto.}{}{}{}{}
+{197}{Partiamo il prima possibile...}{}{5}{}{200}{}
+{198}{Tornerò più tardi.}{}{5}{}{0}{lf6 1}
+{200}{Direi che un momento vale l'altro. Il vento è forte e il mare non è troppo mosso. Tutto pronto?}{Direi che un momento vale l'altro. Il vento è forte e il mare non è troppo mosso. Tutto pronto?}{}{}{}{gf1029 1}
+{201}{Sì... andiamo.}{}{5}{}{-15}{ss 6, mm19}
+{206}{Già, ci navigo laggiù di tanto in tanto. Di solito non prendo ingaggi, ma il mio vecchio datore di lavoro, un certo signor Gilbert Bates, è stato ucciso di recente. Brutta storia, e non ho sentito volare una mosca al riguardo... tu ne sai qualcosa?}{Già, ci navigo laggiù di tanto in tanto. Di solito non prendo ingaggi, ma il mio vecchio datore di lavoro, un certo signor Gilbert Bates, è stato ucciso di recente. Brutta storia, e non ho sentito volare una mosca al riguardo... tu ne sai qualcosa?}{}{}{}{}
+{207}{Il giornale diceva che l'assassino era un umano, ma poco altro...}{}{5}{ra 1}{561}{}
+{208}{Il giornale diceva che l'assassino era un nano, ma poco altro...}{}{5}{ra 2}{561}{}
+{209}{Il giornale diceva che l'assassino era un elfo, ma poco altro...}{}{5}{ra 3}{561}{}
+{210}{Il giornale diceva che l'assassino era un mezzelfo, ma poco altro...}{}{5}{ra 4}{561}{}
+{211}{Il giornale diceva che l'assassino era uno gnomo, ma poco altro...}{}{5}{ra 5}{561}{}
+{212}{Il giornale diceva che l'assassino era un halfling, ma poco altro...}{}{5}{ra 6}{561}{}
+{213}{Il giornale diceva che l'assassino era un mezzorco, ma poco altro...}{}{5}{ra 7}{561}{}
+{214}{Il giornale diceva che l'assassino era un mezzogre, ma poco altro...}{}{5}{ra 8}{561}{}
+{215}{Il giornale diceva che l'assassino era un elfo oscuro, ma non molto altro...}{}{5}{ra 9}{561}{}
+{216}{Il giornale diceva che l'assassino era un ogre, ma non molto altro...}{}{5}{ra 10}{561}{}
+{217}{Il giornale diceva che l'assassino era un orco, ma non molto altro...}{}{5}{ra 11}{561}{}
+{218}{Ne parliamo più tardi. Devo andare...}{}{5}{}{0}{}
+{221}{Il prezzo per il passaggio verso quell'isola maledetta è di 500 monete d'oro, né una di meno. Hai la moneta?}{Il prezzo per il passaggio verso quell'isola maledetta è di 500 monete d'oro, né una di meno. Hai la moneta?}{}{}{}{}
+{222}{Affare fatto. Pago subito.}{}{5}{$$500}{196}{$$ -500}
+{223}{Affare fatto. Tornerò con il denaro appena l'avrò...}{}{5}{$$-499}{0}{}
+{224}{Forse potremmo trattare sul prezzo...?}{}{5}{}{165}{}
+{231}{Bene, amico. Allora molliamo gli ormeggi subito.}{Bene, ragazza. Allora molliamo gli ormeggi subito.}{}{}{}{gf1029 1}
+{232}{Grazie.}{}{5}{}{-15}{ss 6, mm19}
+{236}{Che cosa vorresti sapere?}{Che cosa vorresti sapere?}{}{}{}{}
+{237}{Parlami della tua barca...}{}{5}{}{243}{}
+{238}{Verso quali città navighi?}{}{5}{}{322}{}
+{239}{Parlami di alcune delle cose che hai visto e fatto...}{}{5}{}{327}{}
+{240}{Ancora qualche domanda generale...}{}{5}{}{61}{}
+{241}{E:}{}{5}{}{0}{}
+{243}{La mia barca! Non c'è argomento di cui preferirei parlare! Si chiama Ombra della Zingara, e non c'è mai stata opera di cantiere più perfetta a solcare i mari di Arcanum...}{La mia barca! Non c'è argomento di cui preferirei parlare! Si chiama Ombra della Zingara, e non c'è mai stata opera di cantiere più perfetta a solcare i mari di Arcanum...}{}{}{}{}
+{244}{Dove l'hai presa?}{}{5}{}{248}{}
+{245}{È in affitto?}{}{5}{qu1015 0}{299}{}
+{246}{E:}{}{5}{}{0}{}
+{248}{L'Ombra? Questa sì che è una bella storia, compare... e non la vado a raccontare al primo che capita.}{L'Ombra? Questa sì che è una bella storia, signorina... e non la vado a raccontare al primo che capita.}{}{}{}{}
+{249}{Comprendo. Potete fidarvi di me...}{}{5}{ch 14}{254}{}
+{250}{Comprendo. Potete fidarvi di me...}{}{5}{ch -13}{318}{}
+{251}{Forse no... ma ho qualche altra domanda su di voi...}{}{5}{}{236}{}
+{252}{E:}{}{5}{}{0}{}
+{254}{Sì... penso che tu stia dicendo la verità... Beh, giovanotto, prima ancora che potessi cominciare a farmi crescere la barba, avevo navigato da un capo all'altro di questa terra, dalle sponde meridionali di Weeping Maidens alle gelide acque settentrionali del Gobbo del Carceriere. Non c'è nulla del mare che io non abbia visto, e la maggior parte due volte...}{Sì... penso che tu stia dicendo la verità... Beh, signorina, prima ancora che potessi cominciare a farmi crescere la barba, avevo navigato da un capo all'altro di questa terra, dalle sponde meridionali di Weeping Maidens alle gelide acque settentrionali del Gobbo del Carceriere. Non c'è nulla del mare che io non abbia visto, e la maggior parte due volte...}{}{}{}{}
+{255}{Capisco... vi prego, continuate...}{}{5}{}{258}{}
+{258}{All'epoca trasportavo birra da Caladon, come primo ufficiale di un vecchio capitano scorbutico e perfido che si faceva chiamare Jack Skellybone. Metà pirata e metà demonio, con la boccaccia di una diavolessa dalle branchie blu e l'alito in tinta. Jack beveva talmente tanto che pregavamo per avere vento in poppa... se il viaggio durava troppo, iniziava a bersi i profitti...}{All'epoca trasportavo birra da Caladon per un vecchio capitano scorbutico e perfido che si faceva chiamare Jack Skellybone. Metà pirata e metà demonio, con la boccaccia di una diavolessa dalle branchie blu e l'alito in tinta. Jack beveva talmente tanto che pregavamo per avere vento in poppa... se il viaggio durava troppo, iniziava a bersi i profitti...}{}{}{}{}
+{259}{Sembra un vero tipetto...}{}{5}{}{262}{}
+{262}{Questa è la verità, compare. Il vecchio Jack ti avrebbe attaccato briga anche solo se avessi respirato nella sua direzione... aveva sulla faccia più cicatrici di quanti ne avesse un uomo su tutto il corpo, e per ognuna sapeva raccontare una storia, mai uguali l'una all'altra. Era un uomo duro, ma giusto con la sua ciurma... e amava il mare, giovanotto, quasi quanto amava la sua barca, l'Ombra della Zingara...}{Questa è la verità, giovinotta. Il vecchio Jack ti avrebbe attaccato briga anche solo se avessi respirato nella sua direzione... aveva sulla faccia più cicatrici di quanti ne avesse un uomo su tutto il corpo, e per ognuna sapeva raccontare una storia, mai uguali l'una all'altra. Era un uomo duro, ma giusto con la sua ciurma... e amava il mare, quasi quanto amava la sua barca, l'Ombra della Zingara...}{}{}{}{}
+{263}{Interessante. Che gli è successo, capitano?}{}{5}{}{266}{}
+{266}{Beh, una notte stavamo bevendo tutti al Barnacle Agrogiù a Radice Nera, e il vecchio Jack si ubriacò per bene e cominciò con le sue storie... e man mano che la notte avanzava, le storie si facevano più grosse e noi ridevamo più forte, e ce la stavamo godendo un mondo...}{Beh, una notte stavamo bevendo tutti al Barnacle Agrogiù a Radice Nera, e il vecchio Jack si ubriacò per bene e cominciò con le sue storie... e man mano che la notte avanzava, le storie si facevano più grosse e noi ridevamo più forte, e ce la stavamo godendo un mondo...}{}{}{}{}
+{267}{E quindi...?}{}{5}{}{270}{}
+{270}{Jack aveva bevuto un bicchiere di troppo, e aveva cominciato a dire di essere il più grande pirata sui mari di Arcanum, e che se c'era qualcuno che si credeva più tosto, allora lui avrebbe avuto qualcosa da ridire...}{Beh, Jack aveva alzato un po' il gomito e aveva iniziato a dire di essere il pirata più grande dei mari di Arcanum, e che se c'era qualcuno che si credeva più duro, beh, avrebbe avuto qualcosa da ridire in proposito...}{}{}{}{}
+{271}{Capisco... cosa accadde poi?}{}{5}{}{274}{}
+{274}{Cominciò a sputare e a sbraitare, e poi, dopo aver ribaltato ogni singolo tavolo del locale, disse che era il più grande pirata che fosse MAI vissuto. Più duro di Ruby Dirk e di Sam Bellamy il Nero... e perfino più feroce di Stringy Pete in persona...}{Cominciò a sputare e a sbraitare, e poi, dopo aver ribaltato ogni singolo tavolo del locale, disse che era il più grande pirata che fosse MAI vissuto. Più duro di Ruby Dirk e di Sam Bellamy il Nero... e perfino più feroce di Stringy Pete in persona...}{}{}{}{}
+{275}{Pete il Lercio? Chi è costui?}{}{5}{}{278}{}
+{278}{Non parlo molto di lui... dirò solo che Stringy Pete era il pirata più spietato, sanguinario e assassino che abbia mai preso il largo, e chiudiamola lì... ci sono storie e leggende, e quasi tutte sono vere. È morto da più di duecento anni, e la gente ne sussurra ancora il nome quando parla di lui...}{Non parlo molto di lui... dirò solo che Stringy Pete era il pirata più spietato, sanguinario e assassino che abbia mai preso il largo, e chiudiamola lì... ci sono storie e leggende, e quasi tutte sono vere. È morto da più di duecento anni, e la gente ne sussurra ancora il nome quando parla di lui...}{}{}{}{}
+{279}{Capisco. E che ne è stato di Jack Skellybones?}{}{5}{}{282}{}
+{282}{Beh, dopo che ebbe detto ciò, nessuno ebbe molta voglia di bere oltre, e mettemmo a letto il vecchio Jack. Vedi, un pirata è duro, ma sa su cosa si può scherzare e vantarsi... e invocare il fantasma di Stringy Pete non è una di quelle cose...}{Beh, dopo che ebbe detto ciò, nessuno ebbe molta voglia di bere oltre, e mettemmo a letto il vecchio Jack. Vedi, un pirata è duro, ma sa su cosa si può scherzare e vantarsi... e invocare il fantasma di Stringy Pete non è una di quelle cose...}{}{}{}{}
+{283}{E quindi...?}{}{5}{}{286}{}
+{286}{Beh, una settimana o giù di lì dopo eravamo in mare aperto, ed era novilunio quindi era buio, e uno strano vento di ponente era apparso, portando un banco di nuvole basse, denso come uno stufato d'agnello... e poi vedemmo l'altra nave, appena poggiata al di là di dritta. Silenziosa come la morte, e immobile come se fosse all'ancora... le vele a pezzi, le costole marce... e poi udimmo le urla...}{Beh, una settimana o giù di lì dopo eravamo in mare aperto, ed era novilunio quindi era buio, e uno strano vento di ponente era apparso, portando un banco di nuvole basse, denso come uno stufato d'agnello... e poi vedemmo l'altra nave, appena poggiata al di là di dritta. Silenziosa come la morte, e immobile come se fosse all'ancora... le vele a pezzi, le costole marce... e poi udimmo le urla...}{}{}{}{}
+{287}{Cosa è successo?}{}{5}{}{290}{}
+{290}{Abbiamo trovato il vecchio Jack, nella sua cabina, con due pugnali conficcati... uno per ciascun occhio... e il simbolo del malocchio inciso sul petto. Lo stesso simbolo che il vecchio Stringy Pete usava lasciare sulle sue vittime. Siamo corsi fuori per vedere chi fosse sull'altra barca, ma era sparita, portandosi via le nuvole e il vento di ponente insieme ad essa.}{Abbiamo trovato il vecchio Jack, nella sua cabina, con due pugnali conficcati... uno per ciascun occhio... e il simbolo del malocchio inciso sul petto. Lo stesso simbolo che il vecchio Stringy Pete usava lasciare sulle sue vittime. Siamo corsi fuori per vedere chi fosse sull'altra barca, ma era sparita, portandosi via le nuvole e il vento di ponente insieme ad essa.}{}{}{}{gf1027 1}
+{291}{Questo fa un certo effetto...}{}{5}{}{294}{}
+{294}{Essendo il primo ufficiale, presi il comando e la proprietà dell'Ombra della Zingara. Da allora non ho mai più posato gli occhi su quell'altra nave, e spero di non farlo mai.}{Essendo il primo ufficiale, presi il comando e la proprietà dell'Ombra della Zingara. Non ho mai più visto quell'altra nave, e spero di non vederla mai.}{}{}{}{ru 2040}
+{295}{Grazie per averlo condiviso, capitano. Posso farti qualche altra domanda?}{}{5}{}{236}{}
+{296}{La Zingara è in affitto?}{}{5}{qu1015 0}{299}{}
+{299}{Beh, a volte lo è. Ho quello che si potrebbe definire un datore di lavoro, e la maggior parte del lavoro che faccio, lo faccio per lui...}{Beh, a volte lo è. Ho quello che si potrebbe definire un datore di lavoro, e la maggior parte del lavoro che faccio, lo faccio per lui...}{}{}{}{}
+{300}{Chi è questo datore di lavoro?}{}{5}{}{304}{}
+{301}{Vorrei sapere un altro paio di cose...}{}{5}{}{236}{}
+{302}{E:}{}{5}{}{0}{}
+{304}{Beh, è un uomo che risponde al nome di Gilbert Bates. IL Gilbert Bates... colui che ha inventato la macchina a vapore. È l'uomo che decide principalmente chi noleggia l'Ombra, quindi se hai bisogno che faccia qualcosa, è lui l'uomo da contattare...}{Beh, è un uomo che risponde al nome di Gilbert Bates. IL Gilbert Bates... colui che ha inventato la macchina a vapore. È l'uomo che decide principalmente chi noleggia l'Ombra, quindi se hai bisogno che faccia qualcosa, è lui l'uomo da contattare...}{}{}{}{ru 2039}
+{305}{Capisco. È lui il proprietario della nave, ora?}{}{5}{}{309}{}
+{306}{Dove trovo il signor Bates?}{}{5}{}{314}{}
+{307}{E:}{}{5}{}{0}{}
+{309}{No... io sono ancora il capitano e unico proprietario della Zingara, ma diciamo solo che devo qualche favore al signor Bates, e lasciamo stare...}{No... io sono ancora il capitano e unico proprietario della Zingara, ma diciamo solo che devo qualche favore al signor Bates, e lasciamo stare...}{}{}{}{}
+{310}{Dove potrei trovare questo signor Bates?}{}{5}{}{314}{}
+{311}{Vorrei sapere un altro paio di cose...}{}{5}{}{236}{}
+{312}{E:}{}{5}{}{0}{}
+{314}{Tarant, molto probabilmente. Lì ha una grande casa... ma non è un uomo facile da incontrare, quindi farei bene a trattare affari importanti...}{Tarant, molto probabilmente. Lì ha una grande casa... ma non è un uomo facile da incontrare, quindi farei bene a trattare affari importanti...}{}{}{}{}
+{315}{Lo ricorderò. Vorrei sapere un altro paio di cose...}{}{5}{}{236}{}
+{316}{E:}{}{5}{}{0}{}
+{318}{Senza offesa, compare, ma non è a molti che racconterei QUESTA storia, e non sono del tutto sicuro di potermi fidare di te...}{Senza offesa, giovinotta, ma non è a molti che racconterei QUESTA storia, e non sono del tutto sicuro di potermi fidare di te...}{}{}{}{}
+{319}{Comprendo. Ci sarebbero un paio di altre cose che vorrei sapere...}{}{5}{}{236}{}
+{320}{E:}{}{5}{}{0}{}
+{322}{A seconda di quel che ho da fare, faccio rotta praticamente ovunque... ovunque ci sia un porto o un approdo, almeno. Radice Nera, Tarant, Caladon... li ho visti tutti, e gli affari mi portano in ciascuno di essi...}{A seconda di quel che ho da fare, faccio rotta praticamente ovunque... ovunque ci sia un porto o un approdo, almeno. Radice Nera, Tarant, Caladon... li ho visti tutti, e gli affari mi portano in ciascuno di essi...}{}{}{}{}
+{323}{La vostra barca è in affitto, capitano?}{}{5}{qu1015 0}{299}{}
+{324}{Ancora qualche domanda...}{}{5}{}{236}{}
+{325}{E:}{}{5}{}{0}{}
+{327}{Visto e fatto? Il vecchio Teach ne ha fatte di cose, giovanotto, e non tutte lisce e zuccherose. Cosa vuoi sapere?}{Visto e fatto? Il vecchio Teach ne ha fatte di cose, signorina, e non tutte lisce e zuccherose. Cosa vuoi sapere?}{}{}{}{}
+{328}{Qual è il posto più bello che tu abbia mai visto?}{}{5}{}{334}{}
+{329}{Qual è la più grande avventura che tu abbia mai vissuto?}{}{5}{}{341}{}
+{330}{Qual è il posto più lontano in cui tu abbia mai navigato?}{}{5}{}{352}{}
+{331}{Raccontami della peggior tempesta che tu abbia mai affrontato...}{}{5}{}{359}{}
+{332}{E:}{}{5}{}{0}{}
+{334}{Il posto più bello? Beh, dovrei dire le lagune perdute nelle isole delle Fanciulle Piangenti. Giovanotto, le acque lì sono così limpide che ti verrebbe da camminare sulla sabbia blu. E i pesci lì sono limpidi come il vetro, e cambiano colore a seconda dell'umore, e gli alberi hanno più frutti che foglie, e gli uccelli cantano melodie da far piangere perfino un vecchio pirata...}{Il posto più bello? Beh, dovrei dire le lagune perdute nelle isole delle Fanciulle Piangenti. Giovinotta, le acque lì sono così limpide che ti verrebbe da camminare sulla sabbia blu. E i pesci lì sono limpidi come il vetro, e cambiano colore a seconda dell'umore, e gli alberi hanno più frutti che foglie, e gli uccelli cantano melodie da far piangere perfino un vecchio pirata...}{}{}{}{}
+{335}{Incredibile. E l'avventura più grande che abbiate mai vissuto?}{}{5}{}{341}{}
+{336}{È bellissimo. E qual è il posto più lontano in cui hai navigato?}{}{5}{}{352}{}
+{337}{Parlami del peggior tempo che tu abbia mai visto, capitano...}{}{5}{}{359}{}
+{338}{Ancora qualche domanda...}{}{5}{}{236}{}
+{339}{E:}{}{1}{}{0}{}
+{341}{La più grande avventura? Beh, una volta ho noleggiato la Zingara a nessun altro se non a Franklin Payne in persona... il più grande avventuriero di tutto Arcanum! Un pazzo sanguinario, lui, ma pieno di vita e allegria, e che io sia dannato se c'è un briciolo di paura in quell'uomo...}{La più grande avventura? Beh, una volta ho noleggiato la Zingara a nessun altro se non a Franklin Payne in persona... il più grande avventuriero di tutto Arcanum! Un pazzo sanguinario, lui, ma pieno di vita e allegria, e che io sia dannato se c'è un briciolo di paura in quell'uomo...}{}{}{}{}
+{342}{Dove sei andato con il signor Payne?}{}{5}{}{345}{}
+{345}{Beh, navigammo verso ovest fino a Serpentspine, dove gli squali sono grandi come barche e le isole sono montagne che vomitano roccia e fuoco. E lì vidi Franklin Payne combattere tre giganti del fuoco con una spada rotta (e ridendo per tutto il tempo!), e dopo averli fatti scappare prese una delle loro gemme di fuoco, che dicono detengano poteri strani...}{Beh, navigammo verso ovest fino a Serpentspine, dove gli squali sono grandi come barche e le isole sono montagne che vomitano roccia e fuoco. E lì vidi Franklin Payne combattere tre giganti del fuoco con una spada rotta (e ridendo per tutto il tempo!), e dopo averli fatti scappare prese una delle loro gemme di fuoco, che dicono detengano poteri strani...}{}{}{}{gf2015 1}
+{346}{Sembra entusiasmante... e qual è il posto più lontano in cui hai navigato?}{}{5}{}{352}{}
+{347}{Parlami del peggior tempo che tu abbia mai visto, capitano...}{}{5}{}{359}{}
+{348}{Qual è il posto più bello che tu abbia mai visto?}{}{5}{}{334}{}
+{349}{Ancora qualche domanda...}{}{5}{}{236}{}
+{350}{E:}{}{5}{}{0}{}
+{352}{Il posto più lontano in cui sono stato? Facile... una volta ho navigato così tanto verso est che il sole si è dimenticato di calare, e le sirene sono arrivate accanto alla mia barca supplicando me e la mia ciurma di andare a fare un bagno, e siamo capitati in un mulinello così ampio che non potevi aggirarlo senza esserne risucchiato, e così siamo tornati a casa...}{Il posto più lontano in cui sono stato? Facile... una volta ho navigato così tanto verso est che il sole si è dimenticato di calare, e le sirene sono arrivate accanto alla mia barca supplicando me e la mia ciurma di andare a fare un bagno, e siamo capitati in un mulinello così ampio che non potevi aggirarlo senza esserne risucchiato, e così siamo tornati a casa...}{}{}{}{}
+{353}{Affascinante... e la tempesta peggiore in cui vi siate mai imbattuto?}{}{5}{}{359}{}
+{354}{Grazie. E il posto più bello?}{}{5}{}{334}{}
+{355}{Che mi dici della più grande avventura che tu abbia mai vissuto?}{}{5}{}{341}{}
+{356}{Ancora qualche domanda...}{}{5}{}{236}{}
+{357}{E:}{}{5}{}{0}{}
+{359}{La peggior tempesta che abbia mai affrontato? Beh, io e la Gitana abbiamo visto del brutto tempo, ma la peggiore fu probabilmente una burrasca, appena fuori dalla punta di Razor's Point. Te lo dico io, giovanotto, le onde erano così alte che potevano essere montagne, e il vento urlava come una banshee intrappolata, e le onde colpivano così forte che si poteva vedere il fondo dell'oceano, disseminato di ossa di balena e delle navi di marinai morti...}{La peggior tempesta che abbia mai affrontato? Beh, io e la Gitana abbiamo visto del brutto tempo, ma la peggiore fu probabilmente una burrasca, appena fuori dalla punta di Razor's Point. Te lo dico io, signorina, le onde erano così alte che potevano essere montagne, e il vento urlava come una banshee intrappolata, e le onde colpivano così forte che si poteva vedere il fondo dell'oceano, disseminato di ossa di balena e delle navi di marinai morti...}{}{}{}{}
+{360}{Buon Dio! E il posto più bello che abbiate mai visto?}{}{5}{}{334}{}
+{361}{Che mi dici della più grande avventura che tu abbia mai vissuto?}{}{5}{}{341}{}
+{362}{Sembra entusiasmante... e qual è il posto più lontano in cui hai navigato?}{}{5}{}{352}{}
+{363}{Ancora qualche domanda...}{}{5}{}{236}{}
+{364}{E:}{}{5}{}{0}{}
+{366}{Ehilà! Sembra che tu sia un po' tardo di comprendonio, amico. Poco male! Non tutti issiamo le stesse vele! Cosa può fare per te il vecchio Cap'n Edward Teach?}{Ehilà! Sembra che tu sia un po' tarda di comprendonio, ragazza. Poco male! Non tutti issiamo le stesse vele! Cosa può fare per te il vecchio Cap'n Edward Teach?}{}{}{}{}
+{367}{Ciao, Cap'tano! Io fa domande!}{}{-4}{}{370}{}
+{368}{Uh... va bene. Io vado ora.}{}{-4}{}{0}{}
+{370}{Dimmi pure, amico!}{Dimmi pure, ragazza!}{}{}{}{}
+{371}{Io deve andare a I-I-sola della Di-spe-ra-zio-ne...}{}{-4}{qa1015 1, gf1008 0, gf1009 0, gf2094 0, lf7 0}{390}{}
+{372}{Io deve andare a I-I-sola della Di-spe-ra-zio-ne...}{}{-4}{qa1015 1, gf1008 1, gf1009 0, gf2094 0, lf7 0}{401}{}
+{373}{Io deve andare a I-I-sola della Di-spe-ra-zio-ne...}{}{-4}{qa1015 1, gf1008 1, gf1009 1, gf2094 0, lf7 0}{406}{}
+{374}{Io deve andare a I-I-sola della Di-spe-ra-zio-ne...}{}{-4}{qa1015 1, gf1008 0, gf1009 1, gf2094 0, lf7 0}{421}{}
+{375}{Io deve andare a I-I-sola della Di-spe-ra-zio-ne...}{}{-4}{qa1015 1, gf1008 0, gf1009 1, gf2094 1, lf7 0}{421}{}
+{376}{Io deve andare a I-I-sola della Di-spe-ra-zio-ne...}{}{-4}{qa1015 1, gf1008 1, gf1009 0, gf2094 1, lf7 0}{451}{}
+{377}{Io deve andare a I-I-sola della Di-spe-ra-zio-ne...}{}{-4}{qa1015 1, gf1008 0, gf1009 0, gf2094 1, lf7 0}{436}{}
+{378}{Io portato soldi per giro in barca!}{}{-4}{lf7 1, $$500}{465}{}
+{379}{Io porta soldi per giro in barca presto!}{}{-4}{lf7 1, $$-499}{0}{}
+{380}{Uh... io annoiato. Io vado ora.}{}{-4}{}{0}{}
+{390}{Beh, mi piacerebbe aiutarti, giovanotto, davvero. Ho una nave, l'Ombra della Zingara, e navigo da quelle parti. Ma lavoro per Gilbert Bates, e lui deve darmi il via libera sul tuo conto...}{Beh, mi piacerebbe aiutarti, signorina, davvero. Ho una nave, l'Ombra della Zingara, e navigo da quelle parti. Ma lavoro per Gilbert Bates, e lui deve darmi il via libera sul tuo conto...}{}{}{}{ru 2039}
+{391}{Ok... dov'è Bates?}{}{-4}{}{395}{}
+{392}{Io parla con Bates e torna!}{}{-4}{}{0}{}
+{393}{Voglio andare, adesso.}{}{-4}{}{0}{}
+{395}{Sta a Tarant, dove vive.}{Sta a Tarant, dove vive.}{}{}{}{}
+{396}{Ok! Torno dopo!}{}{-4}{}{0}{}
+{401}{Certo, compare! Bates mi ha telegrafato che saresti arrivato, e la mia barca, l'Ombra della Zingara, è pronta a partire quando lo sei tu...!}{Certo, giovinotta! Bates mi ha telegrafato che saresti arrivata, e la mia barca, l'Ombra della Zingara, è pronta a partire quando lo sei tu...!}{}{}{}{}
+{402}{Ok! Andiamo!}{}{-4}{}{468}{}
+{403}{Torno dopo...}{}{-4}{}{0}{}
+{406}{Sì... ho ricevuto notizie dal signor Bates che mi avvisavano di aspettarti. Proprio prima che venisse ucciso. Sai qualcosa a riguardo, giovanotto?}{Sì... ho ricevuto notizie dal signor Bates che mi avvisavano di aspettarti. Proprio prima che venisse ucciso. Sai qualcosa a riguardo, signorina?}{}{}{}{}
+{407}{Uh... no. Io so niente...}{}{-4}{}{410}{}
+{408}{Meglio che io vada.}{}{-4}{}{0}{}
+{410}{[Ti guarda con diffidenza.] Beh, che Dio aiuti l'uomo che ha ucciso il signor Bates se lo metto tra le mani. Sei pronto a salpare, allora?}{Beh, che Dio aiuti l'uomo che ha ucciso il signor Bates se lo metto tra le mani. Sei pronto a salpare, allora?}{}{}{}{}
+{411}{Sì! Voglio andare!}{}{-4}{}{414}{}
+{412}{Torno dopo...}{}{-4}{}{0}{}
+{414}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{}{}{}{}
+{415}{Okey-dokey! Andiamo!}{}{-4}{}{468}{}
+{421}{Sì... posso portarti lì, dato che il mio datore di lavoro, il signor Gilbert Bates, è morto. È stato assassinato a Tarant non molto tempo fa... sai qualcosa al riguardo, giovanotto?}{Sì... posso portarti lì, dato che il mio datore di lavoro, il signor Gilbert Bates, è morto. È stato assassinato a Tarant non molto tempo fa... sai qualcosa al riguardo, signorina?}{}{}{}{}
+{422}{Uh... no. Io so niente...}{}{-4}{}{425}{}
+{423}{Meglio che io vada.}{}{-4}{}{0}{}
+{425}{[Ti guarda con diffidenza.] Beh, que Dio aiuti l'uomo che ha ucciso il signor Bates se lo metto tra le mani. Il costo del viaggio è di 500 monete d'oro. Hai la moneta?}{[Ti guarda con diffidenza.] Beh, que Dio aiuti l'uomo che ha ucciso il signor Bates se lo metto tra le mani. Il costo del viaggio è di 500 monete d'oro. Hai la moneta?}{}{}{}{lf7 1}
+{426}{Sì! Ecco i soldi! Andiamo!}{}{-4}{$$500}{429}{$$-500}
+{427}{Torno dopo quando ho soldi...}{}{-4}{$$-499}{0}{}
+{428}{Io torna dopo...}{}{-4}{$$500}{0}{}
+{429}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{}{}{}{}
+{430}{Okey-dokey! Andiamo!}{}{-4}{}{468}{}
+{436}{Sì... posso portarti lì, dato che il mio datore di lavoro, il signor Gilbert Bates, è andato a scomparire. Qualche sorta di scandalo cittadino, gente che racconta bugie su di lui... sai qualcosa al riguardo, giovanotto?}{Sì... posso portarti lì, dato che il mio datore di lavoro, il signor Gilbert Bates, è andato a scomparire. Qualche sorta di scandalo cittadino, gente che racconta bugie su di lui... sai qualcosa al riguardo, signorina?}{}{}{}{}
+{437}{Uh... no. Io so niente...}{}{-4}{}{440}{}
+{438}{Meglio che io vada.}{}{-4}{}{0}{}
+{440}{[Ti guarda con diffidenza.] Beh, che Dio aiuti l'uomo che ha tradito il signor Bates se lo metto tra le mani. Il costo del viaggio è di 500 monete d'oro. Hai la moneta?}{[Ti guarda con diffidenza.] Beh, che Dio aiuti l'uomo che ha tradito il signor Bates se lo metto tra le mani. Il costo del viaggio è di 500 monete d'oro. Hai la moneta?}{}{}{}{lf7 1}
+{441}{Sì! Ecco i soldi! Andiamo!}{}{-4}{$$500}{444}{$$-500}
+{442}{Torno dopo quando ho soldi...}{}{-4}{$$-499}{0}{}
+{443}{Io torna dopo...}{}{-4}{$$500}{0}{}
+{444}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{}{}{}{}
+{445}{Okey-dokey! Andiamo!}{}{-4}{}{468}{}
+{451}{Sì... ho ricevuto notizie dal signor Bates che mi avvisavano di aspettarti. Proprio prima che scomparisse... una sorta di scandalo cittadino, gente che diceva bugie su di lui... Sai qualcosa a riguardo, giovanotto?}{Sì... ho ricevuto notizie dal signor Bates che mi avvisavano di aspettarti. Proprio prima che scomparisse... una sorta di scandalo cittadino, gente che diceva bugie su di lui... Sai qualcosa a riguardo, signorina?}{}{}{}{}
+{452}{Uh... no. Io so niente...}{}{-4}{}{455}{}
+{453}{Meglio che io vada.}{}{-4}{}{0}{}
+{455}{[Ti guarda con diffidenza.] Beh, che Dio aiuti l'uomo che ha tradito il signor Bates se lo metto tra le mani. Sei pronto a salpare, allora?}{[Ti guarda con diffidenza.] Beh, che Dio aiuti l'uomo che ha tradito il signor Bates se lo metto tra le mani. Sei pronto a salpare, allora?}{}{}{}{}
+{456}{Sì! Voglio andare!}{}{-4}{}{459}{}
+{457}{Torno dopo...}{}{-4}{}{0}{}
+{459}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{}{}{}{}
+{460}{Okey-dokey! Andiamo!}{}{-4}{}{468}{}
+{465}{Bene, allora. Tutto pronto per salpare?}{Bene, allora. Tutto pronto per salpare?}{}{}{}{}
+{466}{Sì! Andiamo!}{}{-4}{}{468}{$$-500}
+{468}{Sali a bordo allora, e si parte...}{Sali a bordo allora, e si parte...}{}{}{}{gf1029 1}
+{469}{Ochei-dochei.}{}{-4}{}{-15}{ss 6, mm19}
+{472}{D'accordo allora, ragazzo. Resterò qui sul ponte ad aspettare che tu torni. Sta' attento... gli uomini su quest'isola sono poco più che bestie...}{D'accordo allora, ragazza. Resterò qui sul ponte ad aspettare che tu torni. Sta' attenta... gli uomini su quest'isola sono poco più che bestie...}{}{}{}{}
+{475}{Ehilà, ragazzo! Cos'hai scoperto sul Clan della Montagna Nera?}{Ehilà, ragazza! Cos'hai scoperto sul Clan della Montagna Nera?}{}{}{}{}
+{476}{Niente per ora...}{}{5}{gf2526 0}{490}{}
+{477}{Molto. Ma che è successo qui, capitano? Chi sono questi uomini?}{}{5}{gf2526 1}{555}{}
+{478}{Niente!}{}{-4}{gf2526 0}{490}{}
+{479}{Loro non qui. Ma Cap! Che successo qui? Chi morti ragazzi?}{}{-4}{gf2526 1}{555}{}
+{480}{E:}{}{1}{}{0}{}
+{483}{Torna pure a trovarmi, ragazzo. Il vecchio Teach sarà qui se mai avrai bisogno di un capitano che salpi per te...}{Torna pure a trovarmi, ragazza. Il vecchio Teach sarà qui se mai avrai bisogno di un capitano che salpi per te...}{}{}{}{}
+{485}{Non mi dispiacerà affatto lasciarmi alle spalle questo postaccio! A quanto pare faremo rotta verso Ashbury, allora...}{Non mi dispiacerà affatto lasciarmi alle spalle questo postaccio! A quanto pare faremo rotta verso Ashbury, allora...}{}{}{}{gf1031 1, gf1029 0}
+{486}{Sono pronto quando lo sei tu...}{}{5}{}{-18}{}
+{487}{Andiamo...!}{}{-4}{}{-18}{}
+{490}{No? Beh, che cosa vuoi fare, giovanotto?}{No? Beh, che cosa vuoi fare, giovinotta?}{}{}{}{}
+{491}{Tornerò qui quando ne saprò di più...}{}{5}{}{}{fl 472}
+{492}{Voglio lasciare questo posto, per ora. Torniamo ad Ashbury...}{}{5}{}{496}{}
+{493}{Io torna quando sa di più!}{}{-4}{}{}{fl 472}
+{494}{Io vole tornare a Ashburì!}{}{-4}{}{496}{}
+{496}{Ne sei sicuro, ragazzo? Hai fatto tutta questa strada per non scoprire nulla?}{Ne sei sicura, ragazza? Hai fatto tutta questa strada per non scoprire nulla?}{}{}{}{}
+{497}{Hai ragione. Tornerò quando avrò scoperto qualcosa...}{}{5}{}{}{fl 472}
+{498}{Hai sentito, Capitano. Forse tornerò qui un altro giorno...}{}{5}{}{502}{}
+{499}{Uh... tu hai ragione! Io torno quando trovo qualcosa!}{}{-4}{}{}{fl 472}
+{500}{Andare ora! Andare ora!}{}{-4}{}{502}{}
+{502}{D'accordo... se lo dici tu. Sali a bordo e partiamo...}{D'accordo... se lo dici tu. Sali a bordo e partiamo...}{}{}{}{gf1030 1, gf1029 0}
+{503}{E:}{}{1}{}{-18}{}
+{504}{Salute a te, ragazzo! Cosa può fare per te il vecchio Teach?}{Salute a te, ragazza! Cosa può fare per te il vecchio Teach?}{}{}{}{}
+{505}{Devo tornare all'Isola della Disperazione, Capitano...}{}{5}{}{510}{}
+{506}{Niente per adesso, capitano Teach...}{}{5}{}{0}{}
+{507}{Io deve tornare a Isola Cattiva!}{}{-4}{}{510}{}
+{508}{Niente, cappy!}{}{-4}{}{0}{}
+{510}{L'Isola della Disperazione? Pensavo avessi imparato a stare alla larga da quel brutto posto! Preferirei di no, ma per il signor Bates lo farò. Sali a bordo, giovanotto, e leviamo l'ancora...}{L'Isola della Disperazione? Pensavo avessi imparato a stare alla larga da quel brutto posto! Preferirei di no, ma per il signor Bates lo farò. Sali a bordo, giovinotta, e leviamo l'ancora...}{}{}{}{gf1030 0, gf1029 1}
+{511}{Grazie, capitano...}{}{5}{}{-15}{mm 19, ss 6, mm19}
+{512}{Grazie, cappy!}{}{-4}{}{-15}{mm 19, ss 6, mm19}
+{549}{}{}{}{}{}{}
+{550}{Ashbury? Non c'è molto da dire su di lei... un altro porto, un'altra città. Un buon posto per un marinaio dove posare la testa o prendersi una sbronza...}{Ashbury? Non c'è molto da dire su di lei... un altro porto, un'altra città. Un buon posto per un marinaio dove posare la testa o prendersi una sbronza...}{}{}{}{}
+{551}{È stato stimolante. Qualche altra domanda generale...}{}{5}{}{61}{}
+{552}{E:}{}{5}{}{0}{}
+{555}{Quei maledetti galeotti pensavano di poter venire fin qui a giocare ai filibustieri! Come se il vecchio Teach lasciasse salire a bordo dell'Ombra della Zingara un branco di topi di terra rognosi. Gli ho solo dato quel che si meritavano, ragazzo...}{Quei maledetti galeotti pensavano di poter venire fin qui a giocare ai filibustieri! Come se il vecchio Teach lasciasse salire a bordo dell'Ombra della Zingara un branco di topi di terra rognosi. Gli ho solo dato quel che si meritavano, ragazza...}{}{}{}{}
+{556}{Ben fatto, capitano. Togliamo le tende...}{}{5}{}{485}{}
+{557}{Bene, Cap'tano! Io pronto per andare!}{}{-4}{}{485}{}
+{558}{Interessante, davvero. [Ti guarda con diffidenza.] Beh, lungi dal capitano Teach negare l'ultimo desiderio a un defunto, specialmente al fu signor Bates. Partiremo non appena sarai pronto, compare...}{Interessante, davvero. [Ti guarda con diffidenza.] Beh, lungi dal capitano Teach negare l'ultimo desiderio a un defunto, specialmente al fu signor Bates. Partiremo non appena sarai pronta, giovinotta...}{}{}{}{}
+{559}{Grazie, capitano. Partiamo subito...}{}{5}{}{132}{}
+{560}{Tornerò più tardi.}{}{5}{}{0}{lf6 1}
+{561}{Interessante, davvero. [Ti guarda con diffidenza.] Immagino non ci sia altra scelta. L'Ombra della Zingara può portarci, sicuro, se hai la moneta giusta...}{Interessante, davvero. [Ti guarda con diffidenza.] Immagino non ci sia altra scelta. L'Ombra della Zingara può portarci, sicuro, se hai la moneta giusta...}{}{}{}{}
+{562}{Quanto chiedi per il passaggio?}{}{5}{}{221}{}
+{563}{Devo andare.}{}{5}{}{0}{}

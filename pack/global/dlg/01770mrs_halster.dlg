@@ -1,0 +1,39 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve. È lei la signora Halster?}{}{5}{qu1127 2}{7}{}
+{3}{Uh... Salve. Lei signora Halster?}{}{-4}{qu1127 2}{7}{}
+{4}{Signora Halster?}{}{5}{qu1134 2, in5243}{30}{}
+{5}{Uh... Signora Halster?}{}{-4}{qu1134 2, in5243}{30}{}
+{6}{E:}{}{1}{}{0}{}
+{7}{Sì... Sì, sono io.}{Sì... Sì, sono io.}{}{}{}{}
+{8}{Oh, bene. Ho qualcosa per lei.}{}{5}{}{27}{}
+{9}{Le ho portato un regalo.}{}{5}{}{24}{}
+{10}{Salve, signora. Sto consegnando un regalo. Ecco a lei.}{}{5}{}{15}{in 5667}
+{11}{Okay... Io avere qualcosina per lei...}{}{-4}{}{27}{}
+{12}{Io ha regalo per te.}{}{-4}{}{24}{}
+{13}{Uh... Salve. Io porta regalo per lei. Ecco.}{}{-4}{}{15}{in 5667}
+{14}{E:}{}{1}{}{0}{}
+{15}{Oh! Ebbene! Un regalo? ...Per me? Da parte di chi?}{Oh! Ebbene! Un regalo? ...Per me? Da parte di chi?}{}{}{}{}
+{16}{[fingi di frugare tra alcune carte che hai in mano]}{}{1}{}{17}{}
+{17}{Ebbene?}{Ebbene?}{}{}{}{}
+{18}{Ah! Eccolo qui. Da parte del signor Halster. Con tutto il suo amore.}{}{5}{}{20}{}
+{19}{Oh. Ecco. Da parte di signor Halster. Con tutto suo amove.}{}{-4}{}{20}{}
+{20}{Oh! Che pensiero gentile da parte sua! E così insolito! Deve davvero desiderare di farsi perdonare. [sorride felice] Grazie, signore. Ecco un piccolo pensiero per il disturbo. Addio.}{Oh! Che pensiero gentile da parte sua! E così insolito! Deve davvero desiderare di farsi perdonare. [sorride felice] Grazie, signore. Ecco un piccolo pensiero per il disturbo. Addio.}{}{}{}{qu1127 3, $$20}
+{21}{Grazie, signora. Addio.}{}{5}{}{0}{}
+{22}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{23}{E:}{}{1}{}{0}{}
+{24}{Tu? Perché mai dovresti portarmi un regalo? Non ti conosco.}{Tu? Perché mai dovresti portarmi un regalo? Non ti conosco.}{}{}{}{}
+{25}{Uh... No, signora. Mi scusi... Sto consegnando un regalo. Ecco.}{}{5}{}{15}{in 5667}
+{26}{Uh... No signora. 'Scusi... Io porta regalo. Ecco.}{}{-4}{}{15}{in 5667}
+{27}{Ha qualcosa per me? Cosa intende dire? Sta cercando di derubarmi, giovanotto!}{Ha qualcosa per me? Cosa intende dire? Sta cercando di derubarmi, giovanotto!}{}{}{}{}
+{28}{Oh no! ...no. Ehm... Quello che intendevo dire è che le ho portato un regalo.}{}{5}{}{24}{}
+{29}{Uh... No! No! ...uh ...io voleva dire che ho un regalo per lei.}{}{-4}{}{24}{}
+{30}{Sì?}{Sì?}{}{}{}{}
+{31}{Mi manda il signor Wright...}{}{5}{}{33}{}
+{32}{Signor Rait manda me...}{}{-4}{}{33}{}
+{33}{Il signor Wright? Oh, sì... Il pagamento. Ha il biglietto?}{Il signor Wright? Oh, sì... Il pagamento. Ha il biglietto?}{}{}{}{}
+{34}{Sì. Eccolo.}{}{5}{}{36}{in 5243}
+{35}{Sì. Ecco.}{}{-4}{}{36}{in 5243}
+{36}{[esamina il biglietto] Sì. Tutto sembra in regola. Ecco un piccolo pensiero per il disturbo. Addio.}{[esamina il biglietto] Sì. Tutto sembra in regola. Ecco un piccolo pensiero per il disturbo, signorina. Addio.}{}{}{}{$$ 5, qu1134 3}
+{37}{Grazie, signora. Addio.}{}{5}{}{0}{}
+{38}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{39}{}{}{}{}{}{}

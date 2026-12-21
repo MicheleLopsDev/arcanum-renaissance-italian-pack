@@ -1,0 +1,45 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1}
+{3}{Devo averti sentito male...}{}{5}{re-40, ch10, lf1 0}{110}{lf1 1}
+{4}{La prego, perdoni la mia presenza, signore. Non intendo offenderla.}{}{5}{re-40, ch-9, lf1 0}{120}{lf1 1}
+{5}{Parlami di nuovo in quel modo e te ne pentirai amaramente.}{}{5}{re-40, sk2 12, lf1 0}{50}{lf1 1}
+{6}{W:}{}{-4}{lf1 0, re41}{20}{}
+{7}{Frederik, ho avuto un'interessante conversazione con Renzo...}{}{5}{lf1 1, qa1157 1, gf2637 0}{30}{}
+{19}{E:}{}{1}{}{0}{}
+{20}{Il mio nome è Frederik, se proprio devi saperlo, villano! Ora per favore, lasciami in pace!}{Il mio nome è Frederik, se proprio devi saperlo, villano! Ora per favore, lasciami in pace!}{}{}{}{}
+{21}{Immagino che non ti importi cosa voglia farmi fare il tuo amico Renzo...}{}{5}{qa1157 1, gf2637 0}{30}{re-5}
+{29}{E:}{}{1}{}{0}{}
+{30}{Cosa? Che cosa ti ha detto quel piccolo verme? Sono tutte menzogne!}{Cosa? Che cosa ti ha detto quel piccolo verme? Sono tutte menzogne!}{}{}{}{}
+{31}{Voleva che ti incastrassi per farti arrestare per il furto.}{}{5}{}{40}{qu1157 6, gf2639 1, al-50}
+{32}{Scoprire ciò che mi ha detto ti costerà caro, signore...}{}{5}{}{70}{re-10}
+{33}{Lo scoprirai. Buona giornata, signore.}{}{5}{}{90}{re-20}
+{40}{Quel bastardo! Ucciderò quel piccolo idiota!}{Quel bastardo! Ucciderò quel piccolo idiota!}{}{}{}{}
+{41}{Che ne dici di un compenso per l'informazione?}{}{5}{}{50}{}
+{49}{Be', divertiti. Arrivederci.}{}{5}{}{0}{lf2 1, re-10}
+{50}{[Ti guarda con autentico disgusto negli occhi.] Devi stare scherzando. Sparisci, rospo!}{[Ti guarda con autentico disgusto negli occhi.] Devi stare scherzando. Sparisci, rospo!}{}{}{}{}
+{51}{[Afferralo.] Lascia che riformuli la richiesta. 500 monete o muori.}{}{5}{sk2 12}{60}{}
+{52}{[Afferralo.] Lascia che riformuli la richiesta. 500 monete o muori.}{}{5}{sk2 -11}{100}{re-10}
+{59}{D'accordo, allora. Arrivederci.}{}{5}{}{0}{lf2 1}
+{60}{[Un'espressione di terrore gli attraversa il volto.] Sì, sì, certo... [armeggia per prendere il denaro.] Ecco a te... ti prego, non farmi del male...}{[Un'espressione di terrore gli attraversa il volto.] Sì, sì, certo... [armeggia per prendere il denaro.] Ecco a te... ti prego, non farmi del male...}{}{}{}{$$500}
+{61}{Puoi andare, plebeo. [Lascialo andare.]}{}{5}{}{0}{lf2 1, re-10}
+{69}{Grazie per il denaro... ma credo che ti ucciderò comunque.}{}{5}{}{0}{co}
+{70}{Ma questo è un ricatto! Non farò nulla del genere!}{Ma questo è un ricatto! Non farò nulla del genere!}{}{}{}{}
+{71}{Allora suppongo che dovrò informare il Capitano della Guardia...}{}{5}{}{80}{}
+{79}{Se la pensi così, arrivederci.}{}{5}{}{0}{lf2 1, re-10}
+{80}{[Ti afferra.] No, non puoi! Non te lo permetterò!}{[Ti afferra.] No, non puoi! Non te lo permetterò!}{}{}{}{}
+{81}{Visto che mi hai importunato, la tua vita ora ti costerà 500 monete.}{}{5}{sk2 12}{60}{}
+{82}{Visto che mi hai importunato, la tua vita ora ti costerà 500 monete.}{}{5}{sk2 -11}{100}{re-10}
+{89}{D'accordo, d'accordo. Lasciami andare e dimenticheremo tutta la faccenda.}{}{5}{}{100}{}
+{90}{[Ti afferra.] Che cosa hai intenzione di fare?! Non puoi farmi questo, non ho fatto niente di male!}{[Ti afferra.] Che cosa hai intenzione di fare?! Non puoi farmi questo, non ho fatto niente di male!}{}{}{}{}
+{91}{Visto che mi hai importunato, la tua vita ora ti costerà 500 monete.}{}{5}{sk2 12}{60}{}
+{92}{Visto che mi hai importunato, la tua vita ora ti costerà 500 monete.}{}{5}{sk2 -11}{100}{re-10}
+{99}{D'accordo, d'accordo. Lasciami andare e dimenticheremo tutta la faccenda.}{}{5}{}{100}{}
+{100}{Ahhh, ora capisco il tuo gioco! Non sai nulla e stai cercando di prendermi per sciocco! Sparisci, cane!}{Ahhh, ora capisco il tuo gioco! Non sai nulla e stai cercando di prendermi per sciocco! Sparisci, sgualdrina!}{}{}{}{}
+{101}{Preferisco piuttosto vederti soffrire una morte dolorosa.}{}{5}{}{0}{co}
+{109}{Puoi credere a ciò che vuoi. Arrivederci.}{}{5}{}{0}{lf2 1, re-10}
+{110}{Mi hai sentito, sciocco! Frederik non si lascia abbindolare dai tuoi modi suadenti! Lasciami in pace!}{Mi hai sentito, sciocca! Frederik non si lascia abbindolare da un battito di ciglia! Lasciami in pace!}{}{}{}{}
+{111}{Immagino che non ti importi cosa voglia farmi fare il tuo amico Renzo...}{}{5}{qa1157 1}{30}{re-5}
+{119}{E:}{}{1}{}{0}{}
+{120}{Non ci sono scuse per quelli della tua risma, imbecille! Lasciami in pace. Io sono Frederik, e sono una persona importante! Non ho tempo da perdere con feccia comune come te!}{Non ci sono scuse per quelli della tua risma, imbecille! Lasciami in pace. Io sono Frederik, e sono una persona importante! Non ho tempo da perdere con feccia comune come te!}{}{}{}{}
+{121}{Parlami di nuovo in quel modo e te ne pentirai amaramente.}{}{5}{sk2 12}{50}{}
+{129}{D'accordo, allora. Arrivederci.}{}{5}{}{0}{lf2 1, re-10}

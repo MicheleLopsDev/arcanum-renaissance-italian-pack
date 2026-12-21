@@ -1,0 +1,712 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, vorrei prenotare un passaggio sulla tua nave.}{}{5}{lf6 0, lf15 0}{27}{}
+{3}{Ho bisogno di un passaggio per l'Isola della Disperazione.}{}{5}{lf8 0, ss 5, ss -6}{542}{gv 1036 7}
+{4}{Puoi darmi un passaggio per l'Isola della Disperazione?}{}{5}{lf8 1, ss 5, ss -6}{654}{gv 1036 7}
+{5}{Vorrei un passaggio per Thanatos.}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
+{6}{Posso prenotare un passaggio per Thanatos?}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
+{7}{Ho bisogno che qualcuno mi porti a Caladon.}{}{5}{lf4 0, ss 12, ss -12}{44}{gv 1036 4, ss13}
+{8}{Ho bisogno che qualcuno mi porti a Caladon.}{}{5}{lf4 0, ss 13}{44}{gv 1036 4}
+{9}{Tarant è certamente una città straordinaria!}{}{5}{lf21 1}{559}{}
+{10}{Cosa puoi dirmi di Ashbury?}{}{5}{lf8 1}{578}{}
+{11}{I cantieri navali di Radice Nera sono davvero notevoli.}{}{5}{lf3 1}{588}{}
+{12}{Quali sono alcuni luoghi d'interesse qui a Caladon?}{}{5}{lf4 1}{595}{}
+{13}{Cerco un passaggio per l'Isola dei Mezzogre.}{}{5}{lf 6 0, qa1143 2}{44}{gv 1036 6}
+{14}{Vorrei tornare a Caladon, per favore.}{}{5}{lf6 1}{705}{}
+{15}{Vorrei tornare ad Ashbury, per favore.}{}{5}{lf15 1}{705}{}
+{16}{Oh! Tarant divertente!}{}{-4}{lf21 1}{559}{}
+{17}{Cosa tu dice a me su Ashberi?}{}{-4}{lf8 1}{578}{}
+{18}{Radice Nera avere buon posto fa navi.}{}{-4}{lf3 1}{588}{}
+{19}{Cosa belo vedere a Caladon?}{}{-4}{lf4 1}{595}{}
+{20}{Io vole andare Tan-a-tos.}{}{-4}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
+{21}{Io vole andare Tan-a-tos.}{}{-4}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
+{22}{Io va con te su barca?}{}{-4}{lf6 0, lf15 0}{608}{}
+{23}{Io torna indetro Caldon ora?}{}{-4}{lf6 1}{705}{}
+{24}{Io torna indetro Ashberi ora?}{}{-4}{lf15 1}{705}{}
+{25}{Io torna indetro Ta-rant ora?}{}{-4}{lf21 0, lf4 1}{711}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{Dove vorreste recarvi?}{Dove vorreste recarvi?}{}{}{}{}
+{28}{Non saprei. Dove dovrei andare?}{}{5}{ss -1}{0}{fl 516}
+{29}{Vorrei andare a Tarant.}{}{5}{lf21 0, ss 2}{44}{gv 1036 1}
+{30}{Ashbury sarebbe una buona destinazione.}{}{5}{lf8 0, lf21 0,ss 5}{44}{gv 1036 2}
+{31}{Vorrei andare ad Ashbury.}{}{5}{lf21 1,ss 5}{520}{gv 1036 2}
+{32}{Che ne dici di Radice Nera?}{}{5}{lf8 0, lf3 0, lf21 0, ss 3}{44}{gv 1036 3}
+{33}{Radice Nera, per favore.}{}{5}{lf21 1, ss 3}{517}{gv 1036 3}
+{34}{Voglio andare a Caladon}{}{5}{lf4 0, ss 12, ss -12}{44}{gv 1036 4, ss13}
+{35}{Voglio andare a Caladon}{}{5}{lf4 0,  ss13}{44}{gv 1036 4}
+{36}{Posso andare a Thanatos?}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{gv 1036 6}
+{37}{Vorrei andare a Thanatos.}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{gv 1036 6}
+{38}{Io vole andare Tan-a-tos.}{}{-4}{lf3 0, ss 17, ss -17, gf2037 1}{527}{gv 1036 6}
+{39}{Io vole andare Tan-a-tos.}{}{-4}{lf3 1, ss 17, ss -17, gf2037 1}{538}{gv 1036 6}
+{40}{L'Isola della Disperazione, per favore.}{}{5}{lf15 0, lf8 0, ss 5, ss -6}{542}{gv 1036 7}
+{41}{Vorrei andare all'Isola della Disperazione.}{}{5}{lf15 0, lf8 1, ss 5, ss -6}{654}{gv 1036 7}
+{42}{Vorrei andare all'Isola dei Mezzorchi.}{}{5}{lf 6 0, qa1143 2}{44}{gv 1036 6}
+{43}{E:}{}{1}{}{0}{}
+{44}{Il passaggio ti costerà 100 monete a testa.}{Il passaggio ti costerà 100 monete a testa.}{}{}{}{}
+{45}{Un passaggio per uno solo.}{}{1}{gv 1035 1}{81}{}
+{46}{Un passaggio per due.}{}{1}{gv 1035 2}{119}{}
+{47}{Un passaggio per tre.}{}{1}{gv 1035 3}{157}{}
+{48}{Un passaggio per quattro.}{}{1}{gv 1035 4}{195}{}
+{49}{Un passaggio per cinque.}{}{1}{gv 1035 5}{233}{}
+{50}{Un passaggio per sei.}{}{1}{gv 1035 6}{271}{}
+{51}{Un passaggio per sette.}{}{1}{gv 1035 7}{309}{}
+{52}{Un passaggio per otto.}{}{1}{gv 1035 8}{347}{}
+{53}{Un passaggio per nove.}{}{1}{gv 1035 9}{385}{}
+{54}{Un passaggio per dieci.}{}{1}{gv 1035 10}{404}{}
+{55}{Un passaggio per undici.}{}{1}{gv 1035 11}{423}{}
+{56}{Un passaggio per dodici.}{}{1}{gv 1035 12}{442}{}
+{57}{Un passaggio per tredici o più.}{}{1}{gv 1035 13}{461}{}
+{58}{Questa tariffa è alta! Non c'è una tariffa più conveniente?}{}{5}{ha 12}{485}{}
+{59}{Questa tariffa è alta! Non c'è una tariffa più conveniente?}{}{5}{ha -11}{480}{}
+{60}{Vorrei andare da qualche altra parte.}{}{5}{}{27}{}
+{61}{Uh... Io no vole andare lì. Va in altro posto.}{}{-4}{}{27}{}
+{62}{Se sai far di conto, allora sai che saranno 50 monete}{Se sai far di conto, allora sai che saranno 50 monete}{}{}{}{}
+{63}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 50}{-20}{$$ -50}
+{64}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 50}{-22}{$$ -50}
+{65}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 50}{-24}{$$ -50}
+{66}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 50}{-26}{$$ -50}
+{67}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 50}{-30}{$$ -50}
+{68}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 50}{-32}{$$ -50}
+{69}{È accettabile, partiamo subito.}{}{5}{$$ -49}{514}{}
+{70}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -49}{644}{}
+{71}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{72}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 50}{-20}{$$ -50}
+{73}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 50}{-22}{$$ -50}
+{74}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 50}{-24}{$$ -50}
+{75}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 50}{-26}{$$ -50}
+{76}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 50}{-30}{$$ -50}
+{77}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 50}{-32}{$$ -50}
+{78}{io pronto ad andare.}{}{-4}{$$ -49}{514}{}
+{79}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -49}{644}{}
+{80}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{81}{Se sai far di conto, allora sai che saranno 100 monete}{Se sai far di conto, allora sai che saranno 100 monete}{}{}{}{}
+{82}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 100}{-20}{$$ -100}
+{83}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 100}{-22}{$$ -100}
+{84}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 100}{-24}{$$ -100}
+{85}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 100}{-26}{$$ -100}
+{86}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 100}{-30}{$$ -100}
+{87}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 100}{-32}{$$ -100}
+{88}{È accettabile, partiamo subito.}{}{5}{$$ -99}{514}{}
+{89}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -99}{644}{}
+{90}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{91}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 100}{-20}{$$ -100}
+{92}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 100}{-22}{$$ -100}
+{93}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 100}{-24}{$$ -100}
+{94}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 100}{-26}{$$ -100}
+{95}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 100}{-30}{$$ -100}
+{96}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 100}{-32}{$$ -100}
+{97}{io pronto ad andare.}{}{-4}{$$ -99}{514}{}
+{98}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -99}{644}{}
+{99}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{100}{Se sai far di conto, allora sai che saranno 150 monete}{Se sai far di conto, allora sai che saranno 150 monete}{}{}{}{}
+{101}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 150}{-20}{$$ -150}
+{102}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 150}{-22}{$$ -150}
+{103}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 150}{-24}{$$ -150}
+{104}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 150}{-26}{$$ -150}
+{105}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 150}{-30}{$$ -150}
+{106}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 150}{-32}{$$ -150}
+{107}{È accettabile, partiamo subito.}{}{5}{$$ -149}{514}{}
+{108}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -149}{644}{}
+{109}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{110}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 150}{-20}{$$ -150}
+{111}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 150}{-22}{$$ -150}
+{112}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 150}{-24}{$$ -150}
+{113}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 150}{-26}{$$ -150}
+{114}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 150}{-30}{$$ -150}
+{115}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 150}{-32}{$$ -150}
+{116}{io pronto ad andare.}{}{-4}{$$ -149}{514}{}
+{117}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -149}{644}{}
+{118}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{119}{Se sai far di conto, allora sai che saranno 200 monete}{Se sai far di conto, allora sai che saranno 200 monete}{}{}{}{}
+{120}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 200}{-20}{$$ -200}
+{121}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 200}{-22}{$$ -200}
+{122}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 200}{-24}{$$ -200}
+{123}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 200}{-26}{$$ -200}
+{124}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 200}{-30}{$$ -200}
+{125}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 200}{-32}{$$ -200}
+{126}{È accettabile, partiamo subito.}{}{5}{$$ -199}{514}{}
+{127}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -199}{644}{}
+{128}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{129}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 200}{-20}{$$ -200}
+{130}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 200}{-22}{$$ -200}
+{131}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 200}{-24}{$$ -200}
+{132}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 200}{-26}{$$ -200}
+{133}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 200}{-30}{$$ -200}
+{134}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 200}{-32}{$$ -200}
+{135}{io pronto ad andare.}{}{-4}{$$ -199}{514}{}
+{136}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -199}{644}{}
+{137}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{138}{Se sai far di conto, allora sai che saranno 250 monete}{Se sai far di conto, allora sai che saranno 250 monete}{}{}{}{}
+{139}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 250}{-20}{$$ -250}
+{140}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 250}{-22}{$$ -250}
+{141}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 250}{-24}{$$ -250}
+{142}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 250}{-26}{$$ -250}
+{143}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 250}{-30}{$$ -250}
+{144}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 250}{-32}{$$ -250}
+{145}{È accettabile, partiamo subito.}{}{5}{$$ -249}{514}{}
+{146}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -249}{644}{}
+{147}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{148}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 250}{-20}{$$ -250}
+{149}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 250}{-22}{$$ -250}
+{150}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 250}{-24}{$$ -250}
+{151}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 250}{-26}{$$ -250}
+{152}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 250}{-30}{$$ -250}
+{153}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 250}{-32}{$$ -250}
+{154}{io pronto ad andare.}{}{-4}{$$ -249}{514}{}
+{155}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -249}{644}{}
+{156}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{157}{Se sai far di conto, allora sai che saranno 300 monete}{Se sai far di conto, allora sai che saranno 300 monete}{}{}{}{}
+{158}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 300}{-20}{$$ -300}
+{159}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 300}{-22}{$$ -300}
+{160}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 300}{-24}{$$ -300}
+{161}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 300}{-26}{$$ -300}
+{162}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 300}{-30}{$$ -300}
+{163}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 300}{-32}{$$ -300}
+{164}{È accettabile, partiamo subito.}{}{5}{$$ -299}{514}{}
+{165}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -299}{644}{}
+{166}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{167}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 300}{-20}{$$ -300}
+{168}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 300}{-22}{$$ -300}
+{169}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 300}{-24}{$$ -300}
+{170}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 300}{-26}{$$ -300}
+{171}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 300}{-30}{$$ -300}
+{172}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 300}{-32}{$$ -300}
+{173}{io pronto ad andare.}{}{-4}{$$ -299}{514}{}
+{174}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -299}{644}{}
+{175}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{176}{Se sai far di conto, allora sai che saranno 350 monete}{Se sai far di conto, allora sai che saranno 350 monete}{}{}{}{}
+{177}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 350}{-20}{$$ -350}
+{178}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 350}{-22}{$$ -350}
+{179}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 350}{-24}{$$ -350}
+{180}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 350}{-26}{$$ -350}
+{181}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 350}{-30}{$$ -350}
+{182}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 350}{-32}{$$ -350}
+{183}{È accettabile, partiamo subito.}{}{5}{$$ -349}{514}{}
+{184}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -349}{644}{}
+{185}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{186}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 350}{-20}{$$ -350}
+{187}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 350}{-22}{$$ -350}
+{188}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 350}{-24}{$$ -350}
+{189}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 350}{-26}{$$ -350}
+{190}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 350}{-30}{$$ -350}
+{191}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 350}{-32}{$$ -350}
+{192}{io pronto ad andare.}{}{-4}{$$ -349}{514}{}
+{193}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -349}{644}{}
+{194}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{195}{Se sai far di conto, allora sai che saranno 400 monete}{Se sai far di conto, allora sai che saranno 400 monete}{}{}{}{}
+{196}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 400}{-20}{$$ -400}
+{197}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 400}{-22}{$$ -400}
+{198}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 400}{-24}{$$ -400}
+{199}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 400}{-26}{$$ -400}
+{200}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 400}{-30}{$$ -400}
+{201}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 400}{-32}{$$ -400}
+{202}{È accettabile, partiamo subito.}{}{5}{$$ -399}{514}{}
+{203}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -399}{644}{}
+{204}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{205}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 400}{-20}{$$ -400}
+{206}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 400}{-22}{$$ -400}
+{207}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 400}{-24}{$$ -400}
+{208}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 400}{-26}{$$ -400}
+{209}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 400}{-30}{$$ -400}
+{210}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 400}{-32}{$$ -400}
+{211}{io pronto ad andare.}{}{-4}{$$ -399}{514}{}
+{212}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -399}{644}{}
+{213}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{214}{Se sai far di conto, allora sai che saranno 450 monete}{Se sai far di conto, allora sai che saranno 450 monete}{}{}{}{}
+{215}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 450}{-20}{$$ -450}
+{216}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 450}{-22}{$$ -450}
+{217}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 450}{-24}{$$ -450}
+{218}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 450}{-26}{$$ -450}
+{219}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 450}{-30}{$$ -450}
+{220}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 450}{-32}{$$ -450}
+{221}{È accettabile, partiamo subito.}{}{5}{$$ -449}{514}{}
+{222}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -449}{644}{}
+{223}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{224}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 450}{-20}{$$ -450}
+{225}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 450}{-22}{$$ -450}
+{226}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 450}{-24}{$$ -450}
+{227}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 450}{-26}{$$ -450}
+{228}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 450}{-30}{$$ -450}
+{229}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 450}{-32}{$$ -450}
+{230}{io pronto ad andare.}{}{-4}{$$ -449}{514}{}
+{231}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -449}{644}{}
+{232}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{233}{Se sai far di conto, allora sai che saranno 500 monete}{Se sai far di conto, allora sai che saranno 500 monete}{}{}{}{}
+{234}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 500}{-20}{$$ -500}
+{235}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 500}{-22}{$$ -500}
+{236}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 500}{-24}{$$ -500}
+{237}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 500}{-26}{$$ -500}
+{238}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 500}{-30}{$$ -500}
+{239}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 500}{-32}{$$ -500}
+{240}{È accettabile, partiamo subito.}{}{5}{$$ -499}{514}{}
+{241}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -499}{644}{}
+{242}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{243}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 500}{-20}{$$ -500}
+{244}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 500}{-22}{$$ -500}
+{245}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 500}{-24}{$$ -500}
+{246}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 500}{-26}{$$ -500}
+{247}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 500}{-30}{$$ -500}
+{248}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 500}{-32}{$$ -500}
+{249}{io pronto ad andare.}{}{-4}{$$ -499}{514}{}
+{250}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -499}{644}{}
+{251}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{252}{Se sai far di conto, allora sai che saranno 550 monete}{Se sai far di conto, allora sai che saranno 550 monete}{}{}{}{}
+{253}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 550}{-20}{$$ -550}
+{254}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 550}{-22}{$$ -550}
+{255}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 550}{-24}{$$ -550}
+{256}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 550}{-26}{$$ -550}
+{257}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 550}{-30}{$$ -550}
+{258}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 550}{-32}{$$ -550}
+{259}{È accettabile, partiamo subito.}{}{5}{$$ -549}{514}{}
+{260}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -549}{644}{}
+{261}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{262}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 550}{-20}{$$ -550}
+{263}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 550}{-22}{$$ -550}
+{264}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 550}{-24}{$$ -550}
+{265}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 550}{-26}{$$ -550}
+{266}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 550}{-30}{$$ -550}
+{267}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 550}{-32}{$$ -550}
+{268}{io pronto ad andare.}{}{-4}{$$ -549}{514}{}
+{269}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -549}{644}{}
+{270}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{271}{Se sai far di conto, allora sai che saranno 600 monete}{Se sai far di conto, allora sai che saranno 600 monete}{}{}{}{}
+{272}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 600}{-20}{$$ -600}
+{273}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 600}{-22}{$$ -600}
+{274}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 600}{-24}{$$ -600}
+{275}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 600}{-26}{$$ -600}
+{276}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 600}{-30}{$$ -600}
+{277}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 600}{-32}{$$ -600}
+{278}{È accettabile, partiamo subito.}{}{5}{$$ -599}{514}{}
+{279}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -599}{644}{}
+{280}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{281}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 600}{-20}{$$ -600}
+{282}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 600}{-22}{$$ -600}
+{283}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 600}{-24}{$$ -600}
+{284}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 600}{-26}{$$ -600}
+{285}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 600}{-30}{$$ -600}
+{286}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 600}{-32}{$$ -600}
+{287}{io pronto ad andare.}{}{-4}{$$ -599}{514}{}
+{288}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -599}{644}{}
+{289}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{290}{Se sai far di conto, allora sai che saranno 650 monete}{Se sai far di conto, allora sai che saranno 650 monete}{}{}{}{}
+{291}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 650}{-20}{$$ -650}
+{292}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 650}{-22}{$$ -650}
+{293}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 650}{-24}{$$ -650}
+{294}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 650}{-26}{$$ -650}
+{295}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 650}{-30}{$$ -650}
+{296}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 650}{-32}{$$ -650}
+{297}{È accettabile, partiamo subito.}{}{5}{$$ -649}{514}{}
+{298}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -649}{644}{}
+{299}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{300}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 650}{-20}{$$ -650}
+{301}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 650}{-22}{$$ -650}
+{302}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 650}{-24}{$$ -650}
+{303}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 650}{-26}{$$ -650}
+{304}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 650}{-30}{$$ -650}
+{305}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 650}{-32}{$$ -650}
+{306}{io pronto ad andare.}{}{-4}{$$ -649}{514}{}
+{307}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -649}{644}{}
+{308}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{309}{Se sai far di conto, allora sai che saranno 700 monete}{Se sai far di conto, allora sai che saranno 700 monete}{}{}{}{}
+{310}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 700}{-20}{$$ -700}
+{311}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 700}{-22}{$$ -700}
+{312}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 700}{-24}{$$ -700}
+{313}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 700}{-26}{$$ -700}
+{314}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 700}{-30}{$$ -700}
+{315}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 700}{-32}{$$ -700}
+{316}{È accettabile, partiamo subito.}{}{5}{$$ -699}{514}{}
+{317}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -699}{644}{}
+{318}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{319}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 700}{-20}{$$ -700}
+{320}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 700}{-22}{$$ -700}
+{321}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 700}{-24}{$$ -700}
+{322}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 700}{-26}{$$ -700}
+{323}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 700}{-30}{$$ -700}
+{324}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 700}{-32}{$$ -700}
+{325}{io pronto ad andare.}{}{-4}{$$ -699}{514}{}
+{326}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -699}{644}{}
+{327}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{328}{Se sai far di conto, allora sai che saranno 750 monete}{Se sai far di conto, allora sai che saranno 750 monete}{}{}{}{}
+{329}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 750}{-20}{$$ -750}
+{330}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 750}{-22}{$$ -750}
+{331}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 750}{-24}{$$ -750}
+{332}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 750}{-26}{$$ -750}
+{333}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 750}{-30}{$$ -750}
+{334}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 750}{-32}{$$ -750}
+{335}{È accettabile, partiamo subito.}{}{5}{$$ -749}{514}{}
+{336}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -749}{644}{}
+{337}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{338}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 750}{-20}{$$ -750}
+{339}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 750}{-22}{$$ -750}
+{340}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 750}{-24}{$$ -750}
+{341}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 750}{-26}{$$ -750}
+{342}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 750}{-30}{$$ -750}
+{343}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 750}{-32}{$$ -750}
+{344}{io pronto ad andare.}{}{-4}{$$ -749}{514}{}
+{345}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -749}{644}{}
+{346}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{347}{Se sai far di conto, allora sai che saranno 800 monete}{Se sai far di conto, allora sai che saranno 800 monete}{}{}{}{}
+{348}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 800}{-20}{$$ -800}
+{349}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 800}{-22}{$$ -800}
+{350}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 800}{-24}{$$ -800}
+{351}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 800}{-26}{$$ -800}
+{352}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 800}{-30}{$$ -800}
+{353}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 800}{-32}{$$ -800}
+{354}{È accettabile, partiamo subito.}{}{5}{$$ -799}{514}{}
+{355}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -799}{644}{}
+{356}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{357}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 800}{-20}{$$ -800}
+{358}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 800}{-22}{$$ -800}
+{359}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 800}{-24}{$$ -800}
+{360}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 800}{-26}{$$ -800}
+{361}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 800}{-30}{$$ -800}
+{362}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 800}{-32}{$$ -800}
+{363}{io pronto ad andare.}{}{-4}{$$ -799}{514}{}
+{364}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -799}{644}{}
+{365}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{366}{Se sai far di conto, allora sai che saranno 850 monete}{Se sai far di conto, allora sai che saranno 850 monete}{}{}{}{}
+{367}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 850}{-20}{$$ -850}
+{368}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 850}{-22}{$$ -850}
+{369}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 850}{-24}{$$ -850}
+{370}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 850}{-26}{$$ -850}
+{371}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 850}{-30}{$$ -850}
+{372}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 850}{-32}{$$ -850}
+{373}{È accettabile, partiamo subito.}{}{5}{$$ -849}{514}{}
+{374}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -849}{644}{}
+{375}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{376}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 850}{-20}{$$ -850}
+{377}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 850}{-22}{$$ -850}
+{378}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 850}{-24}{$$ -850}
+{379}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 850}{-26}{$$ -850}
+{380}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 850}{-30}{$$ -850}
+{381}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 850}{-32}{$$ -850}
+{382}{io pronto ad andare.}{}{-4}{$$ -849}{514}{}
+{383}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -849}{644}{}
+{384}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{385}{Se sai far di conto, allora sai che saranno 900 monete}{Se sai far di conto, allora sai che saranno 900 monete}{}{}{}{}
+{386}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 900}{-20}{$$ -900}
+{387}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 900}{-22}{$$ -900}
+{388}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 900}{-24}{$$ -900}
+{389}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 900}{-26}{$$ -900}
+{390}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 900}{-30}{$$ -900}
+{391}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 900}{-32}{$$ -900}
+{392}{È accettabile, partiamo subito.}{}{5}{$$ -899}{514}{}
+{393}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -899}{644}{}
+{394}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{395}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 900}{-20}{$$ -900}
+{396}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 900}{-22}{$$ -900}
+{397}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 900}{-24}{$$ -900}
+{398}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 900}{-26}{$$ -900}
+{399}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 900}{-30}{$$ -900}
+{400}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 900}{-32}{$$ -900}
+{401}{io pronto ad andare.}{}{-4}{$$ -899}{514}{}
+{402}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -899}{644}{}
+{403}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{404}{Se sai far di conto, allora sai che saranno 1000 monete}{Se sai far di conto, allora sai che saranno 1000 monete}{}{}{}{}
+{405}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 1000}{-20}{$$ -1000}
+{406}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 1000}{-22}{$$ -1000}
+{407}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 1000}{-24}{$$ -1000}
+{408}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 1000}{-26}{$$ -1000}
+{409}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 1000}{-30}{$$ -1000}
+{410}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 1000}{-32}{$$ -1000}
+{411}{È accettabile, partiamo subito.}{}{5}{$$ -999}{514}{}
+{412}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -999}{644}{}
+{413}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{414}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 1000}{-20}{$$ -1000}
+{415}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 1000}{-22}{$$ -1000}
+{416}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 1000}{-24}{$$ -1000}
+{417}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 1000}{-26}{$$ -1000}
+{418}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 1000}{-30}{$$ -1000}
+{419}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 1000}{-32}{$$ -1000}
+{420}{io pronto ad andare.}{}{-4}{$$ -999}{514}{}
+{421}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -999}{644}{}
+{422}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{423}{Se sai far di conto, allora sai che saranno 1100 monete}{Se sai far di conto, allora sai che saranno 1100 monete}{}{}{}{}
+{424}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 1100}{-20}{$$ -1100}
+{425}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 1100}{-22}{$$ -1100}
+{426}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 1100}{-24}{$$ -1100}
+{427}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 1100}{-26}{$$ -1100}
+{428}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 1100}{-30}{$$ -1100}
+{429}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 1100}{-32}{$$ -1100}
+{430}{È accettabile, partiamo subito.}{}{5}{$$ -1099}{514}{}
+{431}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -1099}{644}{}
+{432}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{433}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 1100}{-20}{$$ -1100}
+{434}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 1100}{-22}{$$ -1100}
+{435}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 1100}{-24}{$$ -1100}
+{436}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 1100}{-26}{$$ -1100}
+{437}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 1100}{-30}{$$ -1100}
+{438}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 1100}{-32}{$$ -1100}
+{439}{io pronto ad andare.}{}{-4}{$$ -1099}{514}{}
+{440}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -1099}{644}{}
+{441}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{442}{Se sai far di conto, allora sai che saranno 1200 monete}{Se sai far di conto, allora sai che saranno 1200 monete}{}{}{}{}
+{443}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 1200}{-20}{$$ -1200}
+{444}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 1200}{-22}{$$ -1200}
+{445}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 1200}{-24}{$$ -1200}
+{446}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 1200}{-26}{$$ -1200}
+{447}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 1200}{-30}{$$ -1200}
+{448}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 1200}{-32}{$$ -1200}
+{449}{È accettabile, partiamo subito.}{}{5}{$$ -1199}{514}{}
+{450}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -1199}{644}{}
+{451}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{452}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 1200}{-20}{$$ -1200}
+{453}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 1200}{-22}{$$ -1200}
+{454}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 1200}{-24}{$$ -1200}
+{455}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 1200}{-26}{$$ -1200}
+{456}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 1200}{-30}{$$ -1200}
+{457}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 1200}{-32}{$$ -1200}
+{458}{io pronto ad andare.}{}{-4}{$$ -1199}{514}{}
+{459}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -1199}{644}{}
+{460}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{461}{Se sai far di conto, allora sai che saranno 1300 monete}{Se sai far di conto, allora sai che saranno 1300 monete}{}{}{}{}
+{462}{Sono pronto ad andare a Tarant.}{}{5}{gv 1036 1,$$ 1300}{-20}{$$ -1300}
+{463}{Sono pronto ad andare ad Ashbury.}{}{5}{gv 1036 2,$$ 1300}{-22}{$$ -1300}
+{464}{Sono pronto ad andare a Radice Nera.}{}{5}{gv 1036 3,$$ 1300}{-24}{$$ -1300}
+{465}{Sono pronto ad andare a Caladon.}{}{5}{gv 1036 4,$$ 1300}{-26}{$$ -1300}
+{466}{Sono pronto ad andare all'Isola dei Mezzogre.}{}{5}{gv 1036 6,$$ 1300}{-30}{$$-1300}
+{467}{Sono pronto ad andare all'Isola della Disperazione.}{}{5}{gv 1036 7,$$ 1300}{-32}{$$ -1300}
+{468}{È accettabile, partiamo subito.}{}{5}{$$ -1299}{514}{}
+{469}{Non ho abbastanza denaro per il passaggio.}{}{5}{$$ -1299}{644}{}
+{470}{Tornerò quando sarò pronto a partire.}{}{5}{}{0}{}
+{471}{io andare a tarant.}{}{-4}{gv 1036 1,$$ 1300}{-20}{$$ -1300}
+{472}{io andare ad asshhhberry.}{}{-4}{gv 1036 2,$$ 1300}{-22}{$$ -1300}
+{473}{io tornare a wroot.}{}{-4}{gv 1036 3,$$ 1300}{-24}{$$ -1300}
+{474}{io andare a cawedon.}{}{-4}{gv 1036 4,$$ 1300}{-26}{$$ -1300}
+{475}{Io va I-zola Mezz-ork.}{}{-4}{gv 1036 6,$$ 1300}{-30}{$$ -1300}
+{476}{io andare all'eyele della dispear.}{}{-4}{gv 1036 7,$$ 1300}{-32}{$$ -1300}
+{477}{io pronto ad andare.}{}{-4}{$$ -1299}{514}{}
+{478}{io non avere soldi, io volere andare su pecore.}{}{-4}{$$ -1299}{644}{}
+{479}{io essere di nuovo qui.}{}{-4}{}{0}{}
+{480}{Questo è quello che chiedo. Prendere o lasciare... Non è affar mio... Allora, che si fa?}{Questo è quello che chiedo, signorina. Prendere o lasciare... A me non fa differenza...}{}{}{}{}
+{481}{Capisco. ...Qual era il prezzo, hai detto?}{}{5}{}{44}{}
+{482}{F:}{}{5}{}{0}{}
+{483}{Uh... Cuante monete?}{}{-4}{}{44}{}
+{484}{F:}{}{-4}{}{0}{}
+{485}{Avete un certo fare, signore. Forse ci porterete fortuna sul mare. Accetterò 50 a testa... Questa volta... Nemmeno una moneta in meno! È la mia offerta finale, quindi fareste meglio ad accettarla prima che ci ripensi.}{Avete un certo fare, signorina. Forse ci porterete fortuna sul mare. Accetterò 50 a testa... Questa volta... Nemmeno una moneta in meno! È la mia offerta finale, quindi fareste meglio ad accettarla prima che ci ripensi.}{}{}{}{}
+{486}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 1}{62}{}
+{487}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 2}{81}{}
+{488}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 3}{100}{}
+{489}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 4}{119}{}
+{490}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 5}{138}{}
+{491}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 6}{157}{}
+{492}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 7}{176}{}
+{493}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 8}{195}{}
+{494}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 9}{214}{}
+{495}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 10}{233}{}
+{496}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 11}{252}{}
+{497}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 12}{271}{}
+{498}{È un ottimo affare, Capitano. Non ve ne pentirete!}{}{5}{gv 1035 13}{290}{}
+{499}{F:}{}{5}{}{0}{}
+{500}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 1}{62}{}
+{501}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 2}{81}{}
+{502}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 3}{100}{}
+{503}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 4}{119}{}
+{504}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 5}{138}{}
+{505}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 6}{157}{}
+{506}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 7}{176}{}
+{507}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 8}{195}{}
+{508}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 9}{214}{}
+{509}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 10}{233}{}
+{510}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 11}{252}{}
+{511}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 12}{271}{}
+{512}{capitano furbo. noi fare buon affare ora!}{}{-4}{gv 1035 13}{290}{}
+{513}{F:}{}{-4}{}{0}{}
+{514}{Augh! Non hai i soldi per il passaggio! Se perdo la marea per colpa tua che mi fai perdere tempo... te la farò pagare... Puoi contarci! Ora sparisci dalla mia nave!}{Augh! Non hai i soldi per il passaggio! Se perdo la marea per colpa tua che mi fai perdere tempo... te la farò pagare... Puoi contarci! Ora sparisci dalla mia nave!}{}{}{}{re -5}
+{515}{E:}{}{5}{}{0}{}
+{516}{Sparisci dalla mia nave! Non tornare finché non saprai dove vuoi andare.}{Sparisci dalla mia nave! Non tornare finché non saprai dove vuoi andare.}{}{}{}{}
+{517}{Augh! Hai perso il senno? Questa nave non ci va mai, laggiù!}{Augh! Hai perso il senno? Questa nave non ci va mai, laggiù!}{}{}{}{}
+{518}{Ehm... Magari un'altra destinazione...}{}{5}{}{27}{}
+{519}{Puoi dirmi dove si trova Radice Nera?}{}{5}{}{535}{}
+{520}{Bah! Quelle maledette rotaie a vapore hanno fatto sì che la mia nave non servisse più per Ashbury! Quel dannato marchingegno finirà per uccidermi! Segnati le mie parole!}{Bah! Quelle maledette rotaie a vapore hanno fatto sì che la mia nave non servisse più per Ashbury! Quel dannato marchingegno finirà per uccidermi! Segnati le mie parole!}{}{}{}{}
+{521}{Allora forse dovrei fare vela verso un'altra destinazione...}{}{5}{}{27}{}
+{522}{Puoi dirmi dove si trova Ashbury?}{}{5}{}{524}{}
+{523}{E:}{}{1}{}{0}{}
+{524}{Sta proprio lì. [Indica un punto sulla tua mappa.]}{Sta proprio lì. [Indica un punto sulla tua mappa.]}{}{}{}{mm 8}
+{525}{Posso prenotare un passaggio per un'altra destinazione?}{}{5}{}{27}{}
+{526}{E:}{}{1}{}{0}{}
+{527}{Thanatos! Da queste parti non troverai nessuno abbastanza folle da portarti fin laggiù! Prova a Radice Nera. Quel posto è pieno di disperati senza cervello!}{Thanatos! Da queste parti non troverai nessuno abbastanza folle da portarti fin laggiù! Prova a Radice Nera. Quel posto è pieno di disperati senza cervello!}{}{}{}{}
+{529}{Allora posso prenotare un passaggio per un'altra destinazione?}{}{5}{}{27}{}
+{530}{Uh... Io sale su barca?}{}{-4}{}{608}{}
+{531}{E:}{}{1}{}{0}{}
+{532}{Certamente. Fammi dare un'occhiata alla tua mappa...}{Certamente. Fammi dare un'occhiata alla tua mappa...}{}{}{}{}
+{533}{[Mostragli la tua mappa]}{}{5}{}{535}{}
+{534}{F:}{}{1}{}{0}{}
+{535}{Eccola lì. [Indica un punto sulla tua mappa.]}{Eccola lì. [Indica un punto sulla tua mappa.]}{}{}{}{mm 3}
+{536}{Potrei avere un passaggio per un altro posto?}{}{5}{}{27}{}
+{537}{E:}{}{1}{}{0}{}
+{538}{Thanatos? Hai perso il senno? Questa nave non ci andrà mai!}{Thanatos? Hai perso il senno? Questa nave non ci andrà mai!}{}{}{}{}
+{539}{Allora posso prenotare un passaggio per un'altra destinazione?}{}{5}{}{27}{}
+{540}{Uh... Io sale su barca?}{}{-4}{}{608}{}
+{541}{E:}{}{1}{}{0}{}
+{542}{L'Isola della Disperazione? Se hai un briciolo di sale in zucca, eviterai di mettere piede su quello scoglio!}{L'Isola della Disperazione? Se hai un briciolo di sale in zucca, eviterai di mettere piede su quello scoglio!}{}{}{}{}
+{543}{Perché? Che specie di luogo è?}{}{5}{}{545}{}
+{544}{E:}{}{1}{}{0}{}
+{545}{Dicono che nessuno abbia mai lasciato l'Isola restando vivo. I corpi di chi ci ha provato vengono trascinati a riva dalla marea del mattino...}{Dicono che nessuno abbia mai lasciato l'Isola restando vivo. I corpi di chi ci ha provato vengono trascinati a riva dalla marea del mattino...}{}{}{}{}
+{546}{Oh cielo... Posso prenotare un passaggio per un'altra destinazione, allora?}{}{5}{}{27}{}
+{547}{Devo assolutamente raggiungere l'isola.}{}{5}{}{647}{}
+{548}{Sbrigati! Non posso aspettare qui tutto il giorno mentre te ne stai lì impalato a guardare a bocca aperta!}{Sbrigati! Non posso aspettare qui tutto il giorno mentre te ne stai lì impalato a guardare a bocca aperta!}{}{}{}{}
+{549}{Desidero prenotare un passaggio a bordo della tua nave.}{}{5}{}{555}{}
+{550}{Ho bisogno che qualcuno mi porti all'Isola della Disperazione.}{}{5}{lf8 0, ss 5, ss -6}{542}{}
+{551}{Ho bisogno che qualcuno mi porti all'Isola della Disperazione.}{}{5}{lf8 1, ss 5, ss -6}{654}{}
+{552}{Ho bisogno che qualcuno mi porti a Thanatos.}{}{5}{lf3 0, ss 17, ss -17, gf2037 1}{527}{}
+{553}{Ho bisogno che qualcuno mi porti a Thanatos.}{}{5}{lf3 1, ss 17, ss -17, gf2037 1}{538}{}
+{554}{Ho bisogno che qualcuno mi porti a Caladon.}{}{5}{lf4 0, ss 12, ss -12}{555}{}
+{555}{Non ho tempo per te! Bisogna scaricare la nave e sei d'intralcio. Torna più tardi.}{Non ho tempo per te! Bisogna scaricare la nave e sei d'intralcio. Torna più tardi.}{}{}{}{}
+{556}{E:}{}{1}{}{0}{}
+{557}{S:}{}{1}{}{0}{re 2}
+{558}{I:}{}{1}{}{0}{re -5}
+{559}{Già, proprio così... Hai avuto occasione di ammirare quella grande bestia di ferro... il treno?}{Già, proprio così... Hai avuto occasione di ammirare quella grande bestia di ferro... il treno?}{}{}{}{}
+{560}{Sì. È davvero una meraviglia della meccanica moderna.}{}{5}{}{566}{}
+{561}{Sì. Ma ho trascorso la maggior parte del tempo al Wellington.}{}{5}{}{575}{}
+{562}{No, non ne ho avuto il tempo. Ho sentito dire che è un ottimo mezzo di trasporto.}{}{5}{}{571}{}
+{563}{Sì. Io vedere. Molto grande! ...Anche rumoroso!}{}{-4}{}{566}{}
+{564}{No. Io no visto treno. Loro dice buono per viagiare.}{}{-4}{}{571}{}
+{565}{E:}{}{1}{}{0}{}
+{566}{Lo è eccome. Lo è eccome. Eppure, non può offrire il senso d'avventura che dà il navigare in mare aperto. Almeno non per me.}{Lo è eccome. Lo è eccome. Eppure, non può offrire il senso d'avventura che dà il navigare in mare aperto. Almeno non per me.}{}{}{}{}
+{567}{Ma offre alle masse un viaggio sicuro e comodo.}{}{5}{}{571}{}
+{568}{Sono pienamente d'accordo. Posso prenotare un passaggio con te?}{}{5}{}{27}{}
+{569}{Sì... Io salire su barca?}{}{-4}{}{608}{}
+{570}{E:}{}{1}{}{0}{}
+{571}{Finché non ci sono maghi nei paraggi... No. Secondo me viaggiare per mare è il modo migliore per coprire grandi distanze.}{Finché non ci sono maghi nei paraggi... No. Secondo me viaggiare per mare è il modo migliore per coprire grandi distanze.}{}{}{}{}
+{572}{Capisco il tuo punto di vista. Posso prenotare un passaggio con te?}{}{5}{}{27}{}
+{573}{E:}{}{1}{}{0}{}
+{574}{Sì... Io salire su barca?}{}{-4}{}{608}{}
+{575}{Vedo che sei uno che apprezza le cose raffinate che la vita ha da offrire...}{Vedo che sei uno che apprezza le cose raffinate che la vita ha da offrire...}{}{}{}{}
+{576}{Proprio così... Posso prenotare un passaggio a bordo della tua nave?}{}{5}{}{27}{}
+{577}{E:}{}{1}{}{0}{}
+{578}{Ashbury... È un posto piuttosto tranquillo. Probabilmente il luogo più interessante dell'intera zona è il castello infestato.}{Ashbury... È un posto piuttosto tranquillo. Probabilmente il luogo più interessante dell'intera zona è il castello infestato.}{}{}{}{}
+{579}{Un castello infestato? Dove si trova?}{}{5}{}{584}{}
+{580}{Sì. È stata una bella esperienza. Posso prenotare un passaggio?}{}{5}{}{27}{}
+{581}{Dove sta quello?}{}{-4}{}{584}{}
+{582}{Sì... Io salire su barca?}{}{-4}{}{608}{}
+{583}{E:}{}{1}{}{0}{}
+{584}{Chiedi in giro in città. Ti sapranno indicare la strada.}{Chiedi in giro in città. Ti sapranno indicare la strada.}{}{}{}{}
+{585}{Magari più tardi. Sto cercando un passaggio a bordo di una nave.}{}{5}{}{27}{}
+{586}{E:}{}{1}{}{0}{}
+{587}{Sì... Io salire su barca?}{}{-4}{}{608}{}
+{588}{Eccome se lo sono. Non troverai mai una nave migliore di una costruita qui a Radice Nera. ...Perbacco, proprio questa nave è stata costruita a Radice Nera. Non ho mai navigato su un vascello migliore...}{Eccome se lo sono. Non troverai mai una nave migliore di una costruita qui a Radice Nera. ...Perbacco, proprio questa nave è stata costruita a Radice Nera. Non ho mai navigato su un vascello migliore...}{}{}{}{}
+{589}{Sembra davvero molto solida. Posso prenotare un passaggio a bordo?}{}{5}{}{27}{}
+{590}{E:}{}{1}{}{0}{}
+{591}{Sembra piuttosto nuova. L'avete da molto tempo?}{}{5}{re -80}{592}{re +5}
+{592}{Solca i mari da quasi 8 anni. Faccio del mio meglio per tenerla in perfetto ordine. Hai un buon occhio, per averne notato la qualità.}{Solca i mari da quasi 8 anni. Faccio del mio meglio per tenerla in perfetto ordine. Hai un buon occhio, per averne notato la qualità.}{}{}{}{}
+{593}{Avete fatto un buon lavoro con lei. Posso prenotare un passaggio?}{}{5}{}{27}{}
+{594}{E:}{}{1}{}{0}{}
+{595}{I più vengono per il tempio. La religione Panarii ha sede qui.}{I più vengono per il tempio. La religione Panarii ha sede qui.}{}{}{}{}
+{596}{Sì. Immagino che vediate molti pellegrini.}{}{5}{}{599}{}
+{597}{Uh uh... Tu porta tanti pelegrini lì?}{}{-4}{}{599}{}
+{598}{E:}{}{1}{}{0}{}
+{599}{Pellegrini... Non molti di questi tempi. Ma credo ci siano parecchi sciocchi che vogliono solo restare a bocca aperta davanti al suo splendore.}{Pellegrini... Non molti di questi tempi. Ma credo ci siano parecchi sciocchi che vogliono solo restare a bocca aperta davanti al suo splendore.}{}{}{}{}
+{600}{Immagino che tu non sia un seguace devoto?}{}{5}{}{603}{}
+{601}{Sì... è carina. Tu non piace panarii?}{}{-4}{}{603}{}
+{602}{E:}{}{1}{}{0}{}
+{603}{Il mare... è lui la mia dea. Ha tutto ciò di cui un uomo ha bisogno. I Panarii [fa una pausa e sputa fuoribordo] non hanno nulla da offrire a un uomo come me...}{Il mare... è lui la mia dea. Ha tutto ciò di cui un uomo ha bisogno. I Panarii [fa una pausa e sputa fuoribordo] non hanno nulla da offrire a un uomo come me...}{}{}{}{}
+{604}{Capisco il tuo punto di vista. Posso prenotare un passaggio con te?}{}{5}{}{27}{}
+{605}{Peccato... Posso prenotare un passaggio a bordo del vostro vascello?}{}{5}{}{27}{}
+{606}{Sì... Io salire su barca?}{}{-4}{}{608}{}
+{607}{E:}{}{1}{}{0}{}
+{608}{No, no. Temo di non poterti portare così, tanto per fare. Solo i passeggeri paganti possono salire sulla mia bella nave.}{No, no. Temo di non poterti portare così, tanto per fare. Solo i passeggeri paganti possono salire sulla mia bella nave.}{}{}{}{}
+{609}{Io paga!}{}{-4}{ss-4}{619}{}
+{610}{Io paga!}{}{-4}{ss7, ss-11}{619}{}
+{611}{Io paga!}{1}{-4}{ss5, ss-6}{621}{}
+{612}{Io paga!}{0}{-4}{ss5, ss-6}{-37}{}
+{613}{Io paga!}{0}{-4}{ss12, lf4 0}{-37}{}
+{614}{Io paga!}{1}{-4}{ss12, ss-12, lf4 0}{621}{ss 13}
+{615}{Io paga!}{1}{-4}{ss13, lf4 0}{621}{}
+{616}{Io paga!}{}{-4}{lf 6 0, qa1143 2}{621}{}
+{617}{Io paga!}{}{-4}{ss13, lf4 1}{695}{}
+{618}{E:}{}{1}{}{0}{}
+{619}{Oh! Adesso ti capisco... [povero sempliciotto] ...Temo proprio di no...}{Oh! Adesso ti capisco... [che donna stupida!] ...Temo proprio di no...}{}{}{}{}
+{620}{E:}{}{1}{}{0}{}
+{621}{Oh! Adesso ti capisco... [povero sempliciotto] Vuoi pagare il tuo passaggio a bordo! ...Beh... Sembri bello robusto. Immagino che tu possa lavorare per pagarti il viaggio. Parto per Caladon proprio con questa marea. Ti lascerò guadagnarti il passaggio lavorando, se puoi partire subito.}{Oh! Adesso ti capisco... [che donna stupida!] Vuoi pagare il tuo passaggio a bordo! ...Beh... Sembri bella robusta e, se non ricordo male, al cuoco serve una sguattera in cambusa. Immagino che persino una zucca vuota come te sappia lavare pentole e padelle... [esita] E va bene, puoi lavorare per pagarti il viaggio. Parto per Caladon proprio con questa marea. Puoi partire subito?}{}{}{}{}
+{622}{Uh... Va bene. Io va su barca ora.}{1}{-4}{ss13}{-26}{}
+{623}{Uh... Va bene. Io va su barca ora.}{0}{-4}{ss13}{-26}{}
+{624}{Uh... Io va su barca ora.}{0}{-4}{ss12, ss-12}{665}{ss 13}
+{625}{Uh... Io va I-zola Mezz-ork?}{}{-4}{lf 6 0, qa1143 2}{637}{}
+{626}{Uh... Io va I-zola della Disperasione?}{}{-4}{ss5, ss-6, lf8 0}{640}{}
+{627}{Uh... Io va I-zola della Disperasione?}{}{-4}{ss5, ss-6, lf8 1}{654}{}
+{628}{Uh... Io va Radise Nera?}{}{-4}{lf3 0}{700}{}
+{629}{Oh! Adesso ti capisco... [povero sempliciotto] Vuoi pagare il tuo passaggio a bordo! ...Beh... Sembri bello robusto. Immagino che tu possa lavorare per pagarti il viaggio. Parto per Caladon proprio con questa marea. Ti lascerò guadagnarti il passaggio lavorando, se puoi partire subito.}{Oh! Adesso ti capisco... Vuoi pagare il tuo passaggio a bordo! ...Beh... Hai proprio un bel, ehm... fisico. Magari potresti "lavorare" per pagarti il viaggio, se capisci cosa intendo. Parto per Caladon proprio con questa marea. Ti lascerò pagare il passaggio occupandoti di me e dei miei uomini. [sembra molto impaziente di mettersi in viaggio] Puoi partire subito?}{}{}{}{}
+{630}{Uh... Va bene. Io va su barca ora.}{1}{-4}{ss13}{-26}{}
+{631}{Uh... Va bene. Io va su barca ora.}{0}{-4}{ss13}{-26}{re +10}
+{632}{Uh... Io va su barca ora.}{0}{-4}{ss12, ss-12}{665}{ss 13, re +10}
+{633}{Uh... Io va I-zola Mezz-ork?}{}{-4}{lf 6 0, qa1143 2}{637}{}
+{634}{Uh... Io va I-zola della Disperasione?}{}{-4}{ss5, ss-6, lf8 0}{640}{}
+{635}{Uh... Io va I-zola della Disperasione?}{}{-4}{ss5, ss-6, lf8 1}{654}{}
+{636}{Uh... Io va Radise Nera?}{}{-4}{lf 3 0}{700}{}
+{637}{Oh! Adesso ti capisco... [povero sempliciotto] Vuoi pagare il tuo passaggio a bordo! ...Beh... Sembri bello robusto. Immagino che tu possa lavorare per pagarti il viaggio. Parto per l'Isola dei Mezzorchi proprio con questa marea. Ti lascerò guadagnarti il passaggio lavorando, se puoi partire subito.}{Oh! Adesso ti capisco... [che donna stupida!] Vuoi pagare il tuo passaggio a bordo! ...Beh... Sembri bella robusta e, se non ricordo male, al cuoco serve una sguattera in cambusa. Immagino che persino una zucca vuota come te sappia lavare pentole e padelle... [esita] E va bene, puoi lavorare per pagarti il viaggio. Parto per l'Isola dei Mezzorchi proprio con questa marea. Puoi partire subito?}{}{}{}{}
+{638}{Uh... Va bene. Io va su barca ora.}{}{-4}{}{-30}{}
+{639}{E:}{}{1}{}{0}{}
+{640}{L'Isola della Disperazione? Nessuno è abbastanza pazzo da andare in quel posto. Nessuno ne torna mai vivo! Allora, vuoi andare a Caladon oppure no?}{L'Isola della Disperazione? Nessuno è abbastanza pazzo da andare in quel posto. Nessuno ne torna mai vivo! Allora, vuoi andare a Caladon oppure no?}{}{}{}{}
+{641}{Uh... Va bene. Io va su barca ora.}{}{-4}{ss13}{-26}{}
+{642}{Io va I-zola della Disperasione!}{}{-4}{ss5, ss-6}{647}{}
+{643}{E:}{}{1}{}{0}{}
+{644}{Se non puoi permetterti la tariffa, beh, allora io non posso permettermi di portarti. Torna quando avrai le monete... Stammi bene.}{Se non puoi permetterti la tariffa, beh, allora io non posso permettermi di portarti. Torna quando avrai le monete... Stammi bene.}{}{}{}{}
+{645}{io pagare io pagare!}{}{-4}{}{608}{}
+{646}{E:}{}{1}{}{0}{}
+{647}{Dovete essere proprio svitato! Beh... provate a cercare ad Ashbury. Magari troverete un altro matto quanto voi. Argh... E adesso smettetela di farmi perdere tempo!}{Dovete essere proprio svitato! Beh... provate a cercare ad Ashbury. Magari troverete un altro matto quanto voi. Argh... E adesso smettetela di farmi perdere tempo!}{}{}{}{}
+{648}{Posso avere un passaggio per Ashbury?}{}{5}{}{520}{}
+{649}{Uh... Tu porta me Ashb'ry?}{}{-4}{}{651}{}
+{650}{E:}{}{1}{}{0}{}
+{651}{Bah! Quelle maledette rotaie a vapore hanno fatto sì che la mia nave non servisse più per Ashbury! Quel dannato marchingegno finirà per uccidermi! Segnati le mie parole!}{Bah! Quelle maledette rotaie a vapore hanno fatto sì che la mia nave non servisse più per Ashbury! Quel dannato marchingegno finirà per uccidermi! Segnati le mie parole!}{}{}{}{}
+{652}{E:}{}{1}{}{0}{}
+{653}{Dove sta Ashb'ry?}{}{-4}{}{698}{}
+{654}{L'Isola della Disperazione? Se hai un briciolo di sale in zucca, eviterai di mettere piede su quello scoglio!}{L'Isola della Disperazione? Se hai un briciolo di sale in zucca, eviterai di mettere piede su quello scoglio!}{}{}{}{}
+{655}{Oh cielo... Posso prenotare un passaggio per un'altra destinazione, allora?}{}{5}{}{27}{}
+{656}{Devo assolutamente raggiungere l'isola.}{}{5}{gf2470 0}{661}{}
+{657}{Devo assolutamente raggiungere l'isola.}{}{5}{gf2470 1}{668}{}
+{658}{Io va I-zola della Disperasione!}{}{-4}{gf2470 0}{661}{}
+{659}{Io va I-zola della Disperasione!}{}{-4}{gf2470 1}{668}{}
+{660}{E:}{}{1}{}{0}{}
+{661}{Va' a parlare con Teach. È il capitano dell'altra nave ormeggiata qui. Sospetto che sia abbastanza folle da rischiare la sua nave... e l'osso del collo!}{Va' a parlare con Teach. È il capitano dell'altra nave ormeggiata qui. Sospetto che sia abbastanza folle da rischiare la sua nave... e l'osso del collo!}{}{}{}{}
+{662}{Grazie, lo farò.}{}{5}{}{0}{}
+{663}{Uh... va bene. Grasie.}{}{-4}{}{0}{}
+{664}{E:}{}{1}{}{0}{}
+{665}{Capite... non è vero? [Parla a voce più alta, gesticolando con le mani] Vi porterò a Caladon. Ma dovrete lavorare per me e la mia ciurma.}{Capite... non è vero? [Parla a voce più alta, gesticolando con le mani] Vi porterò a Caladon. Ma dovrete lavorare per me e la mia ciurma.}{}{}{}{}
+{666}{Uh... Sì. Io lavora. Io sale su barca... ora.}{}{-4}{}{-26}{}
+{667}{F:}{}{1}{}{0}{}
+{668}{Insistente, eh? Il capitan Teach la conosceva, quella rotta. Ora non più. Quel povero disgraziato s'è fatto ammazzare. Che spreco.}{Insistente, eh? Il capitan Teach la conosceva, quella rotta. Ora non più. Quel povero disgraziato s'è fatto ammazzare. Che spreco.}{}{}{}{}
+{669}{Cosa è successo?}{}{5}{}{672}{}
+{670}{Che suceso?}{}{-4}{}{672}{}
+{671}{E:}{}{1}{}{0}{}
+{672}{Non lo so con esattezza. Ho sentito che si è azzuffato con uno straniero per qualche moneta. Teach è un tipo ruvido, badaci bene. Doveva succedere prima o poi. Un vero peccato, se vuoi la mia opinione.}{Non lo so con esattezza. Ho sentito che si è azzuffato con uno straniero per qualche moneta. Teach è un tipo ruvido, badaci bene. Doveva succedere prima o poi. Un vero peccato, se vuoi la mia opinione.}{}{}{}{}
+{673}{C'è qualcun altro che possa portarmi sull'isola?}{}{5}{}{677}{}
+{674}{Devo raggiungere quell'Isola!}{}{5}{}{677}{}
+{675}{Come io arriva a Izola ora?}{}{-4}{}{677}{}
+{676}{E:}{}{1}{}{0}{}
+{677}{Beh... Io e Teach parlavamo spesso... davanti a qualche bicchiere alla taverna. Mi rivelò la rotta, sai. Forse potrei riuscire a portartici. Ma ti costerebbe caro. Ti costerà di sicuro parecchio...}{Beh... Io e Teach parlavamo spesso... davanti a qualche bicchiere alla taverna. Mi rivelò la rotta, sai. Forse potrei riuscire a portartici. Ma ti costerebbe caro. Ti costerà di sicuro parecchio...}{}{}{}{}
+{678}{Quanto?}{}{5}{}{681}{}
+{679}{Quante moneta?}{}{-4}{}{681}{}
+{680}{F:}{}{1}{}{0}{}
+{681}{[Vi guarda attentamente] È una cosa pericolosa quella che mi state chiedendo di fare, signore. Teach è stato l'unico furfante che io ricordi ad avere la stoffa per tornare vivo da quella maledetta Isola...}{[Vi guarda attentamente] È una cosa pericolosa quella che mi state chiedendo di fare, signora. Teach è stato l'unico furfante che io ricordi ad avere la stoffa per tornare vivo da quella maledetta Isola...}{}{}{}{}
+{682}{Quanto?}{}{5}{}{685}{}
+{683}{Quante moneta?}{}{-4}{}{685}{}
+{684}{F:}{}{1}{}{0}{}
+{685}{Rischiare la mia nave, la mia vita e il mio equipaggio... Cinquemila monete. Non una di meno.}{Rischiare la mia nave, la mia vita e il mio equipaggio... Cinquemila monete. Non una di meno.}{}{}{}{}
+{686}{È assurdo!}{}{5}{}{691}{}
+{687}{Che pirateria! E va bene! Ecco. Mettiamoci in viaggio!}{}{5}{$$5000}{-32}{$$ -5000}
+{688}{Quello troppo!}{}{-4}{}{691}{}
+{689}{Oh! Cuello tanto... [ci pensa un attimo] va bene. Ecco. Noi va.}{}{-4}{$$5000}{-32}{$$ -5000}
+{690}{F:}{}{1}{}{0}{}
+{691}{Questa è la mia unica offerta. Dubito che ne troverai una migliore. Che ne dici?}{Questa è la mia unica offerta. Dubito che ne troverai una migliore. Che ne dici?}{}{}{}{}
+{692}{D'accordo! Ecco qua. Mettiamoci in viaggio!}{}{5}{$$5000}{-32}{$$ -5000}
+{693}{[Ci pensa per un momento] Va bene. Ecco. Andiamo ora.}{}{-4}{$$5000}{-32}{$$ -5000}
+{694}{F:}{}{1}{}{0}{}
+{695}{Oh! Adesso ti capisco... [povero sempliciotto] Vuoi negoziare il tuo passaggio a bordo! ...Beh... Sembri bello robusto. Immagino che tu possa lavorare per pagarti il viaggio. Parto per Tarant proprio con questa marea. Ti lascerò guadagnarti il passaggio lavorando, se puoi partire subito.}{Oh! Adesso ti capisco... Vuoi negoziare il tuo passaggio a bordo! ...Beh... Hai proprio un bel, ehm... fisico. Magari potresti "lavorare" per pagarti il viaggio, se capisci cosa intendo. Parto per Tarant proprio con questa marea. Ti lascerò pagare il passaggio occupandoti di me e dei miei uomini. Puoi partire subito, ragazza?}{}{}{}{}
+{696}{Uh... Va bene. Io va su barca ora.}{}{-4}{}{-20}{}
+{697}{E:}{}{1}{}{0}{}
+{698}{Sta proprio lì. [Indica un punto sulla tua mappa.]}{Sta proprio lì. [Indica un punto sulla tua mappa.]}{}{}{}{mm 8}
+{699}{E:}{}{1}{}{0}{}
+{700}{Augh! Hai perso il senno? Questa nave non ci va mai, laggiù!}{Augh! Hai perso il senno? Questa nave non ci va mai, laggiù!}{}{}{}{}
+{701}{Dove sta Radise Nera?}{}{-4}{}{703}{}
+{702}{E:}{}{1}{}{0}{}
+{703}{Eccola lì. [Indica un punto sulla tua mappa.]}{Eccola lì. [Indica un punto sulla tua mappa.]}{}{}{}{mm 3}
+{704}{E:}{}{1}{}{0}{}
+{705}{Argh... La marea è propizia. Sei pronto a salpare?}{Argh... La marea è propizia. Sei pronto a salpare?}{}{}{}{}
+{706}{Sì, sono pronto.}{}{5}{lf6 1}{-26}{}
+{707}{Sì, sono pronto.}{}{5}{lf15 1}{-22}{}
+{708}{Uh... Sì. Noi va ora.}{}{-4}{lf6 1}{-26}{}
+{709}{Uh... Sì. Noi va ora.}{}{-4}{lf15 1}{-22}{}
+{710}{F:}{}{1}{}{0}{}
+{711}{Argh... Sto giusto facendo rotta da quelle parti. Stesse condizioni dell'ultimo viaggio... Che ne dici?}{Argh... Sto giusto facendo rotta da quelle parti. Stesse condizioni dell'ultimo viaggio... Che ne dici?}{}{}{}{}
+{712}{Uh... Va bene. Io va su barca ora.}{}{-4}{}{-20}{}
+{713}{F:}{}{1}{}{0}{}

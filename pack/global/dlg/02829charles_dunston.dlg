@@ -1,0 +1,61 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saluti, signore. Posso chiedervi chi siete?}{}{5}{me 0, re 41}{35}{}
+{3}{Salve, signor Dunston. Posso disturbarvi per un momento?}{}{5}{me 1, re 41}{39}{}
+{4}{Signore! Ci siamo incontrati appena adesso! Dove sono le vostre buone maniere?}{}{5}{me 0, re -40}{11}{}
+{5}{Signor Dunston! Ho fatto qualcosa per offendervi?}{}{5}{me 1, re -40}{11}{}
+{6}{Ciao! Chi essere tu?}{}{-4}{me 0}{35}{}
+{7}{Ciao Chucky! Posso farti qualche domanda?}{}{-4}{me 1}{39}{}
+{8}{E:}{}{-4}{}{0}{}
+{11}{Normalmente tengo per me le mie opinioni su queste questioni, ma non posso farci niente... siete uno degli individui più sgradevoli su cui abbia mai posato gli occhi. Per favore! Credo sarebbe meglio che mi lasciaste in pace!}{Normalmente tengo per me le mie opinioni su queste questioni, ma non posso farci niente... siete uno degli individui più sgradevoli su cui abbia mai posato gli occhi. Per favore! Credo sarebbe meglio che mi lasciaste in pace!}{}{}{}{}
+{12}{Come prego? Forse fareste meglio a riconsiderare le vostre parole, signore...}{}{5}{ch 12}{30}{}
+{13}{Signore! Troveremo senz'altro un modo per lasciarci tutto alle spalle...}{}{5}{me 0}{25}{re +15}
+{14}{Signor Dunston! Non c'è modo che possiate sorvolare sulle nostre differenze...?}{}{5}{me 1}{25}{re +15}
+{15}{Un'altra parola del genere e assaggerete il pavimento, cretino...}{}{5}{}{}{co, fl 23}
+{16}{E:}{}{5}{}{0}{}
+{18}{Mi dispiace... ho sentito bene, signore? Non credo che vi godrete particolarmente il genere di guai che troverete qui, amico. Vi suggerisco di frenare la lingua...}{Mi dispiace... ho sentito bene? Non credo che vi godrete particolarmente il genere di guai che troverete qui, signora. Vi suggerisco di frenare la lingua...}{}{}{}{}
+{19}{Forse ho passato un po' il segno. Le porgo le mie scuse...}{}{5}{}{25}{re +15}
+{20}{L'unico guaio che prevedo è trovare un posto dove sbarazzarmi del vostro cadavere...}{}{5}{}{}{co, fl 23}
+{21}{E:}{}{5}{}{0}{}
+{23}{Benissimo. Ve la siete cercata...}{Benissimo. Ve la siete cercata...}{}{}{}{}
+{25}{[L'uomo vi rivolge uno sguardo severo, riflettendoci.] Forse potrei dedicarvi un attimo o due del mio tempo. Fate in fretta, però...}{[L'uomo vi rivolge uno sguardo severo, riflettendoci.] Forse potrei dedicarvi un attimo o due del mio tempo. Fate in fretta, però...}{}{}{}{}
+{26}{Grazie, signore. Posso chiedere chi siete?}{}{5}{me 0}{35}{re +5}
+{27}{Ve ne sono grato, signor Dunston. Avete un attimo o due?}{}{5}{me 1}{39}{}
+{28}{E:}{}{5}{}{0}{}
+{30}{[L'uomo sembra colto alla sprovvista dalla vostra educazione, poi si inchina leggermente.] Vedo di aver lasciato che la mia lingua precedesse la mia creanza, buon signore. Vi prego, accettate le mie più umili scuse. Come posso aiutarvi?}{[L'uomo sembra colto alla sprovvista dalla vostra educazione, poi si inchina leggermente.] Vedo di aver lasciato che la mia lingua precedesse la mia creanza, signora. Vi prego, accettate le mie più umili scuse. Come posso aiutarvi?}{}{}{}{}
+{31}{Scuse accettate, signore. Posso chiedere il vostro nome?}{}{5}{me 0}{35}{}
+{32}{Tutto dimenticato. Posso farle qualche domanda?}{}{5}{me 1}{39}{}
+{33}{E:}{}{5}{}{0}{}
+{35}{Sì, naturalmente! Sono Charles Dunston... il direttore dell'Impianto Idrico ed Energetico di Tarant. Piacere di fare la vostra conoscenza...}{Sì, naturalmente! Sono Charles Dunston... il direttore dell'Impianto Idrico ed Energetico di Tarant. Piacere di fare la vostra conoscenza...}{}{}{}{}
+{36}{Anche la tua, signore. Hai un momento?}{}{5}{}{39}{}
+{37}{Salve! Io @PCNAME@! Posso farti alcune domande?}{}{-4}{}{39}{}
+{39}{Certamente...}{Certamente...}{}{}{}{}
+{40}{Cosa fate qui, signor Dunston?}{}{5}{}{50}{}
+{41}{Ho notato che avete sbarrato parti delle fogne. Come mai?}{}{5}{gf2655 1}{55}{}
+{42}{C'è un modo per entrare nelle fogne a dare un'occhiata in giro?}{}{5}{}{65}{}
+{43}{Che fai qui, Chucky?}{}{-4}{}{50}{}
+{44}{Ehm... ho visto il cartello che dice che hai chiuso le fogne. Perché hai fatto quello?}{}{-4}{gf2655 1}{55}{}
+{45}{Magari vado a dare un'occhiata alle fogne, Chuck? Posso? Posso?}{}{-4}{}{65}{}
+{46}{E:}{}{1}{}{0}{}
+{50}{Qui all'impianto? Oh, regoliamo il consumo di energia per la città e ci assicuriamo che i sistemi fognari funzionino correttamente. Tarant è una città tecnologicamente avanzata, signore, ed è un lavoro a tempo pieno mantenere tutto in perfetto funzionamento. E, naturalmente, ci sono stati problemi ultimamente con le vecchie fogne...}{Qui all'impianto? Oh, regoliamo il consumo di energia per la città e ci assicuriamo che i sistemi fognari funzionino correttamente. Tarant è una città tecnologicamente avanzata, signora, ed è un lavoro a tempo pieno mantenere tutto in perfetto funzionamento. E, naturalmente, ci sono stati problemi ultimamente con le vecchie fogne...}{}{}{}{}
+{51}{Di quali problemi si tratta, signor Dunston?}{}{5}{}{55}{}
+{52}{Quali problemi, Chucky?}{}{-4}{}{55}{}
+{53}{E:}{}{1}{}{0}{}
+{55}{Beh, come potete ben immaginare, non c'è mai stato un posto più perfetto per parassiti e creature malvagie di un sistema fognario. Sfortunatamente, è quasi impossibile tenere quei parassiti DENTRO il sistema fognario una volta che vi hanno preso residenza. [Scuote la testa.] C'è scappato qualche morto...}{Beh, come potete ben immaginare, non c'è mai stato un posto più perfetto per parassiti e creature malvagie di un sistema fognario. Sfortunatamente, è quasi impossibile tenere quei parassiti DENTRO il sistema fognario una volta che vi hanno preso residenza. [Scuote la testa.] C'è scappato qualche morto...}{}{}{}{}
+{56}{Mi dispiace sentirlo. Quindi avete sbarrato tutte le fogne?}{}{5}{}{60}{}
+{57}{Male. Allora le hai chiuse tutte?}{}{-4}{}{60}{}
+{58}{E:}{}{1}{}{0}{}
+{60}{No... solo le parti peggiori. Alcune fogne sono ancora aperte sulla strada, sebbene non consiglierei di gironzolare nemmeno in quelle. Le creature non sono le uniche cose che troverete là sotto...}{No... solo le parti peggiori. Alcune fogne sono ancora aperte sulla strada, sebbene non consiglierei di gironzolare nemmeno in quelle. Le creature non sono le uniche cose che troverete là sotto...}{}{}{}{}
+{61}{Capisco. C'è un modo per scendere nelle VECCHIE fogne?}{}{5}{}{65}{}
+{62}{Ehm... magari potrei scendere nelle vecchie fogne?}{}{-4}{}{65}{}
+{63}{E:}{}{1}{}{0}{}
+{65}{[Serra fermamente la mascella.] NO. Nessuno ha il permesso di scendere là sotto se non con il mio consenso. E vi dico fin d'ora che NESSUNO avrà il mio consenso. Questa è la mia ultima parola sulla questione. C'è un solo modo per scendere là sotto, e dovrete passare sopra di me per usarlo.}{[Serra fermamente la mascella.] NO. Nessuno ha il permesso di scendere là sotto se non con il mio consenso. E vi dico fin d'ora che NESSUNO avrà il mio consenso. Questa è la mia ultima parola sulla questione. C'è un solo modo per scendere là sotto, e dovrete passare sopra di me per usarlo.}{}{}{}{}
+{66}{Capisco. Quindi non c'è modo di scendere là se non attraverso qui?}{}{5}{}{75}{}
+{67}{Allora non vedo alcun problema. Vi ammazzerò e scenderò giù...}{}{5}{}{}{co,fl 23}
+{68}{Sei sicuro che non c'è modo di scendere se non attraverso qui?}{}{-4}{}{75}{}
+{69}{Bene! Allora ti ammazzo e scendo giù!}{}{-4}{}{}{co,fl 23}
+{70}{E:}{}{1}{}{0}{}
+{75}{No. Come vi ho detto, per quanto ne sappia abbiamo sigillato tutti gli ingressi alle vecchie fogne quando l'ho ritenuto necessario. Potrebbe esserci un altro modo per entrare, ma se c'è, io non lo conosco.}{No. Come vi ho detto, per quanto ne sappia abbiamo sigillato tutti gli ingressi alle vecchie fogne quando l'ho ritenuto necessario. Potrebbe esserci un altro modo per entrare, ma se c'è, io non lo conosco.}{}{}{}{}
+{76}{Capisco. Beh, allora suppongo che vi trafiggerò e scenderò qui...}{}{5}{}{}{co,fl 23}
+{77}{Peccato. Mi sa che ti ammazzo e scendo adesso!}{}{-4}{}{}{co,fl 23}
+{78}{K:}{}{1}{}{39}{}
+{79}{E:}{}{1}{}{0}{}

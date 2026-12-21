@@ -1,0 +1,161 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve, signore. Posso chiedere il vostro nome?}{}{5}{me0, re 41, lf4 0, qb1138 4, qb1137 4}{35}{}
+{3}{Uh... mi chiedevo chi fossi e cosa facessi qui?}{}{5}{me0, re-40, lf4 0, qb1138 4, qb1137 4}{35}{}
+{4}{Salve di nuovo, David. Posso farti qualche domanda?}{}{5}{me1, re 41, lf4 0, qb1138 4, qb1137 4}{69}{}
+{5}{Hmph! Avevo qualche domanda, David...}{}{5}{me1, re-40, lf4 0, qb1138 4, qb1137 4}{69}{}
+{6}{Non ho ancora capito cosa sta uccidendo i tuoi conigli...}{}{5}{QU1137 2}{93}{}
+{7}{Ho scoperto cosa sta succedendo ai tuoi conigli...}{}{5}{QU1137 3}{97}{}
+{8}{Salve David.}{}{5}{QU1137 4, lf4 0, gf2377 1, qb1138 5}{}{fl 151}
+{9}{Salve di nuovo, David. Posso farti qualche domanda?}{}{5}{lf4 1, gf2377 1}{}{co, fl 143}
+{10}{Non ho ancora trovato una cura per Cynthia...}{}{5}{QU1138 2, ni3605}{152}{}
+{11}{Ho trovato una cura per Cynthia!}{}{5}{qa1138 1, in3605}{156}{}
+{12}{Salve David.}{}{5}{QU1138 4}{166}{}
+{13}{Salve David.}{}{5}{QU1138 6}{}{co, fl 143}
+{14}{Uh... salve. Posso chiederti il nome?}{}{-4}{me0, re 41, lf4 0, qb1138 4, qb1137 4}{35}{}
+{15}{Uh... Come ti chiami?}{}{-4}{me0, re-40, lf4 0, qb1138 4, qb1137 4}{35}{}
+{16}{Uh... Salve David. Posso chiedere qualcosa?}{}{-4}{me1, re 41, lf4 0, qb1138 4, qb1137 4}{69}{}
+{17}{Uh... Posso chiedere qualcosa a David?}{}{-4}{me1, re-40, lf4 0, qb1138 4, qb1137 4}{69}{}
+{18}{Io non so ancora cosa fa male a coniglietto...}{}{-4}{QU1137 2}{93}{}
+{19}{Io trovo cosa fa male a coniglietto...}{}{-4}{QU1137 3}{97}{}
+{20}{Uh... Salve David.}{}{-4}{QU1137 4, lf4 0, gf2377 1}{}{fl 151}
+{21}{Uh... Salve David. Posso chiedere qualcosa?}{}{-4}{lf4 1, gf2377 1}{}{co, fl 143}
+{22}{Io non ho ancora roba per te, ragazzino...}{}{-4}{QU1138 2, ni3605}{152}{}
+{23}{Ho cose per te, ragazzino!}{}{-4}{qa1138 1, in3605}{156}{}
+{24}{Uh... Salve David.}{}{-4}{QU1138 4}{166}{}
+{25}{Uh... Salve David.}{}{-4}{QU1138 6}{}{co, fl 143}
+{26}{E:}{}{1}{}{0}{}
+{35}{Beh, sono David Wit, proprietario di questa fattoria qui.}{Beh, sono David Wit, proprietario di questa fattoria qui.}{}{}{}{lf1 1}
+{36}{Cosa coltivi qui?}{}{5}{}{39}{}
+{37}{Cosa coltivi?}{}{-4}{}{39}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{Heh. In realtà non allevo nulla. Questa è una fattoria di pellicce... allevo conigli. Le mie pellicce sono considerate le pelli più morbide e pregiate di tutta la terra. Troverai i miei prodotti in ogni sorta di sfarzo... nelle finiture dell'abito da ballo di una dama, nella fodera del mantello invernale di un gentiluomo, persino a fasciare la nobiltà appena nata.}{Heh. In realtà non allevo nulla. Questa è una fattoria di pellicce... allevo conigli. Le mie pellicce sono considerate le pelli più morbide e pregiate di tutta la terra. Troverai i miei prodotti in ogni sorta di sfarzo... nelle finiture dell'abito da ballo di una dama, nella fodera del mantello invernale di un gentiluomo, persino a fasciare la nobiltà appena nata.}{}{}{}{}
+{40}{Wow. Sembra che tu te la cavi piuttosto bene.}{}{5}{}{45}{}
+{41}{Pellicce! Ricevi molti contestatori?}{}{5}{}{87}{}
+{42}{Wow. Tu essere ricco?}{}{-4}{}{45}{}
+{43}{Pellicce! Vedi tanti che non piace fare male a coniglietto?}{}{-4}{}{87}{}
+{44}{E:}{}{1}{}{0}{}
+{45}{Sì... me la sono cavata bene per mia figlia e per me stesso. Almeno... lo facevo...}{Sì... me la sono cavata bene per mia figlia e per me stesso. Almeno... lo facevo...}{}{}{}{}
+{46}{Era? Cosa è successo?}{}{5}{}{49}{}
+{47}{Che... successo?}{}{-4}{}{49}{}
+{48}{E:}{}{1}{}{0}{}
+{49}{Qualcosa di molto strano è successo ultimamente. Ogni notte, uno dei miei conigli viene ucciso e parzialmente divorato. I segni indicano una grossa bestia di qualche tipo, ma nessun altro nella zona viene disturbato o ha visto qualcosa di strano. Se sei disponibile, apprezzerei davvero un po' d'aiuto per capirci qualcosa.}{Qualcosa di molto strano è successo ultimamente. Ogni notte, uno dei miei conigli viene ucciso e parzialmente divorato. I segni indicano una grossa bestia di qualche tipo, ma nessun altro nella zona viene disturbato o ha visto qualcosa di strano. Se sei disponibile, apprezzerei davvero un po' d'aiuto per capirci qualcosa.}{}{}{}{QU1137 1}
+{50}{Ci proverò. Da quanto tempo va avanti questa storia?}{}{5}{}{53}{QU1137 2}
+{51}{Io provo. Questo succede da tanto tempo?}{}{-4}{}{53}{QU1137 2}
+{52}{F:}{}{1}{}{0}{}
+{53}{Le uccisioni vanno avanti da quasi un intero ciclo lunare. Se le cose continuano a questo ritmo, sarò rovinato nel giro di altri 2! I conigli si riproducono in fretta... ma non così in fretta!}{Le uccisioni vanno avanti da quasi un intero ciclo lunare. Se le cose continuano a questo ritmo, sarò rovinato nel giro di altri 2! I conigli si riproducono in fretta... ma non così in fretta!}{}{}{}{}
+{54}{Che mi dici di un cane? Possiedi un cane? ...o forse è un lupo?}{}{5}{}{59}{}
+{55}{Vivi qui da solo?}{}{5}{}{65}{}
+{56}{Hai cane? ...o c'è lupo?}{}{-4}{}{59}{}
+{57}{Tu unico qui?}{}{-4}{}{65}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{Non ci sono lupi nel giro di miglia. Non possiedo un cane... ci ho provato prima, troppi problemi a evitare che spaventassero i conigli... però non ne ho mai avuto uno che se li mangiasse...}{Non ci sono lupi nel giro di miglia. Non possiedo un cane... ci ho provato prima, troppi problemi a evitare che spaventassero i conigli... però non ne ho mai avuto uno che se li mangiasse...}{}{}{}{}
+{60}{Qualcun altro vive qui con te?}{}{5}{}{65}{}
+{61}{Hmm... Perplesso. C'è qualcun altro con cui posso parlare?}{}{5}{}{65}{}
+{62}{Tu unico qui?}{}{-4}{}{65}{}
+{63}{Hmm... strano. Me parlare con qualcun altro di questo?}{}{-4}{}{65}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Mia figlia vive con me. Puoi parlarle, se ti va. Le sono mancate un sacco di notti... Sospetto che si sgattaioli fuori per vedere il suo promesso sposo. [fa l'occhiolino] Ahh... essere di nuovo giovani...}{Mia figlia vive con me. Puoi parlarle, se ti va. Le sono mancate un sacco di notti... Sospetto che si sgattaioli fuori per vedere il suo promesso sposo. [fa l'occhiolino] Ahh... essere di nuovo giovani...}{}{}{}{lf3 1}
+{66}{Lasciami parlare con lei. Vedrò se riesco a scoprire qualcos'altro.}{}{5}{}{0}{}
+{67}{Io parlo con lei. Forse vede qualcosa.}{}{-4}{}{0}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Cosa posso fare per voi @pcname@?}{Cosa posso fare per voi @pcname@?}{}{}{}{}
+{70}{Cos'è successo qui alla fattoria?}{}{5}{QB1137 1}{49}{}
+{71}{Con la crescente consapevolezza sociale, ricevi molti contestatori?}{}{5}{lf2 0}{87}{}
+{72}{Qualcun altro vive qui con te?}{}{5}{lf3 0}{65}{}
+{73}{Successo qualcosa qui?}{}{-4}{QB1137 1}{49}{}
+{74}{Vedi tanti che non piace tu fai male a coniglietto?}{}{-4}{lf2 0}{87}{}
+{75}{Tu unico qui?}{}{-4}{lf3 0}{65}{}
+{76}{T:15, 13, 12}{}{1}{}{78}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{79}{Cos'è successo qui alla fattoria?}{}{5}{QB1137 1}{49}{}
+{80}{Con la crescente consapevolezza sociale, ricevi molti contestatori?}{}{5}{lf2 0}{87}{}
+{81}{Qualcun altro vive qui con te?}{}{5}{lf3 0}{65}{}
+{82}{Successo qualcosa qui?}{}{-4}{QB1137 1}{49}{}
+{83}{Vedi tanti che non piace tu fai male a coniglietto?}{}{-4}{lf2 0}{87}{}
+{84}{Tu unico qui?}{}{-4}{lf3 0}{65}{}
+{85}{T:15, 13, 12}{}{1}{}{78}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{So proprio come trattare quei dannati tipi snob... [si batte la pistola custodita nella fondestra all'anca]}{So proprio come trattare quei dannati tipi snob... [si batte la pistola custodita nella fondestra all'anca]}{}{}{}{}
+{88}{Oh cielo...}{}{5}{}{78}{}
+{89}{I:}{}{1}{}{78}{re-5}
+{90}{I miei pensieri esatti...}{}{5}{}{78}{}
+{91}{Uh... Oh!}{}{-4}{}{78}{}
+{92}{Questo buono... a me piace!}{}{-4}{}{78}{}
+{93}{È così frustrante! ...Non riesco proprio a capacitarmi. Se non si scopre presto qualcosa, sarò rovinato...}{È così frustrante! ...Non riesco proprio a capacitarmi. Se non si scopre presto qualcosa, sarò rovinato...}{}{}{}{}
+{94}{Continuerò a cercare. Addio.}{}{5}{}{0}{}
+{95}{Io cerco ancora.}{}{-4}{}{0}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{L'hai fatto? Cosa? Cos'è?}{L'hai fatto? Cosa? Cos'è?}{}{}{}{}
+{98}{Temo che sia tua figlia...}{}{5}{gf2377 0}{103}{}
+{99}{Temo che fosse un lupo mannaro...}{}{5}{gf2377 1}{125}{}
+{100}{Mi dispiace... Era tua figlia...}{}{-4}{gf2377 0}{103}{}
+{101}{Mi dispiace... Era lupo mannaro...}{}{-4}{gf2377 1}{125}{}
+{102}{E:}{}{1}{}{0}{}
+{103}{[incredulo] Mia figlia! Di cosa stai parlando signore?}{[incredulo] Mia figlia! Di cosa stai parlando signora?}{}{}{}{}
+{104}{Mi dispiace dovertele dire... ma è diventata un lupo mannaro.}{}{5}{}{107}{}
+{105}{Lei uh... Uh... Lei un lupo mannaro.}{}{-4}{}{107}{}
+{106}{E:}{}{1}{}{0}{}
+{107}{Un lupo mannaro! Oh no! Non il mio piccolino! Non può essere! Cosa dobbiamo fare?}{Un lupo mannaro! Oh no! Non il mio piccolino! Non può essere! Cosa dobbiamo fare?}{}{}{}{qu1137 4}
+{108}{Probabilmente dovremo ucciderla...}{}{5}{}{110}{}
+{109}{Lei deve morire...}{}{-4}{}{110}{}
+{110}{No! Non farle del male! È tutto ciò che mi è rimasto al mondo, dopo la morte di sua madre... Ti prego! Sei un viaggiatore... Forse hai sentito parlare di una cura?}{No! Non farle del male! È tutto ciò che mi è rimasto al mondo, dopo la morte di sua madre... Ti prego! Sei un viaggiatore... Forse hai sentito parlare di una cura?}{}{}{}{}
+{111}{No. Non l'ho fatto.}{}{5}{}{116}{}
+{112}{No. Non l'ho fatto. Dobbiamo ucciderla prima che faccia del male a qualcuno!}{}{5}{}{116}{}
+{113}{No. Io non so.}{}{-4}{}{116}{}
+{114}{No. Io non so. Lei deve morire! Non fa male a qualcun altro...}{}{-4}{}{116}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Vi prego, signore... nei vostri viaggi, se vi capita di trovare una cura, pensate a noi. Ho sentito che ci sono cure straordinarie nella grande città dei maghi di Tulla. Forse se cercate lì... Ma non fatele del male! Mi assicurerò che sia chiusa a chiave la notte! Lo giuro! Non farà del male a nessuno.}{Vi prego, signora... nei vostri viaggi, se vi capita di trovare una cura, pensate a noi. Ho sentito che ci sono cure straordinarie nella grande città dei maghi di Tulla. Forse se cercate lì... Ma non fatele del male! Mi assicurerò che sia chiusa a chiave la notte! Lo giuro! Non farà del male a nessuno.}{}{}{}{QU1138 1}
+{117}{Non le farò del male. Se mai troverò una cura, tornerò con essa.}{}{5}{}{122}{QU1138 2}
+{118}{È troppo pericoloso! Deve morire!}{}{5}{}{}{co, fl 124}
+{119}{Va bene. Io non faccio male. Se trovo... porto indietro.}{}{-4}{}{122}{QU1138 2}
+{120}{No! Lei farà male a qualcuno! Lei deve morire!}{}{-4}{}{}{co, fl 124}
+{121}{E:}{}{1}{}{0}{}
+{122}{Oh grazie @pcname@! Grazie! Ora mi allontanerò da voi. Devo andare a parlare con Cynthia. Questo sarà molto angosciante per lei. Prego che tu torni presto da noi. Addio.}{Oh grazie @pcname@! Grazie! Ora mi allontanerò da voi. Devo andare a parlare con Cynthia. Questo sarà molto angosciante per lei. Prego che tu torni presto da noi. Addio.}{}{}{}{}
+{123}{E:}{}{1}{}{0}{}
+{124}{Sul mio cadavere!}{Sul mio cadavere!}{}{}{}{}
+{125}{Un lupo mannaro! Oh cielo! Questo spiegherebbe perché nessuno ha mai visto nulla durante il giorno, vero? Spero che tu abbia distrutto la bestia?}{Un lupo mannaro! Oh cielo! Questo spiegherebbe perché nessuno ha mai visto nulla durante il giorno, vero? Spero che tu abbia distrutto la bestia?}{}{}{}{}
+{126}{L'ho fatto. Ma...}{}{5}{}{131}{qu1137 4}
+{127}{L'ho fatto. Non ti darà più fastidio. Devo mettermi in cammino...}{}{5}{}{145}{qu1137 4}
+{128}{Sì. Ma...}{}{-4}{}{131}{qu1137 4}
+{129}{Sì. Non fa più male a coniglietto. Devo andare ora...}{}{-4}{}{145}{qu1137 4}
+{130}{E:}{}{1}{}{0}{}
+{131}{Ma? Ma cosa? [la consapevolezza gli si dipinge sul volto] No! Dimmi che non era lei! Chi era il lupo mannaro?}{Ma? Ma cosa? [la consapevolezza gli si dipinge sul volto] No! Dimmi che non era lei! Chi era il lupo mannaro?}{}{}{}{}
+{132}{Temo che sia come hai supposto. Cynthia era il lupo mannaro...}{}{5}{}{137}{}
+{133}{Quando ho distrutto la bestia, si è trasformata in tua figlia...}{}{5}{}{137}{}
+{134}{Sì. Era tua figlia...}{}{-4}{}{137}{}
+{135}{Ho ucciso lupo mannaro, era tua figlia...}{}{-4}{}{137}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{[completamente distrutto dal dolore] NOOOO! Non può essere! Non il mio piccolino! La mia dolce bambina! [rivolgendo improvvisamente occhi feroci verso di te] Tu! Tu hai ucciso il mio piccolino!}{[completamente distrutto dal dolore] NOOOO! Non può essere! Non il mio piccolino! La mia dolce bambina! [rivolgendo improvvisamente occhi feroci verso di te] Tu! Tu hai ucciso il mio piccolino!}{}{}{}{}
+{138}{Mi dispiace! Non mi ero reso conto che fosse lei...}{}{5}{}{}{fl 144}
+{139}{Era un lupo mannaro! Doveva morire!}{}{5}{}{}{co, fl 143}
+{140}{Mi dispiace! Io non sapevo che era lei...}{}{-4}{}{}{fl 144}
+{141}{Lei lupo mannaro! Lei deve morire!}{}{-4}{}{}{co, fl 143}
+{142}{E:}{}{1}{}{0}{}
+{143}{[chiaramente pazzo di dolore] Hai ucciso il mio piccolino! Hai ucciso il mio piccolino!}{[chiaramente pazzo di dolore] Hai ucciso il mio piccolino! Hai ucciso il mio piccolino!}{}{}{}{}
+{144}{[singhiozzando incontrollabilmente] Lo so... Lo so che non è colpa tua... Come è successo? Ti prego... Vattene! Vattene e basta! Ho bisogno di stare da solo...}{[singhiozzando incontrollabilmente] Lo so... Lo so che non è colpa tua... Come è successo? Ti prego... Vattene! Vattene e basta! Ho bisogno di stare da solo...}{}{}{}{}
+{145}{Così presto? Aspetta! Ecco. Per avermi aiutato, ecco 350 monete. So che non è molto, ma è il minimo che possa fare. Sei stato così utile! Cynthia sarà così felice che i suoi amati conigli siano al sicuro ora! Ti auguro buon viaggio. Grazie @pcname@!}{Così presto? Aspetta! Ecco. Per avermi aiutato, ecco 350 monete. So che non è molto, ma è il minimo che possa fare. Sei stato così utile! Cynthia sarà così felice che i suoi amati conigli siano al sicuro ora! Ti auguro buon viaggio. Grazie @pcname@!}{}{}{}{$$350}
+{146}{Uh... sì... ne sono sicuro che lo sarà. Addio.}{}{5}{}{0}{}
+{147}{Uh... Grazie. Il lupo mannaro non vi darà fastidio. Ma...}{}{5}{}{131}{lf4 1}
+{148}{Uh... sì. Lei essere felice. Uh... Ciao ciao.}{}{-4}{}{0}{}
+{149}{Uh... Grazie. Non fa più male a coniglietto. Ma...}{}{-4}{}{131}{lf4 1}
+{150}{E:}{}{1}{}{0}{}
+{151}{Vattene! So che hai appena fatto quello che ti ho chiesto... ma non ti perdonerò mai per la morte di Cynthia. Vattene da qui @pcname@.}{Vattene! So che hai appena fatto quello che ti ho chiesto... ma non ti perdonerò mai per la morte di Cynthia. Vattene da qui @pcname@.}{}{}{}{}
+{152}{Deve esserci una cura da qualche parte là fuori! Ti prego, continua a cercare @pcname@.}{Deve esserci una cura da qualche parte là fuori! Ti prego, continua a cercare @pcname@.}{}{}{}{}
+{153}{Continuerò a cercare.}{}{5}{}{0}{}
+{154}{Io cerco ancora.}{}{-4}{}{0}{}
+{155}{E:}{}{1}{}{0}{}
+{156}{L'hai trovata? Dove? Dov'era? Lasciami vedere! [Ti prende la pozione.]}{L'hai trovata? Dove? Dov'era? Lasciami vedere! [Ti prende la pozione.]}{}{}{}{in3605, qu1138 4, fp}
+{157}{Era a Tulla, come sospettavi.}{}{5}{}{160}{}
+{158}{A Tulla... come dici tu.}{}{-4}{}{160}{}
+{159}{E:}{}{1}{}{0}{}
+{160}{Le vie della magia non smetteranno mai di stupirmi! Ecco @pcname@. Ho messo da parte del denaro, sperando che tu avessi qualcosa per aiutare la mia Cynthia. Ecco mille monete. Spero che bastino come ricompensa. [Sembra al settimo cielo] Vado a darglielo subito! Addio e grazie ancora!}{Le vie della magia non smetteranno mai di stupirmi! Ecco @pcname@. Ho messo da parte del denaro, sperando che tu avessi qualcosa per aiutare la mia Cynthia. Ecco mille monete. Spero che bastino come ricompensa. [Sembra al settimo cielo] Vado a darglielo subito! Addio e grazie ancora!}{}{}{}{$$1000}
+{161}{È molto generoso! Grazie!}{}{5}{}{0}{}
+{162}{È stato un viaggio difficile. Grazie per la moneta, aiuterà}{}{5}{}{0}{}
+{163}{Wow! Grazie!}{}{-4}{}{0}{}
+{164}{Difficile da avere. Questa moneta aiuta un po'. Grazie.}{}{-4}{}{0}{}
+{165}{E:}{}{1}{}{0}{}
+{166}{Grazie mille per avermi restituito mia figlia @pcname@. C'è qualcosa che possa fare per te?}{Grazie mille per avermi restituito mia figlia @pcname@. C'è qualcosa che possa fare per te?}{}{}{}{}
+{167}{A:}{}{1}{re-80}{78}{re+5}
+{168}{T:15, 13, 12}{}{1}{}{78}{}
+{169}{E:}{}{1}{}{0}{}

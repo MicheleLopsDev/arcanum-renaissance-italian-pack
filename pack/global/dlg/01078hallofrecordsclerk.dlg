@@ -1,0 +1,148 @@
+{1}{Salute, buon signore. Posso esservi utile?}{Salute, signora. Posso esservi utile?}{}{}{}{}
+{2}{Che sorta di posto è questo, di grazia.}{}{5}{lf14 0}{13}{lf14 1}
+{3}{K:}{}{5}{lf14 1}{48}{}
+{4}{Io fame.}{}{-4}{qu1021 0}{0}{fl 115}
+{5}{Cerca T-e-r-w-i-l-l-i-g-e-r.}{}{-4}{qa1021 1,gf1068 1, ss10, ss-10}{116}{lf13 1}
+{6}{G:}{G:}{}{}{}{}
+{7}{Io fame.}{}{-4}{qu1021 0}{0}{fl 115}
+{8}{Uh... Salve.}{}{-4}{lf13 1}{0}{fl 115}
+{9}{Trova T-e-r-w-i-l-l-i-g-e-r. ...per favore.}{}{-4}{qa1021 1,gf1068 1, ss10, ss-10}{116}{}
+{10}{K:}{}{5}{}{48}{}
+{11}{E:}{}{1}{}{0}{}
+{12}{Perdonatemi signore, ma sarebbe meglio se poteste attendere e parlare con me domattina.}{Perdonatemi signora, ma sarebbe meglio se poteste attendere e parlare con me domattina.}{}{}{}{}
+{13}{Questo magnifico luogo è noto come La Sala dei Registri. Ogni genere di conoscenza è custodito in queste sale. È qui che vengono conservati tutti i registri del nostro censimento, così come tomo su tomo di archivi.}{Questo magnifico luogo è noto come La Sala dei Registri. Ogni genere di conoscenza è custodito in queste sale. È qui che vengono conservati tutti i registri del nostro censimento, così come tomo su tomo di archivi.}{}{}{}{}
+{14}{Censimento? Che cos'è un censimento?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
+{15}{Potete dirmi per quanti anni sono stati conservati i censimenti?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
+{16}{Che tipo di informazioni contengono gli archivi?}{}{5}{lf3 0}{36}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{Un censimento è il conteggio ufficiale degli abitanti del continente civilizzato, insieme al valore dei loro beni a fini fiscali.}{Un censimento è il conteggio ufficiale degli abitanti del continente civilizzato, insieme al valore dei loro beni a fini fiscali.}{}{}{}{}
+{19}{Potete dirmi per quanti anni sono stati conservati i censimenti?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
+{20}{Che tipo di informazioni contengono gli archivi?}{}{5}{lf3 0}{36}{}
+{21}{K:}{}{5}{}{48}{}
+{22}{E:}{}{1}{}{0}{}
+{23}{È una sfortunata circostanza che un censimento accurato del continente civilizzato sia stato tenuto solo negli ultimi venti anni. Tuttavia, va notato che per Tarant disponiamo di registri risalenti fino a duecento anni fa.}{È una sfortunata circostanza che un censimento accurato del continente civilizzato sia stato tenuto solo negli ultimi venti anni. Tuttavia, va notato che per Tarant disponiamo di registri risalenti fino a duecento anni fa.}{}{}{}{}
+{24}{Censimento? Che cos'è un censimento?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
+{25}{Che tipo di informazioni contengono gli archivi?}{}{5}{lf3 0}{36}{}
+{26}{Cosa intendete per civilizzato?}{}{5}{ra -1}{30}{}
+{27}{Cosa intendete per civilizzato?}{}{5}{ra 1}{33}{}
+{28}{K:}{}{5}{}{48}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Oh! Ma vi prego di perdonarmi buon signore. Non era mia intenzione offendere. Vi prego di permettermi una spiegazione. I registri del censimento sono tenuti esclusivamente per le città e i regni maggiori. Fino ad oggi, nessuno si è preso la briga di censire la periferia. Vale a dire i villaggi elfici, le orde orchecche e i remoti villaggi di halfling.}{Oh! Ma vi prego di perdonarmi signora. Non era mia intenzione offendere. Vi prego di permettermi una spiegazione. I registri del censimento sono tenuti esclusivamente per le città e i regni maggiori. Fino ad oggi, nessuno si è preso la briga di censire la periferia. Vale a dire i villaggi elfici, le orde orchecche e i remoti villaggi di halfling.}{}{}{}{}
+{31}{K:}{}{5}{}{48}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{I registri del censimento vengono tenuti esclusivamente per le città e i regni più grandi. Ad oggi, nessuno ha tentato di effettuare un censimento delle terre di confine, ovvero villaggi elfici, orde orchesche e remoti villaggi halfling.}{I registri del censimento vengono tenuti esclusivamente per le città e i regni più grandi. Ad oggi, nessuno ha tentato di effettuare un censimento delle terre di confine, ovvero villaggi elfici, orde orchesche e remoti villaggi halfling.}{}{}{}{}
+{34}{K:}{}{5}{}{48}{}
+{35}{E:}{}{1}{}{0}{}
+{36}{Gli archivi contengono una quantità copiosa di informazioni. La maggior parte sotto forma di atti di proprietà e altri documenti legali, ma ci sono anche i giornali.}{Gli archivi contengono una quantità copiosa di informazioni. La maggior parte sotto forma di atti di proprietà e altri documenti legali, ma ci sono anche i giornali.}{}{}{}{}
+{37}{Censimento? Che cos'è un censimento?}{}{-9}{lf1 0}{18}{lf1 1,lf7 1}
+{38}{Potete dirmi per quanti anni sono stati conservati i censimenti?}{}{10}{lf2 0}{23}{lf2 1,lf7 1}
+{39}{Giornali?}{}{5}{}{42}{}
+{40}{K:}{}{5}{}{48}{}
+{41}{E:}{}{1}{}{0}{}
+{42}{Sì. È un'impresa davvero entusiasmante quella che abbiamo intrapreso. Abbiamo archiviato ogni singolo giornale degli ultimi 120 anni. Si sono rivelati una risorsa eccezionale per la ricerca su svariati argomenti, poiché i giornali contengono una miriade di informazioni. Dalle notizie in prima pagina che catturano l'attenzione fino ai necrologi degli ultimi 120 anni, tutto è conservato nei nostri archivi.}{Sì. È un'impresa davvero entusiasmante quella che abbiamo intrapreso. Abbiamo archiviato ogni singolo giornale degli ultimi 120 anni. Si sono rivelati una risorsa eccezionale per la ricerca su svariati argomenti, poiché i giornali contengono una miriade di informazioni. Dalle notizie in prima pagina che catturano l'attenzione fino ai necrologi degli ultimi 120 anni, tutto è conservato nei nostri archivi.}{}{}{}{lf3 1}
+{43}{Sorprendente. Il vostro fabbisogno di spazio d'archivio dev'essere immenso.}{}{5}{}{45}{}
+{44}{E:}{}{1}{}{0}{}
+{45}{Non quanto si potrebbe pensare. Prima che la macchina da stampa automatica venisse inventata trent'anni fa, i giornali venivano stampati solo ogni mese o due.}{Non quanto si potrebbe pensare. Prima che la macchina da stampa automatica venisse inventata trent'anni fa, i giornali venivano stampati solo ogni mese o due.}{}{}{}{}
+{46}{K:}{}{5}{}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Ma certamente, signore, sono al vostro servizio.}{Ma certamente, signora, sono al vostro servizio.}{}{}{}{}
+{49}{Che sorta di posto è questo, di grazia.}{}{5}{lf14 0}{13}{lf14 1}
+{50}{Censimento? Che cos'è un censimento?}{}{-9}{lf1 0,lf14 1}{18}{lf1 1,lf7 1}
+{51}{Potete dirmi per quanti anni sono stati conservati i censimenti?}{}{10}{lf2 0,lf14 1}{23}{lf2 1, lf7 1}
+{52}{Che tipo di informazioni contengono gli archivi?}{}{5}{lf3 0,lf14 1}{36}{lf3 1}
+{53}{È possibile trovare un necrologio per me?}{}{5}{lf12 0,gf1068 1,qa1021 1,lf3 1,lf14 1, ss10, ss-10}{58}{lf12 1}
+{54}{Potete aiutarmi a rintracciare una persona?}{}{5}{lf7 1}{68}{}
+{55}{Vi sono libri conservati nei vostri archivi?}{}{5}{qa1022 1,lf3 1,lf8 0,lf14 1}{63}{lf8 1}
+{56}{Potreste cercare un necrologio per me, per favore?}{}{5}{lf9 1, qb1021 3}{58}{}
+{57}{E:}{}{1}{}{0}{}
+{58}{Questo rientra nelle mie capacità. Volete cortesemente fornirmi il nome del defunto e la data della sua dipartita.}{Questo rientra nelle mie capacità. Volete cortesemente fornirmi il nome del defunto e la data della sua dipartita.}{}{}{}{}
+{59}{Morte?}{}{-9}{}{61}{}
+{60}{Renford A. Terwilliger. È morto il 5.11.1804.}{}{10}{}{93}{lf6 1}
+{61}{In quale data è deceduto il soggetto?}{In quale data è deceduto il soggetto?}{}{}{}{}
+{62}{Oh. Renford A. Terwilliger. È morto il 5.11.1804.}{}{5}{}{93}{lf6 1}
+{63}{Se cercate dei libri, dovreste visitare la Biblioteca di Tarant. Possiedono una vasta collezione.}{Se cercate dei libri, dovreste visitare la Biblioteca di Tarant. Possiedono una vasta collezione.}{}{}{}{}
+{64}{K:}{}{5}{}{48}{}
+{65}{E:}{}{5}{}{0}{}
+{66}{Cercherò di esserle utile. In quale città risiede questa persona?}{Cercherò di esserle utile. In quale città risiede questa persona?}{}{}{}{}
+{67}{Tarant}{}{5}{}{68}{}
+{68}{Posso sapere il nome dell'individuo?}{Posso sapere il nome dell'individuo?}{}{}{}{}
+{69}{Renford A. Terwilliger.}{}{5}{qa1021 1, ss10, ss-10}{74}{lf4 1}
+{70}{Gilbert Bates.}{}{5}{lf10 0,ss2, ss-3}{99}{lf10 1}
+{71}{Cedric Appleby.}{}{5}{lf11 0, gf1069 1}{109}{lf11 1}
+{72}{[Altro.]}{}{5}{}{134}{}
+{73}{Nessuno in particolare. Qualche altra domanda...?}{}{5}{}{48}{}
+{74}{[L'impiegata comincia a consultare i registri]}{[L'impiegata comincia a consultare i registri]}{}{}{}{}
+{75}{[attendi]}{}{5}{lf6 0}{78}{}
+{76}{[attendi]}{}{5}{lf6 1}{91}{}
+{77}{[vattene]}{}{5}{}{0}{lf13 0. Lf9 1}
+{78}{Le mie scuse signore, non sembra esserci alcun individuo con quel nome a Tarant.}{Le mie scuse signora, non sembra esserci alcun individuo con quel nome a Tarant.}{}{}{}{}
+{79}{Sarebbe possibile consultare registri ancora più antichi?}{}{5}{lf4 1,lf2 1, lf5 0}{85}{}
+{80}{Mi è stato detto che si trova a Tarant.}{}{5}{lf4 1}{82}{}
+{81}{Potete cercare in altre date?}{}{5}{lf5 1}{85}{}
+{82}{Purtroppo il censimento non è accurato al cento per cento. Forse sarebbe saggio consultare registri più antichi.}{Purtroppo il censimento non è accurato al cento per cento. Forse sarebbe saggio consultare registri più antichi.}{}{}{}{}
+{83}{K:}{}{5}{}{48}{}
+{84}{Sì. Forse dovremmo.}{}{5}{}{85}{}
+{85}{Sì, signore. Fino a quanto tempo fa desiderate indagare?}{Sì, signora. Fino a quanto tempo fa desiderate indagare?}{}{}{}{lf5 1}
+{86}{5 anni fa}{}{5}{}{74}{}
+{87}{Da 5 a 10 anni fa}{}{5}{}{74}{}
+{88}{Da 10 a 50 anni fa}{}{5}{}{74}{}
+{89}{Da 50 a 100 anni fa}{}{5}{}{74}{lf 6 1}
+{90}{Da 100 a 200 anni fa}{}{5}{}{74}{}
+{91}{Oh! Buone notizie signore! Renford A. Terwilliger, umano... Nato: sconosciuto... Morto: 1804 ....qui a Tarant. Beh! Questo spiegherebbe perché non siamo riusciti a trovarlo in vita a Tarant. Desiderate che recuperi il suo necrologio?}{Oh! Buone notizie signora! Renford A. Terwilliger, umano... Nato: sconosciuto... Morto: 1804 ....qui a Tarant. Beh! Questo spiegherebbe perché non siamo riusciti a trovarlo in vita a Tarant. Desiderate che recuperi il suo necrologio?}{}{}{}{}
+{92}{Sì, per favore.}{}{5}{}{93}{}
+{93}{[L'impiegata comincia a consultare gli archivi]}{[L'impiegata comincia a consultare gli archivi]}{}{}{}{}
+{94}{[attendi]}{}{5}{lf6 1}{96}{}
+{95}{[vattene]}{}{5}{}{0}{lf13 0. Lf9 1}
+{96}{Ah, sì... eccoci qui. Ehm... 5.11.1804 - Renford A. Terwilliger, autore di "T'sen-Ang: Orrore tra gli Elfi Oscuri", è stato trovato morto nella sua casa quest'oggi. La sua morte sembra essere avvenuta in circostanze misteriose. Le autorità richiedono ulteriori indagini. ...Oh cielo, che terribile vicenda.}{Ah, sì... eccoci qui. Ehm... 5.11.1804 - Renford A. Terwilliger, autore di "T'sen-Ang: Orrore tra gli Elfi Oscuri", è stato trovato morto nella sua casa quest'oggi. La sua morte sembra essere avvenuta in circostanze misteriose. Le autorità richiedono ulteriori indagini. ...Oh cielo, che terribile vicenda.}{}{}{}{qu1021 4,qu1022 2,lf9 1, ss11}
+{97}{K:}{}{5}{}{48}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{[L'impiegata vi guarda come se foste pazzi] Ma signore...... chiunque sa chi sia Gilbert Bates.}{[L'impiegata vi guarda come se foste pazzi] Ma signora...... chiunque sa chi sia Gilbert Bates.}{}{}{}{}
+{100}{Chi è lui?}{}{5}{}{103}{}
+{101}{Non lo so.}{}{5}{}{103}{}
+{102}{Non guardatemi in quel modo!}{}{5}{}{106}{}
+{103}{Il signor Bates è l'uomo più ricco del mondo! Ha inventato la macchina a vapore...}{Il signor Bates è l'uomo più ricco del mondo! Ha inventato la macchina a vapore...}{}{}{}{}
+{104}{K:}{}{5}{}{48}{}
+{105}{E:}{}{5}{}{0}{}
+{106}{Le mie più profonde scuse. È solo che mi ha sorpreso. È vero che non sapete davvero chi sia Gilbert Bates?}{Le mie più profonde scuse. È solo che mi ha sorpreso. È vero che non sapete davvero chi sia Gilbert Bates?}{}{}{}{}
+{107}{No.}{}{5}{}{103}{}
+{108}{Lascia stare.}{}{5}{}{0}{}
+{109}{[L'impiegata comincia a consultare i registri]}{[L'impiegata comincia a consultare i registri]}{}{}{}{}
+{110}{[attendi]}{}{5}{}{112}{}
+{111}{[vattene]}{}{5}{}{0}{lf11 0}
+{112}{Oh sì. Eccolo qui signore. ........Questi documenti indicano che Cedric Appleby vive attualmente a Tarant. A quanto pare il signor Appleby gestisce una piccola azienda di macchine a vapore. Oh cielo, non sembra passarsela particolarmente bene, visti i conflitti con la concorrenza di Gilbert Bates. Sembra che il signor Appleby abbia una discreta quantità di debiti insoluti e pessimi rapporti commerciali. Che peccato.}{Oh sì. Eccolo qui signora. ........Questi documenti indicano che Cedric Appleby vive attualmente a Tarant. A quanto pare il signor Appleby gestisce una piccola azienda di macchine a vapore. Oh cielo, non sembra passarsela particolarmente bene, visti i conflitti con la concorrenza di Gilbert Bates. Sembra che il signor Appleby abbia una discreta quantità di debiti insoluti e pessimi rapporti commerciali. Che peccato.}{}{}{}{}
+{113}{K:}{}{5}{}{48}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{La Sala dei Registri non è un posto per voi. Andate avanti.}{La Sala dei Registri non è un posto per voi. Andate avanti.}{}{}{}{}
+{116}{Terwilliger? Temo di aver bisogno di maggiori informazioni per condurre una ricerca approfondita.}{Terwilliger? Temo di aver bisogno di maggiori informazioni per condurre una ricerca approfondita.}{}{}{}{}
+{117}{Lui sepolto nella terra.}{}{-4}{}{118}{}
+{118}{Ah... Conoscete la data approssimativa del suo decesso?}{Ah... Conoscete la data approssimativa del suo decesso?}{}{}{}{}
+{119}{Eh?}{}{-4}{}{120}{}
+{120}{[Ci pensa un momento.] Dei numeri?}{[Ci pensa un momento.] Dei numeri?}{}{}{}{}
+{121}{5-1-1-1-8-0-4}{}{-4}{}{122}{}
+{122}{5.11.1804? Cercherò di rintracciare informazioni tra i necrologi.}{5.11.1804? Cercherò di rintracciare informazioni tra i necrologi.}{}{}{}{}
+{123}{[attendi]}{}{-4}{}{96}{}
+{132}{[vattene]}{}{-4}{}{0}{lf13 0}
+{134}{Mi dispiace, signore. Qual era il nome?}{Mi dispiace, signora. Qual era il nome?}{}{}{}{}
+{135}{Rorry Limes.}{}{5}{gf2111 1, gf2268 1}{154}{}
+{136}{Rorry Limes.}{}{5}{gf2111 0, gf2268 1}{154}{}
+{137}{Rorry Limes.}{}{5}{gf2111 1, gf2268 0}{154}{}
+{138}{Lawrence Brummond.}{}{5}{gf2318 1, lf15 0}{158}{lf15 1}
+{139}{Elmer Burbottom.}{}{5}{gf2520 1}{161}{}
+{140}{[Altro.]}{}{5}{}{146}{}
+{144}{Nessuno in particolare. Qualche altra domanda...?}{}{5}{}{48}{}
+{146}{Signore? C'era qualcuno che volevate trovare oppure no?}{Signora? C'era qualcuno che volete trovare oppure no?}{}{}{}{}
+{147}{Wendell Wellington.}{}{5}{gf2649 1}{164}{}
+{148}{Nessuno in particolare. Qualche altra domanda...?}{}{5}{}{48}{}
+{149}{E:}{}{5}{}{0}{}
+{154}{Mmm. Vediamo... sì, risulta una persona con quel nome qui. Nessun indirizzo di residenza attuale... MA! Sembra che possieda un edificio nel quartiere dei magazzini. L'indirizzo è 57 Mulligan Bone Alley. C'era qualcos'altro?}{Mmm. Vediamo... sì, risulta una persona con quel nome qui. Nessun indirizzo di residenza attuale... MA! Sembra che possieda un edificio nel quartiere dei magazzini. L'indirizzo è 57 Mulligan Bone Alley. C'era qualcos'altro?}{}{}{}{ru 2148}
+{155}{Sì. Ho qualche altra domanda se non vi dispiace...}{}{5}{}{48}{}
+{156}{E:}{}{5}{}{0}{}
+{158}{Un momento. [Cerca tra le sue carte.] Sì, ho qualcosa qui su un certo Lawrence Brummond, sebbene non sia un cittadino di Tarant. È un articolo di giornale... ecco una copia per lei...}{Un momento. [Cerca tra le sue carte.] Sì, ho qualcosa qui su un certo Lawrence Brummond, sebbene non sia un cittadino di Tarant. È un articolo di giornale... ecco una copia per lei...}{}{}{}{in -5250}
+{159}{Grazie, signora. Ho qualche altra domanda...}{}{5}{}{48}{}
+{160}{E:}{}{5}{}{0}{}
+{161}{Burbottom? Mmm. Vediamo. [Consulta i suoi registri.] Ho effettivamente un indirizzo per il signor Burbottom, ma si trova ad Ashbury. È 14 Trellis Way...}{Burbottom? Mmm. Vediamo. [Consulta i suoi registri.] Ho effettivamente un indirizzo per il signor Burbottom, ma si trova ad Ashbury. È 14 Trellis Way...}{}{}{}{ru 2193}
+{162}{Grazie, signora. Ho qualche altra domanda...}{}{5}{}{48}{}
+{163}{E:}{}{5}{}{0}{}
+{164}{[Cerca tra i suoi registri.] Mmm. Wendell Wellington... Wellington... Ah! Eccoci! Il signor Wellington vive qui a Tarant. Il suo indirizzo è Vermillion Road 42...}{[Cerca tra i suoi registri.] Mmm. Wendell Wellington... Wellington... Ah! Eccoci! Il signor Wellington vive qui a Tarant. Il suo indirizzo è Vermillion Road 42...}{}{}{}{ru 2213}
+{165}{Grazie, signora. Ho qualche altra domanda...}{}{5}{}{48}{}
+{174}{E:}{}{5}{}{0}{}

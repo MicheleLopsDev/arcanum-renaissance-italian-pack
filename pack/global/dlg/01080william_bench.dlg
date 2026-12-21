@@ -1,0 +1,157 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. E voi chi siete?}{}{5}{me 0,  re 30}{12}{}
+{3}{Signore! Qual è il problema?}{}{5}{me 0, re -29}{232}{}
+{4}{Ci siamo già incontrati, signor Bench... posso parlarle?}{}{5}{me 1, re 30}{22}{}
+{5}{Signor Bench! Perché questo umore cupo? Vi ho offeso?}{}{5}{me 1, re -29}{232}{}
+{6}{Ciao! Io scemo! Chi tu?}{}{-4}{me 0}{17}{}
+{7}{E:}{}{5}{}{0}{}
+{8}{Ciao, signor Bench! Io parlare con te?}{}{-4}{me 1}{22}{}
+{9}{Io adesso andare via.}{}{-4}{}{0}{}
+{12}{Sono William Bench, esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{Sono William Bench, esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{}{}{}{}
+{13}{Sono @PCNAME@. Piacere. Posso parlarvi...?}{}{5}{}{22}{}
+{17}{Sono William Bench, mio semplice amico! Esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{Sono William Bench, mio semplice amico! Esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{}{}{}{}
+{18}{Io @PCNAME@! Io fare domanda a te?}{}{-4}{}{22}{}
+{22}{Certamente...}{Certamente...}{}{}{}{}
+{23}{Che cosa ci fate qui...?}{}{5}{}{32}{}
+{24}{Perché tu qui?}{}{-4}{}{32}{}
+{32}{Sono un geometra e questa è la mia squadra. Siamo impiegati dalla Compagnia di Legnami Torringsdale... abbiamo un contratto per mappare le terre circostanti, acquistate di recente dalla Torringsdale, e riferire sull'utilizzabilità delle sue risorse. Un lavoro piuttosto standard, in verità...}{Sono un geometra e questa è la mia squadra. Siamo impiegati dalla Compagnia di Legnami Torringsdale... abbiamo un contratto per mappare le terre circostanti, acquistate di recente dalla Torringsdale, e riferire sull'utilizzabilità delle sue risorse. Un lavoro piuttosto standard, in verità...}{}{}{}{}
+{33}{Hmmm. Potremmo avere un problema qui, signor Bench.}{}{5}{qu1019 2}{38}{}
+{34}{Vi lascio al vostro lavoro, allora.}{}{5}{}{0}{gf1071 1}
+{35}{Uhm... va bene. Io avere problema...}{}{-4}{}{38}{}
+{36}{Ciao-ciao!}{}{-4}{}{0}{gf1071 1}
+{38}{Ah davvero? [Incrocia le braccia.] E cosa sarebbe?}{Ah davvero? E cosa sarebbe?}{}{}{}{}
+{39}{Sfortunatamente, non dovreste trovarvi qui...}{}{5}{}{44}{}
+{40}{Nessuno che io possa vedere. Vi lascio...}{}{5}{}{0}{gf1071 1}
+{41}{Tu non deve stare qui...}{}{-4}{}{44}{}
+{42}{Io adesso andare via.}{}{-4}{}{0}{gf1071 1}
+{44}{Non vedo alcun problema qui, straniero. Anzi, credo che dovrò chiedervi di andarvene... questa è proprietà privata e state violando la proprietà. [Fa un cenno ad alcuni dei suoi scagnozzi, che vi squadrano con sospetto.]}{Non vedo alcun problema qui, straniero. Anzi, credo che dovrò chiedervi di andarvene... questa è proprietà privata e state violando la proprietà. [Fa un cenno ad alcuni dei suoi scagnozzi, che vi squadrano con sospetto.]}{}{}{}{}
+{45}{Credo che riuscirò a persuadervi del contrario...}{}{5}{ps 8}{61}{}
+{46}{Credo che riuscirò a persuadervi del contrario...}{}{5}{ps -7}{52}{}
+{47}{Questa è terra sacra agli elfi. La vostra presenza qui è uno scempio.}{}{5}{}{175}{}
+{48}{Ha senz'altro ragione. La lascio al suo lavoro...}{}{5}{}{0}{gf1071 1}
+{49}{Questa terra speciale di elfi! Tu via!}{}{-4}{}{175}{}
+{50}{Ciao-ciao!}{}{-4}{}{0}{gf1071 1}
+{52}{Non credo proprio, amico. Faresti meglio a trovare qualcun altro da scocciare. Ho del lavoro da fare e mi stai intralciando...}{Non credo proprio, amico. Faresti meglio a trovare qualcun altro da scocciare. Ho del lavoro da fare e mi stai intralciando...}{}{}{}{}
+{53}{Questa è terra sacra agli elfi. La vostra presenza qui è uno scempio.}{}{5}{}{175}{}
+{54}{Ha senz'altro ragione. La lascio al suo lavoro...}{}{5}{}{0}{}
+{56}{[Ride fragorosamente.] Intendi Gilbert Bates? È morto... o non l'avevi sentito? Non credo che il signor Gilbert Bates abbia molto interesse per queste cose, di questi tempi...}{[Ride fragorosamente.] Intendi Gilbert Bates? È morto... o non l'avevi sentito? Non credo che il signor Gilbert Bates abbia molto interesse per queste cose, di questi tempi...}{}{}{}{}
+{57}{Lasciate stare. Questa è terra santa elfica, e ve ne andrete...}{}{5}{}{175}{}
+{61}{Davvero? Senti, amico. Io sono qui per fare un lavoro... William Bench è un uomo di parola e la Torringsdale si aspetta un rapporto sulla sua scrivania entro una settimana. Non credo ci sia molto che tu possa dire per dissuadermi dal fare ciò per cui sono qui...}{Davvero? Senti, amico. Io sono qui per fare un lavoro... William Bench è un uomo di parola e la Torringsdale si aspetta un rapporto sulla sua scrivania entro una settimana. Non credo ci sia molto che tu possa dire per dissuadermi dal fare ciò per cui sono qui...}{}{}{}{}
+{62}{Ehm... potrebbe pensarla diversamente se sapesse chi rappresento...}{}{5}{}{67}{lc1 0}
+{63}{Questi alberi... sono... ehm... inadatti per il legname...}{}{5}{}{139}{}
+{64}{Veniamo al punto. Questo è un terreno sacro elfico...}{}{5}{}{175}{}
+{67}{Chi rappresenti TU? Capisco... fammi indovinare. Sei qualcuno della Wextel Lumber, vero? Aspetta... ora mi è tutto chiaro... sei qui per dirmi che VOI avete i diritti legali su questa terra...}{Chi rappresenti TU? Capisco... fammi indovinare. Sei qualcuno della Wextel Lumber, vero? Aspetta... ora mi è tutto chiaro... sei qui per dirmi che VOI avete i diritti legali su questa terra...}{}{}{}{}
+{68}{No... vengo dal Comitato per le Opere Territoriali e lo Sviluppo...}{}{5}{}{145}{}
+{69}{Ha indovinato a metà, ma non sono qui per conto della Wextel Lumber...}{}{5}{}{73}{                  }
+{70}{Oh, lasciate stare. Questo è un terreno sacro elfico. Vi state dileguando...}{}{5}{}{175}{}
+{71}{E:}{}{5}{}{0}{gf1071 1}
+{73}{Oh... chi allora?}{Oh... chi allora?}{}{}{}{}
+{74}{Rappresento gli elfi di Qintarra. Questa è terra santa per loro...}{}{5}{}{175}{}
+{75}{Vengo dal Comitato per le Opere Territoriali e lo Sviluppo...}{}{5}{}{145}{}
+{76}{Gilbert Bates. Io rappresento Gilbert Bates...}{}{5}{gf1009 0}{81}{}
+{77}{Gilbert Bates. Io rappresento Gilbert Bates...}{}{5}{gf1009 1}{56}{}
+{78}{E:}{}{5}{}{0}{gf1071 1}
+{81}{Bates? [L'uomo è colto alla sprovvista.] Bates? Che interesse mai avrebbe Gilbert Bates nel legname? Quell'uomo fornisce i motori per le nostre macchine da disboscamento!}{Bates? [L'uomo è colto alla sprovvista.] Bates? Che interesse mai avrebbe Gilbert Bates nel legname? Quell'uomo fornisce i motori per le nostre macchine da disboscamento!}{}{}{}{}
+{82}{Senti, questo posto è sacro per gli elfi. Toglietevi di torno...}{}{5}{}{172}{}
+{83}{Sta pensando di entrare nel settore del legname...}{}{5}{}{87}{}
+{84}{Questa è terra sua. La vostra mappa dev'essere sbagliata...}{}{5}{}{151}{}
+{85}{E:}{}{5}{}{0}{gf1071 1}
+{87}{Il signor Bates? Nel settore del legname? Ma possiede già così tanto! Perché mai qualcuno con un monopolio così evidente nel suo campo di competenza dovrebbe voler prendere il controllo anche del legname?}{Il signor Bates? Nel settore del legname? Ma possiede già così tanto! Perché mai qualcuno con un monopolio così evidente nel suo campo di competenza dovrebbe voler prendere il controllo anche del legname?}{}{}{}{}
+{88}{Lui vede un'opportunità... intendete metterlo in dubbio?}{}{5}{}{93}{}
+{89}{Il settore delle macchine a vapore non è più quello di una volta...}{}{5}{}{157}{}
+{90}{E:}{}{5}{}{0}{gf1071 1}
+{93}{Ehm... no, no... certo che no! Non sto dicendo che metterei in dubbio il giudizio del signor Bates! Nossignore! Ma lei, esattamente, che ci fa QUI? Voglio dire, questa terra appartiene a Torringsdale...}{Ehm... no, no... certo che no! Non sto dicendo che metterei in dubbio il giudizio del signor Bates! Ma lei, esattamente, che ci fa QUI? Voglio dire, questa terra appartiene a Torringsdale...}{}{}{}{}
+{94}{Non ho mai incontrato un geometra con un senso dell'orientamento così pessimo...}{}{5}{}{162}{}
+{95}{Ne siete sicuro? Forse avete letto male le vostre mappe...}{}{5}{}{162}{}
+{96}{Beh, il signor Bates sta contestando la cosa in tribunale proprio ora...}{}{5}{}{99}{}
+{97}{E:}{}{5}{}{0}{gf1071 1}
+{99}{In tribunale? Ho qui documenti legali che attestano la validità della pretesa della Torringsdale! Come potrebbe il signor Bates contestarla?}{In tribunale? Ho qui documenti legali che attestano la validità della pretesa della Torringsdale! Come potrebbe il signor Bates contestarla?}{}{}{}{}
+{100}{Pensate davvero che la legalità interessi al signor Bates?}{}{5}{}{105}{}
+{105}{No, capisco il vostro punto di vista. Bene, cosa state proponendo esattamente? Ho ancora un lavoro da fare, ma non sono il tipo da farsi i nemici sbagliati. Forse il signor Bates sta cercando di fare qualche affare qui?}{No, capisco il vostro punto di vista. Bene, cosa state proponendo esattamente? Ho ancora un lavoro da fare, ma non sono il tipo da farsi i nemici sbagliati. Forse il signor Bates sta cercando di fare qualche affare qui?}{}{}{}{}
+{106}{Vi consiglio semplicemente di sparire, signor Bench...}{}{5}{}{167}{}
+{107}{Forse potrei metter una buona parola per voi...}{}{5}{}{111}{}
+{108}{E:}{}{5}{}{0}{gf1071 1}
+{111}{[Fa l'occhiolino.] Questo, amico mio, sarebbe davvero molto apprezzato. Credo che la nostra piccola spedizione qui potrebbe essere incappata in qualche difficoltà... sai, i rischi del mestiere... magari una violenta tempesta? E visto che avremmo perso tutte le provviste...}{[Fa l'occhiolino.] Questo, amico mio, sarebbe davvero molto apprezzato. Credo che la nostra piccola spedizione qui potrebbe essere incappata in qualche difficoltà... sai, i rischi del mestiere... magari una violenta tempesta? E visto che avremmo perso tutte le provviste...}{}{}{}{}
+{112}{... dovevate tornare in anticipo. Davvero carino, William.}{}{5}{}{117}{}
+{117}{Grazie, @PCNAME@. Sono sempre stato un buon narratore. E ti assicurerai di fare il mio nome al signor Bates? Avrà bisogno anche di agrimensori...}{Grazie, @PCNAME@. Sono sempre stato un buon narratore. E ti assicurerai di fare il mio nome al signor Bates? Avrà bisogno anche di agrimensori...}{}{}{}{gf1070 1, lf1 1, gf2705 1}
+{118}{Direi che si può sempre mentire... cioè AFFIDARSI al signor Bench.}{}{5}{}{}{fl 120}
+{120}{Giusto! Faremo subito i bagagli e ce ne andremo. Non vedo l'ora di avere vostre notizie presto...}{Giusto! Faremo subito i bagagli e ce ne andremo. Non vedo l'ora di avere vostre notizie presto...}{}{}{}{qu1019 4}
+{121}{[Fa l'occhiolino.] Assicurati di porgere i miei migliori saluti al signor Bates!}{[Fa l'occhiolino.] Assicurati di porgere i miei migliori saluti al signor Bates!}{}{}{}{}
+{139}{Non buono per il legname? Siete pazzo? Questa è una delle migliori foreste da legname che abbia mai visto! Ovviamente non avete la più pallida idea di quello che state dicendo...}{Non buono per il legname? Siete pazzo? Questa è una delle migliori foreste da legname che abbia mai visto! Ovviamente non avete la più pallida idea di quello che state dicendo...}{}{}{}{}
+{140}{Non ha importanza. Ha una qualche idea di chi io rappresenti?}{}{5}{}{67}{lc1 1}
+{141}{Lasciate stare. Questo è un terreno sacro elfico e ve ne state andando...}{}{5}{}{175}{}
+{142}{E:}{}{5}{}{0}{gf1071 1}
+{145}{Ottimo! Meraviglioso! Ho un avviso scritto del VOSTRO comitato che conferma i giorni e le condizioni di questa spedizione! [Ve lo mostra.] E potrei vedere le VOSTRE credenziali?}{Ottimo! Meraviglioso! Ho un avviso scritto del VOSTRO comitato che conferma i giorni e le condizioni di questa spedizione! [Ve lo mostra.] E potrei vedere le VOSTRE credenziali?}{}{}{}{}
+{146}{Senti, ho mentito. In realtà rappresento Gilbert Bates...}{}{5}{lc1 0}{73}{lc1 1}
+{147}{Senti, ho mentito. In realtà rappresento Gilbert Bates...}{}{5}{lc1 1}{172}{}
+{148}{Lasciate stare. Questo è un terreno sacro elfico e ve ne state andando...}{}{5}{}{175}{}
+{149}{E:}{}{1}{}{0}{gf1071 1}
+{151}{Sbagliato? Sono un GEOMETRA, @PCNAME@. È il mio MESTIERE avere ragione su questioni come sapere esattamente dove mi trovo. Ora... chi siete in realtà? E qual è il vostro affare qui?}{Sbagliato? Sono un GEOMETRA, @PCNAME@. È il mio MESTIERE avere ragione su questioni come sapere esattamente dove mi trovo. Ora... chi siete in realtà? E qual è il vostro affare qui?}{}{}{}{}
+{152}{Come ho detto, io rappresento Bates. Si sta dando al settore del legname...}{}{5}{lc1 0}{81}{lc1 1}
+{153}{Come ho detto, io rappresento Bates. Si sta dando al settore del legname...}{}{5}{lc1 1}{172}{}
+{154}{E:}{}{5}{}{0}{}
+{157}{Cosa? Gli affari delle macchine a vapore vanno più forte che mai! Sai qualcosa degli affari del tuo datore di lavoro? O forse, dopotutto, non vieni da parte di Bates...}{Cosa? Gli affari delle macchine a vapore vanno più forte che mai! Sai qualcosa degli affari del tuo datore di lavoro? O forse, dopotutto, non vieni da parte di Bates...}{}{}{}{}
+{158}{State mettendo in dubbio la mia parola? O quella del signor Bates?}{}{5}{lc1 0}{93}{lc1 1}
+{159}{State mettendo in dubbio la mia parola? O quella del signor Bates?}{}{5}{lc1 1}{172}{}
+{160}{E:}{}{5}{}{0}{gf1071 1}
+{162}{Sono un GEOMETRA, @PCNAME@. È il mio MESTIERE avere ragione su questioni come sapere esattamente dove mi trovo. Forse il signor Bates ha commesso un errore... o VOI l'avete fatto... [Fa un passo avanti, seguito da alcuni degli altri.]}{Sono un GEOMETRA, @PCNAME@. È il mio MESTIERE avere ragione su questioni come sapere esattamente dove mi trovo. Forse il signor Bates ha commesso un errore... o VOI l'avete fatto... [Fa un passo avanti, seguito da alcuni degli altri.]}{}{}{}{}
+{163}{Beh, ad ogni modo il signor Bates sta contestando la rivendicazione di Torringsdale...}{}{5}{lc1 0}{99}{lc1 1}
+{164}{Beh, ad ogni modo il signor Bates sta contestando la rivendicazione di Torringsdale...}{}{5}{lc1 1}{172}{}
+{165}{E:}{}{5}{}{0}{gf1071 1}
+{167}{Sparire? Mi state minacciando? Ho rappresentanza nei sindacati. Ora, so che il signor Bates è potente, ma nemmeno lui può gestire le sue fabbriche senza lavoratori. Una sola mia parola di troppo e i suoi affari si fermano di colpo... che ne dite?}{Sparire? Mi state minacciando? Ho rappresentanza nei sindacati. Ora, so che il signor Bates è potente, ma nemmeno lui può gestire le sue fabbriche senza lavoratori. Una sola mia parola di troppo e i suoi affari si fermano di colpo... che ne dite?}{}{}{}{}
+{168}{Perché non metto semplicemente una buona parola per lei con Bates?}{}{5}{lc1 0}{111}{lc1 1}
+{169}{Perché non metto semplicemente una buona parola per lei con Bates?}{}{5}{lc1 1}{172}{}
+{170}{E:}{}{5}{}{0}{gf1071 1}
+{172}{Mi dispiace, @PCNAME@, ma ne ho abbastanza delle vostre storie. Vi consiglio di filare. Ora, se non c'è altro...?}{Mi dispiace, @PCNAME@, ma ne ho abbastanza delle vostre storie. Vi consiglio di filare. Ora, se non c'è altro...?}{}{}{}{}
+{173}{Bene. Questo è un terreno sacro elfico. Dovete andarvene...}{}{5}{}{175}{}
+{175}{[Si guarda intorno, sogghignando.] Non vedo nessun cartello qui che lo indichi come tale. Maledetti elfi dal cuore tenero... sempre a cercare di salvare le foreste. Noi siamo qui con solide basi legali... se gli elfi hanno un problema, possono portare le loro lamentele in tribunale. Questi sono tempi nuovi, e la gente dovrà semplicemente farsene una ragione...}{[Si guarda intorno, sogghignando.] Non vedo nessun cartello qui che lo indichi come tale. Maledetti elfi dal cuore tenero... sempre a cercare di salvare le foreste. Noi siamo qui con solide basi legali... se gli elfi hanno un problema, possono portare le loro lamentele in tribunale. Questi sono tempi nuovi, e la gente dovrà semplicemente farsene una ragione...}{}{}{}{}
+{176}{Non credo che abbiate capito...}{}{5}{}{}{fl 180}
+{177}{Uhm... spetta... tu no capisce... bell'elfo detto...}{}{-4}{}{}{fl 180}
+{180}{No, amico, TU non capisci. Vattene, o potrei essere costretto ad agire. Ora lasciaci in pace...}{No, amico, TU non capisci. Vattene, o potrei essere costretto ad agire. Ora lasciaci in pace...}{}{}{}{lc1 1, gf1071 1}
+{185}{Ascolta, amico. Non ho intenzione di parlarne ancora... voglio che te ne vada di qui adesso!}{Ascolta, amico. Non ho intenzione di parlarne ancora... voglio che te ne vada di qui adesso!}{}{}{}{}
+{186}{Senti, voglio solo parlarne in modo razionale...}{}{5}{}{}{gf1071 1, lc1 2, fl 204}
+{187}{Ha! Come se volessi prendere ordini da un bastardo come te!}{}{5}{}{209}{}
+{188}{Ascolta! Tu dovere andare, perché...}{}{-4}{}{}{gf1071 1, lc1 2, fl 204}
+{189}{Tu faccia buffa! Sembri donna! Ah!}{}{-4}{}{209}{}
+{192}{È l'ultima volta che lo dico. Non ce ne andiamo, e non c'è nulla che tu possa dire per farcelo fare... ora vattene!}{È l'ultima volta che lo dico. Non ce ne andiamo, e non c'è nulla che tu possa dire per farcelo fare... ora vattene!}{}{}{}{}
+{193}{Non vi sto minacciando, ma DOVETE lasciare questa terra...}{}{5}{}{}{gf1071 1, lc1 3, fl 204}
+{194}{Il tuo avvertimento è ridicolo.}{}{5}{}{209}{}
+{195}{Spetta! Tu deve andare via da terra speciale...}{}{-4}{}{}{gf1071 1, lc1 3, fl 204}
+{196}{Willem Puzzo! Tu dici cose stupide! Fa ridere me!}{}{-4}{}{209}{}
+{198}{[William Bench ti ignora.]}{[William Bench ti ignora.]}{}{}{}{}
+{199}{Bench! Parlatemi!}{}{5}{}{}{gf1071 1, fl 204}
+{200}{Non volevo dirlo, ma avete proprio dei modi da donnicciola...}{}{5}{}{209}{}
+{201}{Ehi! Per favore! Io dovere parlare...!}{}{-4}{}{}{gf1071 1, fl 204}
+{202}{Tu sembri scimmia! Puzzi come scimmia, anche! Ah ah!}{}{-4}{}{209}{}
+{204}{Te l'ho detto. Non ne parlo più. Per favore, vattene...}{Te l'ho detto. Non ne parlo più. Per favore, vattene...}{}{}{}{}
+{209}{Cosa? Adesso mi stai insultando? Stai mettendo a dura prova la mia pazienza...}{Cosa? Adesso mi stai insultando? Stai mettendo a dura prova la mia pazienza...}{}{}{}{}
+{210}{Volevo solo attirare la vostra attenzione! Ora ascoltate!}{}{5}{}{}{gf1071 1, fl 204}
+{211}{Le tue ciance mi fanno venire la nausea. Abbi un po' di dignità, uomo!}{}{5}{}{215}{}
+{212}{Io solo volere tu vai... tu dovere andare...!}{}{-4}{}{}{gf1071 1, fl 204}
+{213}{Io scemo, ma tu VERO stupido! Ha! Uno scemo stupido!}{}{-4}{}{215}{}
+{215}{Dignità! Non tollero di essere trattato a quel modo davanti ai miei uomini! Vi suggerisco di scusarvi, signore!}{Dignità! Non tollero di essere trattato a quel modo davanti ai miei uomini! Vi suggerisco di scusarvi, signora!}{}{}{}{}
+{216}{Scusarmi? Preferirei baciare il didietro di un babbuino...}{}{5}{}{221}{}
+{217}{Ascoltate solo quello che ho da dire! C'è molto in gioco qui...}{}{5}{}{}{gf1071 1, fl 204}
+{218}{AH AH AH AH AH! Che tu fare, scemo stupido? AH!}{}{-4}{}{221}{}
+{219}{Va bene... ma ascolta me! Tu dovere ascoltare!}{}{-4}{}{}{gf1071 1, fl 204}
+{221}{Tu... terrei a freno la lingua se fossi in te, straniero! C'è un limite agli insulti che un uomo può sopportare...}{Tu... terrei a freno la lingua se fossi in te, straniero! C'è un limite agli insulti che un uomo può sopportare...}{}{}{}{}
+{222}{Quindi non avete nulla di cui preoccuparmi, stando così le cose...}{}{5}{}{225}{}
+{223}{Faccia da scemo stupido che diventa rossa! Credo che lui piangere! AH AH!}{}{-4}{}{225}{}
+{225}{Zitto! Zitto! Non mi riterrò responsabile delle mie azioni se la cosa continua...!}{Zitto! Zitto! Non mi riterrò responsabile delle mie azioni se la cosa continua...!}{}{}{}{}
+{226}{Ho visto barista più toste! Avanti! Ti sfido a colpirmi!}{}{5}{}{-12}{}
+{227}{AH AH! Avanti scemo stupido! Colpiscimi! AHAhahahahaHAH!!!}{}{-4}{}{-12}{}
+{229}{Adesso basta! Te la sei cercata! Addosso a lui, uomini!}{Adesso basta! Te la sei cercata! Addosso a lei, uomini!}{}{}{}{}
+{232}{Ti consiglio di andartene di qui, amico... la tua stessa presenza mi ha messo di pessimo umore...}{Ti consiglio di andartene di qui, amico... la tua stessa presenza mi ha messo di pessimo umore...}{}{}{}{}
+{233}{Senti, non voglio offendere nessuno. Parliamo di questa faccenda...}{}{5}{}{237}{re +10}
+{234}{Ho una soluzione permanente per quell'umore, amico...}{}{5}{}{}{re -10, co, fl 248}
+{235}{Immagino che abbiate deciso. Addio.}{}{5}{}{0}{}
+{237}{Hmmm. Di solito non porto rancore, ma mi state DAVVERO infastidendo. Forse sarebbe meglio che vi rendeste irreperibili...}{Hmmm. Di solito non porto rancore, ma mi state DAVVERO infastidendo. Forse sarebbe meglio che vi rendeste irreperibili...}{}{}{}{}
+{238}{Sono disposto a migliorare questa situazione...}{}{5}{}{242}{re +10}
+{239}{Tra un momento ti ritroverai a reggere le tue VISCERE...}{}{5}{}{}{re -10, co, fl 248}
+{240}{Mi spiace che veda le cose in questo modo. Tolgo il disturbo.}{}{5}{}{0}{}
+{242}{Oh, va bene. Non potete essere poi così male, a strisciare in quel modo. Come posso aiutarvi?}{Sei piuttosto deciso. Oh, d'accordo! Non posso fare a meno di perdonare i tuoi evidenti difetti caratteriali...}{}{}{}{}
+{243}{Così si ragiona! Posso chiederti il tuo nome?}{}{5}{me 0}{12}{}
+{244}{La ringrazio, signor Bench. Ho una domanda...}{}{5}{me 1}{22}{}
+{245}{A strisciare? Forse alla fine vi sbudellerò...}{}{5}{}{}{re -10, co, fl 248}
+{246}{E:}{}{5}{}{0}{}
+{248}{Cosa?! Non tollererò la tua insolenza! Attaccatelo, uomini!}{Cosa?! Non tollererò la tua insolenza! Attaccatela, uomini!}{}{}{}{}

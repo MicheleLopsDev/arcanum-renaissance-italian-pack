@@ -1,0 +1,63 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{La prego, signore. Posso farle una domanda?}{}{5}{re-40}{10}{ }
+{3}{Posso farle una domanda, signore?}{}{5}{re41}{64}{ }
+{4}{Ehm... io chiede' quaccosa... pe' favo'e?}{}{-4}{re-40}{10}{ }
+{5}{Ehm... io chiede' quaccosa?}{}{-4}{re41}{64}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Beh, purché tu non combini guai da queste parti. Che cosa vuoi?}{Beh, purché tu non combini guai da queste parti. Che cosa vuoi?}{}{}{}{ }
+{11}{Dove si trova P. Schuyler e Figli?}{}{5}{ss1}{29}{ }
+{12}{P. Scuoler e tonni?}{}{-4}{ss1}{29}{ }
+{13}{Sto cercando la residenza di un certo Gilbert Bates.}{}{5}{ss2}{44}{ }
+{14}{Gubberto Tates?}{}{-4}{ss2}{44}{ }
+{15}{C:}{}{1}{ss3}{118}{ }
+{16}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{18}{F:}{}{1}{}{0}{ }
+{29}{Beh, quello è un po' difficile da trovare, a dire il vero. Dà sul retro di Grimson Way, ma l'ingresso si trova in un vicolo che sbuca su Devonshire Way.}{Beh, quello è un po' difficile da trovare, a dire il vero. Dà sul retro di Grimson Way, ma l'ingresso si trova in un vicolo che sbuca su Devonshire Way.}{}{}{}{ }
+{30}{Sto cercando la residenza di un certo Gilbert Bates.}{}{5}{ss2}{44}{ }
+{31}{Gubberto Tates?}{}{-4}{ss2}{44}{ }
+{32}{C:}{}{1}{ss3}{118}{ }
+{33}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{39}{E:}{}{1}{}{0}{ }
+{44}{Questa è facile, eccome. È la splendida dimora proprio in fondo a Kensington Broadway. L'indirizzo è 50 East End Avenue. Impossibile sbagliare. Desiderate altro?}{Questa è facile, eccome. È la splendida dimora proprio in fondo a Kensington Broadway. L'indirizzo è 50 East End Avenue. Impossibile sbagliare. Desiderate altro?}{}{}{}{ru2199 }
+{45}{Dove si trova P. Schuyler e Figli?}{}{5}{ss1}{29}{ }
+{46}{P. Scuoler e tonni?}{}{-4}{ss1}{29}{ }
+{51}{C:}{}{1}{ss3}{118}{ }
+{52}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{53}{Cosa potete dirmi di lui?}{}{5}{}{78}{ }
+{58}{E:}{}{1}{}{0}{ }
+{59}{Dovresti chiedere in giro per eventuali offerte di lavoro. Non sono a conoscenza di nessuna, di per sé.}{Dovresti chiedere in giro per eventuali offerte di lavoro. Non sono a conoscenza di nessuna, di per sé.}{}{}{}{gf2113 1 }
+{60}{Grazie per il vostro tempo.}{}{5}{}{0}{ }
+{61}{Grazie.}{}{-4}{}{0}{ }
+{64}{Certamente, signore. In cosa posso esservi utile?}{Certamente, signora. In cosa posso esservi utile?}{}{}{}{ }
+{65}{Dove si trova P. Schuyler e Figli?}{}{5}{ss1}{29}{ }
+{66}{P. Scuoler e tonni?}{}{-4}{ss1}{29}{ }
+{67}{Sto cercando la residenza di un certo Gilbert Bates.}{}{5}{ss2}{44}{ }
+{68}{Gubberto Tates?}{}{-4}{ss2}{44}{ }
+{69}{C:}{}{1}{ss3}{118}{ }
+{70}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{72}{F:}{}{1}{}{0}{ }
+{78}{Gilbert Bates? È un tipo piuttosto solitario, ecco cos'è, non vuole parlare con nessuno. L'inventore della macchina a vapore, sapete. Ricco oltre ogni più sfrenata immaginazione... ehi, se volete farvi una risata, dovreste andare a parlare di lui con Cedric Appleby.}{Gilbert Bates? È un tipo piuttosto solitario, ecco cos'è, non vuole parlare con nessuno. L'inventore della macchina a vapore, sapete. Ricco oltre ogni più sfrenata immaginazione... ehi, se volete farvi una risata, dovreste andare a parlare di lui con Cedric Appleby.}{}{}{}{ }
+{79}{Cedric Appleby? Perché mai ci sarebbe da ridere?}{}{5}{}{88}{ }
+{80}{Dove abita questo Appleby?}{}{5}{}{108}{ }
+{81}{K:}{}{1}{}{64}{ }
+{87}{E:}{}{1}{}{0}{ }
+{88}{Eh eh. Solo a pensare a quel vecchio rimbambito mi viene da ridere. Lo odia, il vecchio Gilbert, eccome se lo odia. Basta nominargli Bates per mandarlo su tutte le furie.}{Eh eh. Solo a pensare a quel vecchio rimbambito mi viene da ridere. Lo odia, il vecchio Gilbert, eccome se lo odia. Basta nominargli Bates per mandarlo su tutte le furie.}{}{}{}{ }
+{89}{Dove abita questo Appleby?}{}{5}{}{108}{ }
+{90}{E perché mai?}{}{5}{}{98}{ }
+{91}{K:}{}{1}{}{64}{ }
+{97}{E:}{}{1}{}{0}{ }
+{98}{Invidia. Bates è un genio, mentre Appleby non riuscirebbe a costruire una macchina a vapore decente nemmeno per salvarsi la vita. Cerca sempre di screditare Bates in un modo o nell'altro.}{Invidia. Bates è un genio, mentre Appleby non riuscirebbe a costruire una macchina a vapore decente nemmeno per salvarsi la vita. Cerca sempre di screditare Bates in un modo o nell'altro.}{}{}{}{ }
+{99}{Dove abita questo Appleby?}{}{5}{}{108}{ }
+{100}{K:}{}{5}{}{64}{ }
+{107}{E:}{}{1}{}{0}{ }
+{108}{Vive al numero 1 di Low Dervish Way, all'angolo tra Dervish e Lion's Head Circle.}{Vive al numero 1 di Low Dervish Way, all'angolo tra Dervish e Lion's Head Circle.}{}{}{}{ru2198 }
+{109}{K:}{}{5}{}{64}{ }
+{117}{Grazie per il vostro tempo. Buona giornata.}{}{5}{}{0}{ }
+{118}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{ }
+{119}{Dove si trova P. Schuyler e Figli?}{}{5}{ss1}{29}{ }
+{120}{P. Scuoler e tonni?}{}{-4}{ss1}{29}{ }
+{121}{Sto cercando la residenza di un certo Gilbert Bates.}{}{5}{ss2}{44}{ }
+{122}{Gubberto Tates?}{}{-4}{ss2}{44}{ }
+{123}{C:}{}{1}{ss3}{118}{ }
+{124}{T:0, 1, 2, 4}{}{1}{}{118}{ }
+{126}{E:}{}{1}{}{0}{ }

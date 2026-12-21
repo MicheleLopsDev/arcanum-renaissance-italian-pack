@@ -1,0 +1,204 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1}
+{3}{Devo averti sentito male...}{}{5}{re-40, ch10}{380}{re50}
+{4}{La prego, perdoni la mia presenza, signore. Non intendo offenderla.}{}{5}{re-40, ch-9}{390}{re41}
+{5}{Parlami di nuovo in quel modo e te ne pentirai amaramente.}{}{5}{re-40, sk2 12}{400}{re41}
+{6}{W:}{}{-4}{lf1 0}{260}{lf1 1}
+{7}{Ho deciso di cercare il pezzo che vuoi.}{}{5}{qu 1047 1}{100}{}
+{8}{Ho il pezzo che volevi.}{}{5}{qa1047 1, in 5605, qb1047 3}{250}{}
+{9}{K:}{}{1}{lf1 1, re41}{30}{}
+{10}{Io cerco cosa tu vuoi!}{}{-4}{qu 1047 1}{100}{}
+{11}{Io ho cosa per te.}{}{-4}{qa1047 1, in 5605, qb1047 3}{250}{}
+{12}{Non credo ci sia alcun motivo per parlarmi in modo scortese, signore.}{}{5}{re-40, sk2 12}{400}{re45}
+{13}{Ti uniresti di nuovo a me, Weldo?}{}{5}{lf30 1}{0}{lf30 0, jo 0 60}
+{14}{E:}{}{1}{}{0}{}
+{20}{Sono Weldo Rubin, il rinomato avventuriero halfling, al vostro servizio signore.}{Sono Weldo Rubin, il rinomato avventuriero halfling, al vostro servizio signora.}{}{}{}{}
+{21}{Cosa ci fai qui fuori, Weldo?}{}{5}{}{350}{}
+{22}{Un avventuriero halfling?}{}{5}{ra-2, ra-5, ra-6}{360}{re -5}
+{24}{E:}{}{1}{}{0}{}
+{30}{Che cosa desideri sapere?}{Che cosa desideri sapere?}{}{}{}{}
+{31}{Mi racconti le tue avventure?}{}{5}{lf 0 0}{40}{lf0 1}
+{32}{Raccontami di più delle tue avventure.}{}{5}{lf 0 1}{40}{}
+{33}{A proposito della città nel deserto...}{}{5}{lf10 1, ar-11}{50}{}
+{34}{Ho deciso di cercare il pezzo che vuoi.}{}{5}{qu 1047 1}{100}{}
+{35}{Ho il pezzo che volevi.}{}{5}{qu 1047 2, in 5605}{250}{}
+{36}{Io devo trova vecchia città in deserto!}{}{-4}{qu 1047 0, qa1027 1, ni 5616}{410}{lf10 1}
+{37}{Io devo trova vecchia città in deserto!}{}{-4}{qu 1047 0, qu1027 0, qa1051 1, ni5616}{410}{lf10 1}
+{38}{E:}{}{1}{}{0}{}
+{40}{Adoro sempre parlare delle mie avventure! Cosa posso condividere con te?}{Adoro sempre parlare delle mie avventure! Cosa posso condividere con te?}{}{}{}{}
+{41}{Hai trovato qualcosa di interessante nei tuoi viaggi?}{}{5}{}{130}{lf3 1}
+{42}{Hai visto città nelle lande?}{}{5}{lf10 0}{170}{lf10 1}
+{43}{Che genere di mostri hai visto nel deserto?}{}{5}{}{210}{lf 0 1}
+{45}{E:}{}{1}{}{0}{}
+{50}{Sì, che c'è?}{Sì, che c'è?}{}{}{}{}
+{51}{Unisciti a me e viaggeremo laggiù.}{}{5}{re 60}{460}{jo 0 60}
+{53}{Unisciti a me e viaggeremo laggiù.}{}{5}{re -59}{70}{}
+{54}{Potresti mostrarmi dov'è sulla mia mappa, per favore?}{}{5}{re 60, lf25 0}{80}{}
+{55}{Potresti mostrarmi dov'è sulla mia mappa, per favore?}{}{5}{re 40, re -59, lf3 0, lf25 0}{480}{}
+{57}{Potresti mostrarmi dov'è sulla mia mappa, per favore?}{}{5}{re 40, re -59,  lf 3 1, lf25 0}{90}{}
+{58}{Potresti mostrarmi dov'è sulla mia mappa, per favore?}{}{5}{re -39, lf25 0}{110}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Sembra magnifico! Mi piacerebbe molto vivere altre avventure!}{Sembra magnifico! Mi piacerebbe molto vivere altre avventure!}{}{}{}{mm 11}
+{61}{Mettiamoci in cammino allora.}{}{1}{}{0}{}
+{70}{No grazie, signore. Preferisco viaggiare da solo.}{No grazie, signora. Preferisco viaggiare da solo.}{}{}{}{}
+{71}{Potresti almeno mostrarmi dove si trova?}{}{5}{re 60, lf25 0}{80}{}
+{72}{Potresti almeno mostrarmi dove si trova?}{}{5}{re 40, re -59, lf 10 1, lf25 0, lf10 0}{80}{}
+{73}{Potresti almeno mostrarmi dove si trova?}{}{5}{re 40, re -59, lf 3 1, lf25 0}{90}{}
+{75}{Potresti almeno mostrarmi dove si trova?}{}{5}{re -39, lf 3 0, lf25 0}{110}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{D'accordo. Ho segnato la posizione della città sulla tua mappa.}{D'accordo. Ho segnato la posizione della città sulla tua mappa.}{}{}{}{mm 11, lf25 1}
+{81}{K:}{}{5}{}{30}{}
+{83}{Unisciti a me e viaggeremo insieme alla città nel deserto!}{}{5}{re 60}{460}{jo 0 60}
+{84}{Unisciti a me e viaggeremo insieme alla città nel deserto!}{}{5}{re -59}{70}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Segnerò la tua mappa se mi porti un pezzo per il congegno che ti ho mostrato. Credo di aver bisogno di un piccolo rocchetto di metallo caduto vicino al relitto. Lo farai?}{Segnerò la tua mappa se mi porti un pezzo per il congegno che ti ho mostrato. Credo di aver bisogno di un piccolo rocchetto di metallo caduto vicino al relitto. Lo farai?}{}{}{}{qu 1047 1}
+{91}{Lo farò. Dove posso trovare queste rovine?}{}{5}{}{100}{}
+{92}{Senti, minuscolo sciocco, faresti meglio a dirtelo.}{}{5}{ra -2, ra -5, ra -6, ps 10, lf25 0}{80}{re -10}
+{93}{Comincio a chiedermi se tu sappia davvero dove si trovi la città.}{}{8}{ps 10}{120}{}
+{94}{E se ti pagassi?}{}{5}{}{270}{}
+{98}{Questo andrebbe bene? [Mostragli il vecchio ingranaggio.]}{}{5}{in5605}{250}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Ottimo! Ecco la posizione delle rovine. [Segna la tua mappa.] Torna con il pezzo quando lo avrai trovato.}{Ottimo! Ecco la posizione delle rovine. [Segna la tua mappa.] Torna con il pezzo quando lo avrai trovato.}{}{}{}{mm73, qu 1047 2}
+{101}{E:}{}{1}{}{0}{}
+{110}{No. Non mi fido di te. Sembravano persone gentili.}{No. Non mi fido di te. Sembravano persone gentili.}{}{}{}{}
+{111}{Senti, minuscolo sciocco, faresti meglio a dirtelo.}{}{5}{ra -2, ra -5, ra -6, ps 10}{80}{re -10}
+{112}{C'è qualcosa che posso scambiare per avere l'informazione?}{}{5}{lf3 0}{470}{}
+{113}{Comincio a chiedermi se tu sappia davvero dove si trovi la città.}{}{5}{ps 10}{120}{}
+{114}{E se ti pagassi?}{}{5}{}{270}{}
+{115}{C'è qualcosa che posso scambiare per avere l'informazione?}{}{5}{lf3 1}{90}{}
+{120}{Certo che so dov'è!}{Certo che so dov'è!}{}{}{}{}
+{121}{Allora mostramelo. Non c'è nulla di male.}{}{5}{}{80}{}
+{123}{K:}{}{5}{}{30}{}
+{130}{Be', sì, in effetti. Ho trovato un congegno molto interessante durante un'incursione qui vicino. [Solleva un oggetto piuttosto piccolo e bizzarro per mostrartelo.] L'ho trovato in alcune vecchie rovine nelle lande desolate.}{Be', sì, in effetti. Ho trovato un congegno molto interessante durante un'incursione qui vicino. [Solleva un oggetto piuttosto piccolo e bizzarro per mostrartelo.] L'ho trovato in alcune vecchie rovine nelle lande desolate.}{}{}{}{}
+{131}{Davvero?}{}{5}{}{140}{}
+{140}{Sì. Le rovine erano fatte di un metallo di un tipo che non avevo mai visto prima. C'era ogni sorta di cianfrusaglie tutt'intorno e al loro interno. Ho trovato questo congegno rovistandoci in mezzo.}{Sì. Le rovine erano fatte di un metallo di un tipo che non avevo mai visto prima. C'era ogni sorta di cianfrusaglie tutt'intorno e al loro interno. Ho trovato questo congegno rovistandoci in mezzo.}{}{}{}{}
+{141}{Capisco.}{}{5}{}{150}{}
+{150}{Devono viverci sotto delle brutte lucertole, perché al rumore sono uscite in massa e sono dovuto indietreggiare un bel po'.}{Devono viverci sotto delle brutte lucertole, perché al rumore sono uscite in massa e sono dovuto indietreggiare un bel po'.}{}{}{}{}
+{151}{Brutta storia.}{}{5}{}{160}{}
+{160}{Be', bisogna aspettarsi dei pericoli nel mio mestiere.}{Be', bisogna aspettarsi dei pericoli nel mio mestiere.}{}{}{}{}
+{161}{K:}{}{5}{}{30}{}
+{162}{E:}{}{1}{}{0}{}
+{170}{Be', là fuori è piuttosto desolato, e non esploro questa zona da molto tempo. Però ho trovato una città, laggiù nelle lande desolate, circondata da sabbie mobili. Nessuna strada vi conduceva né ne usciva.}{Be', là fuori è piuttosto desolato, e non esploro questa zona da molto tempo. Però ho trovato una città, laggiù nelle lande desolate, circondata da sabbie mobili. Nessuna strada vi conduceva né ne usciva.}{}{}{}{}
+{171}{Ti prego, continua.}{}{5}{}{180}{}
+{180}{Non c'era alcun ingresso evidente, così ho scalato il muro di cinta. Da quella posizione privilegiata riuscivo a vedere l'intero posto.}{Non c'era alcun ingresso evidente, così ho scalato il muro di cinta. Da quella posizione privilegiata riuscivo a vedere l'intero posto.}{}{}{}{}
+{181}{Ci vive qualcuno?}{}{5}{}{190}{}
+{190}{Sì, c'era molta gente là dentro, di tante razze diverse. Indossavano tutti delle tuniche e si comportavano in modo molto cortese e tutto quanto.}{Sì, c'era molta gente là dentro, di tante razze diverse. Indossavano tutti delle tuniche e si comportavano in modo molto cortese e tutto quanto.}{}{}{}{}
+{191}{Sei entrato dentro?}{}{5}{}{200}{}
+{200}{No, sono risalito e me ne sono andato. La gente più grande ha i suoi modi, e io non starò a disturbarli.}{No, sono risalito e me ne sono andato. La gente più grande ha i suoi modi, e io non starò a disturbarli.}{}{}{}{}
+{201}{Ti uniresti a me per viaggiare fin là?}{}{5}{re 60}{460}{jo 0 60}
+{202}{Ti uniresti a me per viaggiare fin là?}{}{5}{re -59}{70}{}
+{204}{Potresti mostrarmi dov'è sulla mia mappa, per favore?}{}{5}{re 60, lf25 0}{80}{}
+{205}{Potresti mostrarmi dov'è sulla mia mappa, per favore?}{}{5}{re 40, re -59, lf3 0, lf25 0}{480}{}
+{206}{Potresti mostrarmi dov'è sulla mia mappa, per favore?}{}{5}{re 40, re -59,  lf 3 1, lf25 0}{90}{}
+{207}{Potresti mostrarmi dov'è sulla mia mappa, per favore?}{}{5}{re -39, lf25 0}{110}{}
+{209}{E:}{}{1}{}{0}{}
+{210}{Ho visto ogni sorta di strane creature. Ho visto ragni giganti con la parte superiore del corpo di donna! Non era la cosa più strana, però.}{Ho visto ogni sorta di strane creature. Ho visto ragni giganti con la parte superiore del corpo di donna! Non era la cosa più strana, però.}{}{}{}{}
+{211}{Cosa potrebbe esserci di più strano?}{}{5}{}{220}{}
+{220}{Una volta ho visto la cosa più assurda del mondo. Nel profondo del deserto, ho visto una roccia alzarsi in piedi e mettersi a camminare. Giuro che mi ha anche guardato.}{Una volta ho visto la cosa più assurda del mondo. Nel profondo del deserto, ho visto una roccia alzarsi in piedi e mettersi a camminare. Giuro che mi ha anche guardato.}{}{}{}{}
+{221}{Ci hai parlato?}{}{5}{}{230}{}
+{222}{L'hai attaccata?}{}{5}{}{240}{}
+{230}{Non essere assurdo. Mi sono tolto il cappello, ho fatto un inchino grazioso e l'ho lasciata ai suoi affari.}{Non essere assurdo. Mi sono tolto il cappello, ho fatto un inchino grazioso e l'ho lasciata ai suoi affari.}{}{}{}{}
+{231}{K:}{}{5}{}{30}{}
+{232}{E:}{}{1}{}{0}{}
+{240}{Che domanda scontata... no, non l'ho fatto. Me ne sono andato.}{Che domanda scontata... no, non l'ho fatto. Me ne sono andato.}{}{}{}{}
+{241}{K:}{}{5}{}{30}{}
+{242}{E:}{}{1}{}{0}{}
+{250}{Fantastico! Dammelo e segnerò il posto sulla tua mappa.}{Fantastico! Dammelo e segnerò il posto sulla tua mappa.}{}{}{}{}
+{251}{Eccolo qui.}{}{5}{}{80}{qu 1047 4, in 5605}
+{252}{Eccola qui!}{}{-4}{}{80}{qu 1047 4, in 5605}
+{258}{Io no vuole. Io va via.}{}{-4}{}{0}{}
+{259}{Non credo proprio. Buona giornata.}{}{5}{}{0}{}
+{260}{Oh, cielo... un imbecille. IL MIO NOME È WELDO RUBIN. IO SONO AVVENTURIERO, COSA VUOI?}{Oh, cielo... un imbecille. IL MIO NOME È WELDO RUBIN. IO SONO AVVENTURIERO, COSA VUOI?}{}{}{}{}
+{261}{Io devo trova vecchia città in deserto!}{}{-4}{qa1027 1, ni 5616}{410}{}
+{262}{Io devo trova vecchia città in deserto!}{}{-4}{qu1027 0, qa1051 1, ni5616}{410}{}
+{269}{Gnente.}{}{-4}{}{0}{}
+{270}{Dammi 100 monete e segnerò la tua mappa.}{Dammi 100 monete e segnerò la tua mappa.}{}{}{}{}
+{271}{D'accordo, ecco 100 monete.}{}{5}{$$ 100}{80}{$$ -100}
+{272}{Non ho tutti questi soldi.}{}{5}{$$ -99}{280}{}
+{273}{Che ne dici di 50 monete?}{}{5}{ha 10, $$ 50}{80}{$$ -50}
+{274}{N:}{}{5}{}{280}{}
+{280}{Peggio per te, allora.}{Peggio per te, allora.}{}{}{}{}
+{281}{K:}{}{5}{}{30}{}
+{282}{E:}{}{5}{}{0}{}
+{290}{Come posso aiutarti?}{Come posso aiutarti?}{}{}{}{}
+{291}{B:}{}{5}{wa 0}{297}{}
+{292}{U: 12}{}{5}{wa 0}{297}{}
+{293}{K:}{}{5}{wa 0}{311}{}
+{294}{Ho bisogno che tu faccia una cosa...}{}{5}{fo 1, wa 0}{304}{}
+{295}{Andiamo.}{}{5}{wa 1}{297}{uw 0 297}
+{296}{E:}{}{5}{}{0}{}
+{297}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{298}{B:}{}{5}{wa 0}{297}{}
+{299}{U: 12}{}{5}{wa 0}{297}{}
+{300}{K:}{}{5}{wa 0}{311}{}
+{301}{Ho bisogno che tu faccia una cosa...}{}{5}{fo 1, wa 0}{304}{}
+{302}{Andiamo.}{}{5}{wa 1}{297}{uw 0 297}
+{303}{No. Nient'altro.}{}{5}{wa 0}{0}{}
+{304}{Cosa vorresti che facessi?}{Cosa vorresti che facessi?}{}{}{}{}
+{305}{Spostati.}{}{5}{}{297}{so}
+{306}{Avvicinati.}{}{5}{}{297}{sc}
+{307}{Aspetta qui.}{}{5}{wa 0}{0}{wa }
+{308}{Sciogliete le righe.}{}{5}{}{0}{lv, lf30 1}
+{309}{[Indietro]}{}{5}{}{290}{}
+{310}{Sarà fatto.}{Sarà fatto.}{}{}{}{}
+{311}{Cosa ti serve sapere?}{Cosa ti serve sapere?}{}{}{}{}
+{312}{Mi piacerebbe sapere qualcosa di più su di te, Weldo...}{}{5}{}{}{ce}
+{330}{Cosa sai dirmi delle rovine di Vendigroth?}{}{5}{ss 18,ss-18}{344}{}
+{340}{E:}{}{1}{}{0}{}
+{341}{Spiacente, non posso aiutarti in questo.}{Spiacente, non posso aiutarti in questo.}{}{}{}{}
+{342}{K:}{}{5}{}{311}{}
+{343}{E:}{}{1}{}{0}{}
+{344}{Non molto, temo. Conosco solo la città nelle lande.}{Non molto, temo. Conosco solo la città nelle lande.}{}{}{}{}
+{345}{K:}{}{5}{}{311}{}
+{346}{E:}{}{5}{}{0}{}
+{350}{Ma andando all'avventura, naturalmente! Quale posto migliore da esplorare delle temute lande di Vendigroth!}{Ma andando all'avventura, naturalmente! Quale posto migliore da esplorare delle temute lande di Vendigroth!}{}{}{}{}
+{351}{Hai visto per caso qualche città là fuori nelle lande?}{}{5}{lf10 0}{170}{lf 0 1, lf 10 1}
+{352}{Hai trovato qualcosa di interessante nei tuoi viaggi?}{}{5}{}{130}{lf 0 1, lf 3 1}
+{353}{Che genere di mostri hai visto nel deserto?}{}{5}{}{210}{lf 0 1}
+{360}{[Si drizza in tutta la sua statura e cerca di guardarti negli occhi.] Che cosa stai insinuando? Posso andare all'avventura al pari dei migliori!}{[Si drizza in tutta la sua statura e cerca di guardarti negli occhi.] Che cosa stai insinuando? Posso andare all'avventura al pari dei migliori!}{}{}{}{}
+{361}{È solo che la maggior parte degli halfling non è portata per l'avventura, tutto qui.}{}{5}{}{370}{}
+{370}{Oh. Be', a dire il vero trovo la maggior parte degli halfling un po' noiosi. Nessun brivido nelle loro vite, e nemmeno ne cercano.}{Oh. Be', a dire il vero trovo la maggior parte degli halfling un po' noiosi. Nessun brivido nelle loro vite, e nemmeno ne cercano.}{}{}{}{}
+{371}{K:}{}{5}{}{30}{}
+{379}{E:}{}{5}{}{0}{}
+{380}{Oh, ti prego di scusare la mia scortesia. Non so cosa mi sia preso. Come posso aiutarti?}{Oh, ti prego di scusare la mia scortesia. Non so cosa mi sia preso. Come posso aiutarti?}{}{}{}{}
+{381}{W:}{}{1}{lf1 0}{20}{lf1 1}
+{382}{K:}{}{1}{lf1 1}{30}{}
+{389}{E:}{}{1}{}{0}{}
+{390}{Be', immagino che tu non possa farci nulla se sei la persona meschina che sembri. In cosa posso aiutarti?}{Be', immagino che tu non possa farci nulla se sei la persona meschina che sembri. In cosa posso aiutarti?}{}{}{}{}
+{391}{W:}{}{1}{lf1 0}{20}{lf1 1}
+{392}{K:}{}{1}{lf1 1}{40}{}
+{393}{Potrai urlare pietà mentre ti uccido.}{}{5}{}{0}{co}
+{399}{E:}{}{1}{}{0}{}
+{400}{Va bene, va bene, ti chiedo scusa. Non c'è bisogno di scaldarsi tanto! Che cosa vuoi?}{Va bene, va bene, ti chiedo scusa. Non c'è bisogno di scaldarsi tanto! Che cosa vuoi?}{}{}{}{}
+{401}{W:}{}{1}{lf1 0}{20}{lf1 1}
+{402}{K:}{}{1}{lf1 1}{40}{}
+{403}{Voglio che tu urli pietà mentre ti uccido.}{}{5}{}{0}{co}
+{409}{Niente. Buona giornata.}{}{5}{}{0}{}
+{410}{Nei miei numerosi viaggi attraverso le lande, mi sono imbattuto in una sola città... ma non so se mi sento a mio agio nel rivelarne la posizione a un idiota come te.}{Nei miei numerosi viaggi attraverso le lande, mi sono imbattuto in una sola città... ma non so se mi sento a mio agio nel rivelarne la posizione a un idiota come te.}{}{}{}{}
+{411}{Per favoooore?}{}{-4}{}{420}{}
+{412}{Io no idiota! Io no piace te ora!}{}{-4}{}{450}{}
+{420}{Mmmh. C'è una cosa di cui ho bisogno. Se me la procurassi, ti direi dove si trova la città.}{Mmmh. C'è una cosa di cui ho bisogno. Se me la procurassi, ti direi dove si trova la città.}{}{}{}{}
+{421}{Cosa essere quello?}{}{-4}{}{430}{}
+{430}{Ho trovato un congegno molto interessante durante una scorribanda qui vicino. [Solleva un oggetto piuttosto piccolo e peculiare perché tu lo veda.] L'ho trovato in alcune vecchie rovine là fuori nelle lande.}{Ho trovato un congegno molto interessante durante una scorribanda qui vicino. [Solleva un oggetto piuttosto piccolo e peculiare perché tu lo veda.] L'ho trovato in alcune vecchie rovine là fuori nelle lande.}{}{}{}{}
+{431}{Eh?}{}{-4}{}{440}{}
+{440}{Esatto. Non sono riuscito a recuperare tutti i pezzi per questo, poiché sono stato assalito da alcune lucertole. Se mi vai a prendere il pezzo di cui ho bisogno, ti mostrerò dove si trova la vecchia città.}{Esatto. Non sono riuscito a recuperare tutti i pezzi per questo, poiché sono stato assalito da alcune lucertole. Se mi vai a prendere il pezzo di cui ho bisogno, ti mostrerò dove si trova la vecchia città.}{}{}{}{qu 1047 1}
+{441}{Capito!}{}{-4}{}{100}{qu1047 2}
+{442}{È questo pezzo? [Mostragli il pezzo.]}{}{-4}{in5605}{250}{}
+{449}{Io no vuole. Io va via.}{}{-4}{}{0}{}
+{450}{Mmmh. C'è una cosa di cui ho bisogno. Se me la procurassi, ti direi dove si trova la città.}{Mmmh. C'è una cosa di cui ho bisogno. Se me la procurassi, ti direi dove si trova la città.}{}{}{}{}
+{451}{Cosa essere quello?}{}{-4}{}{430}{}
+{460}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{461}{Mi racconti le tue avventure?}{}{5}{lf 0 0}{40}{}
+{462}{Raccontami di più delle tue avventure.}{}{5}{lf 0 1}{40}{}
+{463}{A proposito della città nel deserto...}{}{5}{lf10 1, ar-11}{50}{}
+{464}{Ho deciso di cercare il pezzo che vuoi.}{}{5}{qu 1047 1}{100}{}
+{465}{Ho il pezzo che volevi.}{}{5}{qu 1047 2, in 5605}{250}{}
+{468}{E:}{}{1}{}{0}{}
+{470}{Ho trovato un congegno molto interessante durante una scorribanda qui vicino. [Solleva un oggetto piuttosto piccolo e peculiare perché tu lo veda.] L'ho trovato in alcune vecchie rovine là fuori nelle lande. Il guaio è che manca un pezzo. Così com'è non funziona.}{Ho trovato un congegno molto interessante durante una scorribanda qui vicino. [Solleva un oggetto piuttosto piccolo e peculiare perché tu lo veda.] L'ho trovato in alcune vecchie rovine là fuori nelle lande. Il guaio è che manca un pezzo. Così com'è non funziona.}{}{}{}{}
+{471}{Vi ascolto.}{}{5}{}{90}{}
+{480}{Non lo so... forse se prima facessi qualcosa per me...}{Non lo so... forse se prima facessi qualcosa per me...}{}{}{}{}
+{481}{Senti, minuscolo sciocco, faresti meglio a dirtelo.}{}{5}{ra -2, ra -5, ra -6, ps 10}{80}{re -10}
+{482}{Cosa sarebbe?}{}{5}{lf3 1}{90}{}
+{483}{Comincio a chiedermi se tu sappia davvero dove si trovi la città.}{}{5}{ps 10}{120}{}
+{484}{E se invece ti pagassi?}{}{5}{}{270}{}
+{485}{Cosa sarebbe?}{}{5}{lf3 0}{470}{}

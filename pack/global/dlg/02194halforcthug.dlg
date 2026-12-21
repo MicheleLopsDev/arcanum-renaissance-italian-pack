@@ -1,0 +1,85 @@
+{1}{'Ehi, che abbiamo qui? Credi di poter passeggiare nel nostro quartiere senza pagare dazio? Sgancia 25 monete, furfante dalle orecchie a punta!}{'Ehi, che abbiamo qui? Credi di poter passeggiare nel nostro quartiere senza pagare dazio? Sgancia 25 monete, furfante dalle orecchie a punta!}{}{}{}{}
+{2}{E se non lo facessi?}{}{5}{}{130}{re-10}
+{3}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
+{4}{Ma io no vuole dare mie monete.}{}{-4}{}{130}{re-10}
+{5}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
+{9}{Non ho 25 monete, buon signore.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1, gf2486 1}
+{10}{Io non c'è 25 soldi.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{11}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{}
+{12}{Io andare via adesso.}{}{-4}{}{145}{}
+{13}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{14}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{20}{'Ehi, che abbiamo qui? Credi di poter passeggiare nel nostro quartiere senza pagare dazio? Sgancia 25 monete, piccola donnola grassoccia!}{'Ehi, che abbiamo qui? Credi di poter passeggiare nel nostro quartiere senza pagare dazio? Sgancia 25 monete, piccola donnola grassoccia!}{}{}{}{}
+{21}{E se non lo facessi?}{}{5}{}{130}{re-10}
+{22}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$25}{0}{$$-25, fl 140 ,gf2483 1}
+{23}{Ma io no vuole dare mie monete.}{}{-4}{}{130}{re-10}
+{24}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{28}{Non ho 25 monete, buon signore.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{29}{Io non c'è 25 soldi.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{30}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{}
+{31}{Io andare via adesso.}{}{-4}{}{145}{}
+{32}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{33}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{40}{Oooh, guardate. È uno della classe dirigente, eccolo! Un lurido piccolo rospo di gnomo! Credi di poter passeggiare nel nostro quartiere senza pagare dazio? Sgancia 25 monete, piccolo sgorbio rinsecchito!}{Oooh, guardate. È uno della classe dirigente, eccolo! Un lurido piccolo rospo di gnomo! Credi di poter passeggiare nel nostro quartiere senza pagare dazio? Sgancia 25 monete, piccolo sgorbio rinsecchito!}{}{}{}{}
+{41}{E se non lo facessi?}{}{5}{}{130}{re-10}
+{42}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{43}{Ma io no vuole dare mie monete.}{}{-4}{}{130}{re-10}
+{44}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{48}{Non ho 25 monete, buon signore.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{49}{Io non c'è 25 soldi.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{50}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{}
+{51}{Io andare via adesso.}{}{-4}{}{145}{}
+{52}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{53}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{60}{'Ehi, che abbiamo qui? Un porco umano dalla faccia smorta, che crede di poter passeggiare nel nostro quartiere senza pagare dazio. Sgancia 25 monete, noioso idiota!}{Ehi, che abbiamo qui? Una sgualdrina umana dalla faccia smorta, che crede di poter passeggiare nel nostro quartiere senza pagare dazio. Sgancia 25 monete, noiosa idiota!}{}{}{}{}
+{61}{E se non lo facessi?}{}{5}{}{130}{re-10}
+{62}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{63}{Ma io no vuole dare mie monete.}{}{-4}{}{130}{re-10}
+{64}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{68}{Non ho 25 monete, buon signore.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{69}{Io non c'è 25 soldi.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{70}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{}
+{71}{Io andare via adesso.}{}{-4}{}{145}{}
+{72}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{73}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{80}{'Ehi, che abbiamo qui? Un rospo di nano amante del fango, che crede di poter passeggiare nel nostro quartiere senza pagare dazio. Sgancia 25 monete, cane barbuto!}{'Ehi, che abbiamo qui? Un rospo di nano amante del fango, che crede di poter passeggiare nel nostro quartiere senza pagare dazio. Sgancia 25 monete, cane barbuto!}{}{}{}{}
+{81}{E se non lo facessi?}{}{5}{}{130}{re-10}
+{82}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{83}{Ma io no vuole dare mie monete.}{}{-4}{}{130}{re-10}
+{84}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{88}{Non ho 25 monete, buon signore.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{89}{Io non c'è 25 soldi.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{90}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{}
+{91}{Io andare via adesso.}{}{-4}{}{145}{}
+{92}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{93}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{100}{'Ehi, che abbiamo qui? Credi di poter passeggiare nel nostro quartiere senza pagare... [si ferma per osservarti più da vicino]. Oh, chiedo scusa, fratello. Non avevo capito che fossi uno dei nostri. Stiamo solo riscuotendo dai locali, capisci... beh, buona serata.}{Ehi, che abbiamo qui? Credi di poter passeggiare nel nostro quartiere senza pagare... [si ferma per osservarti più da vicino]. Oh, chiedo scusa, sorella. Non avevo capito che fossi una dei nostri. Stiamo solo riscuotendo dai locali, capisci... beh, buona serata.}{}{}{}{, gf2483 1}
+{101}{Aspettate... Non approvo tutto questo! Ci state facendo una pessima reputazione!}{}{5}{}{110}{re-10}
+{102}{Buona serata.}{}{5}{}{0}{}
+{103}{Otei.}{}{-4}{}{0}{}
+{110}{Oh, capisco, uno di "quelli". Sparisci, leccapiedi, prima che decida di insegnarti cosa significa avere sangue orchesco!}{Oh, capisco, uno di "quelli". Sparisci, leccapiedi, prima che decida di insegnarti cosa significa avere sangue orchesco!}{}{}{}{}
+{111}{Leccherete i miei stivali prima che questa storia finisca, porco!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{112}{Buona serata a voi, allora.}{}{5}{}{0}{}
+{119}{Prendete questo cane, ragazzi!}{Insegniamo un po' di buone maniere a questa sgualdrina, ragazzi!}{}{}{}{}
+{120}{[Questo teppista orchesco si volta verso i suoi compagni e sussurra.] Lasciate perdere questo qui, ragazzi. È un mezzo ogre. Non ci serve attirarci addosso guai del genere...}{[Questo teppista orchesco si volta verso i suoi compagni e sussurra.] Lasciate perdere questo qui, ragazzi. È un mezzo ogre. Non ci serve attirarci addosso guai del genere...}{}{}{}{}
+{130}{[Si avvicina a te in modo minaccioso.] Allora assaggerai il filo della mia lama, cane!}{[Si avvicina a te in modo minaccioso.] Allora assaggerai il filo della mia lama, sgualdrina!}{}{}{}{}
+{131}{Capisco il vostro punto di vista. Ecco. [Gli consegni le monete.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{132}{Sono un po' a corto di denaro al momento...}{}{5}{}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{133}{Va bene.}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{134}{Io non c'è soldi.}{}{-4}{}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{135}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{136}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{139}{Peggio per te, stolto. Allora dovrai pagare col sangue!}{Peggio per te, stolto. Allora dovrai pagare col sangue!}{}{}{}{}
+{140}{[Esibisce un sorriso palesemente falso e insolente.] Molto obbligato, signore, se avessi un cappello me lo toglierei davanti a voi! Ah ah. Speriamo davvero che trascorriate una piacevole serata...}{[Esibisce un sorriso palesemente falso e insolente.] Molto obbligato, signora, se avessi un cappello me lo toglierei davanti a voi! Ah ah. Speriamo davvero che trascorriate una piacevole serata...}{}{}{}{}
+{145}{No, no, non funziona affatto così. Vedi, tu ci dai i soldi, oppure noi ti tagliamo la gola. Semplice, eh?}{No, no, non funziona affatto così. Vedi, tu ci dai i soldi, oppure noi ti tagliamo la gola. Semplice, eh?}{}{}{}{}
+{146}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{147}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$25}{0}{$$-25, fl 140 , gf2483 1}
+{148}{Non ho 25 monete, buon signore.}{}{5}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{149}{Io non c'è 25 soldi.}{}{-4}{$$-25}{0}{fl 139 ,co, gf2484 1, gf2486 1}
+{150}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{151}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co, gf2484 1, gf2486 1}
+{160}{[Questo brutale mezzorco ti guarda e grugnisce.] Hurgh.}{[Questo brutale mezzorco ti guarda e grugnisce.] Hurgh.}{}{}{}{}
+{161}{Eh? Chi è là? Fatti vedere!}{Eh? Chi è là? Fatti vedere!}{}{}{}{}
+{162}{Ti prenderemo più tardi, cane!}{Ti prenderemo più tardi, sgualdrina!}{}{}{}{}
+{163}{[Questo teppista orchesco sembra spaventato.] È un ogre, ragazzi! Indietro, non vogliamo guai...}{[Questo teppista orchesco sembra spaventato.] È un ogre, ragazzi! Indietro, non vogliamo guai...}{}{}{}{}
+{164}{Buonasera, fratello.}{Buonasera, sorella.}{}{}{}{}

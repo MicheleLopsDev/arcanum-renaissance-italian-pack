@@ -1,0 +1,47 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:10, 6}{}{1}{}{25}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Ah... un mago veramente potente! Sarà un piacere assistervi, signore.}{Ah... una maga veramente potente! Sarà un piacere assistervi, signora!}{}{}{}{}
+{9}{T:10, 6}{}{1}{}{25}{}
+{10}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{11}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{È un piacere rivedervi, @pcname@. Cosa posso offrirvi?}{È un piacere rivedervi, @pcname@. Cosa posso offrirvi?}{}{}{}{}
+{15}{T:10, 6}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Credo di capire, ora... siete un uomo dedito alla tecnologia! Temo che non potrò esservi d'aiuto, poiché non desidero che le mie merci magiche vengano compromesse.}{Credo di capire, ora... siete una persona dedita alla tecnologia, signora! Temo che non potrò esservi d'aiuto, poiché non desidero che le mie merci magiche vengano compromesse.}{}{}{}{}
+{20}{I:}{}{1}{}{0}{re -3}
+{21}{F:}{}{1}{}{0}{re -1}
+{22}{E:}{}{1}{}{0}{}
+{23}{}{}{}{}{}{}
+{24}{}{}{}{}{}{}
+{25}{C'è altro che posso fare per voi?}{C'è altro che posso fare per voi?}{}{}{}{}
+{26}{T:10, 6}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Ho ogni genere di mercanzia da commerciare... Armature magiche, armi incantate, pregiati archi elfici, gioielli incantati e ogni sorta di pergamene magiche. Sono certo che rimarrete soddisfatti dalla loro qualità e dal loro potere.}{Ho ogni genere di mercanzia da commerciare... Armature magiche, armi incantate, pregiati archi elfici, gioielli incantati e ogni sorta di pergamene magiche. Sono certo che rimarrete soddisfatti dalla loro qualità e dal loro potere.}{}{}{}{}
+{31}{T:10, 6}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Cosa vuoi @pcname@?}{Cosa vuoi @pcname@?}{}{}{}{}
+{36}{T:10, 6}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Aspettate, riconosco un tecnologo quando ne vedo uno! La vostra aura tecnologica è troppo potente per le mie merci! Vi prego di allontanarvi dalle mie vicinanze!}{Aspettate, riconosco un tecnologo quando ne vedo uno! La vostra aura tecnologica è troppo potente per le mie merci! Vi prego di allontanarvi dalle mie vicinanze!}{}{}{}{}
+{41}{I:}{}{1}{}{0}{re -3}
+{42}{F:}{}{1}{}{0}{re -1}
+{43}{E:}{}{1}{}{0}{}
+{44}{Cosa? Siete un tecnologo! State forse cercando di distruggere le mie merci? Andate via di qui!}{Cosa? Siete un tecnologo! State forse cercando di distruggere le mie merci? Andate via di qui!}{}{}{}{}
+{45}{I:}{}{1}{}{0}{re -3}
+{46}{F:}{}{1}{}{0}{re -1}
+{47}{E:}{}{1}{}{0}{}

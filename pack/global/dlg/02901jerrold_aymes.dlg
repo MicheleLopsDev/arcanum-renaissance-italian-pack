@@ -1,0 +1,44 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{La prego, signore. Posso farle una domanda?}{}{5}{re-40, gf2677 0}{11}{}
+{3}{Posso farle una domanda, signore?}{}{5}{re41, gf2677 0}{29}{}
+{4}{Ehm... io chiede' quaccosa... pe' favo'e?}{}{-4}{re-40, gf2677 0}{11}{}
+{5}{Ehm... io chiede' quaccosa?}{}{-4}{re41, gf2677 0}{29}{}
+{6}{A proposito di quell'addestramento?}{}{5}{gf2677 1, sk4 9, tr4 1, tr4 -1}{62}{}
+{7}{Uh... io addestra?}{}{-4}{gf2677 1, sk4 9, tr4 1, tr4 -1}{62}{}
+{8}{Siete libero!}{}{5}{gf2677 1, sk4 -8, tr4 -1}{-2}{}
+{9}{Uh... tu libero!}{}{-4}{gf2677 1, sk4 -8, tr4 -1}{-2}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Normalmente non vi rivolgerei la parola, compagno... ma visto che non ho nient'altro con cui intrattenermi, vi concedo un momento.}{Normalmente non vi rivolgerei la parola, signora... ma visto che non ho nient'altro con cui intrattenermi, dovrete bastare. Che volete?}{}{}{}{}
+{12}{Perché vi trovate qui dentro?}{}{5}{}{40}{}
+{13}{Uh... Perché tu 'qqui?}{}{-4}{}{40}{}
+{14}{}{}{}{}{}{}
+{16}{F:}{}{1}{}{0}{}
+{29}{...Non è che abbia di meglio da fare. Che cosa volete?}{...Beh! Ma che bella vista. Che posso fare per voi, tesoro?}{}{}{}{}
+{30}{Mi chiedevo perché vi troviate qui dentro.}{}{5}{}{40}{}
+{31}{Uh... Perché tu 'qqui?}{}{-4}{}{40}{}
+{32}{}{}{}{}{}{}
+{34}{F:}{}{1}{}{0}{}
+{40}{Bah! Qualche idiota mi ha insultato giù al pub! Stavo dandogli una lezione di buone maniere quando quei maledetti gendarmi sono irrotti e mi hanno trascinato via. Se solo mi avessero lasciato qualche minuto in più, avrei insegnato a quel bifolco una lezione che non avrebbe mai dimenticato. [Fa un gesto con le mani, come se pugnalasse qualcuno alle spalle.]}{Bah! Qualche idiota mi ha insultato giù al pub! Stavo dandogli una lezione di buone maniere quando quei maledetti gendarmi sono irrotti e mi hanno trascinato via. Se solo mi avessero lasciato qualche minuto in più, avrei insegnato a quel bifolco una lezione che non avrebbe mai dimenticato. [Fa un gesto con le mani, come se pugnalasse qualcuno alle spalle.]}{}{}{}{}
+{41}{Mio Dio.}{}{1}{sk4 -8, tr4 -1}{}{fl 46}
+{42}{Siete abile nell'attacco alle spalle, vedo?}{}{5}{sk4 9, tr4 1, tr4 -1}{47}{}
+{43}{Uh... tu bravo a dare botte dietro?}{}{-4}{sk4 9, tr4 1, tr4 -1}{47}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Bah! Ne ho abbastanza di voi! Lasciatemi in pace!}{Bah! Ne ho abbastanza di voi! Lasciatemi in pace!}{}{}{}{}
+{47}{Abile! E quanto... Dica, non è che per caso cercate l'addestramento da Esperto nel mio particolare 'campo'?}{Abile! E quanto... Dica, non è che per caso cercate l'addestramento da Esperto nel mio particolare 'campo'?}{}{}{}{}
+{48}{Cerco di diventare un Esperto nell'arte dell'attacco alle spalle...}{}{5}{}{51}{}
+{49}{Uh... sì. Io volere essere Esperto botta dietro.}{}{-4}{}{51}{}
+{50}{F:}{}{1}{}{0}{}
+{51}{Vi dirò una cosa. Pagate la mia cauzione. Insomma... fatemi uscire di qui, e vi addestrerò. Che ne dite?}{Vi dirò una cosa. Pagate la mia cauzione. Insomma... fatemi uscire di qui, e vi addestrerò. Che ne dite?}{}{}{}{gf2680 1}
+{52}{Ci penserò.}{}{5}{}{0}{}
+{53}{A chi devo rivolgermi?}{}{5}{}{57}{}
+{54}{Uh... io pensa.}{}{-4}{}{0}{}
+{55}{Uh... con chi io parla?}{}{-4}{}{57}{}
+{56}{F:}{}{1}{}{0}{}
+{57}{Il custode. Venite a parlarmi una volta pagata la cauzione. Vi addestrerò allora.}{Il custode. Venite a parlarmi una volta pagata la cauzione. Vi addestrerò allora.}{}{}{}{}
+{58}{Tornerò a breve.}{}{5}{}{0}{}
+{59}{Uh... io torna.}{}{-4}{}{0}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{Beh! Grazie, compagno!}{Beh! Grazie, signora!}{}{}{}{}
+{62}{Mille grazie, @pcname@! [Si prende qualche istante per mostrarvi alcune tecniche che non avevate mai visto prima.] Molto bene. Ora siete un Esperto nell'attacco alle spalle. Devo mettermi in marcia. Grazie ancora.}{Mille grazie, @pcname@! [Si prende qualche istante per mostrarvi alcune tecniche che non avevate mai visto prima.] Molto bene. Ora siete un Esperto nell'attacco alle spalle. Devo mettermi in marcia. Grazie ancora.}{}{}{}{tr4 2}
+{63}{Addio, Jerrold.}{}{5}{}{-3}{}
+{64}{Ehm... Cia-ciao.}{}{-4}{}{-3}{}

@@ -1,0 +1,117 @@
+{1}{G:}{}{}{}{}{}
+{2}{Saluti, Nobilissima. Posso chiedere quale collegio avete padroneggiato?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Di quale collegio siete maestra, grande maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Quindi di cosa sei la maestra, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonate la mia eventuale offesa grande maga. Posso chiedere il vostro nome?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Ehm... Posso chiedere il vostro nome, signora?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Abbastanza scortese per una "maestra". Voi chi siete, comunque?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Ho una domanda.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Maestra Ve'Tura? Posso farvi una domanda?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Posso rubarti un momento, Ve'Tura?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Uff! ...ho una domanda... "maestra".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Perdonate la mia intrusione Ve'Tura. Posso farvi una domanda?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Posso rubarvi un momento del vostro tempo, Ve'Tura?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Ehm... Quale tuo nome?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Ehm... quale tuo nome, cattiva?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Ehm... Io chiede cosa, cattiva?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Ho migliorato le mie abilità di traslazione, Maestra Ve'Tura.}{}{5}{lf4 1, sc0 5, lf5 0}{78}{}
+{19}{Ho accresciuto la mia aura magica, Maestra Ve'Tura.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Sono interessato a diventare un maestro di traslazione.}{}{5}{gf2411 0, ma30, lf1 1, sc0 5}{101}{}
+{21}{Non ho ancora completato la prova per la maestria, Ve'Tura.}{}{5}{LF7 1, GF2412 0}{115}{}
+{22}{Ho completato la prova e sono diventato maestro di traslazione!}{}{5}{gf2412 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Io sono Ve'Tura, Maestra di Traslazione. Come posso illuminarti?}{Io sono Ve'Tura, Maestra di Traslazione. Come posso illuminarti?}{}{}{}{lf1 1}
+{29}{Sono onorato di conoscervi, signora.}{}{5}{sc0 1, sc0 -4, lf4 0}{73}{}
+{30}{Sono onorato di conoscervi, signora.}{}{5}{sc0 5, lf5 0}{78}{}
+{31}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{sc0 0, lf3 0}{65}{}
+{32}{Per favore, spiegami la traslazione.}{}{5}{sc0 0, lf2 0}{57}{}
+{33}{Che è traslasione?}{}{-4}{sc0 0, lf2 0}{57}{}
+{34}{Tu pensa tecnulogia fa male a te?}{}{-4}{sc0 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc0 0}{0}{}
+{36}{Certamente. Come posso illuminarti?}{Certamente. Come posso illuminarti?}{}{}{}{}
+{37}{Ho migliorato le mie abilità di traslazione, Maestra Ve'Tura.}{}{5}{lf4 1, sc0 5, lf5 0}{78}{}
+{38}{Ho accresciuto la mia aura magica, Maestra Ve'Tura.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Sono interessato a diventare un maestro di traslazione.}{}{5}{gf2411 0, ma30, sc0 5}{101}{}
+{40}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{41}{Per favore, spiegami la traslazione.}{}{5}{lf2 0}{57}{}
+{42}{Che è traslasione?}{}{-4}{lf2 0}{57}{}
+{43}{Tu pensa tecnulogia fa male a te?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Hai bisogno di altro?}{Hai bisogno di altro?}{}{}{}{}
+{47}{Ho migliorato le mie abilità di traslazione, Maestra Ve'Tura.}{}{5}{lf4 1, sc0 5, lf5 0}{78}{}
+{48}{Ho accresciuto la mia aura magica, Maestra Ve'Tura.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Sono interessato a diventare un maestro di traslazione.}{}{5}{gf2411 0, ma30, sc0 5}{101}{}
+{50}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{51}{Per favore, spiegami la traslazione.}{}{5}{lf2 0}{57}{}
+{52}{No. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{53}{Che è traslasione?}{}{-4}{lf2 0}{57}{}
+{54}{Tu pensa tecnulogia fa male a te?}{}{-4}{lf3 0}{65}{}
+{55}{No. Grazie.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{La traslazione è il movimento di corpi o oggetti per sola forza di volontà. È una magia estremamente avanzata, che richiede un'immensa concentrazione per essere eseguita correttamente.}{La traslazione è il movimento di corpi o oggetti per sola forza di volontà. È una magia estremamente avanzata, che richiede un'immensa concentrazione per essere eseguita correttamente.}{}{}{}{lf2 1}
+{58}{Una delle migliori abilità magiche disponibili, a mio parere signora.}{}{5}{}{46}{re+2}
+{59}{Molto interessante...}{}{5}{}{46}{}
+{60}{Ha! Non ho bisogno di concentrarmi per usare il treno... Dovresti provarlo.}{}{5}{ma-29}{46}{re-2}
+{61}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{62}{Tu pensa tecnulogia fa male a te?}{}{-4}{lf3 0}{65}{}
+{63}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Minacciata? Oh no, oh no... Vi prego di ricordare, signore, che la forza incommensurabile che chiamiamo magia è con noi fin dall'alba dei tempi. Questa nuova "tecnologia" è soltanto un atteggiamento passeggero. Col tempo vedrete i libri di storia relegarla a qualcosa di insignificante.}{Minacciata? Oh no, oh no... Vi prego di ricordare, signora, che la forza incommensurabile che chiamiamo magia è con noi fin dall'alba dei tempi. Questa nuova "tecnologia" è soltanto un atteggiamento passeggero. Col tempo vedrete i libri di storia relegarla a qualcosa di insignificante.}{}{}{}{lf3 1}
+{66}{Sì. Siete molto saggia, Maestra Ve'Tura, a scorgere tale verità.}{}{5}{}{46}{re+3}
+{67}{Siete incredibilmente ingenua, se è "questo" ciò che credete, maga.}{}{5}{ma-29}{46}{re-3}
+{68}{Hmm... Un'opinione interessante. Grazie per averla condivisa con me.}{}{5}{}{46}{}
+{69}{Per favore, spiegami la traslazione.}{}{5}{lf2 0}{57}{}
+{70}{Che è traslasione?}{}{-4}{lf2 0}{57}{}
+{71}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ah... sento che hai studiato traslazione. Una scelta di studi eccellente, signore. Anch'io sono onorato di conoscerti @pcname@.}{Ah... sento che hai studiato traslazione. Una scelta di studi eccellente, signora. Anch'io sono onorato di conoscerti @pcname@.}{}{}{}{lf4 1}
+{74}{Grazie. Vi sentite minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{75}{Grazie, signora. Potete spiegarmi ulteriormente la traslazione?}{}{5}{lf2 0}{57}{}
+{76}{Grazie, maestra.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Vedo che sei diventato abile in tutti i rami della traslazione. Ti faccio le mie congratulazioni. Sono sicuro che sei piuttosto fiero del potere al tuo comando. Hai trovato difficile acquisire competenza nel teletrasporto?}{Vedo che sei diventato abile in tutti i rami della traslazione. Ti faccio le mie congratulazioni. Sono sicuro che sei piuttosto fiero del potere al tuo comando. Hai trovato difficile acquisire competenza nel teletrasporto?}{}{}{}{lf5 1}
+{79}{È stato naturale per me, signora.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Assolutamente sì, signora. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{È stato naturale per me, signora.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Assolutamente sì, signora. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{È stato naturale per me, signora.}{}{5}{gf2411 1}{46}{}
+{86}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Assolutamente sì, signora. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Avete padroneggiato tutti gli aspetti della traslazione, eppure la vostra aura magica appare debole. Temo che la vostra aura sia stata contaminata dai capricci della tecnologia. Un vero peccato. ...Qualora doveste accrescere le vostre capacità magiche, tornate da me. Potrei avere un'offerta da presentarvi.}{Avete padroneggiato tutti gli aspetti della traslazione, eppure la vostra aura magica appare debole. Temo che la vostra aura sia stata contaminata dai capricci della tecnologia. Un vero peccato. ...Qualora doveste accrescere le vostre capacità magiche, tornate da me. Potrei avere un'offerta da presentarvi.}{}{}{}{lf8 1}
+{90}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{91}{Preferisco percorrere una strada equilibrata tra le due.}{}{5}{}{46}{re-2}
+{92}{Penso che la tecnologia diventerà la norma, col tempo.}{}{5}{}{46}{re-5}
+{93}{Sto lavorando per migliorare le mie capacità magiche, signora.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... hai davvero una forte aura di magia attorno a te... mi chiedevo se potessi essere interessato a diventare un maestro di traslazione?}{Hmm... hai davvero una forte aura di magia attorno a te... mi chiedevo se potessi essere interessato a diventare un maestro di traslazione?}{}{}{}{lf61}
+{96}{Un maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{101}{}
+{97}{Cosa devo fare?}{}{5}{}{101}{}
+{98}{Per il momento no, grazie.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Per ottenere la maestria, dovete prima superare una prova difficile e pericolosa. Chi vi riesce viene ricompensato con un grande dono... lo sforzo necessario per lanciare ogni incantesimo del collegio padroneggiato diminuisce grandemente! ...Vi interesserebbe tentare la prova?}{Per ottenere la maestria, dovete prima superare una prova difficile e pericolosa. Chi vi riesce viene ricompensato con un grande dono... lo sforzo necessario per lanciare ogni incantesimo del collegio padroneggiato diminuisce grandemente! ...Vi interesserebbe tentare la prova?}{}{}{}{}
+{102}{Sì, lo sono, signora.}{}{5}{}{106}{}
+{103}{Sì.}{}{5}{}{106}{}
+{104}{Per il momento no, grazie.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Devo però avvertirti... puoi ottenere la maestria in un solo collegio di magia. Desideri tentare la prova e padroneggiare il collegio di traslazione, sopra tutti gli altri?}{Devo però avvertirti... puoi ottenere la maestria in un solo collegio di magia. Desideri tentare la prova e padroneggiare il collegio di traslazione, sopra tutti gli altri?}{}{}{}{}
+{107}{Sì, lo vorrei.}{}{5}{}{111}{}
+{108}{Ci rifletterò.}{}{5}{}{46}{}
+{109}{Per il momento no, grazie.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2832, gf2411 1, lf7 1}
+{112}{Grazie.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{}{}{}{}
+{116}{Completerò i miei preparativi ed eseguirò la prova. Addio.}{}{5}{}{0}{}
+{117}{Vado a diventare un maestro! Addio.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Ben fatto! Davvero ben fatto, @pcname@! Sono ben pochi coloro con cui ho avuto la gioia di congratularmi per un simile traguardo. Scoprirete che la vostra forza nel nostro collegio è raddoppiata. Pertanto sentirete metà della fatica quando lancerete un incantesimo. Di nuovo, le mie congratulazioni.}{Ben fatto! Davvero ben fatto, @pcname@! Sono ben pochi coloro con cui ho avuto la gioia di congratularmi per un simile traguardo. Scoprirete che la vostra forza nel nostro collegio è raddoppiata. Pertanto sentirete metà della fatica quando lancerete un incantesimo. Di nuovo, le mie congratulazioni.}{}{}{}{lf9 1}
+{120}{Grazie, maestra.}{}{5}{}{0}{}
+{121}{Grazie Ve'Tura. Posso chiedervi qualcos'altro?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}

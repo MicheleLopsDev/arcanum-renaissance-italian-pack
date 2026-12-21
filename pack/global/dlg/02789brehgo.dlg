@@ -1,0 +1,124 @@
+{1}{Ti prego... aiutami...}{Ti prego... aiutami...}{}{}{}{ }
+{2}{[Questo spirito sembra preda di un dolore atroce.] Ti prego... te ne supplico... il dolore...}{[Questo spirito sembra preda di un dolore atroce.] Ti prego... te ne supplico... il dolore...}{}{}{}{gf2642 1 }
+{3}{Cosa ti è successo?}{}{5}{lf1 0}{22}{lf1 1 }
+{4}{Cosa successo a te?}{}{-4}{lf1 0}{22}{lf1 1 }
+{5}{Ho avuto una conversazione con Arbalah... sei un bugiardo, amico mio!}{}{5}{gf2644 1, qb1159 3, lf1 1, gf2647 0}{142}{ }
+{6}{Io, ehm, devo parlare con l'"amico" che ti ha ucciso...}{}{5}{gf2644 1, qb1159 3, lf1 1, gf2647 0}{190}{ }
+{7}{Ho completato il tuo incarico. Arbalah è morto.}{}{5}{gf2643 1, qa1158 1, qb1158 3, lf1 1}{112}{qu1158 4 }
+{8}{Convincerò Arbalah a liberarti se mi aiuti. [Menzogna.]}{}{5}{lf3 1, gf2647 0}{182}{ }
+{9}{Ho deciso di uccidere Arbalah per te.}{}{5}{qu1158 1, lf1 1}{0}{qu1158 2, fl 71}
+{10}{Cosa posso fare per aiutarti?}{}{5}{qu1158 0, lf2 1, lf1 1}{32}{ }
+{11}{Io parlato a tipo Arbolo. Lui dice tu cattivo bugiardo!}{}{-4}{gf2644 1, qb1159 3, lf1 1, gf2647 0}{142}{ }
+{12}{Io ehm deve parlare a tipo che era amico che ucciso te!}{}{-4}{gf2644 1, qb1159 3, lf1 1, gf2647 0}{190}{ }
+{13}{Io ucciso Arbola tipo cattivo!}{}{-4}{gf2643 1, qa1158 1, qb1158 3, lf1 1}{112}{qu1158 4 }
+{14}{Io ehm... dice a Arbuloh di lasciare andare te! [Menzogna.]}{}{-4}{lf3 1, gf2647 0}{182}{ }
+{15}{Io ucciderò tipo Arboloh per te!}{}{-4}{qu1158 1, lf1 1}{0}{qu1158 2, fl 71}
+{16}{Cosa io fa per aiutare te?}{}{-4}{qu1158 0, lf2 1, lf1 1}{32}{ }
+{17}{Cosa mi darai se uccido Arbalah?}{}{5}{qu1158 1, lf1 1}{42}{ }
+{18}{Cosa tu dare a me se io uccide tipo prete cattivo?}{}{-4}{qu1158 1, lf1 1}{42}{ }
+{19}{Volevo che sapessi che ho restituito ad Arbalah il suo manufatto sacro.}{}{5}{qu1159 4}{200}{ }
+{20}{Io ridato cosa di Abdaloo a lui!}{}{-4}{qu1159 4}{200}{ }
+{21}{E:}{}{1}{}{0}{ }
+{22}{Sono stato... maledetto da... un prete... malvagio. Mi chiamavo Charles Brehgo... io e il mio amico... avevamo chiesto solo qualcosa da mangiare... un po' di sostentamento... eravamo poveri, erranti... e lui ci ha maledetti... il mio amico, colpito dalla follia... mi ha aggredito... mi ha ucciso... il dolore... sono condannato a restare legato a questo mondo, incapace di trovare pace... ti prego... ho bisogno del tuo aiuto...}{Sono stato... maledetto da... un prete... malvagio. Mi chiamavo Charles Brehgo... io e il mio amico... avevamo chiesto solo qualcosa da mangiare... un po' di sostentamento... eravamo poveri, erranti... e lui ci ha maledetti... il mio amico, colpito dalla follia... mi ha aggredito... mi ha ucciso... il dolore... sono condannato a restare legato a questo mondo, incapace di trovare pace... ti prego... ho bisogno del tuo aiuto...}{}{}{}{ }
+{23}{Cos'è esattamente che vorresti che facessi?}{}{5}{}{32}{ }
+{24}{Aiutarti? Se fossi vivo mi sputeresti addosso.}{}{5}{ra7}{92}{ }
+{25}{Gli umani sono dei barbari, con ogni probabilità te lo meriti, in qualche modo.}{}{5}{ra3}{102}{ }
+{26}{Non saprei... perché dovrei?}{}{5}{}{72}{ }
+{27}{Va bene. Cosa io deve fare?}{}{-4}{}{32}{ }
+{28}{Io no sa se vuole...}{}{-4}{}{72}{ }
+{32}{Devi uccidere il prete... Arbalah... vive qui [indica un punto sulla tua mappa]. Solo la sua... morte mi libererà...}{Devi uccidere il prete... Arbalah... vive qui [indica un punto sulla tua mappa]. Solo la sua... morte mi libererà...}{}{}{}{mm67, qu1158 1 }
+{33}{Non saprei, cosa mi darai se lo faccio?}{}{5}{}{42}{ }
+{34}{Io vuole qualcosina per uccidere tipo!}{}{-4}{}{42}{ }
+{35}{Certamente... la giustizia deve trionfare!}{}{5}{}{0}{qu1158 2, fl 71}
+{36}{Okkei dokkei!}{}{-4}{}{0}{qu1158 2, fl 71}
+{40}{Io va via. Tu fa paura...}{}{-4}{}{0}{ }
+{41}{Non credo proprio. Addio.}{}{5}{}{0}{ }
+{42}{Io... conosco un tesoro... sepolto da anni...}{Io... conosco un tesoro... sepolto da anni...}{}{}{}{lf2 1 }
+{43}{Se sapevi di questo tesoro, perché eri povero?}{}{7}{}{62}{ }
+{44}{Va bene! Dove sta?}{}{-4}{}{52}{ }
+{45}{Affare fatto. Tornerò quando il compito sarà finito.}{}{5}{}{0}{qu1158 2, fl 71}
+{51}{Io serve pensare tanto su questo poi dico se fa o no.}{}{-4}{}{0}{ }
+{52}{Porta a termine... il compito... e poi te lo dirò...}{Porta a termine... il compito... e poi te lo dirò...}{}{}{}{ }
+{53}{Va bene!}{}{-4}{}{0}{qu1158 2, fl 71}
+{62}{Avevamo fatto voto di povertà... eravamo monaci...}{Avevamo fatto voto di povertà... eravamo monaci...}{}{}{}{ }
+{63}{Capisco... allora vendicherò la tua morte!}{}{5}{}{0}{qu1158 2, fl 71}
+{64}{Non sono certo di crederti, ma lo farò comunque per te.}{}{5}{}{0}{qu1158 2, fl 71}
+{65}{Non ti credo e non mi interessa questa tua folle impresa.}{}{5}{}{0}{lf2 1 }
+{71}{Ti prego, fa' presto... liberami dal... dolore...}{Ti prego, fa' presto... liberami dal... dolore...}{}{}{}{ }
+{72}{Posso dirti... qualcosa di... prezioso...}{Posso dirti... qualcosa di... prezioso...}{}{}{}{ }
+{73}{Vi ascolto.}{}{5}{}{82}{ }
+{74}{Tu dice! Tu dice!}{}{-4}{}{82}{ }
+{82}{Prima... devi uccidere il prete... Arbalah... vive qui [indica un punto sulla tua mappa]. Solo la sua... morte mi libererà...}{Prima... devi uccidere il prete... Arbalah... vive qui [indica un punto sulla tua mappa]. Solo la sua... morte mi libererà...}{}{}{}{mm67, qu1158 1 }
+{83}{E quali preziose informazioni mi rivelerai in cambio del mio aiuto?}{}{5}{}{42}{ }
+{84}{Allora cosa tu dare a me?}{}{-4}{}{42}{ }
+{90}{Non sono un assassino. Addio.}{}{5}{}{0}{ }
+{91}{Io no vuole uccidere genti! Io va via!}{}{-4}{}{0}{ }
+{92}{Mai... io... protestavo contro il trattamento riservato a orchi e mezzorchi... quando ero ancora in vita... ero... un uomo di pace... e rispetto...}{Mai... io... protestavo contro il trattamento riservato a orchi e mezzorchi... quando ero ancora in vita... ero... un uomo di pace... e rispetto...}{}{}{}{ }
+{93}{Ho ancora dei dubbi... perché dovrei aiutarti?}{}{5}{}{72}{ }
+{94}{D'accordo, allora, cosa vorresti che facessi?}{}{5}{}{32}{ }
+{101}{Non ti credo e non mi interessa questa tua folle impresa.}{}{5}{}{0}{ }
+{102}{Concordo con te, saggio elfo... la mia razza è inferiore... è per questo che ho scelto una vita di devozione... e spiritualità...}{Concordo con te, saggio elfo... la mia razza è inferiore... è per questo che ho scelto una vita di devozione... e spiritualità...}{}{}{}{ }
+{103}{Ho ancora dei dubbi... perché dovrei aiutarti?}{}{5}{}{72}{ }
+{104}{D'accordo, allora, cosa vorresti che facessi?}{}{5}{}{32}{ }
+{111}{Non ti credo e non mi interessa questa tua folle impresa.}{}{5}{}{0}{lf2 1 }
+{112}{[Inizia a ridere maniacalmente.] Ah ah ah ih ih ih ah ah aaaaaahahhahahahahah}{[Inizia a ridere maniacalmente.] Ah ah ah ih ih ih ah ah aaaaaahahhahahahahah}{}{}{}{ }
+{113}{Che c'è? Cosa c'è di tanto divertente?}{}{5}{}{122}{ }
+{114}{Cosa c'è di tanto divertente? Dimmi dove si trova il tesoro!}{}{5}{lf2 1}{132}{ }
+{115}{Cosa fa ridere?}{}{-4}{}{122}{ }
+{116}{Cosa ride? Dove mio tesoro?}{}{-4}{lf2 1}{132}{ }
+{122}{Stolto... mi hai liberato... e hai compiuto la mia vendetta dall'oltretomba... voglio... che tu sappia... che ridevo mentre sventravo la famiglia di Arbalah... imploravano pietà... ora sei complice... del massacro di innocenti... addio, cane ignorante...}{Stolta... mi hai liberato... e hai compiuto la mia vendetta dall'oltretomba... voglio... che tu sappia... che ridevo mentre sventravo la famiglia di Arbalah... imploravano pietà... ora sei complice... del massacro di innocenti... addio, sgualdrina ignorante...}{}{}{}{gf2645 1 }
+{123}{Bastardo! Troverò il modo di tormentarti, cane!}{}{5}{}{-11}{ }
+{124}{Tu tipo cattivo e scemo. Tu no piace a me.}{}{-4}{}{-11}{ }
+{125}{Al contrario, anch'io provo piacere nell'uccidere gli innocenti.}{}{5}{}{-11}{al-100 }
+{126}{Cosa vuole dire? Uccidere divertente! A me no importa chi!}{}{-4}{}{-11}{al-100 }
+{132}{Non c'è nessun tesoro, stolto... mi hai liberato... e hai compiuto la mia vendetta dall'oltretomba... voglio... che tu sappia... che ridevo mentre sventravo la famiglia di Arbalah... imploravano pietà... ora sei complice... del massacro di innocenti... addio, cane ignorante...}{Non c'è nessun tesoro, stolto... mi hai liberato... e hai compiuto la mia vendetta dall'oltretomba... voglio... che tu sappia... che ridevo mentre sventravo la famiglia di Arbalah... imploravano pietà... ora sei complice... del massacro di innocenti... addio, cane ignorante...}{}{}{}{gf2645 1 }
+{133}{Bastardo! Troverò il modo di tormentarti, cane!}{}{5}{}{-11}{ }
+{134}{Tu tipo cattivo e scemo. Tu no piace a me.}{}{-4}{}{-11}{ }
+{135}{Al contrario, anch'io provo piacere nell'uccidere gli innocenti.}{}{5}{}{-11}{al-100 }
+{136}{Cosa vuole dire? Uccidere divertente! A me no importa chi!}{}{-4}{}{-11}{al-100 }
+{142}{Ahahahah!... Ma... ci ero quasi riuscito a fartelo uccidere per me... ahahaaaaagh... il dolore...}{Ahahahah!... Ma... ci ero quasi riuscito a fartelo uccidere per me... ahahaaaaagh... il dolore...}{}{}{}{ }
+{143}{Dimmi dov'è Fahrkus!}{}{5}{}{152}{ }
+{144}{Io vuole sapere dove sta Farkhimus!}{}{-4}{}{152}{ }
+{152}{Perché dovrei... dirtelo?... Resterò comunque qui... per l'eternità...}{Perché dovrei... dirtelo?... Resterò comunque qui... per l'eternità...}{}{}{}{ }
+{162}{Non vuoi vendicarti del tuo assassino?}{}{5}{}{172}{ }
+{163}{Io uccide lui per te! Io fa vendetta!}{}{-4}{}{172}{ }
+{164}{Ho convinto Arbalah a liberarti, se mi aiuti. [Menzogna.]}{}{5}{}{182}{ }
+{166}{Io ehm... dice a Arbuloh di lasciare andare te! [Menzogna.]}{}{-4}{}{182}{ }
+{172}{Perché... dovrebbe importarmi... avrei fatto lo stesso... a lui... se non fosse stato più veloce... in ogni caso... resterò comunque qui...}{Perché... dovrebbe importarmi... avrei fatto lo stesso... a lui... se non fosse stato più veloce... in ogni caso... resterò comunque qui...}{}{}{}{ }
+{173}{Convincerò Arbalah a liberarti, se mi aiuterai. [Menzogna.]}{}{5}{}{182}{ }
+{174}{Io ehm... dice a Arbuloh di lasciare andare te! [Menzogna.]}{}{-4}{}{182}{ }
+{180}{E:}{}{-4}{}{0}{lf3 1 }
+{181}{Allora puoi marcire qui per l'eternità.}{}{5}{}{0}{lf3 1 }
+{182}{Lo faresti davvero, vero?... Se c'è una... cosa... di voi tipi... nobili... è che fareste la cosa giusta, anche... a costo della vita... molto bene... qualsiasi cosa pur di liberarmi da questo... dolore... [indica un punto sulla tua mappa]... Fahrkus è... qui...}{Lo faresti davvero, vero?... Se c'è una... cosa... di voi tipi... nobili... è che fareste la cosa giusta, anche... a costo della vita... molto bene... qualsiasi cosa pur di liberarmi da questo... dolore... [indica un punto sulla tua mappa]... Fahrkus è... qui...}{}{}{}{mm66, gf2647 1 }
+{183}{Vi ringrazio per le informazioni.}{}{5}{}{0}{fl 71}
+{184}{Grazie!}{}{-4}{}{0}{fl 71}
+{185}{Grazie. A proposito, ho mentito... continuerai a marcire qui per sempre!}{}{5}{}{0}{qu1158 6, lf5 1, fl 189}
+{186}{Ah ah! Tu stupido! Io detto bugia! Tu resta qui per sempri!}{}{-4}{}{0}{qu1158 6, lf5 1, fl 189}
+{189}{Aaaaaaaaaagh! No... non può essere!... Il dolore!... Ti prego... ti perseguiterò... maledirò... i tuoi cari... ti prego... liberami...}{Aaaaaaaaaagh! No... non può essere!... Il dolore!... Ti prego... ti perseguiterò... maledirò... i tuoi cari... ti prego... liberami...}{}{}{}{ }
+{190}{Ahahahaaaagh... il dolore... [si ricompone.] Così, hai parlato con Arbalah... invece... di ucciderlo... bravo... amico mio. Ti faccio i miei complimenti...}{Ahahahaaaagh... il dolore... [si ricompone.] Così, hai parlato con Arbalah... invece... di ucciderlo... bravo... amico mio. Ti faccio i miei complimenti...}{}{}{}{ }
+{191}{Dimmi dov'è Fahrkus!}{}{5}{}{152}{ }
+{192}{Io vuole sapere dove sta Farkhimus!}{}{-4}{}{152}{ }
+{200}{Quindi... sto per essere liberato... allora?}{Quindi... sto per essere liberato... allora?}{}{}{}{ }
+{201}{No, in realtà ho mentito su questo. Resterai a marcire qui, per sempre!}{}{5}{}{0}{qu1158 6, lf5 1, fl 189}
+{202}{Ah ah! Tu stupido! Io detto bugia! Tu resta qui per sempri!}{}{-4}{}{0}{qu1158 6, lf5 1, fl 189}
+{210}{Oh no... il dolore... sono tornato... chi mi ha riportato indietro a provare questo dolore orribile...}{Oh no... il dolore... sono tornato... chi mi ha riportato indietro a provare questo dolore orribile...}{}{}{}{ }
+{211}{Sono io, cane!}{}{5}{}{220}{ }
+{219}{E:}{}{5}{}{0}{ }
+{220}{Cosa... c... cosa vuoi... ti prego, il dolore... ti prego...}{Cosa... c... cosa vuoi... ti prego, il dolore... ti prego...}{}{}{}{ }
+{221}{Noto che adesso non ridi più, sciocco!}{}{5}{}{230}{ }
+{229}{Capisco il tuo punto di vista. Ti libero.}{}{5}{}{0}{ }
+{230}{Ti prego... cosa vuoi?}{Ti prego... cosa vuoi?}{}{}{}{ }
+{231}{Semplicemente guardarti soffrire.}{}{5}{}{0}{fl 240}
+{232}{Volevo solo che sapessi che posso riportarti indietro in qualsiasi momento...}{}{5}{}{0}{fl 240}
+{239}{Nulla. Sei libero.}{}{5}{}{0}{ }
+{240}{Nooooooooo! Ti prego... il dolore... il dolore...}{Nooooooooo! Ti prego... il dolore... il dolore...}{}{}{}{ }
+{245}{Sei uno stolto ad avermi riportato a questa vita! Ti mostrerò la mia gratitudine uccidendoti lentamente!}{Sei uno stolto ad avermi riportato a questa vita! Ti mostrerò la mia gratitudine uccidendoti lentamente!}{}{}{}{ }
+{250}{Sei tornato per... schernirmi... ancora...}{Sei tornato per... schernirmi... ancora...}{}{}{}{ }
+{251}{Sì, mi conforta sapere che sei ancora qui, a contorcerti dal dolore.}{}{5}{}{0}{fl 240}
+{252}{Sì! Tu buffo!}{}{-4}{}{0}{fl 240}
+{253}{A dire il vero, sono qui per liberarti. Arbalah è morto.}{}{5}{gf2643 1}{260}{qu1158 4, al-50 }
+{254}{No! Tu sei libero! Aboolah è morto!}{}{-4}{gf2643 1}{260}{qu1158 4, al-50 }
+{255}{Volevo assicurarmi che stessi ancora pagando per i tuoi crimini...}{}{5}{}{0}{fl 240}
+{260}{Sìììììì! Sono libero! Libero dal dolore!!!! Ahhahahahahahaha! Immagino che tu voglia un ringraziamento, sciocco?! Non ne avrai nessuno da me! Hahahahahaha!!!!}{Sìììììì! Sono libero! Libero dal dolore!!!! Ahhahahahahahaha! Immagino che tu voglia un ringraziamento, sciocco?! Non ne avrai nessuno da me! Hahahahahaha!!!!}{}{}{}{gf2645 1 }
+{261}{Mi annoi. Me ne vado.}{}{5}{}{-11}{ }
+{262}{Tu sei tipo scemo. Io va via.}{}{-4}{}{-11}{ }

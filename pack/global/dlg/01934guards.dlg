@@ -1,0 +1,196 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Buongiorno, signore. Posso porvi qualche domanda?}{}{5}{re 41, lf1 0}{11}{}
+{3}{Salve. Posso farvi qualche domanda?}{}{5}{re 41, lf1 1}{33}{}
+{4}{Vi prego, non intendo recare offesa.}{}{5}{re -40}{180}{re41}
+{5}{Non apprezzo il vostro tono. Vi suggerisco di cambiarlo, cane.}{}{5}{re-40, ch-9}{}{re-10,  fl 210}
+{6}{Ciao! Io chiede quacosa?}{}{-4}{ lf1 0}{200}{re41}
+{7}{Ehi... Io chiede altra cosa?}{}{-4}{ lf1 1}{33}{}
+{8}{Non credo vi sia alcun motivo per tanta scortesia.}{}{5}{re-40, ch10}{190}{re50}
+{10}{E:}{}{1}{}{0}{}
+{11}{Sì, che c'è?}{Che c'è, straniera?}{}{}{}{lf1 1}
+{12}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{13}{Dove posso trovare un addestratore Esperto per la schivata?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{14}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{15}{Dove posso trovare un addestratore Esperto per il lancio?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{16}{Dove posso trovare un addestratore Esperto per individuare trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{17}{Dove sta quel omo più esperto schiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{18}{Dove sta quel omo più esperto di muschia, ehm mischia, ehm, mena forte?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{19}{Io vuole esperto lancio! Dove sta tizio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{20}{Dove sta omo più esperto trova trappole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{21}{E:}{}{1}{}{0}{}
+{22}{C'è qualcos'altro?}{C'è qualcos'altro?}{}{}{}{}
+{23}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{24}{Dove posso trovare un addestratore Esperto per la schivata?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{25}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{26}{Dove posso trovare un addestratore Esperto per il lancio?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{27}{Dove posso trovare un addestratore Esperto per individuare trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{28}{Dove sta quel omo più esperto schiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{29}{Dove sta quel omo più esperto di muschia, ehm mischia, ehm, mena forte?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{30}{Io vuole esperto lancio! Dove sta tizio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{31}{Dove sta omo più esperto trova trappole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Che c'è stavolta?}{Che c'è stavolta?}{}{}{}{}
+{34}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{35}{Dove posso trovare un addestratore Esperto per la schivata?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{36}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{37}{Dove posso trovare un addestratore Esperto per il lancio?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{38}{Dove posso trovare un addestratore Esperto per individuare trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{39}{Dove sta quel omo più esperto schiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{40}{Dove sta quel omo più esperto di muschia, ehm mischia, ehm, mena forte?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{41}{Io vuole esperto lancio! Dove sta tizio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{42}{Dove sta omo più esperto trova trappole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{43}{E:}{}{1}{}{0}{}
+{44}{G:}{G:}{}{}{}{}
+{45}{Buongiorno, signore. Posso porvi qualche domanda?}{}{5}{re 41, lf1 0}{54}{}
+{46}{Salute, signore. Posso farvi qualche domanda?}{}{5}{re 41, lf1 1}{84}{}
+{47}{Ehm... Potrei farvi qualche domanda, "signore"?}{}{5}{re -40, lf1 0}{54}{}
+{48}{Ehm... Posso farvi qualche altra domanda?}{}{5}{re -40, lf1 1}{84}{}
+{49}{Ciao! Io chiede quacosa?}{}{-4}{re 41, lf1 0}{54}{}
+{50}{Ehi... Io chiede altra cosa?}{}{-4}{re 41, lf1 1}{84}{}
+{51}{Ehi! Quello no bello... Ehm... Io chiede cosa?}{}{-4}{re -40, lf1 0}{54}{}
+{52}{Uh... Io chiede ancora quacosa?}{}{-4}{re -40, lf1 1}{84}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{Sì... Che c'è?}{Sì... Che c'è?}{}{}{}{lf1 1}
+{55}{T:1, 2, 3, 7}{}{1}{}{69}{}
+{56}{Chi comanda da queste parti?}{}{5}{lf2 0}{99}{}
+{57}{Chi essere capo qui?}{}{-4}{lf2 0}{99}{}
+{58}{Non sembrate avere una grande opinione di lui...}{}{5}{lf2 1, lf3 0}{104}{}
+{59}{A te no piace lui?}{}{-4}{lf2 1, lf3 0}{104}{}
+{60}{Dove posso trovare un addestratore Esperto per la schivata?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{61}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{62}{Dove posso trovare un addestratore Esperto per il lancio?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{63}{Dove posso trovare un addestratore Esperto per individuare trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{64}{Dove sta omo Espe' skiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{65}{Dove sta omo Espe' miskia?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{66}{Dove sta omo Espe' lancio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{67}{Dove sta omo Espe' trova trapole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{...altro?}{...altro?}{}{}{}{}
+{70}{T:1, 2, 3, 7}{}{1}{}{69}{}
+{71}{Chi comanda da queste parti?}{}{5}{lf2 0}{99}{}
+{72}{Chi essere capo qui?}{}{-4}{lf2 0}{99}{}
+{73}{Non sembrate avere una grande opinione di lui...}{}{5}{lf2 1, lf3 0}{104}{}
+{74}{A te no piace lui?}{}{-4}{lf2 1, lf3 0}{104}{}
+{75}{Dove posso trovare un addestratore Esperto per la schivata?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{76}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{77}{Dove posso trovare un addestratore Esperto per il lancio?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{78}{Dove posso trovare un addestratore Esperto per individuare trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{79}{Dove sta omo Espe' skiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{80}{Dove sta omo Espe' miskia?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{81}{Dove sta omo Espe' lancio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{82}{Dove sta omo Espe' trova trapole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{[sospiro] Che c'è ora, @pcname@?}{[sospiro] Che c'è ora, @pcname@?}{}{}{}{}
+{85}{T:1, 2, 3, 7}{}{1}{}{69}{}
+{86}{Chi comanda da queste parti?}{}{5}{lf2 0}{99}{}
+{87}{Chi essere capo qui?}{}{-4}{lf2 0}{99}{}
+{88}{Non sembrate avere una grande opinione di lui...}{}{5}{lf2 1, lf3 0}{104}{}
+{89}{A te no piace lui?}{}{-4}{lf2 1, lf3 0}{104}{}
+{90}{Dove posso trovare un addestratore Esperto per la schivata?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{91}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{92}{Dove posso trovare un addestratore Esperto per il lancio?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{93}{Dove posso trovare un addestratore Esperto per individuare trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{94}{Dove sta omo Espe' skiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{95}{Dove sta omo Espe' miskia?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{96}{Dove sta omo Espe' lancio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{97}{Dove sta omo Espe' trova trapole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{Sarebbe Garrick Stout. [beffardo] O "Ser" Garrick Stout, come insiste per farsi chiamare...}{Sarebbe Garrick Stout. [beffardo] O "Ser" Garrick Stout, come insiste per farsi chiamare...}{}{}{}{lf2 1}
+{100}{Non sembrate avere una grande opinione di lui...}{}{5}{}{104}{}
+{101}{A te no piace lui?}{}{-4}{}{104}{}
+{102}{K:}{}{1}{}{69}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Non sono il solo... Quel bruto pomposo non gode della stima di molti. [guardandosi intorno circospetto] Naturalmente, non lo avete saputo da me...}{Non sono il solo... Quel bruto pomposo non gode della stima di molti. [guardandosi intorno circospetto] Naturalmente, non lo avete saputo da me...}{}{}{}{lf3 1}
+{105}{K:}{}{1}{}{69}{}
+{106}{E:}{}{1}{}{0}{}
+{107}{Salve, cittadino!}{Salve, cittadino!}{}{}{}{}
+{108}{Buongiorno, signore. Posso porvi qualche domanda?}{}{5}{re 41, lf1 0}{117}{}
+{109}{Salute, signore. Posso farvi qualche domanda?}{}{5}{re 41, lf1 1}{144}{}
+{110}{Ehm... Potrei farvi qualche domanda, "signore"?}{}{5}{re -40, lf1 0}{117}{}
+{111}{Ehm... Posso farvi qualche altra domanda?}{}{5}{re -40, lf1 1}{144}{}
+{112}{Ciao! Io chiede quacosa?}{}{-4}{re 41, lf1 0}{117}{}
+{113}{Ciao! Io chiede ancora quacosa?}{}{-4}{re 41, lf1 1}{144}{}
+{114}{Uh... Io chiede cosa?}{}{-4}{re -40, lf1 0}{117}{}
+{115}{Uh... Io chiede ancora quacosa?}{}{-4}{re -40, lf1 1}{144}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Farò del mio meglio per esservi d'aiuto, straniero.}{Farò del mio meglio per esservi d'aiuto, straniero.}{}{}{}{lf1 1}
+{118}{T:1, 2, 3, 7}{}{1}{}{131}{}
+{119}{Potete indicarmi la casa di Victor Misk?}{}{5}{ss2, ss-13, lf4 0}{158}{}
+{120}{Io cerca casa Misk?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
+{121}{R:$0, 1155-1165}{}{1}{}{131}{}
+{122}{Dove posso trovare un addestratore Esperto per la schivata?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{123}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{124}{Dove posso trovare un addestratore Esperto per il lancio?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{125}{Dove posso trovare un addestratore Esperto per individuare trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{126}{Dove sta omo Espe' skiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{127}{Dove sta omo Espe' miskia?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{128}{Dove sta omo Espe' lancio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{129}{Dove sta omo Espe' trova trapole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{130}{E:}{}{1}{}{0}{}
+{131}{Posso aiutarvi con qualcos'altro?}{Posso aiutarvi con qualcos'altro?}{}{}{}{}
+{132}{T:1, 2, 3, 7}{}{1}{}{131}{}
+{133}{Potete indicarmi la casa di Victor Misk?}{}{5}{ss2, ss-13, lf4 0}{158}{}
+{134}{Io cerca casa Misk?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
+{135}{Dove posso trovare un addestratore Esperto per la schivata?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{136}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{137}{Dove posso trovare un addestratore Esperto per il lancio?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{138}{Dove posso trovare un addestratore Esperto per individuare trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{139}{Dove sta omo Espe' skiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{140}{Dove sta omo Espe' miskia?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{141}{Dove sta omo Espe' lancio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{142}{Dove sta omo Espe' trova trapole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{Sono qui per servire! Di cosa avete bisogno, @pcname@?}{Sono qui per servire! Di cosa avete bisogno, @pcname@?}{}{}{}{}
+{145}{T:1, 2, 3, 7}{}{1}{}{131}{}
+{146}{Potete indicarmi la casa di Victor Misk?}{}{5}{ss2, ss-13, lf4 0}{158}{}
+{147}{Io cerca casa Misk?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
+{148}{R:$0, 1155-1165}{}{1}{}{131}{}
+{149}{Dove posso trovare un addestratore Esperto per la schivata?}{}{5}{tr1 1, tr1 -1, ru-2178}{161}{}
+{150}{Dove posso trovare un addestratore Esperto per la mischia?}{}{5}{tr2 1, tr2 -1, ru-2179}{165}{}
+{151}{Dove posso trovare un addestratore Esperto per il lancio?}{}{5}{tr3 1, tr3 -1, ru-2180}{169}{}
+{152}{Dove posso trovare un addestratore Esperto per individuare trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{173}{}
+{153}{Dove sta omo Espe' skiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{154}{Dove sta omo Espe' miskia?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{155}{Dove sta omo Espe' lancio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{156}{Dove sta omo Espe' trova trapole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{157}{E:}{}{1}{}{0}{}
+{158}{Credo sia laggiù su Gray Wolf Terrace, vicino al negozio di Rosemary.}{Credo sia laggiù su Gray Wolf Terrace, vicino al negozio di Rosemary.}{}{}{}{lf4 1}
+{159}{K:}{}{1}{}{131}{}
+{160}{E:}{}{1}{}{0}{}
+{161}{Un addestratore Esperto di schivata? Potreste provare a cercare a Radice Nera oppure a Qintarra. È lì che si trovavano l'ultima volta che ne ho sentito parlare.}{Un addestratore Esperto di schivata? Potreste provare a cercare a Radice Nera oppure a Qintarra. È lì che si trovavano l'ultima volta che ne ho sentito parlare.}{}{}{}{ru2178}
+{162}{Grazie.}{}{5}{}{0}{}
+{163}{Grazie.}{}{-4}{}{0}{}
+{164}{E:}{}{1}{}{0}{}
+{165}{Proverei a cercare a Radice Nera, oppure sull'Isola della Disperazione, per un Esperto di Mischia.}{Proverei a cercare a Radice Nera, oppure sull'Isola della Disperazione, per un Esperto di Mischia.}{}{}{}{ru2179}
+{166}{Grazie.}{}{5}{}{0}{}
+{167}{Grazie.}{}{-4}{}{0}{}
+{168}{E:}{}{1}{}{0}{}
+{169}{Un addestratore Esperto nel lancio potrebbe trovarsi a Dernholm... oppure potreste provare ad Ashbury. Non sono sicuro di quale dei due.}{Un addestratore Esperto nel lancio potrebbe trovarsi a Dernholm... oppure potreste provare ad Ashbury. Non sono sicuro di quale dei due.}{}{}{}{ru2180}
+{170}{Grazie.}{}{5}{}{0}{}
+{171}{Grazie.}{}{-4}{}{0}{}
+{172}{E:}{}{1}{}{0}{}
+{173}{Potreste trovare un addestratore Esperto nell'individuazione delle trappole a Radice Nera. Il Clan della Ruota sarebbe probabilmente un altro buon posto dove cercare.}{Potreste trovare un addestratore Esperto nell'individuazione delle trappole a Radice Nera. Il Clan della Ruota sarebbe probabilmente un altro buon posto dove cercare.}{}{}{}{ru2181}
+{174}{Grazie.}{}{5}{}{0}{}
+{175}{Grazie.}{}{-4}{}{0}{}
+{176}{E:}{}{1}{}{0}{}
+{177}{}{}{}{}{}{}
+{178}{}{}{}{}{}{}
+{179}{}{}{}{}{}{}
+{180}{Suppongo non sia colpa vostra, siete semplicemente una persona sgradevole. Ebbene, immagino che se saprete comportarvi in modo civile, per quanto ciò vada contro la vostra... "bassa" estrazione, potrò concedervi un momento o due. Cosa posso fare per voi?}{Suppongo non sia colpa vostra, siete semplicemente una persona sgradevole. Ebbene, immagino che se saprete comportarvi in modo civile, per quanto ciò vada contro la vostra... "bassa" estrazione, potrò concedervi un momento o due. Cosa posso fare per voi?}{}{}{}{}
+{181}{Posso farvi una domanda?}{}{5}{lf1 0}{11}{}
+{182}{Posso farvi una domanda?}{}{5}{lf1 1}{33}{}
+{183}{Puoi morire di una morte lenta e straziante, porco!}{}{5}{}{0}{re-10, fl 210}
+{189}{Se è così che la pensate, non vi importunerò oltre.}{}{5}{}{0}{}
+{190}{Oh, certamente, signore! Vi avevo, ehm, scambiato per qualcuno dei ceti inferiori... Devo scusarmi profusamente. Cosa posso fare per voi?}{Oh, certamente, signora! Vi avevo, ehm, scambiata per qualcuno dei ceti inferiori... Devo scusarmi profusamente. Cosa posso fare per voi?}{}{}{}{}
+{191}{Posso farvi una domanda?}{}{5}{lf1 0}{11}{}
+{192}{Posso farvi una domanda?}{}{5}{lf1 1}{33}{}
+{193}{Puoi morire di una morte lenta e straziante, porco borghese!}{}{5}{}{0}{re-10, fl 210}
+{199}{Ho cambiato idea. Arrivederci.}{}{5}{}{0}{}
+{200}{Oh, un idiota. Che cosa volete?}{Oh, un idiota. Che cosa volete?}{}{}{}{lf1 1}
+{201}{T:1, 2, 3, 7}{}{1}{}{22}{}
+{202}{Dove sta quel omo più esperto schiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
+{203}{Dove sta quel omo più esperto di muschia, ehm mischia, ehm, mena forte?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}
+{204}{Io vuole esperto lancio! Dove sta tizio?}{}{-4}{tr3 1, tr3 -1, ru-2180}{169}{}
+{205}{Dove sta omo più esperto trova trappole?}{}{-4}{tr7 1, tr7 -1, ru-2181}{173}{}
+{206}{E:}{}{1}{}{0}{}
+{210}{Molto divertente. Circolare, prima che sia costretto a portarvi dentro.}{Molto divertente. Circolare, prima che sia costretto a portarvi dentro.}{}{}{}{}

@@ -1,0 +1,112 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Potrei chiedervi chi siete, signore?}{}{5}{re 36, me 0,  lf2 0}{33}{}
+{3}{Mi scusi, buon signore? È forse questo il modo di parlare per uomini ragionevoli?}{1}{5}{re -35, me 0, lf2 0}{17}{re +10}
+{4}{Mi scusi, buon signore? Non potremmo parlare da pari a pari?}{0}{5}{re -35, me 0, lf2 0}{17}{re +10}
+{5}{C'è qualche problema, Lloyd? Non possiamo essere più ragionevoli?}{}{5}{re -35, me 1, lf2 0}{17}{re +10}
+{6}{Il vostro tono invoca una punizione, fabbro.}{}{5}{re -35, lf2 0}{24}{re -10}
+{7}{Salve, Lloyd. Avrebbe qualche minuto da dedicarmi?}{}{5}{me 1, lf2 0}{38}{}
+{8}{Salve, Lloyd... sono qui per ritirare il mio pugnale...}{}{5}{lf2 1, gf2069 0, lf3 0}{92}{}
+{9}{Salve, Lloyd... sono qui per ritirare il mio pugnale...}{}{5}{lf2 1, gf2069 1, lf3 0}{-5}{}
+{10}{K:}{}{5}{lf3 1}{38}{}
+{12}{Ciao! Io tonto. Chi tu?}{}{-4}{me 0}{33}{}
+{13}{Ciao Piedipelosi! Io ho domande!}{}{-4}{me 1}{38}{}
+{14}{Ciao, Piedipelosi! Tu hai mio pugnale?}{}{-4}{lf2 1, gf2069 0, lf3 0}{92}{}
+{15}{Ciao, Piedipelosi! Tu hai mio pugnale?}{}{-4}{lf2 1, gf2069 1, lf3 0}{-5}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{[Sembra riconsiderare le sue parole.] Vi prego di perdonare lo sfogo. A volte la mia bocca corre più del cervello...}{[Sembra riconsiderare le sue parole.] Vi prego di perdonare lo sfogo. A volte la mia bocca corre più del cervello...}{}{}{}{}
+{18}{È già dimenticato... e lei chi sarebbe?}{}{5}{me 0}{33}{}
+{19}{Molto bene, Lloyd. Avete un momento?}{}{5}{me 1}{38}{}
+{20}{E:}{}{5}{}{0}{}
+{24}{[Il fabbro si sfrega le mani, flettendo i muscoli tesi delle braccia.] Cercate gatta da pelare, eh? Siete venuti nel posto giusto, ragazzo.}{[Il fabbro si sfrega le mani, flettendo i muscoli tesi delle braccia.] Non sono tipo da picchiare una donna, ma non sono molti quelli che conosco che se la cercano...}{}{}{}{}
+{25}{La vostra fanfaronata è patetica, lavoratore.}{}{5}{}{}{co, fl 29}
+{26}{Le porgo le mie più sentite scuse. Forse potremmo ricominciare daccapo?}{}{5}{}{17}{re +15}
+{27}{E:}{}{5}{}{0}{}
+{29}{Te la sei cercata, ragazzo...}{Te la sei cercata, ragazza...}{}{}{}{}
+{33}{Salve. Sono Lloyd Gurloes, il fabbro del posto. Come posso aiutarla oggi?}{Salve. Sono Lloyd Gurloes, il fabbro del posto. Come posso aiutarla oggi?}{}{}{}{}
+{34}{Piacere mio, Lloyd. Potrei farle qualche domanda...?}{}{5}{}{38}{}
+{36}{Ciao Piedipelosi! Domande!}{}{-4}{}{38}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{Come posso aiutarti?}{Come posso aiutarti?}{}{}{}{}
+{39}{Quali servizi offrite, Lloyd?}{}{5}{}{107}{}
+{40}{Come vanno gli affari ultimamente?}{}{5}{qu1036 0, rp-1047}{62}{}
+{41}{Volevo parlarle della sua offerta...}{}{5}{qu1036 1}{73}{}
+{42}{Sto ancora cercando del minerale...}{}{5}{qu1036 2, ni 5622}{84}{}
+{43}{Le ho portato il minerale... ecco a lei...}{}{5}{qu1036 2, in 5622}{89}{in 5622}
+{45}{Io bisogno di ser-v-v-izi-i-i...}{}{-4}{}{107}{}
+{46}{Tu avere lavoro, Piedipelosi?}{}{-4}{qu1036 0}{125}{}
+{47}{Io vuole trovare minerale, Piedipelosi!}{}{-4}{qu1036 1}{125}{}
+{48}{Ancora cerca minerale, Piedipelosi!...}{}{-4}{qu1036 2, ni 5622}{84}{}
+{49}{Io portato minerale! Eccolo qui...}{}{-4}{qu1036 2, in 5622}{89}{in 5622}
+{50}{E:}{}{1}{}{0}{}
+{51}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{}
+{52}{K:}{}{1}{}{38}{}
+{53}{Ho ancora bisogno dei suoi servigi...}{}{5}{}{107}{}
+{54}{Io ancora bisogno di ser-v-v-izi-i-i...}{}{-4}{}{107}{}
+{55}{Dove posso trovare un addestratore esperto in Riparazione, Lloyd?}{}{5}{tr 12 1, tr 12 -1}{130}{}
+{56}{Dove posso trovare un addestratore esperto in Scasso, Lloyd?}{}{5}{tr 14 1, tr 14 -1}{135}{}
+{57}{Dove posso trovare un addestratore esperto in Trappole per armi, Lloyd?}{}{5}{tr 15 1, tr 15 -1}{140}{}
+{58}{Dove trovo mae-stro per ripara-re, Furtoes?}{}{-4}{tr 12 1, tr 12 -1}{130}{}
+{59}{Dove trovo mae-stro per scassinare, Furtoes?}{}{-4}{tr 14 1, tr 14 -1}{135}{}
+{60}{Dove trovo mae-stro per trappole e robe simili, Furtoes?}{}{-4}{tr 15 1, tr 15 -1}{140}{}
+{61}{E:}{}{1}{}{0}{}
+{62}{Gli affari? Oh, immagino che non vadano mai a gonfie vele qui a Tristi Colline... siamo un piccolo paese, e gente semplice. Ma, a dire il vero, ho avuto difficoltà a mettere le mani su del buon minerale per forgiare... è difficile tirare fuori qualcosa dalla vecchia Bessie Toone...}{Gli affari? Oh, immagino che non vadano mai a gonfie vele qui a Tristi Colline... siamo un piccolo paese, e gente semplice. Ma, a dire il vero, ho avuto difficoltà a mettere le mani su del buon minerale per forgiare... è difficile tirare fuori qualcosa dalla vecchia Bessie Toone...}{}{}{}{}
+{63}{Cos'è la vecchia Bessie Toone?}{}{5}{}{66}{}
+{64}{Che tipo di minerale vi serve?}{}{5}{}{73}{}
+{65}{E:}{}{5}{}{0}{}
+{66}{La Bessie Toone è una vecchia miniera d'argento, appena a nord e un po' a ovest della cittadina. Non c'è argento laggiù da molto tempo, ma ogni tanto tirano ancora su del minerale di ferro. Valore nullo, però, finché Bessie vaga per la sua miniera.}{La Bessie Toone è una vecchia miniera d'argento, appena a nord e un po' a ovest della cittadina. Non c'è argento laggiù da molto tempo, ma ogni tanto tirano ancora su del minerale di ferro. Valore nullo, però, finché Bessie vaga per la sua miniera.}{}{}{}{}
+{67}{Cosa? Chi è Bessie Toone?}{}{5}{}{70}{}
+{68}{Che tipo di minerale vi serve?}{}{5}{}{73}{}
+{69}{E:}{}{5}{}{0}{}
+{70}{[Lloyd vi fa l'occhiolino.] Beh... potrei dirvi chi ERA, ma non sono bravo a raccontare frottole. Se volete davvero sapere della vecchia Bessie, dovreste parlare con suo figlio, Percival. Vive lassù vicino alla miniera.}{[Lloyd vi fa l'occhiolino.] Beh... potrei dirvi chi ERA, ma non sono bravo a raccontare frottole. Se volete davvero sapere della vecchia Bessie, dovreste parlare con suo figlio, Percival. Vive lassù vicino alla miniera.}{}{}{}{gf2574 1}
+{71}{Capisco. Di che tipo di minerale ha bisogno, Lloyd?}{}{5}{}{73}{}
+{72}{E:}{}{5}{}{0}{}
+{73}{Ebbene signore, ho un disperato bisogno di minerale puro... non forgerò alcuna lama senza di esso. Se riusciste a trovarne un po', potrei sentirmi in dovere di farvi un pugnale con quel che avanza...}{Ebbene signora, ho un disperato bisogno di minerale puro... non forgerò alcuna lama senza di esso. Se riusciste a trovarne un po', potrei sentirmi in dovere di farvi un pugnale con quel che avanza...}{}{}{}{qu1036 1}
+{74}{Sembra un buon affare... lo farò.}{}{5}{ni 5622}{78}{qu1036 2}
+{75}{Ci penserò. Qualche altra domanda...}{}{5}{}{38}{}
+{76}{Guardi caso ne ho proprio un po' qui con me... ecco a lei...}{}{5}{in 5622}{89}{in 5622}
+{77}{E:}{}{5}{}{0}{}
+{78}{I miei ringraziamenti, forestiero. Sarò qui quando lo troverà...}{I miei ringraziamenti, forestiero. Sarò qui quando lo troverà...}{}{}{}{}
+{79}{K:}{}{1}{}{38}{}
+{80}{E:}{}{1}{}{0}{}
+{84}{Capisco. Spero che ne trovi presto...}{Capisco. Spero che ne trovi presto...}{}{}{}{}
+{85}{K:}{}{1}{}{38}{}
+{86}{E:}{}{1}{}{0}{}
+{89}{Magnifico! Ve ne sono davvero grato. Tornate qui tra poco... avrò pronto il vostro pugnale...}{Magnifico! Ve ne sono davvero grato. Tornate qui tra poco... avrò pronto il vostro pugnale...}{}{}{}{lf2 1, qu1036 4}
+{90}{Lo farò, Lloyd...}{}{5}{}{-2}{}
+{91}{Va bene, Piedipelosi!}{}{-4}{}{-2}{}
+{92}{Lo sto ancora realizzando. Torni tra un po'...}{Lo sto ancora realizzando. Torni tra un po'...}{}{}{}{}
+{93}{Lo farò, Lloyd...}{}{5}{}{96}{}
+{94}{Va bene, Piedipelosi!}{}{-4}{}{96}{}
+{96}{C'è altro?}{C'è altro?}{}{}{}{}
+{97}{K:}{}{1}{}{38}{}
+{98}{E:}{}{1}{}{0}{}
+{101}{L'ho finito! Ecco a lei, e grazie ancora una volta per il suo aiuto...}{L'ho finito! Ecco a lei, e grazie ancora una volta per il suo aiuto...}{}{}{}{lf3 1}
+{102}{K:}{}{1}{}{38}{}
+{103}{E:}{}{1}{}{0}{}
+{107}{Di quali servizi avevate bisogno?}{Di quali servizi avevate bisogno?}{}{}{}{}
+{108}{T: 12, 14, 15}{}{5}{}{51}{}
+{109}{B:}{}{5}{}{51}{}
+{110}{R: $10, 1020-1023}{}{5}{}{51}{}
+{112}{T: 12, 14, 15}{}{-4}{}{51}{}
+{113}{B:}{}{-4}{}{51}{}
+{114}{R: $10, 1020-1023}{}{-4}{}{51}{}
+{115}{Dove posso trovare un addestratore esperto in Riparazione, Lloyd?}{}{5}{tr 12 1, tr 12 -1}{130}{}
+{116}{Dove posso trovare un addestratore esperto in Scasso, Lloyd?}{}{5}{tr 14 1, tr 14 -1}{135}{}
+{117}{Dove posso trovare un addestratore esperto in Trappole per armi, Lloyd?}{}{5}{tr 15 1, tr 15 -1}{140}{}
+{118}{Dove trovo mae-stro per ripara-re, Furtoes?}{}{-4}{tr 12 1, tr 12 -1}{130}{}
+{119}{Dove trovo mae-stro per scassinare, Furtoes?}{}{-4}{tr 14 1, tr 14 -1}{135}{}
+{120}{Dove trovo mae-stro per trappole e robe simili, Furtoes?}{}{-4}{tr 15 1, tr 15 -1}{140}{}
+{121}{E:}{}{1}{}{0}{}
+{125}{Ebbene signore, sembra che siate un tipo semplice, ma forse potete aiutarmi. Ho un disperato bisogno di minerale puro... non forgerò alcuna lama senza di esso. Se riusciste a trovarne un po', potrei sentirmi in dovere di farvi un pugnale con quel che avanza...}{Ebbene signora, sembra che siate un tipo semplice, ma forse potete aiutarmi. Ho un disperato bisogno di minerale puro... non forgerò alcuna lama senza di esso. Se riusciste a trovarne un po', potrei sentirmi in dovere di farvi un pugnale con quel che avanza...}{}{}{}{qu1036 1}
+{126}{Va bene! Capito!}{}{-4}{ni 5622}{78}{qu1036 2}
+{127}{Io ci pensa, Piedipelosi... torna dopo...}{}{-4}{}{0}{}
+{128}{Io già preso! Ecco qui...}{}{-4}{in 5622}{89}{in 5622}
+{130}{Uhm... non ne sono del tutto sicuro... provi a Radice Nera o a Dernholm... credo che lì troverà quello che cerca...}{Uhm... non ne sono del tutto sicuro... provi a Radice Nera o a Dernholm... credo che lì troverà quello che cerca...}{}{}{}{}
+{131}{K:}{}{1}{}{38}{}
+{132}{E:}{}{1}{}{0}{}
+{135}{Cerchi a Radice Nera o a Caladon... dovrebbe esserci qualcuno laggiù che può aiutarla...}{Cerchi a Radice Nera o a Caladon... dovrebbe esserci qualcuno laggiù che può aiutarla...}{}{}{}{ru 2183}
+{136}{K:}{}{1}{}{38}{}
+{137}{E:}{}{1}{}{0}{}
+{140}{Da quel che ricordo, dia un'occhiata a Roseborough o a Caladon, o magari al Clan della Ruota dei nani. Credo che troverà quello che cerca...}{Da quel che ricordo, dia un'occhiata a Roseborough o a Caladon, o magari al Clan della Ruota dei nani. Credo che troverà quello che cerca...}{}{}{}{}
+{141}{K:}{}{1}{}{38}{}
+{142}{E:}{}{1}{}{0}{}

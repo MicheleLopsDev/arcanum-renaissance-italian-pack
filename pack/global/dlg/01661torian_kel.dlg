@@ -1,0 +1,215 @@
+{1}{Ahhhhh!!!! Sì!!!! La mia carne è restaurata!!! [L'uomo di fronte a voi ride, minacciosamente.] Avevo dimenticato i piaceri, le sensazioni, la fiumana di sangue che scorre nelle mie vene. È estasi...!}{Ahhhhh!!!! Sì!!!! La mia carne è restaurata!!! [L'uomo di fronte a voi ride, minacciosamente.] Avevo dimenticato i piaceri, le sensazioni, la fiumana di sangue che scorre nelle mie vene. È estasi...!}{}{1}{}{}
+{2}{Chi sei?}{}{5}{}{5}{}
+{3}{Uh... chi tu?}{}{-4}{}{5}{}
+{5}{[Vi guarda sorpreso, come se avesse dimenticato la vostra presenza.] Io? Sono Torian Kel, Signore della Guerra nelle Legioni Grigie dei Derian-Ka. [Si guarda intorno, osservando sia voi sia il tempio circostante.] Quanti anni sono passati...? Tutto questo, e voi... così estraneo...}{Io? Sono Torian Kel, Signore della Guerra nelle Legioni Grigie dei Derian-Ka. [Si guarda intorno, sia te che il tempio circostante.] Quanti anni sono passati...? Tutto questo, e tu... così estraneo...}{}{2}{}{}
+{6}{Non so... per quanto sei stato così?}{}{5}{}{9}{}
+{7}{Da quanto tempo tu scheletro...?}{}{-4}{}{9}{}
+{9}{Io... io non so. Ero un guerriero, risuscitato dalla tomba per servire nelle legioni di non-morti dei Derian-Ka. Abbiamo combattuto una grande battaglia con la... cos'era?... Tanti anni fa, e io sono tutto ciò che è rimasto... [Un grande dolore passa sui suoi tratti.] Solo, così solo...}{Io... io non so. Ero un guerriero, risuscitato dalla tomba per servire nelle legioni di non-morti dei Derian-Ka. Abbiamo combattuto una grande battaglia con la... cos'era?... Tanti anni fa, e io sono tutto ciò che è rimasto... [Un grande dolore passa sui suoi tratti.] Solo, così solo...}{}{3}{}{}
+{10}{Torian Kel... ho molte domande. Potresti rispondermi?}{}{5}{}{15}{}
+{11}{Capisco. Beh, buona fortuna a te. Buona giornata.}{}{5}{}{0}{}
+{12}{Ehm... io non capisco. Posso fare domande...?}{}{-4}{}{15}{}
+{13}{Beh, almeno adesso tu hai la pelle! Ciao-ciao...}{}{-4}{}{0}{}
+{15}{[Il guerriero si riscuote, voltandosi verso di voi.] Perdonatemi. Ho un debito di gratitudine nei vostri confronti. [Porta un braccio al petto, inchinandosi leggermente.] Quale domanda volevate pormi?}{[Il guerriero si riscuote, voltandosi verso di voi.] Perdonatemi. Ho un debito di gratitudine nei vostri confronti. [Porta un braccio al petto, inchinandosi leggermente.] Quale domanda volevate pormi?}{}{4}{}{lf4 1}
+{16}{In realtà ne ho parecchie. Hai qualche momento?}{}{5}{}{25}{}
+{18}{Ho un sacco di domande!}{}{-4}{}{25}{}
+{19}{E:}{}{1}{}{0}{}
+{21}{Sì? Che cosa volete, straniero?}{Sì? Che cosa volete, straniero?}{}{5}{}{}
+{22}{K:}{}{1}{}{25}{}
+{23}{E:}{}{1}{}{0}{}
+{25}{Naturalmente...}{Naturalmente...}{}{6}{}{}
+{26}{Avevo qualche domanda sui Derian-Ka...}{}{5}{}{37}{}
+{27}{Cos'è questo posto?}{}{5}{}{113}{}
+{28}{Cosa farai adesso, Torian Kel?}{}{5}{lf3 1}{117}{}
+{29}{Sei sicuro di non volerti unire a me?}{}{5}{lf2 1}{123}{}
+{31}{Che intendi... Dar-r-ee-on Kaaah?}{}{-4}{}{37}{}
+{32}{Che posto è questo?}{}{-4}{}{113}{}
+{33}{Che tu fai ora, Torreeun?}{}{-4}{}{117}{}
+{34}{Tu vuole venire con me?}{}{-4}{}{123}{}
+{35}{E:}{}{1}{}{0}{}
+{37}{Cosa vorresti sapere dei Derian-Ka?}{Cosa vorresti sapere dei Derian-Ka?}{}{7}{}{}
+{38}{Chi erano?}{}{5}{}{49}{}
+{39}{Cosa erano le Legioni Grigie?}{}{5}{}{74}{}
+{40}{Hai parlato di una grande battaglia?}{}{5}{}{80}{}
+{41}{Hai detto che eri 'l'ultimo'... che cosa significava?}{}{5}{lf1 1}{92}{}
+{42}{Ancora qualche domanda generale...}{}{5}{}{25}{}
+{43}{Chi loro?}{}{-4}{}{49}{}
+{44}{Che cosa 'Le-g-g-io-ni Gri-g-ge'?}{}{-4}{}{74}{}
+{45}{Tu detto che tu in grande battaglia...?}{}{-4}{}{80}{}
+{46}{Ehm... tu dici 'l'ultimo'...}{}{-4}{lf1 1}{92}{}
+{47}{Altre domande!}{}{-4}{}{25}{}
+{49}{I Derian-Ka erano l'antico Ordine dei Morti, formato dai discepoli del grande negromante, Kerghan, negli anni successivi al suo bando. Erano una società segreta, sconosciuta per anni, che praticava le arti della Negromanzia Oscura...}{I Derian-Ka erano l'antico Ordine dei Morti, formato dai discepoli del grande negromante, Kerghan, negli anni successivi al suo bando. Erano una società segreta, sconosciuta per anni, che praticava le arti della Negromanzia Oscura...}{}{8}{}{}
+{50}{Perché era così segreto? Cosa stavano facendo?}{}{5}{pa 6577, lf5 0}{56}{lf5 1}
+{51}{Perché era così segreto? Cosa stavano facendo?}{}{5}{pa -6577, lf5 0}{60}{}
+{52}{Perché era così segreto? Cosa stavano facendo?}{}{5}{pa 6577, lf5 1}{56}{lf5 1}
+{53}{Perché era così segreto? Cosa stavano facendo?}{}{5}{pa -6577, lf5 1}{60}{}
+{54}{Perché tanta segretezza? Facevano cose cattive?}{}{-4}{}{60}{}
+{56}{[Guarda Geoffrey, inchinandosi leggermente.] Forse dovreste chiederlo al vostro compagno. È dei Derian-Ka... posso percepirlo. I miei saluti, signore...}{[Guarda Geoffrey, inchinandosi leggermente.] Forse dovreste chiederlo al vostro compagno. È dei Derian-Ka... posso percepirlo. I miei saluti, signore...}{}{9}{}{}
+{57}{Ehm... Geoffrey? Di che sta parlando...?}{}{5}{}{-13}{}
+{60}{Forse le cose sono diverse ora, ma la pratica delle arti oscure della negromanzia è stata proibita per molti anni. I Derian-Ka hanno vissuto tra le ombre per secoli, brandendo le loro magie oscure dietro porte chiuse, scoprendo i segreti dei mondi spirituali... veleni dell'anima, la rianimazione dei non-morti [Indica se stesso], il parlare con gli spiriti oltre la tomba...}{Forse le cose sono diverse ora, ma la pratica delle arti oscure della negromanzia è stata proibita per molti anni. I Derian-Ka hanno vissuto tra le ombre per secoli, brandendo le loro magie oscure dietro porte chiuse, scoprendo i segreti dei mondi spirituali... veleni dell'anima, la rianimazione dei non-morti [Indica se stesso], il parlare con gli spiriti oltre la tomba...}{}{10}{}{}
+{61}{Che ne è stato di loro?}{}{5}{}{64}{}
+{62}{Che è successo a loro?}{}{-4}{}{64}{}
+{64}{Ci fu un grande scisma nell'Ordine. All'interno dei Derian-Ka c'era un ordine di assassini. Si chiamavano Mano Molochea, e per secoli furono l'arma silenziosa dei Derian-Ka, una difesa letale contro il mondo e i suoi pregiudizi. Ma un giorno la Mano si rivoltò contro l'Ordine, e ci fu guerra tra di loro...}{Ci fu un grande scisma nell'Ordine. All'interno dei Derian-Ka c'era un ordine di assassini. Si chiamavano Mano Molochea, e per secoli furono l'arma silenziosa dei Derian-Ka, una difesa letale contro il mondo e i suoi pregiudizi. Ma un giorno la Mano si rivoltò contro l'Ordine, e ci fu guerra tra di loro...}{}{11}{}{}
+{65}{E così? Cosa ha causato lo scisma...?}{}{5}{}{68}{}
+{66}{Ehm... che è successo a Mano?}{}{-4}{}{68}{}
+{68}{Non ho mai saputo cosa accadde a causare quella spaccatura. Ma a causa di essa, le Legioni Grigie furono risvegliate...}{Non ho mai saputo cosa accadde a causare quella spaccatura. Ma a causa di essa, le Legioni Grigie furono risvegliate...}{}{12}{}{}
+{69}{Cosa erano le Legioni Grigie?}{}{5}{}{74}{}
+{70}{Che cosa 'Le-g-g-io-ni Gri-g-ge'?}{}{-4}{}{74}{}
+{71}{K:}{}{1}{}{37}{}
+{72}{E:}{}{1}{}{0}{}
+{74}{Le Legioni Grigie erano un grande esercito di non-morti, sollevato dai Derian-Ka come protezione contro la Mano Molochea. Il nostro unico scopo era sradicare ogni traccia della Mano, affinché l'Ordine potesse continuare...}{Le Legioni Grigie erano un grande esercito di non-morti, sollevato dai Derian-Ka come protezione contro la Mano Molochea. Il nostro unico scopo era sradicare ogni traccia della Mano, affinché l'Ordine potesse continuare...}{}{13}{}{}
+{75}{Hai parlato di una grande battaglia?}{}{5}{}{80}{}
+{76}{Tu detto che tu in grande battaglia...?}{}{-4}{}{80}{}
+{77}{K:}{}{1}{}{37}{}
+{78}{E:}{}{1}{}{0}{}
+{80}{[Torian Kel sembra perso nei suoi pensieri, lo sguardo rivolto lontano.] Eravamo in diecimila, impavidi e uniti in un solo intento. Ritti su quel campo di battaglia, con il cielo oscurato riflesso sulle nostre nere e brunite Armature del Terrore... la cavalleria scalpitante sugli Stalloni d'Ombra dietro le file interminabili di picchieri dal volto di pietra. Faceva freddo, ma non avevamo respiro... l'aria era così immobile...}{[Torian Kel sembra perso nei suoi pensieri, lo sguardo rivolto lontano.] Eravamo in diecimila, impavidi e uniti in un solo intento. Ritti su quel campo di battaglia, con il cielo oscurato riflesso sulle nostre nere e brunite Armature del Terrore... la cavalleria scalpitante sugli Stalloni d'Ombra dietro le file interminabili di picchieri dal volto di pietra. Faceva freddo, ma non avevamo respiro... l'aria era così immobile...}{}{14}{}{}
+{81}{E la Mano?}{}{5}{}{84}{}
+{82}{Che mi dici di M-o-l-o-c-h-e-a M-a-n-n-o?}{}{-4}{}{84}{}
+{84}{La Mano? Sì, la Mano... [Uno sguardo di dolore, rimpianto.] La Mano era composta dai più grandi guerrieri del loro tempo. Rapidi, letali, precisi. Si ergevano di fronte a noi, sulla cresta opposta. Leggermente armati, volti mascherati... i loro arcieri armati di Grandi Archi Elfici, alti quasi quanto loro. [La sua voce è un sussurro.] E fuoco, straniero, così tanto fuoco...}{La Mano? Sì, la Mano... [Uno sguardo di dolore, rimpianto.] La Mano era composta dai più grandi guerrieri del loro tempo. Rapidi, letali, precisi. Si ergevano di fronte a noi, sulla cresta opposta. Leggermente armati, volti mascherati... i loro arcieri armati di Grandi Archi Elfici, alti quasi quanto loro. [La sua voce è un sussurro.] E fuoco, straniero, così tanto fuoco...}{}{15}{}{}
+{85}{E ci fu una battaglia?}{}{5}{}{88}{}
+{86}{Hai combattuto loro?}{}{-4}{}{88}{}
+{88}{Oh sì... c'è stata una battaglia come l'Arcanum non ne aveva mai viste prima, e forse non ne vedrà mai più. La Mano si è scagliata contro di noi, noi senza morte, volta dopo volta. Hanno reciso il braccio che reggeva la spada, bruciato il corpo che reggeva il braccio, distrutto le anime dentro quei corpi... la Mano, vedi, non era inesperta nelle arti della magia...}{Oh sì... c'è stata una battaglia come l'Arcanum non ne aveva mai viste prima, e forse non ne vedrà mai più. La Mano si è scagliata contro di noi, noi senza morte, volta dopo volta. Hanno reciso il braccio che reggeva la spada, bruciato il corpo che reggeva il braccio, distrutto le anime dentro quei corpi... la Mano, vedi, non era inesperta nelle arti della magia...}{}{16}{}{}
+{89}{E le Legioni Grigie furono sconfitte?}{}{5}{}{92}{}
+{90}{Mano ha battuto Legioni Grige?}{}{-4}{}{92}{}
+{92}{Sì... le Legioni Grigie caddero quel giorno, ma caddero anche molti della Mano Molochea. Pochi soldati di entrambi gli eserciti riuscirono a trascinarsi via dal campo di battaglia e si persero nella storia. Dei Derian-Ka non si seppe mai più nulla...}{Sì... le Legioni Grigie caddero quel giorno, ma caddero anche molti della Mano Molochea. Pochi soldati di entrambi gli eserciti riuscirono a trascinarsi via dal campo di battaglia e si persero nella storia. Dei Derian-Ka non si seppe mai più nulla...}{}{17}{}{lf1 1}
+{93}{Hai detto che eri 'l'ultimo'... che cosa significava?}{}{5}{}{98}{}
+{94}{Ehm... tu dici 'l'ultimo'...}{}{-4}{}{98}{}
+{95}{K:}{}{1}{}{37}{}
+{96}{E:}{}{1}{}{0}{}
+{98}{Come ho detto, ci furono alcuni Legionari Grigi che sopravvissero. Poiché eravamo non-morti, abbiamo camminato per l'Arcanum per secoli, cercando di rimanere nascosti agli occhi degli uomini. Ma la carne, persino la carne dei non-morti, non può durare per sempre. Poco a poco, anno dopo anno, i nostri gusci terreni sono decaduti...}{Come ho detto, ci furono alcuni Legionari Grigi che sopravvissero. Poiché eravamo non-morti, abbiamo camminato per l'Arcanum per secoli, cercando di rimanere nascosti agli occhi degli uomini. Ma la carne, persino la carne dei non-morti, non può durare per sempre. Poco a poco, anno dopo anno, i nostri gusci terreni sono decaduti...}{}{18}{}{}
+{99}{Da cui il motivo per cui eri uno scheletro pochi istanti fa...}{}{5}{}{102}{}
+{100}{Ecco perché eri uno scheletro!}{}{-4}{}{102}{}
+{102}{Sì... e sono stato fortunato. Vedete i mucchi di polvere sparsi qua e là? Quelli sono gli ultimi resti dei miei compagni. Morti, ma non morti... vedete, le loro anime sono ancora intrappolate qui, su questo piano. Legate per sempre alle loro spoglie terrene. Una maledizione... una maledizione crudele, davvero crudele...}{Sì... e sono stato fortunato. Vedete i mucchi di polvere sparsi qua e là? Quelli sono gli ultimi resti dei miei compagni. Morti, ma non morti... vedete, le loro anime sono ancora intrappolate qui, su questo piano. Legate per sempre alle loro spoglie terrene. Una maledizione... una maledizione crudele, davvero crudele...}{}{19}{}{}
+{103}{Non c'è nulla da fare?}{}{5}{}{106}{}
+{104}{Che tu sai fare?}{}{-4}{}{106}{}
+{106}{Non c'è niente che si possa fare. La pozza del Sangue di Drago può ripristinare la carne, ma persino essa ha i suoi limiti. Nulla potrà mai risuscitare i miei compagni dalla polvere. Vivranno... senza voce, senza sogni, senza visione...}{Non c'è niente che si possa fare. La pozza del Sangue di Drago può ripristinare la carne, ma persino essa ha i suoi limiti. Nulla potrà mai risuscitare i miei compagni dalla polvere. Vivranno... senza voce, senza sogni, senza visione...}{}{20}{}{lf3 1}
+{107}{Cosa farai adesso, Torian?}{}{5}{}{117}{}
+{108}{Che tu fai ora, Toreun?}{}{-4}{}{117}{}
+{109}{K:}{}{1}{}{25}{}
+{110}{E:}{}{1}{}{0}{}
+{113}{Questo era il più grande tempio dei Derian-Ka. Quando la battaglia tra le Legioni Grigie e la Mano Molochea fu finita, tornammo qui, sperando di trovare i nostri padroni. Non sono mai tornati...}{Questo era il più grande tempio dei Derian-Ka. Quando la battaglia tra le Legioni Grigie e la Mano Molochea fu finita, tornammo qui, sperando di trovare i nostri padroni. Non sono mai tornati...}{}{21}{}{}
+{114}{Aspetta... ho alcune domande sui Derian-Ka...}{}{5}{}{37}{}
+{115}{K:}{}{1}{}{25}{}
+{116}{E:}{}{1}{}{0}{}
+{117}{Ora? Non lo so... non appartengo qui... non sembra affatto il mondo che ricordo. Conosco solo la guerra e la morte... anche dopo tutti questi secoli, sento ancora la sete di sangue, il bisogno di battaglia. Ma soprattutto, desidero liberare i miei restanti compagni come sono stato liberato io. Forse cercherò il modo di farlo...}{Ora? Non lo so... non appartengo qui... non sembra affatto il mondo che ricordo. Conosco solo la guerra e la morte... anche dopo tutti questi secoli, sento ancora la sete di sangue, il bisogno di battaglia. Ma soprattutto, desidero liberare i miei restanti compagni come sono stato liberato io. Forse cercherò il modo di farlo...}{}{22}{}{}
+{118}{Hmmm. Forse dovresti venire con me...}{}{5}{}{123}{}
+{119}{Ti auguro fortuna, Torian Kel. Buona giornata...}{}{5}{}{0}{}
+{120}{Ehm... forse tu vuoi stare con me...?}{}{-4}{}{123}{}
+{121}{Okay! Ciao-ciao...}{}{-4}{}{0}{}
+{123}{Venire con te? Ma perché? Apparteniamo a mondi diversi, straniero. Sono un guerriero immortale, risuscitato per spargere sangue in difesa di un ordine morto da tempo. Tutto ciò che mi è rimasto sono i miei ricordi e la mia disperata ricerca...}{Venire con te? Ma perché? Apparteniamo a mondi diversi, straniero. Sono un guerriero immortale, risuscitato per spargere sangue in difesa di un ordine morto da tempo. Tutto ciò che mi è rimasto sono i miei ricordi e la mia disperata ricerca...}{}{23}{}{lf2 1}
+{124}{Anch'io cerco qualcosa. Forse potremmo trovare risposte insieme.}{}{5}{}{129}{}
+{125}{Hai ragione. Buona giornata...}{}{5}{}{0}{}
+{126}{Ehm... forse troviamo cose insieme!}{}{-4}{}{129}{}
+{127}{Ehm... penso tu abbia ragione. Ciao-ciao...}{}{-4}{}{0}{}
+{129}{[Rimane in silenzio per un po', riflettendo.] Forse avete ragione...}{[Rimane in silenzio per un po', riflettendo.] Forse avete ragione...}{}{24}{}{}
+{130}{Quindi... ti unirai a me?}{}{5}{}{140}{jo 0 133}
+{131}{Quindi... tu vuoi venire con me?}{}{-4}{}{140}{jo 0 133}
+{133}{Sì. Potremmo trovare le nostre risposte nello stesso luogo. Verrò con voi e combatterò al vostro fianco. Qual è il vostro nome, straniero?}{Sì. Potremmo trovare le nostre risposte nello stesso luogo. Verrò con voi e combatterò al vostro fianco. Qual è il vostro nome, straniero?}{}{25}{}{}
+{134}{Io sono @PCNAME@.}{}{5}{}{137}{}
+{135}{Ho chiamato @PCNAME@.}{}{-4}{}{137}{}
+{137}{Poiché sono in debito con te, @PCNAME@, giuro di combattere al tuo fianco finché... beh, finché non potrò più farlo...}{Poiché sono in debito con te, @PCNAME@, giuro di combattere al tuo fianco finché... beh, finché non potrò più farlo...}{}{26}{}{}
+{138}{E:}{}{1}{}{0}{}
+{140}{C'è altro?}{C'è altro?}{}{27}{}{}
+{141}{K:}{}{1}{}{25}{}
+{142}{E:}{}{1}{}{0}{}
+{145}{Cosa ti serve?}{Cosa ti serve?}{}{28}{}{}
+{146}{B:}{}{1}{wa 0}{}{}
+{147}{Vorrei che tu facessi una cosa per me, Torian Kel...}{}{5}{wa 0}{264}{}
+{148}{Tu fai cosa per me!}{}{-4}{wa 0}{325}{}
+{149}{Ho alcune domande per te, Torian Kel...}{}{5}{wa 0}{170}{}
+{150}{Ho delle domande, Torian Kel!}{}{-4}{wa 0}{170}{}
+{151}{Puoi smettere di aspettare ora, Torian Kel...}{}{5}{pa -6411, wa 1}{286}{jo 0 289}
+{152}{Puoi smettere di aspettare ora, Torian Kel...}{}{5}{pa 6411, wa 1}{-25}{}
+{153}{Tu puoi smette di aspettà ora, Toreun!}{}{-4}{pa -6411, wa 1}{286}{jo 0 289}
+{154}{Tu puoi smette di aspettà ora, Toreun!}{}{-4}{pa 6411, wa 1}{-25}{}
+{155}{E:}{}{1}{}{0}{}
+{170}{Cercherò di rispondere...}{Cercherò di rispondere...}{}{29}{}{}
+{171}{Vorrei sapere alcune cose su di te, Torian...}{}{5}{}{}{ce}
+{172}{Voglio sapere cose su di te, Toreun!}{}{-4}{}{}{ce}
+{173}{Che cosa sai di questo posto?}{}{5}{ia 17}{305}{}
+{174}{Che cosa sai di questo posto?}{}{5}{ia 21}{309}{}
+{175}{Che cosa sai di questo posto?}{}{5}{ia 4}{301}{}
+{176}{Che cosa sai di questo posto?}{}{5}{ia 6}{313}{}
+{177}{Che cosa sai di questo posto?}{}{5}{ia 43}{316}{}
+{178}{Cosa pensi che dovrei fare ora, Torian Kel?}{}{5}{ss6, ss-7}{319}{}
+{179}{Qualche consiglio strategico, Torian Kel?}{}{5}{ss17, ss-17}{322}{}
+{180}{Che cosa sai di questo posto?}{}{-4}{ia 17}{305}{}
+{181}{Che cosa sai di questo posto?}{}{-4}{ia 21}{309}{}
+{182}{Che cosa sai di questo posto?}{}{-4}{ia 4}{301}{}
+{183}{Che cosa sai di questo posto?}{}{-4}{ia 6}{313}{}
+{184}{Che cosa sai di questo posto?}{}{-4}{ia 43}{316}{}
+{185}{Cosa pensi che dovrei fare ora, Torian Kel?}{}{-4}{ss6, ss-7}{319}{}
+{186}{Qualche consiglio strategico, Torian Kel?}{}{-4}{ss17, ss-17}{322}{}
+{187}{Sembri contrariato con me, Torian.}{}{5}{re-20}{340}{}
+{188}{Perché tu arrabbiato con me?}{}{-4}{re-20}{340}{}
+{263}{E:}{}{1}{}{0}{}
+{264}{Sì? Che c'è?}{Sì? Che c'è?}{}{30}{}{}
+{265}{Allontanati...}{}{5}{}{0}{so}
+{266}{Avvicinati...}{}{5}{}{0}{sc}
+{267}{Aspetta qui...}{}{5}{wa 0}{275}{wa}
+{268}{Smetti di aspettare...}{}{5}{wa 1}{286}{uw 0 272}
+{269}{Lascia il gruppo...}{}{5}{}{278}{lv}
+{270}{[Indietro]}{}{5}{}{145}{}
+{272}{Sì, certo. Sono pronto a marciare quando lo sarete voi...}{Sì, certo. Sono pronto a marciare quando lo sarete voi...}{}{31}{}{}
+{273}{E:}{}{1}{}{0}{}
+{275}{Sarò qui, @PCNAME@. Non farmi aspettare troppo a lungo...}{Sarò qui, @PCNAME@. Non farmi aspettare troppo a lungo...}{}{32}{}{}
+{276}{E:}{}{1}{}{0}{}
+{278}{Certamente. Sembra che le nostre strade si dividano qui. [Porta un braccio al petto, inchinandosi profondamente.] Ti ringrazio per avermi ridato vita. Che tu possa trovare le risposte che cerchi...}{Certamente. Sembra che le nostre strade si dividano qui. [Porta un braccio al petto, inchinandosi profondamente.] Ti ringrazio per avermi ridato vita. Che tu possa trovare le risposte che cerchi...}{}{33}{}{lf31 1}
+{279}{E:}{}{1}{}{0}{}
+{281}{Cosa ti riporta qui? Il tuo viaggio è già finito?}{Cosa ti riporta qui? Il tuo viaggio è già finito?}{}{34}{}{}
+{282}{Ti unirai a me...?}{}{1}{pa -6411}{286}{jo 0 289}
+{283}{Ti unirai a me...?}{}{1}{pa 6411}{-25}{}
+{284}{Sei arrabbiato con me...?}{}{1}{re-20}{340}{}
+{285}{E:}{}{1}{}{0}{}
+{286}{C'è altro?}{C'è altro?}{}{35}{}{}
+{287}{E:}{}{1}{}{0}{}
+{289}{Sì, credo sia bene continuare insieme. La mia lama è di nuovo al vostro servizio...}{Sì, credo sia bene continuare insieme. La mia lama è di nuovo al vostro servizio...}{}{36}{}{lf31 0}
+{290}{E:}{}{1}{}{0}{}
+{292}{Ho aspettato a lungo, @PCNAME@. Pensavo che fossi caduto senza la mia protezione.}{Ho aspettato a lungo, @PCNAME@. Pensavo che fossi caduto senza la mia protezione.}{}{37}{}{}
+{293}{Ti unirai a me...?}{}{1}{pa -6411}{286}{jo 0 297}
+{294}{Ti unirai a me...?}{}{1}{pa 6411}{-25}{}
+{295}{Sei arrabbiato con me...?}{}{1}{re-20}{340}{}
+{296}{E:}{}{1}{}{0}{}
+{297}{Certamente. Il nostro è un viaggio simile, e trovo piacevole combattere al tuo fianco. Andiamo...}{Certamente. Il nostro è un viaggio simile, e trovo piacevole combattere al tuo fianco. Andiamo...}{}{38}{}{}
+{298}{E:}{}{1}{}{0}{}
+{301}{Questo posto... non assomiglia a nulla che io abbia mai visto. È cambiato così tanto...}{Questo posto... non assomiglia a nulla che io abbia mai visto. È cambiato così tanto...}{}{39}{}{}
+{302}{K:}{}{1}{}{145}{}
+{303}{E:}{}{1}{}{0}{}
+{305}{Penso che abbiamo marciato qui attraverso la nostra via per combattere la Mano Molochea. Non ricordo il nome...}{Penso che abbiamo marciato qui attraverso la nostra via per combattere la Mano Molochea. Non ricordo il nome...}{}{40}{}{}
+{306}{K:}{}{1}{}{145}{}
+{307}{E:}{}{1}{}{0}{}
+{309}{Non so nulla di questo posto... ma che posto meraviglioso è... Non ho mai visto così tanta gente, o edifici così strani... il mondo è cambiato così tanto...}{Non so nulla di questo posto... ma che posto meraviglioso è... Non ho mai visto così tanta gente, o edifici così strani... il mondo è cambiato così tanto...}{}{41}{}{}
+{310}{K:}{}{1}{}{145}{}
+{311}{E:}{}{1}{}{0}{}
+{313}{Non ho mai posato gli occhi su questo posto prima, ma ne ho sentito racconti... i ricordi della vita... Un tempo avevo un'amante elfa, ricordo ancora il suo viso mentre la lasciavo per combattere nella battaglia che mi avrebbe tolto la vita.}{Non ho mai posato gli occhi su questo posto prima, ma ne ho sentito racconti... i ricordi della vita... Un tempo avevo un'amante elfa, ricordo ancora il suo viso mentre la lasciavo per combattere nella battaglia che mi avrebbe tolto la vita.}{}{42}{}{}
+{314}{K:}{}{1}{}{145}{}
+{315}{E:}{}{1}{}{0}{}
+{316}{Questo è Kree. Questa era la città più bella dell'Arcanum. So di essere morto da molto tempo, ma come ha potuto ridursi così? Un disastro naturale, forse...}{Questo è Kree. Questa era la città più bella dell'Arcanum. So di essere morto da molto tempo, ma come ha potuto ridursi così? Un disastro naturale, forse...}{}{43}{}{}
+{317}{K:}{}{1}{}{145}{}
+{318}{E:}{}{1}{}{0}{}
+{319}{[Appare distratto.] Oh, perdonatemi, signore. Immagino che stessi di nuovo rimembrando il passato. Io vi seguo, la mia opinione non conta. Nelle mie vene scorre il sangue di un soldato, non quello di un generale.}{[Appare distratto.] Oh, perdonatemi, signora. Immagino che stessi di nuovo rimembrando il passato. Io vi seguo, la mia opinione non conta. Nelle mie vene scorre il sangue di un soldato, non quello di un generale.}{}{44}{}{}
+{320}{K:}{}{1}{}{145}{}
+{321}{E:}{}{1}{}{0}{}
+{322}{Combattere, fino alla morte se necessario. Sono pronto a dare la mia vita per te, e l'Isola della Morte sembra un posto appropriato per farlo.}{Combattere, fino alla morte se necessario. Sono pronto a dare la mia vita per te, e l'Isola della Morte sembra un posto appropriato per farlo.}{}{45}{}{}
+{323}{K:}{}{1}{}{145}{}
+{324}{E:}{}{1}{}{0}{}
+{325}{Sì? Che c'è?}{Sì? Che c'è?}{}{46}{}{}
+{326}{Tu troppo vicino. Sta lontano.}{}{-4}{}{0}{so}
+{327}{Tu troppo lontano. Sta vicino.}{}{-4}{}{0}{sc}
+{328}{Tu aspetta.}{}{-4}{wa 0}{275}{wa}
+{329}{Tu smette di essere aspettato.}{}{-4}{wa 1, pa -6411}{286}{uw 0 272}
+{330}{Tu smette di essere aspettato.}{}{-4}{wa 1, pa 6411}{-25}{}
+{331}{Tu va via. Ora. Per sempre.}{}{-4}{}{278}{lv}
+{332}{[Indietro]}{}{-4}{}{145}{}
+{340}{Le vostre recenti azioni non si addicono a un buon comandante, signore. Devo dire che... disapprovo.}{Le vostre recenti azioni non si addicono a una buona comandante, signora. Devo dire che... disapprovo.}{}{}{}{}
+{341}{Cosa posso fare per migliorare le cose tra di noi?}{}{5}{ch-16}{0}{fl 350}
+{342}{Che faccio per renderti felice?}{}{-4}{ch-16}{0}{fl 350}
+{343}{Ho avuto i miei motivi. Spero che tu possa apprezzarlo.}{}{5}{ch17}{355}{re+20}
+{344}{Non mi importa quello che pensi. Sta' zitto e obbedisci agli ordini.}{}{5}{}{0}{fl 360}
+{345}{Non importa cosa tu pensi. Tu sta' zitto.}{}{-4}{}{0}{fl 360}
+{350}{Non c'è nulla che tu possa fare per alleviare la situazione. Un comandante sostiene le proprie decisioni, e tu hai fatto la tua. Se desideri che io continui a seguirti, tuttavia, ti suggerisco di cambiare strada in futuro.}{Non c'è nulla che tu possa fare per alleviare la situazione. Un comandante sostiene le proprie decisioni, e tu hai fatto la tua. Se desideri che io continui a seguirti, tuttavia, ti suggerisco di cambiare strada in futuro.}{}{}{}{}
+{355}{Certamente, signore. Non intendevo mettere in discussione il vostro comando. Per favore, perdonate la mia impertinenza.}{Certamente, signora. Non intendevo mettere in discussione il vostro comando. Per favore, perdonate la mia impertinenza.}{}{}{}{}
+{356}{Ti unirai di nuovo a me?}{}{5}{pa-6616}{286}{jo 0 289}
+{357}{Non ci pensare. Andiamo.}{}{5}{pa6616}{0}{}
+{358}{Tu segui me? Va bene?}{}{-4}{pa-6616}{286}{jo 0 289}
+{359}{Noi andiamo ora.}{}{-4}{pa6616}{0}{}
+{360}{Lo farò per ora, ma non ancora per molto se questo è il tuo atteggiamento.}{Lo farò per ora, ma non ancora per molto se questo è il tuo atteggiamento.}{}{}{}{}

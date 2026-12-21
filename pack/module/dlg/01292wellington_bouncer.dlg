@@ -1,0 +1,80 @@
+{1}{Buongiorno, signore. Posso esserle utile, signore?}{Buongiorno, signora. Posso esserle utile?}{}{}{}{}
+{2}{Potrei entrare per bere qualcosa?}{1}{5}{}{9}{}
+{3}{Potrei entrare per bere qualcosa?}{0}{5}{}{12}{}
+{4}{Avevo una o due domande riguardo al furto Garringsburg...}{}{5}{qa1063 1, qb1063 3, gf2268 0}{27}{}
+{5}{Un nome sulla lista che mi ha dato... Rorry Limes. Chi è?}{}{5}{gf2268 1, lf2 0}{90}{}
+{6}{Ehm... io entra dentro?}{1}{-4}{}{9}{}
+{7}{Ehm... io entra dentro?}{0}{-4}{}{12}{}
+{8}{Ehm... fa domande su fur-r-to Gar-r-ing-b-urg...?}{}{-4}{qa1063 1, qb1063 3}{27}{}
+{9}{Certamente, signore. Le chiediamo soltanto di comportarsi come si addice a un gentiluomo. Mi permetta di aprirle la porta. [Lo fa.] Prego... si diverta.}{Certamente, signora. Le chiediamo soltanto di comportarsi come si addice a una dama. Mi permetta di aprirle la porta. [Lo fa.] Prego... si diverta.}{}{}{}{}
+{10}{Grazie, lo farò.}{}{5}{}{-2}{}
+{11}{Grazie!}{}{-4}{}{-2}{}
+{12}{Mi spiace, signora. Questo è un circolo per gentiluomini. Senza offesa, ma le donne non sono ammesse all'interno.}{Mi spiace, signora. Questo è un circolo per gentiluomini. Senza offesa, ma le donne non sono ammesse all'interno.}{}{}{}{}
+{13}{Non c'è proprio modo che mi venga permesso di entrare...?}{}{5}{ni 5231}{94}{}
+{14}{Ehm... tu sicuro io no entra?}{}{-4}{ni 5231}{94}{}
+{17}{Mi è stato consegnato questo invito speciale, signore...}{}{5}{in 5231}{86}{}
+{18}{Io avere in-nv-v-i-to! Guarda!}{}{-4}{in 5231}{86}{}
+{19}{Capisco. Be', buona giornata.}{}{5}{}{0}{}
+{20}{Ehm... ciao-ciao.}{}{-4}{}{0}{}
+{27}{Il furto Garringsburg? Sì... una brutta faccenda, davvero. Non posso dire di esserne sorpreso, però... il vecchio James era qui solo una settimana fa, a vantarsi a gran voce del suo dipinto e di quanto valesse. Ogni uomo a Tarant sapeva che era lì quando lo trascinarono fuori di qui...}{Il furto Garringsburg? Sì... una brutta faccenda, davvero. Non posso dire di esserne sorpreso, però... il vecchio James era qui solo una settimana fa, a vantarsi a gran voce del suo dipinto e di quanto valesse. Ogni uomo a Tarant sapeva che era lì quando lo trascinarono fuori di qui...}{}{}{}{}
+{28}{Potrei farle un paio di domande su quella sera?}{}{5}{}{37}{}
+{29}{Penso che vorrei entrare e dare un'occhiata in giro...}{1}{5}{}{9}{}
+{30}{Penso che vorrei entrare e dare un'occhiata in giro...}{0}{5}{}{12}{}
+{32}{Io fa domande?}{}{-4}{}{37}{}
+{33}{Io entra dentro bar?}{1}{-4}{}{9}{}
+{34}{Io entra dentro bar?}{0}{-4}{}{12}{}
+{35}{E:}{}{1}{}{0}{}
+{36}{}{}{}{}{}{}
+{37}{Cosa vorresti sapere?}{Cosa vorresti sapere?}{}{}{}{}
+{38}{Con chi era qui quella sera il signor Garringsburg?}{}{5}{}{50}{}
+{39}{Chi potrebbe nutrire rancore nei confronti del signor Garringsburg?}{}{5}{}{54}{}
+{40}{C'era qualcuno di strano qui quella sera?}{}{5}{lf1 0}{58}{}
+{41}{C'era qualcuno di strano qui quella sera?}{}{5}{lf1 1}{83}{}
+{42}{Forse potrei dare un'occhiata all'interno?}{1}{5}{}{9}{}
+{43}{Forse potrei dare un'occhiata all'interno?}{0}{5}{}{12}{}
+{45}{Ehm... io non tanto sveglio... serve aiuto...}{}{-4}{}{78}{}
+{46}{Io entra dentro bar?}{1}{-4}{}{9}{}
+{47}{Io entra dentro bar?}{0}{-4}{}{12}{}
+{48}{E:}{}{1}{}{0}{}
+{50}{Oh... sa, i soliti circoli... il signor Willoughsby, il signor Pettibone, e la maggior parte dei gentiluomini gnomi, oltre ad alcuni degli elfi cittadini più... decadenti. La cerchia che frequenta di solito...}{Oh... sa, i soliti circoli... il signor Willoughsby, il signor Pettibone, e la maggior parte dei gentiluomini gnomi, oltre ad alcuni degli elfi cittadini più... decadenti. La cerchia che frequenta di solito...}{}{}{}{}
+{51}{Capisco. Ancora qualche domanda su quella sera...}{}{5}{}{37}{}
+{52}{E:}{}{5}{}{0}{}
+{54}{Nessuno che io sappia... è un tipo gioviale, il signor Garringsburg. Sempre pronto a offrire un giro a tutto il locale... oh, quante storie potrei raccontare...}{Nessuno che io sappia... è un tipo gioviale, il signor Garringsburg. Sempre pronto a offrire un giro a tutto il locale... oh, quante storie potrei raccontare...}{}{}{}{}
+{55}{Sì, non ho dubbi. Ancora qualche domanda su quella sera...}{}{5}{}{37}{}
+{56}{E:}{}{5}{}{0}{}
+{58}{Be'... non ne sono del tutto sicuro. Ed è il genere di informazione che potrebbe costare qualche moneta... direi circa 50 monete d'oro?}{Be'... non ne sono del tutto sicuro. Ed è il genere di informazione che potrebbe costare qualche moneta... direi circa 50 monete d'oro?}{}{}{}{}
+{59}{Fatto.}{}{5}{$$50}{74}{$$-50}
+{60}{Spiacente... pare che non abbia il denaro.}{}{5}{$$-49}{64}{}
+{61}{Forse potrei convincerla a scendere un po'?}{}{5}{ha 6, $$45}{68}{}
+{62}{No, non credo. Qualche altra domanda?}{}{5}{}{37}{}
+{64}{Nessun problema... sono sempre qui. Se dovesse procurarsi il denaro, ripassi pure...}{Nessun problema... sono sempre qui. Se dovesse procurarsi il denaro, ripassi pure...}{}{}{}{}
+{65}{Lo farò... qualche altra domanda?}{}{5}{}{37}{}
+{66}{E:}{}{5}{}{0}{}
+{68}{A quanto stava pensando?}{A quanto stava pensando?}{}{}{}{}
+{69}{Forse 45 monete d'oro sarebbero più appropriate...}{}{5}{ha -7}{74}{$$-45}
+{70}{Facciamo 40 monete d'oro e chiudiamola qui...}{}{5}{ha 8, ha -8}{74}{$$-40}
+{71}{35 monete d'oro sembrerebbero più appropriate...}{}{5}{ha 9}{74}{$$-35}
+{72}{Ho cambiato idea. Ancora qualche domanda...}{}{5}{}{37}{}
+{74}{Mi sta bene. [Estrae un foglio di carta dalla giacca.] Questa pagina proviene dal registro degli ospiti... è di quella sera. Forse riuscirà a trovarci qualcosa...}{Mi sta bene. [Estrae un foglio di carta dalla giacca.] Questa pagina proviene dal registro degli ospiti... è di quella sera. Forse riuscirà a trovarci qualcosa...}{}{}{}{lf1 1, in -5221}
+{75}{Apprezzo l'aiuto. Ancora qualche domanda...?}{}{5}{}{37}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{[L'uomo ti guarda, sorridendo sornione.] Sì, sì che ti serve. Ascolta, amico... sei un po' tardo, ma sembri avere il cuore al posto giusto. Se cerchi delle risposte, dovresti consultare Madame Toussaude... è una zingara con una bottega laggiù sulla Rue de Avellone. Una vecchia megera bizzarra, ma a volte sa le cose più strane...}{[L'uomo ti guarda, sorridendo sornione.] Sì, sì che le serve. Ascolti, signora... è un po' tarda, ma sembra avere il cuore al posto giusto. Se cerca delle risposte, dovrebbe consultare Madame Toussaude... è una zingara con una bottega laggiù sulla Rue de Avellone. Una vecchia megera bizzarra, ma a volte sa le cose più strane...}{}{}{}{gf2114 1}
+{79}{Ehm... va bene! Io va a vedere lei... grazie!}{}{-4}{}{0}{}
+{80}{Grazie! Io entra dentro, ora?}{1}{-4}{}{9}{}
+{81}{Grazie! Io entra dentro, ora?}{0}{-4}{}{12}{}
+{83}{Ne abbiamo già parlato, ricorda? [Ti fa l'occhiolino.] Sono certo che quella pagina del registro degli ospiti le sarà molto utile...}{Ne abbiamo già parlato, ricorda? [Ti fa l'occhiolino.] Sono certo che quella pagina del registro degli ospiti le sarà molto utile...}{}{}{}{}
+{84}{Ah, sì. Ancora qualche domanda...}{}{5}{}{37}{}
+{85}{E:}{}{5}{}{0}{}
+{86}{[Si vede che non ne è affatto felice.] Capisco. Be', signora, non posso impedirle di entrare. Ma è del tutto irregolare. Temo che i soci abituali non ne saranno affatto contenti. La scongiuro... sbrighi i suoi affari qui dentro ed esca il più presto possibile. [Ti apre la porta.]}{[Si vede che non ne è affatto felice.] Capisco. Be', signora, non posso impedirle di entrare. Ma è del tutto irregolare. Temo che i soci abituali non ne saranno affatto contenti. La scongiuro... sbrighi i suoi affari qui dentro ed esca il più presto possibile. [Ti apre la porta.]}{}{}{}{}
+{87}{E:}{}{1}{}{-2}{}
+{90}{[Ti tira da parte, sussurrando aspramente.] Buon Dio, buon uomo! Vuole tacere una buona volta? Se qualcuno scopre che gliel'ho data... [Si calma un po'.] Senta, non so chi sia Limes, ma può sempre controllare alla Sala dei Registri. Lì potrebbero avere qualche informazione...}{[Ti tira da parte, sussurrando aspramente.] Buon Dio, signora! Vuole tacere una buona volta? Se qualcuno scopre che gliel'ho data... [Si calma un po'.] Senta, non so chi sia Limes, ma può sempre controllare alla Sala dei Registri. Lì potrebbero avere qualche informazione...}{}{}{}{lf2 1}
+{91}{Capisco. Grazie. Potrei entrare?}{1}{5}{}{9}{}
+{92}{Capisco. Grazie. Potrei entrare?}{0}{5}{}{12}{}
+{93}{E:}{}{5}{}{0}{}
+{94}{[Ti rivolge uno sguardo altezzoso.] Mi spiace, SIGNORA. Questo è un circolo per gentiluomini e ha regole di lunga data riguardo al... ehm... gentil sesso. Il signor Wendell Wellington fondò questo circolo 30 anni fa e, se lui dice niente donne, allora nessuna donna sarà ammessa durante il mio turno. Mi dispiace, ma è così che stanno le cose.}{[Ti rivolge uno sguardo altezzoso.] Mi spiace, SIGNORA. Questo è un circolo per gentiluomini e ha regole di lunga data riguardo al... ehm... gentil sesso. Il signor Wendell Wellington fondò questo circolo 30 anni fa e, se lui dice niente donne, allora nessuna donna sarà ammessa durante il mio turno. Mi dispiace, ma è così che stanno le cose.}{}{}{}{gf2649 1}
+{95}{Capisco. E dove potrei trovare esattamente questo signor Wellington?}{}{5}{}{100}{}
+{96}{Ehm... dove Wen-dull Wellin-tun?}{}{-4}{}{100}{}
+{97}{Buona giornata, allora...}{}{5}{}{0}{}
+{98}{E:}{}{-4}{}{0}{}
+{100}{[Il buttafuori ti guarda incredulo.] Signora! Come se potessi dirle dove vive l'onorevole signor Wellington! La prego, rispetti i desideri e la riservatezza di quell'uomo. Devo chiederle di lasciare l'edificio...}{[Il buttafuori ti guarda incredulo.] Signora! Come se potessi dirle dove vive l'onorevole signor Wellington! La prego, rispetti i desideri e la riservatezza di quell'uomo. Devo chiederle di lasciare l'edificio...}{}{}{}{ru 2213}
+{101}{E:}{}{1}{}{0}{}

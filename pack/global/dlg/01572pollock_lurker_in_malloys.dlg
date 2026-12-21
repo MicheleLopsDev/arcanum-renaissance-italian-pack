@@ -1,0 +1,98 @@
+{1}{Che cosa vuoi, ragazzo...?}{Che cosa vuoi, signorina...? [Ti lancia uno sguardo di valutazione.]}{}{}{}{}
+{2}{Avrei qualche domanda, se non vi dispiace...}{}{5}{lf1 0}{-2}{}
+{3}{Avrei qualche domanda, se non vi dispiace...}{}{5}{lf1 1, lf2 0}{42}{}
+{4}{Avrei qualche domanda, se non vi dispiace...}{}{5}{lf2 1, lf1 0}{88}{}
+{5}{Niente in particolare.}{}{5}{}{}{fl 10}
+{6}{Uh... ho domande!}{}{-4}{lf5 0}{93}{}
+{7}{Uh... ho domande!}{}{-4}{lf5 1}{106}{}
+{8}{E:}{}{-4}{}{}{fl 10}
+{10}{Sì, è quello che pensavo, giovanotto. Filatela e non ti farai male...}{Sì, ragazzina... è la cosa migliore per te. [Ti dà una pacca sul sedere.]}{}{}{}{}
+{12}{[Ti guarda con un sorrisetto beffardo.] A dirla tutta, MI importa eccome, ragazzo. Hai idea di chi stai stuzzicando qui dentro? Deboluccio e mingherlino come sei... mi stupisce che nessuno ti abbia ancora ridotto in una pozza di sangue... [Ridacchia rivolto ai suoi amici.]}{[Ti guarda con un sorrisetto beffardo.] A dirla tutta, MI importa eccome, ragazza. Hai idea di chi stai stuzzicando qui dentro? Deboluccia e mingherlina come sei... mi stupisce che nessuno ti abbia ancora ridotta in una pozza di sangue... [Ridacchia rivolto ai suoi amici.]}{}{}{}{}
+{13}{Sì, so di essere debole. Per favore... solo qualche minuto del tuo tempo...}{}{5}{}{22}{}
+{14}{Capisco. Forse TU vorresti provare, sbruffone.}{}{5}{}{26}{}
+{17}{[Ti squadra da capo a piedi, valutandoti.] Mmm. Non ti conosco, amico. Non parlo tanto per parlare, ma un uomo non se ne va in giro per il Ribollio a fare domande a gente che non conosce. [Fissa il suo bicchiere.] Nemmeno con l'aria da duro che ti ritrovi. Non è affatto salutare, da nessuna parte la si guardi...}{[Ti squadra da capo a piedi, valutandoti.] Mmm. Non ti conosco, ragazza. Non parlo tanto per parlare, ma una donna non se ne va in giro per il Ribollio a fare domande a gente che non conosce. [Fissa il suo bicchiere.] Nemmeno con l'aria da dura che ti ritrovi. Non è affatto salutare, da nessuna parte la si guardi...}{}{}{}{lf1 1}
+{18}{Non sono qui per attaccare briga, sono nuovo in questa città...}{}{5}{}{31}{re +5}
+{19}{Faccio domande a chi mi pare, cane...}{}{5}{}{35}{re -5}
+{20}{Forse tornerò più tardi. Buona giornata, signore...}{}{5}{}{0}{}
+{22}{Ah ah ah! Avete sentito, ragazzi? Il povero tizio SA di essere debole. [Ti si avvicina.] Sai cosa succede ai giovanotti come te nel Bollore? Non vorresti nemmeno che te lo raccontassi. Piantala di stare qui, prima che qualcuno ti porti via a forza...}{Ah ah ah! Avete sentito, ragazzi? La povera ragazza SA di essere debole. [Ti si avvicina.] Sai cosa succede alle donne come te nel Bollore? Non vorresti nemmeno che te lo raccontassi. Piantala di stare qui, prima che qualcuno ti porti via a forza...}{}{}{}{}
+{23}{Sì, signore. Molto dispiaciuto, signore...}{}{5}{}{0}{}
+{24}{Non credo che tu abbia le palle per affrontarmi, idiota...}{}{5}{}{26}{}
+{26}{[Gli occhi dell'uomo mandano lampi, poi quasi sorride.] Mmm. Forse un briciolo di fegato ce l'hai davvero, ragazzo. Il Ribollio ti insegnerà molto in fretta quanto ne hai. Ti do un consiglio gratuito... non dire cose che non pensi sul serio, e non tirarti mai indietro davanti a nessuno. A meno che, naturalmente, non ti capiti d'incontrare Pollock...}{[Gli occhi dell'uomo mandano lampi, poi quasi sorride.] Mmm. Forse un briciolo di fegato ce l'hai davvero, ragazza. Il Ribollio ti insegnerà molto in fretta quanto ne hai. Ti do un consiglio gratuito... non dire cose che non pensi sul serio, e non tirarti mai indietro davanti a nessuno. A meno che, naturalmente, non ti capiti d'incontrare Pollock...}{}{}{}{lf1 1}
+{27}{Grazie del consiglio. Posso farti qualche altra domanda?}{}{5}{}{42}{}
+{28}{Nessuno ascolta i consigli dei morti...}{}{5}{}{}{co, fl 40}
+{29}{Buona giornata a voi, signore...}{}{5}{}{0}{}
+{31}{[Sembra approvare la tua reazione.] È la prima volta che passi dal Ribollio, eh? Be', non è un bel posto per nessuno, men che meno per chi viene da fuori. Ti consiglio di fare attenzione a dove metti i piedi. Questo è un consiglio gratuito...}{[Sembra approvare la tua reazione.] È la prima volta che passi dal Ribollio, eh? Be', non è un bel posto per nessuno, men che meno per chi viene da fuori. Ti consiglio di fare attenzione a dove metti i piedi. Questo è un consiglio gratuito...}{}{}{}{}
+{32}{Grazie del consiglio. Posso farti qualche altra domanda?}{}{5}{}{42}{}
+{33}{E:}{}{5}{}{0}{}
+{35}{[L'uomo sembra spaventato, ma ti tiene testa. I suoi amici posano i bicchieri.] Pensi di poter parlare così a uno della banda di Pollock e passarla liscia, ragazzo? Non m'importa quanto tu abbia la faccia da duro... ti faccio appendere per le chiappe a un maledetto pennone, se continui a cianciare a quel modo!}{[L'uomo sembra spaventato, ma ti tiene testa. I suoi amici posano i bicchieri.] Pensi di poter parlare così a uno della banda di Pollock e passarla liscia, ragazza? Non m'importa quanto tu abbia la faccia da dura... ti faccio appendere per le chiappe a un maledetto pennone, se continui a cianciare a quel modo!}{}{}{}{lf3 1}
+{36}{La mia lingua si fa prendere un po' la mano. Non volevo offendere...}{}{5}{}{31}{re +5}
+{37}{Tutta questa 'gang di Pollock' è patetica quanto voi ceffi?}{}{5}{}{}{co, fl 40}
+{38}{Forse è meglio se torno più tardi...}{}{5}{}{0}{lf2 1}
+{40}{Errore, ragazzo. Grosso errore...}{Errore, signorina. Grosso errore...}{}{}{}{}
+{42}{Non vedo perché no. Fa' presto però...}{Non vedo perché no. Fa' presto però...}{}{}{}{}
+{43}{Che pub è questo in cui ci troviamo?}{}{5}{lf4 0}{50}{lf4 1}
+{44}{Che cos'è 'il Bollore'?}{}{5}{}{69}{}
+{45}{Cos'è il Clan Maug?}{}{5}{lf4 1}{56}{}
+{46}{Chi è Pollock?}{}{5}{lf3 1}{-5}{}
+{47}{Come si fa a trovare un po' di lavoro da queste parti?}{}{5}{gf2172 0}{76}{}
+{48}{E:}{}{5}{}{0}{}
+{50}{Questo pub qui si chiama Da Caleb Malloy. È il posto migliore nel Bollore per farsi un bicchiere e scoprire le ultime novità della strada. C'è molta gente del Clan Maug qui dentro, ma il locale di Malloy è terra di nessuno... Pollock ci ha ordinato di non combattere qui dentro, quindi non cerchiamo grane...}{Questo pub qui si chiama Da Caleb Malloy. È il posto migliore nel Bollore per farsi un bicchiere e scoprire le ultime novità della strada. C'è molta gente del Clan Maug qui dentro, ma il locale di Malloy è terra di nessuno... Pollock ci ha ordinato di non combattere qui dentro, quindi non cerchiamo grane...}{}{}{}{lf3 1}
+{51}{Chi è il Clan Maug?}{}{5}{}{56}{}
+{52}{Chi è Pollock?}{}{5}{}{-5}{}
+{53}{Ancora qualche domanda...}{}{5}{}{42}{}
+{54}{E:}{}{5}{}{0}{}
+{56}{Il Clan Maug? Un mucchio di rammolliti che vivono nel Bollore Settentrionale. Orchi e mezzorchi, per lo più. Il loro capo risponde al nome di Darian Maug, e vive al Bentley... un palazzo elegante appena a nord di qui. Un dannato principino che si nasconde nella sua bella casetta. [Sputa a terra.] Mi piacerebbe mettergli le mani addosso...}{Il Clan Maug? Un mucchio di rammolliti che vivono nel Bollore Settentrionale. Orchi e mezzorchi, per lo più. Il loro capo risponde al nome di Darian Maug, e vive al Bentley... un palazzo elegante appena a nord di qui. Un dannato principino che si nasconde nella sua bella casetta. [Sputa a terra.] Mi piacerebbe mettergli le mani addosso...}{}{}{}{}
+{57}{Chi è Pollock?}{}{5}{}{-5}{}
+{58}{Ancora qualche domanda...}{}{5}{}{42}{}
+{60}{Altre domande...}{}{-4}{}{106}{}
+{61}{E:}{}{1}{}{0}{}
+{63}{Pollock? È il nostro capo... [Indica i suoi amici.] Facciamo tutti parte della gang di Pollock. Dei maledetti incubi viventi, per giunta! Eh, ragazzi? [Fanno tutti un ululato rauco, brindando sopra il tavolo e rovesciando la maggior parte dei loro drink.] Pollock è un mezzorco, vive giù nel Bollore Meridionale. Ci sono due capi qui nel Bollore, ma Pollock è quello di cui aver paura...}{Pollock? È il nostro capo... [Indica i suoi amici.] Facciamo tutti parte della gang di Pollock. Dei maledetti incubi viventi, per giunta! Eh, ragazzi? [Fanno tutti un ululato rauco, brindando sopra il tavolo e rovesciando la maggior parte dei loro drink.] Pollock è un mezzorco, vive giù nel Bollore Meridionale. Ci sono due capi qui nel Bollore, ma Pollock è quello di cui aver paura...}{}{}{}{}
+{64}{Capisco. Ancora qualche domanda...}{}{5}{}{42}{}
+{66}{Altre domande...}{}{-4}{}{106}{}
+{67}{E:}{}{1}{}{0}{}
+{69}{Il Bollore? È qui che ti trovi, giovanotto! Tutto quello che si trova qui sul lato occidentale del Ponte di Garrillon. Non sarà un granché da vedere, ma è il nostro regno... eh, ragazzi! Alla gang di Pollock! [Tutti urlano varie esclamazioni o imprecazioni, sollevando i bicchieri in aria. Un bel po' di birra finisce sul pavimento.]}{Il Bollore? È qui che ti trovi, signorina! Tutto quello che si trova qui sul lato occidentale del Ponte di Garrillon. Non sarà un granché da vedere, ma è il nosso regno... eh, ragazzi! Alla gang di Pollock! [Tutti urlano varie esclamazioni o imprecazioni, sollevando i bicchieri in aria. Un bel po' di birra finisce sul pavimento.]}{}{}{}{}
+{70}{Capisco. C'è nient'altro sul Bollore che dovrei sapere?}{}{5}{}{72}{}
+{72}{Se hai domande sul Bollore, dovresti andare a parlare con Caleb Malloy, il barman. È qui da molto più tempo della maggior parte della gente, e ha le cicatrici per dimostrarlo...}{Se hai domande sul Bollore, dovresti andare a parlare con Caleb Malloy, il barman. È qui da molto più tempo della maggior parte della gente, e ha le cicatrici per dimostrarlo...}{}{}{}{}
+{73}{Può darsi. Qualche altra domanda...}{}{5}{}{42}{}
+{74}{E:}{}{5}{}{0}{}
+{76}{Beh... bisogna stare attenti a chi si sceglie per cui lavorare qui nel Bollore, giovanotto. Ad esempio, diciamo che tu decidessi di accettare un lavoro dal Clan Maug. Beh, io e i miei compagni, facendo parte della gang di Pollock, non la prenderemmo molto bene. Capisci cosa intendo, giovanotto? [Si batte un grosso randello legato alla cintura.] Già, bisogna stare MOLTO attenti...}{Beh... una donna come te deve stare attenta a chi sceglie per cui lavorare qui nel Bollore. Ad esempio, diciamo che tu decidessi di accettare un lavoro dal Clan Maug. Beh, io e i miei compagni, facendo parte della gang di Pollock, non la prenderemmo molto bene. Capisci cosa intendo, signorina? [Si batte un grosso randello legato alla cintura.] Già, bisogna stare MOLTO attenti...}{}{}{}{}
+{77}{E se volessi unirmi alla gang di Pollock...?}{}{5}{}{82}{}
+{79}{Uh... e se volere entrare in gang Pollock?}{}{-4}{}{82}{}
+{80}{E:}{}{1}{}{0}{}
+{82}{Potresti anche essere più intelligente di quanto sembri, giovanotto. Vuoi lavorare per Pollock? Allora ti consiglio di andare a parlare con Miranda Tears... è quella tipa dall'aspetto rude che sta laggiù vicino al bar. Dille pure che ti mandiamo noi, e deciderà lei se vali la pena di perdere tempo...}{Potresti anche essere più intelligente di quanto sembri. Vuoi lavorare per Pollock? Allora ti consiglio di andare a parlare con Miranda Tears... è quella tipa dall'aspetto rude che sta laggiù vicino al bar. Dille pure che ti mandiamo noi, e deciderà lei se vali la pena di perdere tempo...}{}{}{}{gf2172 1}
+{83}{Capisco. Ancora qualche domanda...}{}{5}{}{42}{}
+{85}{Okay! Altre domande...}{}{-4}{}{106}{}
+{86}{E:}{}{1}{}{0}{}
+{88}{Non sei quel tipo che faceva tanto il bulbo poco fa? Pensi che ci dimenticheremo di te, ragazzo? Levati di torno, e svelto...}{Non sei quella ragazza che faceva tanta la sbruffona poco fa? Pensi che ci dimenticheremo di te, signorina? Levati di torno, e svelto...}{}{}{}{}
+{89}{La mia lingua si fa prendere un po' la mano. Non volevo offendere...}{}{5}{}{31}{lf2 0, lf1 1, re +5}
+{90}{In verità, sono tornato solo per finirti, codardo...}{}{5}{}{}{co, fl 40}
+{91}{E:}{}{5}{}{0}{}
+{93}{[L'uomo ti guarda incredulo.] Guardate un po' qui, ragazzi! Abbiamo davanti una vera cima! A questo tizio gli manca qualche rotella! AH AH AH! Non avrei mai pensato di vedere un simile idiota aggirarsi per le strade del Ribollio!}{[L'uomo ti guarda incredulo.] Guardate un po' qui, ragazzi! Abbiamo davanti una vera cima! A questa ragazza manca più di una rotella! AH AH AH! Non avrei mai pensato di vedere il giorno in cui un'idiota simile si aggirasse per le strade del Ribollio!}{}{}{}{}
+{94}{Uh... AHHAHAHA!!! Tu divertente! Uomo buffo!}{}{-4}{}{100}{}
+{95}{Non mi piace tue parole stupide. Vado ad ammazzare te e amici tuoi...}{}{-4}{}{}{co, fl 98}
+{96}{E:}{}{-4}{}{0}{}
+{98}{Questa è una mossa stupida qui nel Bollore, ragazzo, che tu abbia un pizzico di cervello o meno...}{Questa è una mossa stupida qui nel Bollore, ragazza, che tu abbia un pizzico di cervello o meno...}{}{}{}{}
+{100}{[Si piega in due, ridendo.] Il ragazzo non sa nemmeno di essere lui lo zimbello! Non ridevo così da anni... [Posa la birra, con le lacrime agli occhi.] Mi hai fatto la giornata, giovanotto. Non capita tutti i giorni di incontrare uno con la zucca vuota!}{[Si piega in due dalle risate.] La ragazza non sa nemmeno che lo zimbello è LEI! Non ridevo così di gusto da anni... [Posa il boccale di birra, con le lacrime che gli rigano il volto.] Mi hai rallegrato la giornata, ragazza. Non capita tutti i giorni di imbattersi in qualcuno con la zucca completamente vuota!}{}{}{}{}
+{101}{Allora... tu aiutarmi?}{}{-4}{}{103}{lf5 1}
+{103}{[Si asciuga gli occhi, poi manda giù un sorso della sua birra.] Certo, ragazzo. A un tipo come te farebbe comodo tutto l'aiuto possibile. Che vuoi?}{[Si asciuga gli occhi, poi manda giù un sorso della sua birra.] Certo, ragazza. A una come te farebbe comodo tutto l'aiuto possibile. Che vuoi?}{}{}{}{}
+{104}{Io c'ha domande!}{}{-4}{}{106}{}
+{106}{Che cosa vuoi sapere?}{Che cosa vuoi sapere?}{}{}{}{}
+{107}{Uh... cos'è 'Bollore'?}{}{-4}{}{113}{}
+{108}{Chi Pollock?}{}{-4}{lf6 1}{63}{}
+{109}{Che Clan Maug?}{}{-4}{lf6 1}{56}{}
+{110}{Come trovare lavoro, qui?}{}{-4}{lf6 1, gf2172 0}{76}{}
+{111}{E:}{}{-4}{}{0}{}
+{113}{Il Bollore? È qui che ti trovi, giovanotto! Tutto quello che si trova qui sul lato occidentale del Ponte di Garrillon. E non è il tipo di posto in cui vorresti gironzolare... specialmente con il Clan Maug e la gang di Pollock che scorrazzano per le strade. Un tipo come te finisce solo per farsi male. Se hai altre domande sul Bollore, va' a chiedere a Caleb Malloy, il barman...}{Il Bollore? È qui che ti trovi, signorina! Tutto quello che si trova qui sul lato occidentale del Ponte di Garrillon. E non è il tipo di posto in cui vorresti gironzolare... specialmente con il Clan Maug e la gang di Pollock che scorrazzano per le strade. Una ragazza come te finisce solo per farsi male. Se hai altre domande sul Bollore, va' a chiedere a Caleb Malloy, il barman...}{}{}{}{lf6 1}
+{114}{Altre domande...}{}{-4}{}{106}{}
+{115}{E:}{}{-4}{}{}{}
+{150}{Bevo alla salute!}{Bevo alla salute!}{}{}{}{}
+{151}{Alla salute di chi nuota con le donne storte!}{Alla salute di chi nuota con le donne storte!}{}{}{}{}
+{152}{Arrrggghhhh!!!!}{Arrrggghhhh!!!!}{}{}{}{}
+{153}{Maledettamente buono, compare!}{Maledettamente buono, compare!}{}{}{}{}
+{154}{Parli la mia lingua!}{Parli la mia lingua!}{}{}{}{}
+{155}{Buuurrrppp!}{Buuurrrppp!}{}{}{}{}
+{156}{Questo è per il vecchio Ben Strabico!}{Questo è per il vecchio Ben Strabico!}{}{}{}{}
+{157}{Giù tutto!}{Giù tutto!}{}{}{}{}
+{158}{Sarà pure sciacquatura di maiali, ma ti ubriaca!}{Sarà pure sciacquatura di maiali, ma ti ubriaca!}{}{}{}{}
+{159}{Finiteli, ragazzi!}{Finiteli, ragazzi!}{}{}{}{}
+{160}{Lo dice sempre, quel maledetto rompiscatole!}{Lo dice sempre, quel maledetto rompiscatole!}{}{}{}{}

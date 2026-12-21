@@ -1,0 +1,120 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{E voi chi sareste?}{}{5}{ra -6, me 0, re 41}{26}{}
+{3}{E voi chi sareste?}{}{5}{ra 6, me 0, re 41}{30}{}
+{4}{È piuttosto scortese, signore. Forse potremmo comportarci in modo più civile?}{}{5}{re -40}{12}{re +5}
+{5}{Non credo che il vostro tono mi piaccia, signore.}{}{5}{re -40}{19}{re -5}
+{6}{Salve, Jongle Dunne. Avete un momento?}{}{5}{me 1, re 41}{46}{}
+{8}{Ciao! Io tonto. Chi tu?}{}{-4}{me 0, ra 6}{30}{}
+{9}{Ciao! Io tonto. Chi tu?}{}{-4}{me 0, ra -6}{26}{}
+{10}{Ciao Jingle Tonto! Domande!}{}{-4}{me 1}{46}{}
+{11}{E:}{}{1}{}{0}{}
+{12}{[L'halfling di fronte a te ti guarda freddamente. Poi, un leggero sorriso...] Vedo che sei un uomo di ragione. Forse ho parlato troppo presto...}{[L'halfling di fronte a te ti guarda freddamente. Poi, un leggero sorriso...] Vedo che sei una donna di ragione. Forse ho parlato troppo presto...}{}{}{}{}
+{13}{Sono felice che tu la pensi così... e tu chi saresti?}{}{5}{ra 6, me 0}{30}{}
+{14}{Sono felice che tu la pensi così... e tu chi saresti?}{}{5}{ra -6, me 0}{26}{}
+{15}{Salve, Jongle Dunne. Avete un momento?}{}{5}{me 1}{46}{}
+{16}{E:}{}{5}{}{0}{}
+{19}{È davvero un peccato. Ti consiglio di lasciare questo posto immediatamente...}{È davvero un peccato. Ti consiglio di lasciare questo posto immediatamente...}{}{}{}{}
+{20}{Lo farò. Subito dopo avervi spaccato il cranio.}{}{5}{}{}{co, fl 24}
+{21}{Ti prego. Sono MOLTO dispiaciuto. Non possiamo trovare un accordo migliore?}{}{5}{}{12}{re +10}
+{22}{E:}{}{5}{}{0}{}
+{24}{Cosa? Non mi farò minacciare a casa mia! Difenditi!}{Cosa? Non mi farò minacciare a casa mia! Difenditi!}{}{}{}{}
+{26}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. Mi hai preso in un momento poco opportuno, amico. Forse potremmo parlare più tardi...}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. Mi hai preso in un momento poco opportuno, amico. Forse potremmo parlare più tardi...}{}{}{}{}
+{27}{È un piacere conoscerti. Posso esserti d'aiuto?}{}{5}{}{36}{}
+{28}{Uh... Salve! Ti serve aiuto, Jingle?}{}{-4}{}{36}{}
+{30}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. È sempre un piacere vedere un compagno halfling da queste parti, ma temo che tu mi abbia preso in un momento poco opportuno, fratello. Forse potremmo parlare più tardi...}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. È sempre un piacere vedere una compagna halfling da queste parti, ma temo che tu mi abbia preso in un momento poco opportuno, sorella. Forse potremmo parlare più tardi...}{}{}{}{}
+{31}{È un piacere conoscerti. Posso esserti d'aiuto?}{}{5}{}{36}{}
+{32}{Uh... Salve! Ti serve aiuto, Jingle?}{}{-4}{}{36}{}
+{36}{Bene... forse. Ho un problema qui a Tristi Colline della natura più delicata. Strettamente confidenziale, se intendi cosa voglio dire...}{Bene... forse. Ho un problema qui a Tristi Colline della natura più delicata. Strettamente confidenziale, se intendi cosa voglio dire...}{}{}{}{}
+{37}{Certo... posso farti qualche domanda al riguardo?}{}{5}{}{46}{}
+{38}{Probabilmente non è qualcosa in cui vorrei essere coinvolto. Buona giornata.}{}{5}{}{0}{re -5}
+{39}{Io aiuta te!}{}{-4}{}{152}{}
+{40}{E:}{}{-4}{}{0}{}
+{46}{Certamente...}{Certamente...}{}{}{}{}
+{47}{T: 10, 11}{}{5}{}{64}{}
+{48}{Qual è la natura del tuo problema, Mr. Dunne?}{}{5}{qu1034 0}{75}{}
+{49}{Hai detto di essere un alchimista... cosa significa?}{}{5}{lf3 0}{70}{}
+{50}{Vorrei parlarti del motore del Conestabile...}{}{5}{qu1034 1, lf3 0}{104}{}
+{51}{Sto ancora lavorando al problema del tuo motore...}{}{5}{qu1034 2, gf1017 0, lf3 0}{115}{}
+{52}{Ho risolto il problema del tuo motore a vapore...}{}{5}{qu1034 2, gf1017 1, lf3 0}{121}{}
+{53}{Dicevi che potresti aver bisogno di un altro favore?}{}{5}{lf5 1, qu1058 0, lf3 0}{125}{}
+{54}{Vorrei parlarti del recupero di quel pacco...}{}{5}{qu1058 1, lf3 0}{146}{}
+{55}{Devo ancora recuperare quel pacco...}{}{5}{qu1058 2, ni 5623, lf3 0}{115}{}
+{56}{Ti ho riportato il pacco}{}{5}{qu1058 2, in 5623, lf3 0}{139}{in 5623}
+{58}{T: 10, 11}{}{-4}{}{64}{}
+{59}{Uh... Ho bisogno di lavoro, Jingle!}{}{-4}{qu1034 0, lf3 0}{152}{}
+{60}{Io può ancora spaccare motore, Jingle?}{}{-4}{qu1034 1, lf3 0}{152}{}
+{61}{Ciao Jingle! Io ancora prova a spaccare motore!}{}{-4}{qu1034 2, gf1017 0, lf3 0}{115}{}
+{62}{Io spaccato motore, Jingle Tonto!}{}{-4}{qu1034 2, gf1017 1, lf3 0}{158}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{In cos'altro posso esservi d'aiuto?}{In cos'altro posso esservi d'aiuto?}{}{}{}{}
+{65}{K:}{}{1}{}{46}{}
+{66}{E:}{}{1}{}{0}{}
+{70}{Un alchimista è un individuo che studia le proprietà degli oggetti e mette alla prova il modo in cui reagiscono tra loro. Non è propriamente magia, né propriamente scienza, ma possiede caratteristiche di entrambe. Una sorta di tuttofare, maestro di nulla. Mi seguite?}{Un alchimista è un individuo che studia le proprietà degli oggetti e mette alla prova il modo in cui reagiscono tra loro. Non è propriamente magia, né propriamente scienza, ma possiede caratteristiche di entrambe. Una sorta di tuttofare, maestro di nulla. Mi seguite?}{}{}{}{}
+{71}{Chiaramente. Potrei porvi qualche altra domanda?}{}{5}{}{46}{}
+{72}{E:}{}{5}{}{0}{}
+{75}{Bene... [Si sporge verso di te, guardandosi intorno con circospezione]... qui a Tristi Colline c'è una cospirazione, un oscuro piano pieno di mistero e intrigo...}{Bene... [Si sporge verso di te, guardandosi intorno con circospezione]... qui a Tristi Colline c'è una cospirazione, un oscuro piano pieno di mistero e intrigo...}{}{}{}{}
+{76}{Interessante. E che cosa sta succedendo esattamente...?}{}{5}{}{80}{}
+{77}{E:}{}{5}{}{0}{}
+{80}{Questa intera città ce l'ha con me per sbarazzarsi di me. Sono stati placcati di cervello da quel Conestabile Owens, e ora è solo questione di tempo prima che sia costretto ad andarmene...}{Questa intera città ce l'ha con me per sbarazzarsi di me. Sono stati placcati di cervello da quel Conestabile Owens, e ora è solo questione di tempo prima che sia costretto ad andarmene...}{}{}{}{}
+{81}{Capisco. Cosa vi ha fatto il Connestabile Owens?}{}{5}{}{85}{}
+{82}{E:}{}{5}{}{0}{}
+{85}{Che cosa mi ha fatto? Quell'uomo ha messo in pericolo il naturale equilibrio che mi permette di mettere il pane in tavola! Hai la minima idea di cosa faccia la presenza del suo maledetto motore a vapore alle mie capacità magiche?}{Che cosa mi ha fatto? Quell'uomo ha messo in pericolo il naturale equilibrio che mi permette di mettere il pane in tavola! Hai la minima idea di cosa faccia la presenza del suo maledetto motore a vapore alle mie capacità magiche?}{}{}{}{}
+{86}{No... di che cosa stai parlando?}{}{5}{}{92}{}
+{87}{Capisco. State parlando della natura della magia e della tecnologia...}{}{5}{}{96}{}
+{88}{E:}{}{5}{}{0}{}
+{92}{Maledetti congegni tecnologici! Sconvolgono i flussi attraverso i quali compio i miei miracoli di magia e alchimia! Magia e tecnologia sono molto diverse... la magia opera contro le leggi della natura, mentre la tecnologia ne dipende fortemente. QUINDI! Quella macchina rende difficile lanciare incantesimi e compiere i miei esperimenti... gli affari vanno male...}{Maledetti congegni tecnologici! Sconvolgono i flussi attraverso i quali compio i miei miracoli di magia e alchimia! Magia e tecnologia sono molto diverse... la magia opera contro le leggi della natura, mentre la tecnologia ne dipende fortemente. QUINDI! Quella macchina rende difficile lanciare incantesimi e compiere i miei esperimenti... gli affari vanno male...}{}{}{}{}
+{93}{È un vero peccato, specialmente in una grande città come Tristi Colline...}{}{5}{}{100}{re +5}
+{94}{E:}{}{5}{}{0}{}
+{96}{Certamente. E quel Conestabile Owens sta indebolendo i miei poteri. C'è stato un tempo in cui ero l'uomo più potente di tutte le Tristi Colline...}{Certamente. E quel Conestabile Owens sta indebolendo i miei poteri. C'è stato un tempo in cui ero l'uomo più potente di tutte le Tristi Colline...}{}{}{}{}
+{97}{Santo cielo! Un posto così grande!}{}{5}{}{100}{re +5}
+{98}{E:}{}{5}{}{0}{}
+{100}{[Il sarcasmo gli sfugge.] Sì! Se solo ci fosse qualcuno che potesse fare qualcosa al riguardo... [lancia un'occhiata in tralice nella tua direzione.]}{[Il sarcasmo gli sfugge.] Sì! Se solo ci fosse qualcuno che potesse fare qualcosa al riguardo... [lancia un'occhiata in tralice nella tua direzione.]}{}{}{}{}
+{101}{Che cosa stai proponendo esattamente?}{}{5}{}{104}{}
+{102}{E:}{}{5}{}{0}{}
+{104}{[La sua voce si abbassa.] Se riuscissi a trovare un modo per disattivare quella macchina infernale, potrei separarmi da un paio di pozioni di guarigione. Che ne dici?}{[La sua voce si abbassa.] Se riuscissi a trovare un modo per disattivare quella macchina infernale, potrei separarmi da un paio di pozioni di guarigione. Che ne dici?}{}{}{}{qu1034 1}
+{105}{Affare fatto.}{}{5}{gf1017 0}{108}{qu1034 2}
+{106}{L'ho già fatto...}{}{5}{gf1017 1}{121}{re +5, qu1034 2}
+{107}{Scusa, Mr. Dunne. Rimarrò dalla parte della legge...}{}{5}{}{111}{re -5}
+{108}{Splendido! Attenderò vostre notizie...}{Splendido! Attenderò vostre notizie...}{}{}{}{}
+{109}{Buona giornata, allora.}{}{5}{}{0}{}
+{111}{Capisco. Ebbene, la scelta è vostra. Forse un'altra volta...}{Capisco. Ebbene, la scelta è vostra. Forse un'altra volta...}{}{}{}{}
+{112}{Forse. Ti auguro una buona giornata...}{}{5}{}{0}{}
+{115}{Allora torna qui quando lo avrai fatto...}{Allora torna qui quando lo avrai fatto...}{}{}{}{}
+{116}{K:}{}{1}{}{46}{}
+{117}{E:}{}{1}{}{0}{}
+{121}{Davvero? È meraviglioso! Ecco la tua paga... [ti porge alcune pozioni.] Sei un giovane piuttosto intraprendente... forse vorresti fare qualcos'altro per me?}{Davvero? È meraviglioso! Ecco la tua paga... [ti porge alcune pozioni.] Sei una giovane piuttosto intraprendente... forse vorresti fare qualcos'altro per me?}{}{}{}{in -3601, in -3601, qu1034 4, lf5 1}
+{122}{Certo... sono ai tuoi ordini...}{}{5}{}{125}{}
+{123}{Forse potremo parlarne un'altra volta. Buona giornata.}{}{5}{}{0}{}
+{125}{Bene, come ti ho detto, sono un alchimista. Ho studiato a lungo e duramente gli attributi chimici del piombo e dell'oro... sembra che abbia finalmente scoperto il segreto per trasformare il primo nel secondo. Tutto ciò di cui ho bisogno ora è l'ultimo e segreto ingrediente...}{Bene, come ti ho detto, sono un alchimista. Ho studiato a lungo e duramente gli attributi chimici del piombo e dell'oro... sembra che abbia finalmente scoperto il segreto per trasformare il primo nel secondo. Tutto ciò di cui ho bisogno ora è l'ultimo e segreto ingrediente...}{}{}{}{}
+{126}{E quell'ingrediente sarebbe?}{}{5}{}{128}{}
+{128}{Ah... mi spiace davvero, ma temo siano affari miei. Purtroppo non ne ho accesso qui a Tristi Colline, e l'unico uomo che lo vende si trova a Dernholm, a est. Ecco, ve lo segno sulla mappa. [Lo fa.] L'uomo si chiama Charles Dolan e possiede un negozio a Dernholm.}{Ah... mi spiace davvero, ma temo siano affari miei. Purtroppo non ne ho accesso qui a Tristi Colline, e l'unico uomo che lo vende si trova a Dernholm, a est. Ecco, ve lo segno sulla mappa. [Lo fa.] L'uomo si chiama Charles Dolan e possiede un negozio a Dernholm.}{}{}{}{mm 5}
+{129}{Cosa devo fare?}{}{5}{}{132}{}
+{132}{Devi solo parlare con Mr. Dolan e dirgli che sei venuto a ritirare un pacco per Jongle Dunne. Avviserò prima lui per fargli sapere che ti aspetta. Per i tuoi servigi ti pagherò 70 monete d'oro. Che ne dici?}{Devi solo parlare con Mr. Dolan e dirgli che sei venuto a ritirare un pacco per Jongle Dunne. Avviserò prima lui per fargli sapere che ti aspetta. Per i tuoi servigi ti pagherò 70 monete d'oro. Che ne dici?}{}{}{}{qu1058 1}
+{133}{Mi sembra ottimo. Lo farò.}{}{5}{}{136}{qu1058 2}
+{134}{Forse. Tornerò più tardi.}{}{5}{}{0}{}
+{136}{Splendido! Telegraferò a Mr. Dolan per dirgli di aspettarti... e ci vedremo al tuo ritorno.}{Splendido! Telegraferò a Mr. Dolan per dirgli di aspettarti... e ci vedremo al tuo ritorno.}{}{}{}{}
+{137}{E:}{}{5}{}{0}{}
+{139}{Grazie infinite! Lo apprezzo davvero molto! Un giorno potrai guardarti indietro e dire di aver aiutato l'uomo che ha cambiato il corso della storia umana...! Ecco i tuoi soldi...}{Grazie infinite! Lo apprezzo davvero molto! Un giorno potrai guardarti indietro e dire di aver aiutato l'uomo che ha cambiato il corso della storia umana...!}{}{}{}{$$70, qu1058 4, lf3 1}
+{140}{Affascinante. Forse potreste condividere il segreto con me?}{}{5}{}{143}{}
+{141}{E:}{}{5}{}{0}{}
+{143}{Mi spiace, buon uomo, ma questo segreto muore con me. Ti ringrazio tuttavia e ti auguro la migliore fortuna nei tuoi viaggi...}{Mi spiace signora, ma questo segreto muore con me. Ti ringrazio tuttavia e ti auguro la migliore fortuna nei tuoi viaggi...}{}{}{}{}
+{144}{E:}{}{5}{}{0}{}
+{146}{Dunque, hai deciso di ritirare il pacco da Mr. Charles Dolan a Dernholm e di riportarmelo? L'offerta era di 70 monete d'oro. Ti sembra equo?}{Dunque, hai deciso di ritirare il pacco da Mr. Charles Dolan a Dernholm e di riportarmelo? L'offerta era di 70 monete d'oro. Ti sembra equo?}{}{}{}{}
+{147}{Sì. Lo farò...}{}{5}{}{136}{}
+{148}{Non credo. Forse un'altra volta...}{}{5}{}{0}{}
+{150}{È stato un piacere fare affari con te.}{È stato un piacere fare affari con te.}{}{}{}{}
+{152}{Uh... certo. (Quest'uomo è un completo idiota!) Senti un po', amico mio. Il conestabile in città ha un motore a vapore. Brutto motore a vapore! E ho bisogno che qualcuno... ehm... lo spemperi! Dico, lo smantelli! Va bene? Ti darò un'intera pozione di guarigione se lo fai!}{Uh... certo. (Questa donna è una completa idiota!) Senti un po', amica mia. Il conestabile in città ha un motore a vapore. Brutto motore a vapore! E ho bisogno che qualcuno... ehm... lo spemperi! Dico, lo smantelli! Va bene? Ti darò un'intera pozione di guarigione se lo fai!}{}{}{}{qu1034 1}
+{153}{Certo! Io spacco!}{}{-4}{}{156}{qu1034 2}
+{154}{Io già spaccato motore!}{}{-4}{gf1017 1}{158}{qu1034 2}
+{155}{Uh... no. Me ne vado ora.}{}{-4}{}{0}{}
+{156}{Splendido! Torna quando avrai fatto!}{Splendido! Torna quando avrai fatto!}{}{}{}{}
+{158}{Molto bene, mio ottuso amico! Ecco la tua pozione. Grazie mille per il tuo aiuto...}{Molto bene, mio ottuso amico! Ecco la tua pozione. Grazie mille per il tuo aiuto...}{}{}{}{in -3601, qu1034 4, lf3 1}
+{159}{Ciao-ciao, Jingle!}{}{-4}{}{0}{}
+{161}{Tu! Hai la faccia tosta di tornare qui dopo quello che hai detto a quel vile conestabile! Faresti meglio ad andartene prima che sia costretto a scatenare i miei considerevoli poteri!}{Tu! Hai la faccia tosta di tornare qui dopo quello che hai detto a quel vile conestabile! Faresti meglio ad andartene prima che sia costretto a scatenare i miei considerevoli poteri!}{}{}{}{qu1034 6}
+{162}{Mi dispiace, Jongle. Non avevo altra scelta se non quella di agire nobilmente in questa faccenda...}{}{5}{}{}{lf4 1, fl 166}
+{163}{Non m'importa davvero quel che pensate, Jongle...}{}{5}{}{}{lf4 1, fl 166}
+{164}{Se mi parli di nuovo in quel modo, sei un uomo morto...}{}{5}{}{}{co, fl 24}
+{166}{Non voglio più ascoltarti, traditore! Vattene da casa mia!}{Non voglio più ascoltarti, traditore! Vattene da casa mia!}{}{}{}{}
+{170}{[I suoi occhi si stringono. È evidentemente molto arrabbiato con te.] Mi risulta che tu sia andato ad aiutare il conestabile a riparare il suo motore a vapore. Temo che io e te non abbiamo più nulla da dirci, amico. Buona giornata.}{[I suoi occhi si stringono. È evidentemente molto arrabbiato con te.] Mi risulta che tu sia andato ad aiutare il conestabile a riparare il suo motore a vapore. Temo che io e te non abbiamo più nulla da dirci, amico. Buona giornata.}{}{}{}{lf6 1, qu1058 6, qu1034 6 }
+{171}{E:}{}{1}{}{0}{}
+{175}{Preferirei che mi lasciassi in pace.}{Preferirei che mi lasciassi in pace.}{}{}{}{}

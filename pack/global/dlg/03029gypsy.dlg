@@ -1,0 +1,36 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:6}{}{1}{}{25}{}
+{4}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{5}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{6}{E:}{}{1}{}{0}{}
+{7}{Percepisco il vostro grande potere, o potente mago, e vi do il benvenuto.}{Percepisco il vostro grande potere, o potente mago, e vi do il benvenuto.}{}{}{}{re +5}
+{8}{T:6}{}{1}{}{25}{}
+{9}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{10}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{11}{B:}{}{1}{}{25}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{Ci rincontriamo, @pcname@. Perché siete venuto a cercarmi questa volta?}{Ci rincontriamo, @pcname@. Perché siete venuto a cercarmi questa volta?}{}{}{}{}
+{14}{T:6}{}{1}{}{25}{}
+{15}{B:}{}{1}{}{25}{}
+{16}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{17}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{18}{E:}{}{1}{}{0}{}
+{19}{Avete uno strano alone attorno... Una sorta di turbamento, per così dire. Davvero insolito...}{Avete uno strano alone attorno... Una sorta di turbamento, per così dire. Davvero insolito...}{}{}{}{}
+{20}{T:6}{}{1}{}{25}{}
+{21}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{22}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Avete finito qui?}{Avete finito qui?}{}{}{}{}
+{26}{T:6}{}{1}{}{25}{}
+{27}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{28}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{29}{B:}{}{1}{}{25}{}
+{30}{E:}{}{1}{}{0}{}
+{31}{Perché mi cercate, @pcname@?}{Perché mi cercate, @pcname@?}{}{}{}{}
+{32}{T:6}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{35}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{36}{E:}{}{1}{}{0}{}

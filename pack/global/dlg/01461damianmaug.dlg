@@ -1,0 +1,109 @@
+{1}{[Davanti a voi si erge un uomo estremamente bello, vestito in modo impeccabile. Sebbene sia di corporatura esile, sembra avvolto da un'aura di potere minaccioso.] Ahh, il nuovo arrivato. Prego, entrate, entrate. Ho sentito parlare del vostro operato con Treat. Deve essere stato un lavoro difficile. Quelli del suo... "genere" sono noti per essere avversari astuti.}{[Davanti a voi si erge un uomo estremamente bello, vestito in modo impeccabile. Sebbene sia di corporatura esile, sembra avvolto da un'aura di potere minaccioso.] Ahh, la nuova arrivata. Prego, entrate, entrate. Ho sentito parlare del vostro operato con Treat. Deve essere stato un lavoro difficile. Quelli del suo... "genere" sono noti per essere avversari astuti.}{}{}{}{}
+{2}{Del suo "genere"? Che cos'era esattamente?}{}{5}{}{15}{lf0 0, lf6 1}
+{3}{Lui uomo serpente io mai visto prima.}{}{-4}{}{15}{lf0 0, lf6 1}
+{4}{Non mi è sembrato poi così difficile da eliminare.}{}{5}{ch15, lf4 0}{95}{re+10, lf0 0}
+{5}{Avevo sentito dire che potreste avere un lavoro per me.}{}{5}{}{25}{lf0 0, re+5}
+{6}{Tu avere lavoro per soldi?}{}{-4}{}{25}{}
+{14}{E:}{}{1}{}{0}{lf0 1}
+{15}{Era un discendente dei membri della Legione Nera. Zalakar l'Audace creò la Legione Nera molto tempo fa, durante l'Era delle Leggende. Era davvero un mago brillante. Prendere un branco di Orchi buoni a nulla e dare loro la capacità di trasformarsi in creature tanto temibili! Geniale! [Scuote tristemente la testa.] Al giorno d'oggi al mondo manca un simile ingegno.}{Era un discendente dei membri della Legione Nera. Zalakar l'Audace creò la Legione Nera molto tempo fa, durante l'Era delle Leggende. Era davvero un mago brillante. Prendere un branco di Orchi buoni a nulla e dare loro la capacità di trasformarsi in creature tanto temibili! Geniale! [Scuote tristemente la testa.] Al giorno d'oggi al mondo manca un simile ingegno.}{}{}{}{ru2134}
+{16}{Avete dimostrato un ingegno incredibile nel creare il vostro impero, qui.}{}{5}{ch15, lf5 0}{115}{re+5}
+{17}{Sono d'accordo. Troppi imitatori, e neppure lontanamente abbastanza innovazione.}{}{5}{ch15, lf5 0}{115}{re+10}
+{18}{Avevo sentito dire che potreste avere un lavoro per me.}{}{5}{lf5 0}{25}{re+5}
+{19}{Tu avere lavoro per soldi?}{}{-4}{}{25}{}
+{20}{Avevo sentito dire che potreste avere un lavoro per me.}{}{5}{lf5 1}{105}{}
+{24}{E:}{}{1}{}{0}{lf1 1}
+{25}{Dritto al punto, eh? Mi piace il vostro stile diretto, signore. Ebbene, forse conoscete la mia controparte ostile, Pollock? Individuo spregevole. Nessuno stile, nessuna originalità. Davvero rozzo. Be', sono stanco di averlo come una spina nel fianco, mi seguite?}{Dritta al punto, eh? Mi piace il vostro stile diretto, signora. Ebbene, forse conoscete la mia controparte ostile, Pollock? Individuo spregevole. Nessuno stile, nessuna originalità. Davvero rozzo. Be', sono stanco di averlo come una spina nel fianco, mi seguite?}{}{}{}{qu1090 1}
+{26}{Certamente. Vorreste che fosse "rimosso".}{}{5}{}{35}{}
+{27}{Seguire dove? Noi andare da qualche parte? A me piace andare in posti.}{}{-4}{}{135}{}
+{35}{Esattamente. Il lavoro paga 1500 monete. La cosa vi interessa?}{Esattamente. Il lavoro paga 1500 monete. La cosa vi interessa?}{}{}{}{}
+{36}{Ci proverò. Quali sono i dettagli?}{}{5}{ha-14, gf2187 0}{45}{qu1090 2}
+{37}{Un lavoro così pericoloso vi costerà 1600, come minimo.}{}{5}{ha15, gf2187 0}{65}{}
+{38}{Forse potrei persuadervi a fornirmi un'arma?}{}{5}{ps12, gf2187 0}{-15}{}
+{39}{Ho già provveduto a eliminare il signor Pollock.}{}{5}{gf2187 1}{155}{}
+{40}{Un lavoro così pericoloso vi costerà 1600, come minimo.}{}{5}{ha-14, gf2187 0}{210}{}
+{44}{Non credo proprio, ma vi ringrazio per l'offerta. Buona giornata.}{}{5}{}{0}{lf2 1}
+{45}{Maledetto da una totale mancanza di stile, quel cretino sceglie di rinchiudersi in casa propria. Ma d'altronde, cosa ci si può aspettare da un mezzogre? I nostri agenti hanno sorvegliato la sua casa per ore e ore senza mai vederlo mettere piede fuori dalla porta, eppure in quegli stessi momenti è stato avvistato in giro per la città. Molto curioso. La sua casa si trova nel Boil sud, ma non vi consiglierei un assalto diretto.}{Maledetto da una totale mancanza di stile, quel cretino sceglie di rinchiudersi in casa propria. Ma d'altronde, cosa ci si può aspettare da un mezzogre? I nostri agenti hanno sorvegliato la sua casa per ore e ore senza mai vederlo mettere piede fuori dalla porta, eppure in quegli stessi momenti è stato avvistato in giro per la città. Molto curioso. La sua casa si trova nel Boil sud, ma non vi consiglierei un assalto diretto.}{}{}{}{}
+{47}{Come entro nella sua casa, allora?}{}{5}{}{55}{}
+{55}{Forse potete usare lo stesso ingresso che usa lui stesso per entrare e uscire di soppiatto dal suo tugurio. Quanto alla natura di tale ingresso, non saprei davvero immaginare.}{Forse potete usare lo stesso ingresso che usa lui stesso per entrare e uscire di soppiatto dal suo tugurio. Quanto alla natura di tale ingresso, non saprei davvero immaginare.}{}{}{}{ru2135}
+{56}{Tornerò quando il nostro amico signor Pollock non ci sarà più.}{}{5}{}{-18}{}
+{57}{Volevo chiedervi di Treat prima di andarmene.}{}{5}{lf6 0, gf2186 1}{240}{lf6 1}
+{65}{[Il suo volto si illumina con un ghigno quasi sinistro.] Un'abile negoziazione vi guadagnerà nient'altro che il mio rispetto, amico mio. [Riflette per un istante.] 1600 è un prezzo equo per liberarmi da quel parassita, abbiamo un accordo.}{[Il suo volto si illumina con un ghigno quasi sinistro.] Un'abile negoziazione vi guadagnerà nient'altro che il mio rispetto, amico mio. [Riflette per un istante.] 1600 è un prezzo equo per liberarmi da quel parassita, abbiamo un accordo.}{}{}{}{}
+{66}{Tornerò quando il nostro amico signor Pollock non ci sarà più.}{}{5}{}{-18}{lf3 1, qu1090 2}
+{67}{Volevo chiedervi di Treat prima di andarmene.}{}{5}{lf6 0, gf2186 1}{240}{lf6 1}
+{75}{Normalmente non lo farei, ma per qualche ragione mi sento spinto ad aiutarvi. Ecco una diavoleria moderna che ho acquisito di recente. Si chiama fucile a ripetizione: ha tutta la potenza di fuoco di un fucile, ma con una cadenza di tiro incredibilmente rapida.}{Normalmente non lo farei, ma per qualche ragione mi sento spinto ad aiutarvi. Ecco una diavoleria moderna che ho acquisito di recente. Si chiama fucile a ripetizione: ha tutta la potenza di fuoco di un fucile, ma con una cadenza di tiro incredibilmente rapida.}{}{}{}{}
+{76}{Vi ringrazio per questo, ma non ho alcuna inclinazione verso la tecnologia.}{}{5}{ta-30}{85}{}
+{77}{Tornerò quando il nostro amico signor Pollock non ci sarà più.}{}{5}{}{-18}{qu1090 2}
+{78}{Volevo chiedervi di Treat prima di andarmene.}{}{5}{lf6 0, gf2186 1}{240}{lf6 1}
+{85}{Ebbene, allora dovrebbe essere una faccenda semplice per voi portarlo a Tarant vera e propria e venderlo. È un'arma preziosa, dovrebbe fruttarvi un buon prezzo.}{Ebbene, allora dovrebbe essere una faccenda semplice per voi portarlo a Tarant vera e propria e venderlo. È un'arma preziosa, dovrebbe fruttarvi un buon prezzo.}{}{}{}{}
+{86}{Tornerò quando il nostro amico signor Pollock non ci sarà più.}{}{5}{}{-18}{qu1090 2}
+{95}{Spavalderia! Eccellente! Mi piace il vostro stile, signore. È così raro incontrare qualcuno con il gusto per lo sfarzo, per così dire.}{Spavalderia! Eccellente! Mi piace il vostro stile, signora. È così raro incontrare qualcuno con il gusto per lo sfarzo, per così dire.}{}{}{}{}
+{96}{Avevo sentito dire che potreste avere un lavoro per me.}{}{5}{}{105}{}
+{97}{Era proprio un tipo strano, quello lì. Trasformarsi in un serpente in quel modo.}{}{5}{}{15}{lf5 1}
+{104}{Grazie per il vostro tempo, devo andare.}{}{5}{}{0}{lf4 1}
+{105}{Subito al nocciolo della questione, eh? Non mi aspetterei di meno da una persona del vostro estro. Ebbene, forse conoscete la mia controparte ostile, Pollock? Individuo spregevole. Nessuno stile, nessuna originalità. Davvero rozzo. Be', sono stanco di averlo come una spina nel fianco, mi seguite?}{Subito al nocciolo della questione, eh? Non mi aspetterei di meno da una persona del vostro estro. Ebbene, forse conoscete la mia controparte ostile, Pollock? Individuo spregevole. Nessuno stile, nessuna originalità. Davvero rozzo. Be', sono stanco di averlo come una spina nel fianco, mi seguite?}{}{}{}{}
+{106}{Certamente. Vorreste che fosse "rimosso".}{}{5}{}{35}{}
+{115}{Spavalderia! Eccellente! Mi piace il vostro stile, signore. È così raro incontrare qualcuno con il gusto per lo sfarzo, per così dire.}{Spavalderia! Eccellente! Mi piace il vostro stile, signora. È così raro incontrare qualcuno con il gusto per lo sfarzo, per così dire.}{}{}{}{}
+{116}{Avevo sentito dire che potreste avere un lavoro per me.}{}{5}{}{125}{}
+{124}{Grazie per il vostro tempo, devo andare.}{}{5}{}{0}{lf4 1}
+{125}{Subito al nocciolo della questione, eh? Non mi aspetterei di meno da una persona del vostro estro. Ebbene, forse conoscete la mia controparte ostile, Pollock? Individuo spregevole. Nessuno stile, nessuna originalità. Davvero rozzo. Be', sono stanco di averlo come una spina nel fianco, mi seguite?}{Subito al nocciolo della questione, eh? Non mi aspetterei di meno da una persona del vostro estro. Ebbene, forse conoscete la mia controparte ostile, Pollock? Individuo spregevole. Nessuno stile, nessuna originalità. Davvero rozzo. Be', sono stanco di averlo come una spina nel fianco, mi seguite?}{}{}{}{}
+{126}{Certamente. Vorreste che fosse "rimosso".}{}{5}{}{35}{}
+{135}{Avevo pensato che forse aveste qualche difficoltà nel parlare, ma ora vedo che il mio sospetto iniziale era fondato. Siete un perfetto imbecille. [Sospiro.] TU VOLERE UCCIDERE UOMO CATTIVO PER ME?}{Avevo pensato che forse aveste qualche difficoltà nel parlare, ma ora vedo che il mio sospetto iniziale era fondato. Siete un perfetto imbecille. [Sospiro.] TU VOLERE UCCIDERE UOMO CATTIVO PER ME?}{}{}{}{}
+{136}{Va bene.}{}{-4}{gf2187 0}{145}{qu1090 2}
+{137}{No.}{}{-4}{gf2187 0}{0}{lf2 1}
+{138}{Io già ucciso tizio.}{}{-4}{gf2187 1}{165}{}
+{145}{Vi pagherò 1000 monete per uccidere Pollock. Dovete trovare un modo per entrare in casa sua, laggiù nel Boil sud, poiché non ne esce mai e... [vi osserva] oh, lasciamo perdere. Molto probabilmente sfonderete semplicemente la porta principale. Tornate quando sarà morto. Buona giornata.}{Vi pagherò 1000 monete per uccidere Pollock. Dovete trovare un modo per entrare in casa sua, laggiù nel Boil sud, poiché non ne esce mai e... [vi osserva] oh, lasciamo perdere. Molto probabilmente sfonderete semplicemente la porta principale. Tornate quando sarà morto. Buona giornata.}{}{}{}{}
+{146}{Urghle.}{}{-4}{}{-18}{}
+{155}{Mi piacete sempre di più di minuto in minuto. Ecco le vostre 1500 monete. Ora, se volete scusarmi, sono un uomo impegnato e devo tornare al mio lavoro.}{Mi piacete sempre di più di minuto in minuto. Ecco le vostre 1500 monete. Ora, se volete scusarmi, sono un uomo impegnato e devo tornare al mio lavoro.}{}{}{}{$$1500, qu1090 4}
+{156}{Grazie, e buona giornata.}{}{5}{}{0}{}
+{165}{Mi piacete sempre di più di minuto in minuto. Ecco le vostre 1000 monete. Ora, se volete scusarmi, sono un uomo impegnato e devo tornare al mio lavoro.}{Mi piacete sempre di più di minuto in minuto. Ecco le vostre 1000 monete. Ora, se volete scusarmi, sono un uomo impegnato e devo tornare al mio lavoro.}{}{}{}{$$1000, qu1090 4}
+{166}{E:}{}{-4}{}{0}{}
+{175}{Che cosa ci fate qui dentro? Avete commesso un grave errore, e ora lo pagherete con la vita.}{Che cosa ci fate qui dentro? Avete commesso un grave errore, e ora lo pagherete con la vita.}{}{}{}{}
+{180}{Vedo che siete di ritorno.}{Vedo che siete di ritorno.}{}{}{}{}
+{181}{Avevo sentito dire che potreste avere un lavoro per me.}{}{5}{qu1090 1}{35}{}
+{182}{Avevo sentito dire che potreste avere un lavoro per me.}{}{5}{qu1090 0}{25}{}
+{183}{Tu avere lavoro per soldi?}{}{-4}{qu1090 1}{35}{}
+{184}{Tu avere lavoro per soldi?}{}{-4}{qu1090 0}{25}{}
+{185}{Pollock non vi disturberà mai più.}{}{5}{gf2187 1, qu1090 2}{220}{}
+{186}{Uomo cattivo morto.}{}{-4}{gf2187 1, qu1090 2}{220}{}
+{187}{Ho riconsiderato la vostra offerta.}{}{5}{lf2 1, qu1090 1}{200}{}
+{188}{Io uccide uomo cattivo.}{}{-4}{lf2 1, qu1090 1}{145}{}
+{189}{Volevo chiedervi della trasformazione di Treat.}{}{5}{lf6 0, gf2186 1}{250}{lf6 1}
+{199}{E:}{}{1}{}{0}{}
+{200}{Il lavoro paga 1500, è una somma accettabile?}{Il lavoro paga 1500, è una somma accettabile?}{}{}{}{}
+{201}{Ci proverò. Quali sono i dettagli?}{}{5}{ha-14, gf2187 0}{45}{}
+{202}{Un lavoro così pericoloso vi costerà 1600, come minimo.}{}{5}{ha15, gf2187 0}{65}{}
+{203}{Forse potrei persuadervi a fornirmi un'arma?}{}{5}{ps12, gf2187 0}{-15}{}
+{204}{Ho già provveduto a eliminare il signor Pollock.}{}{5}{gf2187 1}{155}{}
+{205}{Un lavoro così pericoloso vi costerà 1600, come minimo.}{}{5}{ha-14, gf2187 0}{210}{}
+{209}{Non credo proprio, ma vi ringrazio per l'offerta. Buona giornata.}{}{5}{}{0}{lf2 1}
+{210}{Non credo proprio. La mia offerta non cambia.}{Non credo proprio. La mia offerta non cambia.}{}{}{}{}
+{211}{Ci proverò. Quali sono i dettagli?}{}{5}{ha-14, gf2187 0}{45}{qu1090 2}
+{212}{Non importa, è già morto.}{}{5}{gf2187 1}{155}{}
+{213}{Forse potrei persuadervi a fornirmi un'arma?}{}{5}{ps12, gf2187 0}{-15}{}
+{219}{Allora dovrò rifletterci ancora. Buona giornata.}{}{5}{}{0}{}
+{220}{Mi piacete sempre di più di minuto in minuto. Ecco il compenso pattuito. Ora, se volete scusarmi, sono un uomo impegnato e devo tornare al mio lavoro.}{Mi piacete sempre di più di minuto in minuto. Ecco il compenso pattuito. Ora, se volete scusarmi, sono un uomo impegnato e devo tornare al mio lavoro.}{}{}{}{qu1090 4}
+{221}{E:}{}{-4}{}{0}{$$1000}
+{222}{Grazie, e buona giornata.}{}{5}{lf3 1}{0}{$$1600}
+{223}{Grazie, e buona giornata.}{}{5}{lf3 0}{0}{$$1500}
+{224}{Volevo chiedervi di Treat prima di andarmene.}{}{5}{lf6 0, gf2186 1}{265}{lf6 1}
+{230}{E come sta oggi il mio sicario preferito, dunque?}{E come sta oggi il mio sicario preferito, dunque?}{}{}{}{}
+{240}{Era un discendente dei membri della Legione Nera. Zalakar l'Audace creò la Legione Nera molto tempo fa, durante l'Era delle Leggende. Era davvero un mago brillante. Prendere un branco di Orchi buoni a nulla e dare loro la capacità di trasformarsi in creature tanto temibili! Geniale! [Scuote tristemente la testa.] Al giorno d'oggi al mondo manca un simile ingegno.}{Era un discendente dei membri della Legione Nera. Zalakar l'Audace creò la Legione Nera molto tempo fa, durante l'Era delle Leggende. Era davvero un mago brillante. Prendere un branco di Orchi buoni a nulla e dare loro la capacità di trasformarsi in creature tanto temibili! Geniale! [Scuote tristemente la testa.] Al giorno d'oggi al mondo manca un simile ingegno.}{}{}{}{ru2134}
+{241}{D'accordo. E presto al mondo mancherà un certo signor Pollock.}{}{5}{}{-18}{}
+{250}{Era un discendente dei membri della Legione Nera. Zalakar l'Audace creò la Legione Nera molto tempo fa, durante l'Era delle Leggende. Era davvero un mago brillante. Prendere un branco di Orchi buoni a nulla e dare loro la capacità di trasformarsi in creature tanto temibili! Geniale! [Scuote tristemente la testa.] Al giorno d'oggi al mondo manca un simile ingegno.}{Era un discendente dei membri della Legione Nera. Zalakar l'Audace creò la Legione Nera molto tempo fa, durante l'Era delle Leggende. Era davvero un mago brillante. Prendere un branco di Orchi buoni a nulla e dare loro la capacità di trasformarsi in creature tanto temibili! Geniale! [Scuote tristemente la testa.] Al giorno d'oggi al mondo manca un simile ingegno.}{}{}{}{ru2134}
+{251}{Avevo sentito dire che potreste avere un lavoro per me.}{}{5}{qu1090 1}{35}{}
+{252}{Avevo sentito dire che potreste avere un lavoro per me.}{}{5}{qu1090 0}{25}{}
+{253}{Tu avere lavoro per soldi?}{}{-4}{qu1090 1}{35}{}
+{254}{Tu avere lavoro per soldi?}{}{-4}{qu1090 0}{25}{}
+{255}{Pollock non vi disturberà mai più.}{}{5}{gf2187 1, qu1090 2}{220}{}
+{256}{Uomo cattivo morto.}{}{-4}{gf2187 1, qu1090 2}{220}{}
+{257}{Ho riconsiderato la vostra offerta.}{}{5}{lf2 1, qu1090 1}{200}{}
+{258}{Io uccide uomo cattivo.}{}{-4}{lf2 1, qu1090 1}{145}{}
+{259}{E:}{}{1}{}{0}{}
+{265}{Era un discendente dei membri della Legione Nera. Zalakar l'Audace creò la Legione Nera molto tempo fa, durante l'Era delle Leggende. Era davvero un mago brillante. Prendere un branco di Orchi buoni a nulla e dare loro la capacità di trasformarsi in creature tanto temibili! Geniale! [Scuote tristemente la testa.] Al giorno d'oggi al mondo manca un simile ingegno.}{Era un discendente dei membri della Legione Nera. Zalakar l'Audace creò la Legione Nera molto tempo fa, durante l'Era delle Leggende. Era davvero un mago brillante. Prendere un branco di Orchi buoni a nulla e dare loro la capacità di trasformarsi in creature tanto temibili! Geniale! [Scuote tristemente la testa.] Al giorno d'oggi al mondo manca un simile ingegno.}{}{}{}{ru2134}
+{266}{Molto interessante. È stato un piacere fare affari, signore.}{}{5}{}{0}{}
+{267}{}{}{}{}{}{}
+{268}{}{}{}{}{}{}
+{269}{}{}{}{}{}{}
+{270}{Oh, ed è un vero piacere rivederti, Virgil. [Sogghigna sarcasticamente.] È passato parecchio tempo da quando hai mostrato la faccia nel Boil.}{Oh, ed è un vero piacere rivederti, Virgil. [Sogghigna sarcasticamente.] È passato parecchio tempo da quando hai mostrato la faccia nel Boil.}{}{}{}{lf10 1}
+{271}{Virgil? Di cosa sta parlando? Lo conosci?}{}{5}{}{-22}{}
+{272}{Che lui parla di Voigool?}{}{-4}{}{-22}{}

@@ -1,0 +1,187 @@
+{1}{G: 1 20, 2 20, 3 20, 4 26, 5 20, 6 20, 7 28, 8 36}{G: 1 20, 2 20, 3 20, 4 26, 5 20, 6 20, 7 28, 8 36}{}{}{}{}
+{2}{Chi sei?}{}{5}{gf1055 0, lf1 0, lf5 0, re41}{43}{lf1 1}
+{3}{Chi sei?}{}{5}{gf1055 1, lf1 0, lf5 0, re41}{51}{lf1 1}
+{4}{Devo parlare con il Dott. Fenwick del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 0, gf1055 0, lf5 0, re41}{62}{}
+{5}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0, lf5 0, re41}{78}{}
+{6}{Devo parlare con il Dott. Fenwick del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 0, gf1055 1, lf5 0, re41}{70}{}
+{7}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 0, re41}{85}{}
+{8}{Ho portato il Gigante di Acquachiara per mostrarvelo. [Mostragli la trappola.]}{}{5}{lf2 1, in5610, lf5 0, re41}{96}{}
+{9}{Siete sicuro che il gigante sia una bufala? Devo trovarne una pelliccia.}{}{5}{lf3 0, ni 5612, lf5 0, lf4 1, re41}{105}{}
+{10}{Vi prego di scusare la mia intrusione, buon signore.}{}{5}{re-40}{195}{re+10}
+{11}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 1, re41}{78}{}
+{12}{Non mi piace il vostro tono di voce. Vi consiglio di chiedere scusa.}{}{5}{ch-13, re-40}{220}{re-10}
+{13}{Io portato gigante.}{}{-4}{lf2 1, in5610, lf5 0}{159}{}
+{14}{Chi tu?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{15}{Chi tu?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{16}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0, lf1 1}{149}{}
+{17}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0, lf1 1}{172}{}
+{18}{Apprezzerei che cambiaste tono, signore.}{}{5}{ch14, re-40}{225}{re+20}
+{19}{E:}{}{1}{}{0}{}
+{20}{Eh! Alla maggior parte dei "Praticanti di Magia" piace essere discreti, ma non fa per voi, eh?}{Eh! Alla maggior parte dei "Praticanti di Magia" piace essere discreti, ma non fa per voi, eh?}{}{}{}{}
+{21}{Ostentare il mio talento non era mia intenzione. Posso chiedervi alcune cose?}{}{5}{}{125}{}
+{24}{Quanto trovate discreto morire di una morte lenta e dolorosa?}{}{5}{}{0}{fl  176 , co}
+{25}{E:}{}{5}{}{0}{}
+{26}{Chi ha fatto entrare questo animale qui dentro? Maledetti assistenti, non sanno nemmeno preparare gli esemplari per la dissezione. Me ne occuperò io stesso.}{Chi ha fatto entrare questo animale qui dentro? Maledetti assistenti, non sanno nemmeno preparare gli esemplari per la dissezione. Me ne occuperò io stesso.}{}{}{}{}
+{27}{Bee.}{}{1}{}{0}{co}
+{28}{Eh eh. Da queste parti ci piace indossare dei vestiti, ragazzo.}{Oh cielo. Non siamo abituati a vedere donne correre in giro svestite. Io, per primo, penso che ce ne vorrebbero di più.}{}{}{}{}
+{29}{Scusate la mia mancanza di abiti, ma potrei farvi alcune domande?}{}{5}{}{125}{}
+{30}{Chi tu?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{31}{Chi tu?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{32}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0}{149}{}
+{33}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0}{172}{}
+{34}{ciao.}{}{-4}{}{0}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{E adesso per cosa ti sei agghindato così?}{Di solito non vediamo abiti del genere da queste parti, ma devo dire che li portate bene, signora. Meno vestiti hanno addosso le donne e meglio è, dico sempre io.}{}{}{}{}
+{37}{Scusate il mio abbigliamento, ma potrei farvi alcune domande?}{}{5}{}{125}{}
+{38}{Chi tu?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{39}{Chi tu?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{40}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0}{149}{}
+{41}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0}{172}{}
+{42}{ciao.}{}{-4}{}{0}{}
+{43}{Beh, se proprio dovete saperlo, sono il direttore di questa Società Zoologica. Dottor Tristan Fenwick, in persona. Al vostro servizio, e tutte quelle sciocchezze.}{Beh, se proprio dovete saperlo, sono il direttore di questa Società Zoologica. Dottor Tristan Fenwick, in persona. Al vostro servizio, e tutte quelle sciocchezze.}{}{}{}{}
+{44}{Siete voi il Dott. Fenwick? Non siete come mi aspettavo.}{}{5}{gf2125 1}{58}{}
+{45}{Dott. Fenwick, sono qui per parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1}{78}{}
+{46}{Di cosa si occupa la Società Zoologica?}{}{5}{}{120}{}
+{47}{Tu Fen-uac?}{}{-4}{gf2125 1}{144}{}
+{48}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1}{149}{}
+{49}{Adiv.}{}{-4}{}{0}{}
+{50}{E:}{}{5}{}{0}{}
+{51}{Beh, se proprio devi saperlo, sono il direttore di questa Società Zoologica. Dottor Tristan Fenwick, in persona. Perché puzzi di urina d'orso, ragazzo?}{Beh, se proprio devi saperlo, sono il direttore di questa Società Zoologica. Dottor Tristan Fenwick, in persona. Perché puzzi di urina d'orso, signorina?}{}{}{}{lf1 1}
+{52}{È perché, ehm, non ha importanza. Siete davvero il Dott. Fenwick?}{}{5}{gf2125 1}{58}{}
+{53}{Dott. Fenwick, sono qui per parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1}{78}{}
+{54}{Di cosa si occupa la Società Zoologica?}{}{5}{}{120}{}
+{55}{Tu Fen-uac?}{}{-4}{gf2125 1}{144}{}
+{56}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1}{149}{}
+{57}{E:}{}{5}{}{0}{}
+{58}{Già. Me lo sento dire spesso. Quasi tutti mi scambiano per il custode, o qualche altra sciocchezza del genere. Dev'essere perché non mi interessano affatto tutte le assurdità pompose che sbraitano i soliti "Dottori", suppongo.}{Già. Me lo sento dire spesso. Quasi tutti mi scambiano per il custode, o qualche altra sciocchezza del genere. Dev'essere perché non mi interessano affatto tutte le assurdità pompose che sbraitano i soliti "Dottori", suppongo.}{}{}{}{}
+{59}{Dott. Fenwick, sono qui per parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1}{78}{}
+{60}{Di cosa si occupa la Società Zoologica?}{}{5}{}{120}{}
+{61}{E:}{}{5}{}{0}{}
+{62}{Dottor Tristan Fenwick, in persona. Al vostro servizio, e tutte quelle sciocchezze.}{Dottor Tristan Fenwick, in persona. Al vostro servizio, e tutte quelle sciocchezze.}{}{}{}{lf1 1}
+{63}{Siete voi il Dott. Fenwick? Non siete come mi aspettavo.}{}{5}{gf2125 1}{58}{}
+{64}{Dott. Fenwick, sono qui per parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1}{78}{}
+{65}{Di cosa si occupa la Società Zoologica?}{}{5}{}{120}{}
+{69}{E:}{}{5}{}{0}{}
+{70}{Dottor Tristan Fenwick, in persona. Al vostro servizio, e tutte quelle sciocchezze. Perché puzzi di urina d'orso, ragazzo?}{Dottor Tristan Fenwick, in persona. Al vostro servizio, e tutte quelle sciocchezze. Perché puzzi di urina d'orso, signorina?}{}{}{}{lf1 1}
+{71}{È perché, ehm, non ha importanza. Siete davvero il Dott. Fenwick?}{}{5}{gf2125 1}{58}{}
+{72}{Dott. Fenwick, sono qui per parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1}{78}{}
+{73}{Di cosa si occupa la Società Zoologica?}{}{5}{}{120}{}
+{77}{E:}{}{5}{}{0}{}
+{78}{Il Gigante di Acquachiara? Che c'è a riguardo? Vi prego, ditemi che non è un'altra teoria strampalata. Le uniche teorie strampalate degne di questo nome sono le mie, e non dimenticatelo. Eh, eh.}{Il Gigante di Acquachiara? Che c'è a riguardo? Vi prego, ditemi che non è un'altra teoria strampalata. Le uniche teorie strampalate degne di questo nome sono le mie, e non dimenticatelo. Eh, eh.}{}{}{}{}
+{79}{L'ho catturato! [Mostragli la trappola.]}{}{5}{in 5610}{96}{}
+{80}{L'ho catturato, ma non ce l'ho con me.}{}{5}{ni 5610}{91}{}
+{84}{In tal caso, farei meglio a rivedere le mie teorie. Buona giornata.}{}{5}{}{0}{}
+{85}{Il Gigante di Acquachiara? Che c'è a riguardo? Vi prego, ditemi che non è un'altra teoria strampalata. Le uniche teorie strampalate degne di questo nome sono le mie, e non dimenticatelo. Eh, eh. Che cos'è in nome di tutti gli dèi questo fetore? Puzza di urina d'orso!}{Il Gigante di Acquachiara? Che c'è a riguardo? Vi prego, ditemi che non è un'altra teoria strampalata. Le uniche teorie strampalate degne di questo nome sono le mie, e non dimenticatelo. Eh, eh. Che cos'è in nome di tutti gli dèi questo fetore? Puzza di urina d'orso!}{}{}{}{}
+{86}{Non lo so, ma ho catturato il Gigante! [Mostragli la trappola.]}{}{5}{in 5610}{96}{}
+{87}{Non lo so. Ho catturato il Gigante, ma non ce l'ho con me.}{}{5}{ni 5610}{91}{}
+{90}{In tal caso, farei meglio a rivedere le mie teorie. Buona giornata.}{}{5}{}{0}{}
+{91}{Questa è bella! Catturato il gigante! Pagherei per vederlo.}{Questa è bella! Catturato il gigante! Pagherei per vederlo.}{}{}{}{lf2 1}
+{92}{È vero. Vado a prenderlo e ve lo porto.}{}{5}{}{0}{}
+{93}{Non ho bisogno delle vostre derisioni, signore. Buona giornata.}{}{5}{}{0}{}
+{96}{Ahahahahahaha. Oh, adoro voi burloni. Un coniglio blu! Ah! Bel lavoro di pittura, però.}{Ahahahahahaha. Oh, adoro voi burloni. Un coniglio blu! Ah! Bel lavoro di pittura, però.}{}{}{}{gf1054 1, ru2102}
+{97}{È il gigante, non un coniglio. Sapete che è un mutaforma, vero?}{}{5}{}{99}{}
+{98}{Il Dott. Hippington lo ha esaminato e mi assicura che è il gigante.}{}{5}{lf4 0}{110}{}
+{99}{Non puoi credere sul serio a tutte quelle frottole sul Gigante di Acquachiara, vero? Ah! Gigantopithecus Arcanus! Magnifico! È tutta una bufala, ragazzo!}{Non puoi credere sul serio a tutte quelle frottole sul Gigante di Acquachiara, vero? Ah! Gigantopithecus Arcanus! Magnifico! È tutta una bufala, signorina!}{}{}{}{}
+{100}{Non può essere una bufala. Devo trovarne la pelliccia.}{}{5}{}{105}{}
+{101}{Il Dott. Hippington ha ampie prove a sostegno della sua esistenza.}{}{5}{lf4 0}{110}{}
+{104}{Non ho bisogno delle vostre derisioni, signore. Buona giornata.}{}{5}{}{0}{}
+{105}{L'unico posto in cui troverete qualcosa di così palesemente fraudolento è laggiù al museo di H.T. Parnell. Credo che abbiano davvero esposta una pelliccia raffazzonata del "Gigante di Acquachiara".}{L'unico posto in cui troverete qualcosa di così palesemente fraudolento è laggiù al museo di H.T. Parnell. Credo che abbiano davvero esposta una pelliccia raffazzonata del "Gigante di Acquachiara".}{}{}{}{lf3 1, gf1063 1, ru2103}
+{106}{Non posso crederci. E le teorie del Dott. Hippington?}{}{5}{lf4 0}{110}{lf5 1}
+{107}{...ma io serve pelliccia?}{}{-4}{lf4 0}{169}{}
+{108}{jhuujk.}{}{-4}{}{0}{}
+{109}{Grazie per il consiglio. Buona giornata.}{}{5}{}{0}{lf5 1}
+{110}{Hippington? È diventato completamente matto! Povero diavolo, convinto che il gigante sia reale. Le sue prove si basano tutte su uno scheletro ricostruito malamente, fatto di ossa di gigante mescolate a quelle di scimmia e chissà quali altri rimasugli. Non è mai stato una cima.}{Hippington? È diventato completamente matto! Povero diavolo, convinto che il gigante sia reale. Le sue prove si basano tutte su uno scheletro ricostruito malamente, fatto di ossa di gigante mescolate a quelle di scimmia e chissà quali altri rimasugli. Non è mai stato una cima.}{}{}{}{lf4 1}
+{111}{Dice che siete un genio.}{}{5}{}{115}{}
+{112}{Non può essere una bufala. Devo trovarne la pelliccia.}{}{5}{lf3 0}{105}{}
+{113}{È davvero triste. Devo andare.}{}{5}{}{0}{}
+{115}{Eh! Questo dimostra che è matto. Chiamarmi genio, figuriamoci. Se fossi un genio, starei facendo soldi veri invece di lavorare qui.}{Eh! Questo dimostra che è matto. Chiamarmi genio, figuriamoci. Se fossi un genio, starei facendo soldi veri invece di lavorare qui.}{}{}{}{}
+{116}{Bufala o no, devo trovare la pelliccia di uno di essi, in qualche modo.}{}{5}{lf3 0}{105}{}
+{117}{E:}{}{5}{}{0}{}
+{120}{Beh, stando al catalogo, ci "occupiamo degli animali e della vita animale, incluso lo studio della struttura, fisiologia, sviluppo e classificazione degli animali". Qualcuno direbbe che sprechiamo soltanto i soldi dei contribuenti.}{Beh, stando al catalogo, ci "occupiamo degli animali e della vita animale, incluso lo studio della struttura, fisiologia, sviluppo e classificazione degli animali". Qualcuno direbbe che sprechiamo soltanto i soldi dei contribuenti.}{}{}{}{}
+{121}{Posso farti alcune domande?}{}{5}{}{125}{}
+{122}{Grazie per il vostro tempo.}{}{5}{}{0}{}
+{125}{Chiedi pure.}{Chiedi pure.}{}{}{}{}
+{126}{Chi sei?}{}{5}{gf1055 0, lf1 0}{43}{lf1 1}
+{127}{Chi sei?}{}{5}{gf1055 1, lf1 0}{51}{lf1 1}
+{128}{Devo parlare con il Dott. Fenwick del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 0, gf1055 0}{62}{}
+{129}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0}{78}{}
+{130}{Devo parlare con il Dott. Fenwick del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 0, gf1055 1}{70}{}
+{131}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0}{85}{}
+{132}{Ho portato il Gigante di Acquachiara per mostrarvelo. [Mostragli la trappola.]}{}{5}{lf2 1, in5610}{96}{}
+{133}{Siete sicuro che il gigante sia una bufala? Devo trovarne una pelliccia.}{}{5}{lf3 0, ni 5612, lf4 1}{105}{}
+{143}{E:}{}{5}{}{0}{}
+{144}{Già. Me lo sento dire spesso. Quasi tutti mi scambiano per il custode, o qualche altra sciocchezza del genere. Che ti prende? Hai uno sguardo ebete negli occhi, ragazzo.}{Già. Me lo sento dire spesso. Quasi tutti mi scambiano per il custode, o qualche altra sciocchezza del genere. Che ti prende? Hai uno sguardo ebete negli occhi, signorina.}{}{}{}{}
+{145}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1}{149}{}
+{146}{adi io.}{}{-4}{}{0}{}
+{149}{Il Gigante di Acquachiara? Posso capire perché qualcuno dalla vostra limitata intelligenza possa crederci, è la gente normale che mi lascia perplesso. È un falso. Che c'è?}{Il Gigante di Acquachiara? Posso capire perché qualcuno dalla vostra limitata intelligenza possa crederci, è la gente normale che mi lascia perplesso. È un falso. Che c'è?}{}{}{}{}
+{150}{Io preso! [Mostragli la trappola.]}{}{-4}{in 5610}{159}{}
+{151}{Io preso!}{}{-4}{ni 5610}{155}{lf2 1}
+{152}{ciao.}{}{-4}{}{0}{}
+{155}{Ne sono certo. Mi piacerebbe proprio vederlo. Ti prego, torna a sederti un po' con me ogni volta che ne hai voglia. Mi diverti, ragazzo.}{Ne sono certo. Mi piacerebbe proprio vederlo. Ti prego, torna a sederti un po' con me ogni volta che ne hai voglia. Mi diverti, signorina.}{}{}{}{}
+{156}{adi o}{}{-4}{}{0}{}
+{159}{Accidenti. Avete dipinto quel coniglio tutto da voi? È esilarante! Chi vi ha spinto a farlo?}{Accidenti. Avete dipinto quel coniglio tutto da voi? È esilarante! Chi vi ha spinto a farlo?}{}{}{}{gf1054 1, ru2102}
+{160}{Hippintom?}{}{-4}{}{164}{}
+{161}{Io preso lui. Io serve pelle di gigante.}{}{-4}{}{169}{}
+{164}{Hippington? Povero diavolo, cerca ancora di dimostrare che il gigante esiste. Non posso credere che sia caduto così in basso.}{Hippington? Povero diavolo, cerca ancora di dimostrare che il gigante esiste. Non posso credere che sia caduto così in basso.}{}{}{}{lf4 1}
+{165}{...ma io serve pelliccia?}{}{-4}{}{169}{}
+{169}{Il vecchio H.T. Parnell ne ha uno finto in mostra... ANDATE A CHIEDERE AL MUSEO.}{Il vecchio H.T. Parnell ne ha uno finto in mostra... ANDATE A CHIEDERE AL MUSEO.}{}{}{}{gf1063 1, ru2103}
+{170}{gassie.}{}{-4}{}{0}{lf5 1}
+{172}{Lo sai che puzzi di urina d'orso? Devi imparare a lavarti meglio, figliolo. Ora, riguardo al Gigante di Acquachiara: è un falso. Altro?}{Lo sai che puzzi di urina d'orso? Devi imparare a lavarti meglio, ragazza. Ora, riguardo al Gigante di Acquachiara: è un falso. Altro?}{}{}{}{}
+{173}{Io preso! [Mostragli la trappola.]}{}{-4}{in 5610}{159}{}
+{174}{Io preso!}{}{-4}{ni 5610}{155}{lf2 1}
+{175}{ciao.}{}{-4}{}{0}{}
+{176}{Eheh! Fatti sotto, figliolo!}{Eheh! Fatti sotto, signorina!}{}{}{}{}
+{178}{Perché mi fate questo? Lasciatemi riposare.}{Perché mi fate questo? Lasciatemi riposare.}{}{}{}{}
+{179}{Come faccio a far trasformare il Gigante di Acquachiara?}{}{5}{gf1054 0, gf1057 1, ni 5610}{185}{}
+{180}{Dove posso trovare la pelliccia del Gigante di Acquachiara?}{}{5}{qa1043 1, gf1093 0, ni5612, ni5613, gf1054 1}{189}{}
+{181}{Come faccio a far trasformare il Gigante di Acquachiara?}{}{5}{gf1054 0, in 5610}{192}{}
+{182}{E:}{}{1}{}{0}{}
+{185}{Ahahahah! Mi avete fatto chiamare per questo? Non esiste nessun Gigante di Acquachiara. È una bufala! La prossima volta cosa mi mostrerete, un coniglio blu?!}{Ahahahah! Mi avete fatto chiamare per questo? Non esiste nessun Gigante di Acquachiara. È una bufala! La prossima volta cosa mi mostrerete, un coniglio blu?!}{}{}{}{gf1054 1, ru2102}
+{186}{Mi serve comunque la pelliccia del Gigante di Acquachiara.}{}{5}{qa1043 1, gf1093 0, ni5613}{189}{}
+{187}{E:}{}{5}{}{0}{}
+{189}{L'Emporio delle Meraviglie di H.T. Parnell ne ha uno finto in mostra. È l'unico posto al mondo dove potete trovarne uno.}{L'Emporio delle Meraviglie di H.T. Parnell ne ha uno finto in mostra. È l'unico posto al mondo dove potete trovarne uno.}{}{}{}{gf1063 1, ru2103}
+{190}{E:}{}{5}{}{0}{}
+{192}{Ahahahah! Mi avete fatto chiamare per questo? Non esiste nessun Gigante di Acquachiara. È una bufala! Però mi piace la tonalità di blu con cui avete dipinto quel coniglio.}{Ahahahah! Mi avete fatto chiamare per questo? Non esiste nessun Gigante di Acquachiara. È una bufala! Però mi piace la tonalità di blu con cui avete dipinto quel coniglio.}{}{}{}{gf1054 1, ru2102}
+{193}{Mi serve comunque la pelliccia del Gigante di Acquachiara.}{}{5}{qa1043 1, gf1093 0, ni5613}{189}{}
+{194}{E:}{}{5}{}{0}{}
+{195}{Non lo so. In genere non mi piace la gente del vostro stampo.}{Non lo so. In genere non mi piace la gente del vostro stampo.}{}{}{}{}
+{196}{Cercherò allora di comportarmi al meglio. Ho solo qualche domanda.}{}{5}{}{200}{re+10}
+{197}{Non mi è mai piaciuta la gente come voi, porco. Penso che vi ucciderò subito.}{}{5}{}{0}{fl 176 ,co}
+{198}{Allora me ne vado.}{}{5}{}{0}{}
+{200}{Suppongo di potervi tollerare per qualche minuto. Non sembrate così male come la maggior parte della vostra risma. Che cosa volete?}{Suppongo di potervi tollerare per qualche minuto. Non sembrate così male come la maggior parte della vostra risma. Che cosa volete?}{}{}{}{}
+{201}{Chi sei?}{}{5}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{202}{Chi sei?}{}{5}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{203}{Devo parlare con il Dott. Fenwick del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 0, gf1055 0, lf5 0}{62}{}
+{204}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0, lf5 0}{78}{}
+{205}{Devo parlare con il Dott. Fenwick del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 0, gf1055 1, lf5 0}{70}{}
+{206}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 0}{85}{}
+{207}{Ho portato il Gigante di Acquachiara per mostrarvelo. [Mostragli la trappola.]}{}{5}{lf2 1, in5610, lf5 0}{96}{}
+{208}{Siete sicuro che il gigante sia una bufala? Devo trovarne una pelliccia.}{}{5}{lf3 0, ni 5612, lf5 0, lf4 1}{105}{}
+{210}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 1}{78}{}
+{212}{Io portato gigante.}{}{-4}{lf2 1, in5610, lf5 0}{159}{}
+{213}{Chi tu?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{214}{Chi tu?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{215}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0, lf1 1}{149}{}
+{216}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0, lf1 1}{172}{}
+{217}{ciao.}{}{-4}{}{0}{}
+{218}{E:}{}{5}{}{0}{}
+{220}{Non chiederei mai scusa a qualcuno della vostra risma! Fuori di qui!}{Non chiederei mai scusa a qualcuno della vostra risma! Fuori di qui!}{}{}{}{}
+{221}{Allora morirete tra atroci tormenti!}{}{5}{}{0}{fl 176 ,co}
+{223}{Beh, mi scuso con voi per avervi turbato così tanto. Possiamo parlare?}{}{5}{}{195}{re+10}
+{224}{Me ne andrò per la mia strada, se questo è il vostro desiderio.}{}{5}{}{0}{}
+{225}{Ma certo, ma certo! Vi prego di accettare le mie scuse, signore, non so a cosa stessi pensando! In cosa posso esservi utile?}{Ma certo, ma certo! Vi prego di accettare le mie scuse, signora, non so a cosa stessi pensando! In cosa posso esservi utile?}{}{}{}{}
+{226}{Chi sei?}{}{5}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{227}{Chi sei?}{}{5}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{228}{Devo parlare con il Dott. Fenwick del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 0, gf1055 0, lf5 0}{62}{}
+{229}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 0, lf2 0, lf5 0}{78}{}
+{230}{Devo parlare con il Dott. Fenwick del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 0, gf1055 1, lf5 0}{70}{}
+{231}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 0}{85}{}
+{232}{Ho portato il Gigante di Acquachiara per mostrarvelo. [Mostragli la trappola.]}{}{5}{lf2 1, in5610, lf5 0}{96}{}
+{233}{Siete sicuro che il gigante sia una bufala? Devo trovarne una pelliccia.}{}{5}{lf3 0, ni 5612, lf5 0, lf4 1}{105}{}
+{235}{Devo parlarvi del Gigante di Acquachiara.}{}{5}{gf2125 1, lf1 1, gf1055 1, lf2 0, lf5 0, lf6 1}{78}{}
+{237}{Io portato gigante.}{}{-4}{lf2 1, in5610, lf5 0}{159}{}
+{238}{Chi tu?}{}{-4}{gf1055 0, lf1 0, lf5 0}{43}{lf1 1}
+{239}{Chi tu?}{}{-4}{gf1055 1, lf1 0, lf5 0}{51}{lf1 1}
+{240}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 0, lf2 0, lf5 0, lf1 1}{149}{}
+{241}{Io parla con Fen-uac di gigante d'acqua chiara.}{}{-4}{gf2125 1, gf1055 1, lf2 0, lf5 0, lf1 1}{172}{}
+{242}{E:}{}{1}{}{0}{}

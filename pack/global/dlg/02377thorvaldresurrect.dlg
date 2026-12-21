@@ -1,0 +1,15 @@
+{1}{Grazie per avermi resuscitato.}{Grazie per avermi resuscitato.}{}{1}{}{ }
+{2}{Non vale nemmeno la pena parlarne, davvero. Vuoi unirti di nuovo a me?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Tu unire.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{  lf30 1}
+{10}{Certamente.}{Certamente. Non occorre nemmeno chiederlo.}{}{2}{}{ }
+{11}{Andiamo, allora.}{}{5}{}{-8}{ }
+{12}{Va bene.}{}{-4}{}{-8}{ }
+{15}{Ci sarà altro?}{Ci sarà altro?}{}{3}{}{ }
+{16}{N:}{}{1}{}{0}{ }
+{20}{Questo dolore è insopportabile... ti prego, liberami...}{Questo dolore è insopportabile... ti prego, liberami...}{}{4}{}{ }
+{25}{Grazie ancora per avermi riportato in questo mondo. Cosa posso fare per te?}{Grazie ancora per avermi riportato in questo mondo. Cosa posso fare per te?}{}{5}{}{ }
+{26}{Non vale nemmeno la pena parlarne, davvero. Vuoi unirti di nuovo a me?}{}{5}{}{15}{jo 0 10}
+{27}{Tu unire.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{ }
+{34}{Apprezzo che tu mi abbia riportato dai morti, amico...}{Apprezzo che tu mi abbia riportato dai morti, amico...}{}{}{}{ }

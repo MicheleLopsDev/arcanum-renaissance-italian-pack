@@ -1,0 +1,278 @@
+{1}{Ma guarda chi c'è, signore...}{Ma guarda chi c'è, tesoro...}{}{}{}{re 65}
+{2}{Salve. Come ti chiami?}{}{5}{ra 1, lf1 0}{29}{}
+{3}{Salve. Come ti chiami?}{}{5}{ra 2, lf1 0}{35}{}
+{4}{Salve. Come ti chiami?}{}{5}{ra 3, lf1 0}{41}{}
+{5}{Salve. Come ti chiami?}{}{5}{ra 4, lf1 0}{47}{}
+{6}{Salve. Come ti chiami?}{}{5}{ra 5, lf1 0}{53}{}
+{7}{Salve. Come ti chiami?}{}{5}{ra 6, lf1 0}{59}{}
+{8}{Salve. Come ti chiami?}{}{5}{ra 7, lf1 0}{65}{}
+{9}{Salve. Come ti chiami?}{}{5}{ra 8, lf1 0}{71}{}
+{10}{Uh... Salve. Come ti chiami?}{}{-4}{ra 1, lf1 0}{29}{}
+{11}{Uh... Salve. Come ti chiami?}{}{-4}{ra 2, lf1 0}{35}{}
+{12}{Uh... Salve. Come ti chiami?}{}{-4}{ra 3, lf1 0}{41}{}
+{13}{Uh... Salve. Come ti chiami?}{}{-4}{ra 4, lf1 0}{47}{}
+{14}{Uh... Salve. Come ti chiami?}{}{-4}{ra 5, lf1 0}{53}{}
+{15}{Uh... Salve. Come ti chiami?}{}{-4}{ra 6, lf1 0}{59}{}
+{16}{Uh... Salve. Come ti chiami?}{}{-4}{ra 7, lf1 0}{65}{}
+{17}{Uh... Salve. Come ti chiami?}{}{-4}{ra 8, lf1 0}{71}{}
+{18}{Ti darò quella lezione adesso, Cassie...}{}{5}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{107}{}
+{19}{Io insegna te ora, Kassee...}{}{-4}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{107}{}
+{20}{Ti darò quella lezione adesso, Cassie...}{}{5}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{137}{}
+{21}{Io insegna te ora, Kassee...}{}{-4}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{137}{}
+{22}{Ti darò quella lezione adesso, Cassie...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{167}{}
+{23}{Io insegna te ora, Kassee...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{167}{}
+{24}{Ti darò quella lezione adesso, Cassie...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{179}{}
+{25}{Io insegna te ora, Kassee...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{179}{}
+{26}{Ti darò quella lezione adesso, Cassie...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{191}{}
+{27}{Io insegna te ora, Kassee...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{191}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi?}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi?}{}{}{}{}
+{30}{Uh... ehm... parlami di te, Cassie.}{}{5}{}{77}{}
+{31}{Cosa vuoi che ti insegni, Cassie?}{}{5}{}{77}{}
+{32}{Uh... Ehm... Kosa tu fai, Kassee?}{}{-4}{}{77}{}
+{33}{Uh... Kosa vuoi io fa, Kassee?}{}{-4}{}{77}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Oh! Adoro gli uomini con la barba... Sono Cassie... Ti piacerebbe insegnarmi come dovrebbe comportarsi una vera signora?}{Oh! Adoro le donne con la barba... Sono Cassie... Ti piacerebbe insegnarmi come dovrebbe comportarsi una vera signora?}{}{}{}{}
+{36}{Uh... ehm... parlami di te, Cassie.}{}{5}{}{77}{}
+{37}{Cosa vuoi che ti insegni, Cassie?}{}{5}{}{77}{}
+{38}{Uh... Ehm... Kosa tu fai, Kassee?}{}{-4}{}{77}{}
+{39}{Uh... Kosa vuoi io fa, Kassee?}{}{-4}{}{77}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi? Gli elfi mi fanno proprio arrapare...}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi? Gli elfi mi fanno proprio arrapare...}{}{}{}{}
+{42}{Uh... ehm... parlami di te, Cassie.}{}{5}{}{77}{}
+{43}{Cosa vuoi che ti insegni, Cassie?}{}{5}{}{77}{}
+{44}{Uh... Ehm... Kosa tu fai, Kassee?}{}{-4}{}{77}{}
+{45}{Uh... Kosa vuoi io fa, Kassee?}{}{-4}{}{77}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi? Il sangue elfico mi fa proprio arrapare...}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi? Il sangue elfico mi fa proprio arrapare...}{}{}{}{}
+{48}{Uh... ehm... parlami di te, Cassie.}{}{5}{}{77}{}
+{49}{Cosa vuoi che ti insegni, Cassie?}{}{5}{}{77}{}
+{50}{Uh... Ehm... Kosa tu fai, Kassee?}{}{-4}{}{77}{}
+{51}{Uh... Kosa vuoi io fa, Kassee?}{}{-4}{}{77}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi?}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi?}{}{}{}{}
+{54}{Uh... ehm... parlami di te, Cassie.}{}{5}{}{77}{}
+{55}{Cosa vuoi che ti insegni, Cassie?}{}{5}{}{77}{}
+{56}{Uh... Ehm... Kosa tu fai, Kassee?}{}{-4}{}{77}{}
+{57}{Uh... Kosa vuoi io fa, Kassee?}{}{-4}{}{77}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{Ma guarda chi c'è, piccolo tesoro... Sono Cassie. Ti piacerebbe insegnarmi come dovrebbe comportarsi una vera signora?}{Ma guarda chi c'è, piccolo tesoro... Sono Cassie. Ti piacerebbe insegnarmi come dovrebbe comportarsi una vera signora?}{}{}{}{}
+{60}{Uh... ehm... parlami di te, Cassie.}{}{5}{}{77}{}
+{61}{Cosa vuoi che ti insegni, Cassie?}{}{5}{}{77}{}
+{62}{Uh... Ehm... Kosa tu fai, Kassee?}{}{-4}{}{77}{}
+{63}{Uh... Kosa vuoi io fa, Kassee?}{}{-4}{}{77}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi? Forza... mostrami la tua forza orchesca.}{Sono Cassie. Ti andrebbe di insegnarmi il modo corretto in cui una signora dovrebbe comportarsi? Forza... mostrami la tua forza orchesca.}{}{}{}{}
+{66}{Uh... ehm... parlami di te, Cassie.}{}{5}{}{77}{}
+{67}{Cosa vuoi che ti insegni, Cassie?}{}{5}{}{77}{}
+{68}{Uh... Ehm... Kosa tu fai, Kassee?}{}{-4}{}{77}{}
+{69}{Uh... Kosa vuoi io fa, Kassee?}{}{-4}{}{77}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Ma guarda chi c'è, bel ragazzone... Sono Cassie. Ti piacerebbe insegnarmi come dovrebbe comportarsi una vera signora?}{Ma guarda chi c'è, bella ragazzona... Sono Cassie. Ti piacerebbe insegnarmi come dovrebbe comportarsi una vera signora?}{}{}{}{}
+{72}{Uh... ehm... parlami di te, Cassie.}{}{5}{}{77}{}
+{73}{Cosa vuoi che ti insegni, Cassie?}{}{5}{}{77}{}
+{74}{Uh... Ehm... Kosa tu fai, Kassee?}{}{-4}{}{77}{}
+{75}{Uh... Kosa vuoi io fa, Kassee?}{}{-4}{}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Mi piace pesante. Sfoga le tue aggressioni su di me, sarò la tua piccola gogna. Ho della corda nella mia stanza, puoi legarmi... se ti va.}{Mi piace pesante. Sfoga le tue aggressioni su di me, sarò la tua piccola gogna. Ho della corda nella mia stanza, puoi legarmi... se ti va.}{}{}{}{lf1 1}
+{78}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{79}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{80}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{81}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{82}{Mi legherai e mi farai male, Cassie?}{}{5}{}{203}{}
+{83}{Quindi ci vuole un vero uomo per occuparsi di te, eh?}{1}{5}{ra1, lf6 0}{243}{}
+{84}{Scommetto che posso darti ciò di cui hai bisogno...}{1}{5}{ra2, lf6 0}{247}{}
+{85}{Aggressioni?}{1}{5}{ra3, lf6 0}{251}{}
+{86}{Scommetto che posso darti ciò di cui hai bisogno...}{1}{5}{ra4, lf6 0}{255}{}
+{87}{Di sicuro ho delle aggressioni...}{1}{5}{ra5, lf6 0}{259}{}
+{88}{Le mie aggressioni?}{1}{5}{ra6, lf6 0}{263}{}
+{89}{Ti piace l'aggressività, eh?}{1}{5}{ra7, lf6 0}{267}{}
+{90}{Ah... mi piace la corda...}{1}{5}{ra8, lf6 0}{271}{}
+{91}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{92}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{93}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{94}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{95}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{96}{Tu lega me e fa male, Kassee?}{}{-4}{}{203}{}
+{97}{A te piace vero umano?}{1}{-4}{ra1, lf6 0}{243}{}
+{98}{Io può fare quello...}{1}{-4}{ra2, lf6 0}{247}{}
+{99}{Degli agressi?}{1}{-4}{ra3, lf6 0}{251}{}
+{100}{Io può fare quello...}{1}{-4}{ra4, lf6 0}{255}{}
+{101}{Io c'ho le a gres sioni...}{1}{-4}{ra5, lf6 0}{259}{}
+{102}{Tu vuole ke io fa male a te?}{1}{-4}{ra6, lf6 0}{263}{}
+{103}{Vuoi me fare a gres sivo?}{1}{-4}{ra7, lf6 0}{267}{}
+{104}{Corda... A me piace corda...}{1}{-4}{ra8, lf6 0}{271}{}
+{105}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{106}{T:11}{}{1}{}{107}{}
+{107}{Oh, tesoro... Sono stata proprio una cattiva ragazza... Sei pronto a occuparti di me?}{Oh, tesoro... Sono stata proprio una cattiva ragazza... Sei pronta a occuparti di me?}{}{}{}{lf2 1 }
+{108}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{109}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{110}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{111}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{112}{Mi legherai e mi farai male, Cassie?}{}{5}{}{203}{}
+{113}{Quindi ci vuole un vero uomo per occuparsi di te, eh?}{1}{5}{ra1, lf6 0}{243}{}
+{114}{Scommetto che posso darti ciò di cui hai bisogno...}{1}{5}{ra2, lf6 0}{247}{}
+{115}{Aggressioni?}{1}{5}{ra3, lf6 0}{251}{}
+{116}{Scommetto che posso darti ciò di cui hai bisogno...}{1}{5}{ra4, lf6 0}{255}{}
+{117}{Di sicuro ho delle aggressioni...}{1}{5}{ra5, lf6 0}{259}{}
+{118}{Le mie aggressioni?}{1}{5}{ra6, lf6 0}{263}{}
+{119}{Ti piace l'aggressività, eh?}{1}{5}{ra7, lf6 0}{267}{}
+{120}{Ah... mi piace la corda...}{1}{5}{ra8, lf6 0}{271}{}
+{121}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{122}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{123}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{124}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{125}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{126}{Tu lega me e fa male, Kassee?}{}{-4}{}{203}{}
+{127}{A te piace vero umano?}{1}{-4}{ra1, lf6 0}{243}{}
+{128}{Io può fare quello...}{1}{-4}{ra2, lf6 0}{247}{}
+{129}{Degli agressi?}{1}{-4}{ra3, lf6 0}{251}{}
+{130}{Io può fare quello...}{1}{-4}{ra4, lf6 0}{255}{}
+{131}{Io c'ho le a gres sioni...}{1}{-4}{ra5, lf6 0}{259}{}
+{132}{Tu vuole ke io fa male a te?}{1}{-4}{ra6, lf6 0}{263}{}
+{133}{Vuoi me fare a gres sivo?}{1}{-4}{ra7, lf6 0}{267}{}
+{134}{Corda... A me piace corda...}{1}{-4}{ra8, lf6 0}{271}{}
+{135}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{136}{T:11}{}{1}{}{107}{}
+{137}{Oh, @pcname@... Sono stata molto cattiva mentre eri via... Desidero tanto che tu mi punisca per essere stata una ragazzaccia. Vuoi sculacciarmi di nuovo?}{Oh, @pcname@... Sono stata molto cattiva mentre eri via... Desidero tanto che tu mi punisca per essere stata una ragazzaccia. Vuoi sculacciarmi di nuovo?}{}{}{}{lf3 1}
+{138}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{139}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{140}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{141}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{142}{Mi legherai e mi farai male, Cassie?}{}{5}{}{203}{}
+{143}{Quindi ci vuole un vero uomo per occuparsi di te, eh?}{1}{5}{ra1, lf6 0}{243}{}
+{144}{Scommetto che posso darti ciò di cui hai bisogno...}{1}{5}{ra2, lf6 0}{247}{}
+{145}{Aggressioni?}{1}{5}{ra3, lf6 0}{251}{}
+{146}{Scommetto che posso darti ciò di cui hai bisogno...}{1}{5}{ra4, lf6 0}{255}{}
+{147}{Di sicuro ho delle aggressioni...}{1}{5}{ra5, lf6 0}{259}{}
+{148}{Le mie aggressioni?}{1}{5}{ra6, lf6 0}{263}{}
+{149}{Ti piace l'aggressività, eh?}{1}{5}{ra7, lf6 0}{267}{}
+{150}{Ah... mi piace la corda...}{1}{5}{ra8, lf6 0}{271}{}
+{151}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{152}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{153}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{154}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{155}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{156}{Tu lega me e fa male, Kassee?}{}{-4}{}{203}{}
+{157}{A te piace vero umano?}{1}{-4}{ra1, lf6 0}{243}{}
+{158}{Io può fare quello...}{1}{-4}{ra2, lf6 0}{247}{}
+{159}{Degli agressi?}{1}{-4}{ra3, lf6 0}{251}{}
+{160}{Io può fare quello...}{1}{-4}{ra4, lf6 0}{255}{}
+{161}{Io c'ho le a gres sioni...}{1}{-4}{ra5, lf6 0}{259}{}
+{162}{Tu vuole ke io fa male a te?}{1}{-4}{ra6, lf6 0}{263}{}
+{163}{Vuoi me fare a gres sivo?}{1}{-4}{ra7, lf6 0}{267}{}
+{164}{Corda... A me piace corda...}{1}{-4}{ra8, lf6 0}{271}{}
+{165}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{166}{T:11}{}{1}{}{107}{}
+{167}{Oh, sono così felice che tu sia qui, @pcname@... Temo di aver bisogno di essere corretta di nuovo... Ti va di darmi una lezione che non dimenticherò tanto presto?}{Oh, sono così felice che tu sia qui, @pcname@... Temo di aver bisogno di essere corretta di nuovo... Ti va di darmi una lezione che non dimenticherò tanto presto?}{}{}{}{lf4 1}
+{168}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{169}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{170}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{171}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{172}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{173}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{174}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{175}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{176}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{177}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{178}{T:11}{}{1}{}{107}{}
+{179}{Vieni nella mia stanza @pcname@... Ho preso dei giocattoli nuovi... Forse puoi trovare nuovi modi per castigarmi... Ti andrebbe di provarli?}{Vieni nella mia stanza @pcname@... Ho preso dei giocattoli nuovi... Forse puoi trovare nuovi modi per castigarmi... Ti andrebbe di provarli?}{}{}{}{lf5 1}
+{180}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{181}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{182}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{183}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{184}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{185}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{186}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{187}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{188}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{189}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{190}{T:11}{}{1}{}{107}{}
+{191}{Oh, @pcname@... L'ultima volta è stato incredibile... Vuoi disciplinarmi di nuovo? ...Ti prego?}{Oh, @pcname@... L'ultima volta è stato incredibile... Vuoi disciplinarmi di nuovo? ...Ti prego?}{}{}{}{lf2 0, lf3 0, lf4 0, lf5 0}
+{192}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{193}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
+{194}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{195}{Oh, sì! Andiamo!}{}{5}{gf2336 1}{220}{}
+{196}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{197}{Uh... Sì! Noi va!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{198}{Uh... Sì! Noi va!}{}{-4}{gf2335 1}{218}{}
+{199}{Uh... Sì! Noi va!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{200}{Uh... Sì! Noi va!}{}{-4}{gf2336 1}{220}{}
+{201}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{202}{T:11}{}{1}{}{107}{}
+{203}{Beh... Lo farò se è davvero ciò che vuoi da me... Ma Alice è molto più esperta in questo campo. Forse dovresti parlare con lei...}{Beh... Lo farò se è davvero ciò che vuoi da me... Ma Alice è molto più esperta in questo campo. Forse dovresti parlare con lei...}{}{}{}{}
+{204}{Grazie. Lo farò.}{}{5}{}{0}{}
+{205}{No... preferirei che lo facessi tu.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{206}{No... preferirei che lo facessi tu.}{}{5}{gf2335 1}{218}{}
+{207}{No... preferirei che lo facessi tu.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{208}{No... preferirei che lo facessi tu.}{}{5}{gf2336 1}{220}{}
+{209}{Uh... Va bene. Io va vedere lei.}{}{-4}{}{0}{}
+{210}{Uh... Io vuole Cassie.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{211}{Uh... Io vuole Cassie.}{}{-4}{gf2335 1}{218}{}
+{212}{Uh... Io vuole Cassie.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf 2445 1}
+{213}{Uh... Io vuole Cassie.}{}{-4}{gf2336 1}{220}{}
+{214}{Aspetta un attimo tesoro... Devi prima andare a pagare Madam Lil. Torna presto... Ti aspetterò qui... per esaudire ogni tuo desiderio.}{Aspetta un attimo bambola... Devi prima andare a pagare Madam Lil. Torna presto... Ti aspetterò qui... per esaudire ogni tuo desiderio.}{}{}{}{}
+{215}{Oh... va bene. Torno molto presto.}{}{5}{}{0}{}
+{216}{Uh... Va bene. Io torna.}{}{-4}{}{0}{}
+{217}{Aspettami proprio qui, ragazza... Torno subito!}{}{5}{}{0}{}
+{218}{Aspetta un attimo tesoro... Hai pagato Madam Lil per Belle... non per me. Mi dispiace. Immagino che dovremo divertirci un'altra volta...}{Aspetta un attimo bambola... Ehm... Hai pagato Madam Lil per Belle... Ahem... non per me. Mi dispiace.}{}{}{}{}
+{219}{E:}{}{1}{}{0}{}
+{220}{Ti va di giocare con due di noi... vero, tesoro? Oh, ci divertiremo tantissimo! ...Credo che Alice sarebbe una compagna perfetta... Che ne dici?}{Ti va di giocare con due di noi... vero, tesoro? Oh, ci divertiremo tantissimo! ...Credo che Alice sarebbe una compagna perfetta... Che ne dici?}{}{}{}{gf 2445 1}
+{221}{Concordo... Tu e Alice sarete perfette. Forza...}{}{5}{}{-28}{}
+{222}{Oh, sì! Andiamo!}{}{5}{}{-28}{}
+{223}{Uh... Non sono sicuro... Forse una delle altre ragazze?}{}{5}{}{229}{}
+{224}{No... Non Alice...}{}{5}{}{229}{}
+{225}{Sì! Io vuole Aliss... Dai! Noi va.}{}{-4}{}{-28}{}
+{226}{Uh... Sì! Noi va!}{}{-4}{}{-28}{}
+{227}{Uh... No... Forse l'altra...}{}{-4}{}{229}{}
+{228}{No... No Alice...}{}{-4}{}{229}{}
+{229}{Qualsiasi cosa per voi... Chi volete che si unisca a noi?}{Qualsiasi cosa per voi... Chi volete che si unisca a noi?}{}{}{}{gf 2445 1}
+{230}{Coniglietto}{}{5}{}{-25}{}
+{231}{Willow}{}{5}{}{-31}{}
+{232}{Alice}{}{5}{}{-28}{}
+{233}{Laura}{}{5}{gf2337 1}{-34}{}
+{234}{Coniglietto}{}{-4}{}{-25}{}
+{235}{Aliss}{}{-4}{}{-28}{}
+{236}{Willo}{}{-4}{}{-31}{}
+{237}{Lara}{}{-4}{gf2337 1}{-34}{}
+{238}{}{}{}{}{}{}
+{239}{Oh, sì! Stai per vivere l'esperienza della tua vita... Cominciamo?}{Oh, sì! Stai per vivere l'esperienza della tua vita... Cominciamo?}{}{}{}{}
+{240}{Oh, sì! Andiamo!}{}{5}{}{-2}{lf2 1, lf13 1, gf 2445 1}
+{241}{Uh... Sì! Noi va!}{}{-4}{}{-2}{lf2 1, lf13 1, gf 2445 1}
+{242}{}{}{}{}{}{}
+{243}{Oh, sì! Dammelo come solo un umano purosangue sa fare! Fammi sentire la tua forza!}{}{}{}{}{lf6 1}
+{244}{Oh, ti darò io qualcosa, tesoro...}{}{5}{}{107}{}
+{245}{Uh... Sì! Io dà a te eccome...}{}{-4}{}{107}{}
+{246}{F:}{}{1}{}{0}{}
+{247}{Che tempra nanica! Così forte, così rude. Sono certa che puoi darmi esattamente ciò di cui ho bisogno. Vieni... voglio sentire le tue mani su di me.}{}{}{}{}{lf6 1}
+{248}{Che donna!}{}{5}{}{107}{}
+{249}{Uau!}{}{-4}{}{107}{}
+{250}{F:}{}{1}{}{0}{}
+{251}{Oh, andiamo... Gli elfi sanno essere molto aggressivi, se lo desiderano... So che ce l'hai dentro... Dai, dominami...}{}{}{}{}{lf6 1}
+{252}{Beh... forse mi piacerebbe insegnarti un po' di buone maniere...}{}{5}{}{107}{}
+{253}{Uh... Va bene. Io mostra qualkosa a te.}{}{-4}{}{107}{}
+{254}{F:}{}{1}{}{0}{}
+{255}{Sono sicura che sai di cosa ho bisogno... La forza di un uomo... le abilità naturali di un elfo... Oh sì! Forza, mostrami cosa sai fare!}{}{}{}{}{lf6 1}
+{256}{Ho qualcosa da mostrarti, eccome...}{}{5}{}{107}{}
+{257}{Uh... Sì! Io mostra qualkosa a te!}{}{-4}{}{107}{}
+{258}{F:}{}{1}{}{0}{}
+{259}{Oh, sì! La pressione costante della tua famiglia per fare sempre meglio, per arricchirti... Gli gnomi subiscono più pressioni di chiunque altro conosca... Vieni, dunque... Usami... Sfoga le tue frustrazioni... Fammi sentire la tua rabbia!}{}{}{}{}{lf6 1}
+{260}{Mi conosci fin troppo bene...}{}{5}{}{107}{}
+{261}{Sì...}{}{-4}{}{107}{}
+{262}{F:}{}{1}{}{0}{}
+{263}{Non odi il fatto che tutti vogliano coccolarti come un bambino, halfling? Non ti fa arrabbiare? Lo sai che è così... Usami! Puniscimi per come ti maltrattano...}{}{}{}{}{lf6 1}
+{264}{Mh... forse potreste essere piacevole...}{}{5}{}{107}{}
+{265}{Uh... Forse tu essere divertente...}{}{-4}{}{107}{}
+{266}{F:}{}{1}{}{0}{}
+{267}{Voglio sentire la potenza del sangue orchesco che scorre nelle tue vene... Imponi la tua volontà su di me... Usami come preferisci...}{}{}{}{}{lf6 1}
+{268}{Perbacco! Sei la donna che fa per me!}{}{5}{}{107}{}
+{269}{Oh! Io vuole te!}{}{-4}{}{107}{}
+{270}{F:}{}{1}{}{0}{}
+{271}{Scommetto che sai esattamente come usarlo anche su una donna! Forza, omone... insegnami come dovrebbe comportarsi una donna...}{}{}{}{}{lf6 1}
+{272}{Credo che la cosa mi piacerà davvero molto...}{}{5}{}{107}{}
+{273}{Uh... Va bene!}{}{-4}{}{107}{}
+{274}{F:}{}{1}{}{0}{}
+{275}{Sono pronta per la mia punizione. Devi sculacciarmi. Sculacciami adesso!}{Sono pronta per la mia punizione. Devi sculacciarmi. Sculacciami adesso!}{}{}{}{lf13 0, gf2347 0, gv1040 0, gf 2445 0, gf 2338 0}
+{276}{Un altro cliente felice! Il mio lavoro non finisce mai. [sospira]}{Un altro cliente felice! Il mio lavoro non finisce mai. [sospira]}{}{}{}{lf13 0 }
+{277}{Sono una cattiva ragazza. Vado nella mia stanza per essere punita.}{Sono una cattiva ragazza. Vado nella mia stanza per essere punita.}{}{}{}{}
+{278}{Scusate ma vi perderete il divertimento se non vi sbrigate.}{Scusate ma vi perderete il divertimento se non vi sbrigate.}{}{}{}{}

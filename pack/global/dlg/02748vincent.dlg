@@ -1,0 +1,18 @@
+{1}{[Questo elfo vestito elegantemente sembra in preda a un dolore atroce.] Ti prego... lasciami stare. Sei... [trasalisce] ...in grave pericolo...}{[Questo elfo vestito elegantemente sembra in preda a un dolore atroce.] Ti prego... lasciami stare. Sei... [trasalisce] ...in grave pericolo...}{}{}{}{}
+{2}{Di cosa stai parlando?}{}{5}{qu1103 0}{10}{}
+{3}{Tu sei Vincent, non è vero? Sono qui per ucciderti.}{}{5}{qa1103 1}{15}{}
+{4}{Che stai dicendo?}{}{-4}{qu1103 0}{10}{}
+{5}{Tu è tipo Vincent? Io qui uccide te!}{}{-4}{qa1103 1}{15}{}
+{8}{Grazie per l'avvertimento. Spero che... tu ti senta meglio.}{}{5}{}{0}{}
+{9}{E:}{}{-4}{}{0}{}
+{10}{[Si sorregge contro il muro.] La sete di sangue... mi sta divorando... non so per quanto ancora riuscirò a resistere... devi andartene...}{[Si sorregge contro il muro.] La sete di sangue... mi sta divorando... non so per quanto ancora riuscirò a resistere... devi andartene...}{}{}{}{}
+{11}{Che cosa ti prende? Che vuoi dire?}{}{5}{}{0}{fl 14}
+{12}{Che tu vuole dire?}{}{-4}{}{0}{fl 14}
+{13}{E:}{}{1}{}{0}{}
+{14}{[Ti ignora mentre si piega in due dal dolore. Dopo qualche istante si raddrizza e fissa il vuoto, con la fronte imperlata di sudore. Non sembra più accorgersi della tua presenza.]}{[Ti ignora mentre si piega in due dal dolore. Dopo qualche istante si raddrizza e fissa il vuoto, con la fronte imperlata di sudore. Non sembra più accorgersi della tua presenza.]}{}{}{}{}
+{15}{[Si sorregge contro il muro.] Spero che tu... abbia portato la lama...}{[Si sorregge contro il muro.] Spero che tu... abbia portato la lama...}{}{}{}{}
+{16}{Al momento non l'ho con me...}{}{5}{ni2021}{0}{fl 14, lf1 1}
+{17}{Io non ce l'ho.}{}{-4}{ni2021}{0}{fl 14, lf1 1}
+{18}{Certamente, ce l'ho proprio qui.}{}{5}{in2021}{0}{fl 20, lf2 1}
+{19}{Io c'ha lama! Io c'ha lama!}{}{-4}{in2021}{0}{fl 20, lf2 1}
+{20}{[Ti ignora mentre si piega in due dal dolore. Dopo qualche istante si raddrizza e fissa il vuoto.] Cercherò di tenere a bada la bestia dentro di me fino... fino alla fine... ma devi sbrigarti... sono debole...}{[Ti ignora mentre si piega in due dal dolore. Dopo qualche istante si raddrizza e fissa il vuoto.] Cercherò di tenere a bada la bestia dentro di me fino... fino alla fine... ma devi sbrigarti... sono debole...}{}{}{}{}

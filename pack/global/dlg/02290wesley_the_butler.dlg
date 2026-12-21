@@ -1,0 +1,54 @@
+{1}{Salve, signore. Posso esserLe utile?}{Salve, signora. Posso esserLe utile?}{}{}{}{}
+{2}{Sì. Posso chiedervi chi siete?}{}{5}{me 0}{8}{}
+{3}{Salve, Wesley. Ha un momento?}{}{5}{me 1}{16}{}
+{4}{Ehm... salve! Tu chi?}{}{-4}{me 0}{8}{}
+{5}{Ciao Westy!}{}{-4}{me 1}{13}{}
+{6}{E:}{}{1}{me 1}{}{}
+{8}{Certamente, signore. Sono Wesley Carrington, il maggiordomo di casa Misk.}{Certamente, signora. Sono Wesley Carrington, il maggiordomo di casa Misk.}{}{}{}{}
+{9}{Capisco. Potrei farLe qualche domanda, Wesley?}{}{5}{}{16}{}
+{10}{Ciao! Io fa domande a te, Westy?}{}{-4}{}{13}{}
+{11}{E:}{}{1}{}{0}{}
+{13}{[Alza il naso al cielo, visibilmente disgustato dalla vostra scarsa tempra intellettuale.] Mi dispiace, signore. Ma ho dei doveri altrove. Vi auguro una buona giornata.}{[Alza il naso al cielo, visibilmente disgustato dalla vostra scarsa tempra intellettuale.] Mi dispiace, signora. Ma ho dei doveri altrove. Vi auguro una buona giornata.}{}{}{}{}
+{14}{E:}{}{1}{}{0}{}
+{16}{Naturalmente, signore...}{Certamente, signora...}{}{}{}{}
+{17}{Dove posso trovare il signor Victor Misk?}{}{5}{gf2521 0, lf1 0}{30}{lf1 1}
+{18}{Ho alcune domande riguardo a quel libro del signor Wales...}{}{5}{gf2521 1, qa1052 1}{35}{}
+{19}{Nessuna domanda per ora, Wesley. Buona giornata...}{}{5}{}{0}{}
+{30}{[Il suo volto impallidisce.] Non avete saputo...? Oh, capisco. Forse dovreste parlare con la signora Misk. Si trova nel salotto, signore...}{[Il suo volto impallidisce.] Non avete saputo...? Oh, capisco. Forse dovreste parlare con la signora Misk. Si trova nel salotto, signora...}{}{}{}{}
+{31}{Lo farò. Grazie, Wesley...}{}{5}{}{0}{}
+{35}{[Sbarra leggermente gli occhi.] Intendete "La Maledizione di T'sen-Ang"? Quella spazzatura? Sono sorpreso che abbiate l'audacia di nominarla in questa casa, signore. Soprattutto sapendo cosa ha fatto al signor Misk...}{[Sbarra leggermente gli occhi.] Intendete "La Maledizione di T'sen-Ang"? Quella spazzatura? Sono sorpreso che abbiate l'audacia di nominarla in questa casa, signora. Soprattutto sapendo cosa ha fatto al signor Misk...}{}{}{}{}
+{36}{Mi perdoni, ma sto indagando sulla questione per conto della signora Misk...}{}{5}{}{40}{}
+{40}{[Vi guarda socchiudendo gli occhi.] State forse insinuando che io possa centrare qualcosa con tutto ciò, signore...?}{[Vi guarda socchiudendo gli occhi.] State forse insinuando che io possa centrare qualcosa con tutto ciò, signora...?}{}{}{}{lf5 1}
+{41}{Non ho detto questo, Wesley. Forse potrebbe aiutarmi...}{}{5}{gf2520 0}{45}{re +5}
+{42}{Sembrate tremendamente nervoso riguardo alla situazione, Wesley...}{}{5}{gf2520 0}{55}{re -10}
+{43}{Che cosa sapete dirmi di Elmer Burbottom, Wesley?}{}{5}{gf2520 1}{69}{}
+{44}{Certamente no. Prendo congedo da Lei, signore...}{}{5}{gf2520 0}{0}{}
+{45}{[Sembra sollevato.] Bene, bene. Sono stato un fedele servitore dei Misk per molti anni. Odio solo pensare che la signora Misk non si fidi più di me...}{[Sembra sollevato.] Bene, bene. Sono stato un fedele servitore dei Misk per molti anni. Odio solo pensare che la signora Misk non si fidi più di me...}{}{}{}{}
+{46}{Mmm. C'è qualcosa che sa che potrebbe aiutarmi?}{}{5}{}{49}{}
+{49}{[Si guarda intorno, abbassando la voce.] Non sono un tipo da sparlare della gente, ma se cercate un punto da cui iniziare le vostre ricerche, non andrei oltre Brinda, la cameriera. Può non sembrare, ma è... [quasi sussurrando] ...un MEZZORCO. Non si può mai dire...}{[Si guarda intorno, abbassando la voce.] Non sono un tipo da sparlare della gente, ma se cercate un punto da cui iniziare le vostre ricerche, non andrei oltre Brinda, la cameriera. Può non sembrare, ma è... [quasi sussurrando] ...un MEZZORCO. Non si può mai dire...}{}{}{}{}
+{50}{Una teoria interessante, Wesley. C'è qualcos'altro che può dirmi?}{}{5}{}{52}{}
+{52}{No. È solo che mi manda su tutte le furie il pensiero che qualcuno possa aver tradito il signor Misk. Spero che scopra chi sia il responsabile...}{No. È solo che mi manda su tutte le furie il pensiero che qualcuno possa aver tradito il signor Misk. Spero che scopra chi sia il responsabile...}{}{}{}{lf3 1}
+{53}{Farò del mio meglio, Wesley. Buona giornata...}{}{5}{}{0}{}
+{55}{Come OSA, signore! Sono stato un servitore leale della famiglia Misk per molti anni! Non li tradirei mai! Mai e poi mai!}{Come OSA, signora! Sono stato un servitore leale della famiglia Misk per molti anni! Non li tradirei mai! Mai e poi mai!}{}{}{}{}
+{56}{Mi perdoni, Wesley. Non intendevo accusarLa...}{}{5}{}{58}{}
+{57}{Il denaro può aiutare un uomo a dimenticare molte cose, Wesley...}{}{5}{}{60}{}
+{58}{[Sembra rilassarsi un poco.] Beh, dovete comprendere se mi commuovo. Amavo molto il signor Misk... era un datore di lavoro molto comprensivo e giusto. Mi mancherà moltissimo...}{[Sembra rilassarsi un poco.] Beh, dovete comprendere se mi commuovo. Amavo molto il signor Misk... era un datore di lavoro molto comprensivo e giusto. Mi mancherà moltissimo...}{}{}{}{}
+{59}{Senza dubbio. C'è qualcosa che sa che potrebbe aiutarmi?}{}{5}{}{49}{}
+{60}{[Vedete odio nei suoi occhi.] Signore, vi consiglio di andarvene da qui, e subito. Altrimenti, non risponderò di ciò che potrei fare. Non tollererò simili parole di tradimento da nessuno... Io sono, e sono sempre stato, fedele ai Misk. Ora vi prego di andarvene...}{[Vedete odio nei suoi occhi.] Signora, vi consiglio di andarvene da qui, e subito. Altrimenti, non risponderò di ciò che potrei fare. Non tollererò simili parole di tradimento da nessuno... Io sono, e sono sempre stato, fedele ai Misk. Ora vi prego di andarvene...}{}{}{}{lf2 1}
+{61}{Va bene, Wesley. Indagherò sulla faccenda. Buona giornata...}{}{5}{}{0}{}
+{62}{Spero vivamente che l'anima di Victor valesse il prezzo del Suo tradimento...}{}{5}{}{}{co, fl 65}
+{63}{Vi prego di lasciare questa casa, signore...}{Vi prego di lasciare questa casa, signora...}{}{}{}{}
+{64}{Le auguro buona fortuna nella Sua ricerca, signore...}{Le auguro buona fortuna nella Sua ricerca, signora...}{}{}{}{}
+{65}{Levate i pugni, cretino! Vi darò una lezione che non dimenticherete presto!}{Levate i pugni, cretino! Vi darò una lezione che non dimenticherete presto!}{}{}{}{}
+{66}{Sì? Come posso esservi utile, signore?}{Sì? Come posso esservi utile, signora?}{}{}{}{}
+{67}{Che cosa sapete dirmi di Elmer Burbottom, Wesley?}{}{5}{}{69}{}
+{69}{[Ha un'espressione immediatamente preoccupata.] Co... cosa? Come fate a...? [Il suo volto si indurisce.] Avete forse rovistato tra i miei effetti personali, signore? Sarò costretto a chiamare le autorità, signore?}{[Ha un'espressione immediatamente preoccupata.] Co... cosa? Come fate a...? [Il suo volto si indurisce.] Avete forse rovistato tra i miei effetti personali, signora? Sarò costretto a chiamare le autorità, signora?}{}{}{}{}
+{70}{Risponda semplicemente alla domanda, Wesley. Chi è?}{}{5}{}{74}{re -5}
+{71}{Ho fatto qualche domanda in giro. Ha qualcosa di cui preoccuparsi?}{}{5}{}{77}{re -5}
+{72}{Forse ho superato il segno. Vi auguro una buona giornata, Wesley...}{}{5}{}{80}{}
+{74}{No, signore. Se dovessi scoprire che ha frugato di nuovo tra le mie cose, chiamerò la Guardia Reale e lo farò passare a fil di spada sul posto. Ora non ho altro da dirLe. La prego di andarsene. SUBITO.}{No, signora. Se dovessi scoprire che ha frugato di nuovo tra le mie cose, chiamerò la Guardia Reale e la farò passare a fil di spada sul posto. Ora non ho altro da dirLe. La prego di andarsene. SUBITO.}{}{}{}{lf4 1}
+{75}{Ci rivedremo di certo, Wesley. Buona giornata...}{}{5}{}{0}{}
+{77}{Ehm... niente. Niente affatto. Semplicemente non apprezzo le vostre accuse, signore. E non gradisco che ficchiate il naso nei miei affari personali, signore. Vi consiglio di non farlo mai più. Ora, non abbiamo più nulla di cui parlare. Vi prego di lasciare questa casa. ORA.}{Ehm... niente. Niente affatto. Semplicemente non apprezzo le vostre accuse, signora. E non gradisco che ficchiate il naso nei miei affari personali, signora. Vi consiglio di non farlo mai più. Ora, non abbiamo più nulla di cui parlare. Vi prego di lasciare questa casa. ORA.}{}{}{}{lf4 1}
+{78}{Ci rivedremo di certo, Wesley. Buona giornata...}{}{5}{}{0}{}
+{80}{Lo avete fatto senza ombra di dubbio, signore. Vi prego di lasciare questa casa. ORA.}{Lo avete fatto senza ombra di dubbio, signora. Vi prego di lasciare questa casa. ORA.}{}{}{}{lf4 1}
+{81}{E:}{}{5}{}{0}{}

@@ -1,0 +1,164 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, buon nano. Posso chiedervi il vostro nome?}{}{5}{me 0, re 41}{28}{}
+{3}{Salve, Vegard. Avete un momento?}{}{5}{me 1, re 41}{91}{}
+{4}{Signore! Nemmeno mi conoscete!}{}{5}{me 0, re -40}{11}{}
+{5}{Vegard! Qual è il problema?}{}{5}{me 1, re -40}{11}{}
+{7}{Ciao! Chi essere tu?}{}{-4}{me 0}{28}{}
+{8}{Ehi Veeg-arrd! Tu parla con me...?}{}{-4}{me 1}{91}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Mmmph. Maledetto forestiero. Non so nemmeno perché mi prenda la briga. Sparite dalla mia vista...}{Mmmph. Maledetto forestiero. Non so nemmeno perché mi prenda la briga. Sparite dalla mia vista...}{}{}{}{}
+{12}{So che i nani sono stoici, ma sono anche irragionevoli?}{}{5}{me 0}{24}{re +10}
+{13}{Vegard... ci deve essere un modo per superare questo ostacolo...}{}{5}{me 1}{24}{re +10}
+{14}{Sei pericolosamente vicino a una dura lezione, nano...}{}{5}{}{17}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{17}{[Il nano ti guarda con freddezza.] Faresti meglio a scherzare, ragazzo. Non si parla in quel modo nelle caverne del Clan della Ruota a meno che tu non voglia venire alle mani. Come andrà a finire?}{[Il nano ti guarda con freddezza.] Faresti meglio a scherzare, ragazza. Non sono un nano a cui piace picchiare una donna, ma non si parla in quel modo nelle caverne del Clan della Ruota a meno che tu non voglia venire alle mani. Come andrà a finire?}{}{}{}{}
+{18}{Non credo sia necessario arrivare a tanto. Possiamo ricominciare da capo?}{}{5}{}{24}{re +10}
+{19}{Non sto scherzando. Il vostro cranio fracassato ne sarà la prova.}{}{5}{}{}{co, fl 22}
+{20}{E:}{}{5}{}{0}{}
+{22}{È stato un errore, ragazzo. Sono quasi dispiaciuto di doverlo fare...}{È stato un errore, ragazza. Sono quasi dispiaciuta di doverlo fare...}{}{}{}{}
+{24}{[Un sorriso rompe quasi le sue sembianze di pietra.] Potrei essere stato un po' scontroso con te, ragazzo. Dimentichiamo che sia successo...}{[Un sorriso rompe quasi le sue sembianze di pietra.] Potrei essere stata un po' scontroso con te, ragazza. Dimentichiamo che sia successo...}{}{}{}{}
+{25}{Sono disposto a farlo. E il vostro nome sarebbe, signore?}{}{5}{me 0}{28}{re +5}
+{26}{Ormai è acqua passata, Vegard. Hai un attimo?}{}{5}{me 1}{91}{}
+{27}{E:}{}{5}{}{0}{}
+{28}{[Il nano di fronte a te è vecchio, con ampie ciocche grigie nei capelli e nella barba. È largo, anche per un nano, con mani e avambracci grandi.] Mi chiamo Vegard. Vegard Flusso di Magma. Piacere di fare la tua conoscenza, ragazzo.}{[Il nano di fronte a te è vecchio, con ampie ciocche grigie nei capelli e nella barba. È largo, anche per un nano, con mani e avambracci grandi.] Mi chiamo Vegard. Vegard Flusso di Magma. Piacere di fare la tua conoscenza, ragazza.}{}{}{}{}
+{29}{Salve, Vegard. Sono @PCNAME@...}{}{5}{}{34}{}
+{31}{Io chiamare @PCNAME@!}{}{-4}{}{34}{}
+{32}{E:}{}{-4}{}{0}{}
+{34}{Ben incontrato, @PCNAME@. Benvenuto nel Clan della Ruota. C'è qualcosa in cui posso aiutarti?}{Ben incontrato, @PCNAME@. Benvenuto nel Clan della Ruota. C'è qualcosa in cui posso aiutarti?}{}{}{}{}
+{35}{A dire il vero, ho qualche domanda...}{}{5}{}{91}{}
+{36}{Veramente no. Stavo giusto uscendo...}{}{5}{}{0}{}
+{37}{Uh... ho domande!}{}{-4}{}{91}{}
+{38}{E:}{}{-4}{}{0}{}
+{47}{Io? Sono solo un vecchio nano che cerca di non intralciare nessuno. Facevo il minatore, tanto tempo fa quando la Draga era operativa...}{Io? Sono solo un vecchio nano che cerca di non intralciare nessuno. Facevo il minatore, tanto tempo fa quando la Draga era operativa...}{}{}{}{}
+{48}{La Draga? Cos'è la Draga?}{}{5}{}{53}{}
+{49}{Che Draga?}{}{-4}{}{53}{}
+{53}{La Draga? È un sistema di caverne che un tempo era una miniera di ferro. L'ingresso non è lontano da qui... proprio accanto al palazzo reale...}{La Draga? È un sistema di caverne che un tempo era una miniera di ferro. L'ingresso non è lontano da qui... proprio accanto al palazzo reale...}{}{}{}{}
+{54}{Perché non scavano più lì?}{}{5}{}{61}{}
+{55}{Niente più miniera nella Draga?}{}{-4}{}{61}{}
+{61}{No... non c'è più ferro in quelle caverne, ragazzo. Ne ho estratto una buona quantità io stesso. L'unica cosa rimasta nella Draga sono il buio e i mostri. Non è un posto in cui vuoi fare una passeggiata. Ed è un vero peccato... ho perso qualcosa laggiù molto tempo fa, ma nessuno ci va più. Ordini del Re, e via dicendo...}{No... non c'è più ferro in quelle caverne, ragazza. Ne ho estratto una buona quantità io stesso. L'unica cosa rimasta nella Draga sono il buio e i mostri. Non è un posto in cui vuoi fare una passeggiata. Ed è un vero peccato... ho perso qualcosa laggiù molto tempo fa, ma nessuno ci va più. Ordini del Re, e via dicendo...}{}{}{}{lf3 1}
+{62}{Cosa hai perso, Vegard?}{}{5}{}{125}{}
+{63}{Re? Chi è il Re?}{}{5}{}{71}{}
+{66}{Che tu perdi?}{}{-4}{}{125}{}
+{67}{Uh... Re? Chi Re?}{}{-4}{}{71}{}
+{69}{E:}{}{1}{}{0}{}
+{71}{Il Re? Beh... è una storia lunga, ragazzo. Ne sai qualcosa del Clan della Ruota?}{Il Re? Beh... è una storia lunga, ragazza. Ne sai qualcosa del Clan della Ruota?}{}{}{}{}
+{72}{Cos'è che hai perso nella Draga, Vegard?}{}{5}{}{125}{}
+{73}{Parlami del Clan della Ruota...}{}{5}{}{148}{}
+{74}{Avrei qualche altra domanda...}{}{5}{}{91}{}
+{76}{Che tu perdi in Draga, Vegard?}{}{-4}{}{125}{}
+{77}{Parlami del Clan della Ruota...}{}{-4}{}{148}{}
+{78}{Io c'ha altre domande...}{}{-4}{}{91}{}
+{79}{E:}{}{1}{}{0}{}
+{81}{Mmmm. Non saprei... ci sono sempre delle guardie all'ingresso degli Scavi, e non vorrei che causaste guai. MA! Se mai riusciste a ottenere il permesso di entrare in quelle vecchie caverne e ne usciste con il mio cimelio di famiglia, potrei essere disposto a darvi un robusto elmo da minatore nanico... è ottimo per vedere al buio....}{Mmmm. Non saprei... ci sono sempre delle guardie all'ingresso degli Scavi, e non vorrei che causaste guai. MA! Se mai riusciste a ottenere il permesso di entrare in quelle vecchie caverne e ne usciste con il mio cimelio di famiglia, potrei essere disposto a darvi un robusto elmo da minatore nanico... è ottimo per vedere al buio....}{}{}{}{qu1092 1}
+{82}{Affare fatto. Tornerò presto a riportarvelo.}{}{5}{}{0}{qu1092 2}
+{83}{Uh... va bene! Torno con quello...!}{}{-4}{}{0}{qu1092 2}
+{84}{Lo farò. Possiamo rivedere tutto ancora una volta?}{}{5}{}{87}{qu1092 2}
+{85}{Va bene! Però sono confuso... cosa devo fare?}{}{-4}{}{87}{qu1092 2}
+{86}{E:}{}{1}{}{0}{}
+{87}{Ci sono due cose che devi fare. Prima di tutto, c'è una vecchia chiave che ho perso da qualche parte nelle caverne. Una volta trovata quella, devi trovare una porta in una delle pareti della caverna... è stata scavata direttamente nella pietra e solo quella chiave la aprirà. Dietro quella porta c'è una scatola di legno nero. In quella scatola c'è il cimelio. Buona fortuna, giovanotto...}{Ci sono due cose che devi fare. Prima di tutto, c'è una vecchia chiave che ho perso da qualche parte nelle caverne. Una volta trovata quella, devi trovare una porta in una delle pareti della caverna... è stata scavata direttamente nella pietra e solo quella chiave la aprirà. Dietro quella porta c'è una scatola di legno nero. In quella scatola c'è il cimelio. Buona fortuna...}{}{}{}{}
+{88}{E:}{}{1}{}{0}{}
+{91}{Cosa ti occorre sapere?}{Cosa ti occorre sapere?}{}{}{}{}
+{92}{Potete addestrarmi per diventare esperto nell'individuare le trappole, Vegard?}{}{5}{tr 7 -1}{107}{et 7 201}
+{93}{Dimmi qualcosa sul Clan della Ruota...}{}{5}{ni 5648, lf2 0}{148}{}
+{94}{Parlami di quello che fai qui, Vegard...}{}{5}{qu1092 0, lf3 0, lf2 0}{47}{}
+{95}{Cosa hai perso nella Draga, Vegard?}{}{5}{lf3 1, qu1092 0, lf2 0}{125}{}
+{96}{Forse potrei riuscire a restituirvi il vostro cimelio di famiglia...}{}{5}{qu1092 1, ni 5648, lf2 0}{81}{}
+{97}{Devo ancora trovare il cimelio di famiglia...}{}{5}{qu1092 2, ni 5648, lf2 0}{111}{}
+{98}{Ho trovato il vostro... ehm... 'cimelio di famiglia'. Eccolo qui...}{}{5}{qa1092 1, qb1092 3,  in 5648, lf2 0}{116}{in 5648}
+{99}{Uh... tu insegni me a veder trappole, Vegard?}{}{-4}{tr 7 -1}{107}{et 7 201}
+{100}{Uh... parlami di Clan della Ruota...}{}{-4}{ni 5648, lf2 0}{148}{}
+{101}{Qual è tuo lavoro, Vegard?}{}{-4}{qu1092 0, lf3 0, lf2 0}{47}{}
+{102}{Che tu perdi in Draga, Vegard?}{}{-4}{lf3 1, qu1092 0, lf2 0}{125}{}
+{103}{Forse trovo cimelio!}{}{-4}{qu1092 1, ni 5648, lf2 0}{81}{}
+{104}{Uh... ancora non trovo cimelio...}{}{-4}{qu1092 2, ni 5648, lf2 0}{111}{}
+{105}{Io trovato ci-melo! Io trovato ci-melo!}{}{-4}{qa1092 1, qb1092 3,  in 5648, lf2 0}{116}{in 5648}
+{106}{E:}{}{1}{}{0}{}
+{107}{C'è dell'altro, amico?}{C'è dell'altro, amico?}{}{}{}{}
+{108}{K:}{}{1}{}{91}{}
+{109}{E:}{}{1}{}{0}{}
+{111}{Spero che vi lascino andare a cercare, ragazzo. Buona fortuna...}{Spero che vi lascino andare a cercare, ragazza. Buona fortuna...}{}{}{}{}
+{112}{Aspettate un momento... potete ripetermi cosa devo fare?}{}{5}{}{87}{}
+{113}{Aspetta! Ho dimenticato... cosa devo fare?}{}{-4}{}{87}{}
+{114}{K:}{}{1}{}{91}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Davvero? Ti elogi per il tuo coraggio... la Draga non è un posto per deboli di cuore. Grazie infinite per avermi riportato questo... ecco l'elmo che ti avevo promesso...}{Davvero? Ti elogi per il tuo coraggio... la Draga non è un posto per deboli di cuore. Grazie infinite per avermi riportato questo... ecco l'elmo che ti avevo promesso...}{}{}{}{qu1092 4}
+{117}{Senza offesa, ma la faccenda mi lascia perplesso. Perché il carro giocattolo?}{}{5}{}{-2}{}
+{119}{Uh... perché ti piace tanto giocattolo, Vegard?}{}{-4}{}{-2}{}
+{125}{Molto tempo fa persi una chiave. Quella chiave apre la porta di una stanza segreta nel profondo delle caverne della Draga, una stanza che ho scavato con le mie mani. In quella stanza c'è un vecchio cimelio di famiglia, e mi piacerebbe molto vederlo ancora prima di morire. Cercavo la chiave, ma una volta chiusa la Draga, non ho più potuto farlo...}{Molto tempo fa persi una chiave. Quella chiave apre la porta di una stanza segreta nel profondo delle caverne della Draga, una stanza che ho scavato con le mie mani. In quella stanza c'è un vecchio cimelio di famiglia, e mi piacerebbe molto vederlo ancora prima di morire. Cercavo la chiave, ma una volta chiusa la Draga, non ho più potuto farlo...}{}{}{}{lf4 1}
+{126}{Forse potrei recuperare quel cimelio?}{}{5}{}{81}{re +5}
+{127}{Cos'è la Draga e come ci arrivo?}{}{5}{}{133}{}
+{129}{Uh... forse prendo cimelio per te?}{}{-4}{}{81}{re +5}
+{130}{Che Draga? Dove Draga?}{}{-4}{}{133}{}
+{131}{E:}{}{1}{}{0}{}
+{133}{La Draga? È un sistema di caverne che un tempo era una miniera di ferro. L'ingresso non è lontano da qui... proprio accanto al palazzo reale. Un posto orribile, pieno di mostri e malvagità...}{La Draga? È un sistema di caverne che un tempo era una miniera di ferro. L'ingresso non è lontano da qui... proprio accanto al palazzo reale. Un posto orribile, pieno di mostri e malvagità...}{}{}{}{}
+{134}{Forse potrei recuperare quel cimelio?}{}{5}{}{81}{}
+{135}{Avrei qualche altra domanda...}{}{5}{}{91}{}
+{137}{Uh... forse prendo cimelio per te?}{}{-4}{}{81}{}
+{138}{Io c'ha domande!}{}{-4}{}{91}{}
+{139}{E:}{}{1}{}{0}{}
+{140}{Mi hai reso un grande servizio, amico mio! Ti ringrazio dal profondo del mio cuore di pietra!}{Mi hai reso un grande servizio, amico mio! Ti ringrazio dal profondo del mio cuore di pietra!}{}{}{}{}
+{141}{[Ride.] Sì, suppongo che avrei potuto dirti cosa stavi cercando. Questo carro è nella mia famiglia da 1000 anni... la leggenda narra che sia stata la prima cosa creata da mio bisnonno, quando era solo un bambino.}{[Ride.] Sì, suppongo che avrei potuto dirti cosa stavi cercando. Questo carro è nella mia famiglia da 1000 anni... la leggenda narra che sia stata la prima cosa creata da mio bisnonno, quando era solo un bambino.}{}{}{}{}
+{142}{Sì, ma tutto questo pericolo... e hai aspettato così a lungo... per un giocattolo...}{}{5}{}{145}{}
+{143}{Sì... ma tanta roba brutta per treno di legno!}{}{-4}{}{145}{}
+{145}{[Sorride calorosamente.] È così difficile da crederci? Ti aspettavi qualche antico artefatto nanico, magari qualche tecnologia perduta? [Ride.] In questo mondo di magia e mito, è impossibile che qualcosa di semplice come un carro giocattolo possa avere valore? Una preziosa lezione, amico... spesso si trova il potere nelle cose più insignificanti. Buona giornata...}{[Sorride calorosamente.] È così difficile da crederci? Ti aspettavi qualche antico artefatto nanico, magari qualche tecnologia perduta? [Ride.] In questo mondo di magia e mito, è impossibile che qualcosa di semplice come un carro giocattolo possa avere valore? Una preziosa lezione, amico... spesso si trova il potere nelle cose più insignificanti. Buona giornata...}{}{}{}{}
+{146}{E:}{}{5}{}{0}{lf2 1}
+{148}{Il Clan della Ruota è il più antico di tutti i Clan. Loghaire Pietra del Tuono è il nostro capo clan e anche Re di tutti i Nani. Ha regnato per più di 600 anni, finché... beh...}{Il Clan della Ruota è il più antico di tutti i Clan. Loghaire Pietra del Tuono è il nostro capo clan e anche Re di tutti i Nani. Ha regnato per più di 600 anni, finché... beh...}{}{}{}{}
+{149}{Cosa? Cosa è successo a Loghaire?}{}{5}{ra 2}{182}{}
+{150}{Cosa? Cosa è successo a Loghaire?}{}{5}{ra -2}{166}{}
+{151}{Dicevi di aver perso qualcosa nella Draga?}{}{5}{lf3 1, qu1092 0, lf2 0}{125}{}
+{152}{Cos'altro puoi dirmi del Clan della Ruota?}{}{5}{}{195}{}
+{153}{Avrei qualche altra domanda di carattere generale...}{}{5}{}{91}{}
+{155}{Cosa succede a re?}{}{-4}{}{161}{}
+{156}{Che tu perdi in Draga?}{}{-4}{lf3 1, qu1092 0, lf2 0}{125}{}
+{157}{Uh... altro su Clan della Ruota?}{}{-4}{}{195}{}
+{158}{Altre domande!}{}{-4}{}{91}{}
+{159}{E:}{}{1}{}{0}{}
+{161}{Scusa, ragazzo. Senza offesa, ma sei un po' lento, e in ogni caso non dovrei parlare del Re.}{Scusa, ragazza. Senza offesa, ma sei un po' lenta, e in ogni caso non dovrei parlare del Re.}{}{}{}{}
+{162}{Uh... altro su Clan della Ruota?}{}{-4}{}{195}{}
+{163}{Altre domande!}{}{-4}{}{91}{}
+{164}{E:}{}{-4}{}{0}{}
+{166}{Scusa, ragazzo. Visto che non sei un nano, non dovrei parlare del Re o dei suoi affari...}{Scusa, ragazza. Visto che non sei un nano, non dovrei parlare del Re o dei suoi affari...}{}{}{}{}
+{167}{Ne siete sicuro? Potete fidarvi di me...}{}{5}{ps 20}{173}{}
+{168}{Ne siete sicuro? Potete fidarvi di me...}{}{5}{ps -19}{177}{}
+{169}{Naturalmente. Cos'altro puoi dirmi del Clan della Ruota?}{}{5}{}{195}{}
+{170}{Ancora qualche domanda generale...}{}{5}{}{91}{}
+{171}{E:}{}{5}{}{0}{}
+{173}{Mmmm. [Vi guarda, soppesandovi.] Forse avete ragione. A ogni modo, parlate come una persona fidata. [Abbassa la voce.] Loghaire ebbe dei guai con gli elfi circa 50 o 60 anni fa. Era partito per una sorta di consiglio, e quando tornò... beh... cadde in una furia di pietra. Prendeva a pugni le pareti, urlando di tradimento e sangue...}{Mmmm. [Vi guarda, soppesandovi.] Forse avete ragione. A ogni modo, parlate come una persona fidata. [Abbassa la voce.] Loghaire ebbe dei guai con gli elfi circa 50 o 60 anni fa. Era partito per una sorta di consiglio, e quando tornò... beh... cadde in una furia di pietra. Prendeva a pugni le pareti, urlando di tradimento e sangue...}{}{}{}{}
+{174}{Davvero? Cosa è successo?}{}{5}{}{186}{}
+{175}{E:}{}{5}{}{0}{}
+{177}{Mmmm. [Vi guarda, soppesandovi.] Mi spiace, ragazzo. I nani non si fidano del primo venuto. Forse faremmo meglio a parlare d'altro...}{Mmmm. [Vi guarda, soppesandovi.] Mi spiace, ragazza. I nani non si fidano del primo venuto. Forse faremmo meglio a parlare d'altro...}{}{}{}{}
+{178}{Comprendo. Cos'altro potete dirmi del Clan della Ruota?}{}{5}{}{195}{}
+{179}{Ho altre domande di carattere generale...}{}{5}{}{91}{}
+{180}{E:}{}{5}{}{0}{}
+{182}{Normalmente non ne parlerei... ma, visto che sei un nano e tutto il resto, immagino vada bene. [Abbassa la voce.] Loghaire ha avuto qualche problema con gli elfi circa 50 o 60 anni fa. Era partito per una specie di consiglio, e quando è tornato... beh... è caduto in una furia di pietra. Batteva i muri, urlando di tradimento e sangue...}{Normalmente non ne parlerei... ma, visto che sei un nano e tutto il resto, immagino vada bene. [Abbassa la voce.] Loghaire ha avuto qualche problema con gli elfi circa 50 o 60 anni fa. Era partito per una specie di consiglio, e quando è tornato... beh... è caduto in una furia di pietra. Batteva i muri, urlando di tradimento e sangue...}{}{}{}{}
+{183}{Davvero? Cosa è successo?}{}{5}{}{186}{}
+{184}{E:}{}{5}{}{0}{}
+{186}{Nessuno lo sa. Ma il giorno dopo uscì di casa, vestito solo della sua pelle e con la sua ascia di famiglia. E scomparve nella Draga. Da allora non l'abbiamo più visto né sentito...}{Nessuno lo sa. Ma il giorno dopo uscì di casa, vestito solo della sua pelle e con la sua ascia di famiglia. E scomparve nella Draga. Da allora non l'abbiamo più visto né sentito...}{}{}{}{}
+{187}{E chi governa al suo posto?}{}{5}{}{190}{}
+{188}{E:}{}{5}{}{0}{}
+{190}{Suo figlio, Randver. Se cercate di parlargli, si trova nella Sala Grande. Non riceve gente molto spesso...}{Suo figlio, Randver. Se cercate di parlargli, si trova nella Sala Grande. Non riceve gente molto spesso...}{}{}{}{}
+{191}{Capisco. Cos'altro potete dirmi del Clan della Ruota?}{}{5}{}{195}{}
+{192}{Ho altre domande di carattere generale...}{}{5}{}{91}{}
+{193}{E:}{}{5}{}{0}{}
+{195}{Non c'è molto altro da raccontare. Abbiamo qualche bottegaio qua e là, e sempre disposti a fare un affare. Tutto sommato siamo brava gente qui nel Clan della Ruota, ma non uscire dai ranghi. Con la Draga e il Re scomparsi... beh... sia come sia. Sta' attento a dove metti i piedi qui intorno...}{Non c'è molto altro da raccontare. Abbiamo qualche bottegaio qua e là, e sempre disposti a fare un affare. Tutto sommato siamo brava gente qui nel Clan della Ruota, ma non uscire dai ranghi. Con la Draga e il Re scomparsi... beh... sia come sia. Sta' attento a dove metti i piedi qui intorno...}{}{}{}{}
+{196}{Ancora qualche domanda generale...}{}{5}{}{91}{}
+{198}{Altre domande!}{}{-4}{}{91}{}
+{199}{E:}{}{-4}{}{0}{}
+{201}{Certo, ragazzo. Sembra che tu ne sappia abbastanza. Naturalmente dovrò chiederti 500 pezzi d'oro. È una specie di tradizione... sai come vanno queste cose...}{Certo, ragazza. Sembra che tu ne sappia abbastanza. Naturalmente dovrò chiederti 500 pezzi d'oro. È una specie di tradizione... sai come vanno queste cose...}{}{}{}{}
+{202}{Certamente. Ecco i soldi... [Glieli dai.]}{}{5}{$$500}{210}{$$-500}
+{203}{Capisco. Forse tornerò più tardi. Ma ancora qualche domanda...}{}{5}{$$500}{91}{}
+{204}{Non ho i soldi al momento...}{}{5}{$$-499}{219}{}
+{205}{Sì! Ecco soldi...! [Glieli dai.]}{}{-4}{$$500}{210}{$$-500}
+{206}{Uh... forse dopo. Io ho altre domande!}{}{-4}{$$500}{91}{}
+{207}{Io no ha soldi ora...}{}{-4}{$$-499}{219}{}
+{208}{E:}{}{1}{}{0}{}
+{210}{Ecco fatto, ragazzo! Ora sei un esperto nell'individuare le trappole!}{Ecco fatto, ragazza! Ora sei un'esperta nell'individuare le trappole!}{}{}{}{tr 7 2, rq2181}
+{211}{Dimmi... chi è il maestro nell'Individuazione Trappole?}{}{5}{}{214}{}
+{212}{Uh... chi maestro a veder trappole?}{}{-4}{}{214}{}
+{214}{L'uomo che cerchi è Frederick T. Fitzgerald. Se ti capita di passare da Tarant, ha una casa da qualche parte lì...}{L'uomo che cerchi è Frederick T. Fitzgerald. Se ti capita di passare da Tarant, ha una casa da qualche parte lì...}{}{}{}{ru 2167}
+{215}{Grazie, Vegard. Qualche altra domanda?}{}{5}{}{91}{}
+{216}{Va bene, Vegard! Altre domande?}{}{-4}{}{91}{}
+{217}{E:}{}{1}{}{0}{}
+{219}{Beh, puoi tornare qui quando avrai i soldi...}{Beh, puoi tornare qui quando avrai i soldi...}{}{}{}{}
+{220}{K:}{}{1}{}{91}{}
+{221}{E:}{}{1}{}{0}{}

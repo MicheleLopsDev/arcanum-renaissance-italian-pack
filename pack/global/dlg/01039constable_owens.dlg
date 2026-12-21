@@ -1,0 +1,338 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Ho appena subito il più terribile schianto di dirigibile, signore!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{3}{Ehm... io appena in brutto schianto di dirigibile!}{}{-4}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{4}{Connestabile! Ci sono dei ladri che presidiano il ponte!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{5}{Devo aver sentito male, si stava rivolgendo a me?}{}{5}{re-40, ch9}{530}{re50}
+{6}{Potrei chiedervi chi siete, signore?}{}{5}{me 0, re 41}{13}{}
+{7}{Salve di nuovo, connestabile... un piacere. Ha un momento?}{}{5}{me 1, re 41}{23}{}
+{8}{Mi scuso se la mia presenza la offende, buon signore.}{}{5}{re -40}{398}{}
+{9}{Le sarei grato se si rivolgesse a me con rispetto, signore.}{}{5}{re-40, sk2 4}{540}{re45}
+{10}{Uhm. Io non tanto furbo.}{}{-4}{me 0}{306}{}
+{11}{Ehi! Poliziotto!}{}{-4}{me 1}{294}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{Sono il Connestabile Owens... la legge e l'ordine del luogo. Posso esservi d'aiuto?}{Sono il Connestabile Owens... la legge e l'ordine del luogo. Posso esservi d'aiuto?}{}{}{}{}
+{14}{Sì... avrei qualche domanda, se ha un momento.}{}{5}{}{35}{}
+{15}{Ho sentito che ha un problema con il suo motore a vapore.}{}{5}{gf1017 1, qb1035 2}{245}{}
+{16}{Ho allontanato dei ladri dal suo ponte, buon signore.}{}{5}{gf1016 1, gf1015 0}{125}{}
+{17}{Ho allontanato dei ladri dal suo ponte, buon signore.}{}{5}{gf1016 1, gf1015 1}{125}{}
+{18}{Ho allontanato dei ladri dal suo ponte, buon signore.}{}{5}{gf1016 0, gf1015 1}{125}{}
+{19}{Ho qualcosa che devo dirle.}{}{5}{}{430}{}
+{20}{Connestabile! Ci sono dei ladri che presidiano il ponte!}{}{5}{qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{21}{E:}{}{5}{}{0}{}
+{23}{Certamente.}{Ah... salve di nuovo, amica mia. Come posso aiutarvi?}{}{}{}{}
+{24}{Ho alcune domande.}{}{5}{}{35}{}
+{25}{Ho qualcosa che devo dirle.}{}{5}{}{430}{}
+{26}{Vorrei parlare della sua offerta per allontanare i ladri.}{}{5}{lf1 1, lf2 0, qu1032 1,gf1016 0}{115}{}
+{27}{Ho risolto il suo problema al ponte.}{}{5}{gf1016 1, gf1015 0, qb1032 2, lf30 0}{125}{}
+{28}{Ho risolto il suo problema al ponte.}{}{5}{gf1016 1, gf1015 1, qb1032 2, lf30 0}{125}{}
+{29}{Ho risolto il suo problema al ponte.}{}{5}{gf1016 0, gf1015 1, qb1032 2, lf30 0}{125}{}
+{30}{Ho sentito che ha un problema con il suo motore a vapore.}{}{5}{lf4 0, gf1017 1, qb1035 2}{245}{}
+{31}{Sono qui per parlare dell'offerta per riparare il suo motore a vapore.}{}{5}{lf4 1, qu1035 1, ni5605}{255}{}
+{32}{Ho trovato il pezzo per riparare il suo motore a vapore.}{}{5}{lf4 1, lf5 0, in 5605, qb1035 2}{265}{}
+{33}{Vorrei venderle il pezzo per il motore a vapore.}{}{5}{lf5 1, in 5605, qb1035 2}{287}{}
+{34}{E:}{}{5}{}{0}{}
+{35}{Ma certo... dite pure.}{Ma certo... dite pure.}{}{}{}{}
+{36}{Cosa può dirmi di questo posto?}{}{5}{}{45}{}
+{37}{Sapete qualcosa dell'altare tra le montagne?}{}{5}{gf2128 1, lf9 0}{185}{lf 9 1}
+{38}{Sa dirmi qualcosa su questo anello?}{}{5}{ss -1, lf8 0}{175}{lf8 1}
+{39}{Potrebbe dirmi dove si trova Tarant?}{}{5}{gf1100 1, lf7 0}{71}{mm 21, lf7 1}
+{41}{E:}{}{5}{}{0}{}
+{45}{Certamente. Questa è Tristi Colline, una cittadina mineraria fino al midollo. Come città è piuttosto vecchia, ma abbiamo quasi tutto ciò di cui una persona possa avere bisogno.}{Certamente. Questa è Tristi Colline, una cittadina mineraria fino al midollo. Come città è piuttosto vecchia, ma abbiamo quasi tutto ciò di cui una persona possa avere bisogno.}{}{}{}{}
+{46}{Che tipo di scavi minerari si fanno qui intorno?}{}{5}{rp-1047}{65}{}
+{47}{Che tipo di attività commerciali ci sono qui in città?}{}{5}{}{55}{}
+{48}{Chi comanda da queste parti?}{}{5}{}{60}{}
+{49}{Qual è la via più rapida per uscire dalla città?}{}{5}{ lf2 0, gf1016 0, qu1032 0}{75}{}
+{50}{E:}{}{5}{}{0}{}
+{55}{Oh, le solite cose... un fabbro, un emporio, una locanda con taverna. Se cercate cure mediche, il vecchio Doc Roberts può aiutarvi. Si trova proprio a nord di qui...}{Oh, le solite cose... un fabbro, un emporio, una locanda con taverna. Se cercate cure mediche, il vecchio Doc Roberts può aiutarvi. Si trova proprio a nord di qui...}{}{}{}{}
+{56}{Molto bene. Che tipo di estrazione mineraria si svolge da queste parti?}{}{5}{rp-1047}{65}{}
+{57}{Chi comanda da queste parti?}{}{5}{}{60}{}
+{58}{Qual è la via più rapida per uscire dalla città?}{}{5}{ lf2 0, gf1016 0}{75}{}
+{59}{E:}{}{5}{}{0}{}
+{60}{Beh, per così dire ricopro sia il ruolo di Connestabile sia quello di Sindaco della città... suppongo si possa dire che sono l'uomo giusto a cui rivolgersi}{Beh, per così dire ricopro sia il ruolo di Connestabile sia quello di Sindaco della città... suppongo si possa dire che sono l'uomo giusto a cui rivolgersi}{}{}{}{}
+{61}{Che tipo di attività commerciali ci sono qui in città?}{}{5}{}{55}{}
+{62}{Che genere di attività mineraria si fa da queste parti?}{}{5}{rp-1047}{65}{}
+{63}{Qual è la via più rapida per uscire dalla città?}{}{5}{ lf2 0, gf1016 0}{75}{}
+{64}{E:}{}{5}{}{0}{}
+{65}{Estrazione di minerale per lo più, e ormai neanche molta. Anni fa, la vecchia miniera d'argento di Bessie Toone portava un bel po' di affari a Tristi Colline. La vena si esaurì, e con essa gran parte del commercio locale... tutto ciò che si estrae ora dalla vecchia Bessie è minerale di ferro...}{Estrazione di minerale per lo più, e ormai neanche molta. Anni fa, la vecchia miniera d'argento di Bessie Toone portava un bel po' di affari a Tristi Colline. La vena si esaurì, e con essa gran parte del commercio locale... tutto ciò che si estrae ora dalla vecchia Bessie è minerale di ferro...}{}{}{}{}
+{66}{Dov'è la vecchia Miniera d'Argento di Bessie Toone?}{}{5}{}{140}{}
+{67}{Chi era Bessie Toone?}{}{5}{}{150}{}
+{68}{Chi possiede la miniera da queste parti?}{}{5}{}{160}{}
+{69}{E:}{}{5}{}{0}{}
+{71}{Ma certo... è una delle più grandi città di Arcanum. Ecco, lasciate che vi mostri... [Segna il punto sulla tua mappa.]}{Ma certo... è una delle più grandi città di Arcanum. Ecco, lasciate che vi mostri... [Segna il punto sulla tua mappa.]}{}{}{}{}
+{72}{Grazie. Potrei farle alcune domande?}{}{5}{}{23}{}
+{73}{Ochei-dochei. Io fa altre domande?}{}{-4}{}{294}{}
+{75}{Sì... beh, è una situazione spinosa. Vedete, c'è un solo ponte a est della città, e al momento proprio quel ponte è presidiato da una banda di ladri...}{Sì... beh, è una situazione spinosa. Vedete, c'è un solo ponte a est della città, e al momento proprio quel ponte è presidiato da una banda di ladri...}{}{}{}{}
+{76}{Vi prego, continuate...}{}{5}{}{80}{}
+{80}{Stiamo costruendo un altro ponte più a valle lungo il fiume, ma questi ladri costringono chiunque attraversi il ponte a pagare un pedaggio salato. Inutile dire che la gente del posto non ne è felice.}{Stiamo costruendo un altro ponte più a valle lungo il fiume, ma questi ladri costringono chiunque attraversi il ponte a pagare un pedaggio salato. Inutile dire che la gente del posto non ne è felice.}{}{}{}{}
+{81}{Perché non ha ancora fatto nulla al riguardo, Connestabile?}{}{5}{}{90}{}
+{82}{Chi sono esattamente questi ladri?}{}{5}{}{95}{}
+{83}{Sembra complicato. Forse potrei esserle d'aiuto?}{}{5}{}{100}{}
+{84}{Sembra che abbia un bel problema. La lascio sbrigarsela da solo.}{}{5}{}{0}{}
+{90}{Ehhh... beh... io, ehm... sono stato molto occupato con altri problemi, ecco... naturalmente ho intenzione di occuparmi di loro appena sarà umanamente possibile...}{Ehhh... beh... io, ehm... sono stato molto occupato con altri problemi, ecco... naturalmente ho intenzione di occuparmi di loro appena sarà umanamente possibile...}{}{}{}{}
+{91}{Immagino sia molto impegnato. Forse potrei darle una mano?}{}{5}{}{100}{}
+{92}{Chi sono esattamente questi ladri?}{}{5}{}{95}{}
+{93}{Non credo di aver mai visto un connestabile più codardo.}{}{5}{}{130}{re -5}
+{94}{E:}{}{5}{}{0}{}
+{95}{Solo dei briganti capitati in città. Li, ehm... sistemerò, ecco, domani... subito dopo essermi occupato di quella... ehm... altra faccenda...}{Solo dei briganti capitati in città. Li, ehm... sistemerò, ecco, domani... subito dopo essermi occupato di quella... ehm... altra faccenda...}{}{}{}{}
+{96}{Immagino sia molto impegnato. Forse potrei darle una mano?}{}{5}{}{100}{}
+{97}{Avrebbe più successo se smettesse di tremare.}{}{5}{}{130}{re -5}
+{98}{E:}{}{5}{}{0}{}
+{100}{Davvero? Oh, voglio dire... non che ne abbia bisogno... ehm, mi sembrate all'altezza del compito... ho sempre pensato di prendere un vice. Certo! Se ne avete voglia, suppongo di potervi dare una possibilità.}{Davvero? Oh, voglio dire... non che ne abbia bisogno... ehm, mi sembrate all'altezza del compito... ho sempre pensato di prendere un vice. Certo! Se ne avete voglia, suppongo di potervi dare una possibilità.}{}{}{}{}
+{101}{Sarebbe un onore toglierli di mezzo. Qual è la paga?}{}{5}{}{105}{}
+{102}{Splendido! E resterà un nostro segreto il fatto che lei manchi di spina dorsale!}{}{5}{}{130}{re -5}
+{105}{Non avete esperienza, ma suppongo di poter trovare il modo di pagarvi 50 monete d'oro per il lavoro.}{Non avete esperienza, ma suppongo di poter trovare il modo di pagarvi 50 monete d'oro per il lavoro.}{}{}{}{lf1 1, qu1032 1}
+{106}{Fatto.}{}{5}{}{120}{qu1032 2, lf2 1}
+{107}{È quello il suo stipendio? Insomma, sto pur sempre facendo il suo lavoro...}{}{5}{}{130}{re -5}
+{108}{Un'offerta interessante. La prenderò in considerazione. Un'altra cosa...}{}{5}{}{23}{}
+{110}{Capisco. L'offerta rimane sempre di 50 monete d'oro. Siamo d'accordo?}{Capisco. L'offerta rimane sempre di 50 monete d'oro. Siamo d'accordo?}{}{}{}{}
+{111}{Fatto.}{}{5}{}{120}{qu1032 2}
+{112}{Forse. Un'altra cosa...}{}{5}{}{23}{}
+{115}{Vi ho già parlato dei ladri e vi ho fatto un'offerta. Volete occuparvene per 50 monete d'oro?}{Vi ho già parlato dei ladri e vi ho fatto un'offerta. Volete occuparvene per 50 monete d'oro?}{}{}{}{}
+{116}{Fatto.}{}{5}{}{120}{qu1032 2}
+{117}{Forse. Un'altra cosa...}{}{5}{}{23}{}
+{120}{Magnifico! Non vedo l'ora di avere notizie del vostro successo! Tornate quando avrete risolto il problema...}{Magnifico! Non vedo l'ora di avere notizie del vostro successo! Tornate quando avrete risolto il problema...}{}{}{}{}
+{121}{Tornerò quando avrò sistemato la faccenda.}{}{5}{}{0}{}
+{125}{Ben fatto! Avevo offerto 50 monete d'oro per il lavoro... ecco a voi!}{Ben fatto! Avevo offerto 50 monete d'oro per il lavoro... ecco a voi!}{}{}{}{$$ 50, qu1032 4, lf30 1}
+{126}{Grazie. Un'ultima piccola curiosità...}{}{5}{}{23}{}
+{127}{La ringrazio. Ora tolgo il disturbo.}{}{5}{}{0}{}
+{130}{Cosa? Mi state insultando? N-n-non ho alcun bisogno di sentire simili cose da g-g-g-gente come voi...}{Cosa? Mi state insultando? N-n-non ho alcun bisogno di sentire simili cose da g-g-g-gente come voi...}{}{}{}{}
+{131}{Siete patetico, una disgrazia per la vostra stella.}{}{5}{}{}{co, fl 135}
+{132}{Scherzavo soltanto, buon uomo. Se li tolgo di mezzo, qual è la paga?}{}{5}{}{105}{}
+{133}{Ah! Scherzavo soltanto! Chi sono questi degenerati?}{}{5}{}{95}{}
+{134}{E:}{}{5}{}{0}{}
+{135}{V-v-ve ne p-p-p-pentirete di averlo detto! D-d-d-difendetevi!}{V-v-ve ne p-p-p-pentirete di averlo detto! D-d-d-difendetevi!}{}{}{}{}
+{140}{La vecchia Bessie si trova appena a ovest della città, e poi un po' a nord. La gente non ci va più molto spesso... gli abitanti di Tristi Colline sono sempre stati un po' superstiziosi riguardo alla vecchia Bessie...}{La vecchia Bessie si trova appena a ovest della città, e poi un po' a nord. La gente non ci va più molto spesso... gli abitanti di Tristi Colline sono sempre stati un po' superstiziosi riguardo alla vecchia Bessie...}{}{}{}{}
+{141}{E perché mai? Chi era esattamente Bessie Toone?}{}{5}{}{150}{}
+{142}{Chi possiede la miniera da queste parti?}{}{5}{}{160}{}
+{143}{E:}{}{5}{}{0}{}
+{150}{Bessie Toone? Era una vecchia che viveva qui in città. Possedeva la miniera d'argento. Una vecchietta davvero bizzarra...}{Bessie Toone? Era una vecchia che viveva qui in città. Possedeva la miniera d'argento. Una vecchietta davvero bizzarra...}{}{}{}{}
+{151}{Strano? In che senso?}{}{5}{}{153}{}
+{153}{Beh, la gente dice che non dormiva mai e che preparava pasticci di carne coi toporagni... le solite chiacchiere di paese. Qualcuno giura che al vecchio Zeph Yeats siano spuntate le bolle sul fondoschiena dopo essersi seduto sul suo divano...}{Beh, la gente dice che non dormiva mai e che preparava pasticci di carne coi toporagni... le solite chiacchiere di paese. Qualcuno giura che al vecchio Zeph Yeats siano spuntate le bolle sul fondoschiena dopo essersi seduto sul suo divano...}{}{}{}{}
+{154}{Ho capito l'antifona. È tutto?}{}{5}{}{156}{}
+{156}{No. Quando la miniera iniziò a esaurirsi, immagino che abbia proprio perso il lume della ragione. Un giorno salì lassù, licenziò tutti i minatori e si addentrò nei cunicoli. Si dice che non sia mai più stata vista...}{No. Quando la miniera iniziò a esaurirsi, immagino che abbia proprio perso il lume della ragione. Un giorno salì lassù, licenziò tutti i minatori e si addentrò nei cunicoli. Si dice che non sia mai più stata vista...}{}{}{}{gf2574 1}
+{157}{È un po' bizzarro. Chi possiede la miniera adesso?}{}{5}{}{160}{}
+{158}{E:}{}{5}{}{0}{}
+{160}{Non ne sono certo... suppongo che ora appartenga a suo figlio, Percival Toone.}{Non ne sono certo... suppongo che ora appartenga a suo figlio, Percival Toone.}{}{}{}{}
+{161}{La ringrazio. Posso farle ancora qualche domanda?}{}{5}{}{35}{}
+{162}{Dove vive questo Percival Toone?}{}{5}{}{520}{}
+{164}{E:}{}{5}{}{0}{}
+{165}{Buon Dio! Intendete l'IFS Zephyr? Mi pareva di aver udito qualcosa nella notte... dov'è successo?}{Buon Dio! Intendete l'IFS Zephyr? Mi pareva di aver udito qualcosa nella notte... dov'è successo?}{}{}{}{}
+{166}{Proprio su per la collina. Le consiglierei di portare con sé il medico legale.}{}{5}{}{225}{}
+{167}{Ehm... di là... [Indichi col dito.]}{}{-4}{}{225}{}
+{175}{Hmmm. Mi sembra piuttosto raffinato. Non sono la persona giusta a cui chiedere. Potreste provare da Ristezze l'Importatore... ha una bottega in città.}{Hmmm. Mi sembra piuttosto raffinato. Non sono la persona giusta a cui chiedere. Potreste provare da Ristezze l'Importatore... ha una bottega in città.}{}{}{}{ru 2030}
+{176}{Grazie. Potrei farle qualche altra domanda?}{}{5}{}{35}{}
+{177}{E:}{}{5}{}{0}{}
+{185}{Strana faccenda, quella. Appartiene ai fanatici religiosi del posto... un gruppo chiamato Panarii. Pare che credano che qui intorno stia per succedere qualcosa di strano, quindi vanno sempre lassù ad aspettarlo.}{Strana faccenda, quella. Appartiene ai fanatici religiosi del posto... un gruppo chiamato Panarii. Pare che credano che qui intorno stia per succedere qualcosa di strano, quindi vanno sempre lassù ad aspettarlo.}{}{}{}{}
+{186}{Un dirigibile che precipita avvolto dalle fiamme potrebbe contare?}{}{5}{lf3 0}{165}{gf2342 1, lf3 1}
+{187}{In cosa credono esattamente questi Panarii?}{}{5}{pa 6409}{190}{}
+{188}{In cosa credono esattamente questi Panarii?}{}{5}{pa -6409}{195}{}
+{189}{E:}{}{1}{}{0}{}
+{190}{[Fissa Virgil, sembrando notarlo per la prima volta.] Penso che il vostro compagno panarii lì presente ne sappia molto di più in merito. Perché non chiedete a lui?}{[Fissa Virgil, sembrando notarlo per la prima volta.] Penso che il vostro compagno panarii lì presente ne sappia molto di più in merito. Perché non chiedete a lui?}{}{}{}{}
+{191}{Grazie. Potrei farle qualche altra domanda?}{}{5}{}{35}{}
+{192}{Lo farò. Buona giornata.}{}{5}{}{0}{}
+{195}{Strana gente, quei Panarii. Credono a ogni sorta di cose... divinità elfiche e roba simile. Personalmente non ne so granché.}{Strana gente, quei Panarii. Credono a ogni sorta di cose... divinità elfiche e roba simile. Personalmente non ne so granché.}{}{}{}{}
+{197}{Hanno per caso un tempio da queste parti?}{}{5}{}{215}{}
+{198}{E:}{}{5}{}{}{}
+{215}{Non uno ufficiale, ormai. Avrete forse notato un grande tempio entrando in città, ma qui a Tristi Colline funge da Municipio. Un tempo potrebbe essere stato un tempio Panarii, ma nessuno da queste parti ricorda quando...}{Non uno ufficiale, ormai. Avrete forse notato un grande tempio entrando in città, ma qui a Tristi Colline funge da Municipio. Un tempo potrebbe essere stato un tempio Panarii, ma nessuno da queste parti ricorda quando...}{}{}{}{}
+{216}{Interessante. Solo qualche altra domanda...}{}{5}{}{35}{}
+{217}{E:}{}{5}{}{0}{}
+{225}{Oh no! E il chirurgo locale? Ci sono altri superstiti?}{Oh no! E il chirurgo locale? Ci sono altri superstiti?}{}{}{}{}
+{226}{No. Sembra che la sorte abbia favorito soltanto me.}{}{5}{}{230}{gf1005 1}
+{227}{Ehm... forse. Dovrà controllare il luogo di persona.}{}{5}{}{235}{}
+{228}{Già... solo io vivo...}{}{-4}{}{230}{gf1005 1}
+{229}{Io non sa... forse TU devi guardare...}{}{-4}{}{235}{}
+{230}{Siete davvero un uomo fortunato. E siete venuto dall'uomo giusto! Essendo il connestabile del posto, spetterà a me intervenire! Dovremo mandare una squadra lassù il prima possibile!}{Siete davvero un uomo fortunato. E siete venuto dall'uomo giusto! Essendo il connestabile del posto, spetterà a me intervenire! Dovremo mandare una squadra lassù il prima possibile!}{}{}{}{}
+{231}{Sì, sì... avrei comunque qualche altra domanda...}{}{5}{}{35}{}
+{233}{Ehm... va bene. Io non tanto furbo... io serve aiuto...}{}{-4}{}{306}{}
+{234}{E:}{}{-4}{}{0}{}
+{235}{Certamente, certamente... subito! E vi siete rivolti all'uomo giusto! Essendo il connestabile del luogo, spetterà a me agire! Chiamerò i volontari immediatamente!}{Certamente, certamente... subito! E vi siete rivolti all'uomo giusto! Essendo il connestabile del luogo, spetterà a me agire! Chiamerò i volontari immediatamente!}{}{}{}{}
+{236}{Buona idea. Ancora una o due domande...}{}{5}{}{35}{}
+{238}{Ehm... va bene. Io non tanto furbo... io serve aiuto...}{}{-4}{}{306}{}
+{239}{E:}{}{-4}{}{0}{}
+{240}{Sangue e cenere! Certamente, dovremo mandare lassù dei volontari seduta stante!}{Sangue e cenere! Certamente, dovremo mandare lassù dei volontari seduta stante!}{}{}{}{}
+{241}{Sì, sì... avrei comunque qualche altra domanda...}{}{5}{}{35}{}
+{242}{E:}{}{5}{}{0}{}
+{245}{Sì, in effetti stiamo avendo un piccolo problema con quel vecchio arnese. Sembra che qualcuno l'abbia messo fuori uso, distruggendo uno dei componenti essenziali. Un ingranaggio, per l'esattezza. Se qualcuno riuscisse a trovare un pezzo di ricambio...}{Sì, in effetti stiamo avendo un piccolo problema con quel vecchio arnese. Sembra che qualcuno l'abbia messo fuori uso, distruggendo uno dei componenti essenziali. Un ingranaggio, per l'esattezza. Se qualcuno riuscisse a trovare un pezzo di ricambio...}{}{}{}{qu1035 1}
+{246}{Potrei essere in grado di occuparmene io per lei.}{}{5}{ni 5605}{250}{}
+{247}{Potrebbe essere questo il pezzo? [Mostragli il Vecchio Ingranaggio.]}{}{5}{in 5605}{265}{}
+{248}{È molto triste. Buona fortuna!}{}{5}{}{0}{}
+{250}{Splendido! Ve ne sarei davvero grato... l'intera città ne risente se non è in funzione. Se avrete successo, vi darò 100 monete d'oro dalle casse comunali.}{Splendido! Ve ne sarei davvero grato... l'intera città ne risente se non è in funzione. Se avrete successo, vi darò 100 monete d'oro dalle casse comunali.}{}{}{}{lf4 1}
+{251}{Fatto.}{}{5}{}{260}{qu1035 2}
+{252}{Hmmm. Una possibilità concreta. Oh... un'altra cosa...}{}{5}{}{23}{}
+{253}{E:}{}{1}{}{0}{}
+{255}{Ne sono davvero lieto. L'offerta rimane di 100 monete d'oro. Accettate l'incarico?}{Ne sono davvero lieto. L'offerta rimane di 100 monete d'oro. Accettate l'incarico?}{}{}{}{}
+{256}{Sì, risolverò la questione.}{}{5}{}{260}{qu1035 2}
+{257}{Dovrò farle sapere più tardi al riguardo. Un'altra cosa...}{}{5}{}{23}{}
+{258}{E:}{}{1}{}{0}{}
+{260}{Attenderò vostre notizie al riguardo. I miei ringraziamenti...}{Attenderò vostre notizie al riguardo. I miei ringraziamenti...}{}{}{}{}
+{261}{Certamente. Una piccola cosa...}{}{5}{}{23}{}
+{262}{E:}{}{1}{}{0}{}
+{265}{Santo cielo, è proprio il componente che stavamo cercando! Ho offerto 100 monete d'oro per averlo... la cosa vi interessa?}{Santo cielo, è proprio il componente che stavamo cercando! Ho offerto 100 monete d'oro per averlo... la cosa vi interessa?}{}{}{}{}
+{266}{Affare fatto!}{}{5}{}{290}{}
+{267}{Credo che valga un po' di più...}{}{5}{}{270}{}
+{270}{Capisco. A quanto stavate pensando?}{Capisco. A quanto stavate pensando?}{}{}{}{}
+{271}{Credo che valga almeno 110.}{}{5}{ha 5}{278}{}
+{272}{Credo che valga almeno 110.}{}{5}{ha -4}{287}{}
+{273}{Non potrei separarmene per meno di 120.}{}{5}{ha 6}{281}{}
+{274}{Non potrei separarmene per meno di 120.}{}{5}{ha -5}{287}{}
+{275}{Senza questo ne soffrono TUTTI. 130 e non un soldo di meno.}{}{5}{ha 7}{284}{}
+{276}{Senza questo ne soffrono TUTTI. 130 e non un soldo di meno.}{}{5}{ha -6}{287}{}
+{278}{Hmmm. È una merce rara. Affare fatto!}{Hmmm. È una merce rara. Affare fatto!}{}{}{}{in 5605, $$ 110, qu1035 4}
+{279}{La ringrazio. Solo un'ultima cosa...}{}{5}{}{23}{}
+{280}{E:}{}{5}{}{0}{}
+{281}{Siete proprio un abile negoziante! Affare fatto!}{Siete proprio un abile negoziante! Affare fatto!}{}{}{}{in 5605, $$ 120, qu1035 4}
+{282}{La ringrazio. Solo un'ultima cosa...}{}{5}{}{23}{}
+{283}{E:}{}{5}{}{0}{}
+{284}{È piuttosto salato... ma... avete esposto ottime ragioni per quel prezzo. Affare fatto!}{È piuttosto salato... ma... avete esposto ottime ragioni per quel prezzo. Affare fatto!}{}{}{}{in 5605, $$ 130, qu1035 4}
+{285}{La ringrazio. Solo un'ultima cosa...}{}{5}{}{23}{}
+{286}{E:}{}{5}{}{0}{}
+{287}{Sono irremovibile sul prezzo. 100 monete d'oro.}{Sono irremovibile sul prezzo. 100 monete d'oro.}{}{}{}{lf5 1}
+{288}{D'accordo.}{}{5}{}{290}{}
+{289}{Direi proprio di no. Buona giornata, signore.}{}{5}{}{0}{}
+{290}{E siano 100 monete d'oro! Ecco il vostro compenso.}{E siano 100 monete d'oro! Ecco il vostro compenso.}{}{}{}{in 5605, $$ 100, qu1035 4}
+{291}{Grazie. Avrei alcune domande, se non le dispiace...}{}{5}{}{23}{}
+{292}{E:}{}{5}{}{0}{}
+{294}{Ah... certo. COSA SERVE A TE?}{Ah... certo. COSA SERVE A TE?}{}{}{}{}
+{295}{Io tolto uomini da ponte! Voglio soldi!}{}{-4}{gf1016 1, qb1032 2}{350}{}
+{296}{Io trovato cosa bella! (Vecchio Ingranaggio)}{}{-4}{in 5605, qu1035 0, gf1017 1}{373}{}
+{297}{Io trovato in-gra-nag-gio di metallo...}{}{-4}{qu1035 2, in 5605, gf1017 1}{373}{}
+{298}{Io serve soldi!}{}{-4}{qu1032 0, qu1035 0}{321}{}
+{299}{Io serve tanti altri soldi.}{}{-4}{qa1032 4, qu1035 0, ni 5605, lf6 0, gf1017 1}{359}{}
+{300}{Ehi! Poliziotto! Uomini cattivi su ponte!}{}{-4}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{321}{}
+{301}{Tu sai dove Ta-r-ran-t?}{}{-4}{gf1100 1, lf7 0}{420}{lf7 1, mm 21}
+{302}{Due persone mortite sceme dentro locanda!}{}{-4}{gf2524 1, lf25 0}{490}{lf25 1}
+{303}{Tizio puzzone vuole io ruba banca per lui!}{}{-4}{qa1059 1, qb1059 2}{500}{}
+{304}{Giungla Jim vuole io rompe motore.}{}{-4}{qa1034 1, qb1034 2, lf27 0}{460}{gf2525 1, lf27 1}
+{305}{Io vuole andare giocare. Ciao ciao.}{}{-4}{}{0}{}
+{306}{Capisco. Cercherò di usare parole molto piccole...}{Capisco. Cercherò di usare parole molto piccole...}{}{}{}{}
+{307}{Pic-co-le?}{}{-4}{}{311}{}
+{308}{Io non piace tu. Tu faccia buffa.}{}{-4}{}{330}{re -10}
+{309}{Tempo di andare.}{}{-4}{}{0}{}
+{311}{Che peccato. Come posso dirlo nel modo più semplice? QUESTA È TRISTI COLLINE...}{Che peccato. Come posso dirlo nel modo più semplice? QUESTA È TRISTI COLLINE...}{}{}{}{}
+{312}{Ehhh... già...}{}{-4}{}{316}{}
+{313}{Tu puzzi.}{}{-4}{}{334}{re -10}
+{314}{Devo andare via.}{}{-4}{}{0}{}
+{316}{NOI ABBIAMO NEGOZI PER COMPRARE COSE. UN DOTTORE PER CURARE TE...}{NOI ABBIAMO NEGOZI PER COMPRARE COSE. UN DOTTORE PER CURARE TE...}{}{}{}{}
+{317}{Ochei-dochei.}{}{-4}{}{321}{}
+{318}{Poliziotto brutto.}{}{-4}{}{338}{re -10}
+{319}{Ciao ciao.}{}{-4}{}{0}{}
+{321}{Hmmm. Questo tizio non è molto sveglio... forse può aiutarci. Ehm... ascolta. UOMINI CATTIVI SU PONTE. TU MANDA VIA LORO, IO DÀ SOLDI A TE. Capito?}{Hmmm. Questa ragazza non è molto sveglia... forse può aiutarci. Ehm... ascolta. UOMINI CATTIVI SU PONTE. TU MANDA VIA LORO, IO DÀ SOLDI A TE. Capito?}{}{}{}{}
+{322}{Soldi! Tanti, tanti! Quanti?}{}{-4}{}{326}{}
+{323}{Tu noioso. Io andare via.}{}{-4}{}{0}{}
+{326}{Sì, sì... tanti! Io dà a te ben 25 monete d'oro!}{Sì, sì... tanti! Io dà a te ben 25 monete d'oro!}{}{}{}{}
+{327}{Urrà! Io mandato via uomini!}{}{-4}{}{347}{qu1032 2}
+{328}{No. Io non va. Voglio andare.}{}{-4}{}{0}{}
+{330}{Cosa? Essere insultato da una mente tanto meschina? La mia sopportazione ha un limite...}{Cosa? Essere insultato da una mente tanto meschina? La mia sopportazione ha un limite...}{}{}{}{}
+{331}{Io scusa. Io ascolta adesso...}{}{-4}{}{311}{}
+{332}{Tu sembra scimmia con faccia rossa! Ah ah!}{}{-4}{}{}{co, fl 345}
+{334}{Avete perso il senno? Riuscite a malapena a formulare una frase di senso compiuto! Tenete a freno la lingua...!}{Avete perso il senno? Riuscite a malapena a formulare una frase di senso compiuto! Tenete a freno la lingua...!}{}{}{}{}
+{335}{Io scusa. Io ascolta adesso...}{}{-4}{}{316}{}
+{336}{Io sentito anche tua moglie puzza...}{}{-4}{}{}{co, fl 345}
+{338}{Incosciente! Avete il coraggio di lanciare insulti nel VOSTRO stato mentale? Vi consiglio di non aggiungere altro!}{Incosciente! Avete il coraggio di lanciare insulti nel VOSTRO stato mentale? Vi consiglio di non aggiungere altro!}{}{}{}{}
+{339}{Io scusa. Io ascolta adesso...}{}{-4}{}{321}{}
+{340}{AH AH! Uomo buffo fa suoni buffi! Suoni scemi!}{}{-4}{}{}{co, fl 345}
+{345}{Basta con i vostri vaneggiamenti! La mia pazienza ha un limite! Difendetevi, buffone!}{Basta con i vostri vaneggiamenti! La mia pazienza ha un limite! Difendetevi, buffone!}{}{}{}{}
+{347}{BENE! TROVA ME QUANDO FINITO! (Questo tipo è impagabile...!)}{BENE! TROVA ME QUANDO FINITO! (Questo tipo è impagabile...!)}{}{}{}{}
+{348}{Io farà, poliziotto!}{}{-4}{}{0}{}
+{350}{LAVORO MOLTO BUONO! ECCO A TE...}{LAVORO MOLTO BUONO! ECCO A TE...}{}{}{}{$$ 25, qu1032 4}
+{351}{Già!}{}{-4}{}{354}{}
+{352}{Io stanco. Forse torna più tardi.}{}{-4}{}{0}{}
+{354}{TU BRAVO RAGAZZO! PARLA CON ME DOPO... FORSE HA ALTRE COSE CHE PUOI FARE PER SOLDI! (Spremeremo questo qui finché ce n'è...)}{TU BRAVA RAGAZZA! PARLA CON ME DOPO... FORSE HA ALTRE COSE CHE PUOI FARE PER SOLDI! (Spremeremo questa qui finché ce n'è...)}{}{}{}{}
+{355}{Ochei-dochei.}{}{-4}{}{0}{}
+{356}{Aspetta! Io trovato cosa bella! (Vecchio Ingranaggio)}{}{-4}{in 5605, qu1035 0, gf1017 1}{373}{}
+{359}{D'ACCORDO! SERVE CHE TU TROVA UN INGRANAGGIO DI METALLO! (Non lo capirà mai...)}{D'ACCORDO! SERVE CHE TU TROVA UN INGRANAGGIO DI METALLO! (Non lo capirà mai...)}{}{}{}{}
+{360}{In-graa-naa-ggio?}{}{-4}{}{363}{}
+{361}{Neh. Devo andare.}{}{-4}{}{0}{}
+{363}{(Lo sapevo... ahh... gli mostrerò quello rotto...) ASSOMIGLIA A QUESTO... CAPITO?}{(Lo sapevo... ahh... le mostrerò quello rotto...) ASSOMIGLIA A QUESTO... CAPITO?}{}{}{}{}
+{364}{Quanti soldi?}{}{-4}{}{366}{}
+{365}{Io andare via.}{}{-4}{}{}{}
+{366}{TANTI SOLDI! 50 MONETE D'ORO! UN SACCO DI SOLDI!}{TANTI SOLDI! 50 MONETE D'ORO! UN SACCO DI SOLDI!}{}{}{}{}
+{367}{Sì! SÌ! Soldi, soldi, SOLDI!}{}{-4}{}{369}{qu1035 2, lf6 1}
+{368}{Ehhh... a me non piace. Vado ora.}{}{-4}{}{0}{}
+{369}{SÌ! PORTA INDIETRO QUANDO TU TROVA... CAPITO?}{SÌ! PORTA INDIETRO QUANDO TU TROVA... CAPITO?}{}{}{}{}
+{370}{Ochei-dochei.}{}{-4}{}{0}{}
+{373}{SÌ! NOI CERCAVA PROPRIO QUELLO! ECCO 50 MONETE D'ORO!}{SÌ! NOI CERCAVA PROPRIO QUELLO! ECCO 50 MONETE D'ORO!}{}{}{}{in 5605, $$ 50, qu1035 4}
+{374}{Soldi! Soldi! SÌ!}{}{-4}{}{378}{}
+{375}{No. A me piace in-gra-naa-ggio. Io tiene. Ciao ciao.}{}{-4}{}{0}{}
+{378}{TU MOLTO BRAVO RAGAZZO! DEVE ANDARE! CIAO CIAO! (Incredibile...)}{TU MOLTO BRAVA RAGAZZA! DEVE ANDARE! CIAO CIAO! (Incredibile...)}{}{}{}{}
+{379}{Ciao ciao, poliziotto!}{}{-4}{}{0}{}
+{383}{Oh, siete voi. Qualcuno ha sabotato il ponte inferiore e siete l'unico volto nuovo in giro. Vi consiglio di mantenere le distanze.}{Oh, siete voi. Qualcuno ha sabotato il ponte inferiore e siete l'unico volto nuovo in giro. Vi consiglio di mantenere le distanze.}{}{}{}{}
+{384}{Cosa le fa pensare che sia opera mia?}{}{5}{}{389}{}
+{385}{Non credo proprio che mi piaccia il suo tono, connestabile.}{}{5}{}{394}{re -5}
+{386}{Mi dispiace che la pensi così. Adesso me ne vado.}{}{5}{}{0}{}
+{387}{Eh? Poo-nn--te? Penso io andare adesso.}{}{-4}{}{0}{}
+{389}{Mettiamo delle guardie a sorvegliare i ladri, ed erano tutte sul ponte superiore quando i materiali sono stati distrutti. Non ho prove, ma il sospetto più ovvio ricade proprio su di voi.}{Mettiamo delle guardie a sorvegliare i ladri, ed erano tutte sul ponte superiore quando i materiali sono stati distrutti. Non ho prove, ma il sospetto più ovvio ricade proprio su di voi.}{}{}{}{}
+{390}{Mi punti di nuovo quel dito contro e lo perderà.}{}{5}{}{394}{re -5}
+{391}{È un peccato che la pensi così. Arrivederci.}{}{5}{}{0}{}
+{394}{C-C-C-Credete di potermi s-s-spaventare? Sono un u-u-uomo di l-l-legge...}{C-C-C-Credete di potermi s-s-spaventare? Sono un u-u-uomo di l-l-legge...}{}{}{}{}
+{395}{Siete una lumaca balbuziente. Vostra moglie mi fa più paura.}{}{5}{}{}{co, fl 135}
+{396}{E:}{}{5}{}{0}{}
+{398}{Come connestabile della città ho molta pazienza, ma voi non mi andate proprio a genio...}{Come connestabile della città ho molta pazienza, ma voi non mi andate proprio a genio...}{}{}{}{}
+{399}{Potrei rubarle un momento del suo tempo, buon signore?}{}{5}{}{407}{re +10}
+{400}{Ne ho abbastanza dei suoi sproloqui. Alzi i pugni!}{}{5}{}{}{co, fl 135}
+{403}{Vedo che non c'è modo di farle cambiare idea. Arrivederci.}{}{5}{}{0}{}
+{407}{Non saprei... siete alquanto irritante. Hmmm. [Ti squadra da capo a piedi.] Beh, sembrate conoscere il vostro posto, è un buon segno. Forse c'è speranza per voi, nonostante l'indole degenerata e inferiore che vi ritrovate...}{Non saprei... siete alquanto irritante. Hmmm. [Ti squadra da capo a piedi.] Beh, sembrate conoscere il vostro posto, è un buon segno. Forse c'è speranza per voi, nonostante l'indole degenerata e inferiore che vi ritrovate...}{}{}{}{}
+{408}{Grazie, signore. Apprezzo la sua pazienza nei miei confronti.}{}{5}{}{412}{re +10}
+{409}{Direi che è LEI un fastidio che non posso più tollerare.}{}{5}{}{}{co, fl 135}
+{410}{Mi spiace che veda le cose in questo modo. Tolgo il disturbo.}{}{5}{}{0}{}
+{412}{Cosa volete da me?}{Cosa volete da me?}{}{}{}{}
+{413}{Posso chiederle una cosa?}{}{5}{}{23}{}
+{420}{Ma certo... è una delle più grandi città di Arcanum. Ecco, lasciate che vi mostri... [Segna il punto sulla tua mappa.]}{Ma certo... è una delle più grandi città di Arcanum. Ecco, lasciate che vi mostri... [Segna il punto sulla tua mappa.]}{}{}{}{}
+{421}{Grazie. Potrei farle alcune domande?}{}{5}{}{23}{}
+{422}{Ochei-dochei. Io fa altre domande?}{}{-4}{}{294}{}
+{430}{Che c'è?}{Che c'è?}{}{}{}{}
+{431}{Sono reduce dallo schianto di un dirigibile. Una vicenda davvero raccapricciante.}{}{5}{lf3 0}{165}{gf2342 1, lf3 1}
+{432}{Ci sono due cadaveri nella locanda!}{}{5}{gf2524 1, lf25 0}{440}{lf25 1}
+{433}{Jacob Bens mi ha chiesto di rapinare la banca per lui!}{}{5}{qa1059 1, qb1059 2, lf26 0}{450}{lf26 1}
+{434}{Jongle Dunne vuole che distrugga il suo motore a vapore.}{}{5}{qa1034 1, qb1034 2, lf27 0}{460}{gf2525 1, lf27 1}
+{439}{Niente, davvero. Arrivederci.}{}{5}{}{0}{}
+{440}{[Sembra un po' scosso.] B-b-b-beh, uh, c'è un bel po' di gente randagia da queste parti, uhm, io eh, cerco di non immischiarmi in certe faccende, capite...}{[Sembra un po' scosso.] B-b-b-beh, uh, c'è un bel po' di gente randagia da queste parti, uhm, io eh, cerco di non immischiarmi in certe faccende, capite...}{}{}{}{}
+{441}{Capisco... c'è qualcos'altro di cui devo discutere con lei.}{}{5}{}{430}{}
+{442}{Per essere un connestabile, siete un tantino codardo, non trovate?}{}{5}{}{470}{re-10}
+{443}{K:}{}{1}{}{35}{}
+{449}{E:}{}{1}{}{0}{}
+{450}{Ecco, q-q-q-questa n-n-non è esattamente la mia sfera di competenza... forse dovreste parlarne con Doc Roberts. Lui potrebbe sapere cosa fare... s-s-s-sì, esatto, dovreste parlare con Doc Roberts.}{Ecco, q-q-q-questa n-n-non è esattamente la mia sfera di competenza... forse dovreste parlarne con Doc Roberts. Lui potrebbe sapere cosa fare... s-s-s-sì, esatto, dovreste parlare con Doc Roberts.}{}{}{}{}
+{451}{Capisco... c'è qualcos'altro di cui devo discutere con lei.}{}{5}{}{430}{}
+{452}{Non riesco a credere a quanto lei sia patetico.}{}{5}{}{470}{re-10}
+{453}{K:}{}{1}{}{35}{}
+{459}{E:}{}{1}{}{0}{}
+{460}{Beh, di questo posso occuparmi io! Manderò qualche uomo a fare due chiacchiere con quel mago svitato... magari piazzerò anche delle guardie dentro al vecchio tempio, per buona misura...}{Beh, di questo posso occuparmi io! Manderò qualche uomo a fare due chiacchiere con quel mago svitato... magari piazzerò anche delle guardie dentro al vecchio tempio, per buona misura...}{}{}{}{al+15}
+{461}{C'è qualcos'altro di cui devo discutere con lei.}{}{5}{}{430}{}
+{462}{K:}{}{5}{}{35}{}
+{463}{Va bene. Io dice altra roba a te?}{}{-4}{}{294}{}
+{469}{E:}{}{1}{}{0}{}
+{470}{Cosa? Mi state insultando? N-n-non ho alcun bisogno di sentire simili cose da g-g-g-gente come voi...}{Cosa? Mi state insultando? N-n-non ho alcun bisogno di sentire simili cose da g-g-g-gente come voi...}{}{}{}{}
+{471}{Sì, certo, la prego di scusare la mia scortesia.}{}{5}{}{480}{re+5}
+{472}{No, lei ha bisogno di una bella lezione da parte mia.}{}{5}{}{0}{co, fl 135}
+{479}{E:}{}{1}{}{0}{}
+{480}{V-v-v-va bene, immagino...}{V-v-v-va bene, immagino...}{}{}{}{}
+{481}{C'è qualcos'altro di cui devo discutere con lei.}{}{5}{}{430}{}
+{482}{K:}{}{1}{}{35}{}
+{489}{E:}{}{1}{}{0}{}
+{490}{[Sembra un po' scosso.] B-b-b-beh, uh, c'è un bel po' di gente randagia da queste parti, uhm, io eh, cerco di non immischiarmi in certe faccende, capite... no, immagino di no... IO SONO UN UOMO IMPORTANTE. NON HO TEMPO PER I VOSTRI PROBLEMI.}{[Sembra un po' scosso.] B-b-b-beh, uh, c'è un bel po' di gente randagia da queste parti, uhm, io eh, cerco di non immischiarmi in certe faccende, capite... no, immagino di no... IO SONO UN UOMO IMPORTANTE. NON HO TEMPO PER I VOSTRI PROBLEMI.}{}{}{}{}
+{491}{Va bene. Io dice altra roba a te?}{}{-4}{}{294}{}
+{499}{E:}{}{1}{}{0}{}
+{500}{Ecco, q-q-q-questa n-n-non è esattamente la mia sfera di competenza... forse dovreste parlarne con Doc Roberts. Lui potrebbe sapere cosa fare... s-s-s-sì, esatto, dovreste parlare con Doc Roberts.}{Ecco, q-q-q-questa n-n-non è esattamente la mia sfera di competenza... forse dovreste parlarne con Doc Roberts. Lui potrebbe sapere cosa fare... s-s-s-sì, esatto, dovreste parlare con Doc Roberts.}{}{}{}{}
+{503}{Va bene. Io dice altra roba a te?}{}{1}{}{294}{}
+{509}{E:}{}{1}{}{0}{}
+{515}{[Vi guarda con autentica malizia negli occhi.] Hervor mi ha detto cosa avete fatto. Se avessi avuto un testimone competente, vi avrei sbattuto in cella adesso stesso per aver distrutto il nostro motore a vapore. Per vostra fortuna Hervor non è competente. Vi suggirisco di lasciar stare, cane, prima che trovi un motivo per arrestarvi.}{[Vi guarda con autentica malizia negli occhi.] Hervor mi ha detto cosa avete fatto. Se avessi avuto un testimone competente, vi avrei sbattuto in cella adesso stesso per aver distrutto il nostro motore a vapore. Per vostra fortuna Hervor non è competente. Vi suggirisco di lasciar stare, cane, prima che trovi un motivo per arrestarvi.}{}{}{}{al-10}
+{516}{Se continua a cianciare in quel modo, le strapperò via le labbra.}{}{5}{sk2 10}{394}{re-5}
+{517}{Tu continua cattivo con me, io picchia te.}{}{-4}{sk2 10}{394}{re-5}
+{518}{Se è questo ciò che pensa, allora proseguirò per la mia strada.}{}{5}{}{0}{}
+{519}{Io andare via adesso.}{}{-4}{}{0}{}
+{520}{Oh, vive lassù vicino alla miniera. Non potete sbagliarvi.}{Oh, vive lassù vicino alla miniera. Non potete sbagliarvi.}{}{}{}{}
+{521}{La ringrazio. Posso farle ancora qualche domanda?}{}{5}{}{35}{}
+{529}{E:}{}{1}{}{0}{}
+{530}{Oh... no, io ehm, pensavo, beh, è solo che pensavo che... ehm. Ecco, cosa posso fare per voi, buon signore?}{Oh... no, io ehm, pensavo, beh, è solo che pensavo che... ehm. Ecco, cosa posso fare per voi, mia buona signora?}{}{}{}{}
+{531}{Ho appena subito il più terribile schianto di dirigibile, signore!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{532}{Ci sono dei ladri che bloccano il ponte!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{533}{Potrei chiedervi chi siete, signore?}{}{5}{me 0, re 41}{13}{}
+{534}{Avrei alcune domande...}{}{5}{}{35}{}
+{539}{E:}{}{1}{}{0}{}
+{540}{[Comincia a sudare leggermente.] Sì, certo, vi chiedo scusa signore! Non c'è alcun bisogno di essere scortesi, vero? Non voglio problemi...}{[Comincia a sudare leggermente.] Sì, certo, vi chiedo scusa signora! Non c'è alcun bisogno di essere scortesi, vero? Non voglio problemi...}{}{}{}{}
+{541}{Ho appena subito il più terribile schianto di dirigibile, signore!}{}{5}{me 0, lf3 0}{165}{gf2342 1, lf3 1}
+{542}{Ci sono dei ladri che bloccano il ponte!}{}{5}{me 1, qu1032 0, gf2363 1, gf1015 0, gf1016 0}{75}{}
+{543}{Potrei chiedervi chi siete, signore?}{}{5}{me 0, re 41}{13}{}
+{544}{Avrei alcune domande...}{}{5}{}{35}{}
+{545}{È troppo tardi per questo, cane! Pretendo soddisfazione! [Schiaffeggialo.]}{}{5}{}{0}{co, fl 135}
+{549}{E:}{}{1}{}{0}{}

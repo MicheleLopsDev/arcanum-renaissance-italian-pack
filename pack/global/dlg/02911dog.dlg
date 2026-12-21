@@ -1,0 +1,15 @@
+{1}{Arf!}{Arf!}{}{}{}{ }
+{2}{Spostati.}{}{1}{wa 0}{0}{so }
+{3}{Al piede! [Stai vicino.]}{}{1}{wa 0}{0}{sc }
+{4}{Fermo. [Aspetta.]}{}{1}{wa 0}{0}{wa }
+{5}{Vieni! [Torna al gruppo.]}{}{1}{wa 1}{25}{jo1 20 }
+{6}{Va' via. [Congeda.]}{}{1}{wa 0}{0}{lv, lf1 1 }
+{11}{E:}{}{1}{}{0}{ }
+{12}{Bau! Bau!}{Bau! Bau!}{}{}{}{ }
+{20}{Bau! Bau!}{Bau! Bau!}{}{}{}{ }
+{21}{E:}{}{1}{}{0}{ }
+{25}{Grrrr.}{Grrrr.}{}{}{}{lf1 1 }
+{26}{E:}{}{1}{}{0}{ }
+{30}{Bau! Bau!}{Bau! Bau!}{}{}{}{ }
+{31}{Vieni! [Torna al gruppo.]}{}{1}{}{25}{jo 1 20}
+{39}{E:}{}{1}{}{0}{ }

@@ -1,0 +1,22 @@
+{1}{Credo che abbiate la casa sbagliata, signore. Forse fareste meglio ad andavene.}{Credo che abbiate la casa sbagliata, signora. Forse fareste meglio ad andavene.}{}{}{}{}
+{2}{Mi è stato dato un biglietto con questo indirizzo...}{}{5}{gf2112 1}{10}{}
+{3}{Sono qui per il dipinto...}{}{5}{ru2148}{20}{}
+{4}{Sono qui per il dipinto...}{}{5}{ru-2148, ru2197}{20}{}
+{5}{Mi dispiace molto. Non vi disturberò più. Buona giornata.}{}{5}{}{0}{}
+{6}{Uh... io portare biglietto qui...}{}{-4}{gf2112 1}{10}{}
+{7}{E:}{}{-4}{}{0}{}
+{10}{[Il mezzorco vi sovrasta, fissandovi in cagnesco.] Ah sì? E che affari hai a venire qui con questa roba?}{[Il mezzorco vi sovrasta, fissandovi in cagnesco.] Ah sì? E che affari hai a venire qui con questa roba?}{}{}{}{}
+{11}{Uh... non ne sono affatto sicuro. Forse potreste dirmelo voi?}{}{5}{}{}{co, fl 16}
+{12}{Sono qui per il dipinto...}{}{5}{ru2148}{20}{}
+{13}{Sono qui per il dipinto...}{}{5}{ru-2148, ru2197}{20}{}
+{14}{Sono qui per il dipinto...}{}{5}{ru-2148, ru-2197, gf2111 1}{20}{}
+{15}{Uh... io non so... di' tu!}{}{-4}{}{}{co, fl 16}
+{16}{Risposta sbagliata. Ora tu muori...}{Risposta sbagliata. Ora tu muori...}{}{}{}{}
+{20}{[Il mezzorco sembra incerto. Balbetta...] Co... che...? Cioè, pensavo... chi sei? Come fai a sapere del dipinto?}{[Il mezzorco sembra incerto. Balbetta...] Co... che...? Cioè, pensavo... chi sei? Come fai a sapere del dipinto?}{}{}{}{}
+{21}{Rilassati, amico. Mi manda Rorry Limes...}{}{5}{ru2148}{25}{}
+{22}{Rilassati, amico. Mi manda Rorry Limes...}{}{5}{ru-2148, gf2111 1, gf2112 1}{25}{}
+{23}{L'ho letto sul giornale. Pensavo solo di fare un salto...}{}{5}{gf2110 1}{}{co, fl 16}
+{24}{E:}{}{5}{}{}{co, fl 16}
+{25}{[Sembra sollevato.] Giusto. Bene, allora. Ti manda Rorry. Ecco... prendi questo. [Ti porge una chiave.] È sul retro, laggiù...}{[Sembra sollevato.] Giusto. Bene, allora. Ti manda Rorry. Ecco... prendi questo. [Ti porge una chiave.] È sul retro, laggiù...}{}{}{}{in -4408, lf1 1}
+{26}{Certamente. Grazie mille...}{}{5}{}{0}{}
+{27}{Porta i miei saluti a Rorry...}{Porta i miei saluti a Rorry...}{}{}{}{}

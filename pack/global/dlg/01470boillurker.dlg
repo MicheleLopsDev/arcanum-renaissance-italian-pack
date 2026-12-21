@@ -1,0 +1,66 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Cosa potete dirmi sul Budello?}{}{5}{re 41, lf1 0}{14}{lf1 1}
+{3}{Cos'è Budello?}{}{-4}{re41, lf1 0}{14}{lf1 1}
+{4}{Me spiace.}{}{-4}{re-40}{43}{re+10}
+{5}{Mi parlavate di opportunità?}{}{5}{lf1 1, lf5 0}{24}{}
+{6}{La prego, Le chiedo perdono, signore.}{}{5}{re-40, ch-13}{53}{re+10}
+{7}{Come prego?}{}{5}{re-40, ch14}{100}{re+15}
+{8}{Ho deciso di unirmi al Clan Maug.}{}{5}{lf5 1}{33}{}
+{9}{Io unisco con voi.}{}{-4}{lf1 1}{33}{}
+{10}{Ho ucciso uomini solo per avermi rivolto simili toni.}{}{5}{re-40, sk2 15}{60}{}
+{11}{Ho ucciso uomini solo per avermi rivolto simili toni.}{}{5}{re-40, sk13 15, sk2 -14}{60}{}
+{12}{Ho ucciso uomini solo per avermi rivolto simili toni.}{}{5}{re-40, sk13 -14, sk2 -14}{70}{re-10}
+{13}{E:}{}{1}{}{0}{}
+{14}{Il Budello è un luogo di grandi opportunità per chi sa il fatto suo, sì. Voi, signore, siete un uomo fortunato ad aver scelto di parlare con me anziché con qualche altro reietto qui attorno. [Lancia un'occhiata diffidente attraverso il bancone.]}{Il Budello è un luogo di grandi opportunità per chi sa il fatto suo, sì. Voi, signora, siete fortunata ad aver scelto di parlare con me anziché con qualche altro reietto qui attorno. [Lancia un'occhiata diffidente attraverso il bancone.]}{}{}{}{}
+{15}{Che cosa intendete dire, signore?}{}{5}{}{24}{}
+{16}{Eh?}{}{-4}{}{24}{}
+{17}{La vostra puzza mi fa dubitare della mia fortuna, a dire il vero.}{}{5}{ch15}{110}{}
+{18}{La vostra puzza mi fa dubitare della mia fortuna, a dire il vero.}{}{5}{ch-14}{70}{}
+{22}{E:}{}{-4}{}{0}{}
+{23}{Ne sono certo, ma devo andare. Buona giornata.}{}{5}{}{0}{}
+{24}{Noi del Clan Maug gestiamo il Budello. Fareste bene a unirvi a noi. Vi interessa?}{Noi del Clan Maug gestiamo il Budello. Fareste bene a unirvi a noi. Vi interessa?}{}{}{}{}
+{25}{Può darsi.}{}{5}{}{33}{}
+{26}{Urgh?}{}{-4}{}{33}{}
+{27}{Non vorrei prendere una decisione avventata. Tornerò.}{}{5}{}{0}{lf5 1}
+{28}{No.}{}{-4}{}{0}{lf5 1}
+{33}{Dovete parlare con Muggs laggiù, allora. [Indica un nano ben vestito che si trova lì vicino.] Ha sempre un lavoro per chi spera di dimostrare il proprio valore al Clan Maug.}{Dovete parlare con Muggs laggiù, allora. [Indica un nano ben vestito che si trova lì vicino.] Ha sempre un lavoro per chi spera di dimostrare il proprio valore al Clan Maug.}{}{}{}{gf2169 1, ru2136}
+{34}{Farò così. Addio.}{}{5}{}{0}{}
+{35}{Hurgh.}{}{-4}{}{0}{}
+{43}{Immagino non ci possiate fare nulla, visto che siete un idiota e tutto il resto.}{Immagino non ci possiate fare nulla, visto che siete un idiota e tutto il resto.}{}{}{}{}
+{44}{Va bene. Tu avere lavoro?}{}{-4}{}{14}{}
+{45}{Ergh.}{}{-4}{}{0}{}
+{53}{Perché dovrei?}{Perché dovrei?}{}{}{}{}
+{54}{Perché ho ucciso uomini per molto meno.}{}{5}{sk2 15, sk13 15}{60}{}
+{55}{Perché ho ucciso uomini per molto meno.}{}{5}{sk13 15, sk2 -14}{60}{}
+{56}{Spero solo che la vostra gentilezza vi permetta di farlo.}{}{5}{}{80}{re+5}
+{57}{Perché ho ucciso uomini per molto meno.}{}{5}{sk13 -14, sk2 -14}{70}{re-10}
+{58}{Perché ho ucciso uomini per molto meno.}{}{5}{sk13 -14, sk2 15}{60}{}
+{59}{Mi dispiace che la pensiate così. Buona giornata.}{}{5}{}{0}{}
+{60}{Va bene, va bene, non voglio mettermi contro uno come voi. Era solo un piccolo scherzo, ecco tutto.}{Va bene, va bene, non voglio mettermi contro uno come voi. Era solo un piccolo scherzo, ecco tutto.}{}{}{}{}
+{61}{Cosa potete dirmi sul Budello?}{}{5}{lf1 0}{14}{lf1 1}
+{62}{È troppo tardi per questo. Preparatevi a un dolore immenso, seguito dalla morte.}{}{5}{}{0}{fl 109 ,co}
+{63}{Ho deciso di unirmi al Clan Maug.}{}{5}{lf1 1}{33}{}
+{70}{Fuori dai piedi prima che vi tagli le orecchie e vi costringa a mangiarle, sciocco.}{Fuori dai piedi prima che vi tagli le orecchie e vi costringa a mangiarle, sciocco.}{}{}{}{}
+{71}{Stavo semplicemente mettendo alla prova la vostra risolutezza. Vi chiedo perdono.}{}{5}{ch13}{90}{re+10}
+{72}{Vi prego di perdonarmi. So di non essere nulla in confronto a voi.}{}{5}{}{80}{re+5}
+{73}{Chiedo scusa se ho sporcato di sangue le vostre scarpe, ma la morte è disordinata.}{}{5}{}{0}{fl 109 ,co}
+{79}{Non ho bisogno di questi insulti. Buona giornata.}{}{5}{}{0}{}
+{80}{Suppongo che qualcuno della mia classe dovrebbe perdonare chi abita nella spazzatura, proprio come voi.}{Suppongo che qualcuno della mia classe dovrebbe perdonare chi abita nella spazzatura, proprio come voi.}{}{}{}{}
+{81}{Grazie. Cosa potete dirmi sul Budello?}{}{5}{lf1 0}{14}{lf1 1}
+{82}{È troppo tardi per questo. Preparatevi a un dolore immenso, seguito dalla morte.}{}{5}{}{0}{fl 109 ,co}
+{83}{Ho deciso di unirmi al Clan Maug.}{}{5}{lf5 1}{33}{}
+{84}{Parlavate di opportunità?}{}{5}{lf1 1, lf5 0}{24}{}
+{89}{Non ho bisogno di questi insulti. Buona giornata.}{}{5}{}{0}{}
+{90}{Ma certo, lo sapevo. Eh, eh. Stavo solo scherzando con quella battuta sull'"orecchio", capite.}{Ma certo, lo sapevo. Eh, eh. Stavo solo scherzando con quella battuta sull'"orecchio", capite.}{}{}{}{}
+{91}{Cosa potete dirmi sul Budello?}{}{5}{lf1 0}{14}{lf1 1}
+{92}{È troppo tardi per questo. Preparatevi a un dolore immenso, seguito dalla morte.}{}{5}{}{0}{fl 109 ,co}
+{93}{Ho deciso di unirmi al Clan Maug.}{}{5}{lf1 1}{33}{}
+{100}{Mille scuse, mille scuse, signore. Non avevo idea che foste dell'alta società. In cosa posso esservi utile?}{Mille scuse, mille scuse, signora. Non avevo idea che foste dell'alta società. In cosa posso esservi utile?}{}{}{}{}
+{101}{Cosa potete dirmi sul Budello?}{}{5}{lf1 0}{14}{lf1 1}
+{102}{È troppo tardi per questo. Preparatevi a un dolore immenso, seguito dalla morte.}{}{5}{}{0}{fl 109 ,co}
+{103}{Ho deciso di unirmi al Clan Maug.}{}{5}{lf1 1}{33}{}
+{109}{Avete scelto una morte dolorosa, porco!}{Avete scelto una morte dolorosa, porco!}{}{}{}{}
+{110}{Ah! Il vostro ingegno mi uccide, signore. Ma di certo avrete sentito parlare del Clan Maug.}{Ah! Il vostro ingegno mi uccide, signora. Ma di certo avrete sentito parlare del Clan Maug.}{}{}{}{}
+{111}{Certamente. Chi sono, scusate?}{}{5}{}{24}{}
+{112}{A quanto pare le botte dovranno rimediare dove il mio ingegno ha fallito.}{}{5}{}{0}{fl 109 ,co}
+{120}{Come va, fratello?}{Come va, sorella?}{}{}{}{}

@@ -1,0 +1,15 @@
+{1}{Per tua fortuna mi hai riportato in vita. Non avresti voluto il mio fantasma a perseguitarti, te lo posso assicurare.}{Per tua fortuna mi hai riportato in vita. Non avresti voluto il mio fantasma a perseguitarti, te lo posso assicurare.}{}{1}{}{}
+{2}{Non c'è bisogno che tu mi ringrazi, davvero. Ti uniresti di nuovo a me?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Tu unire.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{  lf30 1}
+{10}{Ti seguirò di nuovo in battaglia.}{Ti seguirò di nuovo in battaglia.}{}{2}{}{}
+{11}{Andiamo, allora.}{}{5}{}{-10}{}
+{12}{Va bene.}{}{-4}{}{-10}{}
+{15}{Lasciami in pace, ora.}{Lasciami in pace, ora.}{}{3}{}{}
+{16}{E:}{}{1}{}{0}{}
+{20}{Aaaaagh! Il dolore! Il dolore... è troppo... ti prego, liberami...}{Aaaaagh! Il dolore! Il dolore... è troppo... ti prego, liberami...}{}{4}{}{}
+{25}{Cosa vuoi adesso?}{Cosa vuoi adesso?}{}{5}{}{}
+{26}{Ti uniresti di nuovo a me?}{}{5}{}{15}{jo 0 10}
+{27}{Tu unire.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{}
+{34}{Per tua fortuna mi hai riportato in vita. Non avresti voluto il mio fantasma a perseguitarti, te lo posso assicurare.}{Per tua fortuna mi hai riportato in vita. Non avresti voluto il mio fantasma a perseguitarti, te lo posso assicurare.}{}{}{}{}

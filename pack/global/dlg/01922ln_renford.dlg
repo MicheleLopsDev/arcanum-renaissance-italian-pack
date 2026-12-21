@@ -1,0 +1,75 @@
+{1}{Perché ci interrompete, stolto?}{Perché ci interrompete, stolto?}{}{}{}{re 30}
+{2}{"Io" sarei lo stolto? Guardatevi... Siete patetici!}{}{5}{}{0}{gf 2392 1, re-10, co, fl 9}
+{3}{Posso offrire il mio aiuto, signori?}{}{5}{}{10}{}
+{4}{Forse posso aiutare...}{}{5}{}{10}{}
+{5}{"Io" scemo? Ah! Guarda tu! Sembri 'stupido!}{}{-4}{}{0}{gf 2392 1, re-10, co, fl 9}
+{6}{Forse io aiuto?}{}{-4}{}{10}{}
+{7}{I:}{}{1}{}{0}{gf 2392 1, re-10, co, fl 9}
+{8}{}{}{}{}{}{}
+{9}{Cosa? Come osate! Forza Tarry! Mostriamo a questa feccia cosa fruttano gli insulti!}{Cosa? Come osate! Forza Tarry! Mostriamo a questa feccia cosa fruttano gli insulti!}{}{}{}{}
+{10}{Aiuto! Non credo possiate rimediare al fatto che il mio socio sia un imbecile! ...anzi, ex socio!}{Aiuto! Non credo possiate rimediare al fatto che il mio socio sia un imbecile! ...anzi, ex socio!}{}{}{}{}
+{11}{Voi due siete soci... Cos'è successo?}{}{5}{}{16}{}
+{12}{Cos'ha mai potuto fare per farvi arrabbiare così?}{}{5}{}{16}{}
+{13}{Che... successo?}{}{-4}{}{16}{}
+{14}{Perché tu arrabbiato?}{}{-4}{}{16}{}
+{15}{}{}{}{}{}{}
+{16}{Cos'è successo? Vi dirò io cos'è successo! Ho scelto il socio in affari sbagliato, ecco cosa! Tutti mi avevano avvertito... Non metterti in affari con un halfling, dicevano... Ti stai solo cercando guai, dicevano...}{Cos'è successo? Vi dirò io cos'è successo! Ho scelto il socio in affari sbagliato, ecco cosa! Tutti mi avevano avvertito... Non metterti in affari con un halfling, dicevano... Ti stai solo cercando guai, dicevano...}{}{}{}{}
+{17}{Suppongo che non abbiate ascoltato?}{}{5}{}{22}{}
+{18}{Non è andata bene?}{}{5}{}{22}{}
+{19}{Tu non ascolta loro?}{}{-4}{}{22}{}
+{20}{Non va bene bene?}{}{-4}{}{22}{}
+{21}{}{}{}{}{}{}
+{22}{Abbiamo lavorato insieme per anni. Avevamo una piccola attività di giardinaggio. Niente di speciale, ma ci pagavamo le spese. Non ho mai lasciato che Tarry si occupasse della contabilità, me ne sono sempre occupato io. Sono stato così stupido a fidarmi di lui per quest'ultima transazione!}{Abbiamo lavorato insieme per anni. Avevamo una piccola attività di giardinaggio. Niente di speciale, ma ci pagavamo le spese. Non ho mai lasciato che Tarry si occupasse della contabilità, me ne sono sempre occupato io. Sono stato così stupido a fidarmi di lui per quest'ultima transazione!}{}{}{}{}
+{23}{Cosa fece?}{}{5}{}{26}{}
+{24}{Cosa lui fatto?}{}{-4}{}{26}{}
+{25}{}{}{}{}{}{}
+{26}{Abbiamo deciso di ritirarci. Così abbiamo messo in vendita la nostra attrezzatura. Non ci è voluto molto a trovare un acquirente, ma io dovevo andare a Tarant per affari... Ho lasciato Tarry con istruzioni "esplicite" su cosa fosse o non fosse un prezzo accettabile!}{Abbiamo deciso di ritirarci. Così abbiamo messo in vendita la nostra attrezzatura. Non ci è voluto molto a trovare un acquirente, ma io dovevo andare a Tarant per affari... Ho lasciato Tarry con istruzioni "esplicite" su cosa fosse o non fosse un prezzo accettabile!}{}{}{}{}
+{27}{Quindi cosa ci ha ricavato?}{}{5}{}{30}{}
+{28}{Cosa lui prende?}{}{-4}{}{30}{}
+{29}{}{}{}{}{}{}
+{30}{FAGIOLI! Ha venduto tutti i nostri attrezzi per 3 fagioli "presumibilmente" magici! All'inizio non ci credevo... Ma ho visto la ricevuta! È vero! Gli attrezzi avrebbero dovuto fruttare almeno 2.000 monete! ...ma "no", non con questo imbecille cianciatore al comando!}{FAGIOLI! Ha venduto tutti i nostri attrezzi per 3 fagioli "presumibilmente" magici! All'inizio non ci credevo... Ma ho visto la ricevuta! È vero! Gli attrezzi avrebbero dovuto fruttare almeno 2.000 monete! ...ma "no", non con questo imbecille cianciatore al comando!}{}{}{}{}
+{31}{Li avete fatti controllare? Per la magia?}{}{5}{}{41}{}
+{32}{[ridacchiando] No, davvero non avreste dovuto lasciarlo al comando...}{}{5}{}{36}{}
+{33}{Tu controlla loro per magia?}{}{-4}{}{41}{}
+{34}{[ridendo] Questo comico! Lui proprio scemo!}{}{-4}{}{36}{}
+{35}{E:}{}{1}{}{0}{gf 2391 0, gf 2392 1}
+{36}{[grondante di sarcasmo] Sono così felice che troviate tutto questo così divertente...}{[grondante di sarcasmo] Sono così felice che troviate tutto questo così divertente...}{}{}{}{}
+{37}{Oh mi dispiace... Li avete almeno fatti controllare?}{}{5}{}{41}{}
+{38}{Mi dispiace. Me ne vado. Vi prego... continuate a insultare lo stolto...}{}{5}{}{0}{ gf 2391 0 , gf 2392 1, fl 54}
+{39}{Io dispiace. Tu controlla fagioli? Loro magici?}{}{-4}{}{41}{}
+{40}{Io dispiace. Io vado. Tu vai sgrida lui ancora... lui scemo!}{}{-4}{}{0}{ gf 2391 0 , gf 2392 1, fl 54}
+{41}{Controllati? Siete pazzi? Chi ha mai sentito parlare di "fagioli" magici? Avreste dovuto sentire le bugie che gli hanno raccontato! ...nella famiglia da generazioni... dotati di grandi poteri... creati da un antico mago! Che sciocchezza!}{Controllati? Siete pazzi? Chi ha mai sentito parlare di "fagioli" magici? Avreste dovuto sentire le bugie che gli hanno raccontato! ...nella famiglia da generazioni... dotati di grandi poteri... creati da un antico mago! Che sciocchezza!}{}{}{}{}
+{42}{E se li comprassi da voi? Accettereste 1.000 monete?}{}{5}{$$1000}{47}{}
+{43}{[ridacchiando] Che storia! Avanti... sgridatelo. Se lo merita!}{}{5}{}{0}{ gf 2391 0 , gf 2392 1, fl 54}
+{44}{Uh... Io compra loro? Io paga 1000 monete.}{}{-4}{$$1000}{47}{}
+{45}{[ridendo] Molto comico! Io dispiace. Va' sgrida lui... Lui proprio scemo!}{}{-4}{}{0}{ gf 2391 0 , gf 2392 1, fl 54}
+{46}{E:}{}{1}{}{0}{gf 2391 0, gf 2392 1}
+{47}{[con espressione sconvolta] Volete "comprarli"? [improvvisamente scosso da risate convulse] Tarry! Ho trovato un idiota più grande di te! Non pensavo fosse possibile... Non potrete essere serio, signore...}{[con espressione sconvolta] Volete "comprarli"? [improvvisamente scosso da risate convulse] Tarry! Ho trovato un idiota più grande di te! Non pensavo fosse possibile... Non potrete essere seria, signora...}{}{}{}{}
+{48}{Sono perfettamente serio. Vi pagherò 1.000 monete per i 3 fagioli.}{}{5}{}{71}{}
+{49}{[leggermente contrariato] Volete le monete o no, vecchio?}{}{5}{}{71}{}
+{50}{Uh... davvero! Io compra! Da' 1000 monete!}{}{-4}{}{71}{}
+{51}{[leggermente contrariato] Io dà monete a te o no, cattivone?}{}{-4}{}{71}{}
+{52}{F:}{}{1}{}{0}{gf 2391 0, gf 2392 1}
+{53}{}{}{}{}{}{}
+{54}{Rimproverare! Farò molto di più! Faresti meglio a correre, vecchio... Ti darò la lezione della tua vita!}{Rimproverare! Farò molto di più! Faresti meglio a correre, vecchio... Ti darò la lezione della tua vita!}{}{}{}{gf 2391 0, gf 2392 1}
+{55}{[lo gnomo vi intercetta mentre cercate di parlare con il suo socio] Non parlateci! Perché ci interrompete? Fatevi i fatti vostri!}{[lo gnomo vi intercetta mentre cercate di parlare con il suo socio] Non parlateci! Perché ci interrompete? Fatevi i fatti vostri!}{}{}{}{re 30}
+{56}{Forse posso aiutare...}{}{5}{}{10}{}
+{57}{Posso offrire il mio aiuto, signori?}{}{5}{}{10}{}
+{58}{Forse io aiuto?}{}{-4}{}{10}{}
+{59}{F:}{}{1}{}{0}{gf 2391 0, gf 2392 1}
+{60}{}{}{}{}{}{}
+{61}{Halfling mezzo scemo!}{Halfling mezzo scemo!}{}{}{}{}
+{62}{Non posso credere che qualcuno possa essere così stupido!}{Non posso credere che qualcuno possa essere così stupido!}{}{}{}{}
+{63}{Levatevi dai miei occhi!}{Levatevi dai miei occhi!}{}{}{}{}
+{64}{Ci hai rovinati!}{Ci hai rovinati!}{}{}{}{}
+{65}{Ci hai mandato in bancarotta!}{Ci hai mandato in bancarotta!}{}{}{}{}
+{66}{Ignorante incompetente!}{Ignorante incompetente!}{}{}{}{}
+{67}{Fagioli! Fagioli! Tutto il nostro lavoro per dei FAGIOLI!}{Fagioli! Fagioli! Tutto il nostro lavoro per dei FAGIOLI!}{}{}{}{}
+{68}{Solo un halfling ignorante si farebbe raggirare da FAGIOLI MAGICI!}{Solo un halfling ignorante si farebbe raggirare da FAGIOLI MAGICI!}{}{}{}{}
+{69}{Hai regalato tutto! Tutto il nostro lavoro!}{Hai regalato tutto! Tutto il nostro lavoro!}{}{}{}{}
+{70}{Allocco ottuso!}{Allocco ottuso!}{}{}{}{}
+{71}{[ridendo ancora] Oh! Siete incredibile! Ebbene! Affare fatto! Ecco! Prendeteli. [vi dà i fagioli e prende le monete da voi]}{[ridendo ancora] Oh! Siete incredibile! Ebbene! Affare fatto! Ecco! Prendeteli. [vi dà i fagioli e prende le monete da voi]}{}{}{}{in-5677, in-5677, in-5677, $$-1000}
+{72}{E:}{}{1}{}{}{fl 73}
+{73}{Forza Tarry... Abbiamo pur sempre un po' di monete... andiamo a festeggiare!}{Forza Tarry... Abbiamo pur sempre un po' di monete... andiamo a festeggiare!}{}{}{}{gf 2392 1}
+{74}{}{}{}{}{}{}
+{75}{}{}{}{}{}{}

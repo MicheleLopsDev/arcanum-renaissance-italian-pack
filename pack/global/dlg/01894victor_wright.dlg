@@ -1,0 +1,183 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve, signore. Posso chiederle il suo nome?}{}{5}{lf1 0, re 41}{25}{}
+{3}{È stato davvero scortese. Volevo soltanto sapere il suo nome.}{}{5}{lf1 0, re -40}{25}{}
+{4}{L'ho offesa in qualche modo, signor Wright?}{}{5}{lf1 1, lf2 0}{43}{}
+{5}{Salve di nuovo, signor Wright. Potrei rubarle ancora un po' del suo tempo?}{}{5}{lf1 1, lf2 1,re 41}{49}{}
+{6}{L'ho offesa in qualche modo, signor Wright?}{}{5}{lf1 1, lf2 1, re -40}{39}{}
+{7}{Penso che consegnerò io quel biglietto per lei.}{}{5}{qu1134 1}{157}{}
+{8}{Non ho ancora consegnato il biglietto...}{}{5}{qu1134 2}{160}{}
+{9}{Ho consegnato il biglietto alla signora Halster.}{}{5}{qu1134 3}{163}{re +5}
+{10}{Le venderò la mia storia, se è ancora interessato...}{}{5}{lf4 1, gf2030 0, lf 8 0}{99}{}
+{11}{Potrei avere una notizia degna di stampa per lei.}{}{5}{gf2030 0, lf3 1, lf 8 0}{77}{}
+{12}{Ehilà, signore. Come vi chiamate?}{}{-4}{lf1 0, re 41}{25}{}
+{13}{Non è stato carino... Volevo solo tuo nome...}{}{-4}{lf1 0, re -40}{25}{}
+{14}{Ciao Sior Rait. Io chiede na cosa?}{}{-4}{lf1 1, lf2 0}{43}{}
+{15}{Ciao Sior Rait. Io chiede na cosa?}{}{-4}{lf1 1, lf2 1,re 41}{49}{}
+{16}{Uhm... quello brutto modo, Sior Rait... Io fatto arrabbiare?}{}{-4}{lf1 1, lf2 1, re -40}{39}{}
+{17}{Io pensa che io porta biglietto per te.}{}{-4}{qu1134 1}{157}{}
+{18}{Io no portato biglietto ancora...}{}{-4}{qu1134 2}{160}{}
+{19}{Io portato biglietto a Siora Halster.}{}{-4}{qu1134 3}{163}{re +5}
+{20}{Io vende storia pallone, se tu vuole...}{}{-4}{lf4 1, gf2030 0, lf 8 0}{99}{}
+{21}{Forse io ha storia per te.}{}{-4}{gf2030 0, lf3 1, lf 8 0}{77}{}
+{22}{Ho le prove di una cospirazione che potrebbe interessarle.}{}{5}{lf1 1, in5247, gf2408 0, lf10 0}{180}{}
+{23}{Volevo parlarle di Sam Longwell!}{}{5}{Gf2408 1, lf10 1}{210}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Sono il signor Wright. Direttore del Tarantian, il miglior giornale di tutto il paese. E lei chi è?}{Sono il signor Wright. Direttore del Tarantian, il miglior giornale di tutto il paese. E lei chi è?}{}{}{}{lf1 1}
+{26}{Mi chiamo @pcname@.}{}{5}{}{49}{lf2 1}
+{27}{La cosa non vi riguarda.}{}{5}{}{30}{re-5}
+{28}{Io chiama @pcname@.}{}{-4}{}{49}{lf2 1}
+{29}{A te no serve...}{}{-4}{}{30}{re-5}
+{30}{Allora fuori dal mio ufficio!}{Allora fuori dal mio ufficio!}{}{}{}{}
+{31}{Mi scusi per la scortesia. Giornata difficile... Mi chiamo @pcname@.}{}{5}{}{34}{re+5, lf2 1}
+{32}{Scusa. Io maleducato. È brutto giorno... Mio nome è @pcname@.}{}{-4}{}{34}{re+5, lf2 1}
+{33}{I:}{}{1}{}{0}{re-3}
+{34}{Ah... capisco. Ne ho qualcuna anch'io di tanto in tanto. Cosa posso fare per te @pcname@?}{Ah... capisco. Ne ho qualcuna anch'io di tanto in tanto. Cosa posso fare per te @pcname@?}{}{}{}{}
+{35}{Ho una domanda...}{}{5}{}{49}{}
+{36}{Io chiedere cosa?}{}{-4}{}{49}{}
+{37}{E:}{}{1}{}{0}{0}
+{38}{Guardie! Guardie!}{Guardie! Guardie!}{}{}{}{}
+{39}{No... No. Mi scusi. Sulle prime non l'avevo riconosciuta, @pcname@.}{No... No. Mi scusi. Sulle prime non l'avevo riconosciuta, @pcname@.}{}{}{}{}
+{40}{Scuse accettate. Ho una domanda...}{}{5}{}{49}{}
+{41}{Uhm... Va bene. Io chiede na cosa...}{}{-4}{}{49}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Non vuole dirmi il suo nome... Non ricordo di averla mai vista da queste parti... e non mi piace parlare con gli sconosciuti.}{Non vuole dirmi il suo nome... Non ricordo di averla mai vista da queste parti... e non mi piace parlare con gli sconosciuti.}{}{}{}{}
+{44}{Mi scusi per la scortesia. Giornata difficile... Mi chiamo @pcname@.}{}{5}{}{34}{re+5, lf2 1}
+{45}{Che ne dice di farsi uccidere da loro?}{}{5}{}{0}{co, fl 38}
+{46}{Scusa. Io maleducato. È brutto giorno... Mio nome è @pcname@.}{}{-4}{}{34}{re+5, lf2 1}
+{47}{Forse a te piacere straniero fare te morto?}{}{-4}{}{0}{co, fl 38}
+{48}{E:}{}{1}{}{0}{}
+{49}{In cosa posso esserle utile?}{In cosa posso esserle utile?}{}{}{}{}
+{50}{Hai un lavoro che potrei svolgere?}{}{5}{qu1134 0}{81}{}
+{51}{R:$0, 1040-1049}{}{5}{ss -6}{63}{}
+{52}{R:$0, 1040-1049}{}{5}{ss 7, ss -13}{63}{}
+{53}{R:$0, 1040-1049}{}{5}{ss 14}{63}{}
+{54}{R:$0, 1040-1049}{}{-4}{ss -6}{63}{}
+{55}{R:$0, 1040-1049}{}{-4}{ss 7 , ss -13}{63}{}
+{56}{R:$0, 1040-1049}{}{-4}{ss 14}{63}{}
+{57}{C'è altro lavoro?}{}{5}{qa1134 4, gf2030 0}{81}{}
+{58}{C'è altro lavoro?}{}{5}{qa1134 4, gf2030 1}{170}{}
+{59}{Tu avere lavoro io fare?}{}{-4}{qu1134 0}{81}{}
+{60}{Altro lavoro per me?}{}{-4}{qa1134 4, gf2030 1}{170}{}
+{61}{Altro lavoro per me?}{}{-4}{qa1134 4, gf2030 0}{81}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{Cos'altro ti serve, @pcname@?}{Cos'altro ti serve, @pcname@?}{}{}{}{}
+{64}{Hai un lavoro che potrei svolgere?}{}{5}{qu1134 0}{81}{}
+{65}{R:$0, 1040-1049}{}{5}{ss -6}{63}{}
+{66}{R:$0, 1040-1049}{}{5}{ss 7 , ss -13}{63}{}
+{67}{R:$0, 1040-1049}{}{5}{ss 14}{63}{}
+{68}{R:$0, 1040-1049}{}{-4}{ss -6}{63}{}
+{69}{R:$0, 1040-1049}{}{-4}{ss 7 , ss -13}{63}{}
+{70}{R:$0, 1040-1049}{}{-4}{ss 14}{63}{}
+{71}{C'è altro lavoro?}{}{5}{qa1134 4, gf2030 0}{81}{}
+{72}{C'è altro lavoro?}{}{5}{qa1134 4, gf2030 1}{170}{}
+{73}{Tu avere lavoro io fare?}{}{-4}{qu1134 0}{81}{}
+{74}{Altro lavoro per me?}{}{-4}{qa1134 4, gf2030 1}{170}{}
+{75}{Altro lavoro per me?}{}{-4}{qa1134 4, gf2030 0}{81}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Beh, questo è il Tarantian. Le notizie sono il nostro mestiere. Paghiamo piuttosto bene per una buona storia. Cos'ha per le mani?}{Beh, questo è il Tarantian. Le notizie sono il nostro mestiere. Paghiamo piuttosto bene per una buona storia. Cos'ha per le mani?}{}{}{}{lf3 1}
+{78}{Beh, sono l'unico superstite dell'IFS Zephyr. Può bastare?}{}{5}{lf 8 0}{87}{}
+{79}{Solo io uscito da schianto pallone. Quella buona notizia?}{}{-4}{lf 8 0}{87}{}
+{80}{F:}{}{1}{}{0}{}
+{81}{Beh, questo è il Tarantian. Le notizie sono il nostro mestiere. La prima cosa che viene in mente quando parla di lavoro sono le notizie. Ha qualche storia degna di nota? Paghiamo piuttosto bene.}{Beh, questo è il Tarantian. Le notizie sono il nostro mestiere. La prima cosa che viene in mente quando parla di lavoro sono le notizie. Ha qualche storia degna di nota? Paghiamo piuttosto bene.}{}{}{}{lf3 1}
+{82}{Beh, sono l'unico superstite dell'IFS Zephyr. Può bastare?}{}{5}{lf 8 0}{87}{}
+{83}{Ehm, no... In realtà stavo cercando piuttosto un impiego manuale.}{}{5}{qb1134 1}{152}{}
+{84}{Solo io uscito da schianto pallone. Quella buona notizia?}{}{-4}{lf 8 0}{87}{}
+{85}{Uhm... no. Io cerca solo lavoro.}{}{-4}{qb1134 1}{152}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{Ma no! LEI? È lei l'unico superstite della tragedia dell'IFS Zephyr? Che manna dal cielo! Devo avere la sua storia! Le pagherò 500 monete, su due piedi, se risponderà alle mie domande.}{Ma no! LEI? È lei l'unico superstite della tragedia dell'IFS Zephyr? Che manna dal cielo! Devo avere la sua storia! Le pagherò 500 monete, su due piedi, se risponderà alle mie domande.}{}{}{}{}
+{88}{500! Hai trovato una storia, signor Wright! Chiedi pure!}{}{5}{lf 8 0}{103}{lf 4 1}
+{89}{Ehm, no grazie. Preferirei evitare tutta questa pubblicità...}{}{5}{lf 8 0}{93}{}
+{90}{500! Tanti spiccioli! Ora racconto storia a te!}{}{-4}{lf 8 0}{103}{lf 4 1}
+{91}{Uhm... no. Io no vuole stare su giornale. Io dispiace.}{}{-4}{lf 8 0}{93}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Oh... Un tipo avido, eh? Beh, suppongo sia accettabile, visto che è l'"unico" superstite e tutto il resto... Posso arrivare fino a 800. Ma è il massimo che posso offrire. Nessuno le darà di più... Nessuno!}{Oh... Un tipo avido, eh? Beh, suppongo sia accettabile, visto che è l'"unico" superstite e tutto il resto... Posso arrivare fino a 800. Ma è il massimo che posso offrire. Nessuno le darà di più... Nessuno!}{}{}{}{}
+{94}{Beh, per 800, ha la sua storia!}{}{5}{lf 8 0}{103}{lf 5 1}
+{95}{No, davvero. Non mi interessa. Cerco un lavoro vero...}{}{5}{qb1134 1}{152}{}
+{96}{Va bene! Tu prende mia storia per 800! Uau!}{}{-4}{lf 8 0}{103}{lf 5 1}
+{97}{Uhm... no. Davvero. Io vuole solo lavoro. No stare su giornale.}{}{-4}{qb1134 1}{152}{}
+{98}{E:}{}{1}{}{0}{}
+{99}{Oh sì, @pcname@! Il Tarantian è estremamente interessato alla sua storia. Se la sente di rispondere a qualche domanda?}{Oh sì, @pcname@! Il Tarantian è estremamente interessato alla sua storia. Se la sente di rispondere a qualche domanda?}{}{}{}{lf 8 1}
+{100}{Sì, proceda pure.}{}{5}{}{103}{}
+{101}{Uhm... va bene.}{}{-4}{}{103}{}
+{102}{E:}{}{1}{}{0}{lf 8 0}
+{103}{Innanzitutto, mi rendo conto che è stata un'esperienza davvero traumatizzante. Si prenda tutto il tempo necessario. Se ha bisogno di fermarsi qualche istante, capisco perfettamente. Se la sente di cominciare?}{Innanzitutto, mi rendo conto che è stata un'esperienza davvero traumatizzante. Si prenda tutto il tempo necessario. Se ha bisogno di fermarsi qualche istante, capisco perfettamente. Se la sente di cominciare?}{}{}{}{lf 8 1}
+{104}{Sì. Grazie per la sua comprensione. Possiamo iniziare.}{}{5}{}{107}{}
+{105}{Uhm... Grazie. Sì. Io pronto.}{}{-4}{}{107}{}
+{106}{E:}{}{1}{}{0}{lf 8 0}
+{107}{Dunque, @pcname@, è lei l'unico superstite dell'orrendo disastro dell'IFS Zephyr?}{Dunque, @pcname@, è lei l'unico superstite dell'orrendo disastro dell'IFS Zephyr?}{}{}{}{}
+{108}{Sì. Mi duole dire che nessun altro è sopravvissuto all'impatto.}{}{5}{}{111}{}
+{109}{Sì. Nessun altra gente viva quando schiantati a terra.}{}{-4}{}{111}{}
+{110}{E:}{}{1}{}{0}{lf 8 0}
+{111}{Ha qualche idea di cosa abbia fatto precipitare il grande dirigibile?}{Ha qualche idea di cosa abbia fatto precipitare il grande dirigibile?}{}{}{}{}
+{112}{C'è stata una tremenda esplosione... ha scosso l'intero vascello...}{}{5}{}{115}{}
+{113}{C'è stata grande esplosione! Ha fatto tremare intero dirigibile...}{}{-4}{}{115}{}
+{114}{E:}{}{1}{}{0}{lf 8 0}
+{115}{Sì...}{Sì...}{}{}{}{}
+{116}{Non ho visto nulla in cielo, ma ho sentito il rumore di spari...}{}{5}{}{119}{}
+{117}{Io visto gnente, ma io sentito grossi spari...}{}{-4}{}{119}{}
+{118}{E:}{}{1}{}{0}{lf 8 0}
+{119}{Colpi d'arma da fuoco? A quell'altitudine? Com'è possibile?}{Colpi d'arma da fuoco? A quell'altitudine? Com'è possibile?}{}{}{}{}
+{120}{Ho anche sentito dei motori... Credo che ce ne fossero 2 diversi.}{}{5}{}{123}{}
+{121}{Io sentito motori pure. Io pensa erano 2.}{}{-4}{}{123}{}
+{122}{E:}{}{1}{}{0}{lf 8 0}
+{123}{Motori? Lo Zephyr era un esemplare unico. Cos'altro avrebbe potuto esserci lassù con lei?}{Motori? Lo Zephyr era un esemplare unico. Cos'altro avrebbe potuto esserci lassù con lei?}{}{}{}{}
+{124}{C'erano anche dei rottami, vicino al dirigibile. Un qualche strano velivolo...}{}{5}{}{-2}{}
+{125}{Io visto rottami pure. Vicino pallone. Qualche altra cosa che vola...}{}{-4}{}{-2}{}
+{126}{E:}{}{1}{}{0}{lf 8 0}
+{127}{Altri velivoli? Incredibile! [prende appunti freneticamente] Quindi non pensa sia stato un incidente? ...o un sabotaggio? ...Mi sta dicendo che l'IFS Zephyr è stato abbattuto deliberatamente? Da una sorta di velivolo segreto?}{Altri velivoli? Incredibile! [prende appunti freneticamente] Quindi non pensa sia stato un incidente? ...o un sabotaggio? ...Mi sta dicendo che l'IFS Zephyr è stato abbattuto deliberatamente? Da una sorta di velivolo segreto?}{}{}{}{gf2030 1, rp1051}
+{128}{Sì. È tutto quello che sono riuscito a ricostruire.}{1}{5}{lf4 1, lf5 0}{136}{np 1150 1}
+{129}{Sì. È quello che io visto.}{1}{-4}{lf4 1, lf5 0}{136}{np 1170 1}
+{130}{Sì. È tutto quello che sono riuscito a ricostruire.}{0}{5}{lf4 1, lf5 0}{136}{np 1160 1}
+{131}{Sì. È quello che io visto.}{0}{-4}{lf4 1, lf5 0}{136}{np 1180 1}
+{132}{Sì. È tutto quello che sono riuscito a ricostruire.}{1}{5}{lf5 1}{144}{np 1150 1}
+{133}{Sì. È quello che io visto.}{1}{-4}{lf5 1}{144}{np 1170 1}
+{134}{Sì. È tutto quello che sono riuscito a ricostruire.}{0}{5}{lf5 1}{144}{np 1160 1}
+{135}{Sì. È quello che io visto.}{0}{-4}{lf5 1}{144}{np 1180 1}
+{136}{[con un'espressione stranissima, un misto di sgomento ed euforia] @pcname@! Mi ha appena regalato lo scoop della vita! Grazie infinite! Ecco... Ecco le monete che le avevo promesso. Se le è meritate ampiamente. Devo mandare subito tutto in stampa! Arrivederci!}{[con un'espressione stranissima, un misto di sgomento ed euforia] @pcname@! Mi ha appena regalato lo scoop della vita! Grazie infinite! Ecco... Ecco le monete che le avevo promesso. Se le è meritate ampiamente. Devo mandare subito tutto in stampa! Arrivederci!}{}{}{}{$$500, np }
+{137}{Addio.}{}{5}{}{0}{}
+{138}{Aspetti! So che ha fretta... ma c'è qualcos'altro che io possa fare?}{}{5}{qu1134 0}{152}{}
+{139}{Aspetti! So che ha fretta... ma c'è qualcos'altro che io possa fare?}{}{5}{qa1134 1}{170}{}
+{140}{Ciao-ciao.}{}{-4}{}{0}{}
+{141}{Aspetta! Io sa che tu deve andare... ma io vuole altro lavoro...}{}{-4}{qu1134 0}{152}{}
+{142}{Aspetta! Io sa che tu deve andare... ma io vuole altro lavoro...}{}{-4}{qa1134 1}{170}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{[con un'espressione stranissima, un misto di sgomento ed euforia] @pcname@! Mi ha appena regalato lo scoop della vita! Grazie infinite! Ecco... Ecco le monete che le avevo promesso. Se le è meritate ampiamente. Devo mandare subito tutto in stampa! Arrivederci!}{[con un'espressione stranissima, un misto di sgomento ed euforia] @pcname@! Mi ha appena regalato lo scoop della vita! Grazie infinite! Ecco... Ecco le monete che le avevo promesso. Se le è meritate ampiamente. Devo mandare subito tutto in stampa! Arrivederci!}{}{}{}{$$800}
+{145}{Addio.}{}{5}{}{0}{}
+{146}{Aspetti! So che ha fretta... ma c'è qualcos'altro che io possa fare?}{}{5}{qu1134 0}{152}{}
+{147}{Aspetti! So che ha fretta... ma c'è qualcos'altro che io possa fare?}{}{5}{qa1134 1}{170}{}
+{148}{Ciao-ciao.}{}{-4}{}{0}{}
+{149}{Aspetta! Io sa che tu deve andare... ma io vuole altro lavoro...}{}{-4}{qu1134 0}{152}{}
+{150}{Aspetta! Io sa che tu deve andare... ma io vuole altro lavoro...}{}{-4}{qa1134 1}{170}{}
+{151}{E:}{}{1}{}{0}{}
+{152}{Beh... Al momento non abbiamo posti vacanti qui. [riflette un istante] Ci sarebbe un piccolo lavoretto che potrebbe fare. Paga solo 75 monete. Le interessa?}{Beh... Al momento non abbiamo posti vacanti qui. [riflette un istante] Ci sarebbe un piccolo lavoretto che potrebbe fare. Paga solo 75 monete. Le interessa?}{}{}{}{}
+{153}{Sì. Sì, lo sono.}{}{5}{}{157}{}
+{154}{Ehm... no grazie. Arrivederci.}{}{5}{}{0}{}
+{155}{Sì. Sono io.}{}{-4}{}{157}{}
+{156}{Uhm... no. Ciao ciao.}{}{-4}{}{0}{}
+{157}{Va bene. Ecco. Questa è una nota di pagamento. Devo consegnarla alla signora Halster. La sua casa si trova all'angolo tra Devonshire e Vermillion. Torna da me dopo la consegna e ti darò le 75 monete.}{Va bene. Ecco. Questa è una nota di pagamento. Devo consegnarla alla signora Halster. La sua casa si trova all'angolo tra Devonshire e Vermillion. Torna da me dopo la consegna e ti darò le 75 monete.}{}{}{}{QU1134 2, in-5243}
+{158}{Va bene. Torno presto.}{}{5}{}{0}{}
+{159}{Uhm... va bene. Io va.}{}{-4}{}{0}{}
+{160}{La prego di consegnarlo presto. Quel pagamento è in ritardo... è l'unica ragione per cui glielo lascio portare, @pcname@.}{La prego di consegnarlo presto. Quel pagamento è in ritardo... è l'unica ragione per cui glielo lascio portare, @pcname@.}{}{}{}{}
+{161}{Va bene. Torno presto.}{}{5}{}{0}{}
+{162}{Uhm... va bene. Io va.}{}{-4}{}{0}{}
+{163}{Ben fatto. Grazie, @pcname@. Ecco le 75 monete che le avevo promesso.}{Ben fatto. Grazie, @pcname@. Ecco le 75 monete che le avevo promesso.}{}{}{}{$$75, qu1134 4}
+{164}{Grazie, signor Wright. Arrivederci.}{}{5}{}{0}{}
+{165}{Grazie, signor Wright. C'è altro lavoro?}{}{5}{gf2030 1}{170}{}
+{166}{Grazie, signor Wright. C'è altro lavoro?}{}{5}{gf2030 0}{81}{}
+{167}{Grazie Sior Rait. Ciao ciao.}{}{-4}{}{0}{}
+{168}{Grazie Sior Rait. C'è altro lavoro?}{}{-4}{gf2030 1}{170}{}
+{169}{Grazie Sior Rait. C'è altro lavoro?}{}{-4}{gf2030 0}{81}{}
+{170}{No. Mi spiace, @pcname@. Era tutto ciò che avevo a disposizione.}{No. Mi spiace, @pcname@. Era tutto ciò che avevo a disposizione.}{}{}{}{}
+{171}{Va bene. Grazie. Arrivederci.}{}{5}{}{0}{}
+{172}{Uhm... Va bene. Ciao ciao.}{}{-4}{}{0}{}
+{180}{[Un'espressione sospettosa gli attraversa il volto.] Cosa intende dire con "cospirazione"? È una specie di scherzo?}{[Un'espressione sospettosa gli attraversa il volto.] Cosa intende dire con "cospirazione"? È una specie di scherzo?}{}{}{}{}
+{181}{Il Consiglio Industriale ha allevato illegalmente dei mezzogre!}{}{5}{}{190}{}
+{190}{Ah! E suppongo che lei abbia delle prove di tutto questo?}{Ah! E suppongo che lei abbia delle prove di tutto questo?}{}{}{}{}
+{191}{Sì, ce l'ho. [Mostragli il diario.]}{}{5}{}{200}{}
+{200}{Per gli dèi! Presto, mettilo via. [Te lo ridà.] Questa è una cosa pericolosa, mi senti? Non posso prenderla hier... portalo all'ufficio di Caladon, Sam Longwell ti aiuterà con questo. Si trova al numero 7 di Saints Ave. Sbrigati! E non parlarne con nessun altro...}{Per gli dèi! Presto, mettilo via. [Te lo ridà.] Questa è una cosa pericolosa, mi senti? Non posso prenderla hier... portalo all'ufficio di Caladon, Sam Longwell ti aiuterà con questo. Si trova al numero 7 di Saints Ave. Sbrigati! E non parlarne con nessun altro...}{}{}{}{lf10 1}
+{201}{Allora mi metto in cammino.}{}{5}{}{0}{}
+{210}{Chi? Temo di non conoscere nessuno con quel nome.}{Chi? Temo di non conoscere nessuno con quel nome.}{}{}{}{}
+{211}{Mi aveva detto lei di dargli il diario!}{}{5}{}{220}{}
+{220}{Deve avere le traveggole. Non le ho detto nulla del genere.}{Deve avere le traveggole. Non le ho detto nulla del genere.}{}{}{}{}
+{221}{Oh, ora capisco come funzionano le cose qui. Buona giornata, signore!}{}{5}{}{0}{}
+{222}{Bastardo! Ti insegnerò io cosa significa tradirmi!!!}{}{5}{}{0}{co}

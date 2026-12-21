@@ -1,0 +1,51 @@
+{1}{Salute a te, sangue-caldo. Io sono Waromon.}{Salute a te, sangue-caldo. Io sono Waromon.}{}{}{}{}
+{2}{Sono qui per scoprire cosa sia successo al cacciatore elfico...}{}{5}{gf2146 0, gf2154 0}{16}{}
+{3}{Kan Kerai mi ha detto di parlare con te...}{}{5}{gf2154 1}{7}{}
+{4}{Sei sicuro che non vuoi unirti a me, Waromon?}{}{5}{lf1 1}{}{jo 0  13}
+{5}{E:}{}{5}{}{0}{}
+{7}{Sì? Allora parleremo...}{Sì? Allora parleremo...}{}{}{}{lf1 1}
+{8}{Ha offerto i tuoi servigi, se ti va di unirti a me...}{}{5}{}{10}{jo 0  13}
+{10}{C'era qualcos'altro, sangue-caldo?}{C'era qualcos'altro, sangue-caldo?}{}{}{}{}
+{11}{E:}{}{5}{}{0}{}
+{13}{Sì... mi unirò a te nella tua impresa. Possano i padri-serpenti camminare con noi...}{Sì... mi unirò a te nella tua impresa. Possano i padri-serpenti camminare con noi...}{}{}{}{}
+{14}{E:}{}{5}{}{0}{}
+{16}{Dovrai parlare con Kan Kerai, il nostro capo. [L'uomo lucertola ti osserva con cautela.] Solo lui può sapere di simili cose, sangue-caldo.}{Dovrai parlare con Kan Kerai, il nostro capo. [L'uomo lucertola ti osserva con cautela.] Solo lui può sapere di simili cose, sangue-caldo.}{}{}{}{}
+{17}{E:}{}{5}{}{0}{}
+{19}{Come posso servirti?}{Come posso servirti?}{}{}{}{}
+{20}{B:}{}{5}{wa 0}{}{}
+{21}{Ho qualche domanda per te, Waromon...}{}{5}{wa 0}{27}{}
+{22}{Vorrei che tu facessi una cosa per me, Waromon...}{}{5}{wa 0}{140}{}
+{23}{Ora puoi smettere di aspettare, Waromon...}{}{5}{wa 1}{162}{uw 0 148}
+{24}{E:}{}{5}{}{0}{}
+{25}{Duh...}{}{-4}{}{}{fl 180}
+{27}{Cosa desideri sapere?}{Cosa desideri sapere?}{}{}{}{}
+{28}{Vorrei sapere alcune cose su di te, Waromon...}{}{1}{}{}{ce}
+{31}{E:}{}{1}{}{0}{}
+{140}{Cosa vuoi che io faccia, sangue-caldo?}{Cosa vuoi che io faccia, sangue-caldo?}{}{}{}{}
+{141}{Allontanati, Waromon}{}{1}{}{0}{so}
+{142}{Avvicinati, Waromon}{}{1}{}{0}{sc}
+{143}{Per favore, aspetta qui...}{}{1}{wa 0}{151}{wa}
+{144}{Ora puoi smettere di aspettare...}{}{1}{wa 1}{162}{uw 0 148}
+{145}{Penso che dovresti lasciare il gruppo, Waromon...}{}{1}{}{154}{lv}
+{146}{[Indietro]}{}{1}{}{19}{}
+{148}{Come dici tu, sangue-caldo. Andiamo...}{Come dici tu, sangue-caldo. Andiamo...}{}{}{}{}
+{149}{E:}{}{1}{}{0}{}
+{151}{Attenderò qui finché non sarà più tempo di attendere...}{Attenderò qui finché non sarà più tempo di attendere...}{}{}{}{}
+{152}{E:}{}{1}{}{0}{}
+{154}{Così sarà. Possa tu conoscere e vivere secondo le vie del sangue-freddo. Addio.}{Così sarà. Possa tu conoscere e vivere secondo le vie del sangue-freddo. Addio.}{}{}{}{lf31 1}
+{155}{E:}{}{1}{}{0}{}
+{157}{Salute a te, sangue-caldo. È un bene rivederti...}{Salute a te, sangue-caldo. È un bene rivederti...}{}{}{}{}
+{158}{Salve, Waromon. Ti andrebbe di unirti di nuovo a me?}{}{5}{}{162}{jo 0 165}
+{159}{E:}{}{5}{}{0}{}
+{160}{Duh...}{}{-4}{}{}{fl 180}
+{162}{C'era qualcos'altro, sangue-caldo?}{C'era qualcos'altro, sangue-caldo?}{}{}{}{}
+{163}{E:}{}{1}{}{0}{}
+{165}{Sì... mi unirò a te ancora una volta, e sognerò con te il sogno rettiliano...}{Sì... mi unirò a te ancora una volta, e sognerò con te il sogno rettiliano...}{}{}{}{lf31 0}
+{166}{E:}{}{1}{}{0}{}
+{168}{Ho atteso finché il tempo dell'attesa non è trascorso, sangue-caldo...}{Ho atteso finché il tempo dell'attesa non è trascorso, sangue-caldo...}{}{}{}{}
+{169}{Mi chiedevo se ti andrebbe di unirti di nuovo a me.}{}{5}{}{162}{jo 0 173}
+{170}{E:}{}{5}{}{0}{}
+{171}{Duh...}{}{-4}{}{}{fl 180}
+{173}{Sì. Sembra essere volontà dei padri-serpenti che io cammini ancora una volta al tuo fianco...}{Sì. Sembra essere volontà dei padri-serpenti che io cammini ancora una volta al tuo fianco...}{}{}{}{}
+{174}{E:}{}{1}{}{0}{}
+{180}{[Waromon non dice nulla. Non sembra in grado di comprenderti nel tuo attuale stato mentale.]}{[Waromon non dice nulla. Non sembra in grado di comprenderti nel tuo attuale stato mentale.]}{}{}{}{}

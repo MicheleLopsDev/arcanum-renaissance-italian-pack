@@ -1,0 +1,39 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:9, 11}{}{1}{}{25}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Ehi! Tu sei uno di quei potenti maghi, vero? Oh! Sono così emozionato di conoscerti! Cosa posso fare per te oggi, signore?}{Ehi! Tu sei una di quelle potenti maghe, vero? Oh! Sono così emozionato di conoscerti! Cosa posso fare per te oggi, signorina?}{}{}{}{}
+{9}{T:9, 11}{}{1}{}{25}{}
+{10}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{11}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Di nuovo qui? Se continui così, @pcname@, alla taverna non riusciranno più a farmi chiudere il becco. Ho fin troppo di cui vantarmi, visto che passi regolarmente al mio negozio e tutto il resto. Comunque, cosa posso fare per te?}{Di nuovo qui? Se continui così, @pcname@, alla taverna non riusciranno più a farmi chiudere il becco. Ho fin troppo di cui vantarmi, visto che passi regolarmente al mio negozio e tutto il resto. Comunque, cosa posso fare per te?}{}{}{}{}
+{15}{T:9, 11}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Beh! Hai proprio l'aria di essere uno di quei tecnologi di cui sento tanto parlare... È davvero un onore conoscerti, signore. Già! Un vero tecnologo in carne e ossa... nel mio negozio! Incredibile! ...Comunque, cosa posso fare "io" per te?}{Beh! Hai proprio l'aria di essere una di quelle tecnologhe di cui sento tanto parlare... È davvero un onore conoscerti, signorina. Già! Una vera tecnologa in carne e ossa... nel mio negozio! Incredibile! ...Comunque, cosa posso fare "io" per te?}{}{}{}{}
+{20}{T:9, 11}{}{1}{}{25}{}
+{21}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{22}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{Posso procurarti qualcos'altro?}{Posso procurarti qualcos'altro?}{}{}{}{}
+{26}{T:9, 11}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Beh... qui abbiamo capi per tutte le tue necessità di base. Dovresti proprio provare la lana... è piuttosto buona, non pizzica troppo in questo periodo dell'anno. Abbiamo perfino un po' di gioielli, se sei il tipo raffinato.}{Beh... qui abbiamo capi per tutte le tue necessità di base. Dovresti proprio provare la lana... è piuttosto buona, non pizzica troppo in questo periodo dell'anno. Abbiamo perfino un paio di vestiti da sera e un po' di gioielli, se sei una tipa raffinata.}{}{}{}{}
+{31}{T:9, 11}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Cosa vuoi, signore?}{Cosa vuoi, signorina?}{}{}{}{}
+{36}{T:9, 11}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}

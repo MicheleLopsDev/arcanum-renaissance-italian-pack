@@ -1,0 +1,12 @@
+{1}{Serve altro cibo! Subito!}{Serve altro cibo! Subito!}{}{}{}{}
+{2}{Tieni...}{}{1}{in 5620}{0}{in -5620, lf10 0, gf2086 0}
+{3}{Scusa... te ne procurerò un po' presto...}{}{1}{}{}{gf2086 1, fl 5}
+{4}{}{}{}{}{}{}
+{5}{Va bene, ma fai presto! Aspetta troppo, e io lascia questo gruppo...}{Va bene, ma fai presto! Aspetta troppo, e io lascia questo gruppo...}{}{}{}{}
+{6}{}{}{}{}{}{}
+{7}{Se tu non hai cibo adesso, io va via!}{Se tu non hai cibo adesso, io va via!}{}{}{}{}
+{8}{Tieni...}{}{1}{in 5620}{0}{in -5620, lf10 0, gf2086 0}
+{9}{Aspetta! Non ne ho!}{}{1}{}{}{lv, gf2086 1, fl 11}
+{10}{}{}{}{}{}{}
+{11}{Ciao-ciao. Tu doveva portare cibo a me!}{Ciao-ciao. Tu doveva portare cibo a me!}{}{}{}{gf2086 0}
+{12}{}{}{}{}{}{}

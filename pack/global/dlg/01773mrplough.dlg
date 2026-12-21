@@ -1,0 +1,70 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{W:}{}{5}{re41, lf1 0}{15}{}
+{3}{Chiedo scusa, signore, stavate parlando con me?}{}{5}{re-40, ch10}{55}{re41}
+{4}{Perdonate la mia audacia nell'rivolgermi a uno dei miei superiori, signore.}{}{5}{re-40, ch-9}{50}{re+10}
+{5}{Ho ucciso uomini per avermi parlato con tali toni, porco!}{}{5}{lf1 0, re-40, sk2 -3}{40}{re-10}
+{6}{Ho ucciso uomini per avermi parlato con tali toni, porco!}{}{5}{lf1 0, re-40, sk2 4}{90}{re41}
+{9}{W:}{}{-4}{qu1131 0}{65}{}
+{10}{Io uccido topi.}{}{-4}{gv1039 20}{80}{qu1131 4, re+15}
+{11}{Il vostro magazzino è libero da topi, signore.}{}{5}{gv1039 20}{80}{qu1131 4, re+15}
+{12}{Ho deciso di aiutarvi con il vostro problema di topi.}{}{5}{qu1131 1}{30}{qu1131 2}
+{13}{Io aiuto coi topi.}{}{-4}{qu1131 1}{30}{qu1131 2}
+{14}{E:}{}{1}{}{0}{}
+{15}{Oh, scusate la mia scortesia, signore. Mi chiamo Simon Plough. Sono un po' distratto, poiché mi trovo in un bel pasticcio.}{Oh, scusate la mia scortesia, signora. Mi chiamo Simon Plough. Sono un po' distratto, poiché mi trovo in un bel pasticcio.}{}{}{}{lf1 1}
+{16}{Qual è il vostro problema, signore?}{}{5}{}{20}{}
+{20}{Ho recentemente ereditato questi magazzini, qui, e ho bisogno di venderli per saldare i miei debiti. Ma ho un problema con i topi. Un GROSSO problema con i topi. E nessuno li acquisterà da me finché i topi non saranno sradicati.}{Ho recentemente ereditato questi magazzini, qui, e ho bisogno di venderli per saldare i miei debiti. Ma ho un problema con i topi. Un GROSSO problema con i topi. E nessuno li acquisterà da me finché i topi non saranno sradicati.}{}{}{}{qu1131 1}
+{21}{Quanto mi pagheresti per sbarazzarmi di questi topi?}{}{5}{}{25}{}
+{22}{Oh, ho già ucciso tutti i vostri topi.}{}{5}{gv1039 20}{80}{qu1131 4, re+15}
+{24}{E:}{}{1}{}{0}{}
+{25}{Questo è il problema, signore. Non ho soldi e ho disperatamente bisogno del denaro che la vendita di queste proprietà mi darebbe. Potete prendere tutto ciò che trovate ripulendole come pagamento, se volete. Dovrebbero esserci almeno alcuni preziosi cianfrusaglie di natura tecnologica.}{Questo è il problema, signora. Non ho soldi e ho disperatamente bisogno del denaro che la vendita di queste proprietà mi darebbe. Potete prendere tutto ciò che trovate ripulendole come pagamento, se volete. Dovrebbero esserci almeno alcuni preziosi cianfrusaglie di natura tecnologica.}{}{}{}{}
+{26}{Non c'è problema, signore. Me ne occuperò io per voi.}{}{5}{}{30}{al+25, qu1131 2}
+{27}{Mi dispiace, il mio tempo non è così a buon mercato.}{}{5}{}{35}{}
+{28}{Non mi interessano gli articoli di natura tecnologica, signore.}{}{5}{ma30}{95}{re-10}
+{29}{E:}{}{5}{}{0}{}
+{30}{Grazie. Vi prego di avvisarmi quando i topi saranno tutti morti.}{Grazie. Vi prego di avvisarmi quando i topi saranno tutti morti.}{}{}{}{}
+{31}{E:}{}{1}{}{0}{}
+{35}{Allora vi prego di smettere di far perdere tempo.}{Allora vi prego di smettere di far perdere tempo.}{}{}{}{}
+{36}{Tutta la vostra vita è una perdita di tempo, sciocco.}{}{5}{}{40}{re-10}
+{37}{E:}{}{5}{}{0}{}
+{40}{Ma insomma! Ritirate quello che avete detto, o sarò costretto a... a... farvi del male!}{Ma insomma! Ritirate quello che avete detto, o sarò costretto a... a... farvi del male!}{}{}{}{}
+{41}{D'accordo, chiedo scusa.}{}{5}{}{45}{re+5}
+{42}{Lasciate che vi mostri il modo più efficace per fare del male alla gente, porco.}{}{5}{}{0}{fl 110 ,co}
+{44}{Non ne ho bisogno. Buona giornata.}{}{5}{}{0}{}
+{45}{Non sono sicuro che mi simpatizziate. Avete offeso la mia raffinata sensibilità.}{Non sono sicuro che mi simpatizziate. Avete offeso la mia raffinata sensibilità.}{}{}{}{}
+{46}{Per favore, signore, era solo uno scherzo. Accetto la vostra offerta.}{}{5}{}{50}{re+5}
+{47}{Spero che la vista delle vostre stesse viscere non vi offenda.}{}{5}{}{90}{re41}
+{49}{E:}{}{5}{}{0}{}
+{50}{Visto che sembrate conoscere il vostro posto, suppongo di poter conversare con voi. A dire il vero, sto incontrando qualche difficoltà.}{Visto che sembrate conoscere il vostro posto, suppongo di poter conversare con voi. A dire il vero, sto incontrando qualche difficoltà.}{}{}{}{}
+{51}{Qual è il vostro problema, signore?}{}{5}{}{20}{}
+{52}{Il mio posto è ballare sulla vostra tomba, sciocco!}{}{5}{}{0}{fl 110 ,co}
+{54}{E:}{}{5}{}{0}{}
+{55}{Per favore, perdonate la mia imperdonabile scortesia. Sono in pessima salute quest'oggi.}{Per favore, perdonate la mia imperdonabile scortesia. Sono in pessima salute quest'oggi.}{}{}{}{}
+{56}{Qual è il problema, signore?}{}{5}{}{15}{}
+{57}{La vostra scortesia è imperdonabile. Esigo soddisfazione, porco!}{}{5}{}{90}{re41}
+{59}{E:}{}{5}{}{0}{}
+{65}{Oh, è un imbecille. IL MIO NOME È MR. PLOUGH. VOLETE UCCIDERE DEI TOPI?}{Oh, è un imbecille. IL MIO NOME È MR. PLOUGH. VOLETE UCCIDERE DEI TOPI?}{}{}{}{}
+{66}{Otei.}{}{-4}{}{70}{}
+{67}{Come ti chiami un'altra volta?}{}{-4}{}{100}{}
+{69}{No. Io vado via.}{}{-4}{}{0}{}
+{70}{UCCIDETE TUTTI I TOPI NEI MIEI MAGAZZINI E POTRETE TENERE TUTTO CIÒ CHE TROVERETE.}{UCCIDETE TUTTI I TOPI NEI MIEI MAGAZZINI E POTRETE TENERE TUTTO CIÒ CHE TROVERETE.}{}{}{}{qu1131 1}
+{71}{IO ORA UCCIDERE RATI.}{}{1}{}{0}{qu1131 2}
+{74}{E:}{}{-4}{}{0}{}
+{80}{Vi ringrazio moltissimo. Mi avete aiutato più di quanto possiate immaginare. Mi dispiace non avere nient'altro da darvi se non i miei ringraziamenti.}{Vi ringrazio moltissimo. Mi avete aiutato più di quanto possiate immaginare. Mi dispiace non avere nient'altro da darvi se non i miei ringraziamenti.}{}{}{}{}
+{81}{Va benissimo. Buona giornata.}{}{5}{}{-5}{}
+{82}{Questo per me non vale nulla. Estorcerò il mio pagamento dalla vostra pelle.}{}{5}{}{0}{fl 110 ,co}
+{83}{E:}{}{-4}{}{-5}{}
+{90}{Ih! Per favore, non costringetemi a venire alle mani! È così cafone! Mi scuso se vi ho recato offesa, buon signore...}{Ih! Per favore, non costringetemi a venire alle mani! È così cafone! Mi scuso se vi ho recato offesa, buona donna...}{}{}{}{}
+{91}{D'accordo allora. Come vi chiamate?}{}{5}{lf1 0}{15}{}
+{93}{Va bene lo stesso, uccidervi mi farà sentire molto meglio.}{}{5}{}{}{fl 110 ,co}
+{94}{E:}{}{1}{}{0}{}
+{95}{Oh... Voi siete uno di quelli. Beh, sono sicuro che qualunque cosa troviate spunterebbe un buon prezzo, se non ne aveste bisogno.}{Oh... Voi siete uno di quelli. Beh, sono sicuro che qualunque cosa troviate spunterebbe un buon prezzo, se non ne aveste bisogno.}{}{}{}{}
+{96}{Va bene allora. Lo farò.}{}{5}{}{30}{al+25, qu1131 2}
+{97}{Mi dispiace. Non sono interessato. Buona giornata.}{}{5}{}{0}{}
+{100}{QUEL NOME È ANCORA MR. PLOUGH! VOLETE UCCIDERE DEI TOPI?}{QUEL NOME È ANCORA MR. PLOUGH! VOLETE UCCIDERE DEI TOPI?}{}{}{}{}
+{101}{Otei.}{}{-4}{}{70}{}
+{104}{No. Io vado via.}{}{-4}{}{0}{}
+{110}{Insolente porco! Vi farò pagare per questo!}{Insolente porco! Vi farò pagare per questo!}{}{}{}{}
+{120}{Avete già liberato i miei magazzini dai topi?}{Avete già liberato i miei magazzini dai topi?}{}{}{}{}
+{121}{No, non l'ho fatto.}{}{5}{}{0}{fl 130}
+{122}{Urg.... no.}{}{-4}{}{0}{fl 130}
+{130}{Sbrigatevi nel vostro lavoro, signore. Ho bisogno di liberarmi di questo posto orribile.}{Sbrigatevi nel vostro lavoro, signora. Ho bisogno di liberarmi di questo posto orribile.}{}{}{}{}

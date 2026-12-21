@@ -1,0 +1,118 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve, Maestro. Posso chiedervi quale collegio padroneggiate?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Di quale collegio siete Maestro, grande mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{E di cosa sareste Maestro, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonate la mia eventuale offesa grande maga. Posso chiedere il vostro nome?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Ehm... Posso chiedere il vostro nome, signora?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Piuttosto scortese per un "Maestro". Chi siete, comunque?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Ho una domanda.}{}{5}{lf1 1, re 41}{36}{}
+{9}{S'yala? Posso farle una domanda?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Può concedermi un momento del suo tempo, S'yala?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Umpf! ...Ho una domanda... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{La prego di perdonare la mia intrusione, S'yala. Posso farle una domanda?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Potrei avere un momento del suo tempo, per favore, S'yala?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Ehm... Quale tuo nome?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Ehm... quale tuo nome, cattiva?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Ehm... Io chiede cosa, cattiva?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Ho migliorato le mie capacità nella magia temporale, S'yala.}{}{5}{lf4 1, sc15 5, lf5 0}{78}{}
+{19}{Ho potenziato la mia aura magica, S'yala.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Mi interessa conseguire la Maestria nella magia temporale.}{}{5}{gf2411 0, ma30, lf1 1, sc15 5}{101}{}
+{21}{Non ho ancora completato la prova di maestria, S'yala.}{}{5}{LF7 1, gf2427 0}{115}{}
+{22}{Ho completato la prova di maestria per la magia temporale!}{}{5}{gf2427 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Sono S'yala, Maestra della magia Temporale.}{Sono S'yala, Maestra della magia Temporale.}{}{}{}{lf1 1}
+{29}{Sono onorato di conoscervi, signora.}{}{5}{sc15 1, sc15 -4, lf4 0}{73}{}
+{30}{Sono onorato di conoscervi, signora.}{}{5}{sc15 5, lf5 0}{78}{}
+{31}{Cosa ne pensa della tecnologia, madama?}{}{5}{sc15 0, lf3 0}{65}{}
+{32}{La prego, mi spieghi la magia temporale.}{}{5}{sc15 0, lf2 0}{57}{}
+{33}{Cos'è tem porale?}{}{-4}{sc15 0, lf2 0}{57}{}
+{34}{Che pensi di teconologia?}{}{-4}{sc15 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc15 0}{0}{}
+{36}{Di cosa ha bisogno, @pcname@?}{Di cosa ha bisogno, @pcname@?}{}{}{}{}
+{37}{Ho migliorato le mie capacità nella magia temporale, S'yala.}{}{5}{lf4 1, sc15 5, lf5 0}{78}{}
+{38}{Ho potenziato la mia aura magica, S'yala.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Mi interessa conseguire la Maestria nella magia temporale.}{}{5}{gf2411 0, ma30, sc15 5}{101}{}
+{40}{Cosa ne pensa della tecnologia, madama?}{}{5}{lf3 0}{65}{}
+{41}{La prego, mi spieghi la magia temporale.}{}{5}{lf2 0}{57}{}
+{42}{Cos'è tem porale?}{}{-4}{lf2 0}{57}{}
+{43}{Che pensi di teconologia?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Le occorre qualcos'altro?}{Le occorre qualcos'altro?}{}{}{}{}
+{47}{Ho migliorato le mie capacità nella magia temporale, S'yala.}{}{5}{lf4 1, sc15 5, lf5 0}{78}{}
+{48}{Ho potenziato la mia aura magica, S'yala.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Mi interessa conseguire la Maestria nella magia temporale.}{}{5}{gf2411 0, ma30, sc15 5}{101}{}
+{50}{Cosa ne pensa della tecnologia, madama?}{}{5}{lf3 0}{65}{}
+{51}{La prego, mi spieghi la magia temporale.}{}{5}{lf2 0}{57}{}
+{52}{No. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{53}{Cos'è tem porale?}{}{-4}{lf2 0}{57}{}
+{54}{Che pensi di teconologia?}{}{-4}{lf3 0}{65}{}
+{55}{No. Grazie.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Le magie Temporali consistono in quegli incantesimi che distorcono il tempo e gli effetti che il tempo ha sulle creature. È una magia estremamente difficile da eseguire correttamente, poiché richiede immensa concentrazione e forza di volontà. Solo gli allievi più devoti hanno successo nella magia Temporale.}{Le magie Temporali consistono in quegli incantesimi che distorcono il tempo e gli effetti che il tempo ha sulle creature. È una magia estremamente difficile da eseguire correttamente, poiché richiede immensa concentrazione e forza di volontà. Solo gli allievi più devoti hanno successo nella magia Temporale.}{}{}{}{lf2 1}
+{58}{Lei è chiaramente una maga di immenso potere, madama.}{}{5}{}{46}{re+3}
+{59}{A:}{}{5}{}{46}{re+2}
+{60}{Hmm... con una o due bottiglie di vino, anch'io so distorcere il tempo!}{}{5}{ma-29}{}{re-3, fl 123}
+{61}{Cosa ne pensa della tecnologia, madama?}{}{5}{lf3 0}{65}{}
+{62}{Che pensi di teconologia?}{}{-4}{lf3 0}{65}{}
+{63}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{La tecnologia? È un movimento insignificante tra le razze inferiori. Non ho visto nulla da parte di questi tecnologi che possa anche solo "iniziare" a competere con le mie capacità. Non è altro che un capriccio passeggero.}{La tecnologia? È un movimento insignificante tra le razze inferiori. Non ho visto nulla da parte di questi tecnologi che possa anche solo "iniziare" a competere con le mie capacità. Non è altro che un capriccio passeggero.}{}{}{}{lf3 1}
+{66}{Non potrei essere più d'accordo con lei, S'yala.}{}{5}{}{46}{re+3}
+{67}{Siete incredibilmente ingenua, se è "questo" ciò che credete, maga.}{}{5}{ma-29}{}{re-3, fl 123}
+{68}{Hmm... Un'opinione interessante. Grazie per averla condivisa con me.}{}{5}{}{46}{}
+{69}{La prego, mi spieghi la magia temporale.}{}{5}{lf2 0}{57}{}
+{70}{Cos'è tem porale?}{}{-4}{lf2 0}{57}{}
+{71}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{[osservandola attentamente] Avverto del potere in lei... Sì... Studia la magia Temporale. [con aria compiaciuta] Un'ottima scelta di studi per chi dimostra tali doti magiche. Anch'io sono onorata di conoscerla, @pcname@.}{[osservandola attentamente] Avverto del potere in lei... Sì... Studia la magia Temporale. [con aria compiaciuta] Un'ottima scelta di studi per chi dimostra tali doti magiche. Anch'io sono onorata di conoscerla, @pcname@.}{}{}{}{lf4 1}
+{74}{Grazie. Mi dica, cosa ne pensa della tecnologia, madama?}{}{5}{lf3 0}{65}{}
+{75}{Grazie, madama. Può spiegarmi meglio la magia temporale?}{}{5}{lf2 0}{57}{}
+{76}{Grazie, Maestro.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{[osservandola attentamente] Ha acquisito la conoscenza dei cinque incantesimi temporali. Ne sono colpita. Non capita spesso di incontrare qualcuno del suo livello. Mi dica, @pcname@, ha trovato difficile padroneggiare l'incantesimo Tempus Fugit?}{[osservandola attentamente] Ha acquisito la conoscenza dei cinque incantesimi temporali. Ne sono colpita. Non capita spesso di incontrare qualcuno del suo livello. Mi dica, @pcname@, ha trovato difficile padroneggiare l'incantesimo Tempus Fugit?}{}{}{}{lf5 1}
+{79}{È stato naturale per me, signora.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Assolutamente sì, signora. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{È stato naturale per me, signora.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Assolutamente sì, signora. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{È stato naturale per me, signora.}{}{5}{gf2411 1}{46}{}
+{86}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Assolutamente sì, signora. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{[con aria pensierosa] Possiede la conoscenza di tutti e cinque gli incantesimi... Eppure il potere che emana dal suo essere non corrisponde al livello raggiunto. Temo che abbia trascorso troppo tempo a contatto con la tecnologia. Posso insegnarle dell'altro, qualora decidesse di accrescere la sua aura magica, @pcname@.}{[con aria pensierosa] Possiede la conoscenza di tutti e cinque gli incantesimi... Eppure il potere che emana dal suo essere non corrisponde al livello raggiunto. Temo che abbia trascorso troppo tempo a contatto con la tecnologia. Posso insegnarle dell'altro, qualora decidesse di accrescere la sua aura magica, @pcname@.}{}{}{}{lf8 1}
+{90}{Cosa ne pensa della tecnologia, madama?}{}{5}{lf3 0}{65}{}
+{91}{È mio desiderio mantenere l'equilibrio tra le due forze.}{}{5}{}{46}{re-2}
+{92}{Credo che il futuro appartenga alla tecnologia, non alla magia, madama.}{}{5}{}{46}{re-5}
+{93}{Sto lavorando per migliorare le mie capacità magiche, signora.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Ha davvero una forte aura magica intorno a sé... Mi chiedo... Le interesserebbe conseguire la Maestria nella Magia Temporale?}{Hmm... Ha davvero una forte aura magica intorno a sé... Mi chiedo... Le interesserebbe conseguire la Maestria nella Magia Temporale?}{}{}{}{lf6 1}
+{96}{Maestro? Cosa occorre per ottenere un tale titolo?}{}{5}{}{101}{}
+{97}{Cosa devo fare?}{}{5}{}{101}{}
+{98}{Per il momento no, grazie.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Il titolo di Maestro viene conferito una volta superata una prova finale. È tanto difficile quanto pericolosa. Insieme al titolo di Maestro giunge la capacità di lanciare qualsiasi incantesimo Temporale spendendo solo metà dello sforzo attuale. Vorrebbe tentare la prova, @pcname@?}{Il titolo di Maestro viene conferito una volta superata una prova finale. È tanto difficile quanto pericolosa. Insieme al titolo di Maestro giunge la capacità di lanciare qualsiasi incantesimo Temporale spendendo solo metà dello sforzo attuale. Vorrebbe tentare la prova, @pcname@?}{}{}{}{}
+{102}{Sì, lo vorrei, madama.}{}{5}{}{106}{}
+{103}{Sì.}{}{5}{}{106}{}
+{104}{Per il momento no, grazie.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Devo però informarla... Può ottenere la maestria in un solo collegio di magia. Desidera ottenere la Maestria nel collegio Temporale, rinunciando a tutti gli altri?}{Devo però informarla... Può ottenere la maestria in un solo collegio di magia. Desidera ottenere la Maestria nel collegio Temporale, rinunciando a tutti gli altri?}{}{}{}{}
+{107}{Sì, lo vorrei.}{}{5}{}{111}{}
+{108}{Ci rifletterò.}{}{5}{}{46}{}
+{109}{Per il momento no, grazie.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prenda questo medaglione. Quando si sentirà all'altezza di affrontare la prova, lo indossi e attraversi il portale al centro di questa sala. Così avrà inizio la prova. Le auguro buona fortuna, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prenda questo medaglione. Quando si sentirà all'altezza di affrontare la prova, lo indossi e attraversi il portale al centro di questa sala. Così avrà inizio la prova. Le auguro buona fortuna, @pcname@.}{}{}{}{in-2847, lf7 1, gf2411 1}
+{112}{Grazie.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{}{}{}{}
+{116}{Completerò i miei preparativi e affronterò la prova. Addio.}{}{5}{}{0}{}
+{117}{Vado a diventare un Maestro! Arrivederci.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Davvero straordinario, @pcname@! Sapevo che aveva doti eccezionali! Che io sia la prima a congratularmi con lei per il titolo appena conquistato e per i benefici che lo accompagnano. Il suo potere nelle magie Temporali è ora raddoppiato. Usi con saggezza le sue nuove capacità, @pcname@.}{Davvero straordinario, @pcname@! Sapevo che aveva doti eccezionali! Che io sia la prima a congratularmi con lei per il titolo appena conquistato e per i benefici che lo accompagnano. Il suo potere nelle magie Temporali è ora raddoppiato. Usi con saggezza le sue nuove capacità, @pcname@.}{}{}{}{lf9 1}
+{120}{Grazie, Maestro.}{}{5}{}{0}{}
+{121}{Grazie, S'yala. Posso chiederle qualcos'altro?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Non ho tempo per gli sciocchi ignoranti. Addio!}{Non ho tempo per gli sciocchi ignoranti. Addio!}{}{}{}{}

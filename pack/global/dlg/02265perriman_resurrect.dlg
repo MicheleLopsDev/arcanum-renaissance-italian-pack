@@ -1,0 +1,14 @@
+{1}{Un ringraziamento di cuore per avermi riportato in vita, amico mio! Devo dire che è stata forse l'esperienza più spiacevole che abbia mai vissuto...}{Un ringraziamento di cuore per avermi riportato in vita, amico mio! Devo dire che è stata forse l'esperienza più spiacevole che abbia mai vissuto...}{}{1}{}{re 60}
+{2}{Di nulla, Perriman. Ti andrebbe di unirti di nuovo a me?}{}{5}{}{11}{lf30 1, jo 0 5}
+{3}{Tu vuoi unirti?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{4}{E:}{}{1}{}{0}{}
+{5}{Non chiederei di meglio! Andiamo...?}{Non chiederei di meglio! Andiamo...?}{}{2}{}{}
+{6}{E:}{}{1}{}{-10}{}
+{7}{Salve, amico. Posso esserti utile?}{Salve, amico. Posso esserti utile?}{}{3}{}{}
+{8}{Mi chiedevo se volessi unirti nuovamente a me, Perriman...}{}{5}{}{11}{lf30 1, jo 0 5}
+{9}{Tu vuoi unirti?}{}{-4}{}{11}{lf30 1, jo 0 5}
+{10}{E:}{}{1}{}{0}{}
+{11}{C'è altro?}{C'è nient'altro?}{}{4}{}{}
+{12}{N:}{}{1}{}{0}{}
+{16}{Santo cielo! Sono stato ucciso! Ti prego, ti scongiuro... resuscitami il prima possibile! Non ho alcun interesse a diventare un martire!}{Santo cielo! Sono stato ucciso! Ti prego, ti scongiuro... resuscitami il prima possibile! Non ho alcun interesse a diventare un martire!}{}{5}{}{}
+{17}{Ti ringrazio infinitamente per avermi resuscitato, amico mio. Non vedo l'ora di ricambiare la tua gentilezza...}{Ti ringrazio infinitamente per avermi resuscitato, amico mio. Non vedo l'ora di ricambiare la tua gentilezza...}{}{6}{}{}

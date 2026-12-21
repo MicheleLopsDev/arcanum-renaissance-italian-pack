@@ -1,0 +1,105 @@
+{1}{Vi prego di attendere un istante mentre verifico le vostre prenotazioni.}{Vi prego di attendere un istante mentre verifico le vostre prenotazioni.}{}{}{}{lf 10 0, lf 11 0, lf 12 0, lf 13 0 , lf 14 0}
+{2}{[interrompendo] Incontrate molti viaggiatori strani qui?}{}{12}{lf 2 0}{38}{}
+{3}{Sì.}{}{5}{}{-12}{}
+{4}{Uh, va bene.}{}{-4}{}{-12}{}
+{5}{E:}{}{1}{}{-1}{}
+{6}{}{}{}{}{}{}
+{7}{}{}{}{}{}{}
+{8}{}{}{}{}{}{}
+{9}{Eheh... vedremo! Cosa posso fare per te?}{Sì signorina, sono il Conduttore del Vagone Magico. Posso aiutarvi?}{}{}{}{}
+{10}{Vorrei salire a bordo del treno.}{}{5}{}{-12}{}
+{11}{Io va su treno}{}{-4}{}{-12}{}
+{12}{E:}{}{1}{}{-1}{}
+{13}{Sei proprio nel posto giusto. Sei libero di salire sul treno, ma resta nel vagone di coda.}{Sei proprio nel posto giusto. Sei libero di salire sul treno, ma resta nel vagone di coda.}{}{}{}{}
+{14}{[Sali sul treno]}{}{1}{}{-10}{gf2327 0, gv 1037 0}
+{15}{Sei libero di salire sul treno.}{Sei libero di salire sul treno.}{}{}{}{}
+{16}{[Sali sul treno]}{}{1}{}{-10}{gf2327 0, gv 1037 0}
+{17}{}{}{}{}{}{}
+{18}{}{}{}{}{}{}
+{19}{}{}{}{}{}{}
+{20}{[trova la tua prenotazione] Sì, le vostre prenotazioni sono in regola.}{[trova la tua prenotazione] Sì, le vostre prenotazioni sono in regola.}{}{}{}{}
+{21}{Possiamo salire a bordo, allora?}{}{5}{}{-16}{}
+{22}{Io va su treno ora?}{}{-4}{}{-16}{}
+{23}{Incontrate clienti "speciali" a questa estremità del treno?}{}{5}{lf2 0}{38}{}
+{24}{E:}{}{1}{}{-1}{}
+{25}{[Notando una discrepanza] Non sembra esserci alcuna traccia della vostra prenotazione. Siete certi di aver prenotato? Andate a risolvere la questione alla biglietteria. Non ho tempo per queste seccature!}{[Notando una discrepanza] Non sembra esserci alcuna traccia della vostra prenotazione. Siete certi di aver prenotato? Andate a risolvere la questione alla biglietteria. Non ho tempo per queste seccature!}{}{}{}{}
+{26}{E:}{}{1}{}{-1}{}
+{27}{}{}{}{}{}{}
+{28}{}{}{}{}{}{}
+{29}{[Notando una discrepanza] Sembra che siate più persone di quante risultino sulla prenotazione. Vi suggerisco di andare a chiarire la faccenda con la biglietteria. Chiedete prima un rimborso e poi riacquistate il biglietto.}{[Notando una discrepanza] Sembra che siate più persone di quante risultino sulla prenotazione. Vi suggerisco di andare a chiarire la faccenda con la biglietteria. Chiedete prima un rimborso e poi riacquistate il biglietto.}{}{}{}{}
+{30}{Ehm, mi scusi, non so proprio come sia potuto accadere.}{}{5}{}{-1}{}
+{31}{Il personale addetto alle prenotazioni deve aver commesso un errore.}{}{5}{}{-1}{}
+{32}{Chiarirò subito la faccenda e tornerò immediatamente.}{}{5}{}{-1}{}
+{33}{io non sa che succede io torna}{}{-4}{}{-1}{}
+{34}{io va ora.}{}{-4}{}{-1}{}
+{35}{}{}{}{}{}{}
+{36}{}{}{}{}{}{}
+{37}{}{}{}{}{}{}
+{38}{Eheh... Hai proprio ragione. Mi capita ogni genere di gente strana che cerca di prendere il treno. Spetta a me capire quali siano sicuri da far salire a bordo. Il mio piccolo orologio qui mi fa sapere chi ha doti magiche e chi no. L'orologio impazzisce quando c'è un'influenza magica vicina.}{Eheh... Hai proprio ragione. Mi capita ogni genere di gente strana che cerca di prendere il treno. Spetta a me capire quali siano sicuri da far salire a bordo. Il mio piccolo orologio qui mi fa sapere chi ha doti magiche e chi no. L'orologio impazzisce quando c'è un'influenza magica vicina.}{}{}{}{lf2 1}
+{39}{Beh, spero che mi facciate salire a bordo.}{}{5}{}{9}{}
+{40}{Uh... Cosa dice il tuo orologio su di me?}{}{5}{ma 50}{-12}{}
+{41}{Vorrei salire sul treno.}{}{5}{}{-12}{}
+{42}{E:}{}{1}{}{-1}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{Il treno sta per partire. Vi prego, affrettatevi a salire a bordo. Spero che trascorriate un piacevole viaggio a bordo.}{Il treno sta per partire. Vi prego, affrettatevi a salire a bordo. Spero che trascorriate un piacevole viaggio a bordo.}{}{}{}{}
+{46}{[Osservando il suo orologio da tasca] Rilevo una forte presenza MAGICA nel vostro gruppo. Non sapete, stolti, cosa può succedere anche solo avvicinandosi a un potente motore a vapore come questa locomotiva? Andate a parlare con il Capotreno del Vagone dei Maghi! Fuori di qui, subito!}{[Osservando il suo orologio da tasca] Rilevo una forte presenza MAGICA nel vostro gruppo. Non sapete, stolti, cosa può succedere anche solo avvicinandosi a un potente motore a vapore come questa locomotiva? Andate a parlare con il Capotreno del Vagone dei Maghi! Fuori di qui, subito!}{}{}{}{}
+{47}{La mia attitudine non è sufficiente a interferire con i meccanismi.}{}{5}{ma-40, ps 8}{54}{}
+{48}{La mia attitudine non è sufficiente a interferire con i meccanismi.}{}{5}{ma41}{58}{re -5}
+{49}{Andrò a parlare con lui. Vi ringrazio.}{}{5}{}{-1}{}
+{50}{io salire, io dire va bene, io sapere, io fare.}{}{-4}{ma-40, ps 8}{54}{}
+{51}{io salire, io dire va bene, io sapere, io fare.}{}{-4}{ma41}{58}{re -5}
+{52}{io andare. fare cosa dici tu.}{}{-4}{}{-1}{}
+{53}{E:}{}{1}{}{-1}{}
+{54}{[Ti osserva attentamente] Hmm... Sì. Credo che abbiate ragione. Vi consentirò di viaggiare.}{[Ti osserva attentamente] Hmm... Sì. Credo che abbiate ragione. Vi consentirò di viaggiare.}{}{}{}{}
+{55}{[Sali sul treno]}{}{1}{}{-10}{gf2327 0, gv 1037 0}
+{56}{E:}{}{1}{}{-1}{}
+{57}{}{}{}{}{}{}
+{58}{No signore! Non metterò a repentaglio vite per le vostre futili preoccupazioni. ANDATEVENE SUBITO! o dovrò chiamare le guardie. Potete ottenere un rimborso presso l'ufficio prenotazioni.}{No signora! Non metterò a repentaglio vite per le vostre futili preoccupazioni. ANDATEVENE SUBITO! o dovrò chiamare le guardie. Potete ottenere un rimborso presso l'ufficio prenotazioni.}{}{}{}{}
+{59}{E:}{}{1}{}{-1}{}
+{60}{Grazie per aver viaggiato a bordo del treno. Ci auguriamo che gradiate il vostro soggiorno a Tarant.}{Grazie per aver viaggiato a bordo del treno. Ci auguriamo che gradiate il vostro soggiorno a Tarant.}{}{}{}{}
+{61}{Grazie per aver viaggiato a bordo del treno. Ci auguriamo che gradiate il vostro soggiorno ad Ashbury.}{Grazie per aver viaggiato a bordo del treno. Ci auguriamo che gradiate il vostro soggiorno ad Ashbury.}{}{}{}{}
+{62}{[osservando nervosamente il suo orologio da tasca] Signore, la magia che sto rilevando è così forte che non posso assolutamente permettervi di viaggiare sul treno! Il rischio è semplicemente troppo grande! Mi dispiace, ma dovrete chiedere un rimborso e lasciare immediatamente la stazione!}{[studiando il suo orologio da tasca] Signora, la magia che sto rilevando è così forte che non posso assolutamente permettervi di viaggiare sul treno! Il rischio è semplicemente troppo grande! Mi dispiace, ma dovrete chiedere un rimborso e lasciare immediatamente la stazione!}{}{}{}{}
+{63}{Potreste fare un'eccezione? Devo assolutamente arrivare ad Ashbury.}{}{5}{ps 18}{54}{}
+{64}{Potreste fare un'eccezione? Devo assolutamente arrivare ad Ashbury.}{}{5}{ps -14}{58}{}
+{65}{Voglio il rimborso.}{}{5}{}{-1}{}
+{66}{io va ora.}{}{-4}{}{-1}{}
+{67}{}{}{}{}{}{}
+{68}{}{}{}{}{}{}
+{69}{[Notando una discrepanza] Sembra che siate più persone di quante risultino sulla prenotazione. Vi suggerisco di andare a chiarire la faccenda con la biglietteria. Chiedete prima un rimborso e poi riacquistate il biglietto.}{[Notando una discrepanza] Sembra che siate più persone di quante risultino sulla prenotazione. Vi suggerisco di andare a chiarire la faccenda con la biglietteria. Chiedete prima un rimborso e poi riacquistate il biglietto.}{}{}{}{}
+{70}{I:}{}{5}{}{-1}{}
+{71}{E:}{}{5}{}{-1}{}
+{72}{I:}{}{-4}{}{-1}{}
+{73}{E:}{}{-4}{}{-1}{}
+{74}{Santo cielo, non permettiamo a non-morti di salire sul treno! Togliete quell'affare di mezzo!}{Santo cielo, non permettiamo a non-morti di salire sul treno! Togliete quell'affare di mezzo!}{}{}{}{}
+{75}{E:}{}{5}{}{-1}{}
+{76}{E:}{}{-4}{}{-1}{}
+{77}{}{}{}{}{}{}
+{78}{}{}{}{}{}{}
+{79}{}{}{}{}{}{}
+{80}{Spiacente, NESSUN animale è ammesso sul treno.}{Spiacente, non sono ammessi animali sul treno.}{}{}{}{}
+{81}{E:}{}{5}{}{-1}{}
+{82}{E:}{}{-4}{}{-1}{}
+{83}{}{}{}{}{}{}
+{84}{}{}{}{}{}{}
+{85}{}{}{}{}{}{}
+{86}{[studiando il suo orologio da tasca] Percepisco una presenza magica nel vostro gruppo.}{[studiando il suo orologio da tasca] Percepisco una presenza magica nel vostro gruppo.}{}{}{}{}
+{87}{Bene, mi trovo al Vagone Magico. Posso salire sul treno?}{}{5}{}{13}{}
+{88}{io in posto giusto io viaggia treno}{}{-4}{}{13}{}
+{89}{E:}{}{1}{}{-1}{}
+{90}{[studiando il suo orologio da tasca] Percepisco una presenza magica nel vostro gruppo.}{[studiando il suo orologio da tasca] Percepisco una presenza magica nel vostro gruppo.}{}{}{}{}
+{91}{Bene, mi trovo al Vagone Magico. Posso salire sul treno?}{}{5}{}{95}{}
+{92}{io in posto giusto io viaggia treno}{}{-4}{}{95}{}
+{93}{E:}{}{1}{}{-1}{}
+{94}{}{}{}{}{}{}
+{95}{Sei proprio nel posto giusto. Sei libero di salire sul treno, ma resta nel vagone di coda. IN NESSUN CASO SPOSTATI VERSO LA PARTE ANTERIORE DEL TRENO. Stiamo per partire. Tutti a bordo!!}{Sei proprio nel posto giusto. Sei libero di salire sul treno, ma resta nel vagone di coda. IN NESSUN CASO SPOSTATI VERSO LA PARTE ANTERIORE DEL TRENO. Stiamo per partire. Tutti a bordo!!}{}{}{}{}
+{96}{[Sali sul treno]}{}{1}{}{-10}{gf2327 0, gv 1037 0}
+{97}{E:}{}{1}{}{-1}{}
+{98}{}{}{}{}{}{}
+{99}{}{}{}{}{}{}
+{100}{[studiando il suo orologio da tasca] Percepisco una presenza magica nel vostro gruppo.}{[studiando il suo orologio da tasca] Percepisco una presenza magica nel vostro gruppo.}{}{}{}{}
+{101}{Bene, mi trovo al Vagone Magico. Posso salire sul treno?}{}{5}{}{62}{}
+{102}{io in posto giusto io viaggia treno}{}{-4}{}{62}{}
+{103}{E:}{}{1}{}{-1}{}
+{104}{}{}{}{}{}{}
+{105}{}{}{}{}{}{}

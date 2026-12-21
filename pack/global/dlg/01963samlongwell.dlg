@@ -1,0 +1,56 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{3}{Mi scusi? Non si stava rivolgendo a me, vero?}{}{5}{re-40, ch10}{120}{re50 }
+{4}{La prego, onorevole signore, chiedo solo un misero istante del suo tempo.}{}{5}{re-40, ch-9}{130}{re+10 }
+{5}{Come procede l'articolo?}{}{5}{re41, gf2408 1}{140}{ }
+{9}{W:}{}{-4}{lf1 0}{15}{lf1 1 }
+{10}{Ho le prove di una cospirazione che potrebbe interessarle.}{}{5}{lf1 1, in5247, gf2408 0}{35}{ }
+{11}{Io ha libro brutto per omini buffi a Tant.}{}{-4}{lf1 1, in5247, gf2408 0}{85}{ }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Mi chiamo Sam Longwell e questa è la redazione distaccata di Caladon del Tarantiano.}{Mi chiamo Sam Longwell e questa è la redazione distaccata di Caladon del Tarantiano.}{}{}{}{ }
+{16}{Il Tarantiano? Caladon non ha un proprio giornale?}{}{5}{}{25}{ }
+{17}{Ho le prove di una cospirazione che potrebbe interessarle.}{}{5}{lf1 1, in5247}{35}{ }
+{19}{Io ha libro brutto per omini buffi a Tant.}{}{-4}{lf1 1, in5247}{85}{ }
+{21}{E:}{}{-4}{}{0}{ }
+{24}{Piacere di conoscerti. Buona giornata.}{}{5}{}{0}{ }
+{25}{Non ce n'è bisogno. Tutto ciò che accade di importante qui viene trattato sul Tarantiano, e il nome del Tarantiano vende giornali in tutto il mondo.}{Non ce n'è bisogno. Tutto ciò che accade di importante qui viene trattato sul Tarantiano, e il nome del Tarantiano vende giornali in tutto il mondo.}{}{}{}{ }
+{26}{Ho le prove di una cospirazione che potrebbe interessarle.}{}{5}{in5247}{35}{ }
+{27}{Be', se dovessi scoprire qualche notizia non mancherò di portarla qui.}{}{5}{ni5247}{0}{ }
+{28}{Io ha libro brutto per omini buffi a Tant.}{}{-4}{lf1 1, in5247}{85}{ }
+{29}{Io torno se vedo notizie da dire.}{}{-4}{ni5247}{0}{ }
+{35}{[Un'espressione sospettosa gli attraversa il volto.] Cosa intende dire con "cospirazione"? È una specie di scherzo?}{[Un'espressione sospettosa gli attraversa il volto.] Cosa intende dire con "cospirazione"? È una specie di scherzo?}{}{}{}{ }
+{36}{Il Consiglio Industriale ha allevato illegalmente dei mezzogre!}{}{5}{}{45}{ }
+{45}{Mettiamo che questa storia mi interessasse... mi servirebbero delle prove.}{Mettiamo che questa storia mi interessasse... mi servirebbero delle prove.}{}{}{}{ }
+{46}{È tutto qui dentro. [Mostragli il diario.]}{}{5}{}{55}{ }
+{55}{Per gli dèi!! È sbalorditivo! Posso farmi una reputazione con una storia simile... se me la lasci, la stamperò integralmente. Sarà lo scoop del secolo!}{Per gli dèi!! È sbalorditivo! Posso farmi una reputazione con una storia simile... se me la lasci, la stamperò integralmente. Sarà lo scoop del secolo!}{}{}{}{ }
+{56}{Quanto mi pagheresti per questo?}{}{5}{}{65}{ }
+{57}{D'accordo, eccolo qui. [Dagli il libro.]}{}{5}{}{75}{in5247 }
+{59}{Non credo proprio. Devo andare.}{}{5}{}{0}{lf2 1 }
+{65}{Cosa, stai scherzando? Con lo stipendio di un giornalista? Potrei darti... cento monete. Che ne dici?}{Cosa, stai scherzando? Con lo stipendio di un giornalista? Potrei darti... cento monete. Che ne dici?}{}{}{}{ }
+{66}{D'accordo, eccolo qui. [Dagli il libro.]}{}{5}{}{75}{in5247, $$100 }
+{73}{Non credo proprio. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{74}{}{}{}{}{}{ }
+{75}{[Sfogliando il libro] Non posso crederci! È proprio quello che stavo aspettando. Scriverò subito l'articolo per farlo uscire sul giornale di domani.}{[Sfogliando il libro] Non posso crederci! È proprio quello che stavo aspettando. Scriverò subito l'articolo per farlo uscire sul giornale di domani.}{}{}{}{gf2408 1 }
+{76}{E:}{}{1}{}{0}{ }
+{85}{Che cosa hai detto?}{Che cosa hai detto?}{}{}{}{ }
+{86}{Io ha libro brutto per omini buffi a Tant!}{}{-4}{}{95}{ }
+{95}{Di che stai parlando? Non riesco a capirti.}{Di che stai parlando? Non riesco a capirti.}{}{}{}{ }
+{96}{Loro fanno nuovi mezzogre! Donne schiave!}{}{-4}{}{105}{ }
+{105}{Se ho capito quello che stai dicendo, cosa di cui dubito, mi servirebbero delle prove per avvalorare una storia simile.}{Se ho capito quello che stai dicendo, cosa di cui dubito, mi servirebbero delle prove per avvalorare una storia simile.}{}{}{}{ }
+{106}{Eh?}{}{-4}{}{115}{ }
+{115}{Prove! Ho bisogno di prove!}{Prove! Ho bisogno di prove!}{}{}{}{ }
+{116}{Ugh. [Dagli il libro.]}{}{-4}{}{75}{ }
+{119}{No. Io va ora.}{}{-4}{}{0}{ }
+{120}{No, non lo ero, stavo pensando a tutt'altro, ovviamente. Non sarei mai così scortese con un concittadino. Cosa posso fare per te?}{No, non lo ero, stavo pensando a tutt'altro, ovviamente. Non sarei mai così scortese con un concittadino. Cosa posso fare per te?}{}{}{}{ }
+{121}{W:}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{122}{Ho le prove di una cospirazione che potrebbe interessarle.}{}{5}{lf1 1, in5247, gf2408 0}{35}{ }
+{123}{Come procede l'articolo?}{}{5}{gf2408 1}{140}{ }
+{129}{E:}{}{5}{}{0}{ }
+{130}{Immagino che non mi ucciderà ascoltarti blaterare per un momento.}{Immagino che non mi ucciderà ascoltarti blaterare per un momento.}{}{}{}{ }
+{131}{Grazie, signore. Posso chiederle il nome, onorevole signore?}{}{5}{re-41, lf1 0}{15}{re41, lf1 1 }
+{132}{Grazie, signore. Posso chiederle il nome, onorevole signore?}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{133}{Ho le prove di una cospirazione che potrebbe interessarle.}{}{5}{lf1 1, in5247, re41, gf2408 0}{35}{ }
+{134}{Ho le prove di una cospirazione che potrebbe interessarle.}{}{5}{lf1 1, in5247, re-41, gf2408 0}{35}{re41 }
+{135}{Come procede l'articolo?}{}{5}{gf2408 1}{140}{ }
+{139}{Sbagliato! Ti ucciderà, proprio adesso!}{}{5}{}{0}{co }
+{140}{Ci sto ancora lavorando. Dovrebbe uscire sui giornali entro domani, come ho detto.}{Ci sto ancora lavorando. Dovrebbe uscire sui giornali entro domani, come ho detto.}{}{}{}{ }

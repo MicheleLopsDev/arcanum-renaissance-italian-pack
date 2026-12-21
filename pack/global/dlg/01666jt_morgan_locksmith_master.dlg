@@ -1,0 +1,72 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{JT Morgan?}{}{5}{qu1112 2, re 41}{11}{}
+{3}{Non è questo il modo di parlare a qualcuno che sta per liberarvi...}{}{5}{qu1112 2, re -40}{18}{}
+{4}{Chi sei?}{}{5}{qu1112 0}{51}{}
+{5}{Signor Morgan?}{}{5}{qu1112 4}{69}{}
+{6}{Gei Ti Moorgan?}{}{-4}{qu1112 2, re 41}{11}{}
+{7}{Questo non gentile! Io fare uscire te!}{}{-4}{qu1112 2, re -40}{18}{}
+{8}{Tu chi sei?}{}{-4}{qu1112 0}{51}{}
+{9}{Gei Ti?}{}{-4}{qu1112 4}{69}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{Sono io. Posso aiutarvi in qualche modo?}{Sono io. Posso aiutarvi in qualche modo?}{}{}{}{}
+{12}{Vostra madre mi ha mandato. Ho i vostri attrezzi.}{}{5}{}{22}{}
+{13}{Vostra madre non vi ha informato che sarei arrivato?}{}{5}{}{22}{}
+{14}{Credo che sia io a potervi aiutare...}{}{5}{}{45}{}
+{15}{Tua mamma dare me attrezzi per te...}{}{-4}{}{22}{}
+{16}{Io penso io aiuto te con qualcosa...}{}{-4}{}{45}{}
+{17}{E:}{}{1}{}{0}{}
+{18}{Oh! Dovete essere quello di cui ha parlato mia madre. Vi prego di accettare le mie scuse. Ricorderò di non essere così scortese in futuro quando incontro qualcuno per la prima volta. Sono impressionato. La vostra abilità è grande, per essere arrivati fin qui...}{Oh! Dovete essere quello di cui ha parlato mia madre. Vi prego di accettare le mie scuse. Ricorderò di non essere così scortese in futuro quando incontro qualcuno per la prima volta. Sono impressionato. La vostra abilità è grande, per essere arrivati fin qui...}{}{}{}{}
+{19}{Vostra madre vi ha informato del nostro accordo?}{}{5}{}{27}{}
+{20}{Lei dice a te cosa io volere?}{}{-4}{}{27}{}
+{21}{E:}{}{1}{}{0}{}
+{22}{Oh! Sì. Mi aveva avvertito del vostro arrivo. Sono colpito dalla vostra abilità, per essere arrivati così lontano...}{Oh! Sì. Mi aveva avvertito del vostro arrivo. Sono colpito dalla vostra abilità, per essere arrivati così lontano...}{}{}{}{}
+{23}{Vostra madre vi ha informato del nostro accordo?}{}{5}{}{27}{}
+{24}{Lei dice a te cosa io volere?}{}{-4}{}{27}{}
+{25}{E:}{}{1}{}{0}{}
+{26}{Aiuto! Aiuto! GUARDIE!!!}{Aiuto! Aiuto! GUARDIE!!!}{}{}{}{}
+{27}{Sì. In cambio del mio kit da serraturiere, vi addestrerò come Maestro nell'arte. È il minimo che possa fare.}{Sì. In cambio del mio kit da serraturiere, vi addestrerò come Maestro nell'arte. È il minimo che possa fare.}{}{}{}{}
+{28}{Molto bene. Ecco i vostri attrezzi.}{}{5}{}{31}{in 5659}
+{29}{Sì. Qui esser tuoi attrezzi...}{}{-4}{}{31}{in 5659}
+{30}{E:}{}{1}{}{0}{}
+{31}{Grazie. [Si prende un momento per esaminarli] Sì. Ci sono tutti. Molto bene. Ora riguardo al vostro addestramento...}{Grazie. [Si prende un momento per esaminarli] Sì. Ci sono tutti. Molto bene. Ora riguardo al vostro addestramento...}{}{}{}{qu1112 4, gf2277 1}
+{32}{Sì?}{}{5}{}{35}{}
+{33}{Sì?}{}{-4}{}{35}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Riuscendo a portarmi questi strumenti, avete dimostrato di padroneggiare già l'arte dei serraturieri. La vostra abilità è sbalorditiva. Oserei dire che rivaleggia con la mia? Permettetemi di conferirvi il titolo formale di Maestro serraturiere. Ve lo siete guadagnato.}{Riuscendo a portarmi questi strumenti, avete dimostrato di padroneggiare già l'arte dei serraturieri. La vostra abilità è sbalorditiva. Oserei dire che rivaleggia con la mia? Permettetemi di conferirvi il titolo formale di Maestro serraturiere. Ve lo siete guadagnato.}{}{}{}{tr14 3, rq2173, rp1021}
+{36}{Grazie. Ce ne andiamo da questo luogo miserabile?}{}{5}{}{39}{}
+{37}{Grazzie. Tu pronto andare?}{}{-4}{}{39}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{Dovete ripercorrere i vostri passi e andarvene da soli. Aspetterò un po' per permettervi un passaggio sicuro. Una volta che sarò sicuro che ve ne siete andati, tenterò la fuga. Non ha senso che ci beccano in due, se dovesse suonare l'allarme. Siate prudenti. Ora andate!}{Dovete ripercorrere i vostri passi e andarvene da soli. Aspetterò un po' per permettervi un passaggio sicuro. Una volta che sarò sicuro che ve ne siete andati, tenterò la fuga. Non ha senso che ci beccano in due, se dovesse suonare l'allarme. Siate prudenti. Ora andate!}{}{}{}{}
+{40}{Me ne vado. È stato un piacere conoscervi, signore. Addio.}{}{5}{}{0}{}
+{41}{Credo che dovrebbe esserci un solo Maestro... Io. Mi dispiace tanto...}{}{5}{}{}{co, fl 26}
+{42}{Io vado. Grazzie. Ciao-ciao.}{}{-4}{}{0}{}
+{43}{Dovrebbe essere solo un Maestr'o io penso. Ciao-ciao...}{}{-4}{}{}{co, fl 26}
+{44}{E:}{}{1}{}{0}{}
+{45}{Che volete dire? Chi siete!?!}{Che volete dire? Chi siete!?!}{}{}{}{}
+{46}{Vostra madre non vi ha informato che sarei arrivato?}{}{5}{}{22}{}
+{47}{Vostra madre mi ha mandato. Ho i vostri attrezzi.}{}{5}{}{22}{}
+{48}{Tua mamma non dire a te io venire qui?}{}{-4}{}{22}{}
+{49}{Tua mamma dare me attrezzi per te...}{}{-4}{}{22}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{Beh, io sono JT Morgan, Maestro serraturiere.}{Beh, io sono JT Morgan, Maestro serraturiere.}{}{}{}{}
+{52}{Un Maestro, eh? Come siete entrato qui?}{}{5}{}{59}{}
+{53}{Maestro, eh? Beh, sono qui per liberarvi. Su, unitevi a me...}{}{5}{}{63}{}
+{54}{E io sono il vostro peggior incubo...}{}{5}{}{}{co, fl 26}
+{55}{Maest'ro, eh? Perché tu qui?}{}{-4}{}{59}{}
+{56}{Maest'ro, eh? Io fare uscire te. Tu vieni con me...}{}{-4}{}{63}{}
+{57}{Io tua morte...}{}{-4}{}{}{co, fl 26}
+{58}{E:}{}{1}{}{0}{}
+{59}{Sono stato sorpreso mentre stavo derubando il palazzo reale. Quel maledetto nuovo dispositivo tecnologico mi ha acchiappato al volo! Da allora sono qui.}{Sono stato sorpreso mentre stavo derubando il palazzo reale. Quel maledetto nuovo dispositivo tecnologico mi ha acchiappato al volo! Da allora sono qui.}{}{}{}{}
+{60}{Che peccato. Perché non vi unite a me?}{}{5}{}{63}{}
+{61}{Questo non buono. Tu vieni con me?}{}{-4}{}{63}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{Non ci riesco. Le misure di sicurezza messe in atto per trattenermi qui sono impenetrabili. Ho provato tutto ciò che so. Non funziona nulla.}{Non ci riesco. Le misure di sicurezza messe in atto per trattenermi qui sono impenetrabili. Ho provato tutto ciò che so. Non funziona nulla.}{}{}{}{}
+{64}{Non preoccupatevi. Vi farò uscire...}{}{5}{}{0}{}
+{65}{Mmh. Immagino che dovrò uccidervi attraverso le sbarre...}{}{5}{}{}{co, fl 26}
+{66}{Questo bene. Io porto via te...}{}{-4}{}{0}{}
+{67}{Peccato. Io solo dovere uccidere te attraverso quelle sbarre...}{}{-4}{}{}{co, fl 26}
+{68}{E:}{}{1}{}{0}{}
+{69}{Sì?}{Sì?}{}{}{}{}
+{70}{Grazie ancora per il mio addestramento. Vi auguro buona fortuna per la vostra fuga.}{}{5}{}{0}{}
+{71}{Grazzie. Io spero tua fuga andare bene. Ciao-ciao.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}

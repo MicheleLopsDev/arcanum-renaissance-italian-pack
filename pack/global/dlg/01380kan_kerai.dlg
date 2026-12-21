@@ -1,0 +1,261 @@
+{1}{[La creatura davanti a te è ricoperta di scaglie, con un'ampia bocca piena di denti affilati e occhi dell'argento più freddo. Vari tatuaggi le ricoprono gran parte del corpo.] Traditore sangue-caldo. Assassino di prole. Cosa ti porta qui? Quale morte porti? Quali menzogne racconterai? Kan Kerai sta davanti a te. Il mio potere è superiore al tuo...}{[La creatura davanti a te è ricoperta di scaglie, con un'ampia bocca piena di denti affilati e occhi dell'argento più freddo. Vari tatuaggi le ricoprono gran parte del corpo.] Traditore sangue-caldo. Assassino di prole. Cosa ti porta qui? Quale morte porti? Quali menzogne racconterai? Kan Kerai sta davanti a te. Il mio potere è superiore al tuo...}{}{}{}{ru2130}
+{2}{Chiedo scusa? Ci siamo già incontrati prima? Non ho mai visto uno della tua specie...}{}{5}{}{9}{}
+{3}{Non so bene chi o cosa tu sia, ma non mi piace il tuo tono...}{}{5}{}{82}{re -5, lc1 1}
+{9}{Ti conosco, traditore. Conosco TUTTI i vostri volti, sangue-caldo. Tutti uguali. Tutti bugiardi e assassini. Tutti portatori di morte...}{Ti conosco, traditore. Conosco TUTTI i vostri volti, sangue-caldo. Tutti uguali. Tutti bugiardi e assassini. Tutti portatori di morte...}{}{}{}{}
+{10}{Ascolta... forse dovresti spiegarmi cosa sta succedendo qui...}{}{5}{}{20}{}
+{11}{Che intendi dire col fatto che conosci TUTTI i nostri volti...?}{}{5}{}{26}{}
+{12}{Tu non sai chi sono. È presuntuoso da parte tua dirlo...}{}{5}{}{90}{re -5, lc1 2}
+{13}{Non sei altro che un selvaggio. Mi occuperò di te di conseguenza...}{}{5}{}{}{co, fl 80}
+{14}{Ne ho già abbastanza di tutto questo. Me ne vado...}{}{5}{}{0}{lf4 1, lc2 1, re -3}
+{20}{Tu lo sai, sangue-caldo. Fosse rivestite di denti di metallo, reti per catturare le donne, le vostre armi di lampi e dolore. Cacciate bene i bambini e i vecchi, ma Kan Kerai non è un bersaglio così facile. Affrontami, sangue-caldo...}{Tu lo sai, sangue-caldo. Fosse rivestite di denti di metallo, reti per catturare le donne, le vostre armi di lampi e dolore. Cacciate bene i bambini e i vecchi, ma Kan Kerai non è un bersaglio così facile. Affrontami, sangue-caldo...}{}{}{}{}
+{21}{Fosse con i denti... reti... la vostra gente viene cacciata?}{}{5}{}{44}{}
+{22}{Cosa c'entra tutto questo con l'elfo tenuto prigioniero qui?}{}{5}{}{49}{}
+{23}{Capisco che tu sia turbato, ma non c'è bisogno di essere così ostile...}{}{5}{}{90}{re -5, lc1 3}
+{24}{E:}{}{5}{}{0}{lf4 1, lc2 2, re -3}
+{26}{Le tue due facce. Le tue parole. Le tue menzogne. I Bedokaan vivono qui nelle Paludi Oscure da quando la luna era giovane e le acque ci cantavano canzoni. Siamo antichi. Non parliamo la tua lingua. Tu non conosci le nostre usanze, le vie del sangue-freddo...}{Le tue due facce. Le tue parole. Le tue menzogne. I Bedokaan vivono qui nelle Paludi Oscure da quando la luna era giovane e le acque ci cantavano canzoni. Siamo antichi. Non parliamo la tua lingua. Tu non conosci le nostre usanze, le vie del sangue-freddo...}{}{}{}{}
+{27}{Sì, ma non tutti i "sangue-caldo" sono uguali...}{}{5}{}{60}{}
+{28}{Cosa sono le "usanze a sangue-freddo"? Di cosa stai parlando?}{}{5}{}{32}{}
+{29}{Le tue parole sono vuote. Non ho altra scelta che sbarazzarmi di te.}{}{5}{}{}{co, fl 80}
+{30}{E:}{}{5}{}{0}{lf4 1, lc2 3, re -3}
+{32}{Non capiresti le vie del sangue-freddo. Sognare l'antico sogno, le fredde visioni, vivere secondo il codice dei padri-serpente. La caccia, le furie rettiliane, le acque fresche e gli argini di fango cotti dal sole che chiamiamo casa...}{Non capiresti le vie del sangue-freddo. Sognare l'antico sogno, le fredde visioni, vivere secondo il codice dei padri-serpente. La caccia, le furie rettiliane, le acque fresche e gli argini di fango cotti dal sole che chiamiamo casa...}{}{}{}{}
+{33}{Le tue usanze sono strane, ma mi piacerebbe impararle...}{}{5}{}{38}{}
+{34}{Concentriamoci su ciò che conta... il prigioniero elfo...}{}{5}{}{49}{re -5}
+{35}{Hai ragione, non le capisco. E non ho intenzione di farlo...}{}{5}{}{82}{re -5, lc1 5}
+{36}{E:}{}{5}{}{0}{lf4 1, lc2 4, re -3}
+{38}{Che uso faresti delle nostre usanze? Vorresti conoscerci meglio per trovare le nostre debolezze? Per distruggerci come la tua specie ha distrutto le nostre case e le nostre terre? È l'unico modo che conosci, sangue-caldo, e Kan Kerai non lo tollererà oltre...}{Che uso faresti delle nostre usanze? Vorresti conoscerci meglio per trovare le nostre debolezze? Per distruggerci come la tua specie ha distrutto le nostre case e le nostre terre? È l'unico modo che conosci, sangue-caldo, e Kan Kerai non lo tollererà oltre...}{}{}{}{}
+{39}{Ti ho forse fatto qualcosa? I sangue-caldo non sono tutti uguali...}{}{5}{}{60}{}
+{40}{Mi è evidente che non hai alcuna intenzione di parlare in modo ragionevole...}{}{5}{}{90}{re -5, lc1 6}
+{41}{Spero proprio che questa non sia una minaccia...}{}{5}{}{82}{re -5, lc1 7}
+{42}{E:}{}{5}{}{0}{lf4 1, lc2 5, re -3}
+{44}{Cacciata? Sì, le nostre donne e i nostri piccoli. Gli anziani. Ora sarà Kan Kerai a cacciare. Ho già catturato il sangue-caldo pallido dalle orecchie a punta. L'ho legato con il mio potere. Toccherà a te, subito dopo. E poi Kan Kerai andrà al villaggio sugli alberi dei sangue-caldo e lo raderà al suolo col fuoco...}{Cacciata? Sì, le nostre donne e i nostri piccoli. Gli anziani. Ora sarà Kan Kerai a cacciare. Ho già catturato il sangue-caldo pallido dalle orecchie a punta. L'ho legato con il mio potere. Toccherà a te, subito dopo. E poi Kan Kerai andrà al villaggio sugli alberi dei sangue-caldo e lo raderà al suolo col fuoco...}{}{}{}{}
+{45}{Pensi che l'elfo stesse dando la caccia alla tua gente?}{}{5}{}{49}{}
+{46}{Non minacciarmi mai, lucertola. Non tollererò parole simili...}{}{5}{}{90}{re -5, lc1 8}
+{47}{E:}{}{5}{}{0}{lf4 1, lc2 6}
+{49}{Intendi orecchie a punta? Pallido sangue-caldo? Lo abbiamo catturato mentre si intrufolava nelle nostre paludi, tramando altra morte con le sue armi e le sue strane usanze. Ma Kan Kerai si è abbattuto su di lui, e le mie arti erano superiori alle sue, così l'ho portato qui, legato come il frutto della caccia...}{Intendi orecchie a punta? Pallido sangue-caldo? Lo abbiamo catturato mentre si intrufolava nelle nostre paludi, tramando altra morte con le sue armi e le sue strane usanze. Ma Kan Kerai si è abbattuto su di lui, e le mie arti erano superiori alle sue, così l'ho portato qui, legato come il frutto della caccia...}{}{}{}{}
+{50}{Questi orecchie-a-punta... ti ha attaccato?}{}{5}{}{55}{}
+{51}{Hai mai avuto PROBLEMI con i sangue-caldo dalla pelle chiara prima d'ora?}{}{5}{}{67}{}
+{52}{La pagherai cara per aver trattato così questo elfo, rettile...}{}{5}{}{82}{re -5, lc1 9}
+{53}{E:}{}{5}{}{0}{lf4 1, lc2 7, re -3}
+{55}{No... ma vengono nelle Paludi Tenebrose con armi e parole potenti. Perché sono venuti qui? Hanno i loro alberi e le loro foreste... perché vengono nelle nostre paludi? È sempre stato così con i sangue-caldo. Vogliono sempre di più. Portano sempre la rovina...}{No... ma vengono nelle Paludi Tenebrose con armi e parole potenti. Perché sono venuti qui? Hanno i loro alberi e le loro foreste... perché vengono nelle nostre paludi? È sempre stato così con i sangue-caldo. Vogliono sempre di più. Portano sempre la rovina...}{}{}{}{}
+{56}{Gli elfi? Hanno portato la rovina?}{}{5}{}{67}{}
+{57}{La tua vista è ristretta, lucertola. Ti consiglio di aprire gli occhi...}{}{5}{}{90}{re -5, lc1 10}
+{58}{E:}{}{5}{}{0}{lf4 1, lc2 8, re -3}
+{60}{No? Tutti i sangue-caldo temono i Bedokaan. Tutti i sangue-caldo ignorano le nostre usanze, le usanze a sangue-freddo. Tutti i sangue-caldo uccidono i Bedokaan, contaminano le nostre paludi e intorbidiscono le nostre acque. Voi tutti odiate e distruggete senza ragione...}{No? Tutti i sangue-caldo temono i Bedokaan. Tutti i sangue-caldo ignorano le nostre usanze, le usanze a sangue-freddo. Tutti i sangue-caldo uccidono i Bedokaan, contaminano le nostre paludi e intorbidiscono le nostre acque. Voi tutti odiate e distruggete senza ragione...}{}{}{}{}
+{61}{L'ho forse fatto? Ho ucciso la tua gente?}{}{5}{}{72}{re +5}
+{62}{Gli elfi... ehm, quelli dalle orecchie a punta... hanno mai ucciso la tua gente prima d'ora?}{}{5}{}{67}{}
+{63}{Hai parlato delle "vie del sangue-freddo". Cosa intendevi?}{}{5}{}{32}{}
+{64}{E continuerò in questa tradizione, rettile. Cominciando da te...}{}{5}{}{}{co, fl 80}
+{65}{E:}{}{5}{}{0}{lf4 1, lc2 9, re -3}
+{67}{[Si ferma un istante a riflettere.] No, le orecchie a punta non hanno mai ucciso i Bedokaan prima d'ora, né hanno rovinato la terra. Ma non siamo prede facili, sangue-caldo. Un cacciatore in una pelle diversa resta pur sempre un cacciatore. E Kan Kerai non se ne va in silenzio, lui...}{[Si ferma un istante a riflettere.] No, le orecchie a punta non hanno mai ucciso i Bedokaan prima d'ora, né hanno rovinato la terra. Ma non siamo prede facili, sangue-caldo. Un cacciatore in una pelle diversa resta pur sempre un cacciatore. E Kan Kerai non se ne va in silenzio, lui...}{}{}{}{}
+{68}{Aspetta un momento. Né gli elfi né io ti abbiamo fatto alcun male...}{}{5}{}{76}{}
+{69}{Ne ho abbastanza dei tuoi deliri incoerenti. Preparati a morire...}{}{5}{}{}{co, fl 80}
+{72}{No, non hai mai ucciso i Bedokaan prima. Ma tu sei un sangue-caldo, tu...}{No, non hai mai ucciso i Bedokaan prima. Ma tu sei un sangue-caldo, tu...}{}{}{}{}
+{73}{Aspetta, ti prego. E gli elfi? Hanno già ucciso dei Bedokaan in passato?}{}{5}{}{67}{}
+{76}{[Rimane in silenzio.] Sì. Le parole che pronunci sono vere, sangue-caldo. Ma... [La sua mano si sposta verso la spada.] ...ciò non significa che non lo farai.}{[Rimane in silenzio.] Sì. Le parole che pronunci sono vere, sangue-caldo. Ma... [La sua mano si sposta verso la spada.] ...ciò non significa che non lo farai.}{}{}{}{}
+{77}{D'accordo. Mi chiamo @PCNAME@.}{}{5}{}{100}{re +10}
+{78}{Hai ragione. Ti consiglio di ricordartelo e di fare come dico...}{}{5}{}{}{co, fl 80}
+{80}{Conosco le vostre usanze, sangue-caldo. Tutto ciò che capite è la morte...}{Conosco le vostre usanze, sangue-caldo. Tutto ciò che capite è la morte...}{}{}{}{}
+{82}{Le tue parole sono oscure, straniero, come il tuo cuore da sangue-caldo. Vuoi mettere alla prova la mia pazienza...?}{Le tue parole sono oscure, straniero, come il tuo cuore da sangue-caldo. Vuoi mettere alla prova la mia pazienza...?}{}{}{}{}
+{83}{No. Ma non capisco perché ce l'abbie con me...}{}{5}{lc1 1}{9}{}
+{84}{Non voglio combattere. Parliamo del prigioniero elfo...}{}{5}{lc1 5}{49}{}
+{85}{No! Ma cosa ti ho fatto? Non siamo tutti uguali!}{}{5}{lc1 7}{60}{}
+{86}{Non abbiamo bisogno di arrivare a tanto. L'elfo ti ha attaccato?}{}{5}{lc1 9}{55}{}
+{87}{Basta così. Meriti di morire, lucertola...}{}{5}{}{}{co, fl 80}
+{90}{Kan Kerai percepisce la tua rabbia. Forse desideri metterti contro di me, sangue-caldo?}{Kan Kerai percepisce la tua rabbia. Forse desideri metterti contro di me, sangue-caldo?}{}{}{}{}
+{91}{Naturalmente no. Forse dovresti spiegarmi cosa sta succedendo qui...}{}{5}{lc1 2}{20}{}
+{92}{Non c'è bisogno di farlo. Hai detto che la vostra gente veniva cacciata...?}{}{5}{lc1 3}{44}{}
+{93}{No! Ma cosa ti ho fatto? Non siamo tutti uguali!}{}{5}{lc1 6}{60}{}
+{94}{Ti prego, siamo civili! Quindi gli elfi stavano cacciando i Bedokaan?}{}{5}{lc1 8}{49}{}
+{95}{In che modo gli elfi hanno portato rovina ai Bedokaan?}{}{5}{lc1 10}{67}{}
+{96}{Metto fine alle tue farneticazioni, mostro...}{}{5}{}{}{co, fl 80}
+{100}{[China il capo, rigidamente.] E io sono Kan Kerai, capotribù dei Bedokaan. Cosa ti porta al nostro villaggio, sangue-caldo? Sei venuto in difesa di questo... e-elfo?}{[China il capo, rigidamente.] E io sono Kan Kerai, capotribù dei Bedokaan. Cosa ti porta al nostro villaggio, sangue-caldo? Sei venuto in difesa di questo... e-elfo?}{}{}{}{}
+{101}{Sì. Credo che tu lo stia imprigionando ingiustamente...}{}{5}{}{107}{re -10}
+{102}{Forse. Devo sapere cosa è successo qui...}{}{5}{}{111}{re +5}
+{103}{Parliamo di questo più tardi...}{}{5}{}{}{lf5 1, lc3 1, fl 105}
+{105}{Sì... credo che abbiamo molto di cui parlare.}{Sì... credo che abbiamo molto di cui parlare.}{}{}{}{}
+{107}{Cosa ne sai tu delle loro usanze? Presumi che gli elfi siano innocenti e che i Bedokaan siano malvagi. Lo so... tutti i sangue-caldo la pensano come te. Temono le usanze a sangue-freddo, ci vedono come bestie, prive di amore o ragione...}{Cosa ne sai tu delle loro usanze? Presumi che gli elfi siano innocenti e che i Bedokaan siano malvagi. Lo so... tutti i sangue-caldo la pensano come te. Temono le usanze a sangue-freddo, ci vedono come bestie, prive di amore o ragione...}{}{}{}{}
+{108}{Per favore perdonami. Non volevo offendere. Cosa è successo qui?}{}{5}{}{111}{re +5}
+{109}{Basta con questi discorsi. Ci sarà guerra tra noi...}{}{5}{}{}{co, fl 80}
+{111}{Vorresti ascoltare la nostra storia? Molto bene. Come ho detto, i Bedokaan vivono nelle Paludi Oscure da quando le stagioni hanno preso a scorrere, e per tutto questo tempo siamo rimasti per conto nostro. Sapevamo degli elfi, ma non ci nuocevano, e accettavamo il loro posto nella natura...}{Vorresti ascoltare la nostra storia? Molto bene. Come ho detto, i Bedokaan vivono nelle Paludi Oscure da quando le stagioni hanno preso a scorrere, e per tutto questo tempo siamo rimasti per conto nostro. Sapevamo degli elfi, ma non ci nuocevano, e accettavamo il loro posto nella natura...}{}{}{}{}
+{112}{Ma è successo qualcosa? Hai detto che la tua gente è stata cacciata?}{}{5}{}{114}{}
+{114}{Sì. Quattro inverni fa, i sangue-caldo sono venuti nelle nostre paludi, hanno piazzato cose di morte, ci hanno sparato con le loro armi e hanno raccolto i corpi dei morti...}{Sì. Quattro inverni fa, i sangue-caldo sono venuti nelle nostre paludi, hanno piazzato cose di morte, ci hanno sparato con le loro armi e hanno raccolto i corpi dei morti...}{}{}{}{}
+{115}{Chi erano questi sangue-caldo? Hai detto che non erano elfi...}{}{5}{ra 1}{118}{}
+{116}{Chi erano questi sangue-caldo? Hai detto che non erano elfi...}{}{5}{ra -1}{123}{}
+{118}{No, non gli elfi. [Ti guarda, poi annusa l'aria davanti a te.] So che non sei stato tu, @PCNAME@, ma erano della tua specie. Ed erano in molti, e cavalcavano strane creature fatte di legno...}{No, non gli elfi. [Ti guarda, poi annusa l'aria davanti a te.] So che non sei stato tu, @PCNAME@, ma erano della tua specie. Ed erano in molti, e cavalcavano strane creature fatte di legno...}{}{}{}{}
+{119}{Capisco. Uomini sui carri. Da dove venivano?}{}{5}{}{133}{}
+{120}{Cosa hai detto che questi uomini hanno fatto con i corpi della vostra gente?}{}{5}{}{128}{}
+{121}{Parliamone più tardi...}{}{5}{}{}{lf5 1, lc3 2, fl 105}
+{123}{Erano come gli elfi, ma un po' più scuri e non così alti. Non avevano parole di potere, ma avevano strane armi e cavalcavano strane bestie fatte di legno...}{Erano come gli elfi, ma un po' più scuri e non così alti. Non avevano parole di potere, ma avevano strane armi e cavalcavano strane bestie fatte di legno...}{}{}{}{}
+{124}{Capisco. Uomini sui carri. Da dove venivano?}{}{5}{}{133}{}
+{125}{Cosa hai detto che questi uomini hanno fatto con i corpi della vostra gente?}{}{5}{}{128}{}
+{126}{Parliamone più tardi...}{}{5}{}{}{lf5 1, lc3 3, fl 105}
+{128}{[Kan Kerai rimane in silenzio per un momento. Puoi vedere la rabbia ribollire nei suoi occhi d'argento.] Li hanno scuoiati, @PCNAME@. Hanno scuoiato i nostri anziani, i nostri bambini e le nostre donne, e poi hanno gettato i loro resti nella palude. Nessun rito di passaggio, nessuna guida verso i padri-serpente...}{[Kan Kerai rimane in silenzio per un momento. Puoi vedere la rabbia ribollire nei suoi occhi d'argento.] Li hanno scuoiati, @PCNAME@. Hanno scuoiato i nostri anziani, i nostri bambini e le nostre donne, e poi hanno gettato i loro resti nella palude. Nessun rito di passaggio, nessuna guida verso i padri-serpente...}{}{}{}{ru 2131}
+{129}{Mio dio. Bracconieri. Mi dispiace davvero tanto, Kan Kerai...}{}{5}{}{155}{re +10}
+{130}{Sì. Ho sentito dire che le pelli di Bedokaan sono eccellenti per fare valigie...}{}{5}{}{137}{re -10}
+{131}{Ma quest'elfo! Non era lui il responsabile...}{}{5}{}{141}{}
+{133}{Da sud. Sono venuti da sud, oltre le montagne e fin nelle Paludi Oscure. E la terra grida di dolore ovunque la tocchino. Non conoscono la via della terra, né le usanze dei sangue-freddo. E non gli importa...}{Da sud. Sono venuti da sud, oltre le montagne e fin nelle Paludi Oscure. E la terra grida di dolore ovunque la tocchino. Non conoscono la via della terra, né le usanze dei sangue-freddo. E non gli importa...}{}{}{}{}
+{134}{Cosa hai detto che questi uomini hanno fatto con i corpi della vostra gente?}{}{5}{}{128}{}
+{135}{Parliamone più tardi...}{}{5}{}{}{lf5 1, lc3 4, fl 105}
+{137}{Cosa? Le tue parole sputano sulla memoria della mia gente, sul sacro sogno rettiliano. Siete TUTTI uguali, sangue-caldo! Vi distruggerò insieme a questo elfo!}{Cosa? Le tue parole sputano sulla memoria della mia gente, sul sacro sogno rettiliano. Siete TUTTI uguali, sangue-caldo! Vi distruggerò insieme a questo elfo!}{}{}{}{}
+{138}{No! Stavo solo facendo un'osservazione! Aspetta!}{}{5}{}{141}{}
+{139}{Come se avessi il coraggio di affrontarmi, lucertola...}{}{5}{}{}{co, fl 80}
+{141}{No! Non voglio sentire altro! Muoverò guerra a tutti i sangue-caldo! Prima questi malvagi "uomini", e poi gli elfi! Kan Kerai vendicherà la sua gente...!}{No! Non voglio sentire altro! Muoverò guerra a tutti i sangue-caldo! Prima questi malvagi "uomini", e poi gli elfi! Kan Kerai vendicherà la sua gente...!}{}{}{}{}
+{142}{Aspetta! Non è necessario! Solo questi bracconieri sono malvagi!}{}{5}{}{145}{}
+{143}{Non andrai oltre me, Kerai...}{}{5}{}{}{co, fl 80}
+{145}{Le tue parole sono vuote, sangue-caldo. Vuoi dimostrare la tua innocenza? L'innocenza di questo elfo? Allora devi uccidere questi uomini malvagi. Devi ucciderli e tornare da me. Solo allora l'elfo sarà libero...}{Le tue parole sono vuote, sangue-caldo. Vuoi dimostrare la tua innocenza? L'innocenza di questi elfi? Allora devi uccidere questi uomini malvagi. Devi ucciderli e tornare da me. Solo allora questi elfi saranno liberi...}{}{}{}{qu1080 1}
+{146}{Bene. Lo farò.}{}{5}{}{152}{lf1 1, qu1080 2, gf2159 1}
+{147}{Scordatelo. Non ucciderò mai i miei simili, per quanto malvagi siano...}{}{5}{ra 1}{}{lf1 1, fl 150}
+{148}{Non diventerò un assassino per nessuno...}{}{5}{ra -1}{}{lf1 1, fl 150}
+{150}{Bene. Allora vattene da qui. Farò la guerra, e il sangue caldo scorrerà a fiumi...}{Bene. Allora vattene da qui. Farò la guerra, e il sangue caldo scorrerà a fiumi...}{}{}{}{}
+{152}{Lo farai? [Il Bedokaan sembra sorpreso.] Bene. Ecco dove gli uomini sono stati visti l'ultima volta. [Indica un punto sulla tua mappa, non lontano da dove ti trovi.] Uccidi tutti quegli uomini e torna da me...}{Lo farai? [Il Bedokaan sembra sorpreso.] Bene. Ecco dove gli uomini sono stati visti l'ultima volta. [Indica un punto sulla tua mappa, non lontano da dove ti trovi.] Uccidi tutti quegli uomini e torna da me...}{}{}{}{mm 35}
+{153}{E:}{}{5}{}{0}{}
+{155}{Credo alle tue parole, @PCNAME@. Forse TU non sei come gli altri, forse TU potresti riuscire a vedere le visioni fredde. Rimpiangerò di dover fare guerra a tutti i sangue-caldo se tra loro c'è anche solo qualcuno come te. Ma lo farò ugualmente...}{Credo alle tue parole, @PCNAME@. Forse TU non sei come gli altri, forse TU potresti riuscire a vedere le visioni fredde. Rimpiangerò di dover fare guerra a tutti i sangue-caldo se tra loro c'è anche solo qualcuno come te. Ma lo farò ugualmente...}{}{}{}{}
+{156}{Fare la guerra? Ma sono solo questi uomini...!}{}{5}{}{160}{}
+{157}{Non te lo consiglierei, Kan Kerai. Perderesti...}{}{5}{}{166}{}
+{160}{Sì, ma c'è un prezzo in sangue-caldo che deve essere pagato. Gli uomini moriranno, e poi tutta la loro progenie fino a quando non ne rimarrà alcuno. Solo questo placherà la furia dei padri-serpente. Gli elfi sono sangue-caldo. Moriranno anche loro...}{Sì, ma c'è un prezzo in sangue-caldo che deve essere pagato. Gli uomini moriranno, e poi tutta la loro progenie fino a quando non ne rimarrà alcuno. Solo questo placherà la furia dei padri-serpente. Gli elfi sono sangue-caldo. Moriranno anche loro...}{}{}{}{}
+{161}{Per favore! Devi permettermi di convincerti del contrario...}{}{5}{ps 12}{182}{}
+{162}{Per favore! Devi permettermi di convincerti del contrario...}{}{5}{ps -11}{173}{}
+{163}{Stai minacciando anche me, Kan Kerai? Non lo farei, fossi in te...}{}{5}{}{166}{re -5}
+{164}{Suppongo che tu debba seguire la tua strada. Ti lascio al tuo cammino...}{}{5}{}{}{lf1 1, fl 150}
+{166}{[Fa mezzo passo avanti, con la mano esitante sopra la spada.] Suppongo che col tempo si arriverà a questo, @PCNAME@. Non è forse meglio affrontarci ora? Combatterò contro di te qui, con onore, secondo le vie del sangue-freddo...}{[Fa mezzo passo avanti, con la mano esitante sopra la spada.] Suppongo che col tempo si arriverà a questo, @PCNAME@. Non è forse meglio affrontarci ora? Combatterò contro di te qui, con onore, secondo le vie del sangue-freddo...}{}{}{}{}
+{167}{No! Devi permettermi di convincerti che la guerra è una follia!}{}{5}{ps 12}{182}{}
+{168}{No! Devi permettermi di convincerti che la guerra è una follia!}{}{5}{ps -11}{173}{}
+{169}{Sì. Ora è un buon momento come un altro. Addio, Kan Kerai...}{}{5}{}{}{co, fl 171}
+{171}{Molto bene. Hai un cuore a sangue-freddo, @PCNAME@. Ti auguro fortuna quando incontrerai i padri-serpente....}{Molto bene. Hai un cuore a sangue-freddo, @PCNAME@. Ti auguro fortuna quando incontrerai i padri-serpente....}{}{}{}{}
+{173}{No. Non ci sono parole che possano distogliermi dalla mia strada. Devo muovere guerra ai sangue-caldo. A meno che...[Esita.]}{No. Non ci sono parole che possano distogliermi dalla mia strada. Devo muovere guerra ai sangue-caldo. A meno che...[Esita.]}{}{}{}{}
+{174}{Cosa? Cos'altro si può fare?}{}{5}{}{176}{}
+{175}{Capisco. Allora ti lascio al tuo destino...}{}{5}{}{}{lf1 1, fl 150}
+{176}{Puoi pagare il prezzo richiesto dai padri-serpente, @PCNAME@. Se un sangue-caldo uccidessi i responsabili, allora non dovrei muovere guerra contro tutti loro. Le usanze a sangue-freddo permettono questa punizione. Se uccidi questi bracconieri, libererò l'elfo e abbandonerai le vie della guerra. Lo farai?}{Puoi pagare il prezzo richiesto dai padri-serpente, @PCNAME@. Se un sangue-caldo uccidessi i responsabili, allora non dovrei muovere guerra contro tutti loro. Le usanze a sangue-freddo permettono questa punizione. Se uccidi questi bracconieri, libererò l'elfo e abbandonerai le vie della guerra. Lo farai?}{}{}{}{}
+{177}{L'ho già fatto...}{}{5}{gf2150 1}{319}{}
+{178}{Sì, lo farò...}{}{5}{gf2150 0}{152}{lf1 1, qu1080 2, gf2159 1}
+{179}{Scordatelo. Non ucciderò mai i miei simili, per quanto malvagi siano...}{}{5}{ra 1, gf2150 0}{}{lf1 1, fl 150}
+{180}{Non diventerò un assassino per nessuno...}{}{5}{ra -1, gf2150 0}{}{lf1 1, fl 150}
+{182}{Come, @PCNAME@? Rispetto le tue parole e vi scorgo la verità, ma come puoi negare il male che è stato fatto a me e al mio popolo? Non sei d'accordo che debba essere pagato un prezzo?}{Come, @PCNAME@? Rispetto le tue parole e vi scorgo la verità, ma come puoi negare il male che è stato fatto a me e al mio popolo? Non sei d'accordo che debba essere pagato un prezzo?}{}{}{}{}
+{183}{No, ma non tutti devono pagare il prezzo. Parliamo degli elfi...}{}{5}{}{188}{lc1 0}
+{184}{No, ma se muovi guerra ai sangue-caldo, morirai...}{}{5}{}{259}{}
+{185}{No, forse hai ragione. Ma cos'altro si può fare?}{}{5}{}{176}{}
+{186}{Se è la guerra che vuoi, allora cominceremo proprio ora...}{}{5}{}{}{co, fl 171}
+{187}{E:}{}{5}{}{0}{}
+{188}{Sì, parliamo di questo. Il serpente e la lucertola appartengono entrambi ai padri-serpente, entrambi vivono nel sogno rettiliano. Uomini ed elfi sono anch'essi la stessa cosa, del sangue-caldo, e pertanto vivono secondo lo stesso codice...}{Sì, parliamo di questo. Il serpente e la lucertola appartengono entrambi ai padri-serpente, entrambi vivono nel sogno rettiliano. Uomini ed elfi sono anch'essi la stessa cosa, del sangue-caldo, e pertanto vivono secondo lo stesso codice...}{}{}{}{}
+{189}{Solo un sangue-freddo la penserebbe così... devi ascoltare...}{}{5}{}{265}{}
+{190}{Gli elfi hanno il loro codice, diverso da quello degli uomini...}{}{5}{}{194}{                  }
+{191}{Tu presumi che il codice a sangue-freddo sia buono...}{}{5}{}{307}{}
+{192}{E:}{}{5}{}{0}{}
+{194}{Che intendi dire? Non hanno forse la pelle liscia come gli uomini, non cacciano forse con le armi, non indossano abiti e non parlano con parole ricercate? Mi sembrano esattamente la stessa cosa...}{Che intendi dire? Non hanno forse la pelle liscia come gli uomini, non cacciano forse con le armi, non indossano abiti e non parlano con parole ricercate? Mi sembrano esattamente la stessa cosa...}{}{}{}{}
+{195}{Gli elfi vivono sugli alberi, gli uomini vivono in edifici di legno e pietra...}{}{5}{}{271}{}
+{196}{Beh, le loro orecchie sono diverse, tanto per cominciare...}{}{5}{}{271}{}
+{197}{No... hai detto che gli elfi hanno parole di potere... la maggior parte degli uomini no...}{}{5}{}{200}{}
+{198}{E:}{}{5}{}{0}{}
+{200}{Sì...[Vedi che Kan Kerai è un po' confuso.] Abbiamo anche queste parole, @PCNAME@. Questi poteri sono poteri antichi, legati alle acque e alla terra. Vedo che gli elfi possiedono questi poteri, eppure sono sangue-caldo...?}{Sì...[Vedi che Kan Kerai è un po' confuso.] Abbiamo anche queste parole, @PCNAME@. Questi poteri sono poteri antichi, legati alle acque e alla terra. Vedo che gli elfi possiedono questi poteri, eppure sono sangue-caldo...?}{}{}{}{}
+{201}{Sì. La via a sangue-freddo non è l'unica via...}{}{5}{}{277}{}
+{202}{Questo perché anche loro sono legati alla terra...}{}{5}{}{206}{}
+{203}{Forse sei stato troppo rapido nel condannare la via dei sangue-caldo...}{}{5}{}{277}{}
+{204}{E:}{}{5}{}{0}{}
+{206}{Capisco. [Kan Kerai china il capo verso di te.] C'è potere anche nelle TUE parole, @PCNAME@. Forse hai ragione riguardo a questi elfi. Ma che dire degli uomini? Perché Kan Kerai non dovrebbe muovere guerra contro di loro...?}{Capisco. [Kan Kerai china il capo verso di te.] C'è potere anche nelle TUE parole, @PCNAME@. Forse hai ragione riguardo a questi elfi. Ma che dire degli uomini? Perché Kan Kerai non dovrebbe muovere guerra contro di loro...?}{}{}{}{}
+{207}{Mmm. Parlami dei sangue-freddo, com'è...}{}{5}{}{212}{}
+{208}{Non c'è forse posto per la pietà nel sogno dei rettili...?}{}{5}{}{282}{}
+{209}{Forse potresti essere più indulgente con gli uomini. Non sono saggi...}{}{5}{}{282}{}
+{210}{E:}{}{5}{}{0}{}
+{212}{Battiamo di un solo cuore, @PCNAME@. Condividiamo la stessa conoscenza, gli stessi desideri. Guardare nei miei occhi significa guardare negli occhi stessi dei padri-serpente. Capisci? Siamo molti, ma siamo uno.}{Battiamo di un solo cuore, @PCNAME@. Condividiamo la stessa conoscenza, gli stessi desideri. Guardare nei miei occhi significa guardare negli occhi stessi dei padri-serpente. Capisci? Siamo molti, ma siamo uno.}{}{}{}{}
+{213}{Forse questo rende difficile per TE comprenderci...}{}{5}{}{287}{}
+{214}{Kan Kerai deve apprendere una nuova saggezza, la NOSTRA saggezza...}{}{5}{}{287}{}
+{215}{Gli uomini sono diversi, con cuori diversi. Purtroppo, alcuni sono oscuri...}{}{5}{}{218}{}
+{216}{E:}{}{5}{}{0}{}
+{218}{Ah. Dici che il cuore dei sangue-caldo è solo, e batte da solo. Posso capire perché gli elfi possano essere buoni e gli uomini malvagi. Ma come fanno alcuni UOMINI a essere buoni e altri malvagi? Il sangue che scorre nelle vostre vene non è lo stesso sangue? Non sognate lo stesso sogno?}{Ah. Dici che il cuore dei sangue-caldo è solo, e batte da solo. Posso capire perché gli elfi possano essere buoni e gli uomini malvagi. Ma come fanno alcuni UOMINI a essere buoni e altri malvagi? Il sangue che scorre nelle vostre vene non è lo stesso sangue? Non sognate lo stesso sogno?}{}{}{}{}
+{219}{Questa è una differenza importante... sono i cuori degli uomini a CREARE i loro sogni...}{}{5}{}{224}{}
+{224}{[Kan Kerai riflette su questo per un momento.] Interessante, @PCNAME@. Dunque questi... bracconieri... come li chiami tu, fanno un sogno malvagio. E così uccidono la nostra gente. Ma come posso sapere che la maggior parte degli uomini non sia come loro, che tu sia SOLO nel tuo sogno?}{[Kan Kerai riflette su questo per un momento.] Interessante, @PCNAME@. Dunque questi... bracconieri... come li chiami tu, fanno un sogno malvagio. E così uccidono la nostra gente. Ma come posso sapere che la maggior parte degli uomini non sia come loro, che tu sia SOLO nel tuo sogno?}{}{}{}{}
+{225}{Dovrai fidarti della mia parola...}{}{5}{}{292}{}
+{226}{Se così fosse, lascerebbero sopravvivere qualcuno come me?}{}{5}{}{230}{}
+{227}{E:}{}{5}{}{0}{}
+{230}{No... la natura è una maestra severa. Anche tra i Bedokaan, se c'è qualcuno che non ascolta i padri-serpente o non vede le visioni fredde, viene scacciato o distrutto. Immagino che sia lo stesso tra i sangue-caldo...}{No... la natura è una maestra severa. Anche tra i Bedokaan, se c'è qualcuno che non ascolta i padri-serpente o non vede le visioni fredde, viene scacciato o distrutto. Immagino che sia lo stesso tra i sangue-caldo...}{}{}{}{}
+{231}{Penso che probabilmente accada più spesso tra la tua gente...}{}{5}{}{297}{}
+{232}{Lo è. Gli uomini sono malvagi, ma molti di più sono buoni...}{}{5}{}{236}{}
+{233}{E:}{}{5}{}{0}{}
+{236}{Forse, allora, è solo contro questi bracconieri che Kan Kerai deve muovere guerra. Se la maggior parte degli uomini è come te, @PCNAME@, allora forse le usanze dei sangue-caldo sono buone usanze. Ti ringrazio per avermelo mostrato. Te ne sono grato.}{Forse, allora, è solo contro questi bracconieri che Kan Kerai deve muovere guerra. Se la maggior parte degli uomini è come te, @PCNAME@, allora forse le usanze dei sangue-caldo sono buone usanze. Ti ringrazio per avermelo mostrato. Te ne sono grato.}{}{}{}{}
+{237}{E l'elfo? Sarà lasciato libero?}{}{5}{}{242}{}
+{242}{Sì. È libero di tornare a casa... assicurati di parlargli prima di te ne vada e digli che può andare. Farò ammenda io stesso e manderò doni agli elfi nella foresta. Hai fatto la pace tra di noi, @PCNAME@...}{Sì. È libero di tornare a casa... assicurati di parlargli prima di te ne vada e digli che può andare. Farò ammenda io stesso e manderò doni agli elfi nella foresta. Hai fatto la pace tra di noi, @PCNAME@...}{}{}{}{gf2146 1, gf2692 1}
+{243}{È stato un piacere rendermi utile...}{}{5}{}{248}{}
+{248}{Dimmi, @PCNAME@. Perché sei venuto in queste terre straniere? Non sei degli elfi dei boschi, né vieni dalle Paludi Tenebrose. Cosa ti spinge da noi?}{Dimmi, @PCNAME@. Perché sei venuto in queste terre straniere? Non sei degli elfi dei boschi, né vieni dalle Paludi Tenebrose. Cosa ti spinge da noi?}{}{}{}{}
+{249}{Mi dispiace Kan Kerai, ma è un fardello che spetta soltanto a me portare...}{}{5}{}{252}{}
+{250}{È una lunga storia... [Racconta a Kan Kerai tutto ciò che è accaduto.]}{}{5}{}{255}{}
+{252}{Certamente. Ognuno deve sognare il proprio sogno. Addio a te, @PCNAME@. Ti auguro fortuna, ovunque tu vada...}{Certamente. Ognuno deve sognare il proprio sogno. Addio a te, @PCNAME@. Ti auguro fortuna, ovunque tu vada...}{}{}{}{}
+{253}{E:}{}{5}{}{0}{lf2 1}
+{255}{Non conosco molte cose al di fuori delle Paludi Oscure, ma i Bedokaan sono guerrieri e amiamo questa terra come nessun altro. Ti offro la forza del mio popolo, se la desideri. Nel villaggio ce n'è uno chiamato Waromon. Parla con lui e, se lo vorrà, potrai portarlo con te nella tua impresa. È valoroso e conosce le parole del potere...}{Non conosco molte cose al di fuori delle Paludi Oscure, ma i Bedokaan sono guerrieri e amiamo questa terra come nessun altro. Ti offro la forza del mio popolo, se la desideri. Nel villaggio ce n'è uno chiamato Waromon. Parla con lui e, se lo vorrà, potrai portarlo con te nella tua impresa. È valoroso e conosce le parole del potere...}{}{}{}{ru 2132, gf2154 1}
+{256}{Parlerò con lui. Buona giornata, Kan Kerai...}{}{5}{}{0}{lf2 1}
+{259}{Forse hai ragione. Ma è quello che mi aspetterei che dicessi. I sangue-caldo vivono nel costante timore della morte, noi no. Viviamo il sogno rettiliano in entrambe le direzioni, @PCNAME@. Penso che la guerra sia l'unica via...}{Forse hai ragione. Ma è quello che mi aspetterei che dicessi. I sangue-caldo vivono nel costante timore della morte, noi no. Viviamo il sogno rettiliano in entrambe le direzioni, @PCNAME@. Penso che la guerra sia l'unica via...}{}{}{}{}
+{260}{No! Non tutti devono pagare il prezzo! Parliamo prima degli elfi...}{}{5}{}{188}{lc1 1}
+{261}{No, forse hai ragione. Ma cos'altro si può fare?}{}{5}{}{176}{}
+{262}{Allora io e te inizieremo la prima battaglia, proprio adesso...}{}{5}{}{}{co, fl 171}
+{263}{E:}{}{5}{}{0}{}
+{265}{Cosa ne sai tu delle usanze a sangue-freddo? Non hai alcun desiderio di vedere, @PCNAME@. Solo di pronunciare le tue parole vuote. Mi dispiace, ma credo che ci sarà la guerra... prima con gli uomini, e poi con gli elfi...}{Cosa ne sai tu delle usanze a sangue-freddo? Non hai alcun desiderio di vedere, @PCNAME@. Solo di pronunciare le tue parole vuote. Mi dispiace, ma credo che ci sarà la guerra... prima con gli uomini, e poi con gli elfi...}{}{}{}{}
+{266}{Aspetta! Elfi e uomini sono diversi... gli elfi hanno il loro codice!}{}{5}{lc1 0}{194}{lc1 1}
+{267}{Aspetta! Elfi e uomini sono diversi... gli elfi hanno il loro codice!}{}{5}{lc1 1}{307}{}
+{268}{No, forse hai ragione. Ma cos'altro si può fare?}{}{5}{}{176}{}
+{269}{Se è la guerra che vuoi, ti accontenterò qui e ora...}{}{5}{}{}{co, fl 171}
+{270}{E:}{}{5}{}{0}{}
+{271}{Queste sono piccole cose, piccole differenze. Parlo di cuori e menti... i sogni dei sangue-caldo. È lì che gli elfi sono uguali agli uomini, nei loro cuori, nelle loro parole...}{Queste sono piccole cose, piccole differenze. Parlo di cuori e menti... i sogni dei sangue-caldo. È lì che gli elfi sono uguali agli uomini, nei loro cuori, nelle loro parole...}{}{}{}{}
+{272}{No... hai detto che gli elfi hanno parole di potere... gli uomini no...}{}{5}{lc1 0}{200}{lc1 1}
+{273}{No... hai detto che gli elfi hanno parole di potere... gli uomini no...}{}{5}{lc1 1}{307}{}
+{274}{E:}{}{5}{}{}{}
+{277}{Perché presumi che io non ascolti le tue parole? Mi consideri forse una bestia, senza ragione né amore? Vedi con occhi ciechi, @PCNAME@...}{Perché presumi che io non ascolti le tue parole? Mi consideri forse una bestia, senza ragione né amore? Vedi con occhi ciechi, @PCNAME@...}{}{}{}{}
+{278}{Intendevo dire che anche gli elfi sono legati alla terra...}{}{5}{lc1 0}{206}{lc1 1}
+{279}{Intendevo dire che anche gli elfi sono legati alla terra...}{}{5}{lc1 1}{307}{}
+{280}{E:}{}{5}{}{0}{}
+{282}{Perché Kan Kerai dovrebbe mostrare clemenza agli uomini, o perdonarli? Gli assassini sono forse qui, in cerca del nostro perdono? No! Solo la morte comprenderanno... paura e morte...!}{Perché Kan Kerai dovrebbe mostrare clemenza agli uomini, o perdonarli? Gli assassini sono forse qui, in cerca del nostro perdono? No! Solo la morte comprenderanno... paura e morte...!}{}{}{}{}
+{283}{Aiutami a comprendere il sogno dei rettili...}{}{5}{lc1 0}{212}{lc1 1}
+{284}{Aiutami a comprendere il sogno dei rettili...}{}{5}{lc1 1}{307}{}
+{285}{E:}{}{5}{}{0}{}
+{287}{Ancora una volta, sembra che non parliamo la stessa lingua. E forse hai ragione... non sogneremo mai gli stessi sogni...}{Ancora una volta, sembra che non parliamo la stessa lingua. E forse hai ragione... non sogneremo mai gli stessi sogni...}{}{}{}{}
+{288}{Ascolta! Non tutti i cuori degli uomini sono uguali. Purtroppo alcuni sono oscuri...}{}{5}{lc1 0}{218}{lc1 1}
+{289}{Ascolta! Non tutti i cuori degli uomini sono uguali. Purtroppo alcuni sono oscuri...}{}{5}{lc1 1}{307}{}
+{290}{E:}{}{5}{}{0}{}
+{292}{Temo che non basti. Sebbene le tue parole siano forti, non sono più forti della volontà dei padri-serpente... dobbiamo VEDERE i fatti...}{Temo che non basti. Sebbene le tue parole siano forti, non sono più forti della volontà dei padri-serpente... dobbiamo VEDERE i fatti...}{}{}{}{}
+{293}{Se tutti gli uomini fossero malvagi, lascerebbero sopravvivere un uomo come me?}{}{5}{lc1 0}{230}{lc1 1}
+{294}{Se tutti gli uomini fossero malvagi, lascerebbero sopravvivere un uomo come me?}{}{5}{lc1 1}{307}{}
+{295}{E:}{}{5}{}{0}{}
+{297}{Perché dici questo? Perché non siamo come te? Siamo selvaggi? Le tue parole tradiscono il tuo cuore, @PCNAME@...}{Perché dici questo? Perché non siamo come te? Siamo selvaggi? Le tue parole tradiscono il tuo cuore, @PCNAME@...}{}{}{}{}
+{298}{No... volevo dire che alcuni uomini sono malvagi, ma molti sono buoni...}{}{5}{lc1 0}{236}{lc1 1}
+{299}{No... volevo dire che alcuni uomini sono malvagi, ma molti sono buoni...}{}{5}{lc1 1}{307}{}
+{300}{E:}{}{5}{}{0}{}
+{307}{No! Non voglio sentire altro! Sarà guerra! A meno che...[Esita, guardandoti...]}{No! Non voglio sentire altro! Sarà guerra! A meno che...[Esita, guardandoti...]}{}{}{}{lf6 1}
+{308}{Cosa! C'è un'alternativa? Cos'altro si può fare?}{}{5}{}{176}{}
+{310}{Che c'è, sangue-caldo? Cosa vuoi da me?}{Che c'è, sangue-caldo? Cosa vuoi da me?}{}{}{}{}
+{311}{Sei sicuro che non possa convincerti che la guerra non è la strada giusta?}{}{5}{ps 12}{182}{}
+{312}{Sei sicuro che non possa convincerti che la guerra non è la strada giusta?}{}{5}{ps -11}{173}{}
+{313}{Cosa devo fare per liberare il prigioniero elfico?}{}{5}{qu1080 1, gf2150 0}{176}{}
+{314}{Devo ancora uccidere tutti i bracconieri, Kan Kerai...}{}{5}{qu1080 2, gf2150 0}{317}{}
+{315}{Ho ucciso i bracconieri, Kan Kerai...}{}{5}{gf2150 1}{319}{}
+{316}{E:}{}{5}{}{0}{}
+{317}{Allora fallo, e torna da me...}{Allora fallo, e torna da me...}{}{}{}{}
+{318}{E:}{}{5}{}{0}{}
+{319}{Davvero? Bene... forse il cuore dei sangue-caldo non è malvagio... forse sa distinguere ciò che è giusto da ciò che è sbagliato. Le tue azioni hanno liberato l'elfo e scongiurato la guerra tra l'umanità e i Bedokaan, sangue-caldo. Assicurati di parlare con l'elfo prima di partire e digli che è libero di andare...}{Davvero? Bene... forse il cuore dei sangue-caldo non è malvagio... forse sa distinguere ciò che è giusto da ciò che è sbagliato. Le tue azioni hanno liberato l'elfo e scongiurato la guerra tra l'umanità e i Bedokaan, sangue-caldo. Assicurati di parlare con l'elfo prima di partire e digli che è libero di andare...}{}{}{}{gf2146 1, qu1080 4}
+{320}{Ne sono felice, Kan Kerai. Gli uomini che ho ucciso se lo meritavano...}{}{5}{}{323}{}
+{321}{Quello che ho fatto, l'ho fatto perché dovevo. Ma QUALSIASI omicidio è sbagliato...}{}{5}{}{326}{}
+{323}{Sì, sono d'accordo. Forse un giorno sognerai il sogno rettiliano, @PCNAME@. Ti auguro fortuna nei tuoi viaggi...}{Sì, sono d'accordo. Forse un giorno sognerai il sogno rettiliano, @PCNAME@. Ti auguro fortuna nei tuoi viaggi...}{}{}{}{lf3 1}
+{324}{E:}{}{5}{}{0}{}
+{326}{Allora non comprendi le usanze a sangue-freddo. Forse è meglio così. Ti auguro fortuna nei tuoi viaggi, @PCNAME@...}{Allora non comprendi le usanze a sangue-freddo. Forse è meglio così. Ti auguro fortuna nei tuoi viaggi, @PCNAME@...}{}{}{}{lf3 1}
+{327}{E:}{}{5}{}{0}{}
+{329}{Buona fortuna a te, @PCNAME@. Che i padri-serpente guidino il tuo cammino...}{Buona fortuna a te, @PCNAME@. Che i padri-serpente guidino il tuo cammino...}{}{}{}{}
+{331}{Ti auguro buona fortuna, @PCNAME@. Hai davvero il cuore di un sangue-freddo...}{Ti auguro buona fortuna, @PCNAME@. Hai davvero il cuore di un sangue-freddo...}{}{}{}{}
+{334}{Perché torni qui, sangue-caldo? Cosa vuoi da me?}{Perché torni qui, sangue-caldo? Cosa vuoi da me?}{}{}{}{}
+{335}{Vorrei continuare la nostra conversazione...}{}{5}{}{338}{}
+{336}{E:}{}{5}{}{0}{}
+{338}{Di cosa dobbiamo parlare, assassino di sangue-caldo?}{Di cosa dobbiamo parlare, assassino di sangue-caldo?}{}{}{}{}
+{339}{Tu nemmeno mi conosci...}{}{5}{lc2 1}{9}{}
+{340}{Cosa ti ho fatto?}{}{5}{lc2 2}{20}{}
+{341}{Perché mi chiami con questi nomi...?}{}{5}{lc2 3}{26}{}
+{342}{Per favore... sto solo cercando di capire le vostre usanze...}{}{5}{lc2 4}{32}{}
+{343}{Per favore, spiegami le tue credenze...}{}{5}{lc2 5}{38}{}
+{344}{Hai detto che il tuo popolo viene cacciato?}{}{5}{lc2 6}{44}{}
+{345}{Cosa vi hanno fatto gli elfi?}{}{5}{lc2 7}{49}{}
+{346}{Gli elfi vi hanno fatto del male? Vi hanno attaccato?}{}{5}{lc2 8}{55}{}
+{347}{Voglio riparare a questo torto! Non sono tuo nemico...}{}{5}{lc2 9}{60}{}
+{348}{Non sopporto più i tuoi insulti. Ti ucciderò, lucertola...}{}{5}{}{}{co, fl 80}
+{349}{E:}{}{5}{}{0}{}
+{351}{Salve, @PCNAME@. Possiamo parlare ancora delle usanze dei sangue-caldo?}{Salve, @PCNAME@. Possiamo parlare ancora delle usanze dei sangue-caldo?}{}{}{}{}
+{352}{Sì. Questo elfo... credo che tu lo stia imprigionando ingiustamente...}{}{5}{lc3 1}{107}{}
+{353}{Vorrei parlare di ciò che è accaduto qui, Kan Kerai...}{}{5}{lc3 1}{111}{}
+{354}{I sangue-caldo che hanno ucciso la vostra gente... non erano elfi?}{}{5}{lc3 2}{118}{}
+{355}{I sangue-caldo che hanno ucciso la vostra gente... non erano elfi?}{}{5}{lc3 3}{123}{}
+{356}{Gli uomini che hanno ucciso la vostra gente... da dove venivano?}{}{5}{lc3 4}{133}{}
+{357}{E:}{}{5}{}{0}{}

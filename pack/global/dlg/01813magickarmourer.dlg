@@ -1,0 +1,47 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:9}{}{1}{}{25}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{La tua magia sembra potente. Sei il benvenuto nel mio negozio, mago. Come posso esserti utile?}{La tua magia sembra potente. Sei il benvenuto nel mio negozio, mago. Come posso esserti utile?}{}{}{}{}
+{9}{T:9}{}{1}{}{25}{}
+{10}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{11}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{È un piacere vederti, @pcname@. Cosa posso fare per te?}{È un piacere vederti, @pcname@. Cosa posso fare per te?}{}{}{}{}
+{15}{T:9}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Frena un attimo. Puzzi di tecnologia. Qui non serviamo quelli come te. Vattene!}{Frena un attimo. Puzzi di tecnologia. Qui non serviamo quelli come te. Vattene!}{}{}{}{}
+{20}{I:}{}{1}{}{0}{re -3}
+{21}{F:}{}{1}{}{0}{re -1}
+{22}{E:}{}{1}{}{0}{}
+{23}{}{}{}{}{}{}
+{24}{}{}{}{}{}{}
+{25}{Vi serve altro?}{Vi serve altro?}{}{}{}{}
+{26}{T:9}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Sono specializzato in armature e armi di alta qualità di natura magica. Molti dei pezzi che porto sono stati incantati per assistere chi li brandisce nel compito da svolgere. Sono orgoglioso di dire che le mie abilità di fabbro magico sono seconde a nessuno!}{Sono specializzato in armature e armi di alta qualità di natura magica. Molti dei pezzi che porto sono stati incantati per assistere chi li brandisce nel compito da svolgere. Sono orgoglioso di dire che le mie abilità di fabbro magico sono seconde a nessuno!}{}{}{}{}
+{31}{T:9}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Cosa vuoi @pcname@?}{Cosa vuoi @pcname@?}{}{}{}{}
+{36}{T:9}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{Perché sei tornato? Non permetterò che la natura magica del mio lavoro venga rovinata da uno come te. Lascia subito il mio negozio!}{Perché sei tornato? Non permetterò che la natura magica del mio lavoro venga rovinata da uno come te. Lascia subito il mio negozio!}{}{}{}{lf2 1}
+{41}{I:}{}{1}{}{0}{re -3}
+{42}{F:}{}{1}{}{0}{re -1}
+{43}{E:}{}{1}{}{0}{}
+{44}{Fuori dal mio negozio, tecnocrate!}{Fuori dal mio negozio, tecnocrate!}{}{}{}{}
+{45}{I:}{}{1}{}{0}{re -3}
+{46}{F:}{}{1}{}{0}{re -1}
+{47}{E:}{}{1}{}{0}{}

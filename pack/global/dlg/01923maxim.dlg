@@ -1,0 +1,154 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{re41, lf1 0}{12}{lf1 1 }
+{3}{Vi prego di concedere a questo umile sciocco un momento del vostro tempo, signore.}{}{5}{re-40, ch-14}{140}{re41 }
+{4}{Come prego? Non credo di aver sentito bene.}{}{5}{re-40, ch15}{150}{re50 }
+{5}{Non apprezzo il vostro tono, sciocco!}{}{5}{re-40}{160}{re-10 }
+{6}{Ho portato una macchina fotografica con immagini delle vostre macchine in volo.}{}{5}{in5607, qa1141 1, qb1141 2}{200}{qu1141 4, in5607 }
+{7}{Avete detto che mi avreste costruito un'arma meccanizzata.}{}{5}{in5678, in2026, qu1141 4, lf15 0}{-2}{lf15 1 }
+{8}{Se vi portassi delle prove, mi addestrereste a diventare un maestro nella riparazione?}{}{5}{lf2 1, qu1141 0, tr12 2, sk12 18}{52}{ }
+{9}{Di che tipo di prove avreste bisogno per dimostrare che i vostri aeroplani volavano?}{}{5}{lf2 1, qu1141 0, tr12 -1}{81}{ }
+{10}{K:}{}{5}{lf1 1, re41, qa1141 2}{22}{ }
+{11}{E:}{}{5}{}{0}{ }
+{12}{Io sono Hieronymous Maxim, inventore dell'arma meccanizzata e del recentemente trafugato aeroplano, una macchina volante più pesante dell'aria. [Sembra distratto per un momento, poi vi tende la mano.] Oh, dovrete scusare la mia sbadataggine, stavo solo ammirando le rovine della mia vita.}{Io sono Hieronymous Maxim, inventore dell'arma meccanizzata e del recentemente trafugato aeroplano, una macchina volante più pesante dell'aria. [Sembra distratto per un momento, poi vi tende la mano.] Oh, dovrete scusare la mia sbadataggine, stavo solo ammirando le rovine della mia vita.}{}{}{}{ }
+{13}{Siete voi Maxim? Cerco di raggiungere la maestria nell'abilità di riparazione.}{}{5}{tr12 2, sk12 18}{32}{lf3 1 }
+{14}{Che cosa è successo alla vostra fabbrica?}{}{5}{ra-8}{42}{ }
+{15}{Che cosa è successo alla vostra fabbrica?}{}{5}{ra 8}{62}{ }
+{16}{Siete voi Maxim? Cerco di raggiungere la maestria nell'abilità di riparazione.}{}{5}{tr12 2, sk12 -17}{350}{ }
+{22}{Quali sono le vostre domande per me?}{Quali sono le vostre domande per me?}{}{}{}{ }
+{23}{Potete ripararmi alcuni oggetti?}{}{5}{}{0}{ri }
+{27}{Vi interessa sapere che ho visto le vostre macchine volare?}{}{5}{lf4 0, qb1141 3}{220}{lf4 1 }
+{28}{Perché gli ogri hanno rubato le vostre macchine volanti?}{}{5}{ra8, qb1141 3}{250}{ }
+{29}{Perché gli ogri hanno rubato le vostre macchine volanti?}{}{5}{ra-8, qb1141 3}{270}{ }
+{30}{Mi addestrereste a diventare un maestro nella riparazione?}{}{5}{tr12 -2, sk12 18, qu1141 4}{330}{ }
+{31}{E:}{}{5}{}{0}{ }
+{32}{Mi piacerebbe aiutarvi, ma devo lasciare la città piuttosto presto prima di essere gettato in prigione.}{Mi piacerebbe aiutarvi, ma devo lasciare la città piuttosto presto prima di essere gettato in prigione.}{}{}{}{ }
+{33}{Cosa è successo?}{}{5}{ra-8}{42}{ }
+{34}{Cosa è successo?}{}{5}{ra8}{62}{ }
+{42}{Maledetti ogri imbecilli hanno rubato i miei prototipi di macchine volanti e hanno dato fuoco alla mia fabbrica. E per aggiungere quel pizzico di gioia in più all'intera faccenda, mi hanno anche riempito di botte fino a farmi perdere i sensi. Ora i consiglieri del Re dicono che sono un impostore, che il volo più pesante dell'aria è impossibile. Dicono che ho orchestrato tutto per coprire il mio fallimento. Senza prove, i miei giorni qui sono finiti.}{Maledetti ogri imbecilli hanno rubato i miei prototipi di macchine volanti e hanno dato fuoco alla mia fabbrica. E per aggiungere quel pizzico di gioia in più all'intera faccenda, mi hanno anche riempito di botte fino a farmi perdere i sensi. Ora i consiglieri del Re dicono che sono un impostore, che il volo più pesante dell'aria è impossibile. Dicono che ho orchestrato tutto per coprire il mio fallimento. Senza prove, i miei giorni qui sono finiti.}{}{}{}{lf2 1 }
+{43}{Se vi portassi delle prove, allora mi addestrereste?}{}{5}{lf3 1, sk12 18}{52}{qu1141 1 }
+{44}{Di che tipo di prove avreste bisogno?}{}{5}{lf3 0}{81}{qu1141 1 }
+{45}{Perché non ne costruite semplicemente un'altra?}{}{5}{}{210}{ }
+{46}{Ho visto le vostre macchine volare.}{}{5}{lf4 0}{220}{lf4 1 }
+{47}{Perché hanno rubato le vostre macchine volanti?}{}{5}{ra8}{250}{ }
+{48}{Se vi portassi delle prove, mi addestrereste a diventare un maestro nella riparazione?}{}{5}{lf3 0, tr12 2, sk12 18}{52}{qu1141 1 }
+{49}{Perché hanno rubato le vostre macchine volanti?}{}{5}{ra-8}{270}{ }
+{51}{E:}{}{5}{}{0}{ }
+{52}{Decisamente. Preferirei di gran lunga coprire di ridicolo quei consiglieri idioti piuttosto che darvela a gambe. Ma come potreste provare che hanno volato?}{Decisamente. Preferirei di gran lunga coprire di ridicolo quei consiglieri idioti piuttosto che darvela a gambe. Ma come potreste provare che hanno volato?}{}{}{}{qu1141 2 }
+{53}{E se potessi portarvi una macchina fotografica con foto di loro in volo?}{}{15}{ni5607}{72}{ }
+{54}{Io non so, ma trovo qualche tipo di prova.}{}{-14}{ni5607}{101}{ }
+{55}{L'ho già fatto. Ecco una macchina fotografica con foto di loro in volo.}{}{5}{in5607}{131}{in5607 }
+{62}{Alcuni dei vostri fratelli ogri purosangue hanno rubato i miei prototipi di macchine volanti e hanno dato fuoco alla mia fabbrica. E per aggiungere quel pizzico di gioia in più all'intera faccenda, mi hanno anche riempito di botte fino a farmi perdere i sensi. Ora i consiglieri del Re dicono che sono un impostore, che il volo più pesante dell'aria è impossibile. Dicono che ho orchestrato tutto per coprire il mio fallimento. Senza prove, i miei giorni qui sono finiti.}{Alcuni dei vostri fratelli ogri purosangue hanno rubato i miei prototipi di macchine volanti e hanno dato fuoco alla mia fabbrica. E per aggiungere quel pizzico di gioia in più all'intera faccenda, mi hanno anche riempito di botte fino a farmi perdere i sensi. Ora i consiglieri del Re dicono che sono un impostore, che il volo più pesante dell'aria è impossibile. Dicono che ho orchestrato tutto per coprire il mio fallimento. Senza prove, i miei giorni qui sono finiti.}{}{}{}{lf2 1 }
+{63}{Se vi portassi delle prove, allora mi addestrereste?}{}{5}{lf3 1}{52}{qu1141 1 }
+{64}{Di che tipo di prove avreste bisogno?}{}{5}{lf3 0}{81}{qu1141 1 }
+{65}{Li ho visti volare.}{}{5}{lf4 0}{220}{lf4 1 }
+{66}{Perché hanno rubato le vostre macchine volanti?}{}{5}{}{250}{ }
+{67}{Perché non ne costruite semplicemente un'altra?}{}{5}{}{210}{ }
+{71}{E:}{}{5}{}{0}{ }
+{72}{[Sorride.] Questo basterebbe. Vi addestrerei senz'altro se mi portaste una prova fotografica.}{[Sorride.] Questo basterebbe. Vi addestrerei senz'altro se mi portaste una prova fotografica.}{}{}{}{ }
+{73}{Tornerò con le prove, allora.}{}{5}{}{0}{ }
+{81}{Qualsiasi cosa che dimostri che fossero capaci di volare.}{Qualsiasi cosa che dimostri che fossero capaci di volare.}{}{}{}{ }
+{82}{Diciamo che vi ho trovato delle prove. Quanto varrebbe?}{}{5}{}{320}{qu1141 1 }
+{90}{E:}{}{5}{}{0}{ }
+{91}{Beh, frutterebbe una bella sommetta sul libero mercato se non doveste averne alcun uso personale.}{Beh, frutterebbe una bella sommetta sul libero mercato se non doveste averne alcun uso personale.}{}{}{}{ }
+{92}{Va bene, allora. Dove comincio a cercare?}{}{-14}{ni5607}{116}{qu1141 2 }
+{93}{Sarebbe sufficiente una documentazione fotografica del loro volo?}{}{15}{ni5607}{111}{qu1141 2 }
+{99}{Ecco una macchina fotografica con le foto di loro in volo. Andrebbe bene?}{}{5}{in5607}{121}{in5607 }
+{100}{Non credo proprio. Buona giornata.}{}{5}{}{0}{ }
+{101}{Spero che abbiate successo, per il bene di entrambi.}{Spero che abbiate successo, per il bene di entrambi.}{}{}{}{ }
+{102}{Tornerò con le prove.}{}{5}{}{0}{ }
+{111}{[Sorride.] Questo basterebbe.}{[Sorride.] Questo basterebbe.}{}{}{}{ }
+{112}{Tornerò con le prove.}{}{5}{}{0}{ }
+{116}{Non ho assolutamente idea di dove voi possiate anche solo iniziare.}{Non ho assolutamente idea di dove voi possiate anche solo iniziare.}{}{}{}{ }
+{117}{Sarà meglio che inizi a cercare, allora.}{}{5}{}{0}{ }
+{121}{Sì! Vindicazione! Grazie per questo. Non solo mi sarà permesso di continuare il mio lavoro, ma potrò anche rendere quei consiglieri ridicoli! [Cerca tra alcuni pezzi sul pavimento.] Ed ecco l'aracnide medico che vi avevo promesso. Oh, e fareste bene a prendere anche i progetti nel caso doveste averne bisogno.}{Sì! Vindicazione! Grazie per questo. Non solo mi sarà permesso di continuare il mio lavoro, ma potrò anche rendere quei consiglieri ridicoli! [Cerca tra alcuni pezzi sul pavimento.] Ed ecco l'aracnide medico che vi avevo promesso. Oh, e fareste bene a prendere anche i progetti nel caso doveste averne bisogno.}{}{}{}{qu1141 4, in-5679, re+10, in-5253 }
+{122}{Grazie.}{}{5}{}{126}{qu1141 4 }
+{123}{Potreste anche addestrarmi a diventare un maestro nella riparazione?}{}{5}{tr12 2, sk12 18}{310}{qu1141 4 }
+{124}{Potreste anche addestrarmi a diventare un maestro nella riparazione?}{}{5}{tr12 2, sk12 -17}{360}{ }
+{125}{}{}{}{}{}{ }
+{126}{Oh, e visto che siete stati così gentili da aiutarmi, se mai doveste aver bisogno di costruire un'arma meccanizzata portatemi i pezzi e lo farò. Vi ho già detto che ho inventato anche l'arma meccanizzata?}{Oh, e visto che siete stati così gentili da aiutarmi, se mai doveste aver bisogno di costruire un'arma meccanizzata portatemi i pezzi e lo farò. Vi ho già detto che ho inventato anche l'arma meccanizzata?}{}{}{}{ }
+{130}{Di quali pezzi avrei bisogno?}{}{5}{}{300}{ }
+{131}{Sì! Vindicazione! Grazie per questo. Non solo mi sarà permesso di continuare il mio lavoro, ma potrò anche rendere quei consiglieri ridicoli! E ora, sarà un mio piacere istruirvi nel padroneggiare le meraviglie della riparazione!}{Sì! Vindicazione! Grazie per questo. Non solo mi sarà permesso di continuare il mio lavoro, ma potrò anche rendere quei consiglieri ridicoli! E ora, sarà un mio piacere istruirvi nel padroneggiare le meraviglie della riparazione!}{}{}{}{tr12 3, re+10, rq2171, rp1019 }
+{132}{Grazie.}{}{5}{}{126}{qu1141 4 }
+{140}{Oh, vi prego, non umiliatevi. Vi chiedo scusa per la mia scortesia, sto passando un brutto momento, per così dire. Ora, in cosa posso aiutarvi?}{Oh, vi prego, non umiliatevi. Vi chiedo scusa per la mia scortesia, sto passando un brutto momento, per così dire. Ora, in cosa posso aiutarvi?}{}{}{}{ }
+{141}{W:}{}{5}{lf1 0}{12}{lf1 1 }
+{142}{K:}{}{5}{lf1 1}{22}{ }
+{143}{Devo sfogare la mia soddisfazione sulla vostra pelle, sciocco!}{}{5}{}{0}{fl 315 ,co}
+{149}{E:}{}{5}{}{0}{ }
+{150}{Oh, mi dispiace molto. Vi ho scambiato per una delle sanguisughe che gironzolano qui periodicamente. Cos'altro posso dire per farvi sapere il mio sincero rammarico per non avervi trattato con il dovuto rispetto?}{Oh, mi dispiace molto. Vi ho scambiato per una delle sanguisughe che gironzolano qui periodicamente. Cos'altro posso dire per farvi sapere il mio sincero rammarico per non avervi trattato con il dovuto rispetto?}{}{}{}{ }
+{151}{Va benissimo, davvero. Posso chiedere il vostro nome?}{}{5}{lf1 0}{12}{lf1 1 }
+{152}{K:}{}{5}{lf1 1}{22}{ }
+{153}{Potete implorare per la vostra vita, cane pieno di pulci!}{}{5}{}{0}{fl 315 ,co}
+{159}{E:}{}{5}{}{0}{ }
+{160}{Nemmeno io la vostra, cane! Toglietevi dalla mia vista prima che sia costretto a darvene di santa ragione!}{Nemmeno io la vostra, cane! Toglietevi dalla mia vista prima che sia costretto a darvene di santa ragione!}{}{}{}{ }
+{161}{Vi prego di perdonare il mio sfogo. Sono mentalmente squilibrato.}{}{5}{}{170}{re+5 }
+{162}{Siete liberi di provare, così come siete liberi di morire!}{}{5}{}{0}{fl 315 ,co}
+{169}{E:}{}{5}{}{0}{ }
+{170}{Squilibrato? Avrei dovuto immaginarlo. Avete l'aspetto dei miserabili brutti e svestiti che si vedono al manicomio.}{Squilibrato? Avrei dovuto immaginarlo. Avete l'aspetto dei miserabili brutti e svestiti che si vedono al manicomio.}{}{}{}{ }
+{171}{Sì signore, non sono altro che un cane bastardo affetto da instabilità mentale.}{}{5}{}{180}{re+5 }
+{172}{Presto avrete l'aspetto che si vede all'obitorio!}{}{5}{}{0}{fl 315 ,co}
+{179}{E:}{}{5}{}{0}{ }
+{180}{Suppongo che non si possa rinfacciare a qualcuno la propria malattia. Siete proprio come gli dèi vi hanno fatto, eh?}{Suppongo che non si possa rinfacciare a qualcuno la propria malattia. Siete proprio come gli dèi vi hanno fatto, eh?}{}{}{}{ }
+{181}{W:}{}{5}{lf1 0}{12}{lf1 1 }
+{182}{K:}{}{5}{lf1 1}{22}{ }
+{183}{Un folle maniaco omicida che sta per tagliarvi il cuore dal petto!}{}{5}{}{0}{fl 315 ,co}
+{189}{E:}{}{5}{}{0}{ }
+{190}{[Le sue mani volano con stupefacente rapidità, agilità e grazia sui pezzi lavorati che gli avete consegnato.] Ecco a voi, signore.}{[Le sue mani volano con stupefacente rapidità, agilità e grazia sui pezzi lavorati che gli avete consegnato.] Ecco a voi, signora.}{}{}{}{ }
+{191}{A:}{}{5}{}{0}{ }
+{200}{Sì! Vindicazione! Grazie per questo. Non solo mi sarà permesso di continuare il mio lavoro, ma potrò anche rendere quei consiglieri ridicoli! Vi devo molto per il vostro aiuto.}{Sì! Vindicazione! Grazie per questo. Non solo mi sarà permesso di continuare il mio lavoro, ma potrò anche rendere quei consiglieri ridicoli! Vi devo molto per il vostro aiuto.}{}{}{}{ }
+{201}{Mi addestrereste a diventare un maestro nella riparazione?}{}{5}{tr12 2, sk12 18}{330}{ }
+{202}{Quello sarebbe un aracnide medico, credo.}{}{5}{tr12 -1}{340}{ }
+{203}{Mi addestrereste a diventare un maestro nella riparazione?}{}{5}{tr12 2, sk12 -17}{360}{ }
+{210}{Niente soldi. Tutto questo è stato finanziato dal Re. Ecco perché i suoi consiglieri mi vogliono la testa, e non posso ottenere altri fondi senza prove. È proprio un circolo vizioso.}{Niente soldi. Tutto questo è stato finanziato dal Re. Ecco perché i suoi consiglieri mi vogliono la testa, e non posso ottenere altri fondi senza prove. È proprio un circolo vizioso.}{}{}{}{ }
+{211}{Se vi procurassi delle prove, mi addestrereste?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{212}{Di che tipo di prove avreste bisogno?}{}{5}{lf3 0, qu1141 0}{81}{qu1141 1 }
+{219}{E:}{}{5}{}{0}{ }
+{220}{Li avete visti volare? Dove? Dove sono i miei aeroplani?}{Li avete visti volare? Dove? Dove sono i miei aeroplani?}{}{}{}{ }
+{221}{Gli ogri li hanno fatti schiantare dopo aver abbattuto lo Zephyr.}{}{5}{ra-8}{230}{ }
+{222}{Gli ogri li hanno fatti schiantare dopo aver abbattuto lo Zephyr.}{}{5}{ra8}{290}{ }
+{230}{Quelle bestie stupide, incestuose e ignoranti! Hanno distrutto i miei capolavori! E per cosa, per uccidere persone innocenti?! I bastardi!}{Quelle bestie stupide, incestuose e ignoranti! Hanno distrutto i miei capolavori! E per cosa, per uccidere persone innocenti?! I bastardi!}{}{}{}{ }
+{231}{Posso dire di aver visto le vostre macchine volare. Aiuterebbe?}{}{5}{}{240}{ }
+{240}{Mi dispiace dirlo, ma temo che la vostra parola non sarebbe sufficiente. Ho bisogno di prove tangibili che non possano essere confutate.}{Mi dispiace dirlo, ma temo che la vostra parola non sarebbe sufficiente. Ho bisogno di prove tangibili che non possano essere confutate.}{}{}{}{ }
+{241}{Se vi portassi delle prove, mi addestrereste a diventare un maestro nella riparazione?}{}{5}{lf3 0, tr12 2, qu1141 0, sk12 18}{52}{qu1141 1 }
+{242}{Se vi portassi delle prove, allora mi addestrereste?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{243}{Perché hanno rubato le vostre macchine volanti?}{}{5}{ra8}{250}{ }
+{244}{Perché non ne costruite semplicemente un'altra?}{}{5}{}{210}{ }
+{245}{Di che tipo di prove avreste bisogno?}{}{5}{lf3 0, tr12 -1, qu1141 0}{81}{qu1141 1 }
+{246}{Perché hanno rubato le vostre macchine volanti?}{}{5}{ra-8}{270}{ }
+{249}{Devo andare.}{}{5}{}{0}{ }
+{250}{Non lo so, ma dubito che abbiano avuto vita facile. Quelle macchine sono in realtà piuttosto facili da far decollare, ma atterrare è tutt'altra questione.}{Non lo so, ma dubito che abbiano avuto vita facile. Quelle macchine sono in realtà piuttosto facili da far decollare, ma atterrare è tutt'altra questione.}{}{}{}{ }
+{251}{Li ho visti pilotare le vostre macchine.}{}{5}{lf4 0}{220}{lf4 1 }
+{260}{Se vi portassi le prove del loro volo, allora mi addestrereste?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{261}{Se vi portassi delle prove, mi addestrereste a diventare un maestro nella riparazione?}{}{5}{lf3 0, tr12 2, qu1141 0, sk12 18}{52}{qu1141 1 }
+{262}{Che tipo di prove vi aiuterebbero?}{}{5}{lf3 0, tr12 -1, qu1141 0}{81}{qu1141 1 }
+{269}{E:}{}{5}{}{0}{ }
+{270}{Non lo so, ma dubito che abbiano avuto vita facile. Quelle macchine sono in realtà piuttosto facili da far decollare, ma atterrare è tutt'altra questione, specialmente per esseri dotati di cervelli così inferiori.}{Non lo so, ma dubito che abbiano avuto vita facile. Quelle macchine sono in realtà piuttosto facili da far decollare, ma atterrare è tutt'altra questione, specialmente per esseri dotati di cervelli così inferiori.}{}{}{}{ }
+{271}{Li ho visti pilotare le vostre macchine.}{}{5}{lf4 0}{220}{lf4 1 }
+{280}{Se vi portassi le prove del loro volo, allora mi addestrereste?}{}{5}{lf3 1, qu1141 0}{52}{qu1141 1 }
+{281}{Se vi portassi delle prove, mi addestrereste a diventare un maestro nella riparazione?}{}{5}{lf3 0, tr12 2, qu1141 0, sk12 18}{52}{qu1141 1 }
+{282}{Che tipo di prove vi aiuterebbero?}{}{5}{lf3 0, tr12 -1, qu1141 0}{81}{qu1141 1 }
+{289}{E:}{}{5}{}{0}{ }
+{290}{Quei bastardi! Come hanno potuto usare i miei capolavori per una distruzione così gratuita?}{Quei bastardi! Come hanno potuto usare i miei capolavori per una distruzione così gratuita?}{}{}{}{ }
+{291}{Posso dire di aver visto le vostre macchine volare. Aiuterebbe?}{}{5}{}{240}{ }
+{300}{Dovreste portarmi un meccanismo di caricamento e un fucile Clarington.}{Dovreste portarmi un meccanismo di caricamento e un fucile Clarington.}{}{}{}{ru2175 }
+{301}{Dà il caso che abbia i pezzi con me.}{}{5}{in5678, in2026}{-2}{ }
+{302}{Me lo ricorderò. Buona giornata.}{}{5}{}{0}{ }
+{310}{Naturalmente! Qualsiasi cosa per il bravo ragazzo che mi ha impedito di essere cacciato dalla città a pedate! [Procede ad addestrarvi nel padroneggiare la Riparazione.]}{Naturalmente! Qualsiasi cosa per la signorina che mi ha impedito di essere cacciato dalla città a pedate! [Procede ad addestrarvi nel padroneggiare la Riparazione.]}{}{}{}{tr12 3, rp1019 }
+{311}{Grazie.}{}{5}{}{126}{ }
+{315}{Allora combattiamo fino alla morte, cane miserabile!}{Allora combattiamo fino alla morte, cane miserabile!}{}{}{}{ }
+{320}{Potrei darvi un aracnide meccanizzato sperimentale che ho sviluppato. Molto utile da avere intorno in una mischia, vi curerà automaticamente!}{Potrei darvi un aracnide meccanizzato sperimentale che ho sviluppato. Molto utile da avere intorno in una mischia, vi curerà automaticamente!}{}{}{}{ }
+{321}{Sarebbe sufficiente una documentazione fotografica del loro volo?}{}{15}{ni5607}{111}{qu1141 2 }
+{322}{Idee su dove iniziare a cercare?}{}{-14}{ni5607}{116}{qu1141 2 }
+{323}{Ecco una macchina fotografica con le foto di loro in volo. Andrebbe bene?}{}{5}{in5607}{121}{in5607 }
+{329}{Non credo che avrei alcun uso per un dispositivo del genere.}{}{5}{}{91}{ }
+{330}{Sarà un mio piacere istruirvi nel padroneggiare le meraviglie della riparazione. [Procede ad addestrarvi nel padroneggiare la Riparazione.]}{Sarà un mio piacere istruirvi nel padroneggiare le meraviglie della riparazione. [Procede ad addestrarvi nel padroneggiare la Riparazione.]}{}{}{}{tr12 3, re+10, rq2171, rp1019 }
+{331}{Grazie.}{}{5}{lf15 0}{126}{qu1141 4 }
+{332}{Grazie.}{}{5}{lf15 1}{0}{qu1141 4 }
+{340}{[Fruga tra alcuni pezzi sul pavimento.] È qui da qualche parte... ah, sì! Eccolo qui, il primo aracnide medico al mondo! [Ve lo porge.] Oh, e già che ci siete prendete anche i progetti, nel caso vi servissero.}{[Fruga tra alcuni pezzi sul pavimento.] È qui da qualche parte... ah, sì! Eccolo qui, il primo aracnide medico al mondo! [Ve lo porge.] Oh, e già che ci siete prendete anche i progetti, nel caso vi servissero.}{}{}{}{qu1141 4, in-5679, re+10, in-5253 }
+{342}{Potreste anche addestrarmi a diventare un maestro nella riparazione?}{}{5}{tr12 2, sk12 18}{330}{qu1141 4 }
+{343}{Potreste anche addestrarmi a diventare un maestro nella riparazione?}{}{5}{tr12 2, sk12 -17}{360}{ }
+{349}{Grazie.}{}{5}{}{0}{ }
+{350}{Vi manca abbastanza abilità per essere addestrati come maestro. Inoltre, temo che lascerò la città piuttosto presto, prima di essere gettato in prigione.}{Vi manca abbastanza abilità per essere addestrati come maestro. Inoltre, temo che lascerò la città piuttosto presto, prima di essere gettato in prigione.}{}{}{}{ }
+{351}{Perché? Che cosa è successo?}{}{5}{ra-8}{42}{ }
+{352}{Perché? Che cosa è successo?}{}{5}{ra 8}{62}{ }
+{360}{Naturalmente. Tornate non appena le vostre abilità saranno al livello richiesto.}{Naturalmente. Tornate non appena le vostre abilità saranno al livello richiesto.}{}{}{}{ }
+{361}{E:}{}{1}{}{0}{ }

@@ -1,0 +1,20 @@
+{1}{Saluti, signore. [Questo nano è burbero e segnato dalle battaglie.] Posso disturbarvi per un momento?}{Saluti, signora. [Questo nano è burbero e segnato dalle battaglie.] Posso disturbarvi per un momento?}{}{}{}{}
+{2}{Naturalmente...}{}{5}{}{5}{}
+{3}{No... devo andare immediatamente nelle stanze dei consiglieri...}{}{5}{}{9}{}
+{5}{[Annuisce freddamente.] Vi ringrazio. Sarò breve e coinciso. Il mio nome è Generale Veers. Rappresento l'esercito caladoniano...}{[Annuisce freddamente.] Vi ringrazio. Sarò breve e coinciso. Il mio nome è Generale Veers. Rappresento l'esercito caladoniano...}{}{}{}{}
+{6}{Salve, Generale. Come posso esservi utile?}{}{5}{}{-12}{}
+{9}{[Sembra irritato dal vostro rifiuto, ma si trattiene.] Penso che fareste bene ad ascoltare ciò che ho da dire, signore...}{[Sembra irritato dal vostro rifiuto, ma si trattiene.] Penso che fareste bene ad ascoltare ciò che ho da dire, signora...}{}{}{}{}
+{10}{Forse avete ragione, Generale. Vi prego, continuate...}{}{5}{}{5}{}
+{11}{Te l'ho detto... non ho tempo per cose del genere...}{}{5}{}{13}{}
+{13}{Capisco. Ebbene, sarò qui finché non prenderete parte ai procedimenti. Tornate se desiderate parlarne ancora.}{Capisco. Ebbene, sarò qui finché non prenderete parte ai procedimenti. Tornate se desiderate parlarne ancora.}{}{}{}{}
+{16}{[Ti studia un momento, poi sembra prendere una decisione su di te.]  Forse non abbiamo NULLA di cui parlare.  Solo un uomo esperto nell'arte del combattimento capirei quello che ho da dire...}{[Ti studia un momento, poi sembra prendere una decisione su di te.]  Forse non abbiamo NULLA di cui parlare.  Solo una donna esperta nell'arte del combattimento capirebbe quello che ho da dire...}{}{}{}{}
+{17}{E:}{}{5}{}{0}{lf2 1}
+{19}{[Ti studia per un momento, poi sembra prendere una decisione su di te.] Posso dire che siete un uomo ben versato nell'arte della guerra. Potreste benissimo comprendere la nostra posizione qui nei negoziati e forse essere in grado di darci un po' di assistenza...}{[Ti studia per un momento, poi sembra prendere una decisione su di te.] Posso dire che siete una donna ben versato nell'arte della guerra. Potreste benissimo comprendere la nostra posizione qui nei negoziati e forse essere in grado di darci un po' di assistenza....}{}{}{}{}
+{20}{Certamente. Come posso aiutare?}{}{5}{}{22}{}
+{22}{Siete a conoscenza del fatto che il Regno Unito richiede che metà delle truppe dei nuovi membri debba servire sotto i Battaglioni Uniti. Comprendiamo questa posizione, ma crediamo che Caladon debba mantenere il proprio esercito permanente a tempo indeterminato. Se siete d'accordo e fate in modo che ciò diventi parte dell'accordo, vi daremo uno stipendio di 2000 pezzi d'oro. [Ti fa l'occhiolino.] I frutti della guerra...}{Siete a conoscenza del fatto che il Regno Unito richiede che metà delle truppe dei nuovi membri debba servire sotto i Battaglioni Uniti. Comprendiamo questa posizione, ma crediamo che Caladon debba mantenere il proprio esercito permanente a tempo indeterminato. Se siete d'accordo e fate in modo che ciò diventi parte dell'accordo, vi daremo uno stipendio di 2000 pezzi d'oro. [Ti fa l'occhiolino.] I frutti della guerra...}{}{}{}{gf2235 1}
+{23}{Comprendo la validità del vostro punto di vista. Ci rifletterò...}{}{5}{}{}{lf1 1, fl 25}
+{25}{Se vincete questa particolare battaglia, tornate qui dopo i procedimenti.}{Se vincete questa particolare battaglia, tornate qui dopo i procedimenti.}{}{}{}{}
+{27}{Vi saluto, signore! [Lo fa.] Siete un eroe ai miei occhi! [Ti porge un pesante sacco d'oro.] Che possiate essere sempre vittorioso...}{Vi saluto, signora! [Lo fa.] Siete un'eroina ai miei occhi! [Ti porge un pesante sacco d'oro.] Che possiate essere sempre vittoriosa...}{}{}{}{$$2000}
+{28}{Grazie, e buona giornata...}{}{1}{}{0}{lf3 1}
+{30}{Sarete sempre un eroe agli occhi dell'esercito caladoniano, signore!}{Sarete sempre un'eroina agli occhi dell'esercito caladoniano, signora!}{}{}{}{}
+{32}{[Il generale sembra non accorgersi che gli stai di fronte.]}{[Il generale sembra non accorgersi che gli stai di fronte.]}{}{}{}{}

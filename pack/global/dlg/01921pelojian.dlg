@@ -1,0 +1,37 @@
+{1}{Saluti, viaggiatore. A lungo ho atteso il tuo arrivo.}{Saluti, viaggiatore. A lungo ho atteso il tuo arrivo.}{}{}{}{qu1139 4}
+{2}{Cosa? Che intendi?}{}{5}{}{5}{}
+{3}{Eh? Che vuo' di'?}{}{-4}{}{5}{}
+{5}{I segni, viaggiatore. Li hai letti, non è vero? Il Murale dell'Illuminazione, i Versi del Viandante, gli oggetti che hai raccolto qui oggi... tutti questi erano segni che ho lasciato per te. Ed erano anche segni per me... affinché potessi riconoscerti al tuo arrivo...}{I segni, viaggiatore. Li hai letti, non è vero? Il Murale dell'Illuminazione, i Versi del Viandante, gli oggetti che hai raccolto qui oggi... tutti questi erano segni che ho lasciato per te. Ed erano anche segni per me... affinché potessi riconoscerti al tuo arrivo...}{}{}{}{}
+{6}{Quindi lo sapevi? Mi stavi aspettando tutto questo tempo?}{}{5}{}{9}{}
+{7}{Eh... quindi stai qui ad aspetta' me?}{}{-4}{}{9}{}
+{9}{Sì, viaggiatore. Sono stato benedetto con il dono di vedere il futuro, e sapevo che un giorno avresti avuto bisogno del mio aiuto. Eccomi dunque qui, e tu sei qui. In che modo posso esserti utile?}{Sì, viaggiatore. Sono stato benedetto con il dono di vedere il futuro, e sapevo che un giorno ci sarebbe stato bisogno di me per offrirti delle risposte. Eccomi dunque qui, e tu sei qui. Chiedi, e risponderò al meglio delle mie capacità...}{}{}{}{}
+{10}{In verità, avevo qualche domanda...}{}{5}{}{16}{}
+{11}{Ho un sacco di domande!}{}{-4}{}{16}{}
+{16}{Allora farò del mio meglio per rispondere...}{Allora farò del mio meglio per rispondere...}{}{}{}{}
+{17}{Dove si trovano le Rovine di Vendigroth?}{}{5}{}{25}{lf1 1}
+{18}{Che cosa puoi dirmi del Congegno di Vendigroth?}{}{5}{}{36}{}
+{19}{Sono confuso. Qual è il mio ruolo in tutto questo?}{}{5}{}{42}{}
+{20}{Se puoi vedere il futuro, come andrà a finire...?}{}{5}{}{45}{}
+{21}{Credo sia tutto. Grazie Pelojian...}{}{5}{lf1 1}{48}{}
+{22}{Dove rovina de Vendigroth?}{}{-4}{}{25}{}
+{23}{Devo anda'!}{}{-4}{}{48}{}
+{25}{Le Rovine di Vendigroth? È molto semplice, viaggiatore. [L'apparizione indica un punto sulla tua mappa.] Un luogo di dolore. Un luogo di morte.}{Le Rovine di Vendigroth? È molto semplice, viaggiatore. [L'apparizione indica un punto sulla tua mappa.] Un luogo di dolore. Un luogo di morte.}{}{}{}{mm 22}
+{26}{Che cosa puoi dirmi di loro?}{}{5}{}{30}{}
+{27}{Avrei qualche altra domanda...}{}{5}{}{16}{}
+{28}{Ho altre domande!}{}{-4}{}{16}{}
+{30}{Vendigroth era un luogo straordinario, viaggiatore. Ci sono meraviglie oggi, qui nella tua epoca... ma ti dico che Vendigroth era una città di prodigi e meraviglie. Questa cosa che chiami tecnologia... la gente di Vendigroth la padroneggiava molto prima dei nani. Non riesco nemmeno a descrivere le cose che crearono...}{Vendigroth era un luogo straordinario, viaggiatore. Ci sono meraviglie oggi, qui nella tua epoca... ma ti dico che Vendigroth era una città di prodigi e meraviglie. Questa cosa che chiami tecnologia... la gente di Vendigroth la padroneggiava molto prima dei nani. Non riesco nemmeno a descrivere le cose che crearono...}{}{}{}{}
+{31}{Ma poi Arronax si arrabbiò con loro. Temeva la tecnologia...}{}{5}{}{33}{}
+{33}{Sì, e li annientò per questo motivo. Muoviti con cautela tra le rovine della vecchia Vendigroth, viaggiatore. Il sangue della sua gente grida ancora vendetta. È un luogo malvagio, deformato dal dolore e dalla furia. Il tuo viaggio laggiù non sarà facile...}{Sì, e li annientò per questo motivo. Muoviti con cautela tra le rovine della vecchia Vendigroth, viaggiatore. Il sangue della sua gente grida ancora vendetta. È un luogo malvagio, deformato dal dolore e dalla furia. Il tuo viaggio laggiù non sarà facile...}{}{}{}{}
+{34}{Avrei qualche altra domanda...}{}{5}{}{16}{}
+{36}{Era un congegno che avevano creato per distruggerlo. E lo avrebbe distrutto, viaggiatore. Se si potesse definire malvagia una macchina, allora questo congegno di Vendigroth andrebbe chiamato così...}{Era un congegno che avevano creato per distruggerlo. E lo avrebbe distrutto, viaggiatore. Se si potesse definire malvagia una macchina, allora questo congegno di Vendigroth andrebbe chiamato così...}{}{}{}{}
+{37}{Che cosa fa, esattamente?}{}{5}{}{39}{}
+{39}{Detto molto semplicemente, recide per sempre un'anima da questo mondo. Una persona uccisa con questo congegno non può mai fare ritorno alle terre dei viventi. È la morte vera e definitiva... l'ultimo passo nel viaggio oscuro...}{Detto molto semplicemente, recide per sempre un'anima da questo mondo. Una persona uccisa con questo congegno non può mai fare ritorno alle terre dei viventi. È la morte vera e definitiva... l'ultimo passo nel viaggio oscuro...}{}{}{}{}
+{40}{Avrei qualche altra domanda...}{}{5}{}{16}{}
+{42}{Il tuo ruolo è insolito, viaggiatore. Da un lato, si potrebbe dire che sei semplicemente un burattino del destino, predestinato a recitare la parte assegnatata. Ma se guardi la cosa da un'altra prospettiva, sei tu, e solo tu, ad avere una qualsiasi scelta; sono tutti gli altri a ballare al suono dei fili. Alla fine, come vedi le cose è decisione tua, e solo tua...}{Il tuo ruolo è insolito, viaggiatore. Da un lato, si potrebbe dire che sei semplicemente un burattino del destino, predestinato a recitare la parte assegnatata. Ma se guardi la cosa da un'altra prospettiva, sei tu, e solo tu, ad avere una qualsiasi scelta; sono tutti gli altri a ballare al suono dei fili. Alla fine, come vedi le cose è decisione tua, e solo tua...}{}{}{}{}
+{43}{Un punto di vista interessante. Ancora qualche domanda...}{}{5}{}{16}{}
+{45}{[Pelojian ride.] Sapevo che avresti fatto questa domanda. Ti aspettavi davvero una risposta?}{[Pelojian ride.] Sapevo che avresti fatto questa domanda. Ti aspettavi davvero una risposta?}{}{}{}{}
+{46}{Immagino di no. Qualche altra domanda...}{}{5}{}{16}{}
+{48}{Sì, devo andare anch'io. La mia lunga veglia è finita, e posso finalmente riposare. Il destino non ha ancora scelto, e la Morte stessa attende. Addio, viaggiatore...}{Sì, devo andare anch'io. La mia lunga veglia è finita, e posso finalmente riposare. Il destino non ha ancora scelto, e la Morte stessa attende. Addio, viaggiatore...}{}{}{}{lf2 1}
+{49}{E:}{}{1}{}{0}{gf2553 1}
+{51}{Ora vado a riposare...}{Ora vado a riposare...}{}{}{}{}
+{52}{[Lo spirito dinanzi a te non dice nulla.]}{[Lo spirito dinanzi a te non dice nulla.]}{}{}{}{}

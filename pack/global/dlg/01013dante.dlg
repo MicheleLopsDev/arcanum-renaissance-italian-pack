@@ -1,0 +1,157 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Piuttosto scontroso per essere un sacerdote, non trova?}{}{5}{re-40}{10}{re41}
+{3}{Non ci si aspetta di trovare un sacerdote in un locale simile.}{}{5}{re41}{100}{}
+{4}{H:}{}{5}{re41}{300}{}
+{5}{Credo di aver formulato un piano. Vuole unirsi a me?}{}{5}{lf1 1, qu1000 2}{201}{lf4 1, jo 0  140}
+{9}{E:}{}{1}{}{0}{}
+{10}{Anche lei sarebbe scontroso se non fosse benvenuto nella sua terra natale. Ma questa non è una scusa per essere scortesi con gli altri. Le mie scuse, signore.}{Anche lei sarebbe scontrosa se non fosse benvenuta nella sua terra natale. Ma questa non è una scusa per essere scortesi con gli altri. Le mie scuse, signora.}{}{}{}{}
+{11}{Da dove proviene?}{}{5}{}{20}{}
+{12}{Sarei scontroso anch'io se dovessi guardare la sua faccia allo specchio ogni giorno.}{}{5}{ch13}{171}{}
+{13}{Forse ci incontreremo quando sarà di umore migliore.}{}{5}{}{0}{re-5, fl 170}
+{14}{Cambi tono, o le insegnerò io un po' di buone maniere.}{}{5}{}{180}{re-15}
+{20}{Provengo da Dernholm, capitale di Cumbria. Sono stato scacciato dalla mia amata Cumbria fino a finire qui.}{Provengo da Dernholm, capitale di Cumbria. Sono stato scacciato dalla mia amata Cumbria fino a finire qui.}{}{}{}{}
+{21}{Ma anche Radice Nera è una provincia di Cumbria.}{}{5}{gv1001 0, gf1000 0, qa1000 1}{30}{}
+{22}{Farebbe meglio a fare i bagagli. Radice Nera si è riunita a Cumbria.}{}{5}{gf1000 1}{190}{}
+{23}{Perché restare qui? Perché non lasciare del tutto questa regione?}{}{5}{gv1001 1, gf1000 0}{50}{}
+{24}{Non teme di essere scacciato anche da Radice Nera?}{}{5}{gv1001 0, gf1000 0}{30}{}
+{25}{Forse posso aiutarla?}{}{5}{}{335}{}
+{29}{Il mio rammarico, signore. Forse ci incontreremo di nuovo.}{}{5}{}{0}{}
+{30}{Ah! Evidentemente non è qui da molto. Il sindaco ha tradito Praetor e ha alleato Radice Nera con Tarant.}{Ah! Evidentemente non è qui da molto. Il sindaco ha tradito Praetor e ha alleato Radice Nera con Tarant.}{}{}{}{gv1001 1}
+{31}{È vergognoso! Devo riferirlo immediatamente a Praetor!}{}{5}{qu1000 2}{40}{}
+{32}{Re Praetor potrebbe apprezzare di esserne informato.}{}{5}{qu1000 1}{40}{}
+{33}{Perché restare qui? Perché non lasciare del tutto questa regione?}{}{5}{}{50}{}
+{34}{Buon per lui. Cumbria è praticamente morta, grazie agli dèi.}{}{5}{}{150}{re-10}
+{35}{Qualcuno deve mostrare al sindaco i suoi errori.}{}{5}{qa1000 1}{160}{re+10}
+{39}{E:}{}{5}{}{0}{}
+{40}{In molti hanno tentato di dirglielo, ma serve soltanto a scatenare la sua ira. Mi creda, ci ho provato.}{In molti hanno tentato di dirglielo, ma serve soltanto a scatenare la sua ira. Mi creda, ci ho provato.}{}{}{}{}
+{41}{Che ci fa un sacerdote come lei in una taverna?}{}{5}{}{100}{}
+{42}{Qualcuno deve insegnare a Praetor un po' di buone maniere.}{}{5}{}{150}{re-10}
+{43}{Perché non lasciare Cumbria per sempre?}{}{5}{}{50}{}
+{49}{E:}{}{5}{}{0}{}
+{50}{Ho vissuto a Cumbria per tutta la vita. È la mia casa. Sono... ero il capo della Chiesa di Cumbria.}{Ho vissuto a Cumbria per tutta la vita. È la mia casa. Sono... ero il capo della Chiesa di Cumbria.}{}{}{}{}
+{51}{Perché non è più il capo della chiesa?}{}{5}{}{60}{}
+{52}{La religione le ha fatto un gran bene, eh, fratello?}{}{5}{}{180}{re-15}
+{59}{E:}{}{5}{}{0}{}
+{60}{Re Praetor non sta bene. Quando l'economia di Cumbria è precipitata fuori controllo, si è scagliato contro i suoi consiglieri. Quando ho tentato di farlo ragionare, ha bandito anche me.}{Re Praetor non sta bene. Quando l'economia di Cumbria è precipitata fuori controllo, si è scagliato contro i suoi consiglieri. Quando ho tentato di farlo ragionare, ha bandito anche me.}{}{}{}{lf3 1}
+{61}{Re Praetor non è mai stato sano fin dal giorno della sua nascita.}{}{5}{}{150}{re-15}
+{62}{Sei uno sciocco a tentare di far ragionare uno sciocco.}{}{5}{}{180}{re-15}
+{63}{Quindi si può presumere che non nutra molta simpatia per Praetor?}{}{5}{}{70}{}
+{64}{Potrebbe aiutarmi? Sono qui per riscuotere le tasse per conto di Praetor?}{}{5}{qu1000 2}{201}{lf4 1, jo 0 80}
+{65}{Potrebbe dirmi dove si trova Dernholm?}{}{5}{ar-5}{355}{}
+{69}{E:}{}{5}{}{0}{}
+{70}{Niente affatto. Praetor ha bisogno di aiuto più che mai, ora che le sue facoltà stanno svanendo. Anche in esilio difenderò il mio re fino all'ultimo respiro.}{Niente affatto. Praetor ha bisogno di aiuto più che mai, ora che le sue facoltà stanno svanendo. Anche in esilio difenderò il mio re fino all'ultimo respiro.}{}{}{}{}
+{71}{Potrebbe aiutarmi? Sono qui per riscuotere le tasse per conto di Praetor?}{}{5}{qu1000 2}{201}{lf4 1, jo 0 80}
+{72}{Ho deciso di riscuotere le tasse di Praetor. Potrebbe aiutarmi?}{}{5}{qu1000 1, ps13}{201}{qu1000 2, jo 0 80}
+{73}{Ho deciso di riscuotere le tasse di Praetor. Potrebbe aiutarmi?}{}{5}{qu1000 1, ps-12}{90}{}
+{74}{Mi piacerebbe aiutarlo a scendere nella tomba.}{}{5}{}{150}{re-10}
+{75}{Potrebbe dirmi dove si trova Dernholm?}{}{5}{ar-5}{355}{}
+{79}{E:}{}{5}{}{0}{}
+{80}{Sì, questo potrebbe migliorare la mia posizione presso Praetor. Lo farò, gli dèi mi sono testimoni.}{Sì, questo potrebbe migliorare la mia posizione presso Praetor. Lo farò, gli dèi mi sono testimoni.}{}{}{}{}
+{81}{Procediamo, dunque, che ne dice?}{}{5}{}{0}{}
+{82}{Vorrei chiederle qualcosa.}{}{5}{}{220}{}
+{83}{A dire il vero, non credo che lei sia abbastanza degno di assistermi.}{}{5}{}{130}{re-15}
+{90}{Non sono certo che Praetor apprezzerebbe una mia intromissione nei suoi affari.}{Non sono certo che Praetor apprezzerebbe una mia intromissione nei suoi affari.}{}{}{}{}
+{91}{Questo sarebbe un modo oltremodo propizio per dimostrare la sua lealtà.}{}{5}{}{201}{re+10, lf4 1, jo 0 80}
+{92}{Ad ogni modo, credo che le manchi la tempra necessaria per questo compito.}{}{5}{ps13}{120}{}
+{93}{Non riuscirebbe a reggersi senza che altri si intromettano nei suoi affari.}{}{5}{ch13}{110}{re+15}
+{94}{È evidente che sei troppo debole per pensare con la tua testa.}{}{5}{ch-12}{130}{re-15}
+{95}{Ad ogni modo, credo che le manchi la tempra necessaria per questo compito.}{}{5}{ps-12}{130}{re-15}
+{99}{Forse ha ragione. Buona giornata.}{}{5}{}{0}{}
+{100}{È la mia vera seconda casa. Anzi, è praticamente l'ultimo posto disposto ad accogliermi, di questi tempi.}{È la mia vera seconda casa. Anzi, è praticamente l'ultimo posto disposto ad accogliermi, di questi tempi.}{}{}{}{}
+{101}{Comprensibile, a giudicare dal tuo tanfo ripugnante.}{}{5}{}{180}{re-15}
+{102}{E la sua vera casa dove sarebbe?}{}{5}{lf2 0}{20}{}
+{103}{Altre città la accoglierebbero, perché non lasciare Cumbria?}{}{5}{lf2 1}{50}{}
+{109}{Mi dispiace sentirlo. Arrivederci.}{}{5}{}{0}{}
+{110}{Ah! È più che vero, mio buon amico. Ebbene, non posso certo peggiorare questa situazione in cui mi trovo, eh?}{Ah! È più che vero, mia buona amica. Ebbene, non posso certo peggiorare questa situazione in cui mi trovo, eh?}{}{}{}{}
+{111}{Potrebbe persino migliorare la sua posizione.}{}{5}{}{201}{jo 0 80}
+{112}{Non sembra affatto capace di combinare alcunché.}{}{5}{}{180}{re-15}
+{113}{A dire il vero, non credo che lei sia abbastanza degno di assistermi.}{}{5}{}{130}{re-15}
+{119}{E:}{}{5}{}{0}{}
+{120}{Osa dubitare della mia dedizione, signore? Posso sopportare qualsiasi cosa le venga in mente di scagliarmi contro.}{Osa dubitare della mia dedizione, signora? Posso sopportare qualsiasi cosa le venga in mente di scagliarmi contro.}{}{}{}{}
+{121}{Allora la sfido a tenere il mio passo, se ne è capace.}{}{5}{}{201}{lf4 1, jo 0 140}
+{122}{Vediamo come resisti a uno sventramento.}{}{5}{}{0}{fl 200 ,co}
+{123}{Ne dubito sinceramente. Addio.}{}{5}{}{0}{re-10}
+{129}{E:}{}{5}{}{0}{}
+{130}{Osi dubitare di me?! Sparisci prima che ti strozzi, moccioso!}{Osi dubitare di me?! Sparisci prima che ti strozzi, sgualdrina!}{}{}{}{}
+{131}{Per unirsi a me dovrà sopportare ben più di qualche parola dura.}{}{5}{ps10}{201}{re+10, lf4 1, jo 0 140}
+{132}{Devo soltanto avere certezza su chi decide di seguirmi.}{}{5}{ps-9}{201}{re-10}
+{133}{Saresti morto prima ancora di muovere un passo verso di me.}{}{5}{}{0}{fl 200 ,co}
+{140}{Ottima prova! Ammiro un uomo che non teme di mostrare la propria tempra. Che sia dannato chiunque osi intralciarci! Faccia strada, buon signore.}{Ottima prova! Ammiro chi non teme di mostrare la propria tempra. Che sia dannato chiunque osi intralciarci! Faccia strada, signora.}{}{}{}{}
+{141}{Procediamo, dunque, che ne dice?}{}{5}{}{0}{}
+{142}{Vorrei chiederle qualcosa.}{}{5}{}{220}{}
+{150}{Farebbe bene a tenere a freno la lingua. Sarò pure in esilio, ma resto un leale cittadino di Cumbria.}{Farebbe bene a tenere a freno la lingua. Sarò pure in esilio, ma resto un leale cittadino di Cumbria.}{}{}{}{}
+{151}{Non può dirmi che non nutre alcun rancore verso Praetor.}{}{5}{lf3 1}{70}{}
+{152}{No, la tua lingua potrai guardarla dopo che te l'avrò tagliata.}{}{5}{}{0}{fl 200 ,co}
+{153}{Come è finito in esilio?}{}{5}{lf3 0}{60}{}
+{159}{Chiedo mille volte perdono, ora mi congedo.}{}{5}{}{0}{}
+{160}{Ben detto! Ben detto! Ha un piano d'azione da proporre?}{Ben detto! Ben detto! Ha un piano d'azione da proporre?}{}{}{}{}
+{161}{Avrò le tasse di Praetor che al sindaco piaccia o no.}{}{5}{}{201}{lf4 1, jo 0 140}
+{162}{Sì, e comporta infliggerti un dolore atroce.}{}{5}{}{0}{fl 200 ,co}
+{163}{Non al momento. La informerò qualora ne formulassi uno. Buona giornata.}{}{5}{}{0}{lf1 1}
+{170}{Buon viaggio e fuori dai piedi, rospo borioso.}{Buon viaggio e fuori dai piedi, sgualdrina da bassifondi!}{}{}{}{}
+{171}{Eheh! Il suo spirito ha avuto la meglio su di me, signore. Tanto di cappello.}{Eheh! Il suo spirito ha avuto la meglio su di me, signora. Tanto di cappello.}{}{}{}{}
+{172}{Da dove proviene?}{}{5}{}{20}{}
+{173}{Non ci si aspetta di trovare un sacerdote in un locale simile.}{}{5}{}{100}{}
+{174}{È piuttosto semplice superare in astuzia chi ha scarse facoltà mentali.}{}{5}{}{180}{re-15}
+{179}{Non ho tempo per questo brillante scambio di battute. Devo mettermi in cammino.}{}{5}{}{0}{}
+{180}{Farebbe bene a ripensarci prima di provocarmi in questo modo, signore.}{Farebbe bene a ripensarci prima di provocarmi in questo modo, signora.}{}{}{}{}
+{181}{Le chiedo perdono. Dove si trova esattamente la sua casa?}{}{5}{lf2 0, gf1000 0}{20}{}
+{182}{Le chiedo perdono. Ma perché è stato cacciato da Cumbria?}{}{5}{lf2 1, gf1000 0}{60}{}
+{183}{Mi dispiace. Disprezza Praetor per averle imposto l'esilio, dunque?}{}{5}{lf3 1, gf1000 0}{70}{}
+{184}{La schernirò nel modo che più mi aggrada, idiota ignorante.}{}{5}{}{0}{fl 200 ,co}
+{190}{Come?! Forse è giunto il momento per me di accomiatarmi finalmente dalla cara vecchia Cumbria.}{Come?! Forse è giunto il momento per me di accomiatarmi finalmente dalla cara vecchia Cumbria.}{}{}{}{}
+{191}{Oppure fatti valere una buona volta, rammollito senza spina dorsale.}{}{5}{}{180}{re-15}
+{192}{Che disdetta, vecchio mio. Ebbene, magari ci si vede in giro.}{}{5}{}{0}{}
+{200}{Prego che tu abbia fatto pace con i tuoi dèi, perché stai per incontrarli!}{Prego che tu abbia fatto pace con i tuoi dèi, perché stai per incontrarli!}{}{}{}{}
+{201}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{202}{Non sopporto i cretini piagnucolosi come lei, signore.}{}{5}{}{0}{fl 200 ,co}
+{209}{E:}{}{5}{}{0}{}
+{210}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{211}{H:}{}{5}{}{210}{}
+{212}{Devo darle alcune indicazioni.}{}{5}{}{310}{}
+{213}{B:}{}{5}{}{210}{}
+{219}{E:}{}{5}{}{0}{}
+{220}{Sì, in cosa posso esserle utile?}{Sì, in cosa posso esserle utile?}{}{}{}{}
+{221}{H:}{}{5}{}{210}{}
+{222}{Ho bisogno che faccia qualcosa per me.}{}{5}{}{310}{}
+{223}{B:}{}{5}{}{210}{}
+{224}{Mi piacerebbe sapere un paio di cose su di lei, Dante.}{}{5}{}{0}{ce}
+{229}{E:}{}{5}{}{0}{}
+{255}{È un piacere rivederla, signore. Forse potrei esserle ancora utile?}{È un piacere rivederla, signora. Forse potrei esserle ancora utile?}{}{}{}{}
+{256}{Sì, vorrebbe accompagnarmi nuovamente nelle mie imprese?}{}{5}{qu1000 2, gf1003 0}{201}{jo 0 270}
+{259}{Temo di no, devo andare.}{}{5}{}{0}{}
+{270}{Speravo che rinnovasse l'invito. Ne sarei onorato.}{Speravo che rinnovasse l'invito. Ne sarei onorato.}{}{}{}{}
+{271}{Splendido! Andiamo.}{}{5}{}{0}{}
+{272}{H:}{}{5}{}{210}{}
+{273}{B:}{}{5}{}{210}{}
+{274}{Ho bisogno che faccia qualcosa per me, Dante.}{}{5}{}{310}{}
+{275}{Che cosa vuole adesso? La prego, mi lasci in pace.}{Che cosa vuole adesso? La prego, mi lasci in pace.}{}{}{}{}
+{277}{Voglio vedere il tuo cadavere sbiancato e marcio sotto il sole.}{}{5}{}{0}{fl 200 ,co}
+{278}{Come desidera. Buona giornata.}{}{5}{}{0}{}
+{300}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{301}{Non capita spesso di vedere un sacerdote in un locale come questo.}{}{5}{}{100}{}
+{302}{È un po' scontroso per essere un sacerdote, non le pare?}{}{5}{}{10}{}
+{303}{N:}{}{5}{}{0}{}
+{310}{Che cosa desidera che faccia?}{Che cosa desidera che faccia?}{}{}{}{}
+{311}{Potrebbe spostarsi un po' più lontano da me?}{}{1}{}{210}{so}
+{312}{Non resti così lontano da me.}{}{1}{}{210}{sc}
+{313}{Potrebbe aspettare qui?}{}{1}{wa 0}{0}{wa, fl 325}
+{314}{Vuole tornare a viaggiare con me?}{}{1}{wa 1}{201}{uw 0 270}
+{315}{Temo che sia giunto il momento di separare le nostre strade, Dante.}{}{1}{}{0}{lv, fl 326}
+{316}{Nulla, in verità.}{}{1}{}{210}{}
+{325}{Certamente.}{Certamente.}{}{}{}{}
+{326}{Forse le nostre strade si incroceranno di nuovo, un giorno.}{Forse le nostre strade si incroceranno di nuovo, un giorno.}{}{}{}{}
+{329}{È un piacere rivederla, signore.}{È un piacere rivederla, signora.}{}{}{}{}
+{330}{Sì, è qui che si trova la mia casa. Le sono grato per l'aiuto nel permettermi di tornare a servire ancora una volta la mia amata Cumbria.}{Sì, è qui che si trova la mia casa. Le sono grato per l'aiuto nel permettermi di tornare a servire ancora una volta la mia amata Cumbria.}{}{}{}{lf30 1, lv}
+{331}{Forse la rivedrò un giorno, allora.}{}{5}{}{-16}{}
+{335}{Temo di no... Sono oltre ogni aiuto.}{Temo di no... Sono oltre ogni aiuto.}{}{}{}{}
+{336}{Può almeno dirmi dove si trova Dernholm?}{}{5}{ar-5}{345}{}
+{337}{Farebbe meglio a fare i bagagli. Radice Nera si è riunita a Cumbria.}{}{5}{gf1000 1}{190}{}
+{338}{Perché restare qui? Perché non lasciare del tutto questa regione?}{}{5}{gv1001 1, gf1000 0}{50}{}
+{344}{Il mio rammarico, signore. Forse ci incontreremo di nuovo.}{}{5}{}{0}{}
+{345}{Certamente... ecco a lei. [Segna la posizione sulla tua mappa.]}{Certamente... ecco a lei. [Segna la posizione sulla tua mappa.]}{}{}{}{mm5}
+{346}{Mi spiace dirglielo, ma Radice Nera si è riunita a Cumbria.}{}{5}{gf1000 1}{190}{}
+{347}{Perché restare qui? Perché non lasciare del tutto questa regione?}{}{5}{gv1001 1, gf1000 0}{50}{}
+{354}{La ringrazio. Arrivederci.}{}{5}{}{0}{}
+{355}{Certamente... ecco a lei. [Segna la posizione sulla tua mappa.]}{Certamente... ecco a lei. [Segna la posizione sulla tua mappa.]}{}{}{}{mm5}
+{364}{La ringrazio. Arrivederci.}{}{5}{}{0}{}

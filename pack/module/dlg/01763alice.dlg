@@ -1,0 +1,278 @@
+{1}{Salve.}{Salve.}{}{}{}{re 65}
+{2}{Salve. Come ti chiami?}{}{5}{ra 1, lf1 0}{29}{}
+{3}{Salve. Come ti chiami?}{}{5}{ra 2, lf1 0}{35}{}
+{4}{Salve. Come ti chiami?}{}{5}{ra 3, lf1 0}{41}{}
+{5}{Salve. Come ti chiami?}{}{5}{ra 4, lf1 0}{47}{}
+{6}{Salve. Come ti chiami?}{}{5}{ra 5, lf1 0}{53}{}
+{7}{Salve. Come ti chiami?}{}{5}{ra 6, lf1 0}{59}{}
+{8}{Salve. Come ti chiami?}{}{5}{ra 7, lf1 0}{65}{}
+{9}{Salve. Come ti chiami?}{}{5}{ra 8, lf1 0}{71}{}
+{10}{Uh... Salve. Come ti chiami?}{}{-4}{ra 1, lf1 0}{29}{}
+{11}{Uh... Salve. Come ti chiami?}{}{-4}{ra 2, lf1 0}{35}{}
+{12}{Uh... Salve. Come ti chiami?}{}{-4}{ra 3, lf1 0}{41}{}
+{13}{Uh... Salve. Come ti chiami?}{}{-4}{ra 4, lf1 0}{47}{}
+{14}{Uh... Salve. Come ti chiami?}{}{-4}{ra 5, lf1 0}{53}{}
+{15}{Uh... Salve. Come ti chiami?}{}{-4}{ra 6, lf1 0}{59}{}
+{16}{Uh... Salve. Come ti chiami?}{}{-4}{ra 7, lf1 0}{65}{}
+{17}{Uh... Salve. Come ti chiami?}{}{-4}{ra 8, lf1 0}{71}{}
+{18}{Ho bisogno di essere disciplinato, Alice...}{}{5}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{107}{}
+{19}{Io stato cattivo Aliss...}{}{-4}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{107}{}
+{20}{Ho bisogno di essere disciplinato, Alice...}{}{5}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{137}{}
+{21}{Io stato cattivo Aliss...}{}{-4}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{137}{}
+{22}{Ho bisogno di essere disciplinato, Alice...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{167}{}
+{23}{Io stato cattivo Aliss...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{167}{}
+{24}{Ho bisogno di essere disciplinato, Alice...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{179}{}
+{25}{Io stato cattivo Aliss...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{179}{}
+{26}{Ho bisogno di essere disciplinato, Alice...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{191}{}
+{27}{Io stato cattivo Aliss...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{191}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Sono Alice. Sei stato un cattivo ragazzo?}{Sono Alice. Sei stata una cattiva ragazza?}{}{}{}{}
+{30}{Uh... um... cattivo?}{}{5}{}{77}{}
+{31}{Forse sono stato cattivo, Alice...}{}{5}{}{77}{}
+{32}{Uh... um... cattivo?}{}{-4}{}{77}{}
+{33}{Forse io cattivo Aliss...}{}{-4}{}{77}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Sono Alice. Hai bisogno di un po' di disciplina, nano?}{Sono Alice. Hai bisogno di un po' di disciplina, nano?}{}{}{}{}
+{36}{Uh... um... disciplina?}{}{5}{}{77}{}
+{37}{Forse sì, Alice...}{}{5}{}{77}{}
+{38}{Uh... um... cosa?}{}{-4}{}{77}{}
+{39}{Forse, Aliss...}{}{-4}{}{77}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Sono Alice. Sei stato un elfo monello?}{Sono Alice. Sei stato un elfo monello?}{}{}{}{}
+{42}{Uh... um... monello?}{}{5}{}{77}{}
+{43}{Forse sono stato monello, Alice...}{}{5}{}{77}{}
+{44}{Uh... um... Monello?}{}{-4}{}{77}{}
+{45}{Forse io monello Aliss...}{}{-4}{}{77}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Sono Alice. Hai bisogno di un po' di disciplina, mezzosangue?}{Sono Alice. Hai bisogno di un po' di disciplina, mezzosangue?}{}{}{}{}
+{48}{Uh... um... disciplina?}{}{5}{}{77}{}
+{49}{Forse sì, Alice...}{}{5}{}{77}{}
+{50}{Uh... um... cosa?}{}{-4}{}{77}{}
+{51}{Forse, Aliss...}{}{-4}{}{77}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Sono Alice. Sei stato uno gnomo monello, vero?}{Sono Alice. Sei stato uno gnomo monello, vero?}{}{}{}{}
+{54}{Uh... um... monello?}{}{5}{}{77}{}
+{55}{Forse sono stato monello, Alice...}{}{5}{}{77}{}
+{56}{Uh... um... Monello?}{}{-4}{}{77}{}
+{57}{Forse io monello Aliss...}{}{-4}{}{77}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{Sono Alice. Sei stato un cattivo piccoletto?}{Sono Alice. Sei stata una cattiva piccoletta?}{}{}{}{}
+{60}{Uh... um... cattivo?}{}{5}{}{77}{}
+{61}{Forse sono stato cattivo, Alice...}{}{5}{}{77}{}
+{62}{Uh... um... cattivo?}{}{-4}{}{77}{}
+{63}{Forse io cattivo Aliss...}{}{-4}{}{77}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Sono Alice. Hai bisogno di un po' di disciplina, mezzosangue?}{Sono Alice. Hai bisogno di un po' di disciplina, mezzosangue?}{}{}{}{}
+{66}{Uh... um... disciplina?}{}{5}{}{77}{}
+{67}{Forse sì, Alice...}{}{5}{}{77}{}
+{68}{Uh... um... cosa?}{}{-4}{}{77}{}
+{69}{Forse, Aliss...}{}{-4}{}{77}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Sono Alice. Ti sei comportato male, vero omone?}{Sono Alice. Ti sei comportata male, vera donnone?}{}{}{}{}
+{72}{Uh... um... monello?}{}{5}{}{77}{}
+{73}{Forse sono stato monello, Alice...}{}{5}{}{77}{}
+{74}{Uh... um... Monello?}{}{-4}{}{77}{}
+{75}{Forse io monello Aliss...}{}{-4}{}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Ti darò la correzione di cui hai bisogno... ti farò pagare tutto ciò che hai fatto... Non preoccuparti, non lascerò cicatrici... E quando ne avrai abbastanza, userò il calore rovente delle mie labbra per alleviare il tuo dolore... Cominciamo?}{Ti darò la correzione di cui hai bisogno... ti farò pagare tutto ciò che hai fatto... Non preoccuparti, non lascerò cicatrici... E quando ne avrai abbastanza, userò il calore rovente delle mie labbra per alleviare il tuo dolore... Cominciamo?}{}{}{}{lf1 1}
+{78}{Oh sì! ...ti prego.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{79}{Oh sì! ...ti prego.}{}{5}{gf2335 1}{217}{}
+{80}{Oh sì! ...ti prego.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{81}{Oh sì! ...ti prego.}{}{5}{gf2336 1}{219}{}
+{82}{Posso legarti e farti del male, Alice?}{}{5}{}{203}{}
+{83}{E se fossi stato davvero monello?}{1}{5}{ra1, lf6 0}{242}{}
+{84}{Pensi di potermi dominare?}{1}{5}{ra2, lf6 0}{246}{}
+{85}{Cicatrici?}{1}{5}{ra3, lf6 0}{250}{}
+{86}{Penso che preferirei sentire il bruciore delle tue labbra, bellissima...}{1}{5}{ra4, lf6 0}{254}{}
+{87}{Sono stato così cattivo ultimamente...}{1}{5}{ra5, lf6 0}{258}{}
+{88}{Cosa mi farai?}{1}{5}{ra6, lf6 0}{262}{}
+{89}{Cosa farai di me, donna?}{1}{5}{ra7, lf6 0}{266}{}
+{90}{Mi mostrerai il dolore?}{1}{5}{ra8, lf6 0}{270}{}
+{91}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{92}{Uh... Sì! ...per favore.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{93}{Uh... Sì! ...per favore.}{}{-4}{gf2335 1}{217}{}
+{94}{Uh... Sì! ...per favore.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{95}{Uh... Sì! ...per favore.}{}{-4}{gf2336 1}{219}{}
+{96}{Io lega te e fa male, Aliss?}{}{-4}{}{203}{}
+{97}{E se io proprio cattivo?}{1}{-4}{ra1, lf6 0}{242}{}
+{98}{Tu picchia me?}{1}{-4}{ra2, lf6 0}{246}{}
+{99}{Cicatrici?}{1}{-4}{ra3, lf6 0}{250}{}
+{100}{Io solo vuole te... bella.}{1}{-4}{ra4, lf6 0}{254}{}
+{101}{Io stato cattivo Aliss...}{1}{-4}{ra5, lf6 0}{258}{}
+{102}{Cosa tu fa me?}{1}{-4}{ra6, lf6 0}{262}{}
+{103}{Cosa tu fa me?}{1}{-4}{ra7, lf6 0}{266}{}
+{104}{Tu fa male me?}{1}{-4}{ra8, lf6 0}{270}{}
+{105}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{106}{T:11}{}{1}{}{107}{}
+{107}{Ti darò ciò di cui hai bisogno... Sei pronto a sentire il mio dolore?}{Ti darò ciò di cui hai bisogno... Sei pronto a sentire il mio dolore?}{}{}{}{lf2 1}
+{108}{Oh sì! ...ti prego.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{109}{Oh sì! ...ti prego.}{}{5}{gf2335 1}{217}{}
+{110}{Oh sì! ...ti prego.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{111}{Oh sì! ...ti prego.}{}{5}{gf2336 1}{219}{}
+{112}{Posso legarti e farti del male, Alice?}{}{5}{}{203}{}
+{113}{E se fossi stato davvero monello?}{1}{5}{ra1, lf6 0}{242}{}
+{114}{Pensi di potermi dominare?}{1}{5}{ra2, lf6 0}{246}{}
+{115}{Cicatrici?}{1}{5}{ra3, lf6 0}{250}{}
+{116}{Penso che preferirei sentire il bruciore delle tue labbra, bellissima...}{1}{5}{ra4, lf6 0}{254}{}
+{117}{Sono stato così cattivo ultimamente...}{1}{5}{ra5, lf6 0}{258}{}
+{118}{Cosa mi farai?}{1}{5}{ra6, lf6 0}{262}{}
+{119}{Cosa farai di me, donna?}{1}{5}{ra7, lf6 0}{266}{}
+{120}{Mi mostrerai il dolore?}{1}{5}{ra8, lf6 0}{270}{}
+{121}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{122}{Uh... Sì! ...per favore.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{123}{Uh... Sì! ...per favore.}{}{-4}{gf2335 1}{217}{}
+{124}{Uh... Sì! ...per favore.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{125}{Uh... Sì! ...per favore.}{}{-4}{gf2336 1}{219}{}
+{126}{Io lega te e fa male, Aliss?}{}{-4}{}{203}{}
+{127}{E se io proprio cattivo?}{1}{-4}{ra1, lf6 0}{242}{}
+{128}{Tu picchia me?}{1}{-4}{ra2, lf6 0}{246}{}
+{129}{Cicatrici?}{1}{-4}{ra3, lf6 0}{250}{}
+{130}{Io solo vuole te... bella.}{1}{-4}{ra4, lf6 0}{254}{}
+{131}{Io stato cattivo Aliss...}{1}{-4}{ra5, lf6 0}{258}{}
+{132}{Cosa tu fa me?}{1}{-4}{ra6, lf6 0}{262}{}
+{133}{Cosa tu fa me?}{1}{-4}{ra7, lf6 0}{266}{}
+{134}{Tu fa male me?}{1}{-4}{ra8, lf6 0}{270}{}
+{135}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{136}{T:11}{}{1}{}{107}{}
+{137}{Oh @pcname@... Sei stato molto monello, vero? ...Ho pregustato il pensiero della tua punizione. Sei preparato?}{Oh @pcname@... Sei stato molto monello, vero? ...Ho pregustato il pensiero della tua punizione. Sei preparato?}{}{}{}{lf3 1}
+{138}{Oh sì! ...ti prego.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{139}{Oh sì! ...ti prego.}{}{5}{gf2335 1}{217}{}
+{140}{Oh sì! ...ti prego.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{141}{Oh sì! ...ti prego.}{}{5}{gf2336 1}{219}{}
+{142}{Posso legarti e farti del male, Alice?}{}{5}{}{203}{}
+{143}{E se fossi stato davvero monello?}{1}{5}{ra1, lf6 0}{242}{}
+{144}{Pensi di potermi dominare?}{1}{5}{ra2, lf6 0}{246}{}
+{145}{Cicatrici?}{1}{5}{ra3, lf6 0}{250}{}
+{146}{Penso che preferirei sentire il bruciore delle tue labbra, bellissima...}{1}{5}{ra4, lf6 0}{254}{}
+{147}{Sono stato così cattivo ultimamente...}{1}{5}{ra5, lf6 0}{258}{}
+{148}{Cosa mi farai?}{1}{5}{ra6, lf6 0}{262}{}
+{149}{Cosa farai di me, donna?}{1}{5}{ra7, lf6 0}{266}{}
+{150}{Mi mostrerai il dolore?}{1}{5}{ra8, lf6 0}{270}{}
+{151}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{152}{Uh... Sì! ...per favore.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{153}{Uh... Sì! ...per favore.}{}{-4}{gf2335 1}{217}{}
+{154}{Uh... Sì! ...per favore.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{155}{Uh... Sì! ...per favore.}{}{-4}{gf2336 1}{219}{}
+{156}{Io lega te e fa male, Aliss?}{}{-4}{}{203}{}
+{157}{E se io proprio cattivo?}{1}{-4}{ra1, lf6 0}{242}{}
+{158}{Tu picchia me?}{1}{-4}{ra2, lf6 0}{246}{}
+{159}{Cicatrici?}{1}{-4}{ra3, lf6 0}{250}{}
+{160}{Io solo vuole te... bella.}{1}{-4}{ra4, lf6 0}{254}{}
+{161}{Io stato cattivo Aliss...}{1}{-4}{ra5, lf6 0}{258}{}
+{162}{Cosa tu fa me?}{1}{-4}{ra6, lf6 0}{262}{}
+{163}{Cosa tu fa me?}{1}{-4}{ra7, lf6 0}{266}{}
+{164}{Tu fa male me?}{1}{-4}{ra8, lf6 0}{270}{}
+{165}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{166}{T:11}{}{1}{}{107}{}
+{167}{Era ora che tornassi @pcname@... Temo che tu abbia nuovamente bisogno di correzione... Forza... Sei pronto per le tue sculacciate?}{Era ora che tornassi @pcname@... Temo che tu abbia nuovamente bisogno di correzione... Forza... Sei pronto per le tue sculacciate?}{}{}{}{lf4 1}
+{168}{Oh sì! ...ti prego.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{169}{Oh sì! ...ti prego.}{}{5}{gf2335 1}{217}{}
+{170}{Oh sì! ...ti prego.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{171}{Oh sì! ...ti prego.}{}{5}{gf2336 1}{219}{}
+{172}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{173}{Uh... Sì! ...per favore.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{174}{Uh... Sì! ...per favore.}{}{-4}{gf2335 1}{217}{}
+{175}{Uh... Sì! ...per favore.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{176}{Uh... Sì! ...per favore.}{}{-4}{gf2336 1}{219}{}
+{177}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{178}{T:11}{}{1}{}{107}{}
+{179}{Vieni nelle mie stanze @pcname@... ho preso dei nuovi strumenti... Forse troverò nuovi modi per castigarti... Cominciamo?}{Vieni nelle mie stanze @pcname@... ho preso dei nuovi strumenti... Forse troverò nuovi modi per castigarti... Cominciamo?}{}{}{}{lf5 1}
+{180}{Oh sì! ...ti prego.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{181}{Oh sì! ...ti prego.}{}{5}{gf2335 1}{217}{}
+{182}{Oh sì! ...ti prego.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{183}{Oh sì! ...ti prego.}{}{5}{gf2336 1}{219}{}
+{184}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{185}{Uh... Sì! ...per favore.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{186}{Uh... Sì! ...per favore.}{}{-4}{gf2335 1}{217}{}
+{187}{Uh... Sì! ...per favore.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{188}{Uh... Sì! ...per favore.}{}{-4}{gf2336 1}{219}{}
+{189}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{190}{T:11}{}{1}{}{107}{}
+{191}{Oh @pcname@... Il tuo dolore è stato squisito l'ultima volta che siamo stati insieme... Sono pronta a raggiungere di nuovo la perfezione... E tu?}{Oh @pcname@... Il tuo dolore è stato squisito l'ultima volta che siamo stati insieme... Sono pronta a raggiungere di nuovo la perfezione... E tu?}{}{}{}{lf2 0, lf3 0, lf4 0, lf5 0}
+{192}{Oh sì! ...ti prego.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{193}{Oh sì! ...ti prego.}{}{5}{gf2335 1}{217}{}
+{194}{Oh sì! ...ti prego.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{195}{Oh sì! ...ti prego.}{}{5}{gf2336 1}{219}{}
+{196}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{197}{Uh... Sì! ...per favore.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{198}{Uh... Sì! ...per favore.}{}{-4}{gf2335 1}{217}{}
+{199}{Uh... Sì! ...per favore.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{200}{Uh... Sì! ...per favore.}{}{-4}{gf2336 1}{219}{}
+{201}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{202}{T:11}{}{1}{}{107}{}
+{203}{Se è questo che vuoi, allora devi parlare con Cassie. Io sono qui per dare punizioni... Procediamo verso la mia camera?}{Se è questo che vuoi, allora devi parlare con Cassie. Io sono qui per dare punizioni... Procediamo verso la mia camera?}{}{}{}{}
+{204}{F:}{}{5}{}{0}{}
+{205}{Sì, sono pronto...}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{206}{Sì, sono pronto...}{}{5}{gf2335 1}{217}{}
+{207}{Sì, sono pronto...}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{208}{Sì, sono pronto...}{}{5}{gf2336 1}{219}{}
+{209}{F:}{}{-4}{}{0}{}
+{210}{Sì... Io va con te.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{214}{}
+{211}{Sì... Io va con te.}{}{-4}{gf2335 1}{217}{}
+{212}{Sì... Io va con te.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
+{213}{Sì... Io va con te.}{}{-4}{gf2336 1}{219}{}
+{214}{Aspetta signore... Devi prima andare a pagare Madam Lil. Cerchi di averne una gratis, eh? Lo aggiungerò alla tua lista di indiscrezioni... Torna presto...}{Aspetta signorina... Devi prima andare a pagare Madam Lil. Cerchi di averne una gratis, eh? Lo aggiungerò alla tua lista di indiscrezioni... Torna presto...}{}{}{}{}
+{215}{Oh... va bene. Torno subito.}{}{5}{}{0}{}
+{216}{Uh... Va bene. Io torna.}{}{-4}{}{0}{}
+{217}{'...Hai pagato Madam Lil per Belle... non me. ...La prossima volta che paghi per me, subirai davvero una punizione...'}{'...Hai pagato Madam Lil per Belle... non me. ...La prossima volta che paghi per me, subirai davvero una punizione...'}{}{}{}{}
+{218}{E:}{}{1}{}{0}{}
+{219}{Un'altra ragazza si unirà a noi... consiglio Cassie. Ci farebbe un ottimocomplimento. Mi divertirò a punirvi entrambi. Oppure, se preferisci, puoi guardare mentre la punisco...}{Un'altra ragazza si unirà a noi... consiglio Cassie. Ci farebbe un ottimocomplimento. Mi divertirò a punirvi entrambi. Oppure, se preferisci, puoi guardare mentre la punisco...}{}{}{}{gf 2445 1}
+{220}{Uh... Oh sì! Forza...}{}{5}{}{-25}{}
+{221}{Oh sì! ...ti prego.}{}{5}{}{-25}{}
+{222}{Uh... Non sono sicuro... Forse una delle altre ragazze?}{}{5}{}{228}{}
+{223}{No... Non Cassie...}{}{5}{}{228}{}
+{224}{Sì! Io vuole Kassee... Forza! Andiamo.}{}{-4}{}{-25}{}
+{225}{Uh... Sì! ...per favore.}{}{-4}{}{-25}{}
+{226}{Uh... No... Forse l'altra...}{}{-4}{}{228}{}
+{227}{No... No Kassee...}{}{-4}{}{228}{}
+{228}{Chi desideri che si unisca a noi?}{Chi desideri che si unisca a noi?}{}{}{}{gf 2445 1}
+{229}{Coniglietto}{}{5}{}{-28}{}
+{230}{Willow}{}{5}{}{-31}{}
+{231}{Cassie}{}{5}{}{-25}{}
+{232}{Laura}{}{5}{gf2337 1}{-34}{}
+{233}{Coniglietto}{}{-4}{}{-28}{}
+{234}{Willo}{}{-4}{}{-31}{}
+{235}{Kassee}{}{-4}{}{-25}{}
+{236}{Lara}{}{-4}{gf2337 1}{-34}{}
+{237}{}{}{}{}{}{}
+{238}{È ora di cominciare... Andiamo nella mia camera?}{È ora di cominciare... Andiamo nella mia camera?}{}{}{}{}
+{239}{Oh sì! ...ti prego.}{}{5}{}{-2}{lf2 1, lf13 1, gf2445 1}
+{240}{Uh... Sì! ...per favore.}{}{-4}{}{-2}{lf2 1, lf13 1, gf2445 1}
+{241}{}{}{}{}{}{}
+{242}{Oh, dovrò tirare fuori le catene speciali per te, vero?}{}{}{}{}{lf6 1}
+{243}{Sì. Ne avrò bisogno!}{}{5}{}{107}{}
+{244}{Uh... Sì! Io vuole quelle!}{}{-4}{}{107}{}
+{245}{F:}{}{1}{}{0}{}
+{246}{Vieni con me nano... ti mostrerò cos'è la vera forza... Fammi testare la tua volontà...}{}{}{}{}{lf6 1}
+{247}{Sì... mostrami...}{}{5}{}{107}{}
+{248}{Sì...}{}{-4}{}{107}{}
+{249}{F:}{}{1}{}{0}{}
+{250}{Non preoccuparti... userò la mia pelle più morbida per la tua delicata pelle elfica...}{}{}{}{}{lf6 1}
+{251}{Cuoio... Potrei cogliere la palla al balzo...}{}{5}{}{107}{}
+{252}{Uh... forse io fa quello...}{}{-4}{}{107}{}
+{253}{F:}{}{1}{}{0}{}
+{254}{Mi vuoi adesso... Pensa a quanto sarà infiammata la tua passione una volta che ti avrò insegnato il tuo giusto posto, mezzosangue!}{}{}{}{}{lf6 1}
+{255}{Sì... Ho bisogno di lezioni...}{}{5}{}{107}{}
+{256}{Sì... Io vuole essere insegnato.}{}{-4}{}{107}{}
+{257}{F:}{}{1}{}{0}{}
+{258}{Scommetto proprio che ce l'hai, gnomo! Forza... ti insegnerò a comportarti come si deve...}{}{}{}{}{lf6 1}
+{259}{Sì... Ti prego, puniscimi...}{}{5}{}{107}{}
+{260}{Sì... Puniscimi adesso!}{}{-4}{}{107}{}
+{261}{F:}{}{1}{}{0}{}
+{262}{Ahh... halfling... ho creato dei dispositivi speciali della tua misura. Non temere, riceverai lo stesso livello di tortura che infliggo agli altri miei clienti.}{}{}{}{}{lf6 1}
+{263}{Oh, ti prego... proviamole.}{}{5}{}{107}{}
+{264}{Uh... Va bene!}{}{-4}{}{107}{}
+{265}{F:}{}{1}{}{0}{}
+{266}{Il tuo sangue orchesco può apprezzare le delizie che ho in serbo... Vieni, lasciati mostrare il piacere del dolore...}{}{}{}{}{lf6 1}
+{267}{Io sono tuo, donna...}{}{5}{}{107}{}
+{268}{Uh... Va bene!}{}{-4}{}{107}{}
+{269}{F:}{}{1}{}{0}{}
+{270}{Sì... Il sangue orchesco che scorre nelle tue vene grida dolore... Lascia che ti dia ciò che desideri così disperatamente...}{}{}{}{}{lf6 1}
+{271}{Sì... Il dolore porterà grande piacere.}{}{5}{}{107}{}
+{272}{Uh... Va bene!}{}{-4}{}{107}{}
+{273}{F:}{}{1}{}{0}{}
+{274}{}{}{}{}{}{}
+{275}{In ginocchio! Sottomettiti! Sei stato molto, molto cattivo!}{In ginocchio! Sottomettiti! Sei stato molto, molto cattivo!}{}{}{}{lf13 0, gf2347 0, gv1040 0, gf2445 0, gf 2338 0}
+{276}{Ahh... un'altra buona scossa. Ho bisogno di una pausa!}{Ahh... un'altra buona scossa. Ho bisogno di una pausa!}{}{}{}{lf13 0 }
+{277}{Cattivo ragazzo! Ti punirò molto presto!}{Cattiva ragazza! Ti punirò molto presto!}{}{}{}{}
+{278}{Non fare tardi al tuo appuntamento, monello!}{Non fare tardi al tuo appuntamento, monella!}{}{}{}{}

@@ -1,0 +1,60 @@
+{1}{[Questo vecchio scorbutico ringhia nella vostra direzione.] Sì, che c'è?}{Sì, che c'è?}{}{}{}{ }
+{2}{Posso chiedervi il vostro nome, buon signore?}{}{5}{lf1 0}{10}{lf1 1 }
+{3}{Non apprezzo il vostro tono.}{}{5}{lf1 0}{70}{lf1 1, re-5 }
+{4}{W:}{}{-4}{}{0}{fl 90}
+{5}{Archibald? Mi manda Gladys per chiedere di un anello...}{}{5}{lf1 1, gf2620 1, lf10 0}{60}{lf10 1 }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Mi chiamo Archibald. E con ciò?}{Mi chiamo Archibald. E con ciò?}{}{}{}{ }
+{11}{Mi manda Gladys. Pensa che possiate sapere qualcosa di un anello?}{}{5}{gf2620 1}{60}{ }
+{19}{Nulla, semplice cortesia. Buona giornata.}{}{5}{}{0}{ }
+{20}{[Vi guarda, incerto di aver sentito bene.] Avrei potuto crederci qualche tempo fa, ma non ora. Insomma, guardatemi.}{[Vi guarda, incerto di aver sentito bene.] Avrei potuto crederci qualche tempo fa, ma non ora. Insomma, guardatemi.}{}{}{}{ }
+{21}{Mi ha confidato di essere interessata a voi.}{}{5}{}{30}{ }
+{22}{Avete ragione, siete piuttosto disgustoso da guardare.}{}{5}{}{0}{fl 161 ,co}
+{23}{Suvvia, siete ancora un uomo piuttosto avvenente!}{}{5}{}{140}{re-5 }
+{30}{Davvero? Pensate che... mi parlerebbe se le restituissi l'anello?}{Davvero? Pensate che... mi parlerebbe se le restituissi l'anello?}{}{}{}{ }
+{32}{Probabilmente no, siete un idiota così rivoltante.}{}{5}{}{0}{fl 161 ,co}
+{33}{Non ho dubbi che vorrebbe mostrarvi la sua... "gratitudine".}{}{5}{}{40}{ }
+{40}{Le portereste l'anello dicendole che mi piacerebbe parlarle?}{Le portereste l'anello dicendole che mi piacerebbe parlarle?}{}{}{}{ }
+{41}{Potrei lasciarmi convincere, dietro un modico compenso.}{}{5}{ps8}{50}{ }
+{42}{Sarà un piacere.}{}{5}{}{0}{in-2801, gf1001 1 }
+{43}{Potrei lasciarmi convincere, dietro un modico compenso.}{}{5}{ps-7}{170}{re-5 }
+{50}{Non ho molto, ma potrei darvi 50 monete.}{Non ho molto, ma potrei darvi 50 monete.}{}{}{}{ }
+{51}{Affare fatto, amico mio.}{}{5}{}{0}{$$50, in-2801, gf1001 1 }
+{52}{Non potrei mai accettare il vostro denaro, lo farò per nulla.}{}{5}{}{0}{al+50 , in-2801, gf1001 1 }
+{53}{50 monete? Non vi sputerei nemmeno addosso per 50 monete!}{}{5}{}{0}{fl 161 ,co}
+{60}{Gladys?! Dite a quella vecchia megera che non le restituirò mai l'anello! Mai! Se ripassate da queste parti, farò in modo che mio figlio Bernard vi conci per le feste!}{Gladys?! Dite a quella vecchia megera che non le restituirò mai l'anello! Mai! Se ripassate da queste parti, farò in modo che mio figlio Bernard vi conci per le feste!}{}{}{}{gf2618 1 }
+{61}{Non posso credere che siate così crudele con un'anziana signora, signore!}{}{5}{}{80}{re-5 }
+{62}{Mi darete l'anello, o vi darò una bella lezione!}{}{5}{}{80}{re-10 }
+{70}{Sì? Beh, ad Archibald J. Sloane non importa un fico secco di cosa vi piaccia o no!}{Sì? Beh, ad Archibald J. Sloane non importa un fico secco di cosa vi piaccia o no!}{}{}{}{ }
+{71}{Voi siete Archibald? Mi manda Gladys.}{}{5}{gf2620 1}{60}{ }
+{72}{Signore! Esigo riparazione per le vostre parole! [Lo schiaffeggi.]}{}{5}{}{0}{fl 161 ,co}
+{79}{Capisco. Ebbene, scusate l'intrusione.}{}{5}{}{0}{ }
+{80}{Uscirete immediatamente da casa mia, o chiamerò mio figlio Bernard! Mi avete sentito?!}{Uscirete immediatamente da casa mia, o chiamerò mio figlio Bernard! Mi avete sentito?!}{}{}{}{ }
+{81}{Sarete morto prima che arrivi!}{}{5}{}{0}{gf2618 0, fl 161 ,co}
+{89}{D'accordo, me ne vado.}{}{5}{}{0}{ }
+{90}{Non ho alcun bisogno di avere a che fare con un imbecille! Lasciatemi in pace!}{Non ho alcun bisogno di avere a che fare con un imbecille! Lasciatemi in pace!}{}{}{}{ }
+{100}{Oh, siete voi. Cosa volete adesso? Vi ha rimandato qui quella vecchia megera?}{Oh, siete voi. Cosa volete adesso? Vi ha rimandato qui quella vecchia megera?}{}{}{}{ }
+{101}{No. Ho avuto una conversazione con vostro figlio...}{}{5}{lf3 0}{110}{ }
+{102}{Ho deciso di portare l'anello a Gladys per conto vostro, gratuitamente.}{}{5}{lf3 1}{0}{re+5, in-2801, gf1001 1, fl 180}
+{109}{E:}{}{5}{}{0}{ }
+{110}{[Sembra addolorato.] Cosa vi ha raccontato quel giovane sciocco? Non sa proprio quando tenere la bocca chiusa!}{[Sembra addolorato.] Cosa vi ha raccontato quel giovane sciocco? Non sa proprio quando tenere la bocca chiusa!}{}{}{}{ }
+{111}{So cosa sta succedendo tra voi e Gladys.}{}{5}{}{120}{ }
+{120}{C... cosa?! Cosa state insinuando? Non voglio avere nulla a che fare con lei, ve lo dico io!}{C... cosa?! Cosa state insinuando? Non voglio avere nulla a che fare con lei, ve lo dico io!}{}{}{}{ }
+{121}{Penso che Gladys sia attratta da voi.}{}{5}{ps4}{20}{re+5 }
+{122}{Penso che Gladys sia attratta da voi.}{}{5}{ps-3}{0}{re-5, fl 130}
+{123}{È piuttosto sgradevole a vedersi, non è vero?}{}{5}{}{0}{re-5, fl 160}
+{130}{[Ci riflette per un momento, poi vi ringhia contro.] Sciocchezze! Non permetterò che vi prendiate gioco di me in casa mia! Fuori! E dite a quella megera che non riavrà mai più il suo anello! Mai!}{[Ci riflette per un momento, poi vi ringhia contro.] Sciocchezze! Non permetterò che vi prendiate gioco di me in casa mia! Fuori! E dite a quella megera che non riavrà mai più il suo anello! Mai!}{}{}{}{ }
+{140}{Come osate prendervi gioco di me! So benissimo che aspetto ho! Mi avete forse preso per uno sciocco?!}{Come osate prendervi gioco di me! So benissimo che aspetto ho! Mi avete forse preso per uno sciocco?!}{}{}{}{ }
+{141}{Mi limito a riferire ciò che mi ha detto.}{}{5}{}{0}{re-5, fl 130}
+{142}{Le mie scuse. Pensavo foste troppo severo con voi stesso...}{}{5}{}{150}{ }
+{150}{Suppongo che il mio modo di vedere il mondo sia un po' burbero. Ho vissuto qui da solo troppo a lungo, credo. Mio figlio cerca di spingermi a uscire e parlare con la gente, ma non saprei...}{Suppongo che il mio modo di vedere il mondo sia un po' burbero. Ho vissuto qui da solo troppo a lungo, credo. Mio figlio cerca di spingermi a uscire e parlare con la gente, ma non saprei...}{}{}{}{ }
+{151}{Mi sembra evidente che Gladys voglia fare amicizia con voi.}{}{5}{}{40}{ }
+{152}{Vi prego, mi annoiate, signore. Non ho chiesto di sentire la storia della vostra vita...}{}{5}{}{0}{fl 161 ,co}
+{160}{Come osate dire questo di quella brava... ehm... lasciatemi in pace! Non desidero parlarvi oltre!}{Come osate dire questo di quella brava... ehm... lasciatemi in pace! Non desidero parlarvi oltre!}{}{}{}{ }
+{161}{Muori, pagano!}{Muori, pagano!}{}{}{}{ }
+{162}{Grazie per avermi aiutato con la faccenda di quell'anello.}{Grazie per avermi aiutato con la faccenda di quell'anello.}{}{}{}{ }
+{170}{Fuori di qui, bastardo tagliagole! Approfittarsi dei vecchi e dei poveri in questo modo!}{Fuori di qui, donnaccia senza cuore! Approfittarsi dei vecchi e dei poveri in questo modo!}{}{}{}{ }
+{171}{Chiedo scusa. Le porterò l'anello per conto vostro, gratuitamente.}{}{5}{}{0}{re+5, in-2801, gf1001 1, fl 180}
+{172}{Signore! Esigo riparazione per le vostre parole! [Lo schiaffeggi.]}{}{5}{}{0}{fl 161 ,co}
+{179}{Se la pensate così, me ne andrò.}{}{5}{}{0}{lf3 1 }
+{180}{Grazie. Mi scuso per la mia precedente rozzezza nei vostri confronti. Ecco l'anello e, vi prego, porgetele i miei saluti...}{Grazie. Mi scuso per la mia precedente rozzezza nei vostri confronti. Ecco l'anello e, vi prego, porgetele i miei saluti...}{}{}{}{ }

@@ -1,0 +1,30 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Chi è lei? Dov'è Sam Longwell?}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{3}{Mi scusi? Non si stava rivolgendo a me, vero?}{}{5}{re-40, ch10, lf1 0}{60}{re50 }
+{4}{La prego, onorevole signore, chiedo solo un misero istante del suo tempo.}{}{5}{re-40, ch-9, lf1 0}{70}{re+10 }
+{9}{Chi essere tu? Dove Sam?}{}{-4}{lf1 0}{45}{lf1 1 }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Chi? Mi chiamo James Legget, lavoro qui. Temo di non conoscere nessun Sam Longwell.}{Chi? Mi chiamo James Legget, lavoro qui. Temo di non conoscere nessun Sam Longwell.}{}{}{}{ }
+{16}{Lavorava qui. Gli ho parlato... ha detto di essere un giornalista?}{}{5}{}{20}{ }
+{19}{}{}{}{}{}{ }
+{20}{Sono l'unico giornalista che lavora in questo ufficio. Corrispondente locale di Caladon per il Tarantiano, da cosa, ormai vent'anni? Un momento, quando ha detto di aver parlato con questo tizio?}{Sono l'unico giornalista che lavora in questo ufficio. Corrispondente locale di Caladon per il Tarantiano, da cosa, ormai vent'anni? Un momento, quando ha detto di aver parlato con questo tizio?}{}{}{}{ }
+{21}{[Diglielo.]}{}{1}{}{25}{ }
+{25}{[Si batte il pugno sul palmo della mano.] Che diamine sta succedendo qui?! Quel giorno sono stato mandato a cercare l'impossibile, dietro una misteriosa soffiata anonima arrivata via telegrafo. Qualcuno ci sta prendendo in giro, ragazzo!}{[Si batte il pugno sul palmo della mano.] Che diamine sta succedendo qui?! Quel giorno sono stato mandato a cercare l'impossibile, dietro una misteriosa soffiata anonima arrivata via telegrafo. Qualcuno ci sta prendendo in giro, signora!}{}{}{}{ }
+{26}{Quindi l'uomo a cui ho raccontato la mia storia non era un giornalista?}{}{5}{}{30}{ }
+{27}{Dove altro giornalista Sam?}{}{-4}{}{30}{ }
+{30}{Come ho detto, sono l'unico giornalista che lavora in questo ufficio. Qual è la sua storia? Magari potrebbe interessare a me.}{Come ho detto, sono l'unico giornalista che lavora in questo ufficio. Qual è la sua storia? Magari potrebbe interessare a me.}{}{}{}{ }
+{31}{[Raccontagli la storia.]}{}{5}{}{35}{ }
+{32}{Gnomi cattivi fa ogre! Donne schiave!}{}{-4}{}{50}{ }
+{35}{Eh. Questa è... beh, ne ho sentite di storie assurde ai miei tempi, ma questa è davvero la più folle.}{Eh. Questa è... beh, ne ho sentite di storie assurde ai miei tempi, ma questa è davvero la più folle.}{}{}{}{ }
+{36}{È la verità, glielo assicuro!}{}{5}{}{40}{ }
+{40}{Ne sono certo. [Sorride in un modo che ti fa capire che non ci crede affatto.] Ora devo tornare al lavoro. Se vuole scusarmi...}{Ne sono certo. [Sorride in un modo che ti fa capire che non ci crede affatto.] Ora devo tornare al lavoro. Se vuole scusarmi...}{}{}{}{ }
+{41}{Ti insegnerò io a prenderti gioco di me, verme!}{}{5}{}{0}{co }
+{44}{E:}{}{1}{}{0}{ }
+{45}{Chi? Mi chiamo James Legget, lavoro qui. Temo di non conoscere nessun Sam.}{Chi? Mi chiamo James Legget, lavoro qui. Temo di non conoscere nessun Sam.}{}{}{}{ }
+{46}{Lui lavora qui. Io parla con lui. Lui giornalista.}{}{-4}{}{20}{ }
+{50}{Va bene... beh, grazie per avermelo detto, io... ehm, ho del lavoro da fare. Buona giornata.}{Va bene... beh, grazie per avermelo detto, io... ehm, ho del lavoro da fare. Buona giornata.}{}{}{}{ }
+{51}{Va bene! Ciao!}{}{-4}{}{0}{ }
+{60}{Eh? No, no, certo che no. La prego, mi dica cosa posso fare per lei, signore.}{Eh? No, no, certo che no. La prego, mi dica cosa posso fare per lei, signora.}{}{}{}{ }
+{61}{Chi è lei? Dov'è Sam Longwell?}{}{5}{re41, lf1 0}{15}{lf1 1 }
+{70}{Immagino di poterle concedere un momento. Di che si tratta?}{Immagino di poterle concedere un momento. Di che si tratta?}{}{}{}{ }
+{71}{Devo parlare con Sam Longwell, il giornalista.}{}{5}{}{15}{lf1 1 }

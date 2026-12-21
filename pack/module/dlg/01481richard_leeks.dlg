@@ -1,0 +1,124 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Potrei chiedervi chi siete, signore?}{}{5}{re 41, me 0}{38}{}
+{3}{Scusate, buon fabbro? È questo il modo di trattare un estraneo?}{}{5}{re -40, me 0}{17}{}
+{4}{Salve, Richard. Avete un momento?}{}{5}{re 41, me 1}{43}{}
+{5}{Signor Leeks! Cosa ho fatto per offendervi?}{}{5}{re -40, me 1}{17}{}
+{6}{Avrei intenzione di spaccarti il cranio, fabbro. Ti suggerisco di scusarti.}{}{5}{re -40}{29}{}
+{12}{Ciao! Io non molto intelligente. Tu chi?}{}{-4}{me 0}{38}{}
+{13}{Ciao Leeky! Io ho domande!}{}{-4}{me 1}{43}{}
+{14}{E:}{}{-4}{}{0}{}
+{17}{Mi dispiace, ma sto iniziando a provare una certa antipatia per te. Forse sarebbe meglio se tornassi da dove sei venuto...}{Mi dispiace, ma sto iniziando a provare una certa antipatia per te. Forse sarebbe meglio se tornassi da dove sei venuto...}{}{}{}{}
+{18}{Di certo uomini ragionevoli non hanno bisogno di parlare tra loro in questo modo...}{1}{5}{}{22}{re +10}
+{19}{Vi prego, buon signore, non potremmo parlare da pari a pari?}{0}{5}{}{22}{re +10}
+{20}{Le vostre maniere lasciano alquanto a desiderare. E così anche la mia pazienza...}{}{5}{}{29}{}
+{21}{E:}{}{5}{}{0}{}
+{22}{Sì... forse mi ero sbagliato sul tuo conto. Possiamo parlare per un po'?}{Sì... forse mi ero sbagliato sul tuo conto. Possiamo parlare per un po'?}{}{}{}{}
+{23}{Mi farebbe piacere. Posso chiedere chi siete, signore?}{}{5}{me 0}{38}{}
+{24}{Sarebbe gentile. Avete un momento, Richard?}{}{5}{me 1}{43}{}
+{25}{E:}{}{5}{}{0}{}
+{29}{[Il fabbro si avvicina, aggrottando la fronte.]  Davvero, ragazzo?  Ti consiglierei di tenere la bocca chiusa.  Qui ad Acquachiara siamo brava gente, ma non esiterò a darti una bella lezione se penso che te la meriti...}{[Il fabbro si avvicina, aggrottando la fronte.]  Davvero, ragazza?  Ti consiglierei di tenere la bocca chiusa.  Qui ad Acquachiara siamo brava gente, ma non esiterò a darti una bella lezione se penso che te la meriti...}{}{}{}{}
+{30}{Non credo sia necessario. Vi prego di accettare le mie scuse...}{}{5}{}{22}{re +10}
+{31}{Le vostre maniere sono la prova della vostra educazione di campagna...}{}{5}{}{}{co, fl 34}
+{32}{E:}{}{5}{}{0}{}
+{34}{Mi dispiace doverlo fare, figliolo, ma è per il tuo bene...}{Mi dispiace doverlo fare, ragazza, ma è per il tuo bene...}{}{}{}{}
+{38}{Salve. Sono Richard Leeks, fabbro di Acquachiara. In cosa posso esservi utile?}{Salve. Sono Richard Leeks, fabbro di Acquachiara. In cosa posso esservi utile?}{}{}{}{}
+{39}{Salve, Richard. Posso farvi qualche domanda...?}{}{5}{}{43}{}
+{41}{Ciao Leeks! Domande!}{}{-4}{}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Come posso aiutarti?}{Come posso aiutarti?}{}{}{}{}
+{44}{Che servizi offrite, Richard?}{}{5}{}{171}{}
+{45}{Parlami di Acquachiara...}{}{5}{qu1096 0, lf1 0}{67}{}
+{48}{Potrei dare un'occhiata al tuo amico mago...}{}{5}{qu1096 1, lf1 0}{128}{}
+{49}{Devo ancora trovare il tuo amico mago...}{}{5}{qu1096 2, lf1 0, gf2198 0}{141}{}
+{50}{Ho trovato Cyrus... era stato aggredito da un orco davvero sgradevole...}{}{5}{qu1096 2, gf2198 1, gf2199 0, lf1 0}{146}{}
+{51}{L'ho trovato, ma è morto... [Raccontagli cosa è successo.]}{}{5}{qu1096 2, gf2198 1, gf2199 1, lf1 0}{165}{}
+{53}{Io bisogno di ser-v-v-izi-i-i...}{}{-4}{}{171}{}
+{54}{Hai lavoru, Richard?}{}{-4}{qu1096 0, lf1 0}{181}{}
+{55}{Uh... forse cerco mago!}{}{-4}{qu1096 1, lf1 0}{181}{}
+{56}{Ancora non trovato mago...}{}{-4}{qu1096 2, lf1 0, gf2198 0}{141}{}
+{57}{Trovato mago! Lui insieme a orco cattivo, cattivo....}{}{-4}{qu1096 2, gf2198 1, gf2199 0, lf1 0}{146}{}
+{58}{Trovato mago! Ma ora è morto... [Raccontagli cosa è successo.]}{}{-4}{qu1096 2, gf2198 1, gf2199 1, lf1 0}{165}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{}
+{61}{K:}{}{1}{}{43}{}
+{62}{Ho ancora bisogno dei suoi servigi...}{}{5}{}{171}{}
+{65}{Io ancora bisogno di ser-v-v-izi-i-i...}{}{-4}{}{171}{}
+{66}{E:}{}{1}{}{0}{}
+{67}{Acquachiara? Oh, è solo una piccola cittadina. Era un bel posto, all'epoca in cui Bates inventò la sua macchina a vapore... la gente pensava che saremmo diventati grandi quanto Tarant! Ma, come puoi vedere, siamo sempre la solita vecchia Acquachiara... qualche negozio, poche persone. Tutto sommato una cittadina molto tranquilla...}{Acquachiara? Oh, è solo una piccola cittadina. Era un bel posto, all'epoca in cui Bates inventò la sua macchina a vapore... la gente pensava che saremmo diventati grandi quanto Tarant! Ma, come puoi vedere, siamo sempre la solita vecchia Acquachiara... qualche negozio, poche persone. Tutto sommato una cittadina molto tranquilla...}{}{}{}{}
+{68}{C'è qualcosa da vedere da queste parti?}{}{5}{}{72}{}
+{69}{K:}{}{5}{}{43}{}
+{70}{E:}{}{5}{}{0}{}
+{72}{Oh, niente di speciale. Abbiamo una locanda e una taverna, se cerchi un posto dove stare. Oltre alle nostre armi ben fatte [Indica alcune delle sue mercanzie, sorridendo.], credo che il nostro vanto principale sia il Gigante di Acquachiara. Oh... immagino che qualcuno trovi il Culto di Geshtianna un po' bizzarro...}{Oh, niente di speciale. Abbiamo una locanda e una taverna, se cerchi un posto dove stare. Oltre alle nostre armi ben fatte [Indica alcune delle sue mercanzie, sorridendo.], credo che il nostro vanto principale sia il Gigante di Acquachiara. Oh... immagino che qualcuno trovi il Culto di Geshtianna un po' bizzarro...}{}{}{}{gf2197 1}
+{73}{Cosa c'è di unico nelle armi fatte qui?}{}{5}{}{78}{}
+{74}{Cos'è il Gigante di Acquachiara?}{}{5}{}{87}{}
+{75}{Cos'è il Culto di Geshtianna?}{}{5}{}{93}{}
+{76}{E:}{}{5}{}{0}{}
+{78}{Facciamo molti affari con i nani... hanno il miglior minerale di mithril di Arcanum, ideale per forgiare armi ben bilanciate e capaci di trattenere potenti incantesimi. La mia famiglia produce spade ad Acquachiara da 400 anni. Non voglio sembrare prolisso, figliolo, ma se c'è qualcuno in questa terra che ne sa di armi bianche più di me, beh, ne sarei davvero sorpreso...}{Facciamo molti affari con i nani... hanno il miglior minerale di Arcanum, ideale per forgiare armi ben bilanciate. La mia famiglia produce spade ad Acquachiara da 400 anni. Non voglio sembrare prolisso, ragazza, ma se c'è qualcuno in questa terra che ne sa di armi bianche più di me, beh, ne sarei davvero sorpreso...}{}{}{}{}
+{79}{È un po' presuntuoso, non credi?}{}{5}{ch 16, lf2 0}{106}{re +10, lf2 1}
+{80}{È un po' presuntuoso, non credi?}{}{5}{ch -15, lf2 0}{98}{re -5, lf2 1}
+{81}{Incanti anche le armi?}{}{5}{lf3 0, qb1096 4}{119}{}
+{82}{Incanti anche le armi?}{}{5}{lf3 1, qb1096 4}{113}{}
+{83}{Hai detto qualcosa a proposito del Gigante di Acquachiara...?}{}{5}{}{87}{}
+{84}{Cos'è il Culto di Geshtianna?}{}{5}{}{93}{}
+{85}{E:}{}{5}{}{0}{}
+{87}{Il Gigante di Acquachiara? Oh... è solo una leggenda locale, in verità. La gente vede quel mostro in giro per il paese da anni, ma credo siano tutte sciocchezze. Se ti interessa saperne di più, in città c'è un uomo di nome Stanley Hippington che può dirti di più...}{Il Gigante di Acquachiara? Oh... è solo una leggenda locale, in verità. La gente vede quel mostro in giro per il paese da anni, ma credo siano tutte sciocchezze. Se ti interessa saperne di più, in città c'è un uomo di nome Stanley Hippington che può dirti di più...}{}{}{}{}
+{88}{Hai detto che alcune armi erano incantate... lo fai tu?}{}{5}{}{119}{}
+{89}{Cos'è il Culto di Geshtianna?}{}{5}{}{93}{}
+{90}{E:}{}{5}{}{0}{}
+{93}{Il Culto? Oh, è una delle religioni più recenti che sembrano spuntare ovunque. Adorano qualche divinità della fertilità, fanno grandi feste... in genere sono solo una seccatura. Pagani, se me lo chiedi. Ma se hai domande al riguardo, forse dovresti parlare con Brigitte... è una grande sacerdotessa del culto...}{Il Culto? Oh, è una delle religioni più recenti che sembrano spuntare ovunque. Adorano qualche divinità della fertilità, fanno grandi feste... in genere sono solo una seccatura. Pagani, se me lo chiedi. Ma se hai domande al riguardo, forse dovresti parlare con Brigitte... è una grande sacerdotessa del culto...}{}{}{}{}
+{94}{Hai detto qualcosa a proposito del Gigante di Acquachiara...?}{}{5}{}{87}{}
+{95}{Cosa c'è di unico nelle armi fatte qui?}{}{5}{}{78}{}
+{96}{E:}{}{5}{}{0}{}
+{98}{[Un'espressione dura gli attraversa il volto.]  Stai forse mettendo in dubbio la mia abilità, figliolo?  Ti consiglierei di ripensare a quelle parole... sono bravo tanto a maneggiare le lame quanto a forgiarle...}{[Un'espressione dura gli attraversa il volto.]  Stai forse mettendo in dubbio la mia abilità, figliolo?  Ti consiglierei di ripensare a quelle parole... sono bravo tanto a maneggiare le lame quanto a forgiarle...}{}{}{}{}
+{99}{Perdonatemi. Incantate anche le armi?}{}{5}{lf3 0, qb1096 4}{119}{re +5}
+{100}{Perdonatemi. Incantate anche le armi?}{}{5}{lf3 1, qb1096 4}{113}{re +5}
+{101}{Ti prego, accetta le mie scuse. Che mi dici del Gigante di Acquachiara...?}{}{5}{}{87}{re +5}
+{102}{Mi scuso, signore. Cos'è il Culto di Geshtianna?}{}{5}{}{93}{re +5}
+{103}{La vostra abilità con la spada non può che essere pari al vostro lavoro scadente...}{}{5}{}{}{co, fl 34}
+{104}{E:}{}{5}{}{0}{}
+{106}{[Un'espressione dura gli attraversa il volto, ma poi si apre in un sorriso.]  Pochi uomini potrebbero dirmi una cosa del genere senza finire alle mani, ma tu sei di tutt'altra tempra... a volte un uomo ha proprio bisogno che gli si ricordi quando si sta montando un po' troppo la testa.  Grazie, amico...}{[Un'espressione dura gli attraversa il volto, ma poi si apre in un sorriso.]  Pochi uomini potrebbero dirmi una cosa del genere senza finire alle mani, ma tu sei di tutt'altra tempra... a volte un uomo ha proprio bisogno che gli si ricordi quando si sta montando un po' troppo la testa.  Grazie, amico...}{}{}{}{}
+{107}{Incanti anche le armi?}{}{5}{lf3 0, qb1096 4}{119}{}
+{108}{Incanti anche le armi?}{}{5}{lf3 1, qb1096 4}{113}{}
+{109}{Hai detto qualcosa a proposito del Gigante di Acquachiara...?}{}{5}{}{87}{}
+{110}{Cos'è il Culto di Geshtianna?}{}{5}{}{93}{}
+{111}{E:}{}{5}{}{0}{}
+{113}{Ti ho già detto... il mio amico Cyrus mi incanta le armi. Però non ho notizie di lui da qualche giorno... [Sembra preoccupato.]}{Ti ho già detto... il mio amico Cyrus mi incanta le armi. Però non ho notizie di lui da qualche giorno... [Sembra preoccupato.]}{}{}{}{}
+{114}{Forse potrei andare a controllare come sta, per conto tuo...}{}{5}{qb1096 1}{128}{}
+{115}{Hai detto qualcosa a proposito del Gigante di Acquachiara...?}{}{5}{}{87}{}
+{116}{Cos'è il Culto di Geshtianna?}{}{5}{}{93}{}
+{117}{E:}{}{5}{}{0}{}
+{119}{No... c'è un mago del posto a cui mi rivolgo per incantare le armi... è un vecchio testardo, ma andiamo piuttosto d'accordo. Si chiama Cyrus. Lui lancia incantesimi sulle mie armi, io vado a trovarlo di tanto in tanto e gli do una mano a sistemare casa quando ne ha bisogno. A pensarci bene... che giorno è...?}{No... c'è un mago del posto a cui mi rivolgo per incantare le armi... è un vecchio testardo, ma andiamo piuttosto d'accordo. Si chiama Cyrus. Lui lancia incantesimi sulle mie armi, io vado a trovarlo di tanto in tanto e gli do una mano a sistemare casa quando ne ha bisogno. A pensarci bene... che giorno è...?}{}{}{}{}
+{120}{[Diglielo.]}{}{5}{}{122}{}
+{122}{È strano. Il vecchio Cyrus doveva venire qui ieri. Non ho avuto il tempo di andare a trovarlo e oggi sono particolarmente occupato con un ordine della Guardia di Caladon. [Richard appare preoccupato.] Spero proprio che stia bene...}{È strano. Il vecchio Cyrus doveva venire qui ieri. Non ho avuto il tempo di andare a trovarlo e oggi sono particolarmente occupato con un ordine della Guardia di Caladon. [Richard appare preoccupato.] Spero proprio che stia bene...}{}{}{}{lf3 1}
+{123}{Forse potrei andare a controllare come sta, per conto tuo...}{}{5}{}{128}{}
+{124}{Hai detto qualcosa a proposito del Gigante di Acquachiara...?}{}{5}{}{87}{}
+{125}{Cos'è il Culto di Geshtianna?}{}{5}{}{93}{}
+{126}{E:}{}{5}{}{0}{}
+{128}{Mh. Sì, sembri un tipo affidabile. Ti dispiacerebbe accertarti che non gli sia capitato nulla di male? E quando gli parlerai, digli che avrò bisogno dei suoi servigi il prima possibile... questa spedizione deve partire entro la fine della settimana. Se lo fai, credo di poter trovare una Lama di Acquachiara extra da darti. Che ne dici, amico?}{Mh. Sì, sembri un tipo affidabile. Ti dispiacerebbe accertarti che non gli sia capitato nulla di male? E quando gli parlerai, digli che avrò bisogno dei suoi servigi il prima possibile... questa spedizione deve partire entro la fine della settimana. Se lo fai, credo di poter trovare una Lama di Acquachiara extra da darti. Che ne dici, amico?}{}{}{}{qu1096 1}
+{129}{Sembra un equo scambio. Lo farò...}{}{5}{}{135}{qu1096 2}
+{130}{Ci penserò. Qualche altra domanda...}{}{5}{}{43}{}
+{131}{L'ho già liberato... era stato catturato da un orco...}{}{5}{gf2198 1, gf2199 0}{146}{}
+{132}{L'ho trovato, ma è morto... [Raccontagli cosa è successo.]}{}{5}{gf2198 1, gf2199 1}{165}{}
+{133}{E:}{}{5}{}{0}{}
+{135}{I miei ringraziamenti, forestiero. La sua casa si trova appena a nord-ovest di qui... basta seguire il sentiero fuori città. Quando ti sarai assicurato che il vecchio mago stia bene, torna da me...}{I miei ringraziamenti, forestiero. La sua casa si trova appena a nord-ovest di qui... basta seguire il sentiero fuori città. Quando ti sarai assicurato che il vecchio mago stia bene, torna da me...}{}{}{}{}
+{136}{K:}{}{1}{}{43}{}
+{137}{E:}{}{1}{}{0}{}
+{141}{Capisco. Spero che tu riesca a scoprire presto cosa gli è accaduto...}{Capisco. Spero che ne trovi presto...}{}{}{}{}
+{142}{K:}{}{1}{}{43}{}
+{143}{E:}{}{1}{}{0}{}
+{146}{Davvero? Ti riferisci al vecchio Drog Dente Nero... vive tra le colline da molto tempo, ma il più delle volte è tutto fumo e niente arrosto... a quanto pare questa volta lo stomaco ha avuto la meglio su di lui. Ben fatto, amico! Ecco la lama che ti avevo promesso. [Te la porge.] Buona giornata...}{Davvero? Ti riferisci al vecchio Drog Dente Nero... vive tra le colline da molto tempo, ma il più delle volte è tutto fumo e niente arrosto... a quanto pare questa volta lo stomaco ha avuto la meglio su di lui. Ben fatto, amico! Ecco la lama che ti avevo promesso. [Te la porge.] Buona giornata...}{}{}{}{qu1096 4, lf1 1, in -2018}
+{147}{K:}{}{1}{}{43}{}
+{148}{E:}{}{1}{}{0}{}
+{165}{[Sembra avvilito.]  Oh cielo.  Dev'essere stato il vecchio Drog Dente Nero.  Quell'ogre vive sulle colline da anni, ma non ha mai dato davvero fastidio a nessuno.  Immagino che lo stomaco abbia avuto la meglio su di lui.  Grazie per averci provato, amico.  Temo che la lama non sarà tua...}{[Sembra avvilito.]  Oh cielo.  Dev'essere stato il vecchio Drog Dente Nero.  Quell'ogre vive sulle colline da anni, ma non ha mai dato davvero fastidio a nessuno.  Immagino che lo stomaco abbia avuto la meglio su di lui.  Grazie per averci provato, amico.  Temo che la lama non sarà tua...}{}{}{}{qu1096 6, lf1 1}
+{166}{K:}{}{1}{}{43}{}
+{167}{E:}{}{1}{}{0}{}
+{171}{Di quali servizi avevate bisogno?}{Di quali servizi avevate bisogno?}{}{}{}{}
+{172}{Potresti ripararmi qualcosa?}{}{5}{}{}{ri}
+{173}{Tu ripara qual-cosa per me?}{}{-4}{}{}{ri}
+{174}{T: 12}{}{1}{}{60}{}
+{175}{B:}{}{1}{}{60}{}
+{176}{R: $10, 1090-1099}{}{1}{}{60}{}
+{177}{E:}{}{1}{}{0}{}
+{181}{Bene signore, devo essere onesto... ho incontrato insetti delle paludi più intelligenti di te... ma forse c'è qualcosa che puoi fare per me. Produco lame qui ad Acquachiara e ho un vecchio amico mago che le incanta. Non vedo il vecchio Cyrus da qualche giorno... se potessi andare a controllare come sta e assicurarti che stia bene, sarei disposto a darti una buona lama di Acquachiara...}{Bene signora, devo essere onesto... ho incontrato insetti delle paludi più intelligenti di te... ma forse c'è qualcosa che puoi fare per me. Produco lame qui ad Acquachiara e ho un vecchio amico mago che le incanta. Non vedo il vecchio Cyrus da qualche giorno... se potessi andare a controllare come sta e assicurarti che stia bene, sarei disposto a darti una buona lama di Acquachiara...}{}{}{}{qu1096 1}
+{182}{Va bene! Vado a cercare il mago!}{}{-4}{}{135}{qu1096 2}
+{183}{Forse lo faccio io. Ho altre domande!}{}{-4}{}{43}{}

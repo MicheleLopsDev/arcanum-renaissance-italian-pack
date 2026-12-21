@@ -1,0 +1,30 @@
+{1}{Edwin Harrow, agente immobiliare. Posso mostrarti le nostre proprietà o aiutarti con una casa che già possiedi.}{Edwin Harrow, agente immobiliare. Posso mostrarti le nostre proprietà o aiutarti con una casa che già possiedi.}{}{}{0}{}
+{2}{Mostrami le vostre proprietà.}{}{1}{}{1000}{}
+{3}{Arrivederci.}{}{1}{}{0}{}
+{1000}{Ecco il nostro catalogo. Quale proprietà ti interessa?}{Ecco il nostro catalogo. Quale proprietà ti interessa?}{}{}{0}{}
+{1001}{Casa nel bosco - Ben rifinita - 10.000 monete}{}{1}{}{-100}{}
+{1005}{Arrivederci.}{}{1}{}{0}{}
+{3000}{Casa nel bosco - Ben rifinita. Una casa ben rifinita e ammobiliata nella campagna tra Tristi Colline e Tarant, lontana dalla strada principale. Offre alloggi confortevoli e spazi per custodire i tuoi oggetti. Prezzo: 10.000 monete.}{Casa nel bosco - Ben rifinita. Una casa ben rifinita e ammobiliata nella campagna tra Tristi Colline e Tarant, lontana dalla strada principale. Offre alloggi confortevoli e spazi per custodire i tuoi oggetti. Prezzo: 10.000 monete.}{}{}{0}{}
+{3001}{Vorrei acquistarla.}{}{1}{}{3010}{}
+{3002}{Torna al catalogo.}{}{1}{}{1000}{}
+{3010}{Il lupo addomesticato del precedente proprietario vive ancora lì. È innocuo e rimarrà nella casa. L'acquisto costa 10.000 monete e include la chiave. Procediamo?}{Il lupo addomesticato del precedente proprietario vive ancora lì. È innocuo e rimarrà nella casa. L'acquisto costa 10.000 monete e include la chiave. Procediamo?}{}{}{0}{}
+{3011}{Sì, acquistala per 10.000 monete.}{}{1}{}{-101}{}
+{3012}{Ci penserò.}{}{1}{}{1000}{}
+{3020}{Possiedi già Casa nel bosco. Hai bisogno di una chiave sostitutiva?}{Possiedi già Casa nel bosco. Hai bisogno di una chiave sostitutiva?}{}{}{0}{}
+{3021}{Sì, una chiave sostitutiva.}{}{1}{}{-102}{}
+{3022}{Torna al catalogo.}{}{1}{}{1000}{}
+{3030}{La vendita è conclusa. Ecco la tua chiave. La casa è tua.}{La vendita è conclusa. Ecco la tua chiave. La casa è tua.}{}{}{0}{}
+{3031}{Torna al catalogo.}{}{1}{}{1000}{}
+{3032}{Arrivederci.}{}{1}{}{0}{}
+{3040}{Ti servono 10.000 monete per questo acquisto. Torna quando avrai la somma necessaria.}{Ti servono 10.000 monete per questo acquisto. Torna quando avrai la somma necessaria.}{}{}{0}{}
+{3041}{Torna al catalogo.}{}{1}{}{1000}{}
+{3042}{Arrivederci.}{}{1}{}{0}{}
+{3050}{Non ho potuto consegnarti la chiave. La transazione non è stata completata e non ti è stato addebitato nulla.}{Non ho potuto consegnarti la chiave. La transazione non è stata completata e non ti è stato addebitato nulla.}{}{}{0}{}
+{3051}{Torna al catalogo.}{}{1}{}{1000}{}
+{3052}{Arrivederci.}{}{1}{}{0}{}
+{3060}{Hai già la chiave di questa proprietà.}{Hai già la chiave di questa proprietà.}{}{}{0}{}
+{3061}{Torna al catalogo.}{}{1}{}{1000}{}
+{3062}{Arrivederci.}{}{1}{}{0}{}
+{3070}{Ecco la tua chiave sostitutiva, senza alcun costo.}{Ecco la tua chiave sostitutiva, senza alcun costo.}{}{}{0}{}
+{3071}{Torna al catalogo.}{}{1}{}{1000}{}
+{3072}{Arrivederci.}{}{1}{}{0}{}

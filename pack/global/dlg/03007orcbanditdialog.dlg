@@ -1,0 +1,90 @@
+{1}{Fermo, elfo! Se tu vuole vivere, tu dare a noi monete! 200!}{Fermo, elfo! Se tu vuole vivere, tu dare a noi monete! 200!}{}{}{}{ }
+{2}{E se non pagassi?}{}{5}{}{145}{re-10 }
+{3}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{4}{Ma io no vuole dare mie monete.}{}{-4}{}{145}{re-10 }
+{5}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{9}{Non ho 200 monete, buon signore.}{}{5}{$$-199}{0}{fl 139  ,co}
+{10}{Io no avere 200 soldi.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{11}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{ }
+{12}{Io andare via adesso.}{}{-4}{}{145}{ }
+{13}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co}
+{14}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co}
+{20}{Fermo, grassa piccola donnola! Se tu vuole vivere, tu dare a noi monete! 200!}{Fermo, grassa piccola donnola! Se tu vuole vivere, tu dare a noi monete! 200!}{}{}{}{ }
+{21}{E se non pagassi?}{}{5}{}{145}{re-10 }
+{22}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{23}{Ma io no vuole dare mie monete.}{}{-4}{}{145}{re-10 }
+{24}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{28}{Non ho 200 monete, buon signore.}{}{5}{$$-199}{0}{fl 139  ,co}
+{29}{Io no avere 200 soldi.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{30}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{ }
+{31}{Io andare via adesso.}{}{-4}{}{145}{ }
+{32}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co}
+{33}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co}
+{40}{Fermo, piccolo rospo gnomo! [Ti afferra.] Dacci 200 monete se tu vuole vivere, piccolo sgorbio smilzo!}{Fermo, piccolo rospo gnomo! [Ti afferra.] Dacci 200 monete se tu vuole vivere, piccolo sgorbio smilzo!}{}{}{}{ }
+{41}{E se non pagassi?}{}{5}{}{145}{re-10 }
+{42}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{43}{Ma io no vuole dare mie monete.}{}{-4}{}{145}{re-10 }
+{44}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{48}{Non ho 200 monete, buon signore.}{}{5}{$$-199}{0}{fl 139  ,co}
+{49}{Io no avere 200 soldi.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{50}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{ }
+{51}{Io andare via adesso.}{}{-4}{}{145}{ }
+{52}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co}
+{53}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co}
+{60}{Fermo, porco umano! Se tu vuole vivere, tu dare a noi monete! 200!}{Fermo, porco umano! Se tu vuole vivere, tu dare a noi monete! 200!}{}{}{}{ }
+{61}{E se non pagassi?}{}{5}{}{145}{re-10 }
+{62}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{63}{Ma io no vuole dare mie monete.}{}{-4}{}{145}{re-10 }
+{64}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{68}{Non ho 200 monete, buon signore.}{}{5}{$$-199}{0}{fl 139  ,co}
+{69}{Io no avere 200 soldi.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{70}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{ }
+{71}{Io andare via adesso.}{}{-4}{}{145}{ }
+{72}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co}
+{73}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co}
+{80}{Fermo, rospo di un nano! Se tu vuole vivere, tu dare a noi monete! 200!}{Fermo, rospo di un nano! Se tu vuole vivere, tu dare a noi monete! 200!}{}{}{}{ }
+{81}{E se non pagassi?}{}{5}{}{145}{re-10 }
+{82}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{83}{Ma io no vuole dare mie monete.}{}{-4}{}{145}{re-10 }
+{84}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{88}{Non ho 200 monete, buon signore.}{}{5}{$$-199}{0}{fl 139  ,co}
+{89}{Io no avere 200 soldi.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{90}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{ }
+{91}{Io andare via adesso.}{}{-4}{}{145}{ }
+{92}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co}
+{93}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co}
+{100}{Fermo, uma... [si ferma per guardarti meglio.] Ah ah! Io pensava tu umano! Ma tu uno di noi! Tu può andare, amico!}{Fermo, uma... [si ferma per guardarti meglio.] Ah ah! Io pensava tu umano! Ma tu uno di noi! Tu può andare, amico!}{}{}{}{ }
+{101}{Aspettate... Non approvo tutto questo! Ci state facendo una pessima reputazione!}{}{5}{}{110}{re-10 }
+{102}{Addio.}{}{5}{}{0}{lf1 1 }
+{103}{Otei.}{}{-4}{}{0}{lf1 1 }
+{110}{Cosa?! Via di qui, leccastivali, o noi picchia te perché noi veri orchi!}{Cosa?! Via di qui, leccastivali, o noi picchia te perché noi veri orchi!}{}{}{}{ }
+{111}{Leccherete i miei stivali prima che questa storia finisca, porco!}{}{5}{}{0}{fl 119 ,co}
+{112}{Buona serata a voi, allora.}{}{5}{}{0}{lf1 1 }
+{119}{Muori!!!}{Muori!!!}{}{}{}{ }
+{120}{Fermo, grosso zoticone stupido! Se tu vuole vivere, tu dare a noi monete! 200!}{Fermo, grosso zoticone stupido! Se tu vuole vivere, tu dare a noi monete! 200!}{}{}{}{ }
+{121}{E se non pagassi?}{}{5}{}{145}{re-10 }
+{122}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{123}{Ma io no vuole dare mie monete.}{}{-4}{}{145}{re-10 }
+{124}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$200}{0}{$$-200, fl 140 , lf1 1}
+{128}{Non ho 200 monete, buon signore.}{}{5}{$$-199}{0}{fl 139  ,co}
+{129}{Io no avere 200 soldi.}{}{-4}{$$-199}{0}{fl 139  ,co}
+{130}{Forse me ne andrò semplicemente, invece.}{}{5}{}{145}{ }
+{131}{Io andare via adesso.}{}{-4}{}{145}{ }
+{132}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co}
+{133}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co}
+{139}{Pagherai col sangue, allora!}{Pagherai col sangue, allora!}{}{}{}{ }
+{140}{Vattene via di qui, stolto!}{Vattene via di qui, stolto!}{}{}{}{ }
+{145}{Dacci le monete o muori!!!}{Dacci le monete o muori!!!}{}{}{}{ }
+{146}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$200}{0}{$$-200, fl 140 lf1 1}
+{147}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$200}{0}{$$-200, fl 140 lf1 1}
+{148}{Non ho 200 monete, buon signore.}{}{5}{}{0}{fl 139 ,co}
+{149}{Io no avere 200 soldi.}{}{-4}{}{0}{fl 139 ,co}
+{150}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co}
+{151}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co}
+{160}{Vattene via di qui!}{Vattene via di qui!}{}{}{}{ }
+{161}{Chi va là?}{Chi va là?}{}{}{}{ }
+{170}{Buongiorno, fratello! Stammi bene.}{Buongiorno, sorella! Stammi bene.}{}{}{}{ }
+{171}{Ti ucciderò per puro divertimento.}{}{5}{}{0}{fl 119 ,co}
+{172}{Tu non piacere a me. Io uccidere te.}{}{-4}{}{0}{fl 119 ,co}
+{173}{Addio.}{}{5}{}{0}{lf1 1 }
+{174}{Otei.}{}{-4}{}{0}{lf1 1 }

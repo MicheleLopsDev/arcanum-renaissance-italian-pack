@@ -1,0 +1,463 @@
+{1}{G:}{G:}{}{1}{}{}
+{2}{Magnus! Ho scoperto il segreto che si cela dietro agli Schuyler!}{}{5}{ss 2, lf7 1, lf15 0, lf19 0}{300}{lf15 1}
+{3}{Salve, Magnus. So che sei arrabbiato, ma potrei parlarti?}{}{5}{lf14 1}{60}{re -5}
+{6}{Non credo che ci siamo mai incontrati. Il tuo nome è?}{}{5}{me 0, re 41, lf14 0}{13}{}
+{7}{Non ci siamo nemmeno presentati, signore! Quale sarebbe il problema?}{}{5}{me 0, re -40, lf14 0}{252}{}
+{8}{Credo che siamo partiti con il piede sbagliato? E tu chi sei?}{}{5}{lf5 1, lf6 0, lf14 0}{39}{}
+{9}{È un piacere rivederti, Magnus. Hai un momento?}{}{5}{me 1, lf6 1, re 41, lf14 0}{60}{}
+{10}{Qual è il problema, Magnus?}{}{5}{me 1, lf6 1, re -40, lf14 0}{252}{}
+{11}{Uh... io non molto sveglio. Tu chi?}{}{-4}{me 0}{237}{}
+{12}{Ehi! Nano! Ehi!}{}{-4}{me 1}{}{fl 249}
+{13}{E chi pensi di essere per chiedere a un nano il suo nome? Un maledetto straniero ignorante, direi. Come si un nano potesse rivelare il proprio nome.}{E chi pensi di essere per chiedere a un nano il suo nome? Un maledetto straniero ignorante, direi. Come si un nano potesse rivelare il proprio nome.}{}{2}{}{gf2333 1}
+{14}{Perdonami. Non sapevo che fosse una tale violazione dell'etichetta.}{}{5}{pa 6409, lf12 0}{-40}{lf12 1}
+{15}{Perdonami. Non sapevo che fosse una tale violazione dell'etichetta.}{}{5}{pa 6409, lf12 1}{39}{}
+{16}{Perdonami. Non sapevo che fosse una tale violazione dell'etichetta.}{}{5}{pa -6409, ra -2}{39}{}
+{17}{Chiedo scusa, ma pur essendo un nano anch'io, non vedo dove sia l'offesa.}{}{5}{pa -6409, ra 2}{42}{}
+{18}{Non tollererò simili parole da un nano. Tieni a freno la lingua.}{}{5}{pa -6409, ra -2}{34}{re -5}
+{19}{Le tue maniere invocano una pestata, nano di città.}{}{5}{pa -6409, ra 2}{27}{re -5}
+{20}{Vedo di averti preso nel momento sbagliato. Mi scusi.}{}{5}{}{0}{lf5 1}
+{21}{Stavo dicendo che è stata una maledetta sfacciataggine da parte tua chiedere il nome a me, un nano! Non è qualcosa da gettare via come la spazzatura del giorno!}{Stavo dicendo che è stata una maledetta sfacciataggine da parte tua chiedere il nome a me, un nano! Non è qualcosa da gettare via come la spazzatura del giorno!}{}{3}{}{lf12 1}
+{22}{Perdonami. Non sapevo che fosse una tale violazione dell'etichetta.}{}{5}{ra -2}{39}{}
+{23}{Chiedo scusa, ma pur essendo un nano anch'io, non vedo dove sia l'offesa.}{}{5}{ra 2}{42}{}
+{24}{Non tollererò simili parole da un nano. Tieni a freno la lingua.}{}{5}{ra -2}{34}{re -5}
+{25}{Le tue maniere invocano una pestata, nano di città.}{}{5}{ra 2}{27}{re -5}
+{26}{Vedo di averti preso nel momento sbagliato. Mi scusi.}{}{5}{}{0}{lf5 1}
+{27}{Nano di città! Come ti osi? Appartengo a uno dei clan più antichi di tutto Arcanum! Ritira subito quello che hai detto! Non ho alcuno stomaco per versare sangue nanico, ma lo farò per difendere il mio onore!}{Nano di città! Come ti osi? Appartengo a uno dei clan più antichi di tutto Arcanum! Ritira subito quello che hai detto! Non ho alcuno stomaco per versare sangue nanico, ma lo farò per difendere il mio onore!}{}{4}{}{}
+{28}{Calmati, fratello. Forse sono STATO un po' fuori luogo...}{}{5}{}{39}{}
+{29}{Quella sarebbe una barba, o hai dimenticato di lavarti la faccia stamattina?}{}{5}{}{}{re +10, co, fl 32}
+{30}{Ne ho già abbastanza di te. Tolgo il disturbo.}{}{5}{}{0}{re -5, lf5 1}
+{32}{Cosa? Insulti la mia barba? Ti spezzerai in due! Muori!}{Cosa? Insulti la mia barba? Ti spezzerai in due! Muori!}{}{5}{}{}
+{34}{Pensi di avere la stoffa per aiutarmi a tenerlo a freno, forestiero? Faresti meglio a esserne sicuro. Un nano combatte ogni battaglia come se fosse l'ultima...}{Pensi di avere la stoffa per aiutarmi a tenerlo a freno, forestiero? Faresti meglio a esserne sicuro. Un nano combatte ogni battaglia come se fosse l'ultima...}{}{6}{}{}
+{35}{Perdonami... forse ho esagerato un po'...}{}{5}{}{39}{}
+{36}{Sei un nano? Con QUELLA barba, ti avevo preso per un halfling.}{}{5}{}{}{re +10, co, fl 32}
+{37}{Ne ho già abbastanza di te. Tolgo il disturbo.}{}{5}{}{0}{re -5, lf5 1}
+{39}{Mh. Immagino che tu non abbia colpe, straniero. Forse sono un po' impulsivo anch'io. Ti prego, perdona le mie parole aspre. Puoi chiamarmi Magnus.}{Mh. Immagino che tu non abbia colpe, straniero. Forse sono un po' impulsivo anch'io. Ti prego, perdona le mie parole aspre. Puoi chiamarmi Magnus.}{}{7}{}{lf6 1}
+{40}{È un piacere, signore. Cosa stavi dicendo riguardo al nome di un nano?}{}{5}{}{45}{}
+{42}{Mh. Suppongo che ci possano essere tradizioni diverse tra i vari clan. Forse sono stato un po' troppo impulsivo. Ti prego, chiamami Magnus.}{Mh. Suppongo che ci possano essere tradizioni diverse tra i vari clan. Forse sono stato un po' troppo impulsivo. Ti prego, chiamami Magnus.}{}{8}{}{lf6 1}
+{43}{È un piacere, signore. Dimmi di più su questa tua convinzione...}{}{5}{}{45}{}
+{45}{Beh, i nani sono una razza antica, e le nostre tradizioni affondano radici profonde. Il VERO nome di un nano, il suo nome di famiglia, è una cosa sacra, un mistero intriso di potere. Magnus è il mio nome comune. Se ti conoscessi bene, ti direi anche il mio nome di famiglia. Ma Magnus andrà bene per ora...}{Beh, i nani sono una razza antica, e le nostre tradizioni affondano radici profonde. Il VERO nome di un nano, il suo nome di famiglia, è una cosa sacra, un mistero intriso di potere. Magnus è il mio nome comune. Se ti conoscessi bene, ti direi anche il mio nome di famiglia. Ma Magnus andrà bene per ora...}{}{9}{}{}
+{46}{Perché sei così protettivo riguardo al tuo nome di famiglia?}{}{5}{}{49}{}
+{49}{I nomi nanici sono simbolici... un riflesso della nostra storia, di chi siamo. Un nano che dà il suo nome a chiunque non ha rispetto per quella storia...}{I nomi nanici sono simbolici... un riflesso della nostra storia, di chi siamo. Un nano che dà il suo nome a chiunque non ha rispetto per quella storia...}{}{10}{}{gf2712 1}
+{50}{Capisco. Grazie per la lezione, Magnus.}{}{5}{ra -2}{54}{}
+{51}{Grazie per aver condiviso alcune delle credenze del tuo clan...}{}{5}{ra 2}{57}{}
+{54}{È piacevole incontrare uno straniero che cerca di comprendere le nostre usanze. Ben trovato, amico mio! Ora, come posso aiutarti?}{È piacevole incontrare uno straniero che cerca di comprendere le nostre usanze. Ben trovato, amico mio! Ora, come posso aiutarti?}{}{11}{}{}
+{55}{Potrei farti qualche domanda?}{}{5}{}{60}{}
+{57}{Forse ti ho giudicato troppo in fretta, fratello. Perdonami. Ben trovato! Come posso aiutarti?}{Forse ti ho giudicato troppo in fretta, fratello. Perdonami. Ben trovato! Come posso aiutarti?}{}{12}{}{}
+{58}{Potrei farti qualche domanda?}{}{5}{}{60}{}
+{60}{Cosa ti occorre sapere?}{Cosa ti occorre sapere?}{}{13}{}{}
+{61}{Perché te ne stai in piedi fuori da questo negozio?}{}{5}{ss 2, lf18 0, lf4 0, lf14 0}{119}{lf18 1}
+{62}{Sai che locale è questo?}{}{5}{lf1 0, lf4 0, ss -1}{74}{lf 1 1}
+{63}{Cosa puoi dirmi su P. Schuyler & Figli?}{}{5}{lf4 0, lf1 1, ss -1}{80}{}
+{64}{Perché te ne stai in piedi fuori da questo negozio?}{}{5}{lf2 1, lf4 0, lf7 0, ss -1}{119}{}
+{65}{Perché stai di nuovo in piedi fuori da questo negozio?}{}{5}{lf7 1, lf4 0, ss -1}{224}{}
+{66}{Ti andrebbe di unirti a me?}{}{5}{lf4 1, lf14 0}{201}{jo 0 198}
+{67}{Pensavo che forse ti andrebbe di unirti a me.}{}{5}{ss 2, lf14 1}{342}{}
+{69}{E:}{}{5}{}{0}{}
+{74}{Sì, è così. E maledico il giorno in cui mi sono imbattuto nei diavoli che lo possiedono. Una masnada empia, la loro... posso solo immaginare cosa accada dietro quelle porte. Quell'edificio è il quartier generale dei famigerati P. Schuyler e Figli...}{Sì, è così. E maledico il giorno in cui mi sono imbattuto nei diavoli che lo possiedono. Una masnada empia, la loro... posso solo immaginare cosa accada dietro quelle porte. Quell'edificio è il quartier generale dei famigerati P. Schuyler e Figli...}{}{14}{}{}
+{75}{Cosa puoi divulgare su P. Schuyler e Figli?}{}{5}{}{80}{}
+{76}{Perché bighelloni fuori da questo negozio, Magnus?}{}{5}{lf2 0}{119}{lf2 1}
+{77}{Capisco. Qualche altra domanda generale...}{}{5}{}{60}{}
+{78}{E:}{}{5}{}{0}{}
+{80}{Cosa posso divulgare, chiedi? Da dove vorresti che cominciassi? P. Schuyler e Figli è l'attività più antica di Tarant, un commerciante di gioielli e occasionalmente di rari o ambiti gingilli e cianfrusaglie. La loro reputazione commerciale è immacolata, seconda a nessuno...}{Cosa posso divulgare, chiedi? Da dove vorresti che cominciassi? P. Schuyler e Figli è l'attività più antica di Tarant, un commerciante di gioielli e occasionalmente di rari o ambiti gingilli e cianfrusaglie. La loro reputazione commerciale è immacolata, seconda a nessuno...}{}{15}{}{}
+{81}{Eppure c'è qualcosa di strano in loro?}{}{5}{}{85}{}
+{82}{Perché bighelloni fuori da questo negozio, Magnus?}{}{5}{lf2 0}{119}{lf2 1}
+{83}{Qualche altra domanda di carattere generale, se posso...}{}{5}{}{60}{}
+{84}{E:}{}{5}{}{0}{}
+{85}{Strani? Strani non rende minimamente l'idea di cosa siano. Lo sai che nessuno vede il presunto proprietario, Pelonious Schuyler, O i suoi figli, da più di 15 anni? E persino allora, il gentiluomo che li vide, un mercante di gemme di Arland, morì una settimana dopo di quella che seppero descrivere solo come "consunzione"...}{Strani? Strani non rende minimamente l'idea di cosa siano. Lo sai che nessuno vede il presunto proprietario, Pelonious Schuyler, O i suoi figli, da più di 15 anni? E persino allora, il gentiluomo che li vide, un mercante di gemme di Arland, morì una settimana dopo di quella che seppero descrivere solo come "consunzione"...}{}{16}{}{gf1025 1, ru 2032}
+{86}{Cos'altro si dice di loro?}{}{5}{ss -1}{90}{}
+{87}{Me la sono già vista con gli Schuyler. Ho scoperto cose alquanto strane...}{}{5}{ss 2}{300}{}
+{90}{Hai sentito parlare dei Cinque Senza Occhi? Otto anni fa, furono venduti cinque pendenti di rubino all'asta tramite la P. Schuyler e Figli... tutte le dame che li indossavano furono assassinate, con gli occhi strappati dalle orbite!}{Hai sentito parlare dei Cinque Senza Occhi? Otto anni fa, furono venduti cinque pendenti di rubino all'asta tramite la P. Schuyler e Figli... tutte le dame che li indossavano furono assassinate, con gli occhi strappati dalle orbite!}{}{17}{}{}
+{91}{Perché P. Schuyler & Figli dovrebbero tramare per uccidere i loro clienti?}{}{5}{lf11 0}{108}{lf11 1}
+{92}{Potrebbe benissimo essersi trattato di una strana coincidenza, Magnus.}{}{5}{}{113}{}
+{93}{Cos'altro hai sentito su di loro?}{}{5}{lf10 0}{96}{lf10 1}
+{94}{Forse qualche altra domanda di carattere generale?}{}{5}{}{60}{}
+{95}{E:}{}{5}{}{0}{}
+{96}{Chi sa quali atrocità si consumano tra queste mura? La gente giura di sentire strani rumori dentro l'edificio quando cala il sole. Tintinnio di catene, lamenti, urla soffocate. Vedi il simbolo intagliato sopra il loro nome? L'uccello con la testa di serpente? Sai cos'è? I Derian-ka. L'antico Ordine dei Morti!}{Chi sa quali atrocità si consumano tra queste mura? La gente giura di sentire strani rumori dentro l'edificio quando cala il sole. Tintinnio di catene, lamenti, urla soffocate. Vedi il simbolo intagliato sopra il loro nome? L'uccello con la testa di serpente? Sai cos'è? I Derian-ka. L'antico Ordine dei Morti!}{}{18}{}{gf1087 1}
+{97}{Sei sicuro che sia la testa di un serpente? Sembra proprio un grifone...}{}{5}{}{102}{}
+{98}{Capisco. Perché aspetti fuori dal loro negozio?}{}{5}{lf2 0}{119}{lf2 1}
+{99}{Forse qualche altra domanda di carattere generale?}{}{5}{}{60}{}
+{100}{E:}{}{5}{}{0}{}
+{102}{Un grifone? Usa gli occhi, amico! È chiaramente un talismano oscuro e temibile...}{Un grifone? Usa gli occhi, donna! È chiaramente un talismano oscuro e temibile...}{}{19}{}{}
+{103}{Ma perché vorrebbero uccidere i loro stessi clienti?}{}{5}{lf11 0}{108}{lf11 1}
+{104}{Capisco. Allora TU cosa ci fai qui?}{}{5}{}{119}{}
+{108}{Perché i folli fanno le cose? Sono maledettamente folli, ecco perché! Se non intendi usare il buon senso con cui sei nato, allora non intendo continuare... basti dire che P. Schuyler & Figli è una compagnia estremamente insolita, e non sono il solo a pensarla così.}{Perché i folli fanno le cose? Sono maledettamente folli, ecco perché! Se non intendi usare il buon senso con cui sei nato, allora non intendo continuare... basti dire che P. Schuyler & Figli è una compagnia estremamente insolita, e non sono il solo a pensarla così.}{}{20}{}{}
+{109}{Capisco, Magnus. Cosa ci fai qui?}{}{5}{lf2 0}{119}{lf2 1}
+{110}{Cos'altro hai sentito su di loro?}{}{5}{lf10 0}{96}{lf10 1}
+{111}{Ho qualche altra domanda generale, allora.}{}{5}{}{60}{}
+{112}{E:}{}{5}{}{0}{}
+{113}{Una coincidenza? Metti dei mattoni in fila e ottieni un muro di mattoni... come altro dovrebbe chiamarla un uomo? Non importa. In giro... scoprirai che non sono l'unico a pensare che stia succedendo qualcosa di strano dietro quelle porte.}{Una coincidenza? Metti dei mattoni in fila e ottieni un muro di mattoni... come altro dovrebbe chiamarla un uomo? Non importa. In giro... scoprirai che non sono l'unico a pensare che stia succedendo qualcosa di strano dietro quelle porte.}{}{21}{}{}
+{114}{Ma perché vorrebbero uccidere i loro stessi clienti?}{}{5}{}{108}{}
+{115}{Cos'altro hai sentito su di loro?}{}{5}{lf10 0}{96}{lf10 1}
+{116}{Capisco. Cosa ci fai qui?}{}{5}{lf2 0}{119}{lf2 1}
+{117}{Ho qualche altra domanda generale, allora.}{}{5}{}{60}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Potrei farti la stessa domanda, amico mio. Sembri terribilmente curioso riguardo alla P. Schuyler & Figli. Cosa ti spinge qui?}{Potrei farti la stessa domanda, amico mio. Sembri terribilmente curioso riguardo alla P. Schuyler & Figli. Cosa ti spinge qui?}{}{22}{}{ru 2032}
+{120}{A dire il vero, ho appena affrontato gli Schuyler...}{}{5}{ss 2}{300}{lf19 1}
+{121}{Ho i miei motivi. E NON sono io quello che fa la figura del pirla cospicuo.}{}{5}{ss -1}{124}{re -5}
+{122}{Sto indagando su un anello. Sembra che siano stati loro a venderlo.}{}{5}{ss -1}{129}{}
+{123}{Torniamoci più tardi. Avrei altre domande di carattere generale...}{}{5}{ss -1}{60}{}
+{124}{Cosa? Non accetterò simili parole da uno come te. Si dice che la pazienza di un nano sia lunga quanto il manico della sua ascia... forse vorresti verificarlo di persona?}{Cosa? Non accetterò simili parole da uno come te. Si dice che la pazienza di un nano sia lunga quanto il manico della sua ascia... forse vorresti verificarlo di persona?}{}{23}{}{}
+{125}{Scherzavo soltanto, vecchio mio. Sto indagando su un anello...}{}{5}{}{129}{}
+{126}{Nonvali il mio tempo. Addio.}{}{5}{}{0}{}
+{129}{Interessante. Anch'io sto indagando su uno dei loro manufatti. L'ho visto in vendita in un banco dei pegni nel quartiere dei mercanti e portava il loro marchio. Ti piacerebbe vederlo?}{Interessante. Anch'io sto indagando su uno dei loro manufatti. L'ho visto in vendita in un banco dei pegni nel quartiere dei mercanti e portava il loro marchio. Ti piacerebbe vederlo?}{}{24}{}{}
+{130}{Sì, moltissimo.}{}{5}{}{134}{}
+{131}{Non proprio, ma avrei altre domande di carattere generale.}{}{5}{}{60}{}
+{132}{Credo di aver sentito abbastanza, Magnus. Devo proprio andare.}{}{5}{}{0}{}
+{134}{[Il nano ti mostra un braccialetto di bronzo dall'aspetto piuttosto semplice, con alcuni graffi sbiaditi appena visibili lungo la superficie esterna. All'interno vedi il marchio di P. Schuyler & Figli.]}{[Il nano ti mostra un braccialetto di bronzo dall'aspetto piuttosto semplice, con alcuni intagli sbiaditi appena visibili lungo la superficie esterna. All'interno vedi il marchio di P. Schuyler & Figli.]}{}{25}{}{}
+{135}{Un pezzo piuttosto insignificante, direi. Che significato ha?}{}{5}{}{139}{}
+{136}{Cosa sono questi, intagli? Non riesco a decifrarli bene...}{}{5}{}{144}{}
+{137}{E:}{}{5}{}{0}{}
+{139}{Anonimo? Questo bracciale è antichissimo! Un ritrovamento incredibile! E il tassello finale di un enigma che ho passato tutta la vita a cercare di sbrogliare...}{Anonimo? Questo bracciale è antichissimo! Un ritrovamento incredibile! E il tassello finale di un enigma che ho passato tutta la vita a cercare di sbrogliare...}{}{26}{}{}
+{140}{Sputa il rospo, suvvia! Non tenermi appeso a un filo...!}{}{5}{}{153}{}
+{141}{E:}{}{5}{}{180}{}
+{144}{Non capisci? Lì... una croce... e lì... un sole raggiante...! Sono tutti vecchi caratteri nanici, simboli in una lingua perduta. Sono punti di riferimento nella storia del mio popolo, pietre miliari dell'era nanica...}{Non capisci? Lì... una croce... e lì... un sole raggiante...! Sono tutti vecchi caratteri nanici, simboli in una lingua perduta. Sono punti di riferimento nella storia del mio popolo, pietre miliari dell'era nanica...}{}{27}{}{}
+{145}{Simboli? Potrebbero passare per i graffi casuali di un bambino...}{}{5}{}{149}{}
+{146}{Cosa trovi di significativo in questo braccialetto?}{}{5}{}{153}{}
+{147}{E:}{}{5}{}{0}{}
+{149}{Graffi? Sei cieco? Questi segni sono stati incisi! È stato solo il tempo a sbiadirne la bellezza!}{Graffi? Sei cieco? Questi segni sono stati incisi! È stato solo il tempo a sbiadirne la bellezza!}{}{28}{}{}
+{150}{Ti credo sulla parola. Perché è così importante?}{}{5}{}{153}{}
+{151}{E:}{}{5}{}{0}{}
+{153}{Vedi questi guanti nanici che indosso? [Te li mostra.] Me li ha dati mio padre, che a sua volta li aveva ricevuti dal suo. Vedi il simbolo inciso sopra? È lo stesso simbolo inciso sul braccialetto! Questi guanti sono l'unico legame che possiedo con i miei antenati, il mio clan, perduto per la mia famiglia da prima che chiunque di noi possa ricordare!}{Vedi questi guanti nanici che indosso? [Te li mostra.] Me li ha dati mio padre, che a sua volta li aveva ricevuti dal suo. Vedi il simbolo inciso sopra? È lo stesso simbolo inciso sul braccialetto! Questi guanti sono l'unico legame che possiedo con i miei antenati, il mio clan, perduto per la mia famiglia da prima che chiunque di noi possa ricordare!}{}{29}{}{}
+{154}{Chi era il tuo clan? Perché la tua famiglia se ne è separata?}{}{5}{lf8 0}{158}{lf8 1}
+{155}{Ne hai parlato con la P. Schuyler & Figli?}{}{5}{}{180}{}
+{158}{Non chiedere MAI a un nano il nome del suo clan! Mi taglierei la barba piuttosto che rivelarti il sacro nome del mio popolo! Un simile gesto verrebbe considerato blasfemia! E quanto alla mia famiglia... non sono affari tuoi. Siamo andati perduti per loro, e ho passato gli ultimi 200 anni a cercare di scoprire dove possano essere finiti...}{Non chiedere MAI a un nano il nome del suo clan! Mi taglierei la barba piuttosto che rivelarti il sacro nome del mio popolo! Un simile gesto verrebbe considerato blasfemia! E quanto alla mia famiglia... non sono affari tuoi. Siamo andati perduti per loro, e ho passato gli ultimi 200 anni a cercare di scoprire dove possano essere finiti...}{}{30}{}{}
+{159}{Molto dispiaciuto. Dico, ne avete parlato con gli Schuyler?}{}{5}{}{180}{}
+{160}{200 anni? Ma quanti anni hai?}{}{5}{lf3 0}{163}{lf3 1}
+{161}{E:}{}{5}{}{0}{}
+{163}{Beh... questa è... un'altra tradizione nanica. Non parliamo della nostra età con i forestieri...}{Beh... questa è... un'altra tradizione nanica. Non parliamo della nostra età con i forestieri...}{}{31}{}{}
+{164}{Siete proprio superstiziosi, vero?}{}{5}{}{175}{re -5}
+{165}{Che strano, non sapevo che la nostra età fosse un segreto così ben custodito.}{}{5}{ra 2}{170}{}
+{166}{Capisco. Perché non chiedi agli Schuyler del braccialetto?}{}{5}{}{180}{}
+{167}{Chi era il tuo clan? Perché la tua famiglia se ne è separata?}{}{5}{lf8 0}{158}{lf8 1}
+{168}{E:}{}{5}{}{0}{}
+{170}{Sì, beh, forse discendi da... uh... un clan meno ortodosso del mio. Deve essere così...}{Sì, beh, forse discendi da... uh... un clan meno ortodosso del mio. Deve essere così...}{}{32}{}{}
+{171}{Forse. Cosa è successo tra il tuo clan e la tua famiglia?}{}{5}{lf8 0}{158}{lf8 1}
+{172}{È possibilissimo. Hai parlato con gli Schuyler?}{}{5}{}{180}{}
+{175}{Superstiziosi! Questi sono rituali nanici vecchi di secoli! Porta un po' di rispetto!}{Superstiziosi! Questi sono rituali nanici vecchi di secoli! Porta un po' di rispetto!}{}{33}{}{}
+{176}{Certamente. Hai chiesto agli Schuyler riguardo al bracciale?}{}{5}{}{180}{}
+{177}{Ne ho sentito abbastanza. Prendo congedo.}{}{5}{}{0}{}
+{180}{È proprio questo, amico mio, il punto di tutta la faccenda... Ho cercato in più occasioni di parlare con gli Schuyler riguardo a questo bracciale e a dove l'abbiano preso, ma i loro impiegati mi hanno fatto muro fin dall'inizio. Nascondono qualcosa! Lo so!}{È proprio questo, amico mio, il punto di tutta la faccenda... Ho cercato in più occasioni di parlare con gli Schuyler riguardo a questo bracciale e a dove l'abbiano preso, ma i loro impiegati mi hanno fatto muro fin dall'inizio. Nascondono qualcosa! Lo so!}{}{34}{}{lf7 1}
+{181}{Cosa diavolo starebbero cercando di nascondere?}{}{5}{}{192}{}
+{182}{Ho ricevuto lo stesso trattamento quando ho chiesto informazioni sull'anello!}{}{5}{gf1018 1, ss 1}{186}{}
+{183}{E:}{}{5}{}{0}{}
+{186}{Pietre e sangue! STANNO davvero cercando di insabbiare qualcosa!}{Pietre e sangue! STANNO davvero cercando di insabbiare qualcosa!}{}{35}{}{}
+{187}{Ma cosa? Che genere di inganno stanno perpetrando?}{}{5}{}{192}{}
+{192}{Le fonti dietro al loro inventario, le ragioni della loro segretezza... chi può dirlo? Ma una cosa la so per certo: scoprirò dove hanno preso questo bracciale, costi quel che costi.}{Le fonti dietro al loro inventario, le ragioni della loro segretezza... chi può dirlo? Ma una cosa la so per certo: scoprirò dove hanno preso questo bracciale, costi quel che costi.}{}{36}{}{lf9 1, lf4 1}
+{193}{In verità... ho già affrontato gli Schuyler, Magnus...}{}{5}{ss 2}{300}{}
+{194}{Capisco. Beh, forse potremmo lavorare insieme?}{}{5}{ss -1}{201}{lf4 1, jo 0 198}
+{195}{Mh. Qualche altra domanda, forse...}{}{5}{ss -1}{60}{}
+{196}{E:}{}{5}{ss -1}{0}{}
+{198}{Mh. Forse. Vedo del potenziale in te, amico mio, e sembri degno di fiducia. Affare fatto! Procediamo e facciamo luce su questo mistero...}{Mh. Forse. Vedo del potenziale in te, amico mio, e sembri degno di fiducia. Affare fatto! Procediamo e facciamo luce su questo mistero...}{}{37}{}{ru 2033}
+{199}{Ben detto. È un bene averti a bordo, Magnus.}{}{5}{}{0}{}
+{201}{Un nano sceglie sempre i suoi compagni con saggezza, e su di te non so che dire. Ti auguro comunque buona fortuna nelle tue ricerche. Se scopro qualcosa, te lo farò sapere.}{Un nano sceglie sempre i suoi compagni con saggezza, e su di te non so che dire. Ti auguro comunque buona fortuna nelle tue ricerche. Se scopro qualcosa, te lo farò sapere.}{}{38}{}{}
+{202}{Apprezzerei qualsiasi informazione tu riesca a scoprire. Arrivederci.}{}{5}{}{0}{}
+{204}{Aspetta, amico mio! Ho un'idea. Perché tu ed io non collaboriamo su questo caso? Due teste valgono più di una. Forse troveremo entrambi le risposte, e anche più in fretta...}{Aspetta, amico mio! Ho un'idea. Perché tu ed io non collaboriamo su questo caso? Due teste valgono più di una. Forse troveremo entrambi le risposte, e anche più in fretta...}{}{39}{}{}
+{205}{Riconosco il valore del tuo suggerimento. Sì, uniamoci in questa causa.}{}{5}{}{201}{lf4 1, jo 0 198}
+{206}{Un'ottima idea, ma credo che preferisca procedere da solo.}{}{5}{}{212}{}
+{209}{Splendido! Procediamo insieme, allora, e scopriamo qualunque cosa si nasconda tra quelle mura. Avanti!}{Splendido! Procediamo insieme, allora, e scopriamo qualunque cosa si nasconda tra quelle mura. Avanti!}{}{40}{}{}
+{210}{Ben detto. È un bene averti a bordo, Magnus.}{}{5}{}{0}{}
+{212}{Capisco perfettamente, amico mio. Se dovessi ripensarci, sarò nei paraggi. In ogni caso, buona fortuna per la tua impresa, ovunque possa condurti.}{Capisco perfettamente, amico mio. Se dovessi ripensarci, sarò nei paraggi. In ogni caso, buona fortuna per la tua impresa, ovunque possa condurti.}{}{41}{}{}
+{213}{Ti ringrazio, Magnus. Arrivederci.}{}{5}{}{0}{}
+{215}{Forse lo farei davvero, amico. Sembri un tipo tenace e a ogni nostro incontro appari più degno di fiducia. Ben fatto! Sbroglieremo questo mistero insieme, allora!}{Forse lo farei davvero, amico. Sembri un tipo tenace e a ogni nostro incontro appari più degno di fiducia. Ben fatto! Sbroglieremo questo mistero insieme, allora!}{}{42}{}{}
+{216}{Ben detto. È un bene averti a bordo, Magnus.}{}{5}{}{0}{}
+{218}{Mi dispiace, ma come ti ho già detto, no.}{Mi dispiace, ma come ti ho già detto, no.}{}{43}{}{}
+{219}{Le auguro una buona giornata, allora,}{}{5}{}{0}{}
+{221}{Certamente, amico mio. È bello rivederti. Andiamo finalmente a fondo in questa faccenda della P. Schuyler & Figli.}{Certamente, amico mio. È bello rivederti. Andiamo finalmente a fondo in questa faccenda della P. Schuyler & Figli.}{}{44}{}{}
+{222}{Bene. Allora è deciso. Mettiamoci all'opera.}{}{5}{}{0}{}
+{224}{Te l'ho detto, ho trovato un antico bracciale che credo sia stato forgiato dal clan perduto della mia famiglia. Recava il marchio della P. Schuyler & Figli e finora non sono riuscito a ottenere da loro alcuna informazione al riguardo. Sto semplicemente aspettando l'occasione giusta per saperne di più...}{Te l'ho detto, ho trovato un antico bracciale che credo sia stato forgiato dal clan perduto della mia famiglia. Recava il marchio della P. Schuyler & Figli e finora non sono riuscito a ottenere da loro alcuna informazione al riguardo. Sto semplicemente aspettando l'occasione giusta per saperne di più...}{}{45}{}{}
+{225}{Capisco. Forse potremmo lavorare insieme su questa faccenda?}{}{5}{lf9 0}{201}{lf4 1, jo 0 198}
+{229}{Grazie per avermelo ricordato. Ancora qualche domanda, se posso...?}{}{5}{}{60}{}
+{237}{Sei ottuso come una zucca, amico. Che peccato... non durerai a lungo a Tarant. C'è qualcosa in cui posso aiutarti?}{Sei ottuso come una zucca, amico. Che peccato... non durerai a lungo a Tarant. C'è qualcosa in cui posso aiutarti?}{}{46}{}{}
+{238}{Uggh... puuu... GAAAH!}{}{-4}{}{240}{}
+{240}{Cosa? Sei peggio di quanto pensassi. Un'altra volta?}{Cosa? Sei peggio di quanto pensassi. Un'altra volta?}{}{47}{}{}
+{241}{Peee...S-k-ky--l-errrr?}{}{-4}{}{243}{}
+{243}{Uhm... SÌ! Questo è il negozio di P. Schuyler & Figli (maledetti bastardi...). Perché vuoi parlarci?}{Uhm... SÌ! Questo è il negozio di P. Schuyler & Figli (maledetti bastardi...). Perché vuoi parlarci?}{}{48}{}{}
+{244}{A-a-a-nello. Bisogno parlare a-n-e-e-lllo.}{}{-4}{}{246}{}
+{246}{Non ci capisco niente di quello che stai cercando di dire. Credo che tu sia oltre ogni aiuto. Possa gli dei sorridere alla tua situazione e portarti via presto. Buona giornata.}{Non ci capisco niente di quello che stai cercando di dire. Credo che tu sia oltre ogni aiuto. Possa gli dei sorridere alla tua situazione e portarti via presto. Buona giornata.}{}{49}{}{}
+{247}{Ciao-ciao.}{}{-4}{}{0}{}
+{249}{Non ho tempo per te, mio caro ottuso. Ti prego, trova qualcun altro da importunare.}{Non ho tempo per te, mio caro ottuso. Ti prego, trova qualcun altro da importunare.}{}{50}{}{}
+{252}{Ti sei messo dalla parte del torto con me. Penso che sarebbe nel tuo interesse lasciare in pace questo nano.}{Ti sei messo dalla parte del torto con me. Penso che sarebbe nel tuo interesse lasciare in pace questo nano.}{}{51}{}{}
+{253}{Mi perdoni, signore, ma è proprio sicuro che questa sua opinione sia corretta...?}{}{5}{ch 10}{279}{re +15}
+{254}{Vi prego... cerchiamo di trovare un accordo...}{}{5}{}{257}{re +10}
+{255}{Penso che sarebbe nel TUO interesse sguainare l'ascia.}{}{5}{}{}{re -10, co, fl 277}
+{256}{Vedo che non c'è modo di farle cambiare idea. Arrivederci.}{}{5}{}{0}{lf5 1}
+{257}{Un encomiabile tentativo di riconciliazione, ma non credo proprio di poter superare i miei rancori nei tuoi confronti...}{Un encomiabile tentativo di riconciliazione, ma non credo proprio di poter superare i miei rancori nei tuoi confronti...}{}{52}{}{}
+{258}{Farò tutto ciò che serve per conquistare la tua fiducia...}{}{5}{}{262}{re +10}
+{259}{Avrai da ridire se ti spacco il cranio?}{}{5}{}{}{re -10, co, fl 277}
+{260}{Mi spiace che veda le cose in questo modo. Tolgo il disturbo.}{}{5}{}{0}{lf5 1}
+{262}{Sei piuttosto deciso. Oh, d'accordo! Non posso fare a meno di perdonare i tuoi evidenti difetti caratteriali...}{Sei piuttosto deciso. Oh, d'accordo! Non posso fare a meno di perdonare i tuoi evidenti difetti caratteriali...}{}{53}{}{}
+{263}{Così si ragiona! Posso chiederti il tuo nome?}{}{5}{me 0}{13}{}
+{264}{Splendido. Potremmo essere partiti con il piede sbagliato...}{}{5}{me 1, lf5 1, lf6 0}{39}{}
+{265}{Così si ragiona, Magnus! Posso farti qualche domanda?}{}{5}{me 1, lf6 1, re 40}{60}{}
+{266}{E:}{}{5}{me 1}{0}{}
+{277}{La tua bocca ti è costata la vita oggi, straniero. Addio e buona liberazione.}{La tua bocca ti è costata la vita oggi, straniero. Addio e buona liberazione.}{}{54}{}{}
+{279}{Mh... colgo il tuo punto, straniero. Mi sono sbagliato sul tuo conto... ora mi è ovvio. Per favore, perdona lo scatto d'ira...}{Mh... colgo il tuo punto, straniero. Mi sono sbagliato sul tuo conto... ora mi è ovvio. Per favore, perdona lo scatto d'ira...}{}{55}{}{}
+{280}{Così si ragiona! Posso chiederti il tuo nome?}{}{5}{me 0}{13}{}
+{281}{Splendido. Potremmo essere partiti con il piede sbagliato...}{}{5}{me 1, lf5 1, lf6 0}{39}{}
+{282}{Così si ragiona, Magnus! Posso farti qualche domanda?}{}{5}{me 1, lf6 1, re 40}{60}{}
+{283}{E:}{}{5}{me 1}{0}{}
+{300}{Cosa? Cosa hai trovato?}{Cosa? Cosa hai trovato?}{}{56}{}{lf13 1}
+{301}{Li ho uccisi... [Diglielo.]}{}{5}{gf2367 1, lf7 1}{306}{}
+{302}{Ho parlato con loro... [Diglielo.]}{}{5}{gf1022 1, gf2367 0, lf7 1}{327}{}
+{303}{Ho visto alcune cose strane laggiù... [Diglielo.]}{}{5}{gf1022 0, gf2367 0, lf7 1}{309}{}
+{304}{Perché, Magnus? Perché sei così curioso riguardo agli Schuyler...?}{}{5}{lf7 0}{331}{}
+{305}{Mi dispiace. Non ho la facoltà di dirlo. Buona giornata...}{}{5}{}{0}{}
+{306}{Capisco. Quindi c'era una tomba nanica laggiù, e la stavano profanando. Ti ringrazio, amico mio. Gli Schuyler hanno avuto ciò che si meritavano...}{Capisco. Quindi c'era una tomba nanica laggiù, e la stavano profanando. Ti ringrazio, amico mio. Gli Schuyler hanno avuto ciò che si meritavano...}{}{57}{}{}
+{307}{Pensi che quella fosse la tua gente perduta...?}{}{5}{}{312}{}
+{309}{È proprio una bella storia. Davvero una bella storia. [Magnus sospira.] Beh, sono lieto che tu abbia trovato le tue risposte, amico mio. Sembra che la mia ricerca continui... Buona fortuna...}{È proprio una bella storia. Davvero una bella storia. [Magnus sospira.] Beh, sono lieto che tu abbia trovato le tue risposte, amico mio. Sembra che la mia ricerca continui... Buona fortuna...}{}{58}{}{}
+{310}{Non pensi che quei nani fossero la tua gente perduta...?}{}{5}{}{312}{}
+{312}{No... [Magnus china il capo.] Voglio dire, non credo. Oh, tanto vale dirtelo. Non ho la minima idea di quale sia il mio clan, e questo vecchio bracciale non me lo rivelerà. Guarda questo coso... non sono nemmeno incisioni... sono solo maledetti graffi! Ma desideravo così tanto vederci qualcosa... trovare un indizio qualsiasi. Oh, lasciamo perdere...}{No... [Magnus china il capo.] Voglio dire, non credo. Oh, tanto vale dirtelo. Non ho la minima idea di quale sia il mio clan, e questo vecchio bracciale non me lo rivelerà. Guarda questo coso... non sono nemmeno incisioni... sono solo maledetti graffi! Ma desideravo così tanto vederci qualcosa... trovare un indizio qualsiasi. Oh, lasciamo perdere...}{}{59}{}{}
+{313}{Forza, Magnus... non perdere la speranza.}{}{5}{}{316}{}
+{314}{Sì, forse è la cosa migliore. Buona giornata...}{}{5}{}{0}{}
+{316}{Oh, cercherò di non farlo, amico mio. Sono certo che andrà tutto per il meglio. Beh, buona fortuna...}{Oh, cercherò di non farlo, amico mio. Sono certo che andrà tutto per il meglio. Beh, buona fortuna...}{}{60}{}{}
+{317}{Mh. Forse ti andrebbe di venire con me, Magnus?}{}{5}{}{320}{lf4 1, jo 0 324}
+{318}{E:}{}{5}{}{0}{lf4 1}
+{320}{C'è altro...?}{C'è altro...?}{}{61}{}{}
+{321}{E:}{}{5}{}{0}{}
+{324}{Mh. Sì... non sembri una cattiva persona. Forse sarebbe meglio se viaggiassimo insieme... in fondo, due teste valgon più di una, specialmente se una di queste è nanica! Ha! Partiamo allora...}{Mh. Sì... non sembri una cattiva persona. Forse sarebbe meglio se viaggiassimo insieme... in fondo, due teste valgon più di una, specialmente se una di queste è nanica! Ha! Partiamo allora...}{}{62}{}{}
+{325}{E:}{}{5}{}{0}{}
+{327}{Cosa? Hai trattato con quei mostri? Dopo quello che hanno fatto a quella tomba nanica? Non ci posso credere! Non sei un mio amico, di questo sono certo. Buona giornata.}{Cosa? Hai trattato con quei mostri? Dopo quello che hanno fatto a quella tomba nanica? Non ci posso credere! Non sei un mio amico, di questo sono certo. Buona giornata.}{}{63}{}{lf14 1}
+{328}{E:}{}{5}{}{0}{}
+{331}{Beh... ero qui perché pensavo che gli Schuyler potessero sapere qualcosa sul mio clan... io, beh, sono un nano senza una vera casa... il nostro clan è andato perduto per la mia famiglia molto tempo fa. L'unico indizio che ho su chi fossero è un vecchio paio di guanti nanici, datimi da mio grand'uomo... ecco, qui c'è il simbolo del mio clan, ma nessuno sa chi fossero...}{Beh... ero qui perché pensavo che gli Schuyler potessero sapere qualcosa sul mio clan... io, beh, sono un nano senza una vera casa... il nostro clan è andato perduto per la mia famiglia molto tempo fa. L'unico indizio che ho su chi fossero è un vecchio paio di guanti nanici, datimi da mio grand'uomo... ecco, qui c'è il simbolo del mio clan, ma nessuno sa chi fossero...}{}{64}{}{lf7 1}
+{332}{Cosa c'entrano gli Schuyler con tutto questo...?}{}{5}{}{334}{}
+{334}{Ho trovato questo braccialetto qualche settimana fa... [Ti mostra un braccialetto.] Ho cercato di convincermi che le incisioni sulla sua superficie potessero essere il simbolo del mio clan perduto. C'era anche il marchio degli Schuyler sul braccialetto, quindi ho pensato che potessero sapere da dove provenisse...}{Ho trovato questo braccialetto qualche settimana fa... [Ti mostra un braccialetto.] Ho cercato di convincermi che le incisioni sulla sua superficie potessero essere il simbolo del mio clan perduto. C'era anche il marchio degli Schuyler sul braccialetto, quindi ho pensato che potessero sapere da dove provenisse...}{}{65}{}{}
+{335}{Mh. È una storia interessante alla luce di ciò che so...}{}{5}{}{337}{}
+{337}{Perché? Che è successo con gli Schuyler?}{Perché? Che è successo con gli Schuyler?}{}{66}{}{}
+{338}{Li ho uccisi... [Diglielo.]}{}{5}{gf2367 1}{306}{}
+{339}{Ho parlato con loro... [Diglielo.]}{}{5}{gf1022 1, gf2367 0}{342}{}
+{340}{Ho visto alcune cose strane laggiù... [Diglielo.]}{}{5}{gf1022 0, gf2367 0}{309}{}
+{341}{Mi dispiace. Non ho la facoltà di dirlo. Buona giornata...}{}{5}{}{0}{}
+{342}{Cosa? Sei pazzo? Sei andato a fare amicizia con quei tombaroli dentro P. Schuyler & Figli! Mi dispiace, ma i nani non frequentano quel genere di individui. Buona giornata...}{Cosa? Sei pazzo? Sei andato a fare amicizia con quei tombaroli dentro P. Schuyler & Figli! Mi dispiace, ma i nani non frequentano quel genere di individui. Buona giornata...}{}{67}{}{lf14 1}
+{343}{Li ho uccisi, Magnus. Sono tutti morti...}{}{5}{gf2367 1}{346}{lf14 0}
+{344}{E:}{}{5}{}{0}{}
+{346}{Oh. Beh... forse non sei così in confidenza con loro come pensavo. Quindi! Hai deciso di farti crescere un po' di cervello in quella zucca, eh? Forse tu ed io potremmo avere più cose in comune di quanto credessi all'inizio...}{Oh. Beh... forse non sei così in confidenza con loro come pensavo. Quindi! Hai deciso di farti crescere un po' di cervello in quella zucca, eh? Forse tu ed io potremmo avere più cose in comune di quanto credessi all'inizio...}{}{68}{}{}
+{347}{Quindi ti unirai a me, allora?}{}{5}{}{320}{lf4 1, jo 0 324}
+{400}{Come posso aiutarti?}{Come posso aiutarti?}{}{69}{}{}
+{401}{B:}{}{5}{wa 0}{}{}
+{402}{Ho qualche domanda per te, Magnus...}{}{5}{wa 0}{440}{}
+{403}{Vorrei che tu facessi qualcosa per me, Magnus...}{}{5}{wa 0}{521}{}
+{404}{Che genere di cose puoi fabbricare per me, Magnus?}{}{5}{wa 0}{}{su}
+{405}{Puoi smettere di aspettare adesso, Magnus...}{}{5}{pa -6616, gf1022 1, gf2367 0, ss 2, wa 1}{629}{}
+{406}{Puoi smettere di aspettare adesso, Magnus...}{}{5}{pa -6616, gf1022 0, ss 2, wa 1}{559}{uw 0 530}
+{407}{Puoi smettere di aspettare adesso, Magnus...}{}{5}{pa -6616, ss -1, wa 1, lf16 0}{559}{uw 0 530}
+{408}{Puoi smettere di aspettare adesso, Magnus...}{}{5}{pa 6616, wa 1}{544}{}
+{409}{Puoi smettere di aspettare adesso, Magnus...}{}{5}{pa -6616, gf1022 1, gf2367 1, ss 2, wa 1}{559}{uw 0 530}
+{410}{Sembri arrabbiato con me, Magnus. C'è qualcosa che posso fare per te?}{}{5}{re -20}{490}{}
+{411}{E:}{}{5}{wa 0}{0}{}
+{412}{Duh...}{}{-4}{}{420}{}
+{420}{[Magnus ti guarda in cagnesco, disgustato dal tuo stato mentale.]}{[Magnus ti guarda in cagnesco, disgustato dal tuo stato mentale.]}{}{}{}{}
+{421}{E:}{}{1}{}{0}{}
+{440}{Cosa ti serve sapere?}{Cosa ti serve sapere?}{}{70}{}{}
+{441}{Vorrei sapere alcune cose su di te, Magnus...}{}{5}{}{}{ce}
+{442}{Altri pensieri riguardo alla P. Schuyler & Figli?}{}{5}{ss 1, ss -1}{700}{}
+{443}{Magnus, sai qualcosa di Gilbert Bates?}{}{5}{ss 2, ss -2}{704}{}
+{444}{Magnus, sai qualcosa di Gilbert Bates?}{}{5}{ss 3, ss -3}{704}{}
+{445}{Cosa puoi dirmi dell'Isola della Disperazione, Magnus?}{}{5}{ss 5, ss -5}{708}{}
+{447}{Cosa puoi dirmi dell'Isola della Disperazione, Magnus?}{}{5}{ss 6, ss -6}{712}{}
+{448}{Cosa puoi dirmi del Clan della Ruota, Magnus?}{}{5}{ss 7, ss -7}{720}{}
+{449}{Sai come si arriva a Qintarra?}{}{5}{ss 8, ss -8}{716}{}
+{455}{Cosa puoi dirmi sugli Elfi Scuri, Magnus?}{}{5}{ss 14, ss -14}{724}{}
+{456}{Sai qualcosa su questo tizio di nome Arronax?}{}{5}{ss 15, ss -15}{728}{}
+{457}{Nasrudin, Magnus? Sai qualcosa di utile sul suo conto?}{}{5}{ss 16, ss -16}{732}{}
+{458}{Sai qualcosa dell'Isola di Thanatos, Magnus?}{}{5}{ss 17, ss -17}{736}{}
+{460}{Cosa sai dell'Anello di Brodgar, Magnus?}{}{5}{ss 19, ss -19}{740}{}
+{461}{Come faremo a trovare Arronax?}{}{5}{ss 20, ss -20}{744}{}
+{462}{Magnus, sai QUALCOSA di questo Vuoto?}{}{5}{ss 21, ss -21}{748}{}
+{464}{Magnus, che cosa sai di Kerghan?}{}{5}{ss 22, ss -22}{752}{}
+{465}{Magnus! Che cosa faremo adesso?}{}{5}{ss 24, ss -24}{756}{}
+{466}{Cosa sai di questo posto?}{}{5}{ia 1}{577}{}
+{467}{Cosa sai di questo posto?}{}{5}{ia 21}{581}{}
+{468}{Cosa sai di questo posto?}{}{5}{ia 3}{585}{}
+{469}{Cosa sai di questo posto?}{}{5}{ia 4}{589}{}
+{470}{Cosa sai di questo posto?}{}{5}{ia 5}{593}{}
+{471}{Cosa sai di questo posto?}{}{5}{ia 6}{597}{}
+{472}{Cosa sai di questo posto?}{}{5}{ia 7}{601}{}
+{474}{Cosa sai di questo posto?}{}{5}{ia 9}{605}{}
+{475}{Cosa sai di questo posto?}{}{5}{ia 10}{609}{}
+{476}{Cosa sai di questo posto?}{}{5}{ia 11}{613}{}
+{479}{Cosa sai di questo posto?}{}{5}{ia 16}{617}{}
+{483}{Cosa sai di questo posto?}{}{5}{ia 23}{625}{}
+{484}{Sembri arrabbiato con me, Magnus. C'è qualcosa che posso fare per te?}{}{5}{re -20}{490}{}
+{485}{E:}{}{5}{}{0}{}
+{490}{Beh, un nano non è tipo da lamentarsi, ma devo dire che il modo in cui ti sei comportato mi ha messo di cattivo umore. C'è una cosa, però... a ogni nano piace una boccata di buon tabacco da fiuto nanico... chiamala offerta di pace, se vuoi...}{Beh, un nano non è tipo da lamentarsi, ma devo dire che il modo in cui ti sei comportato mi ha messo di cattivo umore. C'è una cosa, però... a ogni nano piace una boccata di buon tabacco da fiuto nanico... chiamala offerta di pace, se vuoi...}{}{124}{}{}
+{491}{Forza, Magnus... era davvero necessario?}{}{5}{ch 20}{497}{re +20}
+{492}{Certo, Magnus... ne ho proprio qui...}{}{5}{in 3614, ch -19}{-49}{re +20}
+{493}{Vedrò di procurartene un po', Magnus...}{}{5}{ni 3614, ch -19}{510}{}
+{494}{Nessuno nel MIO gruppo farà una cosa del genere. Andiamocene...}{}{5}{}{}{re -5, fl 513}
+{497}{[Magnus sembra lottare contro la tua personalità magnetica, ma alla fine cede.] Oh, non so perché me la prendo con te... ma non riesco a negarti nulla. Vedi solo di rigare dritta da adesso in poi... non mi farò prendere in giro!}{[Magnus sembra lottare contro la tua personalità magnetica, ma alla fine cede.] Oh, non so perché me la prendo con te... ma non riesco a negarti nulla. Vedi solo di rigare dritta da adesso in poi... non mi farò prendere in giro!}{}{125}{}{}
+{498}{Va bene, Magnus. Andiamo...}{}{5}{}{0}{}
+{500}{[Magnus prende il tabacco da fiuto da te, prendendone una grossa presa.] Sniff... ah! Va molto meglio! Grazie, amico mio! Diciamo che tutto è perdonato...}{[Magnus prende il tabacco da fiuto da te, prendendone una grossa presa.] Sniff... ah! Va molto meglio! Grazie, amico mio! Diciamo che tutto è perdonato...}{}{126}{}{}
+{501}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa 6616, pa -6411}{544}{}
+{502}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, gf1022 0, ss 2, pa -6411}{559}{jo 0 530}
+{503}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, gf1022 1, gf2367 0, ss 2, pa -6411}{629}{}
+{504}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, ss -1, pa -6411}{559}{jo 0 530}
+{505}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, gf1022 1, gf2367 1, ss 2, pa -6411}{559}{jo 0 530}
+{506}{E:}{}{5}{pa -6411}{0}{}
+{507}{Mi fa piacere che ti sia piaciuto, Magnus. Andiamo...?}{}{5}{pa 6411}{0}{}
+{510}{Sì... beh, fa' in fretta! Non mi farò sfruttare! Un nano ha le sue necessità come chiunque altro!}{Sì... beh, fa' in fretta! Non mi farò sfruttare! Un nano ha le sue necessità come chiunque altro!}{}{127}{}{}
+{511}{Capisco, Magnus. Andiamo...}{}{5}{}{0}{}
+{513}{[Borbottando.] Hmmph! Non durerò a lungo in questa avventura, amico! Questo te lo dico io!}{[Borbottando.] Hmmph! Non durerò a lungo in questa avventura, amico! Questo te lo dico io!}{}{128}{}{}
+{521}{Cosa vorresti che facessi?}{Cosa vorresti che facessi?}{}{71}{}{}
+{522}{Allontanati, Magnus}{}{5}{}{0}{so}
+{523}{Avvicinati un po', Magnus}{}{5}{}{0}{sc}
+{524}{Aspetta qui per un po'...}{}{5}{wa 0}{532}{wa}
+{525}{Puoi smettere di aspettare adesso, Magnus...}{}{5}{gf1022 1, ss 2, wa 1}{629}{}
+{526}{Puoi smettere di aspettare adesso, Magnus...}{}{5}{gf1022 0, ss 2, wa 1}{559}{uw 0 530}
+{527}{Puoi smettere di aspettare adesso, Magnus...}{}{5}{ss -1, wa 1}{559}{uw 0 530}
+{528}{Credo sia meglio che tu lasci il gruppo.}{}{5}{}{535}{lv}
+{529}{[Indietro]}{}{5}{}{400}{}
+{530}{Era ora. Un nano non ama mai aspettare. Andiamo...}{Era ora. Un nano non ama mai aspettare. Andiamo...}{}{72}{}{}
+{531}{E:}{}{5}{}{0}{}
+{532}{[Magnus ti lancia un'occhiata impaziente.] Aspetterò qui... ma faresti meglio a non farmi attendere a lungo. Un nano ha cose migliori da fare che gironzolare ad aspettare uno come te...}{[Magnus ti lancia un'occhiata impaziente.] Aspetterò qui... ma faresti meglio a non farmi attendere a lungo. Un nano ha cose migliori da fare che gironzolare ad aspettare uno come te...}{}{73}{}{}
+{533}{E:}{}{5}{}{0}{}
+{535}{Uff! Come se volessi viaggiare con un ignorante straniero come te, comunque. [Non ne sei sicuro, ma ti sembra che abbia un'aria un po' triste.] Beh, forse ci rivedremo. Buona giornata, signore.}{Uff! Come se volessi viaggiare con un'ignorantissima straniera come te, comunque. [Non ne sei sicuro, ma ti sembra che abbia un'aria un po' triste.] Beh, forse ci rivedremo. Buona giornata, signora.}{}{74}{}{lf31 1}
+{536}{E:}{}{5}{}{0}{}
+{544}{[Fissa torvo Torian Kel.] Mi dispiace amico, ma non vado da nessuna parte con questa creatura...}{[Fissa torvo Torian Kel.] Mi dispiace amico, ma non vado da nessuna parte con questa creatura...}{}{76}{}{}
+{545}{Magnus... che succede?}{}{1}{lf16 0}{554}{lf16 1}
+{546}{Magnus, sono certo che puoi fare un'eccezione per me...}{}{1}{lf16 1, ch 20}{552}{}
+{547}{Colgo il tuo punto. Aspetta un attimo e mi sbarazzerò di Torian Kel...}{}{1}{lf16 1, pa 6616}{0}{}
+{548}{Va bene, Magnus. Lo lasceremo qui.}{}{1}{lf16 1}{0}{}
+{549}{Sembra che te ne andrai, allora, Magnus...}{}{1}{lf16 1}{535}{lv}
+{550}{E:}{}{1}{lf16 1}{0}{}
+{552}{[Magnus si acciglia, ma annuisce con la testa.] Dico che è una PESSIMA idea, ma suppongo di poter rimanere con te. Un nano non è un fottuto disertore! Ma penso che tu stia facendo un errore...}{[Magnus si acciglia, ma annuisce con la testa.] Dico che è una PESSIMA idea, ma suppongo di poter rimanere con te. Un nano non è un fottuto disertore! Ma penso che tu stia facendo un errore...}{}{77}{}{}
+{553}{Sì, sì. Allora ti unirai a me, Magnus?}{}{1}{}{559}{jo 0 561}
+{554}{Un tempo era al servizio dei maledetti Derian-Ka! Non ti ricordi dei dannati Schuyler? Non ci si può fidare di gente simile... magie oscure e sacrilegi di tombe... non sono cose in cui un nano dovrebbe immischiarsi. Temo che dovrai fare una scelta, amico mio. Scegli bene...}{Un tempo era al servizio dei maledetti Derian-Ka! Non ti ricordi dei dannati Schuyler? Non ci si può fidare di gente simile... magie oscure e sacrilegi di tombe... non sono cose in cui un nano dovrebbe immischiarsi. Temo che dovrai fare una scelta, amico mio. Scegli bene...}{}{78}{}{}
+{555}{Magnus, sono certo che puoi fare un'eccezione per me...}{}{1}{ch 20}{552}{}
+{556}{Scelgo te, naturalmente. Dimentichiamo che ne abbia anche solo parlato...}{}{1}{pa -6616}{0}{}
+{557}{Scelgo te, naturalmente. Mi sbarazzerò di Torian Kel...}{}{1}{pa 6616}{0}{}
+{558}{Capisco. Allora mi dispiace, Magnus. Le nostre strade si dividono qui...}{}{1}{}{535}{lv}
+{559}{C'è altro...?}{C'è altro...?}{}{79}{}{}
+{560}{E:}{}{5}{}{0}{}
+{561}{Beh, suppongo di sì. A un nano piace sempre muoversi! E credo che il tuo gruppo potrebbe comunque beneficiare un po' della saggezza nanica. Andiamo...}{Beh, suppongo di sì. A un nano piace sempre muoversi! E credo che il tuo gruppo potrebbe comunque beneficiare un po' della saggezza nanica. Andiamo...}{}{80}{}{lf31 0}
+{562}{E:}{}{5}{}{0}{}
+{564}{[Magnus ti guarda accigliato.] Dove diavolo eri? Ho aspettato un'eternità! Non starò ad aspettare tipi come te!}{[Magnus ti guarda accigliato.] Dove diavolo eri? Ho aspettato un'eternità! Non starò ad aspettare tipi come te!}{}{81}{}{}
+{565}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa 6616}{544}{}
+{566}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, gf1022 0, ss 2}{559}{jo 0 572}
+{567}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, gf1022 1, gf2367 0, ss 2}{629}{}
+{568}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, ss -1}{559}{jo 0 572}
+{569}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, gf1022 1, gf2367 1, ss 2}{559}{jo 0 572}
+{570}{Sembri arrabbiato con me, Magnus. C'è qualcosa che posso fare per te?}{}{5}{re -20}{490}{}
+{571}{E:}{}{5}{}{0}{}
+{572}{Beh, uh... immagino di poterti accompagnare. Non che io abbia dimenticato come sono stato trattato male! Mi aspetterò un po' più di riguardo in futuro, bada bene! Andiamo allora...}{Beh, uh... immagino di poterti accompagnare. Non che io abbia dimenticato come sono stato trattato male! Mi aspetterò un po' più di riguardo in futuro, bada bene! Andiamo allora...}{}{82}{}{}
+{573}{E:}{}{5}{}{0}{}
+{574}{Non sono mai uscito dalla città... ehm, voglio dire... questa terra non mi è familiare...}{Non sono mai uscito dalla città... ehm, voglio dire... questa terra non mi è familiare...}{}{83}{}{}
+{575}{Ancora una o due cose...}{}{5}{}{400}{}
+{576}{E:}{}{5}{}{0}{}
+{577}{Non sono mai uscito dalla città... ehm, voglio dire... questa terra non mi è familiare...}{Non sono mai uscito dalla città... ehm, voglio dire... questa terra non mi è familiare...}{}{84}{}{}
+{578}{Ancora una o due cose...}{}{5}{}{400}{}
+{579}{E:}{}{5}{}{0}{}
+{581}{Questa è Tarant, amico mio. Non posso dire di saperne molto. So però che se hai bisogno di trovare qualcuno in particolare, dovresti fare un salto all'Archivio dei Registri. Quando cercavo la P. Schuyler & Figli, è esattamente quello che ho fatto...}{Questa è Tarant, amico mio. Non posso dire di saperne molto. So però che se hai bisogno di trovare qualcuno in particolare, dovresti fare un salto all'Archivio dei Registri. Quando cercavo la P. Schuyler & Figli, è esattamente quello che ho fatto...}{}{85}{}{}
+{582}{Ancora una o due cose...}{}{5}{}{400}{}
+{583}{E:}{}{5}{}{0}{}
+{585}{Credo che questa sia Radice Nera. Mi pare di ricordare qualcosa nelle notizie riguardo al fatto che Radice Nera volesse unirsi al Regno Unito. A parte questo, è nota soprattutto come città portuale, con barche che vanno e vengono e cose simili. Niente che possa interessare a un nano...}{Credo che questa sia Radice Nera. Mi pare di ricordare qualcosa nelle notizie riguardo al fatto che Radice Nera volesse unirsi al Regno Unito. A parte questo, è nota soprattutto come città portuale, con barche che vanno e vengono e cose simili. Niente che possa interessare a un nano...}{}{86}{}{}
+{586}{Ancora una o due cose...}{}{5}{}{400}{}
+{587}{E:}{}{5}{}{0}{}
+{589}{Caladon? Sì! In realtà vengo proprio da qui! Ci vivo da molti... beh, voglio dire che ci sono VISITATO molte volte... sai, durante i miei viaggi in cerca della mia gente. È una città bellissima... ti consiglio di visitare il Castello Reale. È una vera meraviglia architettonica. Molto probabilmente i nani c'entrano qualcosa...}{Caladon? Sì! In realtà vengo proprio da qui! Ci vivo da molti... beh, voglio dire che ci sono VISITATO molte volte... sai, durante i miei viaggi in cerca della mia gente. È una città bellissima... ti consiglio di visitare il Castello Reale. È una vera meraviglia architettonica. Molto probabilmente i nani c'entrano qualcosa...}{}{87}{}{}
+{590}{Ancora una o due cose...}{}{5}{}{400}{}
+{591}{E:}{}{5}{}{0}{}
+{593}{Dernholm? Un regno morente, e dire così è fargli un complimento. Re Praetor ha preso alcune, beh, diciamo giudizi discutibili riguardo all'uso della tecnologia nel suo regno. Dimostra solo cosa succede quando si ripone troppa fiducia nelle vie della magia...}{Dernholm? Un regno morente, e dire così è fargli un complimento. Re Praetor ha preso alcune, beh, diciamo giudizi discutibili riguardo all'uso della tecnologia nel suo regno. Dimostra solo cosa succede quando si ripone troppa fiducia nelle vie della magia...}{}{88}{}{}
+{594}{Ancora una o due cose...}{}{5}{}{400}{}
+{595}{E:}{}{5}{}{0}{}
+{597}{Qintarra? La dimora degli elfi? Non ne so nulla, né mi interessa saperne, grazie tante. Preferirei non parlarne più...}{Qintarra? La dimora degli elfi? Non ne so nulla, né mi interessa saperne, grazie tante. Preferirei non parlarne più...}{}{89}{}{}
+{598}{Ancora una o due cose...}{}{5}{}{400}{}
+{599}{E:}{}{5}{}{0}{}
+{601}{Il Clan della Montagna Nera? Oh, sono un clan davvero celebre! Io, ehm... ti direi di più... ma, ecco... i nani non parlano degli altri clan quando non sono presenti... ehm... sai, tradizione nanica. Spiacente di non poter dire altro...}{Il Clan della Montagna Nera? Oh, sono un clan davvero celebre! Io, ehm... ti direi di più... ma, ecco... i nani non parlano degli altri clan quando non sono presenti... ehm... sai, tradizione nanica. Spiacente di non poter dire altro...}{}{90}{}{}
+{602}{Ancora una o due cose...}{}{5}{}{400}{}
+{603}{E:}{}{5}{}{0}{}
+{605}{Sì... questo è il Clan della Ruota, la patria di Re Loghaire Pietra Tonante. Guarda dove metti i piedi da queste parti, e cerca di non mettermi in imbarazzo! Molto probabilmente... uh... mi imbatterò in qualcuno che conosco qui... probabilmente ho anche qualche... ah... parente qui...}{Sì... questo è il Clan della Ruota, la patria di Re Loghaire Pietra Tonante. Guarda dove metti i piedi da queste parti, e cerca di non mettermi in imbarazzo! Molto probabilmente... uh... mi imbatterò in qualcuno che conosco qui... probabilmente ho anche qualche... ah... parente qui...}{}{91}{}{}
+{606}{Ancora una o due cose...}{}{5}{}{400}{}
+{607}{E:}{}{5}{}{0}{}
+{609}{Questa è la cittadina di Acquachiara. So che qui fabbricano armi eccellenti, se ti interessa il genere. Più di un maestro spadaio è uscito da questa piccola città...}{Questa è la cittadina di Acquachiara. So che qui fabbricano armi eccellenti, se ti interessa il genere. Più di un maestro spadaio è uscito da questa piccola città...}{}{92}{}{}
+{610}{Ancora una o due cose...}{}{5}{}{400}{}
+{611}{E:}{}{5}{}{0}{}
+{613}{Sì... questa è la maledetta Tulla, la Città dei Magi. Ahh! Si può sentire la magia in questo posto. Mi viene voglia di rimettere la colazione solo a pensarci...}{Sì... questa è la maledetta Tulla, la Città dei Magi. Ahh! Si può sentire la magia in questo posto. Mi viene voglia di rimettere la colazione solo a pensarci...}{}{93}{}{}
+{614}{Ancora una o due cose...}{}{5}{}{400}{}
+{615}{E:}{}{5}{}{0}{}
+{617}{Cosa devo sapere? È pieno di elfi e sono elfi piuttosto sgradevoli, per giunta. Quindi, per non girarci troppo intorno, so che non mi piace affatto, e prima ce ne andiamo di qui, meglio è. Altre maledette domande?}{Cosa devo sapere? È pieno di elfi e sono elfi piuttosto sgradevoli, per giunta. Quindi, per non girarci troppo intorno, so che non mi piace affatto, e prima ce ne andiamo di qui, meglio è. Altre maledette domande?}{}{94}{}{}
+{618}{Ancora una o due cose...}{}{5}{}{400}{}
+{619}{E:}{}{5}{}{0}{}
+{625}{Thanatos? Maledetta isola di mostri! Un luogo di morte! E per qualche ragione ho accettato di venire fin qui! Ricordami di farmi esaminare la testa quando torneremo sulla terraferma. SE mai ci torneremo...}{Thanatos? Maledetta isola di mostri! Un luogo di morte! E per qualche ragione ho accettato di venire fin qui! Ricordami di farmi esaminare la testa quando torneremo sulla terraferma. SE mai ci torneremo...}{}{96}{}{}
+{626}{Ancora una o due cose...}{}{5}{}{400}{}
+{627}{E:}{}{5}{}{0}{}
+{629}{Aspetta un minuto... dove diavolo sei stato?}{Aspetta un minuto... dove diavolo sei stato?}{}{97}{}{}
+{630}{Che intendi?}{}{5}{}{632}{}
+{632}{Che cosa intendo? Intendo dire che so che sei andato a parlare con quegli Schuyler! E pensavi di poterlo fare alle mie spalle! Come se non lo venissi a sapere!}{Che cosa intendo? Intendo dire che so che sei andato a parlare con quegli Schuyler! E pensavi di poterlo fare alle mie spalle! Come se non lo venissi a sapere!}{}{98}{}{}
+{633}{Magnus...}{}{5}{}{635}{lv}
+{635}{No! Non voglio sentirne più parlare! Lasciami in pace!}{No! Non voglio sentirne più parlare! Lasciami in pace!}{}{99}{}{lf14 1}
+{636}{E:}{}{5}{}{0}{}
+{700}{Oltre alle voci di omicidio, misticismo e atti ilittuosi? No, credo che questo copra più o meno tutto ciò che so, amico mio...}{Oltre alle voci di omicidio, misticismo e atti ilittuosi? No, credo che questo copra più o meno tutto ciò che so, amico mio...}{}{100}{}{}
+{701}{Ancora una o due cose...}{}{5}{}{400}{}
+{702}{E:}{}{5}{}{0}{}
+{704}{Gilbert Bates? Chi non lo conosce? Ha inventato il motore a vapore! Per essere un umano, è un tipo piuttosto in gamba. Certo, i nani sono i tecnici più abili. Ma questo lo sanno tutti...}{Gilbert Bates? Chi non lo conosce? Ha inventato il motore a vapore! Per essere un umano, è un tipo piuttosto in gamba. Certo, i nani sono i tecnici più abili. Ma questo lo sanno tutti...}{}{101}{}{}
+{705}{Ancora una o due cose...}{}{5}{}{400}{}
+{706}{E:}{}{5}{}{0}{}
+{708}{Cosa? Un'isola? Nessun nano che si rispetti fa in modo di sapere qualcosa sulle isole! Troppa maledetta acqua intorno! Datemi montagne e valli, ma tenetemi lontano dall'acqua! Uff! Al solo pensiero...!}{Cosa? Un'isola? Nessun nano che si rispetti fa in modo di sapere qualcosa sulle isole! Troppa maledetta acqua intorno! Datemi montagne e valli, ma tenetemi lontano dall'acqua! Uff! Al solo pensiero...!}{}{102}{}{}
+{709}{Ancora una o due cose...}{}{5}{}{400}{}
+{710}{E:}{}{5}{}{0}{}
+{712}{Non l'abbiamo già detto? Non so un accidente di isole, e se anche lo sapessi, di certo non vorrei saperne di un posto chiamato Isola della Disperazione! Ho conosciuto persone di coccio, ma... [mormora.]}{Non l'abbiamo già detto? Non so un accidente di isole, e se anche lo sapessi, di certo non vorrei saperne di un posto chiamato Isola della Disperazione! Ho conosciuto persone di coccio, ma... [mormora.]}{}{103}{}{}
+{713}{Ancora una o due cose...}{}{5}{}{400}{}
+{714}{E:}{}{5}{}{0}{}
+{716}{Dici sul serio? Io... Magnus Pugno di Scisto... che so come arrivare a Qintarra? PERCHÉ DIAVOLO DOVREI SAPERE COME ARRIVARE A QINTARRA? Piuttosto mi taglierei la barba che farmi trovare morto in un posto simile! Qintarra! Elfi! Bleah!}{Dici sul serio? Io... Magnus Pugno di Scisto... che so come arrivare a Qintarra? PERCHÉ DIAVOLO DOVREI SAPERE COME ARRIVARE A QINTARRA? Piuttosto mi taglierei la barba che farmi trovare morto in un posto simile! Qintarra! Elfi! Bleah!}{}{104}{}{}
+{717}{Ancora una o due cose...}{}{5}{}{400}{}
+{718}{E:}{}{5}{}{0}{}
+{720}{Oh... sì. Il Clan della Ruota è il clan che regna su TUTTI i nani di Arcanum. Il loro capo clan, nonché nostro Re, è Logahaire Thunder Stone. È un guerriero fiero e saggio. Non che tali qualità siano rare tra i nani, naturalmente...}{Oh... sì. Il Clan della Ruota è il clan che regna su TUTTI i nani di Arcanum. Il loro capo clan, nonché nostro Re, è Logahaire Thunder Stone. È un guerriero fiero e saggio. Non che tali qualità siano rare tra i nani, naturalmente...}{}{105}{}{}
+{721}{Ancora una o due cose...}{}{5}{}{400}{}
+{722}{E:}{}{5}{}{0}{}
+{724}{Elfi Scuri? Non ne conosco. Ma dato che non mi piacciono molto gli elfi NORMALI, non riesco ad immaginarmi molto affezionato a loro.}{Elfi Scuri? Non ne conosco. Ma dato che non mi piacciono molto gli elfi NORMALI, non riesco ad immaginarmi molto affezionato a loro.}{}{106}{}{}
+{725}{Ancora una o due cose...}{}{5}{}{400}{}
+{726}{E:}{}{5}{}{0}{}
+{728}{Arronax? Non so molto, tranne il fatto che non gli stai molto simpatico. Preferirei stare alla larga da quel tipo...}{Arronax? Non so molto, tranne il fatto che non gli stai molto simpatico. Preferirei stare alla larga da quel tipo...}{}{107}{}{}
+{729}{Ancora una o due cose...}{}{5}{}{400}{}
+{730}{E:}{}{5}{}{0}{}
+{732}{Nasrudin? Non è quel tale su cui quei maledetti Panarii non smettono mai di salmodiare? Noi nani diamo ben poco peso agli elfi morti da secoli, come puoi facilmente immaginare. [Strizza gli occhi guardandoti.] Aspetta... non dovresti essere proprio lui, o una sciocchezza del genere? Tutta questa faccenda mi fa venire il mal di testa...}{Nasrudin? Non è quel tale su cui quei maledetti Panarii non smettono mai di salmodiare? Noi nani diamo ben poco peso agli elfi morti da secoli, come puoi facilmente immaginare. [Strizza gli occhi guardandoti.] Aspetta... non dovresti essere proprio lui, o una sciocchezza del genere? Tutta questa faccenda mi fa venire il mal di testa...}{}{108}{}{}
+{733}{Ancora una o due cose...}{}{5}{}{400}{}
+{734}{E:}{}{5}{}{0}{}
+{736}{Non sono sicuro di aver sentito bene. Mi stavi forse chiedendo di nuovo delle isole? SO benissimo che non mi stavi chiedendo delle isole.}{Non sono sicuro di aver sentito bene. Mi stavi forse chiedendo di nuovo delle isole? SO benissimo che non mi stavi chiedendo delle isole.}{}{109}{}{}
+{737}{Ancora una o due cose...}{}{5}{}{400}{}
+{738}{E:}{}{5}{}{0}{}
+{740}{L'Anello di Brodgar? La mia famiglia lo visitò una volta, quando ero più giovane. Da quel che ricordo hanno un discreto negozio di souvenir... ma per tutto il tempo che sono stato lì mi sono sentito male. Credo che quel maledetto posto sia contaminato dalla magia, o almeno così narra la leggenda...}{L'Anello di Brodgar? La mia famiglia lo visitò una volta, quando ero più giovane. Da quel che ricordo hanno un discreto negozio di souvenir... ma per tutto il tempo che sono stato lì mi sono sentito male. Credo che quel maledetto posto sia contaminato dalla magia, o almeno così narra la leggenda...}{}{110}{}{}
+{741}{Ancora una o due cose...}{}{5}{}{400}{}
+{742}{E:}{}{5}{}{0}{}
+{744}{Perché diavolo dovresti pensare che io sappia una simile sciocchezza? Ho già abbastanza problemi a tenerti lontano dai guai. E adesso vuoi che trovi anche questo Arronax? So che i nani sono ingegnosi, ma persino io ho i miei limiti!}{Perché diavolo dovresti pensare che io sappia una simile sciocchezza? Ho già abbastanza problemi a tenerti lontano dai guai. E adesso vuoi che trovi anche questo Arronax? So che i nani sono ingegnosi, ma persino io ho i miei limiti!}{}{111}{}{}
+{745}{Ancora una o due cose...}{}{5}{}{400}{}
+{746}{E:}{}{5}{}{0}{}
+{748}{Cosa ne so del maledetto Vuoto? So che NON MI PIACE PER NIENTE! Sbrighiamo le nostre faccende e torniamo ad Arcanum... ne ho abbastanza di leggende, profezie e sciocchezze simili...}{Cosa ne so del maledetto Vuoto? So che NON MI PIACE PER NIENTE! Sbrighiamo le nostre faccende e torniamo ad Arcanum... ne ho abbastanza di leggende, profezie e sciocchezze simili...}{}{112}{}{}
+{749}{Ancora una o due cose...}{}{5}{}{400}{}
+{750}{E:}{}{5}{}{0}{}
+{752}{Kerghan? Vediamo. A parte il fatto che è uno degli esseri più malvagi mai banditi dalla faccia di Arcanum, non posso dire di sapere granché sul suo conto. Ti aspettavi forse che fossi in buoni rapporti con lui? CHE RAZZA DI DOMANDA STUPIDA È MAI QUESTA?}{Kerghan? Vediamo. A parte il fatto che è uno degli esseri più malvagi mai banditi dalla faccia di Arcanum, non posso dire di sapere granché sul suo conto. Ti aspettavi forse che fossi in buoni rapporti con lui? CHE RAZZA DI DOMANDA STUPIDA È MAI QUESTA?}{}{113}{}{}
+{753}{Ancora una o due cose...}{}{5}{}{400}{}
+{754}{E:}{}{5}{}{0}{}
+{756}{Che fare adesso? Il gioco è finito! Andate a casa! Spegnete il maledetto computer! Cominciate a risparmiare soldi per Arcanum 2!}{Che fare adesso? Il gioco è finito! Andate a casa! Spegnete il maledetto computer! Cominciate a risparmiare soldi per Arcanum 2!}{}{114}{}{}
+{757}{Ancora una o due cose...}{}{5}{}{400}{}
+{758}{E:}{}{5}{}{0}{}
+{800}{Beh, se non è il forestiero errante. Cosa vuoi da me?}{Beh, se non è il forestiero errante. Cosa vuoi da me?}{}{75}{}{}
+{801}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa 6616}{544}{}
+{802}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, gf1022 0, ss 2}{559}{jo 0 530}
+{803}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, gf1022 1, gf2367 0, ss 2}{629}{}
+{804}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, ss -1}{559}{jo 0 530}
+{805}{Mi chiedevo se forse ti andrebbe di unirti di nuovo a me, Magnus...}{}{5}{pa -6616, gf1022 1, gf2367 1, ss 2}{559}{jo 0 530}
+{806}{Sembri arrabbiato con me, Magnus. C'è qualcosa che posso fare per te?}{}{5}{re -20}{490}{}
+{807}{E:}{}{5}{}{0}{}
+{1000}{Come ti osi parlare di trattati con queste creature? Ignorerai i crimini che hanno commesso contro il mio popolo? L'amicizia che ti ho offerto significa forse qualcosa?}{Come ti osi parlare di trattati con queste creature? Ignorerai i crimini che hanno commesso contro il mio popolo? L'amicizia che ti ho offerto significa forse qualcosa?}{}{115}{}{}
+{1001}{Magnus, ti prego... riflettiamoci bene...}{}{5}{}{1003}{}
+{1002}{Certo! Perdona una debolezza momentanea, Magnus. All'attacco!}{}{5}{}{-19}{}
+{1003}{Va bene. Se devo farlo, combatterò contro di loro, anche da solo. Ma ti chiedo un'ultima volta... ti prego! Unisciti a me contro questi mostri e aiutami ad an vendicare il mio popolo! Abbiamo combattuto insieme come fratelli, come amici! Ho sanguinato con te! Non voltarmi le spalle adesso!}{Va bene. Se devo farlo, combatterò contro di loro, anche da solo. Ma ti chiedo un'ultima volta... ti prego! Unisciti a me contro questi mostri e aiutami ad an vendicare il mio popolo! Abbiamo combattuto insieme come fratelli, come amici! Ho sanguinato con te! Non voltarmi le spalle adesso!}{}{116}{}{}
+{1004}{Mi dispiace davvero molto, Magnus. Ho già preso la mia decisione.}{}{5}{}{-13}{fp, rp 1075}
+{1005}{Hai ragione! A cosa stavo pensando? All'attacco!}{}{5}{}{-19}{fp}
+{1007}{Guarda! È un antico luogo di sepoltura nanico!}{Guarda! È un antico luogo di sepoltura nanico!}{}{117}{}{}
+{1008}{Non posso credere a ciò che è stato fatto qui! È una parodia!}{Non posso credere a ciò che è stato fatto qui! È una parodia!}{}{118}{}{}
+{1009}{Dei! Stanno usando zombie nanici per compiere questo lavoro macabro! Questa è davvero la mia gente perduta, e il loro luogo di riposo è stato profanato!}{Dei! Stanno usando zombie nanici per compiere questo lavoro macabro! Questa è davvero la mia gente perduta, e il loro luogo di riposo è stato profanato!}{}{119}{}{}
+{1010}{Magnus... ne sei sicuro? Questi nani hanno un aspetto strano...}{}{1}{pa -6409}{1013}{}
+{1011}{Magnus... ne sei sicuro? Questi nani hanno un aspetto strano...}{}{1}{pa 6409}{-25}{}
+{1013}{Strani? Certo che sembrano strani! Sono stati riportati in vita dai morti per lavorare come manovali privi di mente! Sembreresti strano anche tu, se qualcuno ti facesse lo stesso! Quando scoprirò chi è il responsabile, ci sarà un prezzo da pagare...}{Strani? Certo che sembrano strani! Sono stati riportati in vita dai morti per lavorare come manovali privi di mente! Sembreresti strano anche tu, se qualcuno ti facesse lo stesso! Quando scoprirò chi è il responsabile, ci sarà un prezzo da pagare...}{}{120}{}{}
+{1014}{Scopriamo prima cosa sta succedendo qui...}{}{1}{}{}{fl 1017}
+{1015}{Sono con te, Magnus. Bisogna fare qualcosa...}{}{1}{}{}{fl 1018}
+{1017}{Fa' come credi. Io farò ciò che ritengo necessario.}{Fa' come credi. Io farò ciò che ritengo necessario.}{}{121}{}{}
+{1018}{Bene! Allora posso contare su di te per combattere al mio fianco...}{Bene! Allora posso contare su di te per combattere al mio fianco...}{}{122}{}{}
+{1020}{Cosa? Chi sei tu per giudicare la lavorazione della pietra nanica? Non sei nemmeno un nano! E sei anche maledettamente stupido! I nani primitivi... bah!}{Cosa? Chi sei tu per giudicare la lavorazione della pietra nanica? Non sei nemmeno un nano! E sei anche maledettamente stupido! I nani primitivi... bah!}{}{123}{}{}
+{1021}{Non preoccuparti, Magnus. Porremo rimedio a questo torto...}{}{1}{}{}{fl 1018}
+{1022}{Non so, Magnus... c'è qualcosa di strano in loro...}{}{1}{}{1013}{}
+{1023}{Sono stanco di queste chiacchiere. Tenete occhi e orecchie ben aperti, entrambi...}{}{1}{}{0}{}
+{1024}{}{}{}{}{}{}
+{1025}{}{}{}{}{}{}
+{1026}{}{}{}{}{}{}

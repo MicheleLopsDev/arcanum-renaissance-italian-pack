@@ -1,0 +1,48 @@
+{1}{}{Salve...}{}{}{}{}
+{2}{Signor Franklin?}{}{5}{lf1 0}{19}{}
+{3}{Signor Franklin?}{}{-4}{lf1 0}{19}{}
+{4}{Signor Franklin?}{}{5}{lf2 1, lf3 0}{41}{}
+{5}{Signor Franklin?}{}{-4}{lf2 1, lf3 0}{41}{}
+{6}{Signor Franklin?}{}{5}{lf3 1}{45}{}
+{7}{Signor Franklin?}{}{-4}{lf3 1}{45}{}
+{8}{E:}{}{1}{}{0}{}
+{9}{Signor Franklin?}{}{5}{QU1129 3}{49}{}
+{10}{Signor Franklin?}{}{-4}{QU1129 3}{49}{}
+{19}{}{Ooooo! Sei tu la ragazza di Lil? [si inumidisce le labbra con la lingua]}{}{}{}{}
+{20}{Uh... sì.}{}{5}{QU1129 2}{25}{}
+{21}{Sì, lo sono.}{}{5}{QU1129 2}{25}{}
+{22}{Sì... sono io.}{}{-4}{QU1129 2}{25}{}
+{23}{}{}{}{}{}{}
+{24}{}{Nooo! Aiuto! Aiuto!}{}{}{}{}
+{25}{}{Oh cielo! Che meraviglia! Che meraviglia! Lil ha fatto un lavoro magnifico stavolta. Ci divertiremo tantissimo insieme! [si sfrega i palmi grandi e ruvidi]}{}{}{}{re 75, lf1 1}
+{26}{Ehm... Sì. Vogliamo cominciare?}{}{5}{}{33}{}
+{27}{Ne sono certa...}{}{5}{}{33}{}
+{28}{Ehm... un momento...}{}{5}{}{36}{}
+{29}{Ehm... Sì. Dai... Noi inizia.}{}{-4}{}{33}{}
+{30}{Sì, noi farà...}{}{-4}{}{33}{}
+{31}{Ehm... aspe' un minuto...}{}{-4}{}{36}{}
+{32}{}{}{}{}{}{}
+{33}{}{Ahh... e così impaziente! ...Sì. Cominciamo. Prego... togliti i vestiti, mia bella.}{}{}{}{}
+{34}{Sì, signor Franklin. [cominci a toglierti i vestiti davanti a lui]}{}{1}{}{-5}{QU1129 3}
+{35}{Ehm... d'accordo, signor Franklin. [cominci a toglierti i vestiti davanti a lui]}{}{1}{}{-5}{QU1129 3}
+{36}{}{Che c'è?}{}{}{}{re 75}
+{37}{Ehm... non importa. Vogliamo cominciare?}{}{5}{}{33}{}
+{38}{Ehm... Non posso farlo, mi dispiace...}{}{5}{}{0}{lf2 1}
+{39}{Ehm... mmh... Dai... Noi inizia.}{}{-4}{}{33}{}
+{40}{Ehm... Io no fare questo. Io dispiace.}{}{-4}{}{0}{lf2 1}
+{41}{}{Dunque sei tornata, eh? Sei preparata stavolta?}{}{}{}{}
+{42}{Lo sono. Cominciamo.}{}{5}{}{33}{}
+{43}{Sì. Dai... Noi inizia.}{}{-4}{}{33}{}
+{44}{F:}{}{1}{}{0}{lf3 1}
+{45}{}{Sparisci dalla mia vista, sgualdrina. Non ho bisogno delle tue pagliacciate! Informerò senz'altro Lil del tuo comportamento, puoi starne certa!}{}{}{}{}
+{46}{Non osare parlarmi in quel modo, pervertito! Te la farò pagare!}{}{5}{}{}{co, fl 24}
+{47}{Tu no cattivo con me! Io ti prendo!}{}{-4}{}{}{co, fl 24}
+{48}{E:}{}{1}{}{0}{}
+{49}{}{[sospirando soddisfatto] Basta così, ragazzina. Tre volte bastano per qualsiasi uomo! Hai risvegliato una vera belva in me. Torna pure da Lil. Hai fatto un lavoro eccellente. Addio.}{}{}{}{}
+{50}{Ehm, sì, signore. Arrivederci.}{}{5}{}{0}{}
+{51}{Ehm... Sì. Ciao-ciao.}{}{-4}{}{0}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Ugh! Sei un maiale! Me ne vado sì... a farmi un bagno!}{}{5}{}{55}{}
+{54}{Ugh! Tu sei maiale! Io vado... a fare bagno!}{}{-4}{}{55}{}
+{55}{}{[facendo cenno con la mano di andarsene] No... Basta con i tuoi capricci provocanti. Sono stanco. Addio.}{}{}{}{}
+{56}{Augh! [esci furiosamente dalla stanza]}{}{1}{}{0}{}

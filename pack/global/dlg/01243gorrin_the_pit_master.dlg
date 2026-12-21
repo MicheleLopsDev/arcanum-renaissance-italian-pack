@@ -1,0 +1,110 @@
+{1}{[Il vecchio davanti a te è magro e segnato da cicatrici.] Attento a dove metti i piedi, ragazzo. Questo non è posto per chi non ha spina dorsale. Forse faresti meglio ad andartene...}{[Il vecchio davanti a te è magro e segnato da cicatrici.] Attenta a dove metti i piedi, ragazza. Questo non è posto per chi non ha spina dorsale. Forse faresti meglio ad andartene...}{}{}{}{}
+{2}{Davvero? E chi sareste voi per pensarlo?}{}{5}{}{10}{lf2 1}
+{3}{Non vorrei essere d'incomodo. Potrei chiedere chi siete?}{}{5}{}{15}{}
+{4}{Uh... chi tu, vecchio?}{}{-4}{}{20}{lf2 1}
+{10}{[Ti osserva in silenzio, poi scoppia a sorridere.] Questo è lo spirito giusto, ragazzo. Forse hai davvero un po' di fegato! Mi chiamano Gorrin, maestro della Fossa. Cosa ci fai qui?}{[Ti osserva in silenzio, poi scoppia a sorridere.] Questo è lo spirito giusto, ragazza! Forse hai davvero un po' di fegato! Mi chiamano Gorrin, maestro della Fossa. Cosa ci fai qui?}{}{}{}{}
+{11}{Do solo un'occhiata in giro, Gorrin. Cos'è questa "fossa"?}{}{5}{}{39}{}
+{12}{E:}{}{5}{}{0}{}
+{15}{[Ride di te.] No, non puoi. Le tue maniere da damigella non ti porteranno nulla qui intorno, pappamolle. Ti consiglio di trovare un altro posto dove fare la figura dello sciocco. [Ti volta le spalle.]}{[Ride di te.] No, non puoi. Le tue maniere da damigella non ti porteranno nulla qui intorno, pappamolle. Ti consiglio di trovare un altro posto dove fare la figura dello sciocco. [Ti volta le spalle.]}{}{}{}{}
+{16}{La mia pazienza sta per finire, vecchio. Voglio sapere chi sei.}{}{5}{}{10}{lf2 1}
+{17}{Vi chiedo scusa. Prendo congedo da voi...}{}{5}{}{}{lf1 1, fl 25}
+{20}{Sangue e cenere! Uno scemo! Nemmeno il vecchio Gorrin ha il cuore di sputarti in un occhio. Cosa vuoi?}{Sangue e cenere! Uno scemo! Nemmeno il vecchio Gorrin ha il cuore di sputarti in un occhio. Cosa vuoi?}{}{}{}{}
+{21}{Cosa questo posto, Gorun?}{}{-4}{}{39}{}
+{22}{E:}{}{-4}{}{0}{}
+{25}{Fallo pure. E non tornare da queste parti finché non avrai le palle di smetterla di comportarti come un nobile spocchioso.}{Fallo pure. E non tornare da queste parti finché non avrai le palle di smetterla di comportarti come un nobile spocchioso.}{}{}{}{}
+{27}{Ah! Ma guarda chi c'è, il pappamolle smidollato. Non ti avevo detto di non farti più vedere da queste parti, ragazzo? Rischi di scompigliarti i bei capelli...}{Ah! Ma guarda chi c'è, la pappamolle smidollata. Non ti avevo detto di non farti più vedere da queste parti, ragazza? Rischi di scompigliarti i bei capelli...}{}{}{}{}
+{28}{Le vostre provocazioni mi stancano, vecchio. Vi suggerisco di smetterla. Subito.}{}{5}{}{10}{lf2 1, lf1 0}
+{29}{Ancora... perdonami. Tolgo il disturbo...}{}{-4}{}{}{lf1 1, fl 328}
+{32}{Salve, ragazzo. Cosa ti riporta da queste parti?}{Salve, ragazza. Cosa ti riporta da queste parti?}{}{}{}{}
+{33}{K:}{}{1}{}{44}{}
+{34}{E:}{}{1}{}{0}{}
+{39}{Questa qui è la Fossa, ragazzo. Se c'è un problema tra due prigionieri qui sull'isola, di solito si risolve qui. Qui, oppure ci pensa Thorvald Due Pietre. Gli uomini scommettono parecchio sui risultati, e ci sono alcuni uomini e donne che si guadagnano da vivere sull'isola combattendo qui tutto il tempo...}{Questa qui è la Fossa, ragazza. Se c'è un problema tra due prigionieri qui sull'isola, di solito si risolve qui. Qui, oppure ci pensa Thorvald Due Pietre. Gli uomini scommettono parecchio sui risultati, e ci sono alcuni uomini e donne che si guadagnano da vivere sull'isola combattendo qui tutto il tempo...}{}{}{}{}
+{40}{K:}{}{1}{}{44}{}
+{41}{E:}{}{1}{}{0}{}
+{44}{Cos'è che hai bisogno di sapere, ragazzo?}{Cos'è che hai bisogno di sapere, ragazza?}{}{}{}{}
+{45}{Cerco un addestramento da esperto in Mischia, Gorrin...}{}{5}{lf6 1, tr 2 -1}{155}{et 2 129}
+{46}{Cosa fate qui, Gorrin?}{}{5}{lf3 0}{85}{}
+{47}{Sto cercando dei nani... con chi potrei parlare al riguardo?}{}{5}{lf3 0, gf2727 0}{90}{}
+{48}{Chi è Thorvald Due Pietre?}{}{5}{lf3 0, gf2727 0}{60}{}
+{49}{Come si organizza un combattimento?}{}{5}{gf1060 0, lf5 0, lf3 0}{69}{}
+{50}{Sono qui per organizzare un combattimento...}{}{5}{gf1060 1, lf5 0, lf3 0}{75}{}
+{51}{Sono pronto a combattere ora, Gorrin.}{}{5}{lf5 1, lf3 0}{80}{}
+{52}{Tu allena me per essere es-s-p-perto in Mi-skia, Gorun...?}{}{-4}{lf6 1, tr 2 -1}{155}{et 2 129}
+{53}{Cosa tu fai, Gorun? Combatti?}{}{-4}{lf3 0}{85}{}
+{54}{Io cerca nani. Tu visto nani, Gorun?}{}{-4}{lf3 0, gf2727 0}{90}{}
+{55}{Chi Th-h-orva-ald Cacca Ossa?}{}{-4}{lf3 0, gf2727 0}{60}{}
+{56}{Io vuole combattere!}{}{-4}{gf1060 0, lf5 0, lf3 0}{69}{}
+{57}{Io può combattere ora!}{}{-4}{gf1060 1, lf5 0, lf3 0}{75}{}
+{58}{Io combatto in fossa ora, Gorun!}{}{-4}{lf5 1, lf3 0}{80}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Thorvald Due Pietre? È lui che comanda su quest'isola. Un piccolo nano duro... è qui da più tempo di chiunque altro di noi, e nessuno mette in dubbio quello che dice. Ha un grosso mezzogre chiamato Ogdin Pugni Grossi per assicurarsi che resti così.}{Thorvald Due Pietre? È lui che comanda su quest'isola. Un piccolo nano duro... è qui da più tempo di chiunque altro di noi, e nessuno mette in dubbio quello che dice. Ha un grosso mezzogre chiamato Ogdin Pugni Grossi per assicurarsi che resti così.}{}{}{}{}
+{61}{K:}{}{1}{}{44}{}
+{62}{E:}{}{1}{}{0}{}
+{69}{Vuoi tentare la fortuna nella Fossa, eh ragazzo? Ogdin Pugni Grossi è l'uomo con cui parlare per questo. È il vice di Thorvald, e Thorvald è l'uomo che decide le cose da queste parti. Ti avverto, ragazzo... non entrare nella Fossa a meno che tu non sia disposto a uscirne portato via di peso. Capisci cosa sto dicendo?}{Vuoi tentare la fortuna nella Fossa, eh ragazza? Ogdin Pugni Grossi è l'uomo con cui parlare per questo. È il vice di Thorvald, e Thorvald è l'uomo che decide le cose da queste parti. Ti avverto, ragazza... non entrare nella Fossa a meno che tu non sia disposta a uscirne portata via di peso. Capisci cosa sto dicendo?}{}{}{}{}
+{70}{Chiaramente. Ne parlerò con Ogdin. Ancora qualche domanda...}{}{5}{}{44}{}
+{72}{Va bene! Io parla con Oggin! Altre domande!}{}{-4}{}{44}{}
+{73}{E:}{}{1}{}{0}{}
+{75}{Davvero, adesso? Ogdin ti ha mandato qui a combattere, ragazzo? Non so se significhi che gli stai simpatico o che ti odia! [Il vecchio ride di cuore.] Non importa... vedremo presto di che pasta sei fatto! Combatterai con quello che hai addosso. A parte questo, non ci sono regole. Solo uno esce vivo dalla Fossa, ragazzo. Sei pronto a combattere?}{Davvero, adesso? Ogdin ti ha mandato qui a combattere, ragazza? Non so se significhi che gli stai simpatica o che ti odia! [Il vecchio ride di cuore.] Non importa... vedremo presto di che pasta sei fatta! Combatterai con quello che hai addosso. A parte questo, non ci sono regole. Solo uno esce vivo dalla Fossa, signorina. Sei pronta a combattere?}{}{}{}{}
+{76}{Me ne ricorderò, Gorrin. Sono pronto... mandami dentro...}{}{5}{}{-23}{}
+{77}{K:}{}{5}{}{0}{lf5 1}
+{78}{Va bene Gorun! Manda me dentro a combattere...}{}{-4}{}{-23}{}
+{79}{K:}{}{-4}{}{0}{lf5 1}
+{80}{Va bene allora, ragazzo. Ti mando subito dentro... Buona fortuna... ne avrai bisogno là dentro...}{Va bene allora, ragazza. Passa pure da questa porta dietro di me. Buona fortuna... ne avrai bisogno là dentro...}{}{}{}{}
+{81}{Sono pronto...}{}{5}{}{-23}{}
+{82}{VAI! COMBATTI!}{}{-4}{}{-23}{}
+{85}{Io? Sono il maestro di questa fossa... molti anni fa ero un combattente. Supervisiono tutti gli incontri, mi assicuro che non entri nessuno che non dovrebbe esserci. Sono fedele a Thorvald da molto tempo, e lui si prende cura dei suoi...}{Io? Sono il maestro di questa fossa... molti anni fa ero un combattente. Supervisiono tutti gli incontri, mi assicuro che non entri nessuno che non dovrebbe esserci. Sono fedele a Thorvald da molto tempo, e lui si prende cura dei suoi...}{}{}{}{lf6 1}
+{86}{Quindi, un tempo combattevate. Sto cercando un addestramento da esperto in Mischia...}{}{5}{lf6 1, tr 2 -1}{155}{et 2 129}
+{87}{Tu sai combattere? Tu allena me per essere es-s-p-perto in Mi-skia...?}{}{-4}{lf6 1, tr 2 -1}{155}{et 2 129}
+{88}{K:}{}{1}{}{44}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{Nani? L'unico nano da queste parti è Thorvald Due Pietre. E anche se ce ne fossero altri, il vecchio Thorvald sarebbe l'unico che conta...}{Nani? L'unico nano da queste parti è Thorvald Due Pietre. E anche se ce ne fossero altri, il vecchio Thorvald sarebbe l'unico che conta...}{}{}{}{}
+{91}{K:}{}{1}{}{44}{}
+{92}{E:}{}{1}{}{0}{}
+{96}{Congratulazioni, ragazzo! Borag era uno dei nostri combattenti più tosti... te la sei cavata bene là dentro. Vai subito a parlare con Thorvald?}{Congratulazioni, ragazza! Borag era uno dei nostri combattenti più tosti... te la sei cavata bene là dentro. Vai subito a parlare con Thorvald?}{}{}{}{}
+{97}{Non ci sono veri combattenti da queste parti, Gorrin?}{}{5}{}{105}{}
+{98}{Sì. Buona giornata a voi, Gorrin...}{}{5}{}{}{lf4 1, fl 103}
+{99}{Io vuole combattere ancora!}{}{-4}{}{105}{}
+{100}{Io vado ora, Gorun! Ciao-ciao!}{}{-4}{}{}{lf4 1, fl 103}
+{103}{È un peccato... non vedevamo un combattente come te da molto tempo. Torna quando vuoi!}{È un peccato... non vedevamo un combattente come te da molto tempo. Torna quando vuoi!}{}{}{}{}
+{105}{AH! Sei un vero cane da fossa, se mai ne ho visto uno! Torna dentro! Ci sarà un altro combattente ad aspettarti...}{AH! Sei un vero cane da fossa, se mai ne ho visto uno! Torna dentro! Ci sarà un altro combattente ad aspettarti...}{}{}{}{}
+{106}{Lo farò...}{}{5}{}{-23}{}
+{107}{Capito!}{}{-4}{}{-23}{}
+{109}{Hai vinto di nuovo! Cerchi di mettere ancora alla prova il tuo valore?}{Hai vinto di nuovo! Cerchi di mettere ancora alla prova il tuo valore?}{}{}{}{}
+{110}{Certamente... se avete dei combattenti disposti a sfidarmi...}{}{5}{}{105}{}
+{112}{Sì! Combattere! Combattere!}{}{-4}{}{105}{}
+{113}{E:}{}{1}{}{}{lf4 1, fl 103}
+{114}{Non ho mai visto niente del genere! Sei un cane rabbioso, un folle! La fossa non ha mai visto un combattente più temibile!}{Non ho mai visto niente del genere! Sei un cane rabbioso, un folle! La fossa non ha mai visto un combattente più temibile!}{}{}{}{}
+{115}{Chi è il prossimo, Gorrin?}{}{5}{}{119}{}
+{116}{Altra lotta! Altra lotta!}{}{-4}{}{119}{}
+{119}{Nessuno sarebbe così folle da affrontarti, ragazzo. Hai battuto tutti i nostri migliori. Direi che questo fa di te il campione. Credo proprio che gli uomini qui fuori si terranno alla larga dalla tua strada...}{Nessuno sarebbe così folle da affrontarti, ragazza. Hai battuto tutti i nostri migliori. Direi che questo fa di te la campionessa. Credo proprio che gli uomini qui fuori si terranno alla larga dalla tua strada...}{}{}{}{rp 1042}
+{120}{K:}{}{1}{}{44}{lf3 1}
+{121}{E fanno bene. Buona giornata, Gorrin.}{}{5}{}{0}{lf3 1}
+{122}{Va bene, Gorun! Io combatte meglio di tutti! Ciao-ciao!}{}{-4}{}{0}{lf3 1}
+{123}{È tornato! Cerchi altri combattimenti, ragazzo?}{È tornata! Cerchi altri combattimenti, ragazza?}{}{}{}{}
+{124}{Certamente, Gorrin. Se riesci a trovare qualcuno all'altezza...}{}{5}{}{105}{lf4 0}
+{125}{Sì! Combattere! Combattere!}{}{-4}{}{105}{lf4 0}
+{126}{Cerco un addestramento da esperto in Mischia, Gorrin...}{}{5}{lf6 1, tr 2 -1,}{155}{et 2 129}
+{127}{Tu allena me per essere es-s-p-perto in Mi-skia, Gorun...?}{}{-4}{lf6 1, tr 2 -1,}{155}{et 2 129}
+{128}{E:}{}{1}{}{0}{}
+{129}{Certo, ragazzo. So come cavarmela in uno scontro. Naturalmente, ti costerà 500 monete d'oro. Non c'è niente di gratis sull'Isola della Disperazione...}{Certo, ragazza. So come cavarmela in uno scontro. Naturalmente, ti costerà 500 monete d'oro. Non c'è niente di gratis sull'Isola della Disperazione...}{}{}{}{}
+{130}{Certamente. Ecco i soldi... [Glieli dai.]}{}{5}{$$500}{138}{$$-500}
+{131}{Capisco. Forse tornerò più tardi. Ma ancora qualche domanda...}{}{5}{$$500}{44}{}
+{132}{Non ho i soldi al momento...}{}{5}{$$-499}{147}{}
+{133}{Sì! Ecco soldi...! [Glieli dai.]}{}{-4}{$$500}{138}{$$-500}
+{134}{Uh... forse dopo. Io ho altre domande!}{}{-4}{$$500}{44}{}
+{135}{Io no ha soldi ora...}{}{-4}{$$-499}{147}{}
+{136}{E:}{}{1}{}{0}{}
+{138}{Allora, quando stai per combattere, devi metterti esattamente così... NO! Tieni gli occhi su di me... bene. Ecco fatto! Stai diventando un vero combattente, ragazzo...}{Allora, quando stai per combattere, devi metterti esattamente così... NO! Tieni gli occhi su di me... bene. Ecco fatto! Stai diventando una vera combattente, ragazza...}{}{}{}{tr 2 2, rq2179}
+{139}{Ditemi... chi è il Maestro di Mischia?}{}{5}{}{142}{}
+{140}{Uh... chi maestro in Mi-skia?}{}{-4}{}{142}{}
+{142}{Non ne sono sicuro, ragazzo. Sono qui fuori da molto tempo. Potrebbe chiamarsi Sir Garrick Stout... e sono quasi certo che vivesse a Dernholm. Te lo segno sulla mappa, se non sai già dov'è. [Lo fa.] Potresti iniziare a cercare lì...}{Non ne sono sicuro, ragazza. Sono qui fuori da molto tempo. Potrebbe chiamarsi Sir Garrick Stout... e sono quasi certo che vivesse a Dernholm. Te lo segno sulla mappa, se non sai già dov'è. [Lo fa.] Potresti iniziare a cercare lì...}{}{}{}{ru 2164, mm 5}
+{143}{Grazie, Gorrin. Qualche altra domanda?}{}{5}{}{44}{}
+{144}{Va bene, Gorun! Altre domande?}{}{-4}{}{44}{}
+{145}{E:}{}{1}{}{0}{}
+{147}{Beh, non diventerai nessun esperto finché non porti quei soldi, ragazzo...}{Beh, non diventerai nessuna esperta finché non porti quei soldi, ragazza...}{}{}{}{}
+{148}{K:}{}{1}{}{44}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{[Gorrin guarda dietro di te.] Oh... non te l'avevo detto. Nella Fossa ci vai da solo, ragazzo... non puoi portarti i tuoi amici là sotto. Dovranno aspettare finché non avrai finito di combattere. Torna quando sei pronto...}{[Gorrin guarda dietro di te.] Oh... non te l'avevo detto. Nella Fossa ci vai da solo, ragazzo... non puoi portarti i tuoi amici là sotto. Dovranno aspettare finché non avrai finito di combattere. Torna quando sei pronto...}{}{}{}{}
+{151}{E:}{}{1}{}{0}{}
+{155}{Ti serviva qualcos'altro, ragazzo?}{Ti serviva qualcos'altro, ragazzo?}{}{}{}{}
+{156}{E:}{}{1}{}{0}{}

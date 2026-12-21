@@ -1,0 +1,100 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. Potrei chiedervi il vostro nome?}{}{5}{me 0, re 41}{27}{}
+{3}{Salute, signor Winde. Avete un momento?}{}{5}{me 1, re 41}{74}{}
+{4}{Signore! Perché mi state insultando?!}{}{5}{me 0, re -40}{11}{}
+{5}{Signor Winde! Perché parole tanto dure?}{}{5}{me 1, re -40}{11}{}
+{6}{E:}{}{5}{}{0}{}
+{7}{Ciao! Chi essere tu?}{}{-4}{me 0}{27}{}
+{8}{Ehi Wind! Tu parla con me...?}{}{-4}{me 1}{74}{}
+{9}{E:}{}{-4}{}{0}{}
+{11}{Sono davvero spiacente, signore, ma non posso ignorare le vostre evidenti inferiorità. Temo che preferirei semplicemente non avere nulla a che fare con voi...}{Sono davvero spiacente, signora, ma non posso ignorare le vostre evidenti inferiorità. Temo che preferirei semplicemente non avere nulla a che fare con voi...}{}{}{}{}
+{12}{Forse potremmo venirci incontro a metà strada? Vorrei provarci...}{}{5}{me 0}{23}{re +10}
+{13}{Signor Winde! Avrei pensato che avessimo già risolto le nostre divergenze...}{}{5}{me 1}{23}{re +10}
+{14}{Te le stai cercando, elfo...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{Davvero, straniero? È davvero increscioso che la pensiate così. [Si mette in guardia di fronte a voi.] Non sono un guerrafondaio, ma verserò il vostro sangue, se necessario...}{Davvero, straniero? È davvero increscioso che la pensiate così. [Si mette in guardia di fronte a voi.] Non sono un guerrafondaio, ma verserò il vostro sangue, se necessario...}{}{}{}{}
+{17}{Non occorre arrivare a tanto. Vi prego, perdonate il mio sfogo...}{}{5}{}{23}{re +10}
+{18}{Mi divertirò moltissimo a impartirvi questa lezione...}{}{5}{ra -3}{}{co, fl 21}
+{19}{Mi vergogno persino che condividiamo lo stesso sangue, codardo...}{}{5}{ra 3}{}{co, fl 21}
+{20}{E:}{}{5}{}{0}{}
+{21}{Molto bene. Te la sei cercata...}{Molto bene. Te la sei cercata...}{}{}{}{}
+{23}{[L'elfo fa un passo indietro, inchinandosi leggermente.] Perdonami anche tu. Forse possiamo parlare come persone civili... [Sorride.]}{[L'elfo fa un passo indietro, inchinandosi leggermente.] Perdonami anche tu. Forse possiamo parlare come persone civili... [Sorride.]}{}{}{}{}
+{24}{Lo vorrei davvero molto. E voi chi siete, signore?}{}{5}{me 0}{27}{re +5}
+{25}{Sembra magnifico, Winde. Posso disturbarvi per un momento?}{}{5}{me 1}{74}{}
+{26}{E:}{}{5}{}{0}{}
+{27}{Il mio nome è signor Winde, il maestro di caccia. È un piacere conoscervi. [Guarda il cielo: sembra alquanto distratto.]}{Il mio nome è signor Winde, il maestro di caccia. È un piacere conoscervi. [Guarda il cielo: sembra alquanto distratto.]}{}{}{}{}
+{28}{Il piacere è mio. Hai detto di essere il capo dei cacciatori?}{}{5}{}{33}{}
+{29}{E:}{}{5}{}{0}{}
+{30}{Ciao Wind! Che vuol dire... 'm-mae-stro di caccia'?}{}{-4}{}{33}{}
+{31}{E:}{}{-4}{}{0}{}
+{33}{Abbiamo un gruppo di cacciatori che fornisce cibo e altre provviste a Qintarra. Io ne sono il comandante...}{Abbiamo un gruppo di cacciatori che fornisce cibo e altre provviste a Qintarra. Io ne sono il comandante...}{}{}{}{}
+{34}{Capisco. Ci sono molti cacciatori qui a Qintarra?}{}{5}{}{40}{}
+{35}{E:}{}{5}{}{0}{}
+{36}{Uh... ok. Tanti cacciatori?}{}{-4}{}{40}{}
+{37}{E:}{}{-4}{}{0}{}
+{40}{No, siamo una piccola comunità qui... non abbiamo mai bisogno di più di tre o quattro cacciatori per volta. [Di nuovo, guarda verso l'alto.] Dite, sapreste per caso che ora è?}{No, siamo una piccola comunità qui... non abbiamo mai bisogno di più di tre o quattro cacciatori per volta. [Di nuovo, guarda verso l'alto.] Dite, sapreste per caso che ora è?}{}{}{}{}
+{41}{Certamente... [Glielo dici.]}{}{5}{}{50}{}
+{42}{Uh... tempo? Di che parli?}{}{-4}{}{50}{}
+{50}{[Ti ascolta distrattamente.] Sono molto preoccupato... c'è un cacciatore che è partito ieri e non è ancora tornato. Normalmente non me ne preoccuperei, ma stava cacciando nella foresta vicino alle Paludi Oscure. Ci sono cose strane in quelle paludi...}{[Ti ascolta distrattamente.] Sono molto preoccupato... c'è un cacciatore che è partito ieri e non è ancora tornato. Normalmente non me ne preoccuperei, ma stava cacciando nella foresta vicino alle Paludi Oscure. Ci sono cose strane in quelle paludi...}{}{}{}{}
+{51}{È preoccupante. Posso essere d'aiuto?}{}{5}{}{64}{re +5}
+{52}{K:}{}{5}{}{74}{}
+{53}{Forse io aiuta, Wind?}{}{-4}{}{114}{re +5}
+{54}{K:}{}{-4}{}{74}{}
+{64}{Lo faresti? Devo andare a un'altra caccia, ma potrei dirti dove stava cacciando e potresti recarti lì. Sono sicuro che non sia nulla, ma mi preoccupo per i miei cacciatori. Se potessi assicurarti che faccia ritorno a casa sano e salvo, potrei offrirti una cotta di maglia elfica...}{Lo faresti? Devo andare a un'altra caccia, ma potrei dirti dove stava cacciando e potresti recarti lì. Sono sicuro che non sia nulla, ma mi preoccupo per i miei cacciatori. Se potessi assicurarti che faccia ritorno a casa sano e salvo, potrei offrirti una cotta di maglia elfica...}{}{}{}{qu1079 1}
+{65}{Fatto...}{}{5}{}{70}{qu1079 2, gf2158 1}
+{66}{Forse. Ti auguro una buona giornata...}{}{5}{}{0}{}
+{67}{Certo! Io aiuta te, Wind!}{}{-4}{}{70}{qu1079 2, gf2158 1}
+{68}{Uh... noi parla dopo...}{}{-4}{}{0}{}
+{70}{Vi ringrazio davvero moltissimo. Posso segnare sulla vostra mappa la zona approssimativa in cui stava cacciando. [Lo fa.] Buona fortuna!}{Vi ringrazio davvero moltissimo. Posso segnare sulla vostra mappa la zona approssimativa in cui stava cacciando. [Lo fa.] Buona fortuna!}{}{}{}{mm 34}
+{71}{E:}{}{1}{}{0}{}
+{74}{Certamente. Come posso esservi utile...?}{Certamente. Come posso esservi utile...?}{}{}{}{}
+{76}{Potete addestrarmi per diventare un esperto nella Schivata, signor Winde?}{}{5}{tr 1 -1}{87}{et 1 117}
+{77}{Cosa fai da queste parti, signor Winde...?}{}{5}{qu1079 0, lf2 0}{33}{}
+{78}{Potrei riuscire ad aiutarvi a trovare il cacciatore elfico scomparso...}{}{5}{qu1079 1, lf2 0}{64}{}
+{79}{Non ho ancora trovato il cacciatore elfico scomparso...}{}{5}{qu1079 2, gf2741 0, lf2 0}{92}{}
+{80}{Ho trovato il cacciatore elfico scomparso...}{}{5}{qu1079 2, gf2741 1, gf2156 0, lf2 0}{97}{}
+{81}{Ho trovato il cacciatore elfico scomparso...}{}{5}{qu1079 2, gf2156 1, lf2 0}{100}{}
+{82}{Ho trovato il cacciatore elfico scomparso...}{}{5}{qu1079 6, lf2 0}{140}{}
+{83}{Uh... mi masi tu a divendare un es-s-perto di schivate, Wind?}{}{-4}{tr 1 -1}{87}{et 1 117}
+{84}{Che fai qui nella città sugli alberi, Wind?}{}{-4}{lf2 0}{33}{}
+{85}{E:}{}{1}{}{0}{}
+{87}{C'è altro?}{C'è altro?}{}{}{}{}
+{88}{K:}{}{1}{}{74}{}
+{89}{E:}{}{1}{}{0}{}
+{92}{Capisco. Spero che riusciate a trovare il tempo per indagare su questa faccenda...}{Capisco. Spero che riusciate a trovare il tempo per indagare su questa faccenda...}{}{}{}{}
+{93}{E:}{}{5}{}{0}{}
+{97}{Sì... è tornato qui e mi ha raccontato cosa è successo con i Bedokaan. Gli elfi di Qintarra ti sono debitori, amico. Ti prego... prendi l'armatura che ti avevo promesso come compenso per le tue valorose azioni. Addio, e buona fortuna...}{Sì... è tornato qui e mi ha raccontato cosa è successo con i Bedokaan. Gli elfi di Qintarra ti sono debitori, amico. Ti prego... prendi l'armatura che ti avevo promesso come compenso per le tue valorose azioni. Addio, e buona fortuna...}{}{}{}{qu1079 4, in -2813, lf2 1}
+{98}{E:}{}{5}{}{0}{}
+{100}{È strano... non è mai tornato qui. Sai per caso cosa gli sia successo?}{È strano... non è mai tornato qui. Sai per caso cosa gli sia successo?}{}{}{}{}
+{101}{No... io, ehm, pensavo stesse tornando qui...}{}{5}{}{104}{al -10}
+{102}{Purtroppo, il poveretto è morto...}{}{5}{}{107}{al +20}
+{104}{Temo che gli sia accaduto qualcosa di terribile. [Vi guarda con diffidenza.] Temo che non vi sarà alcun compenso a meno che non faccia ritorno. Spero vivamente che torni...}{Temo che gli sia accaduto qualcosa di terribile. [Vi guarda con diffidenza.] Temo che non vi sarà alcun compenso a meno che non faccia ritorno. Spero vivamente che torni...}{}{}{}{}
+{105}{E:}{}{5}{}{0}{}
+{107}{Capisco. [Il signor Winde appare molto rattristato.] Vi ringrazio per la vostra sincerità. Purtroppo non vi darò l'armatura, ma apprezzo la vostra franchezza in merito. Buona giornata, signore...}{Capisco. [Il signor Winde appare molto rattristato.] Vi ringrazio per la vostra sincerità. Purtroppo non vi darò l'armatura, ma apprezzo la vostra franchezza in merito. Buona giornata, signora...}{}{}{}{lf2 1}
+{108}{E:}{}{5}{}{0}{}
+{114}{Mi spiace, amico mio. Apprezzo l'offerta, ma non credo che abbiate le facoltà mentali per assumervi una simile responsabilità. Mi rincresce. Buona giornata...}{Mi spiace, amico mio. Apprezzo l'offerta, ma non credo che abbiate le facoltà mentali per assumervi una simile responsabilità. Mi rincresce. Buona giornata...}{}{}{}{}
+{115}{E:}{}{-4}{}{0}{}
+{117}{Ma certo! E mi pare proprio che tu abbia già un po' di addestramento. Un elfo capisce queste cose semplicemente da come qualcuno si muove, sai. Temo che il costo sia di 500 pezzi d'oro... la tradizione lo esige...}{Ma certo! E mi pare proprio che tu abbia già un po' di addestramento. Un elfo capisce queste cose semplicemente da come qualcuno si muove, sai. Temo che il costo sia di 500 pezzi d'oro... la tradizione lo esige...}{}{}{}{}
+{118}{Certamente. Ecco i soldi... [Glieli dai.]}{}{5}{$$500}{126}{ $$-500}
+{119}{Capisco. Forse tornerò più tardi. Ma ancora qualche domanda...}{}{5}{$$500}{74}{}
+{120}{Non ho i soldi al momento...}{}{5}{$$-499}{135}{}
+{121}{Sì! Ecco soldi...! [Glieli dai.]}{}{-4}{$$500}{126}{$$-500}
+{122}{Uh... forse dopo. Io ho altre domande!}{}{-4}{$$500}{74}{}
+{123}{Io no ha soldi ora...}{}{-4}{$$-499}{135}{}
+{124}{E:}{}{1}{}{0}{}
+{126}{Ah... vedete, queste sono le posizioni su cui dovete esercitarvi, proprio così... [Ve le mostra.] Ecco! Sembra che abbiate afferrato il concetto! Ben fatto...}{Ah... vedete, queste sono le posizioni su cui dovete esercitarvi, proprio così... [Ve le mostra.] Ecco! Sembra che abbiate afferrato il concetto! Ben fatto...}{}{}{}{tr 1 2, rq2178}
+{127}{Ditemi... chi è il Maestro di Schivata?}{}{5}{}{130}{}
+{128}{Uh... chi è il capo schiva-colpi?}{}{-4}{}{130}{}
+{130}{Beh, ovviamente non dovrei dirti esattamente chi sia, ma... [Si sporge più vicino a te.] Hai mai sentito parlare di Acquachiara, amico mio? Potrebbe essere un bel posto da visitare in questo periodo dell'anno. Cerca un uomo di nome Adkin Chambers...}{Beh, ovviamente non dovrei dirti esattamente chi sia, ma... [Si sporge più vicino a te.] Hai mai sentito parlare di Acquachiara, amico mio? Potrebbe essere un bel posto da visitare in questo periodo dell'anno. Cerca un uomo di nome Adkin Chambers...}{}{}{}{ru 2163}
+{131}{Grazie, signor Winde. Qualche altra domanda?}{}{5}{}{74}{}
+{132}{Va bene, Wind! Altre domande?}{}{-4}{}{74}{}
+{133}{E:}{}{1}{}{0}{}
+{135}{Beh, puoi tornare qui in qualsiasi momento una volta che avrai i soldi...}{Beh, puoi tornare qui in qualsiasi momento una volta che avrai i soldi...}{}{}{}{}
+{136}{K:}{}{1}{}{74}{}
+{137}{E:}{}{1}{}{0}{}
+{140}{L'hai fatto? Cosa gli è successo?}{L'hai fatto? Cosa gli è successo?}{}{}{}{}
+{141}{È stato... ehm... ucciso dai Bedokaan!}{}{1}{}{107}{al -20}
+{142}{Era già morto quando l'ho trovato...}{}{1}{}{107}{al -20}
+{143}{Ho tradito lui e i Bedokaan consegnandoli a un bracconiere. È stato piuttosto redditizio...}{}{1}{}{}{co, fl 150}
+{144}{E:}{}{1}{}{0}{}
+{150}{Cosa? Vendicherò la sua morte! Muori!}{Cosa? Vendicherò la sua morte! Muori!}{}{}{}{}

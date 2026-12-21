@@ -1,0 +1,43 @@
+{1}{Alt! Dichiarate il vostro scopo!}{Alt! Dichiarate il vostro scopo!}{}{}{}{}
+{2}{Cos'è questo posto?}{}{5}{}{7}{}
+{3}{Sono solo di passaggio. Vi porgo le mie scuse per l'interruzione.}{}{5}{gf2225 1}{37}{}
+{4}{E:}{}{5}{}{0}{}
+{5}{Dove sta 'sto posto?}{}{-4}{}{7}{}
+{6}{E:}{}{-4}{}{0}{}
+{7}{Questa è la prigione di massima sicurezza di Caladon. Qui risiedono i criminali più famigerati di Caladon. Ora sparite, prima che vi rendiamo uno dei nostri "ospiti"!}{Questa è la prigione di massima sicurezza di Caladon. Qui risiedono i criminali più famigerati di Caladon. Ora sparite, prima che vi rendiamo uno dei nostri "ospiti"!}{}{}{}{re -5}
+{8}{Ho sentito vociferare che teniate prigioniero qui JT Morgan.}{}{5}{tr14 1}{11}{}
+{9}{E:}{}{5}{}{0}{}
+{10}{E:}{}{-4}{}{0}{}
+{11}{Sì, il famigerato signor Morgan dimora effettivamente dietro queste porte.}{Sì, il famigerato signor Morgan dimora effettivamente dietro queste porte.}{}{}{}{}
+{12}{Scommetto che vi dà un bel daffare, con la sua abilità con le serrature e tutto il resto...}{}{5}{}{15}{}
+{13}{Posso entrare a dare un'occhiata? Non ho mai visto un vero criminale prima d'ora.}{}{5}{}{23}{}
+{14}{E:}{}{5}{}{0}{}
+{15}{Non proprio. Da quando si è preso la briga di introdursi nel palazzo reale, abbiamo aggiunto ampie misure di sicurezza per garantirgli una lunga permanenza. E poi, non può certo essere bravo come si dice. È stato catturato, no?}{Non proprio. Da quando si è preso la briga di introdursi nel palazzo reale, abbiamo aggiunto ampie misure di sicurezza per garantirgli una lunga permanenza. E poi, non può certo essere bravo come si dice. È stato catturato, no?}{}{}{}{}
+{16}{Quindi non temete che possa evadere?}{}{5}{}{19}{}
+{17}{E:}{}{5}{}{0}{}
+{18}{Nemico di Caladon! Nemico di Caladon! Morte al traditore!}{Nemico di Caladon! Nemico di Caladon! Morte al traditore!}{}{}{}{re-15}
+{19}{Niente affatto. Come ho già affermato, questa è la prigione di massima sicurezza di Caladon. È sorvegliata costantemente. Inoltre, la sua cella dispone del sistema di chiusura più robusto e intricato che abbia mai visto. L'inventore reale lo ha costruito appositamente per il signor Morgan.}{Niente affatto. Come ho già affermato, questa è la prigione di massima sicurezza di Caladon. È sorvegliata costantemente. Inoltre, la sua cella dispone del sistema di chiusura più robusto e intricato che abbia mai visto. L'inventore reale lo ha costruito appositamente per il signor Morgan.}{}{}{}{}
+{20}{Chi è quest'Inventore Reale? Mi piacerebbe conoscerlo.}{}{5}{}{39}{}
+{21}{Come si potrebbe fare per ottenere il permesso di vederlo?}{}{5}{}{23}{re -5}
+{22}{E:}{}{5}{}{0}{}
+{23}{Al signor Morgan non è consentito ricevere visite, per ordine del Re.}{Al signor Morgan non è consentito ricevere visite, per ordine del Re.}{}{}{}{}
+{24}{Nessuna visita di alcun tipo? Credo che farebbe impazzire chiunque.}{}{5}{}{26}{re -5}
+{25}{E:}{}{5}{}{0}{}
+{26}{Gli è concesso un solo visitatore. Sua madre, la signora Morgan, ha il permesso di vedere suo figlio a intervalli regolari per accertarsi del suo stato di salute.}{Gli è concesso un solo visitatore. Sua madre, la signora Morgan, ha il permesso di vedere suo figlio a intervalli regolari per accertarsi del suo stato di salute.}{}{}{}{}
+{27}{Ah.  Quindi vive qui vicino?}{}{5}{}{29}{}
+{28}{E:}{}{5}{}{0}{}
+{29}{Non lontano. La sua residenza si trova a Roseborough.}{Non lontano. La sua residenza si trova a Roseborough.}{}{}{}{gf2225 1}
+{30}{Bene. Credo che andrò a parlarle...}{}{5}{}{37}{re -10}
+{31}{Una storia davvero interessante.  Grazie per il tuo tempo.  Addio.}{}{5}{}{0}{}
+{32}{E:}{}{5}{}{0}{}
+{33}{Che affari avreste con lei? Osate forse simpatizzare con un nemico di Caladon!?!}{Che affari avreste con lei? Osate forse simpatizzare con un nemico di Caladon!?!}{}{}{}{}
+{34}{Ehm... No! No! Non è affatto così. Devo proprio andare. Arrivederci.}{}{5}{}{37}{}
+{35}{Che v'importa con chi parlo?}{}{5}{}{}{co, fl 18}
+{36}{E:}{}{5}{}{0}{}
+{37}{Meglio che lasci questo posto, straniero.  Non farmi più vedere la tua faccia qui.}{Meglio che lasci questo posto, straniero.  Non farmi più vedere la tua faccia qui.}{}{}{}{re -5}
+{38}{E:}{}{5}{}{0}{}
+{39}{Quell'uomo si chiama Daniel McPherson. È un maestro nella fabbricazione di trappole. Fa da consulente per la sicurezza del palazzo ed è solitamente molto occupato. Se vi interessate alla costruzione di trappole, potreste andare a trovare il signor McPherson. Come ho detto, ha catturato Morgan con una delle sue trappole. Ora Morgan è dietro le sbarre, rinchiuso lontano dal pubblico, e siamo tutti al sicuro da questa minaccia ladresca.}{Quell'uomo si chiama Daniel McPherson. È un maestro nella fabbricazione di trappole. Fa da consulente per la sicurezza del palazzo ed è solitamente molto occupato. Se vi interessate alla costruzione di trappole, potreste andare a trovare il signor McPherson. Come ho detto, ha catturato Morgan con una delle sue trappole. Ora Morgan è dietro le sbarre, rinchiuso lontano dal pubblico, e siamo tutti al sicuro da questa minaccia ladresca.}{}{}{}{}
+{40}{Morgan è in isolamento?}{}{5}{}{23}{}
+{41}{E:}{}{5}{}{0}{}
+{42}{}{}{}{}{}{}
+{43}{}{}{}{}{}{}

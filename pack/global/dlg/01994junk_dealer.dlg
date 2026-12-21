@@ -1,0 +1,72 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{B:}{}{1}{}{39}{}
+{3}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{4}{Che genere di merce trattate qui?}{}{5}{lf1 0}{47}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{lf1 0}{47}{}
+{6}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{7}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{8}{Potete addestrarmi come Esperto in riparazione?}{}{5}{tr12 -1}{39}{et12 63}
+{9}{Io volere essere Esper' in riparazione.}{}{-4}{tr12 -1}{39}{et12 63}
+{10}{E:}{}{1}{}{0}{}
+{11}{Ehi! Voi siete uno di quei potenti magi? ...Lo siete! Che onore conoscervi, signore! Cè qualcosa in cui posso aiutarvi oggi?}{Ehi! Voi siete una di quelle potenti maghe? ...Lo siete! Che onore conoscervi, signorina! C'è qualcosa in cui posso aiutarvi oggi?}{}{}{}{}
+{12}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{13}{Che genere di merce trattate qui?}{}{5}{lf1 0}{47}{}
+{14}{Uh... Che c'hai 'qui?}{}{-4}{lf1 0}{47}{}
+{15}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{16}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{17}{B:}{}{1}{}{39}{}
+{18}{Potete addestrarmi come Esperto in riparazione?}{}{5}{tr12 -1}{39}{et12 63}
+{19}{Io volere essere Esper' in riparazione.}{}{-4}{tr12 -1}{39}{et12 63}
+{20}{E:}{}{1}{}{0}{}
+{21}{Di nuovo qui? Beh! Devo avere roba migliore di quanto pensassi. Potrei dover alzare i prezzi con i miei clienti abituali, se continuate a presentarvi qui.}{Di nuovo qui? Beh! Devo avere roba migliore di quanto pensassi. Potrei dover alzare i prezzi con i miei clienti abituali, se continuate a presentarvi qui.}{}{}{}{}
+{22}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{23}{B:}{}{1}{}{39}{}
+{24}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{25}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{26}{Potete addestrarmi come Esperto in riparazione?}{}{5}{tr12 -1}{39}{et12 63}
+{27}{Io volere essere Esper' in riparazione.}{}{-4}{tr12 -1}{39}{et12 63}
+{28}{E:}{}{1}{}{0}{}
+{29}{Ehi! Voi siete uno di quei tizi tecnologi di cui sento parlare tutti! Incredibile! Non avrei mai pensato di vedere uno come voi "qui"... Comunque, cosa "posso" fare per voi?}{Ehi! Voi siete una di quelle signore tecnologe di cui sento parlare tutti! Incredibile! Non avrei mai pensato di vedere una come voi "qui"... Comunque, cosa "posso" fare per voi?}{}{}{}{}
+{30}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{31}{Che genere di merce trattate qui?}{}{5}{lf1 0}{47}{}
+{32}{Uh... Che c'hai 'qui?}{}{-4}{lf1 0}{47}{}
+{33}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{34}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{35}{B:}{}{1}{}{39}{}
+{36}{Potete addestrarmi come Esperto in riparazione?}{}{5}{tr12 -1}{39}{et12 63}
+{37}{Io volere essere Esper' in riparazione.}{}{-4}{tr12 -1}{39}{et12 63}
+{38}{E:}{}{1}{}{0}{}
+{39}{Posso procurarti qualcos'altro?}{Posso procurarti qualcos'altro?}{}{}{}{}
+{40}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{41}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{42}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{43}{B:}{}{1}{}{39}{}
+{44}{Potete addestrarmi come Esperto in riparazione?}{}{5}{tr12 -1}{39}{et12 63}
+{45}{Io volere essere Esper' in riparazione.}{}{-4}{tr12 -1}{39}{et12 63}
+{46}{E:}{}{1}{}{0}{}
+{47}{Oh... un po' di questo, un po' di quello. Niente di speciale. Un mucchio di cianfrusaglie. Naturalmente, molte sono arrugginite... Ma un po' di olio di gomito le pulirà come nuove, ne suppongo!}{Oh... un po' di questo, un po' di quello. Niente di speciale. Un mucchio di cianfrusaglie. Naturalmente, molte sono arrugginite... Ma un po' di olio di gomito le pulirà come nuove, ne suppongo!}{}{}{}{lf1 1}
+{48}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{49}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{50}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{51}{B:}{}{1}{}{39}{}
+{52}{Potete addestrarmi come Esperto in riparazione?}{}{5}{tr12 -1}{39}{et12 63}
+{53}{Io volere essere Esper' in riparazione.}{}{-4}{tr12 -1}{39}{et12 63}
+{54}{E:}{}{1}{}{0}{}
+{55}{Che volete?}{Che volete?}{}{}{}{}
+{56}{T:9, 12, 14, 15}{}{1}{}{39}{}
+{57}{B:}{}{1}{}{39}{}
+{58}{Potete ripararmi qualcosa?}{}{5}{}{0}{ri}
+{59}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{60}{Potete addestrarmi come Esperto in riparazione?}{}{5}{tr12 -1}{39}{et12 63}
+{61}{Io volere essere Esper' in riparazione.}{}{-4}{tr12 -1}{39}{et12 63}
+{62}{E:}{}{1}{}{0}{}
+{63}{Certo... Posso farlo. Però vi costerà... 500 monete. Le avete?}{Certo... Posso farlo. Però vi costerà... 500 monete. Le avete?}{}{}{}{}
+{64}{Sì. Eccolo.}{}{5}{$$500}{69}{}
+{65}{È un po' caro. Dovrò procurarmi altre monete.}{}{5}{$$-499}{39}{}
+{66}{Uh... sì. Ecco.}{}{-4}{$$500}{69}{}
+{67}{Ehm... Io prende' più monete.}{}{-4}{$$-499}{39}{}
+{68}{F:}{}{1}{}{0}{}
+{69}{Beh, è molto gentile da parte vostra, @pcname@. D'accordo. Ora siete un Esper' nel riparare roba. Divertitevi un po'! ...Ah già! Quasi dimenticavo... Se mai vorrete diventare un Maestr'o, andate a cercare Maxim. Ha una fabbrica vicino a Caladon. Beh, è tutto. Addio.}{Beh, è molto gentile da parte vostra, @pcname@. D'accordo. Ora siete un Esper' nel riparare roba. Divertitevi un po'! ...Ah già! Quasi dimenticavo... Se mai vorrete diventare un Maestr'o, andate a cercare Maxim. Ha una fabbrica vicino a Caladon. Beh, è tutto. Addio.}{}{}{}{$$-500, tr12 2, ru2171}
+{70}{Grazie.}{}{5}{}{39}{}
+{71}{Grazie.}{}{-4}{}{39}{}
+{72}{E:}{}{1}{}{0}{}

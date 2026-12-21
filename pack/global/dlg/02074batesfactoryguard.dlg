@@ -1,0 +1,16 @@
+{1}{Sì, che c'è?}{Sì, che c'è?}{}{}{}{}
+{2}{Sono qui per aiutare a fermare i sabotatori.}{}{5}{gf2438 1}{10}{lf1 1}
+{3}{Io ferma sabottori!}{}{-4}{gf2438 1}{25}{lf1 1}
+{9}{Niente. Buona giornata.}{}{5}{}{0}{}
+{10}{Bene. Noi teniamo sotto controllo le stanze anteriori, tu occupati del reparto produttivo laggiù.}{Bene. Noi teniamo sotto controllo le stanze anteriori, tu occupati del reparto produttivo laggiù.}{}{}{}{}
+{11}{C'è qualcosa che dovrei sapere per aiutarmi?}{}{5}{}{15}{}
+{15}{Stai solo all'erta. Non abbiamo idea di come riescano a entrare qui dentro. Verrebbe quasi da pensare che usino la magia, ma dovrebbero essere o estremamente stolti o dotati di un fegato fuori dal comune.}{Stai solo all'erta. Non abbiamo idea di come riescano a entrare qui dentro. Verrebbe quasi da pensare che usino la magia, ma dovrebbero essere o estremamente stolti o dotati di un fegato fuori dal comune.}{}{}{}{}
+{16}{Perché dite questo?}{}{5}{}{20}{}
+{20}{Ci sono fin troppi macchinari qui intorno per tentare di entrare usando la magia. Potrebbero finire dentro un muro, o qualche assurdità del genere. In ogni caso, il reparto produttivo è tutto tuo. Se incontri i sabotatori e non riesci a occupartene da solo, cerca di attirarli qui fuori e ti daremo una mano con loro.}{Ci sono fin troppi macchinari qui intorno per tentare di entrare usando la magia. Potrebbero finire dentro un muro, o qualche assurdità del genere. In ogni caso, il reparto produttivo è tutto tuo. Se incontri i sabotatori e non riesci a occupartene da solo, cerca di attirarli qui fuori e ti daremo una mano con loro.}{}{}{}{gf2460 1}
+{21}{Sarà fatto.}{}{5}{}{0}{}
+{25}{Senti, idiota, il reparto produttivo è laggiù. Quella è la tua zona, capito?}{Senti, idiota, il reparto produttivo è laggiù. Quella è la tua zona, capito?}{}{}{}{}
+{26}{No.}{}{-4}{}{30}{}
+{30}{Beh, torna comunque laggiù.}{Beh, torna comunque laggiù.}{}{}{}{gf2460 1}
+{31}{Va bene!}{}{-4}{}{0}{}
+{35}{Dovresti essere laggiù nella fabbrica.}{Dovresti essere laggiù nella fabbrica.}{}{}{}{}
+{36}{Grazie per averci aiutato a eliminare quei cretini.}{Grazie per averci aiutato a eliminare quei cretini.}{}{}{}{}

@@ -1,0 +1,27 @@
+{1}{Signore, vi suggerisco di dire a quella donna di smetterla di seguirvi, o sarò costretto ad attaccarvi. Non le è permesso lasciare questo luogo, né fraternizzare con gli estranei.}{Signora, vi suggerisco di dire a quella donna di smetterla di seguirvi, o sarò costretto ad attaccarvi. Non le è permesso lasciare questo luogo, né fraternizzare con gli estranei.}{}{}{}{gv1016 1}
+{2}{Grazie per l'avvertimento. Glielo dirò.}{}{5}{}{-5}{}
+{3}{Vi suggerisco di smetterla di darmi ordini a meno che non vogliate morire!}{}{5}{}{0}{fl 10 ,co}
+{4}{Non sono un estraneo. È mia proprietà.}{}{5}{gf1058 1, ps8}{30}{}
+{5}{Perché non le è permesso andarsene? Io sono una donna, e posso andarmene...}{0}{5}{}{60}{}
+{10}{Gusta la mia lama, cane!}{Gusta la mia lama, sguattera!}{}{}{}{}
+{15}{Vi ho detto di lasciare stare quella sguattera! Sbarazzatevene immediatamente, a meno che non vogliate morire!}{Vi ho detto di lasciare stare quella sguattera! Sbarazzatevene immediatamente, a meno che non vogliate morire!}{}{}{}{gv1016 2}
+{16}{Grazie per l'avvertimento. Me ne sbarazzerò.}{}{5}{}{-5}{}
+{17}{Vi suggerisco di smetterla di darmi ordini a meno che non vogliate morire!}{}{5}{}{0}{fl 10 ,co}
+{25}{Ti avevo detto di lasciare stare quella sguattera! Ora morirai, cane!}{Ti avevo detto di lasciare stare quella sguattera! Ora morirai, sgualdrina!}{}{}{}{}
+{30}{Che volete dire, che è vostra?}{Che volete dire, che è vostra?}{}{}{}{}
+{31}{Thorvald me l'ha venduta.}{}{5}{ps8}{40}{}
+{32}{Thorvald me l'ha venduta.}{}{5}{ps-7}{50}{}
+{40}{Oh, perdonate, signore. Non me ne ero reso conto. Scusate per il disturbo.}{Oh, perdonate, signora. Non me ne ero reso conto. Scusate per il disturbo.}{}{}{}{}
+{41}{Buongiorno.}{}{5}{}{-10}{}
+{50}{Bel tentativo, giovanotto. Dille di andarsene o muori.}{Bel tentativo, giovanotto. Dille di andarsene o muori.}{}{}{}{}
+{51}{Grazie per l'avvertimento. Glielo dirò.}{}{5}{}{-5}{}
+{52}{Vi suggerisco di smetterla di darmi ordini a meno che non vogliate morire!}{}{5}{}{0}{fl 10 ,co}
+{59}{}{}{}{}{}{}
+{60}{È proprietà dell'accampamento. Se scegliete di rimanere qui, diventerete proprietà nostra anche voi.}{È proprietà dell'accampamento. Se scegliete di rimanere qui, diventerete proprietà nostra anche voi.}{}{}{}{}
+{61}{Cosa? È assurdo!}{}{5}{}{70}{}
+{62}{La vostra testa sarà mia proprietà, cane!}{}{5}{}{0}{fl 10 ,co}
+{63}{Ora è di mia proprietà.}{}{5}{gf1058 1, ps8}{30}{}
+{69}{}{}{}{}{}{}
+{70}{Non me ne importa delle vostre opinioni, donna! Dite a quella sguattera di smetterla di seguirvi, o ne pagherete le conseguenze entrambi!}{Non me ne importa delle vostre opinioni, donna! Dite a quella sguattera di smetterla di seguirvi, o ne pagherete le conseguenze entrambi!}{}{}{}{}
+{71}{Grazie per l'avvertimento. Glielo dirò.}{}{5}{}{-5}{}
+{72}{Ne pagherete le conseguenze adesso!}{}{5}{}{0}{fl 10 ,co}

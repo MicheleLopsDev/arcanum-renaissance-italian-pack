@@ -1,0 +1,170 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve di nuovo, signora Cameron. Potrei farle qualche domanda?}{}{5}{lf1 1, re 41}{24}{}
+{3}{Mi spiace di averla offesa. La prego di perdonarmi. Posso chiederle come si chiama?}{}{5}{lf1 0, re -40}{19}{}
+{4}{È un piacere conoscerla, brava donna. Posso chiederle il suo nome?}{}{5}{lf1 0, re 41}{19}{}
+{5}{Mi spiace averla offesa, signora Cameron. Avevo qualche domanda...}{}{5}{lf1 1, re -40}{35}{}
+{6}{Cercherò di trovare suo figlio, signora Cameron.}{}{5}{qu1119 1}{85}{}
+{7}{Non ho ancora trovato Liam, signora Cameron.}{}{5}{qu1119 2}{93}{}
+{8}{Ho notizie di Liam, signora Cameron.}{}{5}{qu1119 3}{97}{}
+{9}{Ho distrutto il portale.}{}{5}{qu1119 4, qu1120 4, lf5 0}{169}{}
+{10}{Ciao signora Cameron. Io chiede una cosa?}{}{-4}{lf1 1, re 41}{24}{}
+{11}{Io dispiace a te no piace io... Tu dice a me tuo nome?}{}{-4}{lf1 0, re -40}{19}{}
+{12}{Ciao signora! Come tuo nome?}{}{-4}{lf1 0, re 41}{19}{}
+{13}{Io dispiace tu arrabbiata signora. Io chiede una cosa?}{}{-4}{lf1 1, re -40}{35}{}
+{14}{Io va a cercare Liam.}{}{-4}{qu1119 1}{85}{}
+{15}{Io no trovato ancora Lee am, signora Cameron.}{}{-4}{qu1119 2}{93}{}
+{16}{Io parla con te di Liam?}{}{-4}{qu1119 3}{97}{}
+{17}{Ho distrutto il portale.}{}{-4}{qu1119 4, qu1120 4, lf5 0}{169}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Sono la signora Cameron. Sembra una persona che ha viaggiato molto. Mi dica... Ha visto mio figlio?}{Sono la signora Cameron. Sembra una persona che ha viaggiato molto. Mi dica... Ha visto mio figlio?}{}{}{}{lf1 1}
+{20}{Suo figlio? Chi è suo figlio?}{}{5}{}{60}{}
+{21}{Tuo figlio? Io no sa chi è tuo figlio...}{}{-4}{}{60}{}
+{22}{E:}{}{1}{}{0}{}
+{23}{Aiuto! Guardie! Aiuto! Aiuto!}{Aiuto! Guardie! Aiuto! Aiuto!}{}{}{}{}
+{24}{In cosa posso esserle utile?}{In cosa posso esserle utile?}{}{}{}{}
+{25}{Mi parli di suo figlio...}{}{5}{qu1119 0}{60}{}
+{26}{Potete darmi un addestramento esperto in riparazione?}{}{5}{tr12 1, tr12 -1, sk12 10}{46}{}
+{27}{Come ha fatto a diventare così abile nel riparare le cose?}{}{5}{qu1119 1, lf2 0}{56}{}
+{28}{Io vuole sapere di tuo figlio...}{}{-4}{qu1119 0}{60}{}
+{29}{Tu allena me come Esperto a riparare?}{}{-4}{tr12 1, tr12 -1, sk12 10}{46}{}
+{30}{Come tu diventata brava a aggiustare cose?}{}{-4}{qu1119 1, lf2 0}{56}{}
+{31}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{32}{Tu aggiusta mie cose?}{}{-4}{}{0}{ri}
+{33}{C:}{}{1}{}{35}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Certamente. Cos'altro posso fare per aiutarla?}{Certamente. Cos'altro posso fare per aiutarla?}{}{}{}{}
+{36}{Mi parli di suo figlio...}{}{5}{qu1119 0}{60}{}
+{37}{Potete darmi un addestramento esperto in riparazione?}{}{5}{tr12 1, tr12 -1, sk12 10}{46}{}
+{38}{Come ha fatto a diventare così abile nel riparare le cose?}{}{5}{qu1119 1, lf2 0}{56}{}
+{39}{Io vuole sapere di tuo figlio...}{}{-4}{qu1119 0}{60}{}
+{40}{Tu allena me come Esperto a riparare?}{}{-4}{tr12 1, tr12 -1, sk12 10}{46}{}
+{41}{Come tu diventata brava a aggiustare cose?}{}{-4}{qu1119 1, lf2 0}{56}{}
+{42}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{43}{Tu aggiusta mie cose?}{}{-4}{}{0}{ri}
+{44}{C:}{}{1}{}{35}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Oh, sì che posso. Chiedo 500 monete.}{Oh, sì che posso. Chiedo 500 monete.}{}{}{}{}
+{47}{Ecco a lei.}{}{5}{$$ 500}{52}{$$ -500}
+{48}{È un po' più di quanto possa permettermi. Dovrò tornare più tardi.}{}{5}{$$ -500}{35}{}
+{49}{Ecco. Io ce l'ho.}{}{-4}{$$ 500}{52}{$$ -500}
+{50}{Oh. Tante monete. Io deve prendere di più...}{}{-4}{$$ -500}{35}{}
+{51}{E:}{}{1}{}{0}{}
+{52}{Grazie, signore. Ora è un Esperto nelle riparazioni. Se vorrà mai diventare Maestro, dovrà andare a trovare Hieronymous Maxim. Risiede a Caladon. La sua fabbrica si trova appena fuori dall'ingresso della città.}{Grazie, signorina. Ora è un'Esperta nelle riparazioni. Se vorrà mai diventare Maestra, dovrà andare a trovare Hieronymous Maxim. Risiede a Caladon. La sua fabbrica si trova appena fuori dall'ingresso della città.}{}{}{}{tr12 2, ru 2171}
+{53}{Grazie, signora Cameron. Posso chiederle qualcos'altro?}{}{5}{}{35}{}
+{54}{Grazie, signora Cameron. Io chiede altra cosa?}{}{-4}{}{35}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{Il mio compianto marito, che riposi in pace, armeggiava continuamente con qualcosa. Possedeva una piccola bottega di riparazioni e, dopo la sua morte, l'ho tenuta aperta per un po'. A quanto pare ho imparato molto osservandolo negli anni.}{Il mio compianto marito, che riposi in pace, armeggiava continuamente con qualcosa. Possedeva una piccola bottega di riparazioni e, dopo la sua morte, l'ho tenuta aperta per un po'. A quanto pare ho imparato molto osservandolo negli anni.}{}{}{}{lf2 1}
+{57}{Sì. Se ne intende parecchio di riparazioni. Un'altra domanda?}{}{5}{}{35}{}
+{58}{Sì. Tu sa tante cose. Io chiede altra cosa?}{}{-4}{}{35}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Liam. Mio figlio è Liam Cameron, l'inventore. Non lo vedo da quasi 2 mesi. ...non è proprio da lui... Mi chiedevo se avesse visto il suo laboratorio durante i suoi viaggi.}{Liam. Mio figlio è Liam Cameron, l'inventore. Non lo vedo da quasi 2 mesi. ...non è proprio da lui... Mi chiedevo se avesse visto il suo laboratorio durante i suoi viaggi.}{}{}{}{}
+{61}{Il suo laboratorio? Temo di aver preso un'altra strada.}{}{5}{ni5240}{68}{}
+{62}{Oh! Quindi lei è la madre di Liam... Ho il suo diario...}{}{5}{in5240, gf2316 0}{155}{qu1119 1}
+{63}{Oh! Mi dispiace per la sua perdita, signora... Ho il suo diario...}{}{5}{in5240, gf2316 1}{159}{qu1119 1}
+{64}{Laboratorio? No. Io no visto nessun laboratorio...}{}{-4}{ni5240}{68}{}
+{65}{Oh! Tu sua mamma. Io ha libro dove lui scrive...}{}{-4}{in5240, gf2316 0}{155}{qu1119 1}
+{66}{Oh! Io dispiace. Tu diventa triste. Io ha suo libro...}{}{-4}{in5240, gf2316 1}{159}{qu1119 1}
+{67}{E:}{}{1}{}{0}{}
+{68}{È un inventore, proprio come suo padre prima di lui. Lavora sempre a qualche nuovo congegno. Si è costruito un laboratorio a circa tre giorni di cammino nei boschi, così da non essere disturbato.}{È un inventore, proprio come suo padre prima di lui. Lavora sempre a qualche nuovo congegno. Si è costruito un laboratorio a circa tre giorni di cammino nei boschi, così da non essere disturbato.}{}{}{}{}
+{69}{Ed è scomparso?}{}{5}{}{73}{}
+{70}{E non lo vedete da un po'?}{}{5}{}{73}{}
+{71}{Perché tu cerca lui?}{}{-4}{}{73}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Di solito tornava fin qui una volta al mese, per farmi visita e fare scorta di provviste. Sono passati quasi due mesi, e non ho avuto sue notizie. Con tutti gli strani avvenimenti che accadono nei boschi, sono molto preoccupata.}{Di solito tornava fin qui una volta al mese, per farmi visita e fare scorta di provviste. Sono passati quasi due mesi, e non ho avuto sue notizie. Con tutti gli strani avvenimenti che accadono nei boschi, sono molto preoccupata.}{}{}{}{}
+{74}{Strani avvenimenti?}{}{5}{}{79}{}
+{75}{Capisco perché sia preoccupata. Vuole che provi a trovarlo?}{}{5}{}{85}{qu1119 1}
+{76}{Strani avvenimenti?}{}{-4}{}{79}{}
+{77}{Io capisce perché tu pensa lui perso. Tu vuole che io trova lui?}{}{-4}{}{85}{qu1119 1}
+{78}{E:}{}{1}{}{0}{}
+{79}{Oh sì! Strane bestie sono state avvistate in tutti i boschi. Di ogni tipo, e non si tratta solo di qualche raro avvistamento. Un paio di cittadini sono stati persino uccisi. È piuttosto allarmante. Speravo tanto che avesse notizie di Liam!}{Oh sì! Strane bestie sono state avvistate in tutti i boschi. Di ogni tipo, e non si tratta solo di qualche raro avvistamento. Un paio di cittadini sono stati persino uccisi. È piuttosto allarmante. Speravo tanto che avesse notizie di Liam!}{}{}{}{qu1119 1}
+{80}{Vuole che provi a cercarlo?}{}{5}{}{85}{}
+{81}{No. Mi spiace. Non l'ho visto. Posso chiederle una cosa?}{}{5}{}{35}{}
+{82}{Tu vuole che io trova lui?}{}{-4}{}{85}{}
+{83}{Allora. Io no visto lui. Dispiace. Io chiede una cosa?}{}{-4}{}{35}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{Davvero!?! Le sarei così grata! Capisco che sia compito di una madre preoccuparsi. Ma non è proprio da Liam. Apprezzerei qualsiasi tentativo possa fare per trovarlo.}{Davvero!?! Le sarei così grata! Capisco che sia compito di una madre preoccuparsi. Ma non è proprio da Liam. Apprezzerei qualsiasi tentativo possa fare per trovarlo.}{}{}{}{}
+{86}{Ecco, mi mostri sulla mia mappa dov'è il suo laboratorio.}{}{5}{}{89}{}
+{87}{Questa mia mappa. Tu fai vedere dove sta laboratorio?}{}{-4}{}{89}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Oh. Ecco. È proprio qui. [indica un punto sulla mappa]}{Oh. Ecco. È proprio qui. [indica un punto sulla mappa]}{}{}{}{MM 42, qu1119 2}
+{90}{Le porterò notizie.}{}{5}{}{0}{}
+{91}{Io scopre cosa successo a lui...}{}{-4}{}{0}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Oh, sono così preoccupata! La prego, lo trovi, @pcname@. Prego che stia bene.}{Oh, sono così preoccupata! La prego, lo trovi, @pcname@. Prego che stia bene.}{}{}{}{}
+{94}{Continuerò la mia ricerca.}{}{5}{}{0}{}
+{95}{Io cerca ancora un po'.}{}{-4}{}{0}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{Quali notizie? Dov'è?}{Quali notizie? Dov'è?}{}{}{}{}
+{98}{Mi dispiace. È stato ucciso da una delle bestie che si aggirano nella foresta.}{}{5}{gf 2316 1}{103}{qu1119 4}
+{99}{È ancora scomparso. Ho trovato questo diario. Non promette nulla di buono...}{}{5}{gf 2316 0}{145}{}
+{100}{Io dispiace. Liam morto. Una di bestia strana ucciso lui.}{}{-4}{gf 2316 1}{103}{qu1119 4}
+{101}{Io no trovato lui. Ma io trovato libro. Io no pensa lui vivo...}{}{-4}{gf 2316 0}{145}{}
+{102}{E:}{}{1}{}{0}{}
+{103}{NO!!! [emette un grido lungo e straziante] Il mio bambino! Il mio povero bambino! [singhiozza nel grembiule] ...Sono tutta sola. Non mi è rimasto più nessuno... Nessuno...}{NO!!! [emette un grido lungo e straziante] Il mio bambino! Il mio povero bambino! [singhiozza nel grembiule] ...Sono tutta sola. Non mi è rimasto più nessuno... Nessuno...}{}{}{}{}
+{104}{È morto cercando di fermare le creature. Era un eroe.}{}{5}{gf2316 1}{109}{}
+{105}{So che la situazione sembra disperata... Ma potrebbe essere ancora vivo...}{}{5}{gf2316 0}{149}{}
+{106}{Lui morto a combattere mostri cattivi. Lui un eroe.}{}{-4}{gf2316 1}{109}{}
+{107}{Io sa che tu triste... Ma forse lui ancora vivo... forse...}{}{-4}{gf2316 0}{149}{}
+{108}{E:}{}{1}{}{0}{}
+{109}{Ma lo hanno ucciso e vagano ancora! [singhiozzo] La sua morte è stata vano...}{Ma lo hanno ucciso e vagano ancora! [singhiozzo] La sua morte è stata vano...}{}{}{}{}
+{110}{No. Non invano. È stata una sua creazione a permettermi di fermarle.}{}{5}{qu1120 4}{115}{}
+{111}{No. No invano... Lui aveva cose che aiuta me a fermarli per sempre.}{}{-4}{qu1120 4}{115}{}
+{112}{Ma è morto valorosamente. Cercando di fermare le bestie.}{}{5}{qa1120 1, qb1120 2}{163}{}
+{113}{Ma lui muore da eroe... lui prova a fermare le bestie cattive.}{}{-4}{qa1120 1, qb1120 2}{163}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{Davvero? [singhiozza] ...La sua morte non è stata vana?}{Davvero? [singhiozza] ...La sua morte non è stata vana?}{}{}{}{re +15}
+{116}{Se non fosse stato per suo figlio, questa città sarebbe stata invasa dalle bestie!}{}{5}{in 5240}{123}{}
+{117}{Se non fosse stato per suo figlio, questa città sarebbe stata invasa dalle bestie!}{}{5}{ni 5240, ta-1}{137}{}
+{118}{Se non fosse stato per suo figlio, questa città sarebbe stata invasa dalle bestie!}{}{5}{ni 5240, ta 2}{141}{}
+{119}{Questa città sarebbe presa da bestie se non per lui!}{}{-4}{ni 5240, ta-1}{137}{}
+{120}{Questa città sarebbe presa da bestie se non per lui!}{}{-4}{ni 5240, ta 2}{141}{}
+{121}{Questa città sarebbe presa da bestie se non per lui!}{}{-4}{in 5240}{123}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Mi mancherà così tanto. Almeno la sua morte non è stata vana.}{Mi mancherà così tanto. Almeno la sua morte non è stata vana.}{}{}{}{}
+{124}{Ecco. Ho trovato il suo diario al laboratorio. Voleva che lo avesse lei.}{}{5}{in 5240, ta-1}{129}{in 5240, qu1119 4}
+{125}{Ecco. Ho trovato il suo diario al laboratorio. Voleva che lo avesse lei.}{}{5}{in 5240, ta 2}{133}{in 5240, qu1119 4}
+{126}{Io trovato questo libro in laboratorio. Dice che lui vuole che tu lo prende.}{}{-4}{in 5240, ta-1}{129}{in 5240, qu1119 4}
+{127}{Io trovato questo libro in laboratorio. Dice che lui vuole che tu lo prende.}{}{-4}{in 5240, ta 2}{133}{in 5240, qu1119 4}
+{128}{E:}{}{1}{}{0}{}
+{129}{[stringendolo forte a sé] Grazie. Grazie per aver corso tanti rischi pur di portarmelo. Ecco. Prenda questo pugnale, un piccolo segno della mia gratitudine.}{[stringendolo forte a sé] Grazie. Grazie per aver corso tanti rischi pur di portarmelo. Ecco. Prenda questo pugnale, un piccolo segno della mia gratitudine.}{}{}{}{in -2023}
+{130}{Grazie. Mi dispiace per la sua perdita. Arrivederci.}{}{5}{}{0}{}
+{131}{Grazie. Io dispiace lui morto. Ciao ciao.}{}{-4}{}{0}{}
+{132}{E:}{}{1}{}{0}{}
+{133}{[stringendolo forte a sé] Grazie. Grazie per aver corso tanti rischi pur di portarmelo. Ecco. Prenda questo cappello, come piccolo segno della mia gratitudine. Era una delle prime invenzioni di Liam.}{[stringendolo forte a sé] Grazie. Grazie per aver corso tanti rischi pur di portarmelo. Ecco. Prenda questo cappello, come piccolo segno della mia gratitudine. Era una delle prime invenzioni di Liam.}{}{}{}{in -2856}
+{134}{Grazie. Mi dispiace per la sua perdita. Arrivederci.}{}{5}{}{0}{}
+{135}{Grazie. Io dispiace lui morto. Ciao ciao.}{}{-4}{}{0}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{Grazie. Grazie per aver corso tanti rischi pur di cercare mio figlio. Ecco. Prenda questo pugnale, un piccolo segno della mia gratitudine.}{Grazie. Grazie per aver corso tanti rischi pur di cercare mio figlio. Ecco. Prenda questo pugnale, un piccolo segno della mia gratitudine.}{}{}{}{in -2023}
+{138}{Grazie. Mi dispiace per la sua perdita. Arrivederci.}{}{5}{}{0}{}
+{139}{Grazie. Io dispiace lui morto. Ciao ciao.}{}{-4}{}{0}{}
+{140}{E:}{}{1}{}{0}{}
+{141}{Grazie. Grazie per aver corso tanti rischi pur di cercare mio figlio. Ecco. Prenda questo cappello, come piccolo segno della mia gratitudine. Era una delle prime invenzioni di Liam.}{Grazie. Grazie per aver corso tanti rischi pur di cercare mio figlio. Ecco. Prenda questo cappello, come piccolo segno della mia gratitudine. Era una delle prime invenzioni di Liam.}{}{}{}{in -2856}
+{142}{Grazie. Mi dispiace per la sua perdita. Arrivederci.}{}{5}{}{0}{}
+{143}{Grazie. Io dispiace lui morto. Ciao ciao.}{}{-4}{}{0}{}
+{144}{E:}{}{1}{}{0}{}
+{145}{NO!!! Non può essere morto... Non può! Mi dia quel diario! [lo prende e lo sfoglia rapidamente] ...Oh! Il mio povero piccolo! Cos'hai fatto!?! Sempre a cercare di salvare il mondo! [alza lo sguardo] Non ha visto alcuna traccia di lui?}{NO!!! Non può essere morto... Non può! Mi dia quel diario! [lo prende e lo sfoglia rapidamente] ...Oh! Il mio povero piccolo! Cos'hai fatto!?! Sempre a cercare di salvare il mondo! [alza lo sguardo] Non ha visto alcuna traccia di lui?}{}{}{}{}
+{146}{No. Non l'ho visto. Ma ci sono molte creature pericolose...}{}{5}{}{149}{}
+{147}{Io no visto lui. Ma io visto tante bestie mortali...}{}{-4}{}{149}{}
+{148}{E:}{}{1}{}{0}{}
+{149}{Devo aggrapparmi alla speranza che sia vivo. Continuerà a cercarlo? Il suo diario menziona un portale... Se la sente di cercarlo laggiù e provare a distruggerlo?}{Devo aggrapparmi alla speranza che sia vivo. Continuerà a cercarlo? Il suo diario menziona un portale... Se la sente di cercarlo laggiù e provare a distruggerlo?}{}{}{}{}
+{150}{Sì. Continuerò le mie ricerche. Tornerò.}{}{5}{}{0}{qu1120 2}
+{151}{Non mi sento all'altezza di un simile incarico. Mi dispiace. Arrivederci.}{}{5}{}{0}{}
+{152}{Sì. Io va a cercare ancora. Io torna.}{}{-4}{}{0}{qu1120 2}
+{153}{Io no pronto per quello. Io dispiace. Ciao ciao.}{}{-4}{}{0}{}
+{154}{E:}{}{1}{}{0}{}
+{155}{Il suo diario? Allora ha visitato il suo laboratorio. Su, me lo faccia vedere... [prende il libro e lo sfoglia. Il suo volto impallidisce mentre si avvicina all'ultima annotazione.] Oh no! Il mio povero piccolo! Cos'hai fatto!?! [alza lo sguardo] Non ha visto alcuna traccia di lui?}{Il suo diario? Allora ha visitato il suo laboratorio. Su, me lo faccia vedere... [prende il libro e lo sfoglia. Il suo volto impallidisce mentre si avvicina all'ultima annotazione.] Oh no! Il mio povero piccolo! Cos'hai fatto!?! [alza lo sguardo] Non ha visto alcuna traccia di lui?}{}{}{}{in 5240, qu1119 4}
+{156}{No. Mi dispiace. Il laboratorio era deserto da un po' di tempo.}{}{5}{}{149}{}
+{157}{No. Io dispiace. Suo laboratorio vuoto da tanto tempo...}{}{-4}{}{149}{}
+{158}{E:}{}{1}{}{0}{}
+{159}{Oh no! Cos'è successo!?! Mi faccia vedere il suo diario... [prende il libro e lo sfoglia. Il suo volto impallidisce mentre si avvicina all'ultima annotazione.] Oh no! Il mio povero piccolo! Cos'hai fatto!?! [alza lo sguardo] Non ha visto alcuna traccia di lui?}{Oh no! Cos'è successo!?! Mi faccia vedere il suo diario... [prende il libro e lo sfoglia. Il suo volto impallidisce mentre si avvicina all'ultima annotazione.] Oh no! Il mio povero piccolo! Cos'hai fatto!?! [alza lo sguardo] Non ha visto alcuna traccia di lui?}{}{}{}{in 5240, qu1119 4}
+{160}{Mi duole dirle che ho trovato il suo corpo... Era vicino al portale.}{}{5}{}{103}{}
+{161}{Io dispiace. Io visto lui morto. Lui morto vicino a portale.}{}{-4}{}{103}{}
+{162}{E:}{}{1}{}{0}{}
+{163}{Ma le bestie continuano a vagare per la foresta? Che mai dobbiamo fare? [singhiozzo] Il mio piccolo è andato... Era la nostra speranza migliore contro un nemico così strano. Chi ci salverà adesso? Chi chiuderà il portale e fermerà le bestie?}{Ma le bestie continuano a vagare per la foresta? Che mai dobbiamo fare? [singhiozzo] Il mio piccolo è andato... Era la nostra speranza migliore contro un nemico così strano. Chi ci salverà adesso? Chi chiuderà il portale e fermerà le bestie?}{}{}{}{}
+{164}{Lo farò. Andrò a chiudere il portale e tornerò presto.}{}{5}{}{0}{qu1120 2}
+{165}{Prego che trovi qualcuno al più presto. Le bestie stanno diventando più forti.}{}{5}{}{0}{}
+{166}{Io fa! Io va a chiudere... Io salva te!}{}{-4}{}{0}{qu1120 2}
+{167}{Io spera tu trova qualcuno bravo. Quelle cose diventano più grosse!}{}{-4}{}{0}{}
+{168}{E:}{}{1}{}{0}{}
+{169}{Grazie, @pcname@. Le sono eternamente grata.}{Grazie, @pcname@. Le sono eternamente grata.}{}{re -80}{}{re +5, lf5 1}
+{170}{E:}{}{1}{}{0}{}

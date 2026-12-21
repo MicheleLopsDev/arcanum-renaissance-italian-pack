@@ -1,0 +1,22 @@
+{1}{G: 1 0, 2 0, 3 0, 5 0, 6 0, 7 0, 8 0}{G: 1 0, 2 0, 3 0, 5 0, 6 0, 7 0, 8 0}{}{}{}{}
+{2}{Mi manda Milo.}{}{5}{qa1087 1}{10}{}
+{3}{Non mi piace il tuo atteggiamento.}{}{5}{}{0}{re-10, fl 50}
+{4}{Milo mi ha mandato qui per ucciderti.}{}{5}{qa1087 1}{20}{}
+{5}{Io uccide te.}{}{-4}{qa1087 1}{20}{}
+{6}{Omino sciocco mandato me.}{}{-4}{qa1087 1}{10}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Che vuole quel piccolo idiota? Solo perché non riesce a tenersi una ragazza non è mica un problema mio.}{Che vuole quel piccolo idiota? Solo perché non riesce a tenersi una ragazza non è mica un problema mio.}{}{}{}{}
+{11}{Mi ha mandato lui a ucciderti.}{}{5}{}{20}{}
+{12}{Lui dice che io uccide te.}{}{-4}{}{20}{}
+{20}{Tu? Ah! È roba troppo grossa per te, ragazzo! Fila via prima di farti male.}{Tu? Ah! È roba troppo grossa per te, ragazzina! Fila via prima di farti male.}{}{}{}{}
+{21}{Fai pace con i tuoi dei. Stai per incontrarli.}{}{5}{}{30}{}
+{22}{No. Io uccide te.}{}{-4}{}{30}{}
+{28}{Grazie dell'avvertimento. Buona giornata.}{}{5}{}{0}{}
+{29}{E:}{}{-4}{}{0}{}
+{30}{[Smette di ridere e ti guarda dritto negli occhi.] Non sto scherzando con te. Non hai idea di in cosa ti stai cacciando qui. Quel degenerato di Milo ti ha mandato qui a morire.}{[Smette di ridere e ti guarda dritto negli occhi.] Non sto scherzando con te. Non hai idea di in cosa ti stai cacciando qui. Quel degenerato di Milo ti ha mandato qui a morire.}{}{}{}{}
+{31}{Basta chiacchiere. È ora che tu muoia.}{}{5}{}{0}{fl  ,co}
+{32}{Forse hai ragione. Allora me ne vado.}{}{5}{}{0}{lf1 1}
+{33}{Tu muore adesso.}{}{-4}{}{0}{fl  ,co}
+{34}{Io ora vado.}{}{-4}{}{0}{lf1 1}
+{40}{Ti avevo avvertito, ora morirai!}{Ti avevo avvertito, ora morirai!}{}{}{}{}
+{50}{Non ti piace il MIO atteggiamento? Sparisci da qui prima che ti faccia a fette per usarle come esca!}{Non ti piace il MIO atteggiamento? Sparisci da qui prima che ti faccia a fette per usarle come esca!}{}{}{}{lf1 1}

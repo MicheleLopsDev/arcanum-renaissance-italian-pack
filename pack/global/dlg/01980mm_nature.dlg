@@ -1,0 +1,119 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve, Maestro. Posso chiedervi quale collegio padroneggiate?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Di quale collegio siete Maestro, grande mago?}{}{5}{lf1 0, re 41}{28}{}
+{4}{E di cosa sareste Maestro, mago?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonate ogni mia offesa, grande mago. Posso chiedervi il vostro nome?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh... posso chiedere il vostro nome, signore?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Piuttosto scortese per un "Maestro". Chi siete, comunque?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Ho una domanda.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Maestro Ferko? Posso porvi una domanda?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Posso rubarvi un momento del vostro tempo, Maestro Ferko?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Umpf! ...Ho una domanda... "Maestro".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Perdonate la mia intrusione, Maestro Ferko. Posso porvi una domanda?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Potreste concedermi un momento del vostro tempo, Maestro Ferko?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Ehm... Quale tuo nome?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Ehm... quale tuo nome, cattiva?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Ehm... Io chiede cosa, cattiva?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Ho migliorato le mie abilità nella Natura, Maestro Ferko.}{}{5}{lf4 1, sc10 5, lf5 0}{78}{}
+{19}{Ho potenziato la mia aura magica, Maestro Ferko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Mi interessa diventare Maestro della Natura.}{}{5}{gf2411 0, ma30, lf1 1, sc10 5}{101}{}
+{21}{Non ho ancora completato la prova per la Maestria, Ferko.}{}{5}{LF7 1, gf2422 0}{115}{}
+{22}{Signore! Ho completato la prova e ora sono Maestro della Natura!}{}{5}{gf2422 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Sono Ferko Lydell, Maestro della Natura.}{Sono Ferko Lydell, Maestro della Natura.}{}{}{}{lf1 1}
+{29}{Sono onorato di conoscervi, signore.}{}{5}{sc10 1, sc10 -4, lf4 0}{73}{}
+{30}{È un onore incontrarvi, signore.}{}{5}{sc10 5, lf5 0}{78}{}
+{31}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{sc10 0, lf3 0}{65}{}
+{32}{Potreste spiegarmi la Natura per favore?}{}{5}{sc10 0, lf2 0}{57}{}
+{33}{Cos'è na-tu-ra?}{}{-4}{sc10 0, lf2 0}{57}{}
+{34}{Tu penzi ke tek-no-lo-gia fa male a te?}{}{-4}{sc10 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc10 0}{0}{}
+{36}{Certamente. Come posso assistervi?}{Certamente. Come posso assistervi?}{}{}{}{}
+{37}{Ho migliorato le mie abilità nella Natura, Maestro Ferko.}{}{5}{lf4 1, sc10 5, lf5 0}{78}{}
+{38}{Ho potenziato la mia aura magica, Maestro Ferko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Mi interessa diventare Maestro della Natura.}{}{5}{gf2411 0, ma30, sc10 5}{101}{}
+{40}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{41}{Per favore, signore, potreste spiegarmi la Natura?}{}{5}{lf2 0}{57}{}
+{42}{Cos'è na-tu-ra?}{}{-4}{lf2 0}{57}{}
+{43}{Tu penzi ke tek-no-lo-gia fa male a te?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Hai bisogno di altro?}{Hai bisogno di altro?}{}{}{}{}
+{47}{Ho migliorato le mie abilità nella Natura, Maestro Ferko.}{}{5}{lf4 1, sc10 5, lf5 0}{78}{}
+{48}{Ho potenziato la mia aura magica, Maestro Ferko.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Mi interessa diventare Maestro della Natura.}{}{5}{gf2411 0, ma30, sc10 5}{101}{}
+{50}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{51}{Vi prego, spiegatemi la Natura, buon signore.}{}{5}{lf2 0}{57}{}
+{52}{No, signore. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{53}{Cos'è na-tu-ra?}{}{-4}{lf2 0}{57}{}
+{54}{Tu penzi ke tek-no-lo-gia fa male a te?}{}{-4}{lf3 0}{65}{}
+{55}{Gnò.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Le magie della Natura riguardano tutto ciò che ci circonda, come la vegetazione e la fauna selvatica. La Natura è, per la maggior parte, una magia benevola, che consente all'incantatore di ammaliare le creature e accelerare la guarigione. Tuttavia può anche essere usata in modo difensivo, se lo si sceglie.}{Le magie della Natura riguardano tutto ciò che ci circonda, come la vegetazione e la fauna selvatica. La Natura è, per la maggior parte, una magia benevola, che consente all'incantatore di ammaliare le creature e accelerare la guarigione. Tuttavia può anche essere usata in modo difensivo, se lo si sceglie.}{}{}{}{lf2 1}
+{58}{Sembra che la Natura sia un collegio molto versatile e potente.}{}{5}{}{46}{re+2}
+{59}{Mmm... interessante.}{}{5}{}{46}{}
+{60}{Quindi considerate evocare un coniglietto una grande impresa magica?}{}{5}{ma-29}{}{re-5, fl 123}
+{61}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{62}{Tu penzi ke tek-no-lo-gia fa male a te?}{}{-4}{lf3 0}{65}{}
+{63}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Mmm... Ultimamente ho sentito molto parlare di questa "tecnologia". Di certo "non" la considero una minaccia... Se volete la mia opinione, sembra più una magia per i poveri. Manca sia della forza che della disciplina offerte dalla magia. Una volta che la gente se ne renderà conto, dubito che durerà a lungo.}{Mmm... Ultimamente ho sentito molto parlare di questa "tecnologia". Di certo "non" la considero una minaccia... Se volete la mia opinione, sembra più una magia per i poveri. Manca sia della forza che della disciplina offerte dalla magia. Una volta che la gente se ne renderà conto, dubito che durerà a lungo.}{}{}{}{lf3 1}
+{66}{Sì. Siete molto saggio, Maestro Ferko, nel cogliere tale verità.}{}{5}{}{46}{re+3}
+{67}{Siete chiaramente ingenuo riguardo alle vie della tecnologia, mago.}{}{5}{ma-29}{}{re-5, fl 124}
+{68}{Hmm... Un'opinione interessante. Grazie per averla condivisa con me.}{}{5}{}{46}{}
+{69}{Vi prego, potreste spiegarmi la Natura, buon signore?}{}{5}{lf2 0}{57}{}
+{70}{Cos'è na-tu-ra?}{}{-4}{lf2 0}{57}{}
+{71}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ah... Avete studiato il collegio magico della Natura... Una scelta di studi intelligente, signore. Anch'io sono onorato di incontrarvi, @pcname@.}{Ah... Avete studiato il collegio magico della Natura... Una scelta di studi intelligente, madam. Anch'io sono onorato di incontrarvi, @pcname@.}{}{}{}{lf4 1}
+{74}{Grazie, signore. Ditemi, non vi sentite minacciato dalla tecnologia?}{}{5}{lf3 0}{65}{}
+{75}{Grazie, signore. Potete spiegarmi la Natura un po' più a fondo?}{}{5}{lf2 0}{57}{}
+{76}{Grazie, Maestro.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Vedo che siete diventato esperto in tutti gli aspetti del collegio della Natura. Davvero impressionante. Ditemi, signore, avete trovato difficile padroneggiare Rigenerazione?}{Vedo che siete diventata esperta in tutti gli aspetti del collegio della Natura. Davvero impressionante. Ditemi, signora, avete trovato difficile padroneggiare Rigenerazione?}{}{}{}{lf5 1}
+{79}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Estremamente, signore. Tuttavia, sento che i miei sforzi sono stati ripagati.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{No, signore, avevo una predisposizione naturale.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Estremamente, signore. Tuttavia, penso che ne sia decisamente valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{No, signore, avevo una predisposizione naturale.}{}{5}{gf2411 1}{46}{}
+{86}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Estremamente, signore. Tuttavia, credo ne sia valsa la pena.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Ditemi, signore, è evidente che avete acquisito conoscenza in tutti gli ambiti della magia della Natura, eppure percepisco in voi una certa debolezza. Avete frequentato troppo la tecnologia? Qualora doveste accrescere il vostro potere magico, vorrei parlarvi di un ulteriore addestramento.}{Ditemi, signora, è evidente che avete acquisito conoscenza in tutti gli ambiti della magia della Natura, eppure percepisco in voi una certa debolezza. Avete frequentato troppo la tecnologia? Qualora doveste accrescere il vostro potere magico, vorrei parlarvi di un ulteriore addestramento.}{}{}{}{lf8 1}
+{90}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{91}{Sto cercando un equilibrio tra magia e tecnologia.}{}{5}{}{46}{re-2}
+{92}{Ho abbandonato la magia in favore della tecnologia.}{}{5}{}{46}{re-5}
+{93}{Sto lavorando per migliorare le mie capacità magiche, signore.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Mmm... Percepisco una forte magia in voi... Mi chiedo se vi interesserebbe diventare Maestro della Natura?}{Mmm... Percepisco una forte magia in voi... Mi chiedo se vi interesserebbe diventare Maestro della Natura?}{}{}{}{lf6 1}
+{96}{Un Maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{101}{}
+{97}{Cosa devo fare?}{}{5}{}{101}{}
+{98}{Non in questo momento, anche se vi ringrazio per l'offerta, signore.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Per diventare Maestro, dovete prima superare una prova. È sia difficile che pericolosa. Ma per chi riesce, la ricompensa è grande! ...lo sforzo necessario per lanciare ogni incantesimo del collegio padroneggiato diminuisce enormemente! ...Vi interesserebbe tentare la prova?}{Per diventare Maestro, dovete prima superare una prova. È sia difficile che pericolosa. Ma per chi riesce, la ricompensa è grande! ...lo sforzo necessario per lanciare ogni incantesimo del collegio padroneggiato diminuisce enormemente! ...Vi interesserebbe tentare la prova?}{}{}{}{}
+{102}{Sì, lo sono, signore.}{}{5}{}{106}{}
+{103}{Sì.}{}{5}{}{106}{}
+{104}{Non mi sento ancora all'altezza, signore.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Devo avvertirvi, però... Potete ottenere la Maestria in un solo collegio di magia. Volete che sia quello della Natura?}{Devo avvertirvi, però... Potete ottenere la Maestria in un solo collegio di magia. Volete che sia quello della Natura?}{}{}{}{}
+{107}{Sì, signore, lo voglio.}{}{5}{}{111}{}
+{108}{Devo rifletterci su, signore.}{}{5}{}{46}{}
+{109}{Non in questo momento, anche se vi ringrazio per l'offerta, signore.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2842, lf7 1, gf2411 1}
+{112}{Vi ringrazio infinitamente, signore.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sì... Può essere difficile prepararsi a una simile prova. Quando riterrete di avere una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{Sì... Può essere difficile prepararsi a una simile prova. Quando riterrete di avere una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{}{}{}{}
+{116}{Completerò i preparativi e affronterò la prova. Grazie.}{}{5}{}{0}{}
+{117}{Vado a diventare Maestro. Addio!}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Ottimo lavoro! Sono fiero di porgervi le mie congratulazioni, @pcname@! Avendo ottenuto la Maestria, scoprirete ora di consumare solo metà dello sforzo di un tempo per lanciare qualsiasi incantesimo della Natura. Ancora una volta, vi porgo le mie congratulazioni.}{Ottimo lavoro! Sono fiero di porgervi le mie congratulazioni, @pcname@! Avendo ottenuto la Maestria, scoprirete ora di consumare solo metà dello sforzo di un tempo per lanciare qualsiasi incantesimo della Natura. Ancora una volta, vi porgo le mie congratulazioni.}{}{}{}{lf9 1}
+{120}{Grazie, Maestro Ferko.}{}{5}{}{0}{}
+{121}{Grazie, Maestro Ferko. Posso chiedervi qualcos'altro?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{[con aria visibilmente risentita] Vedo che non avete alcuna comprensione delle sfumature della magia. Non ho tempo da perdere con dei cuccioli ignoranti. Addio!}{[con aria visibilmente risentita] Vedo che non avete alcuna comprensione delle sfumature della magia. Non ho tempo da perdere con dei cuccioli ignoranti. Addio!}{}{}{}{}
+{124}{[con aria visibilmente risentita] È davvero maleducato da parte vostra insultarmi per aver espresso la mia opinione. Dopotutto, l'avete "chiesta" voi. Non ho tempo per gente come voi, @pcname@. Addio!}{[con aria visibilmente risentita] È davvero maleducato da parte vostra insultarmi per aver espresso la mia opinione. Dopotutto, l'avete "chiesta" voi. Non ho tempo per gente come voi, @pcname@. Addio!}{}{}{}{}

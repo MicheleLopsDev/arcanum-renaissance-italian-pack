@@ -1,0 +1,245 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saluti, signore. Posso chiedervi chi siete?}{}{5}{me 0, re 41}{32}{}
+{3}{Salve a te, Sebastian. Posso farti qualche domanda?}{}{5}{me 1, re 41}{36}{}
+{4}{Signore! Ho sentito bene? Che cosa ho fatto per offendervi?}{}{5}{me 0, re -40}{8}{}
+{5}{Sebastian! Ho forse fatto qualcosa per offendervi?}{}{5}{me 1, re -40}{8}{}
+{8}{Credo di essermi spiegato benissimo, amico. Non mi sei simpatico, e le cose stanno così. Ti consiglio di toglierti di torno, e in fretta.}{Credo di essermi spiegato benissimo, signora. Non mi siete simpatica, e le cose stanno così. Vi consiglio di togliervi di torno, e in fretta.}{}{}{}{}
+{9}{È PROPRIO sicuro di questa opinione, signore?}{}{5}{ch 15}{27}{re +20}
+{10}{Signore! Troveremo senz'altro un modo per lasciarci tutto alle spalle...}{}{5}{me 0}{22}{re +15}
+{11}{Sebastian! Non c'è proprio un modo per superare questa situazione?}{}{5}{me 1}{22}{re +15}
+{12}{Continua a parlare così e te le cerchi...}{}{5}{}{15}{re -5}
+{13}{E:}{}{5}{}{0}{}
+{15}{[Si raddrizza di fronte a voi, sussurrando minacciosamente.] Sono pronto quando lo siete voi.}{[Si raddrizza di fronte a voi, sussurrando minacciosamente.] Sono pronto quando lo siete voi.}{}{}{}{}
+{16}{Forse ho passato un po' il segno. Le porgo le mie scuse...}{}{5}{}{22}{re +15}
+{17}{La vostra lingua vi è costata la vita oggi, straniero...}{}{5}{}{}{co, fl 20}
+{18}{E:}{}{5}{}{0}{}
+{20}{Per me va bene. Sei un uomo morto...}{Per me va bene. Sei morta, signora...}{}{}{}{}
+{22}{[Ti lancia un'occhiata astuta, riflettendo.] Forse sono stato un po' sbrigativo con te, ma non sono un uomo che gira intorno alle parole. Esponi i tuoi affari, e sbrigati...}{[Ti lancia un'occhiata astuta, riflettendo.] Forse sono stato un po' sbrigativo con te, ma non sono un uomo che gira intorno alle parole. Esponi i tuoi affari, e sbrigati...}{}{}{}{}
+{23}{Naturalmente, signore. Mi chiedevo chi foste...?}{}{5}{me 0}{32}{re +5}
+{24}{Certamente, Sebastian. Posso farvi una domanda o due?}{}{5}{me 1}{36}{}
+{25}{E:}{}{5}{}{0}{}
+{27}{[L'uomo riflette un attimo, poi annuisce leggermente.] Vedo che forse sono stato un po' troppo precipitoso con le parole, straniero. Consideriamolo un errore in buona fede e chiudiamola qui...}{[L'uomo riflette un attimo, poi annuisce leggermente.] Vedo che forse sono stato un po' troppo precipitoso con le parole, straniero. Consideriamolo un errore in buona fede e chiudiamola qui...}{}{}{}{}
+{28}{La penso allo stesso modo. Posso chiederle il nome, signore?}{}{5}{me 0}{32}{}
+{29}{Certamente, Sebastian. Avete un momento?}{}{5}{me 1}{36}{}
+{30}{E:}{}{5}{}{0}{}
+{32}{Il mio nome è Sebastian.}{Il mio nome è Sebastian.}{}{}{}{}
+{33}{Salve, signore. Ha un momento?}{}{5}{}{36}{}
+{36}{Di cosa hai bisogno?}{Di cosa hai bisogno?}{}{}{}{}
+{37}{Ho parlato con Edward Willoughsby di voi...}{}{5}{lf3 0}{56}{}
+{38}{Parlami un po' del Budello, Sebastian...}{}{5}{lf2 1, qu1161 0, qu1162 0, gf2187 0, lf6 0}{97}{}
+{39}{Ripeti cosa ci fai qui, Sebastian...}{}{5}{lf3 1, qu1161 0, qu1162 0, gf2187 0, lf6 0}{112}{}
+{40}{Potrei riuscire a occuparmi di quel "problema", Sebastian...}{}{5}{lf4 1, qu1161 1, gf2187 0, lf6 0}{187}{}
+{41}{Non mi sono ancora occupato di quel "problema", Sebastian...}{}{5}{qu1161 2, gf2187 0, lf6 0}{202}{}
+{42}{Mi sono occupato di quel "problema", Sebastian...}{}{5}{qu1161 2, gf2187 1, lf6 0}{207}{}
+{43}{Potrei riuscire a occuparmi di quel "problema", Sebastian...}{}{5}{lf4 1, qu1162 1, gf2188 0, lf6 0}{187}{}
+{44}{Non mi sono ancora occupato di quel "problema", Sebastian...}{}{5}{qu1162 2, gf2188 0, lf6 0}{202}{}
+{45}{Mi sono occupato di quel "problema", Sebastian...}{}{5}{qu1162 2, gf2188 1, lf6 0}{209}{}
+{46}{Hai detto che potresti essere interessato ad aiutarmi, Sebastian?}{}{5}{lf6 1, lf7 0}{212}{}
+{47}{Sei sicuro di non volerti unire a me, Sebastian?}{}{5}{lf7 1}{242}{jo 0 237}
+{48}{E:}{}{5}{}{0}{}
+{56}{Sì... il signor Willoughsby ha accennato al fatto che qualcuno avrebbe fatto un salto qui per un drink. [Si guarda intorno.] Posso rispettare un uomo che ha le palle per fare un salto nel Budello...}{Sì... il signor Willoughsby ha accennato al fatto che qualcuno avrebbe fatto un salto qui per un drink. [Si guarda intorno.] Posso rispettare una signora con la spina dorsale necessaria per fare un salto nel Budello...}{}{}{}{}
+{57}{Beh... suppongo che possiate definirmi un cittadino "preoccupato"...}{}{5}{}{61}{}
+{58}{E:}{}{5}{}{0}{}
+{61}{[Ti lancia uno sguardo valutativo.] Capisco. Il signor Willoughsby vi ha parlato dei suoi... "piani"... qui nel Budello?}{[Ti lancia uno sguardo valutativo.] Capisco. Il signor Willoughsby vi ha parlato dei suoi... "piani"... qui nel Budello?}{}{}{}{}
+{62}{Li ha menzionati. Forse potresti spiegarti meglio...?}{}{5}{}{66}{}
+{63}{E:}{}{5}{}{0}{}
+{66}{Beh... [Abbassa la voce, sporgendosi verso di voi.]... Il signor Willoughsby ha le sue preoccupazioni riguardo a ciò che sta accadendo qui nel Budello. Ne sapete qualcosa?}{Beh... [Abbassa la voce, sporgendosi verso di voi.]... Il signor Willoughsby ha le sue preoccupazioni riguardo a ciò che sta accadendo qui nel Budello. Ne sapete qualcosa?}{}{}{}{}
+{67}{Ne ho viste tante...}{}{5}{}{71}{re +5}
+{68}{Veramente poco, a dire il vero...}{}{5}{}{76}{re -5}
+{69}{E:}{}{5}{}{0}{}
+{71}{[Ti rivolge un cenno d'approvazione.] Beh, allora sono sicuro che saprai del Clan Maug e della Banda di Pollock...}{[Ti rivolge un cenno d'approvazione.] Beh, allora sono sicuro che saprai del Clan Maug e della Banda di Pollock...}{}{}{}{}
+{72}{Certo... a chi non piace?}{}{5}{}{107}{re +5}
+{73}{Beh... forse potreste rinfrescarmi la memoria...}{}{5}{lf1 0}{76}{lf1 1, re -5}
+{74}{Beh... forse potreste rinfrescarmi la memoria...}{}{5}{lf1 1}{97}{}
+{75}{E:}{}{5}{}{0}{}
+{76}{[Sebastian sembra un po' deluso dalla tua ignoranza.] Mmm. Il Bollore non è un posto in cui entrare senza sapere di cosa si tratta. Quasi tutti i posti sono così, a dire il vero. Ricordatelo... un giorno potrebbe salvarti la vita...}{[Sebastian sembra un po' deluso dalla tua ignoranza.] Mmm. Il Bollore non è un posto in cui entrare senza sapere di cosa si tratta. Quasi tutti i posti sono così, a dire il vero. Ricordatelo... un giorno potrebbe salvarti la vita...}{}{}{}{}
+{77}{Apprezzo la dritta, Sebastian. Stavi dicendo?}{}{5}{}{97}{re +5}
+{78}{Non ho chiesto il tuo consiglio, amico. Tienilo per te, la prossima volta...}{}{5}{}{93}{re -5}
+{79}{[Sogghigno.] Stavo mettendo alla prova TE, amico. Finora, non mi stai impressionando...}{}{5}{ps 12}{86}{re +5}
+{80}{[Sogghigno.] Stavo mettendo alla prova TE, amico. Finora, non mi stai impressionando...}{}{5}{ps -11}{89}{}
+{81}{E:}{}{5}{}{0}{}
+{86}{[Sebastian sorride; il tuo stratagemma sembra aver funzionato.] Mi piace la tua tecnica, amico mio. Devo ammetterlo... mi ha colto un po' alla sprovvista. Ben fatto...}{[Sebastian sorride; il tuo stratagemma sembra aver funzionato.] Mi piace la tua tecnica, amico mio. Devo ammetterlo... mi ha colto un po' alla sprovvista. Ben fatto...}{}{}{}{}
+{87}{Grazie. Perché non mi dite cosa PENSATE di questo posto...}{}{5}{}{97}{}
+{89}{[Sebastian sogghigna; il tuo stratagemma sembra aver fallito.] Bel tentativo, amico, ma qui non persuadi nessuno. Non sono sicuro che mi piaccia la piega che sta prendendo questa conversazione... forse il signor Willoughsby si è sbagliato a mandarti da me...}{[Sebastian sogghigna; il tuo stratagemma sembra aver fallito.] Bel tentativo, amico, ma qui non persuadi nessuno. Non sono sicuro che mi piaccia la piega che sta prendendo questa conversazione... forse il signor Willoughsby si è sbagliato a mandarti da me...}{}{}{}{}
+{90}{Per favore, accettate le mie scuse. Vorrei sentire cosa avete da dire...}{}{5}{}{97}{}
+{91}{Mhm. Dovrà indirizzarti all'obitorio, sciocco.}{}{5}{}{}{co, fl 20}
+{92}{Questo è stato solo una perdita di tempo. Buona giornata.}{}{5}{}{0}{}
+{93}{[Un lampo di rabbia nei suoi occhi, poi una fredda determinazione.] Come preferisci, straniero. Non mi importa minimamente se finisci per sanguinare nel fango. Forse faremmo bene a chiudere questa conversazione...}{[Un lampo di rabbia nei suoi occhi, poi una fredda determinazione.] Come preferisci, straniero. Non mi importa minimamente se finisci per sanguinare nel fango. Forse faremmo bene a chiudere questa conversazione...}{}{}{}{}
+{94}{Per favore, accettate le mie scuse. Vorrei sentire cosa avete da dire...}{}{5}{}{97}{re +5}
+{95}{No, ti sbagli. Lascerò TE a sanguinare nel fango...}{}{5}{}{}{co, fl 20}
+{96}{Sì. Ottima idea. Vi auguro buon viaggio.}{}{5}{}{0}{re -5}
+{97}{Beh, il Budello è un posto duro. Ci sono due bande qui che controllano la maggior parte delle attività criminali... una è il Clan Maug, e l'altra è la Banda di Pollock.}{Beh, il Budello è un posto duro. Ci sono due bande qui che controllano la maggior parte delle attività criminali... una è il Clan Maug, e l'altra è la Banda di Pollock.}{}{}{}{lf2 1}
+{98}{Capisco. Parlami un po' di loro...}{}{5}{}{102}{}
+{99}{K:}{}{5}{}{36}{}
+{100}{E:}{}{5}{}{0}{}
+{102}{Beh, la Banda di Pollock è un gruppo di furfanti raccogliticci che gestisce gli affari nel Budello Meridionale. Il Clan Maug si è trincerato al Bentley, un vecchio hotel poco a nord di qui. Sono un pizzico più intelligenti dei ragazzi della Banda di Pollock, ma non meno letali...}{Beh, la Banda di Pollock è un gruppo di furfanti raccogliticci che gestisce gli affari nel Budello Meridionale. Il Clan Maug si è trincerato al Bentley, un vecchio hotel poco a nord di qui. Sono un pizzico più intelligenti dei ragazzi della Banda di Pollock, ma non meno letali...}{}{}{}{}
+{103}{Continua...}{}{5}{}{107}{}
+{104}{E:}{}{5}{}{0}{}
+{107}{Come puoi ben immaginare, il Clan Maug e la Banda di Pollock non si vedono molto di buon occhio. Ci sono parecchi attriti tra i membri delle bande, e la maggior parte finisce con qualche morto...}{Come puoi ben immaginare, il Clan Maug e la Banda di Pollock non si vedono molto di buon occhio. Ci sono parecchi attriti tra i membri delle bande, e la maggior parte finisce con qualche morto...}{}{}{}{}
+{108}{Interessante. Che cosa c'entra il signor Willoughsby con tutto questo?}{}{5}{}{112}{}
+{109}{E:}{}{5}{}{0}{}
+{112}{Beh, il signor Willoughsby è un uomo importante qui in città. È alquanto preoccupato che la "feccia" qui del Budello si riversi nei quartieri migliori di Tarant. E, naturalmente, non può permettere che accada...}{Beh, il signor Willoughsby è un uomo importante qui in città. È alquanto preoccupato che la "feccia" qui del Budello si riversi nei quartieri migliori di Tarant. E, naturalmente, non può permettere che accada...}{}{}{}{lf3 1}
+{113}{Immagino sia qui che entri in gioco tu?}{}{5}{}{117}{}
+{114}{E:}{}{5}{}{0}{}
+{117}{[Sebastian fa un sorriso da lupo.] Esattamente.}{[Sebastian fa un sorriso da lupo.] Esattamente.}{}{}{}{}
+{118}{Mhm. Sembra una faccenda di cui potrei voler occuparmi...}{}{5}{}{122}{}
+{119}{Beh, vi auguro buona fortuna, Sebastian. Buona giornata...}{}{5}{}{0}{}
+{122}{[Sebastian vi guarda, stringendo gli occhi.] Davvero? Pensate di essere tagliati per questo genere di lavoro, amico?}{[Sebastian vi guarda, stringendo gli occhi.] Davvero? Pensate di essere tagliati per questo genere di lavoro, amico?}{}{}{}{}
+{123}{Stai mettendo in dubbio la mia tempra? Non te lo consiglierei...}{}{5}{}{-11}{}
+{124}{Penso di essere all'altezza del compito...}{}{5}{}{142}{}
+{125}{Che cosa intendete dire con... "questo genere di lavoro"?}{}{5}{}{137}{}
+{126}{E:}{}{5}{}{0}{}
+{127}{[Ti rivolge un'occhiata severa, poi annuisce in segno di approvazione.] Sì, sembra che tu sappia cavartela in un combattimento. Niente di personale...}{[Ti rivolge un'occhiata severa, poi annuisce in segno di approvazione.] Sì, sembra che tu sappia cavartela in un combattimento. Niente di personale...}{}{}{}{}
+{128}{Potremmo dire di sì. Ora... riguardo al lavoro...}{}{5}{}{142}{}
+{130}{[Sebastian ridacchia, apparentemente non impressionato.] Non puoi cavartela con le parole in una rissa da queste parti, ragazzo. E mai con me. Siamo intesi?}{[Sebastian ridacchia, apparentemente non impressionato.] Non puoi cavartela con le parole in una rissa da queste parti, ragazza. E mai con me. Siamo intesi?}{}{}{}{}
+{131}{Sì, suppongo di sì. Ma sono ancora interessato a lavorare con te...}{}{5}{}{142}{}
+{132}{Minacciami ancora, sciocco, e ti scaverai la fossa...}{}{5}{}{}{co, fl 20}
+{133}{Questa conversazione mi ha stancato. Buona giornata...}{}{5}{}{0}{}
+{137}{Che genere di lavoro, chiedi? [Sebastian ti rivolge uno sguardo cupo.] Beh, che genere di lavoro pensi che sia, amico? C'è un'infestazione qui nel Budello... qualcuno deve pur occuparsene.}{Che genere di lavoro, chiedi? [Sebastian ti rivolge uno sguardo cupo.] Beh, che genere di lavoro pensi che sia, amico? C'è un'infestazione qui nel Budello... qualcuno deve pur occuparsene.}{}{}{}{}
+{138}{Ah. Beh, ti ascolto, Sebastian.}{}{5}{}{142}{}
+{139}{Non credo che una cosa del genere mi interessi. Buona giornata...}{}{5}{}{0}{}
+{142}{Bene, bene. Ascolta, so qualcosa sul tuo conto... Il signor Willoughsby sa molto di ciò che accade qui a Tarant e all'estero, e mi tiene informato. Non so esattamente cosa tu stia cercando, ma potrei riuscire ad aiutarti.}{Bene, bene. Ascolta, so qualcosa sul tuo conto... Il signor Willoughsby sa molto di ciò che accade qui a Tarant e all'estero, e mi tiene informato. Non so esattamente cosa tu stia cercando, ma potrei riuscire ad aiutarti.}{}{}{}{}
+{143}{Che cosa state proponendo, Sebastian?}{}{5}{}{147}{}
+{147}{Quello che sto dicendo è... tu mi aiuti a sbarazzarmi del mio problema qui nel Budello, e allora potrei persuadermi ad aiutarti con il tuo. Che ne dici?}{Quello che sto dicendo è... tu mi aiuti a sbarazzarmi del mio problema qui nel Budello, e allora potrei persuadermi ad aiutarti con il tuo. Che ne dici?}{}{}{}{}
+{148}{Sembra affascinante. Continuiamo...}{}{5}{}{157}{re +5}
+{149}{Purtroppo non ho bisogno del vostro aiuto. Grazie lo stesso. Addio...}{}{5}{}{0}{re -5}
+{157}{[Sebastian annuisce, poi abbassa la voce.] Beh, come sapete, Darien Maug e Pollock hanno sempre spadroneggiato qui nel Budello. Sto cercando di occuparmi di quella particolare situazione...}{[Sebastian annuisce, poi abbassa la voce.] Beh, come sapete, Darien Maug e Pollock hanno sempre spadroneggiato qui nel Budello. Sto cercando di occuparmi di quella particolare situazione...}{}{}{}{}
+{158}{Beh, mi sono già "occupato" di Pollock...}{}{5}{gf2187 1, gf2188 0}{167}{re + 5}
+{159}{Beh, mi sono già "occupato" di Damien Maug...}{}{5}{gf2187 0, gf2188 1}{170}{re + 5}
+{160}{Scusa, vecchio mio. Li ho già fatti fuori entrambi...}{}{5}{gf2187 1, gf2188 1}{173}{re +10}
+{161}{Capisco. Che cosa intendi fare?}{}{5}{gf2187 0, gf2188 0}{176}{}
+{167}{Davvero? Eravate voi? Tanto di cappello, signore. Ho sentito di quel lavoretto... pulito e ordinato...}{Davvero? Eravate voi? Tanto di cappello, signora. Ho sentito di quel lavoretto... pulito e ordinato...}{}{}{}{}
+{168}{Grazie. E cosa intendete fare?}{}{5}{}{180}{}
+{170}{Davvero? Eravate voi? Tanto di cappello, signore. Ho sentito di quel lavoretto... pulito e ordinato...}{Davvero? Eravate voi? Tanto di cappello, signora. Ho sentito di quel lavoretto... pulito e ordinato...}{}{}{}{}
+{171}{Grazie. E cosa intendete fare?}{}{5}{}{182}{}
+{173}{Cosa? Avevo sentito di Pollock, ma anche di Maug? [Sebastian sembra sinceramente colpito.] Beh, pare che tu abbia già tenuto fede alla tua parte del patto, amico mio...}{Cosa? Avevo sentito di Pollock, ma anche di Maug? [Sebastian sembra sinceramente colpito.] Beh, pare che tu abbia già tenuto fede alla tua parte del patto, amico mio...}{}{}{}{}
+{174}{Non è stato niente. E per quanto riguarda la TUA parte, Sebastian?}{}{5}{}{212}{}
+{176}{Beh, di solito con tutte le lotte che ci sono da queste parti, le bande tendono a eliminarsi a vicenda. Ma ultimamente si dice che il Clan Maug stia crescendo di potere giorno dopo giorno... che sia solo questione di tempo prima che Darien Maug prenda il controllo di TUTTE le operazioni qui nel Budello...}{Beh, di solito con tutte le lotte che ci sono da queste parti, le bande tendono a eliminarsi a vicenda. Ma ultimamente si dice che il Clan Maug stia crescendo di potere giorno dopo giorno... che sia solo questione di tempo prima che Darien Maug prenda il controllo di TUTTE le operazioni qui nel Budello...}{}{}{}{}
+{177}{E allora?}{}{5}{}{178}{}
+{178}{Se Maug consolida il suo potere qui nel Budello senza alcuna opposizione, cosa gli impedirà di corrompere il resto della città nello stesso modo? Afferri il concetto, amico?}{Se Maug consolida il suo potere qui nel Budello senza alcuna opposizione, cosa gli impedirà di corrompere il resto della città nello stesso modo? Afferri il concetto, amico?}{}{}{}{}
+{179}{Chiaramente. Vuoi sbarazzarti di Maug.}{}{5}{}{187}{}
+{180}{Beh, con Pollock morto, Maug ha consolidato il suo potere qui nel Budello. Cosa gli impedirà di corrompere il resto della città nello stesso modo? Afferri il concetto, amico?}{Beh, con Pollock morto, Maug ha consolidato il suo potere qui nel Budello. Cosa gli impedirà di corrompere il resto della città nello stesso modo? Afferri il concetto, amico?}{}{}{}{}
+{181}{Chiaramente. Vuoi sbarazzarti di Maug.}{}{5}{}{187}{}
+{182}{Beh, con Maug morto, Pollock ha consolidato il suo potere qui nel Budello. Cosa gli impedirà di corrompere il resto della città nello stesso modo? Afferri il concetto, amico?}{Beh, con Maug morto, Pollock ha consolidato il suo potere qui nel Budello. Cosa gli impedirà di corrompere il resto della città nello stesso modo? Afferri il concetto, amico?}{}{}{}{}
+{183}{Chiaramente. Vuoi sbarazzarti di Pollock.}{}{5}{}{197}{}
+{187}{Ecco cosa ti propongo. Ti sbarazzi di Darien Maug per me, e potrei prendere in considerazione l'idea di aiutarti a risolvere il tuo problema... qualunque esso sia...}{Sì. Ecco cosa propongo. Ti sbarazzi di Darien Maug per me, e potrei prendere in considerazione l'idea di aiutarti a risolvere il tuo problema... qualunque esso sia...}{}{}{}{qu1162 1}
+{188}{Fatto.}{}{5}{}{192}{qu1162 2}
+{189}{Sei impazzito? Come se tradissi la mia stessa banda! Muori, sciocco!}{}{5}{rp 1002}{}{co,fl 20}
+{190}{Mhm. Interessante. Ci penserò su e mi farò risentire...}{}{5}{}{}{lf4 1, fl 191}
+{191}{Fate pure. Sarò qui ad aspettare se vorrete parlarne ancora...}{Fate pure. Sarò qui ad aspettare se vorrete parlarne ancora...}{}{}{}{}
+{192}{Bene. Quando avrai risolto il problema, torna qui e ne riparleremo...}{Bene. Quando avrai risolto il problema, torna qui e ne riparleremo...}{}{}{}{}
+{193}{E:}{}{5}{}{0}{}
+{197}{Ecco cosa ti propongo. Ti sbarazzi di Pollock per me, e potrei prendere in considerazione l'idea di aiutarti a risolvere il tuo problema... qualunque esso sia...}{Ecco cosa ti propongo. Ti sbarazzi di Pollock per me, e potrei prendere in considerazione l'idea di aiutarti a risolvere il tuo problema... qualunque esso sia...}{}{}{}{qu1161 1}
+{198}{Fatto.}{}{5}{}{192}{qu1161 2}
+{199}{Sei impazzito? Come se tradissi la mia stessa banda! Muori, sciocco!}{}{5}{rp 1003}{}{co,fl 20}
+{200}{Mhm. Interessante. Ci penserò su e mi farò risentire...}{}{5}{}{}{lf4 1, fl 191}
+{202}{Beh, buona fortuna allora. Tornate qui quando avrete fatto...}{Beh, buona fortuna allora. Tornate qui quando avrete fatto...}{}{}{}{}
+{203}{E:}{}{5}{}{0}{}
+{207}{Sì... ne avevo sentito parlare. Ben fatto.}{Sì... ne avevo sentito parlare. Ben fatto.}{}{}{}{qu1161 4}
+{208}{Quindi... hai detto che potresti essere interessato ad aiutarmi?}{}{5}{}{212}{}
+{209}{Sì... ne avevo sentito parlare. Ben fatto.}{Sì... ne avevo sentito parlare. Ben fatto.}{}{}{}{qu1162 4}
+{210}{Quindi... hai detto che potresti essere interessato ad aiutarmi?}{}{5}{}{212}{}
+{212}{Sì... mi sembri un tipo piuttosto in gamba. Di cosa ti occupi esattamente?}{Sì... mi sembri una donna piuttosto in gamba. Di cosa ti occupi esattamente?}{}{}{}{lf6 1}
+{213}{Beh, è una lunga storia...[Gliela racconti.]}{}{5}{}{222}{}
+{214}{Scusa, non posso dirlo. Ma mi aspetto comunque che tu tenga fede ai tuoi impegni...}{}{5}{}{217}{}
+{215}{Forse ne parleremo più tardi. Buona giornata...}{}{5}{}{0}{}
+{217}{[Scuote la testa, tornando a guardare nel suo boccale di ale.] Mi spiace, amico. Non vado a infilarmi ciecamente in QUALSIASI situazione senza sapere a cosa vado incontro. Se continui a serbare il segreto, andrai avanti da solo...}{[Scuote la testa, tornando a guardare nel suo boccale di ale.] Mi spiace, amico. Non vado a infilarmi ciecamente in QUALSIASI situazione senza sapere a cosa vado incontro. Se continui a serbare il segreto, andrai avanti da solo...}{}{}{}{}
+{218}{Va bene. È una lunga storia... [Raccontagliela.]}{}{5}{}{222}{}
+{219}{Scordatelo. Non faceva parte dell'accordo. Buona giornata.}{}{5}{}{0}{}
+{220}{Forse ne parleremo più tardi. Buona giornata...}{}{5}{}{0}{}
+{222}{[Aspetta un attimo prima di continuare.] Dunque. Stai dicendo che tutto questo ti è capitato perché sei l'unico superstite del disastro dell'IFS Zephyr?}{[Aspetta un attimo prima di continuare.] Dunque. Stai dicendo che tutto questo ti è capitato perché sei l'unico superstite del disastro dell'IFS Zephyr?}{}{}{}{}
+{223}{Sì.}{}{5}{}{232}{}
+{224}{No... ma è stata una bella battuta, non trovi vecchio mio?}{}{5}{}{227}{}
+{225}{E:}{}{5}{}{0}{}
+{227}{[Sebastian appare un po' confuso.] Hmmm. La tua storia non sembra proprio convincente, amico. Forse è meglio se le nostre strade si dividono qui...}{[Sebastian appare un po' confuso.] Hmmm. La tua storia non sembra proprio convincente, amico. Forse è meglio se le nostre strade si dividono qui...}{}{}{}{}
+{228}{E:}{}{5}{}{0}{}
+{232}{Beh, non sono un eroe, ma mi piace una buona rissa. Mi sembri una persona affidabile, e potrei essere disposto a dare una mano...}{Beh, non sono un eroe, ma mi piace una buona rissa. Mi sembri una persona affidabile, e potrei essere disposto a dare una mano...}{}{}{}{}
+{233}{Quindi, ti unirai a me allora...?}{}{5}{}{242}{jo 0 237}
+{237}{Sicuro, amico. Perché non ci mettiamo in cammino...}{Sicuro, amico. Perché non ci mettiamo in cammino...}{}{}{}{}
+{238}{Benvenuto a bordo, Sebastian.}{}{5}{}{0}{}
+{242}{C'è altro?}{C'è altro?}{}{}{}{lf7 1}
+{243}{K:}{}{5}{}{36}{}
+{244}{E:}{}{5}{}{0}{}
+{256}{Cosa posso fare per voi?}{Cosa posso fare per voi?}{}{}{}{}
+{257}{B:}{}{5}{wa 0}{}{}
+{258}{Ho qualche domanda per voi, Sebastian...}{}{5}{wa 0}{264}{}
+{259}{Vorrei che faceste qualcosa per me, Sebastian...}{}{5}{wa 0}{354}{}
+{260}{Che genere di cose sai costruire, Sebastian?}{}{5}{wa 0}{}{su}
+{261}{Potete smettere di aspettare adesso, Sebastian...}{}{5}{wa 1}{376}{uw 0 362}
+{262}{E:}{}{5}{}{0}{}
+{263}{Duh...}{}{-4}{}{}{fl 550}
+{264}{Cosa ti serve sapere?}{Cosa ti serve sapere?}{}{}{}{}
+{265}{Vorrei sapere alcune cose su di voi, Sebastian...}{}{5}{}{}{ce}
+{266}{Sai qualcosa dell'Isola di Thanatos, Sebastian?}{}{5}{ss 17, ss -17}{541}{}
+{267}{Sebastian! Che cosa faremo adesso?}{}{5}{ss 24, ss -24}{545}{}
+{268}{Cosa sai di questo posto? [Tristi Colline.]}{}{5}{ia 1}{388}{}
+{269}{Cosa sai di questo posto? [Tarant.]}{}{5}{ia 21}{392}{}
+{270}{Cosa sapete di questo posto? [Radice Nera.]}{}{5}{ia 3}{396}{}
+{271}{Cosa sapete di questo posto? [Acquachiara.]}{}{5}{ia 10}{400}{}
+{272}{Cosa sai di questo posto? [Thanatos.]}{}{5}{ia 23}{405}{}
+{273}{Sembrate arrabbiato con me, Sebastian! Posso fare qualcosa per voi?}{}{5}{re -20}{330}{}
+{274}{E:}{}{5}{}{0}{}
+{330}{Sono alquanto insoddisfatto di come viene gestita l'intera operazione, amico. Naturalmente, una bottiglia di vino aiuta sempre un uomo a dimenticare i suoi guai...}{Sono alquanto insoddisfatto di come viene gestita l'intera operazione, amico. Naturalmente, una bottiglia di vino aiuta sempre un uomo a dimenticare i suoi guai...}{}{}{}{}
+{331}{Suvvia, Sebastian... è davvero necessario?}{}{5}{ch 20}{336}{re +20}
+{332}{Capisco. E dà il caso che ne abbia un po' proprio qui con me...}{}{5}{in 3608, ch -19}{-17}{re +20}
+{333}{Vedrò di procurarvene un po', Sebastian...}{}{5}{ni 3608, ch -19}{344}{}
+{334}{Oh, quali sciocchezze arriviamo a sognare! Andiamo, d'accordo?}{}{5}{}{}{re -5, fl 346}
+{336}{[Sebastian ti lancia un'occhiata astuta, poi sorride.] Hmmm. Forse sto esagerando un po'. Dimentichiamo che abbia detto qualcosa...}{[Sebastian ti lancia un'occhiata astuta, poi sorride.] Hmmm. Forse sto esagerando un po'. Dimentichiamo che abbia detto qualcosa...}{}{}{}{}
+{337}{E:}{}{5}{}{0}{}
+{338}{[Prende la bottiglia, scolandola in un unico lungo sorso.] Ah. Muoviamoci, che ne dite?}{[Prende la bottiglia, scolandola in un unico lungo sorso.] Ah. Muoviamoci, che ne dite?}{}{}{}{}
+{339}{Quindi ti unirai di nuovo a me, Sebastian?}{}{5}{}{376}{jo 0 378}
+{340}{E:}{}{5}{}{0}{}
+{344}{Prima facciamo, meglio è, amico...}{Prima facciamo, meglio è, amico...}{}{}{}{}
+{345}{E:}{}{5}{}{0}{}
+{346}{Capisco. Suppongo che tutti dobbiamo fare le nostre scelte, amico...}{Capisco. Suppongo che tutti dobbiamo fare le nostre scelte, amico...}{}{}{}{}
+{354}{Cosa volete che faccia?}{Cosa volete che faccia?}{}{}{}{}
+{355}{Allontanati, Sebastian.}{}{5}{}{0}{so}
+{356}{Avvicinati un po', Sebastian.}{}{5}{}{0}{sc}
+{357}{Aspetta qui per un po'...}{}{5}{wa 0}{365}{wa}
+{358}{Potete smettere di aspettare adesso, Sebastian...}{}{5}{wa 1}{376}{uw 0 362}
+{359}{Credo sia meglio che tu lasci il gruppo.}{}{5}{}{368}{lv}
+{360}{[Indietro]}{}{5}{}{256}{}
+{362}{Muoviamoci...}{Muoviamoci...}{}{}{}{}
+{363}{E:}{}{5}{}{0}{}
+{365}{Aspetterò qui per un po', ma non fate tardi...}{Aspetterò qui per un po', ma non fate tardi...}{}{}{}{}
+{366}{E:}{}{5}{}{0}{}
+{368}{Capisco. Beh, buona fortuna.}{Capisco. Beh, buona fortuna.}{}{}{}{lf31 1}
+{369}{E:}{}{5}{}{0}{}
+{371}{Salve, amico. Cosa ti riporta qui?}{Salve, amico. Cosa ti riporta qui?}{}{}{}{}
+{372}{Ti unisci a me?}{}{5}{}{376}{jo 0 378}
+{373}{Sembrate arrabbiato con me, Sebastian! Posso fare qualcosa per voi?}{}{5}{re -20}{330}{}
+{374}{E:}{}{5}{}{0}{}
+{375}{Duh...}{}{-4}{}{}{fl 550}
+{376}{C'è altro?}{C'è altro?}{}{}{}{}
+{377}{E:}{}{5}{}{0}{}
+{378}{Sì, mi sembra un'ottima idea. Andiamo...}{Sì, mi sembra un'ottima idea. Andiamo...}{}{}{}{lf31 0}
+{379}{E:}{}{5}{}{0}{}
+{381}{Mhm. Mi hai fatto aspettare parecchio, non è vero?}{Mhm. Mi hai fatto aspettare parecchio, non è vero?}{}{}{}{}
+{382}{Scusami per prima, Sebastian. Ti unirai di nuovo a me?}{}{5}{}{376}{jo 0 386}
+{383}{Sembrate arrabbiato con me, Sebastian! Posso fare qualcosa per voi?}{}{5}{re -20}{330}{}
+{384}{E:}{}{5}{}{0}{}
+{385}{Duh...}{}{-4}{}{}{fl 550}
+{386}{Sì, immagino di essere pronto ad andare...}{Sì, immagino di essere pronto ad andare...}{}{}{}{}
+{387}{E:}{}{1}{}{0}{}
+{388}{Tristi Colline... una piccola cittadina mineraria. Non succede molto da queste parti, a quanto ne so...}{Tristi Colline... una piccola cittadina mineraria. Non succede molto da queste parti, a quanto ne so...}{}{}{}{}
+{389}{K:}{}{1}{}{256}{}
+{390}{E:}{}{1}{}{0}{}
+{392}{Questa è Tarant. La città ha quasi tutto ciò di cui potresti aver bisogno... un bel posto per un tecnologo. [Sebastian sorride cupamente.] E c'è sempre un sacco di lavoro per un uomo che non ha paura di sporcarsi un po' le mani...}{Questa è Tarant. La città ha quasi tutto ciò di cui potresti aver bisogno... un bel posto per un tecnologo. [Sebastian sorride cupamente.] E c'è sempre un sacco di lavoro per un uomo che non ha paura di sporcarsi un po' le mani...}{}{}{}{}
+{393}{K:}{}{1}{}{256}{}
+{394}{E:}{}{1}{}{0}{}
+{396}{Questa è Radice Nera. Guardati le spalle qui intorno... un mucchio di marinai ubriachi che non hanno altro da fare che attaccar briga. Se cerchi informazioni, il Barnacolo Agro, giù al molo, è sempre un buon punto di partenza...}{Questa è Radice Nera. Guardati le spalle qui intorno... un mucchio di marinai ubriachi che non hanno altro da fare che attaccar briga. Se cerchi informazioni, il Barnacolo Agro, giù al molo, è sempre un buon punto di partenza...}{}{}{}{}
+{397}{K:}{}{1}{}{256}{}
+{398}{E:}{}{1}{}{0}{}
+{400}{Acquachiara? Fanno buone armi da queste parti... questo lo so. E un uomo come me è sempre alla ricerca di buone armi...}{Acquachiara? Fanno buone armi da queste parti... questo lo so. E un uomo come me è sempre alla ricerca di buone armi...}{}{}{}{}
+{401}{K:}{}{1}{}{256}{}
+{402}{E:}{}{1}{}{0}{}
+{405}{Cosa so di Thanatos? Cosa non ne so, vecchio mio! Territori inesplorati, malvagie bestie mangia-uomini, e più miti e leggende di un dannato storico elfico! Ah AH! Non c'è posto in cui preferirei essere!}{Cosa so di Thanatos? Cosa non ne so, signora! Territori inesplorati, malvagie bestie mangia-uomini, e più miti e leggende di un dannato storico elfico! Ah AH! Non c'è posto in cui preferirei essere!}{}{}{}{}
+{406}{K:}{}{1}{}{256}{}
+{407}{E:}{}{1}{}{0}{}
+{541}{Thanatos? Poco o nulla, se non che dovrebbe essere il posto più pericoloso che esista. Non sono uno che si tira indietro davanti a una rissa, ma non è che non veda l'ora di visitarlo...}{Thanatos? Poco o nulla, se non che dovrebbe essere il posto più pericoloso che esista. Non sono uno che si tira indietro davanti a una rissa, ma non è che non veda l'ora di visitarlo...}{}{}{}{}
+{542}{Ancora una o due cose...}{}{5}{}{256}{}
+{543}{E:}{}{1}{}{0}{}
+{545}{Cosa pensi che faremo? Spegniamo questo gioco e andiamo a letto! A volte mi stupisci...}{Cosa pensi che faremo? Spegniamo questo gioco e andiamo a letto! A volte mi stupisci...}{}{}{}{}
+{546}{Ancora una o due cose...}{}{5}{}{256}{}
+{547}{E:}{}{1}{}{0}{}
+{550}{[Sebastian vi lancia un'occhiata severa, disapprovando il vostro attuale stato mentale.]}{[Sebastian vi lancia un'occhiata severa, disapprovando il vostro attuale stato mentale.]}{}{}{}{}

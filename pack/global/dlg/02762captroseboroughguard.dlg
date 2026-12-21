@@ -1,0 +1,36 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
+{3}{Devo averti sentito male...}{}{5}{re-40, ch10}{70}{re50 }
+{4}{La prego, perdoni la mia presenza, signore. Non intendo offenderla.}{}{5}{re-40, ch-9}{80}{re45 }
+{6}{W:}{}{-4}{lf1 0, re41}{0}{lf1 1, fl 90}
+{7}{C'è una questione di cui vorrei parlarle.}{}{5}{lf1 1, re41, qb1157 3}{30}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Sono il Capitano della Guardia di Roseborough. Come posso esserle utile?}{Sono il Capitano della Guardia di Roseborough. Come posso esserle utile?}{}{}{}{ }
+{21}{Ho delle notizie che potrebbe trovare interessanti...}{}{5}{lf1 1, qa1157 1}{30}{ }
+{28}{Niente. Io va via.}{}{-4}{}{0}{ }
+{29}{Nulla al momento, grazie.}{}{5}{}{0}{ }
+{30}{E di cosa si tratterebbe?}{E di cosa si tratterebbe?}{}{}{}{ }
+{31}{Sta cercando gli uomini sbagliati per il recente furto alla locanda.}{}{5}{qa1157 1, qb1157 3, gf2637 1}{40}{ }
+{32}{So dove si nascondono i ladri che sta cercando.}{}{5}{qa1157 1, qb1157 3}{100}{al-50 }
+{39}{Oh, nulla. Errore mio. Buona giornata.}{}{5}{}{0}{ }
+{40}{Davvero?}{Davvero?}{}{}{}{ }
+{41}{Sì. Frederik si è vantato con me di come abbia incastrato alcuni halfling.}{}{5}{}{50}{ }
+{50}{Suppongo che lei possa dimostrarlo?}{Suppongo che lei possa dimostrarlo?}{}{}{}{ }
+{51}{Mentre si vantava mi ha mostrato una statua proveniente dal furto...}{}{5}{}{60}{ }
+{60}{[Sembra convinto.] Frederik! Avevo il presentimento che fosse molto più coinvolto in questa faccenda di quanto ammettesse! La ringrazio per questa informazione, signore, manderò alcuni dei miei uomini ad arrestare Frederik.}{[Sembra convinto.] Frederik! Avevo il presentimento che fosse molto più coinvolto in questa faccenda di quanto ammettesse! La ringrazio per questa informazione, signora, manderò alcuni dei miei uomini ad arrestare Frederik.}{}{}{}{gf2638 1 }
+{61}{Prego. Buona giornata.}{}{5}{}{0}{ }
+{70}{Mi scusi, signore, l'avevo scambiato per uno di quegli, ehm, indesiderabili dei bassifondi che vanno e vengono da queste parti. Cosa posso fare per lei?}{Mi scusi, signora, l'avevo scambiata per una di quegli, ehm, indesiderabili dei bassifondi che vanno e vengono da queste parti. Cosa posso fare per lei?}{}{}{}{ }
+{71}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{72}{C'è una questione di cui vorrei parlarle.}{}{5}{lf1 1, qa1157 1}{30}{ }
+{79}{Nulla al momento. Buona giornata.}{}{5}{}{0}{ }
+{80}{Sì, sì, certo. Tutti uguali davanti alla legge e via dicendo, eh? Cosa posso fare per lei?}{Sì, sì, certo. Tutti uguali davanti alla legge e via dicendo, eh? Cosa posso fare per lei?}{}{}{}{ }
+{81}{W:}{}{5}{lf1 0}{20}{lf1 1 }
+{82}{C'è una questione di cui vorrei parlarle.}{}{5}{lf1 1, qa1157 1}{30}{ }
+{89}{Nulla al momento. Buona giornata.}{}{5}{}{0}{ }
+{90}{Sono il Capitano della Guardia di Roseborough. Circolare, prego, non ho tempo per parlare con lo scemo del villaggio.}{Sono il Capitano della Guardia di Roseborough. Circolare, prego, non ho tempo per parlare con lo scemo del villaggio.}{}{}{}{ }
+{91}{Grazie per averci aiutato a mettere dietro le sbarre quel miserabile di Frederik.}{Grazie per averci aiutato a mettere dietro le sbarre quel miserabile di Frederik.}{}{}{}{ }
+{100}{Oh, davvero?}{Oh, davvero?}{}{}{}{ }
+{101}{Sì. [Mostragli dove si trovano sulla tua mappa.]}{}{5}{}{110}{qu1157 6, lf3 1, gf2639 1 }
+{110}{Fa piacere sapere che ci siano cittadini coscienziosi pronti a dare una mano alla Guardia! Oh, e c'è anche una piccola ricompensa: 150 monete. Ecco a lei, e grazie ancora.}{Fa piacere sapere che ci siano cittadini coscienziosi pronti a dare una mano alla Guardia! Oh, e c'è anche una piccola ricompensa: 150 monete. Ecco a lei, e grazie ancora.}{}{}{}{$$150 }
+{119}{A:}{}{1}{}{0}{ }
+{120}{Grazie per averci aiutato a mettere quei ladri dietro le sbarre.}{Grazie per averci aiutato a mettere quei ladri dietro le sbarre.}{}{}{}{ }

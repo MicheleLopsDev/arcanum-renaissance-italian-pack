@@ -1,0 +1,36 @@
+{1}{[L'odore di alcol che emana questo tipo ti mozza quasi il fiato.] Cosa? Che c'è? [Hic] Chi sei tu?}{[L'odore di alcol che emana questo tipo ti mozza quasi il fiato.] Cosa? Che c'è? [Hic] Chi sei tu?}{}{}{}{gf2343 1}
+{2}{W:}{}{1}{}{10}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{[Ti guarda intensamente, tentando senza successo di mettere a fuoco.] Ma insomma, sono l'onorevole [hic] Sir M... Matt de Cesare, esq[hic]uire.}{[Ti guarda intensamente, tentando senza successo di mettere a fuoco.] Ma insomma, sono l'onorevole [hic] Sir M... Matt de Cesare, esq[hic]uire.}{}{}{}{}
+{11}{Devo portarti un messaggio da parte di Thom Grak.}{}{5}{qa1130 1}{15}{}
+{12}{Mezzorco volere che ti dico na cosa.}{}{-4}{qa1130 1}{15}{}
+{13}{È tuo questo? [Mostragli i fiammiferi trovati nella tomba.]}{}{5}{qu1130 0, in5698, lf5 0}{120}{lf5 1}
+{14}{E:}{}{1}{}{0}{}
+{15}{Cosa? Oh... uh... che cosa vuole adesso quel vecchio rompiscatole? [Hic]}{Cosa? Oh... uh... che cosa vuole adesso quel vecchio rompiscatole? [Hic]}{}{}{}{}
+{16}{Ti sta aspettando al chiosco di Kensington Broadway.}{}{5}{}{20}{qu1130 4}
+{17}{Lui aspetta a Kensintong Brodvei. Sotto ferania tieni aperto.}{}{-4}{}{20}{qu1130 4}
+{20}{Oh, davvero? [Si sporge in avanti, e si raddrizza all'ultimo minuto prima di caderti addosso.] Stupido [hic] uomo d'affari borghese! Che aspetti!}{Oh, davvero? [Si sporge in avanti, e si raddrizza all'ultimo minuto prima di caderti addosso.] Stupido [hic] uomo d'affari borghese! Che aspetti!}{}{}{}{}
+{21}{Bene, il mio lavoro è finito. Buona giornata.}{}{5}{}{0}{gf2597 1, fl 46}
+{22}{Hurk.}{}{-4}{}{0}{gf2597 1, fl 46}
+{35}{[Diventa evidente che la sua ubriachezza era una farsa quando ti afferra rapidamente.] Chi sei?! Perché lo hai condotto qui da me? Parla in fretta, prima che ti uccida!}{[Diventa evidente che la sua ubriachezza era una farsa quando ti afferra rapidamente.] Chi sei?! Perché lo hai condotto qui da me? Parla in fretta, prima che ti uccida!}{}{}{}{}
+{36}{Cosa? Di cosa stai parlando?}{}{5}{}{55}{}
+{37}{Urgh?}{}{-4}{}{0}{fl 45 lf1 1}
+{45}{[Ti lascia andare.] Oh, capisco, un idiota. Ovviamente eri un'innocente pedina in tutta questa storia. Addio allora.}{[Ti lascia andare.] Oh, capisco, un idiota. Ovviamente eri un'innocente pedina in tutta questa storia. Addio allora.}{}{}{}{}
+{46}{Attento!}{Attento!}{}{}{}{}
+{55}{Sei uno degli uomini di Grak, vero?}{Non ho mai visto Grak usare donne prima d'ora... ma tu lavoravi per lui, vero?}{}{}{}{}
+{56}{L'ho incontrato per strada. Mi ha chiesto di fargli un favore, tutto qui.}{}{5}{}{65}{}
+{57}{Se non mi lasci andare adesso, te ne pentirai.}{}{5}{}{0}{co}
+{65}{[Esita un momento, guardandoti.] Sarò anche pazzo, ma ti credo. Ora sparisci di qui, prima che io cambi idea. [Ti lascia andare.]}{[Esita un momento, guardandoti.] Sarò anche pazzo, ma ti credo. Ora sparisci di qui, prima che io cambi idea. [Ti lascia andare.]}{}{}{}{}
+{66}{Aspetta - che senso aveva tutto questo?}{}{5}{}{75}{}
+{74}{E:}{}{1}{}{0}{lf1 1}
+{75}{[Si guarda intorno.] Non possiamo parlare qui... seguimi.}{[Si guarda intorno.] Non possiamo parlare qui... seguimi.}{}{}{}{}
+{76}{Va bene.}{}{5}{}{-8}{}
+{95}{Sì... cos'è?}{Sì... cos'è?}{}{}{}{}
+{96}{Voglio capire in quale faccenda mi sono imbattuto...}{}{5}{}{75}{}
+{97}{Vojo sape' che succede qua. Io no capisco.}{}{-4}{}{0}{fl 115}
+{106}{E:}{}{1}{}{0}{}
+{115}{È troppo complesso perché un imbecille come te possa capire. Ti prego, lasciami in pace.}{È troppo complesso perché un imbecille come te possa capire. Ti prego, lasciami in pace.}{}{}{}{}
+{120}{Eh? [I suoi occhi sembrano schiarirsi per un breve momento.] Non so cosa, uh... questo non è mio. Lasciami in pace. [Hic]}{Eh? [I suoi occhi sembrano schiarirsi per un breve momento.] Non so cosa, uh... questo non è mio. Lasciami in pace. [Hic]}{}{}{}{}
+{121}{Aspetta un minuto - qual è il tuo gioco qui?}{}{7}{}{0}{fl 129}
+{128}{E:}{}{1}{}{0}{}
+{129}{Vattene! [Inciampa verso di te.] Non voglio [hic] dover diventare violento con te... [si volta di nuovo verso il bar, ignorandoti.]}{Vattene! [Inciampa verso di te.] Non voglio [hic] dover diventare violento con te... [si volta di nuovo verso il bar, ignorandoti.]}{}{}{}{}

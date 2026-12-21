@@ -1,0 +1,13 @@
+{1}{Quella è la spada ancestrale della mia famiglia! Quel cane aveva la mia spada!}{Quella è la spada ancestrale della mia famiglia! Quel cane aveva la mia spada!}{}{1}{}{}
+{2}{Vorresti riaverla indietro?}{}{5}{}{10}{}
+{3}{È un'ottima spada. Ti dispiacerebbe se la tenessi con me per un po'?}{}{5}{}{0}{fl 16}
+{4}{Tu la vuole?}{}{-4}{}{10}{}
+{5}{Io può tenere? Per favooore?}{}{-4}{}{0}{fl 16}
+{10}{Il bottino di guerra spetta al comandante, che può farne ciò che vuole. Se scegliete di restituirmi la spada, sarei onorato di accettarla.}{Il bottino di guerra spetta al comandante, che può farne ciò che vuole. Se scegliete di restituirmi la spada, sarei onorato di accettarla.}{}{}{}{}
+{11}{Eccola. [Gli porgi la spada.]}{}{5}{}{0}{in2031, fl 18}
+{12}{Qui sta.}{}{-4}{}{0}{in2031, fl 18}
+{13}{In tal caso, forse la terrò con me ancora per un po'.}{}{5}{}{0}{fl 17}
+{14}{Va bene. Allora io tiene!}{}{-4}{}{0}{fl 17}
+{16}{Il bottino di guerra spetta al comandante, che può farne ciò che vuole. Se scegliete di tenere la spada, è un vostro diritto.}{Il bottino di guerra spetta al comandante, che può farne ciò che vuole. Se scegliete di tenere la spada, è un vostro diritto.}{}{}{}{}
+{17}{Come desiderate, signore.}{Come desiderate, signora.}{}{}{}{}
+{18}{Avete la mia gratitudine, signore.}{Avete la mia gratitudine, signora.}{}{}{}{}

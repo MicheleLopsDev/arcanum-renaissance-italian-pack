@@ -1,0 +1,15 @@
+{1}{Molte grazie per avermi riportato nel regno dei viventi. Una bella seccatura, tutta questa storia della morte, sai.}{Molte grazie per avermi riportato nel regno dei viventi. Una bella seccatura, tutta questa storia della morte, sai.}{}{1}{}{ }
+{2}{Non vale nemmeno la pena parlarne, davvero. Vuoi unirti di nuovo a me?}{}{5}{}{15}{jo 1 10 lf30 1}
+{3}{Tu unire.}{}{-4}{}{15}{jo 1 10 lf30 1}
+{9}{E:}{}{1}{}{0}{  lf30 1}
+{10}{Certamente.}{Certamente. Non occorre nemmeno chiederlo.}{}{2}{}{ }
+{11}{Andiamo, allora.}{}{5}{}{-10}{ }
+{12}{Va bene.}{}{-4}{}{-10}{ }
+{15}{Ci sarà altro?}{Ci sarà altro?}{}{3}{}{ }
+{16}{N:}{}{1}{}{0}{ }
+{20}{Vi prego, liberatemi se non intendete riportarmi in vita... questo dolore è fin troppo duro da sopportare...}{Vi prego, liberatemi se non intendete riportarmi in vita... questo dolore è fin troppo duro da sopportare...}{}{4}{}{ }
+{25}{Grazie ancora per aver resuscitato le mie vecchie ossa, persino questo posto è meglio dell'aldilà. Di cosa avete bisogno?}{Grazie ancora per aver resuscitato le mie vecchie ossa, persino questo posto è meglio dell'aldilà. Di cosa avete bisogno?}{}{5}{}{ }
+{26}{Non vale nemmeno la pena parlarne, davvero. Vuoi unirti di nuovo a me?}{}{5}{}{15}{jo 1 10}
+{27}{Tu unire.}{}{-4}{}{15}{jo 1 10}
+{33}{E:}{}{1}{}{0}{ }
+{34}{Molte grazie per avermi riportato nel regno dei viventi. Una bella seccatura, tutta questa storia della morte, sai.}{Molte grazie per avermi riportato nel regno dei viventi. Una bella seccatura, tutta questa storia della morte, sai.}{}{6}{}{ }

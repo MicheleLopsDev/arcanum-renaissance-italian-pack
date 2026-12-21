@@ -1,0 +1,118 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, Maestro. Posso chiedervi quale collegio padroneggiate?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Di quale collegio siete maestra, grande maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Quindi di cosa sei la maestra, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonate la mia eventuale offesa grande maga. Posso chiedere il vostro nome?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh... posso chiedere il vostro nome, signore?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Abbastanza scortese per una "maestra". Voi chi siete, comunque?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Ho una domanda.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Maestro Jerryl? Posso farvi una domanda?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Posso avere un momento del vostro tempo, signor Jerryl?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Uff! ...ho una domanda... "maestra".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Perdonate la mia intrusione, signor Jerryl. Posso fare una domanda?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Posso avere un momento del vostro tempo, signor Jerryl?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Ehm... Quale tuo nome?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Ehm... quale tuo nome, cattiva?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Ehm... Io chiede cosa, cattiva?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Ho migliorato le mie abilità mentali, Maestro Jerryl.}{}{5}{lf4 1, sc7 5, lf5 0}{78}{}
+{19}{Ho potenziato la mia aura magica, Maestro Jerryl.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Sono interessato a diventare maestro del college mentale.}{}{5}{gf2411 0, ma30, sc7 5}{101}{}
+{21}{Non ho ancora completato la prova per la maestria, signor Jerryl.}{}{5}{LF7 1, gf2419 0}{115}{}
+{22}{Ho completato la prova e sono diventato maestro del college mentale!}{}{5}{gf2419 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Io sono il signor Edgar Jerryl, Maestro del college degli incantesimi mentali.}{Io sono il signor Edgar Jerryl, Maestro del college degli incantesimi mentali.}{}{}{}{lf1 1}
+{29}{Sono onorato di conoscervi, signore.}{}{5}{sc7 1, sc7 -4, lf4 0}{73}{}
+{30}{Sono onorato di conoscervi, signore.}{}{5}{sc7 5, lf5 0}{78}{}
+{31}{Cosa ne pensate della tecnologia, signore?}{}{5}{sc7 0, lf3 0}{65}{}
+{32}{Vi prego, spiegatemi il college magico mentale.}{}{5}{sc7 0, lf2 0}{57}{}
+{33}{Dimmi di mente?}{}{-4}{sc7 0, lf2 0}{57}{}
+{34}{Che tu penzà di tecnalogia?}{}{-4}{sc7 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc7 0}{0}{}
+{36}{Che cosa vi serve?}{Che cosa vi serve?}{}{}{}{}
+{37}{Ho migliorato le mie abilità mentali, Maestro Jerryl.}{}{5}{lf4 1, sc7 5, lf5 0}{78}{}
+{38}{Ho potenziato la mia aura magica, Maestro Jerryl.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Sono interessato a diventare maestro del college mentale.}{}{5}{gf2411 0, ma30, sc7 5}{101}{}
+{40}{Cosa ne pensate della tecnologia, signore?}{}{5}{lf3 0}{65}{}
+{41}{Vi prego, spiegatemi il college magico mentale.}{}{5}{lf2 0}{57}{}
+{42}{Dimmi di mente?}{}{-4}{lf2 0}{57}{}
+{43}{Che tu penzà di tecnalogia?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Mmm... C'è qualcos'altro, @pcname@?}{C'è qualcos'altro, @pcname@?}{}{}{}{}
+{47}{Ho migliorato le mie abilità mentali, Maestro Jerryl.}{}{5}{lf4 1, sc7 5, lf5 0}{78}{}
+{48}{Ho potenziato la mia aura magica, Maestro Jerryl.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Sono interessato a diventare maestro del college mentale.}{}{5}{gf2411 0, ma30, sc7 5}{101}{}
+{50}{Cosa ne pensate della tecnologia, signore?}{}{5}{lf3 0}{65}{}
+{51}{Vi prego, spiegatemi il college magico mentale.}{}{5}{lf2 0}{57}{}
+{52}{No. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{53}{Dimmi di mente?}{}{-4}{lf2 0}{57}{}
+{54}{Che tu penzà di tecnalogia?}{}{-4}{lf3 0}{65}{}
+{55}{No. Grazie.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Certamente. Il college mentale si occupa di manipolare la mente di un'altra persona, o persino di una bestia. Incredibilmente utile contro un avversario. Il potere della mente può essere alquanto inebriante... È un potere facile da abusare.}{Certamente. Il college mentale si occupa di manipolare la mente di un'altra persona, o persino di una bestia. Incredibilmente utile contro un avversario. Il potere della mente può essere alquanto inebriante... È un potere facile da abusare.}{}{}{}{lf2 1}
+{58}{Sì... Posso capire quanto sia facile abusare di un tale potere.}{}{5}{}{46}{}
+{59}{Mmm... Una forma di magia molto interessante, signore.}{}{5}{}{46}{}
+{60}{Che potere! Manipolare la mente altrui! Affascinante...}{}{5}{}{46}{re+2}
+{61}{Cosa ne pensate della tecnologia, signore?}{}{5}{lf3 0}{65}{}
+{62}{Che tu penzà di tecnalogia?}{}{-4}{lf3 0}{65}{}
+{63}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{È un futile spreco di tempo, a mio parere! Non riesco a comprendere il fascino che la tecnologia esercita su molti... La magia è chiaramente lo strumento più potente. Beh, si dice che ogni minuto nasca uno sciocco...}{È un futile spreco di tempo, a mio parere! Non riesco a comprendere il fascino che la tecnologia esercita su molti... La magia è chiaramente lo strumento più potente. Beh, si dice che ogni minuto nasca uno sciocco...}{}{}{}{lf3 1}
+{66}{Sono completamente d'accordo con voi, Maestro Jerryl.}{}{5}{}{46}{re+3}
+{67}{Mi offendo nell'essere chiamato sciocco, mago...}{}{5}{ma-29}{}{re-3, fl 123}
+{68}{Hmm... Un'opinione interessante. Grazie per averla condivisa con me.}{}{5}{}{46}{}
+{69}{Vi prego, spiegatemi il college magico mentale.}{}{5}{lf2 0}{57}{}
+{70}{Dimmi di mente?}{}{-4}{lf2 0}{57}{}
+{71}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ah... Sento che sei uno studente del college mentale. Una scelta eccellente di studi, signore. Anch'io sono onorato di incontrarti, @pcname@.}{Ah... Sento che sei uno studente del college mentale. Una scelta eccellente di studi, signora. Anch'io sono onorato di incontrarti, @pcname@.}{}{}{}{lf4 1}
+{74}{Grazie. Cosa ne pensate della tecnologia, signore?}{}{5}{lf3 0}{65}{}
+{75}{Grazie. Potete spiegarmi ulteriormente il college mentale?}{}{5}{lf2 0}{57}{}
+{76}{Grazie, maestra.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Vedo che sei diventato pienamente esperto in tutti gli incantesimi mentali. Ti faccio le mie congratulazioni. Hai trovato difficile diventare abile nel dominare le volontà altrui?}{Vedo che sei diventato pienamente esperto in tutti gli incantesimi mentali. Ti faccio le mie congratulazioni. Hai trovato difficile diventare abile nel dominare le volontà altrui?}{}{}{}{lf5 1}
+{79}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{È stato naturale per me, signore.}{}{5}{gf2411 1}{46}{}
+{86}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Hai imparato tutto il college mentale, eppure la tua aura di magia è debole. Sembra che tu abbia trascorso molto tempo in compagnia della tecnologia. Un vero peccato. C'è dell'altro che potresti imparare, se mai sceglierai di accrescere le tue abilità magiche...}{Hai avuto successo in tutti gli aspetti del college mentale, eppure la tua aura di magia appare debole. Temo che tu sia stato contaminato dai capricci della tecnologia. Un peccato. Se mai accrescerai le tue abilità magiche, torna da me. Potrei avere un'offerta da proporti.}{}{}{}{lf8 1}
+{90}{Vi sentite minacciato dall'avanzamento della tecnologia, signore?}{}{5}{lf3 0}{65}{}
+{91}{È mio desiderio mantenere un'aura equilibrata, signore.}{}{5}{}{46}{re-2}
+{92}{È mia opinione che la tecnologia stia superando la magia, signore.}{}{5}{}{46}{re-3}
+{93}{Sto lavorando per migliorare le mie capacità magiche, signore.}{}{5}{}{46}{re+5}
+{94}{E:}{}{1}{}{0}{}
+{95}{Mmm... Hai davvero una forte aura di magia attorno a te... Mi chiedevo se potresti essere interessato a diventare maestro nel college mentale?}{Mmm... Hai davvero una forte aura di magia attorno a te... Mi chiedevo se potresti essere interessato a diventare maestro nel college mentale?}{}{}{}{lf6 1}
+{96}{Un maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{101}{}
+{97}{Cosa devo fare?}{}{5}{}{101}{}
+{98}{Per il momento no, grazie.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Per diventare maestro, devi prima superare una prova difficile e pericolosa. Coloro che hanno successo vengono ricompensati con un grande dono... la capacità di lanciare qualsiasi incantesimo mentale spendendo solo metà dello sforzo normale! Questo vi interessa, signore?}{Per diventare maestro, devi prima superare una prova difficile e pericolosa. Coloro che hanno successo vengono ricompensati con un grande dono... la capacità di lanciare qualsiasi incantesimo mentale spendendo solo metà dello sforzo normale! Questo vi interessa, signore?}{}{}{}{}
+{102}{Sì, lo sono, signore.}{}{5}{}{106}{}
+{103}{Sì.}{}{5}{}{106}{}
+{104}{Per il momento no, grazie.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Devo però avvertirti... Puoi acquisire la maestria in un solo college di magia. Desideri padroneggiare il college mentale, sopra tutti gli altri?}{Devo però avvertirti... Puoi acquisire la maestria in un solo college di magia. Desideri padroneggiare il college mentale, sopra tutti gli altri?}{}{}{}{}
+{107}{Sì, lo vorrei.}{}{5}{}{111}{}
+{108}{Ci rifletterò.}{}{5}{}{46}{}
+{109}{Per il momento no, grazie.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2839, gf2411 1, lf7 1}
+{112}{Grazie.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{}{}{}{}
+{116}{Completerò i miei preparativi ed eseguirò la prova. Addio.}{}{5}{}{0}{}
+{117}{Vado a diventare un maestro! Addio.}{}{5}{}{0}{}
+{118}{E:}{}{5}{}{0}{}
+{119}{Ottimo lavoro! Davvero ottimo lavoro, @pcname@! È raro che io riesca a congratularmi con qualcuno per un simile traguardo. Scoprirai che la tua forza nel nostro college è raddoppiata! Di conseguenza sentirai metà della fatica quando lancerai un incantesimo. Ancora una volta, ti congratulo.}{Ottimo lavoro! Davvero ottimo lavoro, @pcname@! È raro che io riesca a congratularmi con qualcuno per un simile traguardo. Scoprirai che la tua forza nel nostro college è raddoppiata! Di conseguenza sentirai metà della fatica quando lancerai un incantesimo. Ancora una volta, ti congratulo.}{}{}{}{lf9 1}
+{120}{Grazie, maestra.}{}{5}{}{0}{}
+{121}{Grazie, signor Jerryl. Posso chiedervi qualcos'altro?}{}{5}{}{46}{}
+{122}{E:}{}{5}{}{0}{}
+{123}{Avete chiesto la mia opinione... Non prendetela così tanto quando vi viene data esattamente quella! Addio, signore!}{Hai chiesto la mia opinione... Non prendertela così tanto quando ti viene data esattamente quella! Addio, signora!}{}{}{}{}

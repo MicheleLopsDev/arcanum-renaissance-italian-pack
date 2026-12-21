@@ -1,0 +1,114 @@
+{1}{[L'uomo di fronte a te è un giovane gnomo, vestito con un abito ben fatto.] Scusate... ma non ho potuto fare a meno di notare che siete nuovi in città. Ho sentito parlare dello Zephyr IFS... eravate sul dirigibile quando è precipitato?}{Mi scusi... ma non ho potuto fare a meno di notare che lei è nuova qui in città. Ho sentito dell'IFS Zephyr... era sul dirigibile quando si è schiantato?}{}{}{}{}
+{2}{Sì, lo ero.}{}{5}{}{13}{re +5}
+{3}{Si faccia gli affari suoi, signore.}{}{5}{}{7}{re -5}
+{4}{Preferirei non parlarne... sono piuttosto scosso da quanto accaduto...}{}{5}{}{7}{}
+{5}{Ehm.... sì! Io su dirigibile!}{}{-4}{}{13}{re +5}
+{7}{La prego, signore! Devo saperlo! Era su quel dirigibile oppure no? Ho un'ottima ragione per volerlo sapere! La supplico...!}{La prego, signora! Devo saperlo! Era su quel dirigibile oppure no? Ho un'ottima ragione per volerlo sapere! La supplico...!}{}{}{}{}
+{8}{Se proprio deve saperlo... sì, ero sul dirigibile...}{}{5}{}{13}{}
+{9}{E le ho già detto che preferirei non parlarne. Buona giornata...}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{10}{Ehm.... sì! Io su dirigibile!}{}{-4}{}{13}{}
+{11}{NO! Io non volere parlare più! Lasciare me in pace!}{}{-4}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{13}{Oh! Grazie al cielo! Allora ci sono stati dei superstiti! Anche gli altri sono venuti qui? Dove alloggiano?}{Oh! Grazie al cielo! Allora ci sono stati dei superstiti! Anche gli altri sono venuti qui? Dove alloggiano?}{}{}{}{}
+{14}{Non ci sono stati altri superstiti. Sono stato l'unico.}{}{5}{}{17}{}
+{15}{Ehm... io unica persona che vivere...}{}{-4}{}{17}{}
+{17}{Ne è sicuro? [Lo gnomo sembra avvilito.] Mio fratello maggiore... era sul dirigibile. Un gentiluomo gnomo di una certa età. L'ha visto per caso, signore?}{Ne è sicura? [L'uomo sembra avvilito.] Mio fratello... era sul dirigibile. Un gentiluomo gnomo di una certa età. L'ha visto per caso, signora?}{}{}{}{}
+{18}{Ho visto uno gnomo, sì. [Descrivilo.] Mi dispiace, ma è morto...}{}{5}{}{38}{}
+{19}{In effetti ho incontrato uno gnomo. Come ha detto di chiamarsi?}{}{5}{}{32}{}
+{20}{Preferirei dimenticare l'intera faccenda, grazie tante.}{}{5}{}{24}{}
+{21}{Io visto gnomo! Lui morto...}{}{-4}{}{38}{}
+{22}{Ehm... io stanco. Io andare adesso...}{}{-4}{}{24}{}
+{24}{La prego, signore! Stiamo parlando di mio fratello! Ho bisogno di saperlo...!}{La prego, signora! Stiamo parlando di mio fratello! Ho bisogno di saperlo...!}{}{}{}{}
+{25}{E le ho già detto che preferirei non parlarne. Buona giornata...}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{26}{Ho visto uno gnomo, sì. [Descrivilo.] Mi dispiace, ma è morto...}{}{5}{}{38}{}
+{27}{In effetti ho incontrato uno gnomo. Come ha detto di chiamarsi?}{}{5}{}{32}{}
+{28}{NO! Io non volere parlare più! Lasciare me in pace!}{}{-4}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{29}{Io visto gnomo! Lui morto...}{}{-4}{}{38}{}
+{32}{Il mio nome è Radcliffe... William Radcliffe. Mio fratello si chiamava Preston... lo conosceva, signore? Forse si trova ancora sul luogo dello schianto proprio ora, vivo..?}{Il mio nome è Radcliffe... William Radcliffe. Mio fratello si chiamava Preston... lo conosceva, signora? Forse si trova ancora sul luogo dello schianto proprio ora, vivo..?}{}{}{}{}
+{33}{No. Ho parlato con uno gnomo, ma è morto. Mi dispiace molto...}{}{5}{gf2130 0}{38}{}
+{34}{Ho parlato con suo fratello. È morto poco dopo. Mi dispiace.}{}{5}{gf2130 1}{38}{}
+{38}{[Il suo volto impallidisce.] No... Preston no. [Rimane in silenzio per un momento, guardando altrove.] Capisco. Grazie, signore. Siete stato molto utile...}{[Il suo volto impallidisce.] No... Preston no. [Rimane in silenzio per un momento, guardando altrove.] Capisco. Grazie, signora. Siete stata molto utile...}{}{}{}{gf2312 1}
+{39}{Mi spiace per la sua perdita. Buona giornata...}{}{5}{}{0}{lf2 1, gf2132 1}
+{40}{Aspetta! Mi ha detto di trovare il ragazzo e di dargli questo anello...!}{}{5}{in 2804}{48}{}
+{41}{Scusa, gnomo. Io andare adesso...}{}{-4}{}{0}{lf2 1, gf2132 1}
+{42}{Aspetta! Me lo ha dato lui! Ha detto di darlo al ragazzo... Forse tu?}{}{-4}{in 2804}{48}{}
+{48}{Capisco. [Guarda l'anello con nostalgia.] Era il suo... un cimelio di famiglia... [Sembra sull'orlo delle lacrime.] Persino in punto di morte, il suo primo pensiero è andato alla famiglia...}{Capisco. [Guarda l'anello con nostalgia.] Era il suo... un cimelio di famiglia... [Sembra sull'orlo delle lacrime.] Persino in punto di morte, il suo primo pensiero è andato alla famiglia...}{}{}{}{}
+{49}{Credo volesse che lo avesse lei. [Dagli l'anello.]}{}{5}{}{54}{in 2804, gf2311 1, lf3 1}
+{50}{Sembrava molto sconvolto... ha detto di essere fuggito da qualche parte...}{}{5}{lf1 0}{60}{lf1 1}
+{51}{Ecco... tu prendere anello! Lui volere che ragazzo avere... [Daglielo.]}{}{-4}{}{54}{in 2804, gf2311 1, lf3 1}
+{52}{Ehm... lui dire che fuggito da qualche posto...?}{}{-4}{lf1 0}{60}{lf1 1}
+{53}{}{}{}{}{}{}
+{54}{La ringrazio, signore. Ecco... accetti questo piccolo segno della mia gratitudine. [Ti dà 25 monete d'oro.] Non è molto, ma è tutto ciò che possiedo. Mi dica, Preston le ha riferito qualcosa prima di morire?}{La ringrazio, signora. Ecco... accetti questo piccolo segno della mia gratitudine. [Ti dà 25 monete d'oro.] Non è molto, ma è tutto ciò che possiedo. Mi dica, Preston le ha riferito qualcosa prima di morire?}{}{}{}{$$25}
+{55}{Sembrava molto sconvolto... ha detto di essere fuggito da qualche parte...}{}{5}{lf1 0}{60}{lf1 1}
+{56}{Ehm... niente di davvero importante...}{}{5}{}{111}{}
+{57}{Ehm... lui dire che fuggito da qualche posto...?}{}{-4}{lf1 0}{60}{lf1 1}
+{58}{Ehm... io non ricordare...}{}{-4}{}{111}{}
+{60}{Davvero? [L'uomo sembra sorpreso... un po' nervoso.] Sì, beh... Preston iniziava ad avere i suoi anni... a volte faticava a ricordare dove si trovasse esattamente. Era oltremare... [abbassa la voce]... a ricevere delle "cure"...}{Davvero? [L'uomo sembra sorpreso... un po' nervoso.] Sì, beh... Preston iniziava ad avere i suoi anni... a volte faticava a ricordare dove si trovasse esattamente. Era oltremare... [abbassa la voce]... a ricevere delle "cure"...}{}{}{}{}
+{61}{Ah. Beh, suppongo che l'anello sia suo... [Daglielo.]}{}{5}{in 2804, lf3 0}{54}{in 2804, gf2311 1, lf3 1}
+{62}{Mmmm. Se ha con sé un documento d'identità, le darò l'anello...}{}{5}{lf3 0}{74}{}
+{63}{Credo sia meglio che vada. Buona giornata...}{}{5}{lf3 0}{68}{}
+{64}{Ehm... ecco! Tu prendere anello! [Daglielo.]}{}{-4}{in 2804, lf3 0}{54}{in 2804, gf2311 1, lf3 1}
+{65}{Come io sapere che tu vero suo fratello?}{}{-4}{lf3 0}{74}{}
+{66}{Io andare via...}{}{-4}{lf3 0}{68}{}
+{67}{E:}{}{1}{lf3 1}{111}{}
+{68}{Aspetta! Per favore... posso avere l'anello? Sembra che volesse che lo avessi io... sono il suo fratellino... lui, beh, mi chiamava sempre "ragazzo". [La sua voce si rompe. Poi sussurra...] È tutto ciò che mi è rimasto per ricordarlo...}{Aspetta! Per favore... posso avere l'anello? Sembra che volesse che lo avessi io... sono il suo fratellino... lui, beh, mi chiamava sempre "ragazzo". [La sua voce si rompe. Poi sussurra...] È tutto ciò che mi è rimasto per ricordarlo...}{}{}{}{}
+{69}{Mmmm. Se ha con sé un documento d'identità, le darò l'anello...}{}{5}{}{74}{}
+{70}{Mi dispiace, ma lo tengo io. Grazie e buona giornata...}{}{5}{}{82}{}
+{71}{Come io sapere che tu vero suo fratello?}{}{-4}{}{74}{}
+{72}{Io tenere anello. Io andare adesso...}{}{-4}{}{82}{}
+{74}{[Sembra ferito dal tuo dubbio.] Signore! Questo è un momento difficile per me... non ho il mio passaporto, l'ho perso venendo qui... [Sembra arrabbiato, frustrato.] Apprezzerei molto se mi volessi dare l'anello, per favore... appartiene a me...}{[Sembra ferito dal tuo dubbio.] Signora! Questo è un momento difficile per me... non ho il mio passaporto, l'ho perso venendo qui... [Sembra arrabbiato, frustrato.] Apprezzerei molto se mi volessi dare l'anello, per favore... appartiene a me...}{}{}{}{}
+{75}{Certamente. La prego, lo prenda... [Daglielo.]}{}{5}{in 2804}{54}{in 2804, gf2311 1, lf3 1}
+{76}{Forse potrebbe semplicemente descrivermi l'anello nel dettaglio...}{}{5}{}{86}{}
+{77}{No. Lo tengo io ed è la mia ultima parola. Buona giornata, signore.}{}{5}{}{82}{}
+{78}{Va bene... prendere anello!}{}{-4}{in 2804}{54}{in 2804, gf2311 1, lf3 1}
+{79}{Eh... che faccia ha l'anello?}{}{-4}{}{86}{}
+{80}{Io non sapere... io pensare che tenere...}{}{-4}{}{82}{}
+{82}{Capisco. Ebbene, signore, lei non è affatto un gentiluomo. Le auguro buona giornata. [Si volta per andarsene, poi si guarda indietro.] Credo che stia commettendo un gravissimo errore.}{Capisco. Ebbene, lei non è affatto una signora. Le auguro buona giornata. [Si volta per andarsene, poi si guarda indietro.] Credo che stia commettendo un gravissimo errore.}{}{}{}{}
+{83}{Così sia. Buona giornata...}{}{5}{}{0}{lf2 1, gf2132 1}
+{84}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
+{86}{[Il suo volto si fa rosso mentre si agita di più.] Senti, ho fatto tanta strada... sono anni che non vedo quell'anello. [Stringe la mascotte, espirando.] Senti, ti pagherò per averlo...}{[Il suo volto si fa rosso mentre si agita di più.] Senti, ho fatto tanta strada... sono anni che non vedo quell'anello. [Stringe la mascotte, espirando.] Senti, ti pagherò per averlo...}{}{}{}{}
+{87}{No... prenda semplicemente l'anello. [Daglielo.]}{}{5}{in 2804}{101}{in 2804, gf2311 1, lf3 1}
+{88}{Da dove state viaggiando? Siete arrivati qui così in fretta...}{}{5}{}{95}{}
+{89}{Quanto?}{}{5}{in 2804}{123}{}
+{90}{Sono stanco di questa storia. Me ne vado.}{}{5}{}{82}{}
+{91}{Naa... tu potere avere anello. [Daglielo.]}{}{-4}{in 2804}{101}{in 2804, gf2311 1, lf3 1}
+{92}{Sì! Soldi! Soldi! Quanti?}{}{-4}{}{123}{}
+{93}{Questo noioso. Io andare via adesso...}{}{-4}{}{82}{}
+{95}{[La bocca dello gnomo si spalanca, come per dire qualcosa, poi si chiude. I suoi occhi si stringono e fa un passo avanti.] Ti consiglio di darmi l'anello, amico. Sei un forestiero qui, e puoi star certo che il connestabile della città la penserà allo stesso modo...}{[La bocca dello gnomo si spalanca, come per dire qualcosa, poi si chiude. I suoi occhi si stringono e fa un passo avanti.] Ti consiglio di darmi l'anello, signora. Sei una forestiera qui, e puoi star certa che il connestabile della città la penserà allo stesso modo...}{}{}{}{}
+{96}{Forse dovremmo andare a parlargli...}{}{5}{}{106}{}
+{97}{Va bene. Prenda pure l'anello e facciamola finita. [Daglielo.]}{}{5}{in 2804}{101}{}
+{98}{Forse noi andare parlare con lui...}{}{-4}{}{106}{}
+{99}{Io dare anello così tu stare zitto... [Daglielo.]}{}{-4}{in 2804}{101}{}
+{101}{Grazie. [Riacquista la calma quasi all'istante.] Immagino che si fermerà qui a Tristi Colline? Sono certo che ci incontreremo di nuovo...}{Grazie. [Riacquista la calma quasi all'istante.] Immagino che si fermerà qui a Tristi Colline? Sono certo che ci incontreremo di nuovo...}{}{}{}{}
+{102}{Forse. Ti auguro una buona giornata...}{}{5}{}{0}{lf2 1, gf2132 1}
+{103}{Ehm, forse. Ciao-ciao.}{}{-4}{}{0}{lf2 1, gf2132 1}
+{106}{[Fa un altro passo verso di te, poi torna indietro, come se ci ripensasse.] Va bene, forestiero. A modo tuo. Stai facendo un grosso errore. Avrò quell'anello in un modo o nell'altro...}{[Fa un altro passo verso di te, poi torna indietro, come se ci ripensasse.] Va bene, forestiero. A modo tuo. Stai facendo un grosso errore. Avrò quell'anello in un modo o nell'altro...}{}{}{}{}
+{107}{Forse. Le auguro buona giornata.}{}{5}{}{0}{lf2 1, gf2132 1}
+{108}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
+{111}{[Lo gnomo ti guarda per un momento, sembrando considerare le tue parole. Poi sorride, tristemente.] Beh, grazie forestiero. Mi dispiace, come hai detto che ti chiami...?}{[Lo gnomo ti guarda per un momento, sembrando considerare le tue parole. Poi sorride, tristemente.] Beh, grazie forestiero. Mi dispiace, come hai detto che ti chiami...?}{}{}{}{}
+{112}{Non l'ho detto, gnomo.}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
+{113}{Mi scusi... mi chiamo @PCNAME@.}{}{5}{}{119}{re +5}
+{114}{Io chiamare @PCNAME@!}{}{-4}{}{119}{re +5}
+{116}{[Sembra colto alla sprovvista dalla tua risposta.] Hmph! Non c'è bisogno di essere scortesi, signore. Immagino che rimarrete qui alle Tristi Colline. Sono sicuro che ci rivedremo...}{[Sembra colto alla sprovvista dalla tua risposta.] Hmph! Non c'è bisogno di essere scortesi, signora. Immagino che rimarrete qui alle Tristi Colline. Sono sicuro che ci rivedremo...}{}{}{}{}
+{119}{Un piacere conoscerla, @PCNAME@. Resterò qui in città... sono certo che ci incontreremo di nuovo...}{Un piacere conoscerla, @PCNAME@. Resterò qui in città... sono certo che ci incontreremo di nuovo...}{}{}{}{}
+{120}{E:}{}{5}{}{0}{lf2 1, gf2132 1}
+{121}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
+{123}{[L'uomo sorride.] Potrei darti 50 monete d'oro per averlo...}{[L'uomo sorride.] Potrei darti 50 monete d'oro per averlo...}{}{}{}{}
+{124}{Affare fatto. [Daglielo.]}{}{5}{}{135}{in 2804, $$50, gf2311 1, lf3 1}
+{125}{Glielo do per 55. [Daglielo.]}{}{5}{ha -5}{135}{in 2804, $$55, gf2311 1, lf3 1}
+{126}{Glielo do per 60. [Daglielo.]}{}{5}{ha 6, ha -6}{135}{in 2804, $$60, gf2311 1, lf3 1}
+{127}{Glielo do per 65. [Daglielo.]}{}{5}{ha 7}{135}{in 2804, $$65, gf2311 1, lf3 1}
+{128}{Se lo scordi. Tengo io l'anello.}{}{5}{}{95}{}
+{129}{Va benone! [Daglielo.]}{}{-4}{}{135}{in 2804, $$50, gf2311 1, lf3 1}
+{130}{Di più! 55 oro! [Daglielo.]}{}{-4}{ha -5}{135}{in 2804, $$55, gf2311 1, lf3 1}
+{131}{Di più! 60 oro! [Daglielo.]}{}{-4}{ha 6, ha -6}{135}{in 2804, $$60, gf2311 1, lf3 1}
+{132}{Di più! 65 oro! [Daglielo.]}{}{-4}{ha 7}{135}{in 2804, $$65, gf2311 1, lf3 1}
+{133}{Io tenere anello.}{}{-4}{}{95}{}
+{135}{Fatto. Grazie mille. Resterà qui a Tristi Colline, suppongo? Sono certo che ci rivedremo presto...}{Fatto. Grazie mille. Resterà qui a Tristi Colline, suppongo? Sono certo che ci rivedremo presto...}{}{}{}{}
+{136}{E:}{}{5}{}{0}{lf2 1, gf2132 1}
+{137}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
+{138}{Non abbiamo più nulla di cui parlare, signore. Ho dei preparativi da fare. Buona giornata...}{Non abbiamo più nulla di cui parlare, signora. Ho dei preparativi da fare. Buona giornata...}{}{}{}{}
+{140}{Mi perdoni, signore, ma non ho potuto fare a meno di sentirla dire al buon conestabile che è stato l'unico superstite dell'IFS Zephyr. È vero?}{Mi perdoni, signora, ma non ho potuto fare a meno di sentirla dire al buon conestabile che è stata l'unica superstite dell'IFS Zephyr. È vero?}{}{}{}{}
+{141}{Sì, lo ero.}{}{5}{}{13}{re +5}
+{142}{Si faccia gli affari suoi, signore.}{}{5}{}{7}{re -5}
+{143}{Preferirei non parlarne... sono piuttosto scosso da quanto accaduto...}{}{5}{}{7}{}
+{144}{Ehm.... sì! Io su dirigibile!}{}{-4}{}{13}{re +5}

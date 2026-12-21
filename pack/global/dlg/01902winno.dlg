@@ -1,0 +1,26 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve. Tu chi sei?}{}{5}{me0, re41}{22}{}
+{3}{Un po' scortesi, eh? Tu chi sei?}{}{5}{me0, re-40}{22}{}
+{4}{Salve, Winno.}{}{5}{me1, re41}{}{fl 36}
+{5}{Uh... ciao, Winno.}{}{5}{me1, re-40}{}{fl 36}
+{12}{Uh... Salve. Come ti chiami?}{}{-4}{me0, re41}{22}{}
+{13}{Che maleducato! Uh... come ti chiami?}{}{-4}{me0, re-40}{22}{}
+{14}{Uh... ciao, Winno.}{}{-4}{me1, re41}{}{fl 36}
+{15}{Uh... ciao, Winno.}{}{-4}{me1, re-40}{}{fl 36}
+{21}{E:}{}{1}{}{}{}
+{22}{Io sono Winno. Tengo in ordine il locale della Signora. Cosa ci fai qui nel retro?}{Io sono Winno. Tengo in ordine il locale della Signora. Cosa ci fai qui nel retro?}{}{}{}{}
+{23}{Uh... mi sono perso. Come si torna all'ingresso?}{}{5}{}{28}{}
+{24}{Stavo solo dando un'occhiata in giro...}{}{5}{}{}{}
+{25}{Uh... io perso. Come vado fuori?}{}{-4}{}{28}{}
+{26}{Io guardo in giro...}{}{-4}{}{}{}
+{27}{E:}{}{1}{}{0}{re-5}
+{28}{[sorride con fare complice] Ti senti un po' disorientato? Le ragazze fanno quell'effetto agli uomini, a volte... [ride sottovoce] Percorri il corridoio e infilati in quella porta in fondo. Quella è l'uscita. Alla Signora non piace la gente che gironzola incustodita da queste parti.}{[sorride con fare complice] Ti senti un po' disorientata? Ti sarai proprio divertita con le ragazze, tesoro... [ride sottovoce] Percorri il corridoio e infilati in quella porta in fondo. Troverai l'uscita in un batter d'occhio. Alla Signora non piace la gente che gironzola incustodita da queste parti.}{}{}{}{}
+{29}{Grazie, Winno. Addio.}{}{5}{}{}{}
+{30}{Grazie Winno. Ciao ciao.}{}{-4}{}{}{}
+{31}{E:}{}{1}{}{}{re-2}
+{32}{[severamente] A Madame Lil non piace che la gente gironzoli incustodita nel suo locale! [addolcendo il tono] Si preoccupa per la sicurezza delle sue ragazze... Per favore, torna nell'area ospiti all'ingresso.}{[severamente] A Madame Lil non piace che la gente gironzoli incustodita nel suo locale! [addolcendo il tono] Si preoccupa per la sicurezza delle sue ragazze... Per favore, torna nell'area ospiti all'ingresso.}{}{}{}{}
+{33}{Capisco. Le mie scuse. Addio.}{}{5}{}{}{}
+{34}{Uh... ok. Scusa. Ciao ciao.}{}{-4}{}{}{}
+{35}{E:}{}{1}{}{}{re-2}
+{36}{Non dovresti trovarti qui nel retro, @pcname@! Ora per favore torna nell'area ospiti. Non costringermi ad avvisare la Signora dei tuoi continui vagabondaggi...}{Non dovresti trovarti qui nel retro, @pcname@! Ora per favore torna nell'area ospiti. Non costringermi ad avvisare la Signora dei tuoi continui vagabondaggi...}{}{}{}{}
+{37}{}{}{}{}{}{}

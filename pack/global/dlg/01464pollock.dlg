@@ -1,0 +1,127 @@
+{1}{Ah... il ragazzo che sta facendo tutto 'sto baccano nel Bollore. [Il mezzogre davanti a te è enorme, con il volto solcato da profonde cicatrici.]}{Ah... la ragazza che sta facendo tutto 'sto baccano qui nel Bollore. [Il mezzogre davanti a te è enorme, con il volto solcato da profonde cicatrici.]}{}{}{}{}
+{2}{Pollock, suppongo?}{}{5}{}{142}{}
+{3}{Uh... tu Pollock?}{}{-4}{}{142}{}
+{5}{Sono io il capo di questa banda. [Ti squadra da capo a piedi, stringendo e riaprendo i pugni.] Ti piace fare baccano? A Pollock non piace chi fa troppo baccano. Sono io il capo di questa banda. Hai capito?}{Sì. Sono io Pollock. E sono io il capo di questa banda. [Ti squadra da capo a piedi, stringendo e riaprendo i pugni.] Ti piace fare baccano? A Pollock non piace chi fa troppo baccano. Sono io il capo di questa banda. Hai capito?}{}{}{}{}
+{6}{Certamente, Pollock. Non sono qui per creare problemi...}{}{5}{}{32}{re +5}
+{7}{Decido io dove e quando fare rumore, HAI capito...?}{}{5}{}{-8}{}
+{9}{Minacciami un'altra volta e giuro su Dio che ti ammazzo...}{}{5}{ch 15}{27}{re +10}
+{10}{Minacciami un'altra volta e giuro su Dio che ti ammazzo...}{}{5}{ch -14}{}{co, fl 49}
+{11}{Forse è meglio che tolga il disturbo...}{}{5}{lf6 0}{123}{lf6 1, lc1 1}
+{12}{Forse è meglio che tolga il disturbo...}{}{5}{lf6 1}{}{co, fl 51}
+{13}{Uh... va bene, Pollock. Io no fa grande rumore...}{}{-4}{}{32}{}
+{14}{Tu fa arrabbiare me. Forse io ammazza te...}{}{-4}{}{}{co, fl 49}
+{15}{Io va via ora...}{}{-4}{lf6 0}{123}{lf6 1, lc1 1}
+{16}{Io va via ora...}{}{-4}{lf6 1}{}{co, fl 51}
+{18}{Hmmm. [Ti osserva per un istante, come a soppesare la tua forza rispetto alla propria.] Sei forte, ragazzo. Pollock rispetta i ragazzi forti che parlano chiaro. Ma questa è la MIA banda, capito?}{Hmmm. [Ti osserva per un istante, come a soppesare la tua forza rispetto alla propria.] Sei forte, ragazza. Pollock rispetta le ragazze forti che parlano chiaro. Ma questa è la MIA banda, capito?}{}{}{}{}
+{19}{Sì, Pollock. Che cosa hai bisogno che faccia?}{}{5}{}{32}{re +5}
+{20}{Forse è ora che prenda io il comando. Non avrò alcuna difficoltà a sbarazzarmi di te.}{}{5}{}{}{co, fl 49}
+{23}{[Ti sovrasta, minaccioso con i pugni alzati.] Non sei abbastanza forte per parlare a Pollock in quel modo, ragazzo. Mettiamo le cose in chiaro adesso... questa è la mia gang e io non accetto prediche da ragazzini come te. Inteso?}{[Ti sovrasta, minaccioso con i pugni alzati.] Non sei abbastanza forte per parlare a Pollock in quel modo, ragazza. Mettiamo le cose in chiaro adesso... questa è la mia gang e io non accetto prediche da ragazzine come te. Inteso?}{}{}{}{}
+{24}{Scusa, Pollock. Non sono qui per creare problemi...}{}{5}{}{32}{re -5}
+{25}{Basta con queste spacconate, ogre. Chiudi la bocca e siediti.}{}{5}{}{}{co, fl 49}
+{27}{[Ride.] Hai le palle, ragazzo. Questo è poco ma sicuro. Credo che Miranda non si sia sbagliata su di te. Ho un lavoro per uno con le palle...}{[Ride.] Hai le palle, ragazza. Questo è poco ma sicuro. Credo che Miranda non si sia sbagliata su di te. Ho un lavoro per una con le palle...}{}{}{}{}
+{28}{È per questo che sono qui.}{}{5}{}{32}{}
+{29}{Preferirei di no. Buona giornata.}{}{5}{lf6 0}{123}{lf6 1, lc1 2}
+{30}{Preferirei di no. Buona giornata.}{}{5}{lf6 1}{}{co, fl 51}
+{32}{[Rantola ghignando.] Bene, sei in gamba. Continua a esserlo e non finirai ammazzato, inteso? Pollock ha un lavoro per te, ragazzo sveglio. Pensi di avere le palle per un altro incarico?}{[Rantola ghignando.] Bene, sei in gamba. Continua a esserlo e non finirai ammazzata, inteso? Pollock ha un lavoro per te, ragazza sveglia. Pensi di avere le palle per un altro incarico?}{}{}{}{}
+{33}{Al posto tuo, non metterei in dubbio le mie capacità, ogre...}{}{5}{ch 15}{42}{re -10}
+{34}{Al posto tuo, non metterei in dubbio le mie capacità, ogre...}{}{5}{ch -14}{45}{re -5}
+{35}{Farò volentieri qualunque cosa tu abbia bisogno che venga fatta...}{}{5}{}{53}{}
+{36}{Credo che preferirei andarmene, se per te è lo stesso...}{}{5}{lf6 0}{123}{lf6 1, lc1 3}
+{37}{Credo che preferirei andarmene, se per te è lo stesso...}{}{5}{lf6 1}{}{co, fl 51}
+{38}{Sì! Io fa altri lavori!}{}{-4}{}{53}{}
+{39}{Io non pensa che vuole fare questo... io va via ora...}{}{-4}{lf6 0}{123}{lf6 1, lc1 3}
+{40}{Io non pensa che vuole fare questo... io va via ora...}{}{-4}{lf6 1}{}{co, fl 51}
+{42}{[Sembra un po' sorpreso, ma impressionato.] Parli il gergo del Bollore, ragazzo. Impara in fretta. Lavori bene tanto quanto parli, e forse non finirai ammazzato...}{[Sembra un po' sorpreso, ma impressionato.] Parli il gergo del Bollore, ragazza. Impara in fretta. Lavori bene tanto quanto parli, e forse non finirai ammazzata...}{}{}{}{}
+{43}{Qual è il lavoro, Pollock?}{}{5}{}{53}{}
+{45}{Sarai anche un osso duro, ragazzo, ma non così duro. Parla ancora così a Pollock e ti seppellisco. Capito?}{Sarai anche un osso duro, ragazza, ma non così duro. Parla ancora così a Pollock e ti seppellisco. Capito?}{}{}{}{}
+{46}{Perdonami, Pollock. Ti prego... parlami del lavoro...}{}{5}{}{53}{}
+{47}{Le tue minacce a vuoto mi hanno stancato. Preparati a morire, ogre...}{}{5}{}{}{co, fl 49}
+{49}{Cosa? Nessuno parla così a Pollock, ragazzo! Ora muori!}{Cosa? Nessuno parla così a Pollock, ragazza! Ora muori!}{}{}{}{}
+{51}{Te l'avevo detto, ragazzo. Se provi a lasciare la banda di Pollock, ci lasci la pelle...}{Te l'avevo detto, ragazza. Se provi a lasciare la banda di Pollock, ci lasci la pelle...}{}{}{}{}
+{53}{Bravo ragazzo. Ragazzo sveglio. Dai retta a Pollock e non finirai ammazzato. C'è un tizio che devo farti eliminare... uno che chiamano Darian Maug. Conosci Darian Maug, ragazzo?}{Brava ragazza. Ragazza sveglia. Dai retta a Pollock e non finirai ammazzata. C'è un tizio che devo farti eliminare... uno che chiamano Darian Maug. Conosci Darian Maug, ragazza?}{}{}{}{}
+{54}{Sì... ho sentito parlare del signor Maug...}{}{5}{}{71}{}
+{55}{No... chi è?}{}{5}{}{63}{}
+{56}{Non credo che sia il genere di lavoro che fa per me. Buona giornata...}{}{5}{lf6 0}{123}{lf6 1, lc1 4}
+{57}{Non credo che sia il genere di lavoro che fa per me. Buona giornata...}{}{5}{lf6 1}{}{co, fl 51}
+{58}{Uh... sì! Io conosce Mog!}{}{-4}{}{71}{}
+{59}{No... io non sa di chi parli...}{}{-4}{}{63}{}
+{60}{A me non piace questo... io va ora...}{}{-4}{lf6 0}{123}{lf6 1, lc1 4}
+{61}{A me non piace questo... io va ora...}{}{-4}{lf6 1}{}{co, fl 51}
+{63}{Chiunque conosce il Bollore conosce Darian Maug. Feccia mezzorca... lui e il suo Clan vanno in giro per il Bollore come se fosse roba loro. Ma il Bollore è di Pollock, ragazzo. E Darian Maug lo imparerà a sue spese. Hai capito, ragazzo?}{Chiunque conosce il Bollore conosce Darian Maug. Feccia mezzorca... lui e il suo Clan vanno in giro per il Bollore come se fosse roba loro. Ma il Bollore è di Pollock, ragazza. E Darian Maug lo imparerà a sue spese. Hai capito, ragazza?}{}{}{}{}
+{64}{Sì, chiaramente. Che cosa vuoi che faccia?}{}{5}{}{71}{}
+{65}{Preferirei non farmi coinvolgere. Buona giornata...}{}{5}{lf6 0}{123}{lf6 1, lc1 5}
+{66}{Preferirei non farmi coinvolgere. Buona giornata...}{}{5}{lf6 1}{}{co, fl 51}
+{67}{Uh... va bene. Come uccide io Mog?}{}{-4}{}{71}{}
+{68}{Uh... io non fa questo. Io va ora...}{}{-4}{lf6 0}{123}{lf6 1, lc1 5}
+{69}{Uh... io non fa questo. Io va ora...}{}{-4}{lf6 1}{}{co, fl 51}
+{71}{Beh... Maug sta in quel grosso palazzo in cima al Bollore... si chiama il Bentley. Crede di essere il re del Bollore là dentro... ma Pollock gli farà vedere chi comanda...}{Beh... Maug sta in quel grosso palazzo in cima al Bollore... si chiama il Bentley. Crede di essere il re del Bollore là dentro... ma Pollock gli farà vedere chi comanda...}{}{}{}{}
+{72}{Capisco. C'è qualcosa che puoi dirmi che potrebbe tornarmi utile?}{}{5}{}{75}{}
+{73}{Uh... va bene. Come entra io?}{}{-4}{}{75}{}
+{75}{Il Bentley è sbarrato per bene, ragazzo. E c'è un sacco di feccia orchesca che fa la guardia tutto il tempo, dentro e fuori. Devi essere furbo e non fare troppo rumore. Devi intrufolarti, usare la testa e farlo secco. Capito? C'ho certe cose che potrebbero aiutarti, ragazzo... potrebbero proprio evitarti di finire stecchito. Sei uno stregone o un tipo della tecnica?}{Il Bentley è sbarrato per bene, ragazza. E c'è un sacco di feccia orchesca che fa la guardia tutto il tempo, dentro e fuori. Devi essere furba e non fare troppo rumore. Devi intrufolarti, usare la testa e farlo secco. Capito? C'ho certe cose che potrebbero aiutarti, ragazza... potrebbero proprio evitarti di finire stecchita. Sei una strega o una tipa della tecnica?}{}{}{}{}
+{76}{Ho una certa predilezione per le vie della tecnologia...}{}{5}{}{-21}{}
+{77}{Direi che mi dedico più alla magia...}{}{5}{}{-26}{}
+{78}{Uh... maggia!}{}{-4}{}{-26}{}
+{79}{Teknologia! Teknologia!}{}{-4}{}{-21}{}
+{81}{Un tipo della tecnica, eh? C'ho qualcosa che potrebbe aiutare un tipo come te. [Ti porge tre oggetti.] Usali bene, ragazzo. Avrai una sola possibilità per farcela. E non tornare qui finché Maug non sarà un orco morto... se ti vedo prima che succeda, ti ammazzo con le mie mani. Capito?}{Una tipa della tecnica, eh? C'ho qualcosa che potrebbe aiutare una tipa come te. [Ti porge tre oggetti.] Usali bene, ragazza. Avrai una sola possibilità per farcela. E non tornare qui finché Maug non sarà un orco morto... se ti vedo prima che succeda, ti ammazzo con le mie mani. Capito?}{}{}{}{}
+{82}{Sì. E cosa ricevo in cambio?}{}{5}{}{89}{}
+{83}{Uh... va bene! Cosa dai a me per uccidere Mog?}{}{-4}{}{89}{}
+{85}{Uno stregone, eh? C'ho qualcosa che potrebbe aiutare uno stregone come te. [Ti porge tre oggetti.] Usali bene, ragazzo. Avrai una sola possibilità per farcela. E non tornare qui finché Maug non sarà un orco morto... se ti vedo prima che succeda, ti ammazzo con le mie mani. Capito?}{Una strega, eh? C'ho qualcosa che potrebbe aiutare una strega come te. [Ti porge tre oggetti.] Usali bene, ragazza. Avrai una sola possibilità per farcela. E non tornare qui finché Maug non sarà un orco morto... se ti vedo prima che succeda, ti ammazzo con le mie mani. Capito?}{}{}{}{}
+{86}{Sì. E cosa ricevo in cambio?}{}{5}{}{89}{}
+{87}{Uh... va bene! Cosa dai a me per uccidere Mog?}{}{-4}{}{89}{}
+{89}{Puoi tenerti la roba che ti ho dato, e se torni con la pelle intatta, ti do 1500 monete d'oro. È tutto quello che avrai da Pollock, capito?}{Puoi tenerti la roba che ti ho dato, e se torni con la pelle intatta, ti do 1500 monete d'oro. È tutto quello che avrai da Pollock, capito?}{}{}{}{qu1089 1}
+{90}{Affare fatto.}{}{5}{ha -9}{105}{lf1 1, qu 1089 2}
+{91}{1600 e abbiamo un accordo.}{}{5}{ha 10, ha -13}{105}{lf2 1, qu 1089 2}
+{92}{1700, non di meno.}{}{5}{ha 14, ha -14}{105}{lf3 1, qu 1089 2}
+{93}{Non potrei accettare meno di 1800.}{}{5}{ha 15}{105}{lf4 1, qu 1089 2}
+{94}{Lasciamo perdere. Mi tiro fuori da questa faccenda.}{}{5}{lf6 0}{123}{lf6 1, lc1 6}
+{95}{Lasciamo perdere. Mi tiro fuori da questa faccenda.}{}{5}{lf6 1}{}{co, fl 51}
+{96}{Preferirei semplicemente ucciderti e risparmiarmi la seccatura...}{}{5}{}{}{co, fl 49}
+{97}{Capito!}{}{-4}{ha -9}{105}{lf1 1, qu 1089 2}
+{98}{Io vuole 1600!}{}{-4}{ha 10, ha -13}{105}{lf2 1, qu 1089 2}
+{99}{Io vuole 1700!}{}{-4}{ha 14, ha -14}{105}{lf3 1, qu 1089 2}
+{100}{Io vuole 1800!}{}{-4}{ha 15}{105}{lf4 1, qu 1089 2}
+{101}{Uh... io non vuole fare questo. Io va via ora...}{}{-4}{lf6 0}{123}{lf6 1, lc1 6}
+{102}{Uh... io non vuole fare questo. Io va via ora...}{}{-4}{lf6 1}{}{co, fl 51}
+{103}{Io pensa che invece ammazza te...}{}{-4}{}{}{co, fl 49}
+{105}{Affare fatto allora, ragazzo. Adesso sparisci di qui. Come ho già detto... se ti vedo prima che Maug sia morto, ti ammazzo io stesso...}{Affare fatto allora, ragazza. Adesso sparisci di qui. Come ho già detto... se ti vedo prima che Maug sia morto, ti ammazzo io stesso...}{}{}{}{}
+{106}{E:}{}{5}{}{0}{lf7 1 }
+{107}{E:}{}{-4}{}{0}{lf7 1 }
+{109}{Così sei tornato. Ho sentito che hai ammazzato Maug. Bel lavoro, ragazzo.}{Così sei tornata. Ho sentito che hai ammazzato Maug. Bel lavoro, ragazza.}{}{}{}{}
+{110}{Sì. Sono qui per prendere i miei soldi...}{}{5}{lf1 1}{119}{$$1500}
+{111}{Sì. Sono qui per prendere i miei soldi...}{}{5}{lf2 1}{119}{$$1600}
+{112}{Sì. Sono qui per prendere i miei soldi...}{}{5}{lf3 1}{119}{$$1700}
+{113}{Sì. Sono qui per prendere i miei soldi...}{}{5}{lf4 1}{119}{$$1800}
+{114}{Io vuole soldi!}{}{-4}{lf1 1}{119}{$$1500}
+{115}{Io vuole soldi!}{}{-4}{lf2 1}{119}{$$1600}
+{116}{Io vuole soldi!}{}{-4}{lf3 1}{119}{$$1700}
+{117}{Io vuole soldi!}{}{-4}{lf4 1}{119}{$$1800}
+{118}{}{}{}{}{}{}
+{119}{Sì... te li sei guadagnati. Ecco i tuoi soldi. [Te li consegna.] Hai fatto un buon lavoro, ragazzo. Sarai sempre un membro della banda di Pollock...}{Sì... te li sei guadagnati. Ecco i tuoi soldi. [Te li consegna.] Hai fatto un buon lavoro, ragazza. Sarai sempre un membro della banda di Pollock...}{}{}{}{qu1089 4, lf5 1}
+{120}{E:}{}{5}{}{0}{}
+{123}{Spiacente, ragazzo. Nessuno lascia la banda di Pollock. Un'altra parola su questo e ti sventro qui su due piedi. Capito?}{Spiacente, ragazza. Nessuno lascia la banda di Pollock. Un'altra parola su questo e ti sventro qui su due piedi. Capito?}{}{}{}{}
+{124}{Perdona l'offesa. Continuiamo, per favore...}{}{5}{lc1 1}{32}{}
+{125}{Capisco. Cosa vuoi esattamente, Pollock?}{}{5}{lc1 2}{32}{}
+{126}{Non aspetto altro che fare ciò che ti serve, Pollock...}{}{5}{lc1 3}{53}{}
+{127}{Va bene. Conosco di fama il signor Maug...}{}{5}{lc1 4}{71}{}
+{128}{Parlami del signor Maug...}{}{5}{lc1 4}{63}{}
+{129}{Come dovrei fare per uccidere Darian Maug?}{}{5}{lc1 5}{71}{}
+{130}{D'accordo, d'accordo. Ripetimi cosa ci guadagno in cambio...}{}{5}{lc1 6}{89}{}
+{131}{Tutto questo è stancante, Pollock. Penso che invece ti sfonderò il cranio...}{}{5}{}{}{co, fl 49}
+{132}{Uh... va bene. Cosa vuole tu?}{}{-4}{lc1 1}{32}{}
+{133}{Io pronto per lavoro!}{}{-4}{lc1 3}{53}{}
+{134}{Sì! Io sentito di Mog...}{}{-4}{lc1 4}{71}{}
+{135}{Io non conosce Mog...}{}{-4}{lc1 4}{63}{}
+{136}{Come faccio io a uccidere Mog?}{}{-4}{lc1 5}{71}{}
+{137}{Uh... cosa piglia io se uccide Mog?}{}{-4}{lc1 6}{89}{}
+{138}{Tu dice cose stupide. Io sfonda tua testa e cervello, ora...}{}{-4}{}{}{co, fl 49}
+{140}{Vieni dal Clan di Maug! Ti ammazzo subito!}{Vieni dal Clan di Maug! Ti ammazzo subito!}{}{}{}{}
+{142}{Già... sono io Pollock. È un nome che ti ricorderai bene, ragazzo...}{Già... sono io Pollock. È un nome che ti ricorderai bene, ragazza...}{}{}{}{}
+{143}{Sì... ne ho la certezza...}{}{5}{pa 6409}{148}{}
+{144}{Sì... ne ho la certezza...}{}{5}{pa -6409}{5}{}
+{145}{Ehm... va bene!}{}{-4}{pa 6409}{148}{}
+{146}{Ehm... va bene!}{}{-4}{pa -6409}{5}{}
+{148}{[Fissa Virgil con sospetto.] Ehi... non ti conosco, giovanotto? Pollock non si dimentica mai di una faccia... so di aver già visto la tua. Forse sei già stato al Bollore...?}{[Fissa Virgil con sospetto.] Ehi... non ti conosco, giovanotto? Pollock non si dimentica mai di una faccia... so di aver già visto la tua. Forse sei già stato al Bollore...?}{}{}{}{}
+{149}{Virgil...?}{}{5}{}{-13}{}
+{150}{Virgil, di che parla lui?}{}{-4}{}{-13}{}
+{152}{Sparisci di qui, ragazzo. Non voglio vedere la tua faccia finché Maug non sarà morto, capito?}{Sparisci di qui, ragazza. Non voglio vedere la tua faccia finché Maug non sarà morto, capito?}{}{}{}{}
+{153}{Sarai sempre uno dei nostri, ragazzo...}{Sarai sempre una dei nostri, ragazza...}{}{}{}{}

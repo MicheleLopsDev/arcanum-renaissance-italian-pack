@@ -1,0 +1,95 @@
+{1}{[Sembra esserci qualcosa che non quadra in quest'uomo. È estremamente bello in un modo strano, ma c'è qualcosa che non torna.] Buona giornata a voi, signore.}{[Sembra esserci qualcosa che non quadra in quest'uomo. È estremamente bello in un modo strano, ma c'è qualcosa che non torna.] Buona giornata a voi, signora.}{}{}{}{ }
+{2}{Stavo giusto ammirando il suo idolo. Cosa può dirmi al riguardo?}{}{5}{gf2200 1, qa1095 1}{10}{re -10, lf0 0 }
+{3}{Sono qui per riprendermi l'idolo.}{}{5}{gf2200 1, qa1095 1}{20}{re -10, lf0 0 }
+{4}{C'è forse qualche lavoro da fare da queste parti?}{}{5}{gf2200 0}{0}{fl 320}
+{5}{C'è forse qualche lavoro da fare da queste parti?}{}{5}{gf2200 1, qu1095 0}{0}{fl 320}
+{6}{È evidente a chiunque la guardi che l'idolo rubato ce l'ha lei.}{}{10}{qa1095 1}{10}{re -10, lf0 0 }
+{7}{Sono qui per riprendermi l'idolo.}{}{10}{qa1095 1}{20}{re -10, lf0 0 }
+{9}{E:}{}{5}{}{0}{lf0 1 }
+{10}{[Inizia a sudare e a guardarsi intorno con aria sospettosa.] Che cosa, ehm, vorresti dire esattamente?}{[Inizia a sudare e a guardarsi intorno con aria sospettosa.] Che cosa, ehm, vorresti dire esattamente?}{}{}{}{ }
+{11}{So che ha rubato l'idolo. Sono qui per restituirlo.}{}{5}{}{20}{re-10 }
+{12}{Perché hai rubato l'idolo?}{}{5}{}{60}{ }
+{20}{Non glielo lascerò avere! Non deve prenderlo! La ucciderò!}{Non glielo lascerò avere! Non deve prenderlo! La ucciderò!}{}{}{}{ }
+{21}{Non c'è bisogno di ricorrere alla violenza. Possiamo parlarne, non è vero?}{}{5}{}{30}{ }
+{23}{Mi servono i nomi dei suoi parenti più prossimi per segnalare la sua morte.}{}{5}{}{80}{re-10 }
+{29}{Va bene, si calmi. Tornerò più tardi.}{}{5}{}{70}{ }
+{30}{[Sembra calmarsi un po'.] Suppongo che possiamo parlare. Ma non lo prenderai!}{[Sembra calmarsi un po'.] Suppongo che possiamo parlare. Ma non lo prenderai!}{}{}{}{ }
+{31}{Perché sei così legato a quell'oggetto? È soltanto una statua.}{}{5}{}{40}{ }
+{40}{No, non lo è. Ha dei... poteri, in qualche modo. Non è magico, eppure trasforma chiunque lo possieda. Ero una persona orribile e odiata. In una città dove tutti sono amati e benvoluti, io venivo respinto! Ma ora che possiedo l'idolo, la gente mi tratta con amore e rispetto.}{No, non lo è. Ha dei... poteri, in qualche modo. Non è magico, eppure trasforma chiunque lo possieda. Ero una persona orribile e odiata. In una città dove tutti sono amati e benvoluti, io venivo respinto! Ma ora che possiedo l'idolo, la gente mi tratta con amore e rispetto.}{}{}{}{gf2201 1 }
+{41}{In che modo veniva respinto?}{}{5}{}{50}{ }
+{42}{Ma l'idolo non è suo. Appartiene alla città.}{}{5}{}{90}{ }
+{43}{Non m'importa dei suoi guai. Riporto indietro l'idolo.}{}{5}{}{100}{ }
+{44}{Forse potrei persuaderla a separarsi dalla statua.}{}{5}{ps8, gf2205 1}{110}{ }
+{50}{Ecco, si comportavano come se fossi il benvenuto alle loro feste e ai loro raduni, ma nessuno si degnava di passare del tempo con me, o anche solo di rivolgermi la parola. Non avevo mai provato il tocco di una donna! [Scoppia a singhiozzare incontrollabilmente.]}{Ecco, si comportavano come se fossi il benvenuto alle loro feste e ai loro raduni, ma nessuno si degnava di passare del tempo con me, o anche solo di rivolgermi la parola. Non avevo mai provato il tocco di una donna! [Scoppia a singhiozzare incontrollabilmente.]}{}{}{}{gf2201 1 }
+{52}{Capisco. Allora dovrebbe tenere l'idolo. Buona giornata.}{}{5}{}{0}{lf1 1 }
+{53}{Sei così patetico che devo ucciderti per il tuo stesso bene.}{}{5}{}{0}{fl 158 ,co}
+{54}{Comprendo il suo dolore, ma l'idolo deve essere restituito.}{}{5}{}{100}{re-10 }
+{55}{Forse potrei persuaderla a separarsi dalla statua.}{}{5}{ps8, gf2205 1}{110}{ }
+{60}{Ha dei... poteri, in qualche modo. Non è magico, eppure trasforma chiunque lo possieda. Ero una persona orribile e odiata. In una città dove tutti sono amati e benvoluti, io venivo respinto! Ma ora che possiedo l'idolo, la gente mi tratta con amore e rispetto.}{Ha dei... poteri, in qualche modo. Non è magico, eppure trasforma chiunque lo possieda. Ero una persona orribile e odiata. In una città dove tutti sono amati e benvoluti, io venivo respinto! Ma ora che possiedo l'idolo, la gente mi tratta con amore e rispetto.}{}{}{}{gf2201 1 }
+{61}{Questo non è un problema mio. Me lo riprendo.}{}{5}{}{100}{ }
+{62}{Capisco. Allora dovrebbe tenere l'idolo. Buona giornata.}{}{5}{}{0}{lf1 1 }
+{63}{Sei così patetico che devo ucciderti per il tuo stesso bene.}{}{5}{}{0}{fl 158 ,co}
+{64}{Forse potrei persuaderla a separarsi dalla statua.}{}{5}{ps8, gf2205 1}{110}{ }
+{70}{Non posso lasciarla andare. Racconterebbe a tutti che ce l'ho io. Nessuno deve portarmi via questo idolo, è tutto ciò che rende sopportabile la mia vita.}{Non posso lasciarla andare. Racconterebbe a tutti che ce l'ho io. Nessuno deve portarmi via questo idolo, è tutto ciò che rende sopportabile la mia vita.}{}{}{}{ }
+{71}{Che vuoi dire? È solo una statua.}{}{5}{}{40}{ }
+{72}{Non si preoccupi, la ucciderò prima di andarmene.}{}{5}{}{80}{re-10 }
+{80}{Non si prenda gioco di me! Dico sul serio, ucciderò pur di tenere quella statua!}{Non si prenda gioco di me! Dico sul serio, ucciderò pur di tenere quella statua!}{}{}{}{ }
+{81}{Cos'hai tu con quell'affare? È solo una statua!}{}{5}{}{40}{ }
+{82}{La ucciderò per il puro gusto di farlo.}{}{5}{}{0}{fl 158 ,co}
+{90}{Non se lo meritano! Stupida gente bella, che ne sanno loro del dolore?}{Non se lo meritano! Stupida gente bella, che ne sanno loro del dolore?}{}{}{}{ }
+{91}{Comprendo il suo dolore, ma l'idolo deve essere restituito.}{}{5}{}{100}{ }
+{92}{Se prova a fermarmi, le mostrerò cos'è il vero dolore!}{}{5}{}{0}{fl 158 ,co}
+{100}{Non si prenda gioco di me! Dico sul serio, ucciderò pur di tenere quella statua!}{Non si prenda gioco di me! Dico sul serio, ucciderò pur di tenere quella statua!}{}{}{}{ }
+{101}{Capisco. Allora le lascerò tenere l'idolo. Buona giornata.}{}{5}{}{0}{lf1 1 }
+{102}{La ucciderò per il puro gusto di farlo.}{}{5}{}{0}{fl 158 ,co}
+{103}{Forse potrei persuaderla a separarsi dalla statua.}{}{5}{ps8, gf2205 1}{110}{ }
+{110}{Non vedo cosa potrebbe offrirmi per farmi cambiare idea.}{Non vedo cosa potrebbe offrirmi per farmi cambiare idea.}{}{}{}{ }
+{111}{Convincerò la sacerdotessa a benedirla.}{}{5}{lf5 0}{280}{gf2203 1 }
+{112}{Convincerò la sacerdotessa a benedirla.}{}{5}{lf5 1}{290}{gf2203 1 }
+{120}{Mi hai rovinato la vita portandomi via l'idolo! Ti ucciderò!}{Mi hai rovinato la vita portandomi via l'idolo! Ti ucciderò!}{}{}{}{ }
+{158}{Farò provare il mio dolore al mondo intero, a cominciare da lei!}{Farò provare il mio dolore al mondo intero, a cominciare da lei!}{}{}{}{ }
+{170}{Buona giornata a lei, viandante.}{Buona giornata a lei, viandante.}{}{}{}{ }
+{171}{Ho una brutta notizia. Devo prendere l'idolo.}{}{5}{gf2206 1}{180}{re-10 }
+{172}{Prendo l'idolo. Dovrò forse ucciderla?}{}{5}{}{190}{re-20 }
+{179}{E:}{}{5}{}{0}{ }
+{180}{Ma aveva detto che potevo tenerlo!}{Ma aveva detto che potevo tenerlo!}{}{}{}{ }
+{181}{Non mi è riuscito di convincere la sacerdotessa.}{}{5}{}{190}{re-10 }
+{182}{Non m'importa di quello che ho detto. Si faccia da parte o muoia!}{}{5}{}{0}{fl 158 ,co}
+{183}{Di certo ci sarà un modo per convincerla a separarsene.}{}{5}{ps8, gf2205 1}{110}{ }
+{190}{[Inizia a tremare dalla rabbia.] NESSUNO MI PORTERÀ VIA L'IDOLO! TI UCCIDERÒ PRIMA!}{[Inizia a tremare dalla rabbia.] NESSUNO MI PORTERÀ VIA L'IDOLO! TI UCCIDERÒ PRIMA!}{}{}{}{ }
+{191}{D'accordo, si calmi. Può tenerlo.}{}{5}{}{0}{lf3 1, lf6 1, lf1 1 }
+{192}{Allora è ora che tu muoia.}{}{5}{}{0}{fl 158 ,co}
+{201}{Faresti meglio a non essere qui per cercare di rubare l'idolo.}{Faresti meglio a non essere qui per cercare di rubare l'idolo.}{}{}{}{ }
+{210}{Buona giornata a lei... [la guarda con sospetto]... Ehi! Ha preso l'idolo! Me lo restituisca, o sarò costretto a ucciderla!}{Buona giornata a lei... [la guarda con sospetto]... Ehi! Ha preso l'idolo! Me lo restituisca, o sarò costretto a ucciderla!}{}{}{}{ }
+{211}{Come ha fatto a capirlo?}{}{5}{}{270}{ }
+{212}{Non le darò proprio niente, sciocco!}{}{5}{}{220}{re-20 }
+{213}{D'accordo, mi ha scoperto. [Gli dai l'idolo.]}{}{5}{}{0}{lf1 1, in5657, fl 310 ,lf6 1, lf15 1}
+{220}{Non si prenda gioco di me! Dico sul serio, ucciderò pur di riavere quella statua!}{Non si prenda gioco di me! Dico sul serio, ucciderò pur di riavere quella statua!}{}{}{}{ }
+{221}{Si calmi, eccolo qui.}{}{5}{}{0}{lf6 1, lf15 1, lf1 1, in5657, fl 310}
+{222}{La ucciderò per il puro gusto di farlo.}{}{5}{}{0}{fl 158 ,co}
+{223}{Non puoi tenerlo. Devo restituirlo alla sacerdotessa.}{}{5}{qa1095 1}{230}{ }
+{230}{Non possono averlo! Non ne hanno bisogno come me, sono tutti belli!}{Non possono averlo! Non ne hanno bisogno come me, sono tutti belli!}{}{}{}{ }
+{231}{Ma di che stai parlando? È soltanto una statua!}{}{5}{}{240}{ }
+{232}{Non sopporto i sempliciotti piagnucolosi come lei. Credo che la ucciderò.}{}{5}{}{0}{fl 158 ,co}
+{240}{No, non lo è. Ha dei... poteri, in qualche modo. Non è magico, eppure trasforma chiunque lo possieda. Ero una persona orribile e odiata. In una città dove tutti sono amati e benvoluti, io venivo respinto! Ma ora che possiedo l'idolo, la gente mi tratta con amore e rispetto.}{No, non lo è. Ha dei... poteri, in qualche modo. Non è magico, eppure trasforma chiunque lo possieda. Ero una persona orribile e odiata. In una città dove tutti sono amati e benvoluti, io venivo respinto! Ma ora che possiedo l'idolo, la gente mi tratta con amore e rispetto.}{}{}{}{gf2201 1 }
+{241}{In che modo veniva respinto?}{}{5}{}{250}{ }
+{243}{Non m'importa dei suoi guai. Riporto indietro l'idolo.}{}{5}{}{260}{re-20 }
+{244}{Forse potrei persuaderla a lasciarmi andare con la statua.}{}{5}{ps8, gf2205 1}{110}{lf5 1 }
+{250}{Ecco, si comportavano come se fossi il benvenuto alle loro feste e ai loro raduni, ma nessuno si degnava di passare del tempo con me, o anche solo di rivolgermi la parola. Non avevo mai provato il tocco di una donna! [Scoppia a singhiozzare incontrollabilmente.]}{Ecco, si comportavano come se fossi il benvenuto alle loro feste e ai loro raduni, ma nessuno si degnava di passare del tempo con me, o anche solo di rivolgermi la parola. Non avevo mai provato il tocco di una donna! [Scoppia a singhiozzare incontrollabilmente.]}{}{}{}{gf2201 1 }
+{252}{Capisco. Allora dovrebbe tenere l'idolo. Buona giornata.}{}{5}{}{0}{lf15 1, lf1 1, in5657 }
+{253}{Sei così patetico che devo ucciderti per il tuo stesso bene.}{}{5}{}{0}{fl 158 ,co}
+{254}{Comprendo il suo dolore, ma l'idolo deve essere restituito.}{}{5}{}{260}{re-10 }
+{260}{Non si prenda gioco di me! Dico sul serio, ucciderò pur di tenere quella statua!}{Non si prenda gioco di me! Dico sul serio, ucciderò pur di tenere quella statua!}{}{}{}{ }
+{261}{Capisco. Ecco di nuovo l'idolo, può tenerlo.}{}{5}{}{0}{lf15 1, lf1 1, in5657 }
+{262}{La ucciderò per il puro gusto di farlo.}{}{5}{}{0}{fl 158 ,co}
+{270}{Si vede che la statua le ha donato la sua benedizione!}{Si vede che la statua le ha donato la sua benedizione!}{}{}{}{ }
+{271}{Ma di che stai parlando? È soltanto una statua!}{}{5}{}{240}{ }
+{280}{Lo faresti davvero? Sarebbe meraviglioso! Sarò finalmente accettato! Ecco la chiave della stanza in cui ho tenuto l'idolo.}{Lo faresti davvero? Sarebbe meraviglioso! Sarò finalmente accettato! Ecco la chiave della stanza in cui ho tenuto l'idolo.}{}{}{}{in-4412 }
+{281}{Grazie.}{}{5}{}{0}{lf4 1 }
+{290}{Lo faresti davvero? Sarebbe meraviglioso! Sarò finalmente accettato!}{Lo faresti davvero? Sarebbe meraviglioso! Sarò finalmente accettato!}{}{}{}{ }
+{291}{Devo congedarmi, signore.}{}{5}{}{0}{lf4 1 }
+{299}{La ringrazio per avermi cambiato la vita, buon signore.}{La ringrazio per avermi cambiato la vita, signora.}{}{}{}{ }
+{300}{Ben incontrato, viandante.}{Ben incontrato, viandante.}{}{}{}{ }
+{310}{Faresti meglio a non tornare qui per cercare di rubare l'idolo.}{Faresti meglio a non tornare qui per cercare di rubare l'idolo.}{}{}{}{ }
+{311}{La ucciderò per avermi rubato il mio adorato idolo!}{La ucciderò per avermi rubato il mio adorato idolo!}{}{}{}{ }
+{320}{Mmm. Nessuno che mi venga in mente. Beh, grazie della visita, ci si rivede. [Fa cenno verso la porta.]}{Mmm. Nessuno che mi venga in mente. Beh, grazie della visita, ci si rivede. [Fa cenno verso la porta.]}{}{}{}{ }

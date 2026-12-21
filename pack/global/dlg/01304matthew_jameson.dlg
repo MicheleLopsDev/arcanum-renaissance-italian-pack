@@ -1,0 +1,64 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. Posso chiedervi chi siete?}{}{5}{lf1 0, re 41}{27}{lf1 1}
+{3}{Salve, Matthew. Avete un momento?}{}{5}{lf1 1, re 41}{53}{}
+{4}{Signore! Che genere di saluto è mai questo? Ci siamo appena conosciuti!}{}{5}{lf1 0, re -40}{11}{lf1 1}
+{5}{Matthew! Qual è mai il problema?}{}{5}{lf1 1, re -40}{11}{}
+{7}{Ciao! Chi essere tu?}{}{-4}{lf1 0}{27}{lf1 1}
+{8}{Ciao Matthew! Tu parla con me...?}{}{-4}{lf1 1}{53}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Sono davvero spiacente, ma la vostra stessa presenza sembra irritarmi. Di solito non frequento gente del vostro... genere...}{Sono davvero spiacente, ma la vostra stessa presenza sembra irritarmi. Di solito non frequento gente del vostro... genere...}{}{}{}{}
+{12}{Suvvia, signore. Sono certo che possiamo lasciarci alle spalle simili pregiudizi...}{}{5}{}{23}{re +10}
+{13}{Non credo che mi piaccia ciò che state insinuando...}{}{5}{}{16}{re -5}
+{14}{E:}{}{5}{}{0}{}
+{16}{Non credo che potrebbe importarmi di meno di ciò che vi piace o non vi piace. Vi consiglio di togliervi di torno...}{Non credo che potrebbe importarmi di meno di ciò che vi piace o non vi piace. Vi consiglio di togliervi di torno...}{}{}{}{}
+{17}{Sentite, sono disposto a fare ammenda se lo siete anche voi...}{}{5}{}{23}{re +10}
+{18}{Lo farò... subito dopo avervi dato una lezione di buone maniere...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{Vi siete andati a cercare una rissa con la persona sbagliata, forestiero. Su i pugni!}{Vi siete andati a cercare una rissa con la persona sbagliata, forestiero. Su i pugni!}{}{}{}{}
+{23}{Uhm. Forse avete ragione. Vi prego, perdonate la mia grettezza. Sono Matthew Jameson. Piacere di conoscervi...}{Uhm. Forse avete ragione. Vi prego, perdonate la mia grettezza. Sono Matthew Jameson. Piacere di conoscervi...}{}{}{}{}
+{24}{E voi, signore. Che cosa ci fate qui in strada?}{}{5}{}{33}{re +5}
+{25}{E:}{}{5}{}{0}{}
+{27}{[L'uomo sta fissando una grata della fogna proprio di fronte a sé.] Sì, certo. Mi chiamo Matthew Jameson. Piacere di conoscervi...}{[L'uomo sta fissando una grata della fogna proprio di fronte a sé.] Sì, certo. Mi chiamo Matthew Jameson. Piacere di conoscervi...}{}{}{}{}
+{28}{Un piacere. Che cosa ci fate qui in strada?}{}{5}{}{33}{}
+{30}{Uh... perché tu qui su strada?}{}{-4}{}{33}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Oh, che maledetta seccatura! Stamattina mi sono svegliato, sapete... e sono andato presto al gabinetto. Mentre mi lavavo le mani, la fede nuziale mi si sfila dal dito! Dritta nello scarico del lavandino, sparita!}{Oh, che maledetta seccatura! Stamattina mi sono svegliato, sapete... e sono andato presto al gabinetto. Mentre mi lavavo le mani, la fede nuziale mi si sfila dal dito! Dritta nello scarico del lavandino, sparita!}{}{}{}{}
+{34}{È un vero peccato...}{}{5}{}{37}{}
+{35}{Peccato!}{}{-4}{}{37}{}
+{37}{E poi, ieri sera sono uscito con gli amici... abbiamo bevuto qualche pinta di troppo e sono tornato a casa tardi. QUINDI! Potete immaginare cosa penserà mia moglie. Avevo pensato di scendere nelle fogne per vedere se riuscivo a trovarlo, ma si raccontano cose terribili sulle fogne...}{E poi, ieri sera sono uscito con gli amici... abbiamo bevuto qualche pinta di troppo e sono tornato a casa tardi. QUINDI! Potete immaginare cosa penserà mia moglie. Avevo pensato di scendere nelle fogne per vedere se riuscivo a trovarlo, ma si raccontano cose terribili sulle fogne...}{}{}{}{}
+{38}{Forse potrei esservi d'aiuto?}{}{5}{}{43}{re +5}
+{39}{Davvero un gran peccato, vecchio mio. Buona giornata...}{}{5}{}{0}{re -5}
+{40}{Forse io aiuta, Matthew!}{}{-4}{}{43}{re +5}
+{41}{Uhm. Vorrei potere aiuta. Ciao-ciao!}{}{-4}{}{0}{re -5}
+{43}{Davvero lo fareste? Ve ne sarei immensamente grato... non gradisco affatto l'idea di gironzolare nelle fogne lordandomi le scarpe. Se voleste scendervi laggiù e trovarmi l'anello, vi pagherei 150 pezzi d'oro!}{Davvero lo fareste? Ve ne sarei immensamente grato... non gradisco affatto l'idea di gironzolare nelle fogne lordandomi le scarpe. Se voleste scendervi laggiù e trovarmi l'anello, vi pagherei 150 pezzi d'oro!}{}{}{}{qu1068 1}
+{44}{Fatto.}{}{5}{}{49}{qu1068 2}
+{45}{Ci penserò. Buona giornata...}{}{5}{}{0}{}
+{46}{Uh... va bene! Io fa!}{}{-4}{}{49}{qu1068 2}
+{47}{Forse. Io torno più tardi.}{}{-4}{}{0}{}
+{49}{Splendido! Attenderò il vostro ritorno, allora...}{Splendido! Attenderò il vostro ritorno, allora...}{}{}{}{}
+{50}{E:}{}{1}{}{0}{}
+{53}{Naturalmente...}{Naturalmente...}{}{}{}{}
+{54}{Mi chiedevo come mai ve ne stiate qui in mezzo alla strada...}{}{5}{qu1068 0, ni 2809}{33}{}
+{55}{Pensavo che forse potrei riuscire a recuperare la vostra fede nuziale...}{}{5}{qu1068 1, ni 2809}{43}{}
+{56}{Sto ancora cercando il vostro anello...}{}{5}{qu1068 2, ni 2809}{65}{}
+{57}{Ho trovato il vostro anello... [Glielo porgete.]}{}{5}{qa1068 1, in 2809}{69}{in 2809}
+{58}{Ho trovato il vostro anello! Sfortunatamente, credo proprio che lo terrò per me...}{}{5}{qu1068 2, in 2809}{75}{al -25, re -10}
+{59}{Perché tu qui in strada?}{}{-4}{qu1068 0, ni 2809}{33}{}
+{60}{Forse io aiuta te trova' anello di mattimonio?}{}{-4}{qu1068 1, ni 2809}{43}{}
+{61}{Io cerca ancora anello!}{}{-4}{qu1068 2, ni 2809}{65}{}
+{62}{Io trovato anello! Io trovato anello! Eccolo qui... [Glielo porgete.]}{}{-4}{qa1068 1, in 2809}{69}{in 2809}
+{63}{Io trovato anello! Io trovato anello! Peccato per te, io tiene lui!}{}{-4}{qu1068 2, in 2809}{75}{al -25, re -10}
+{64}{E:}{}{1}{}{0}{}
+{65}{Spero che lo troviate presto! Oggi mia moglie mi lancia certe occhiatacce!}{Spero che lo troviate presto! Oggi mia moglie mi lancia certe occhiatacce!}{}{}{}{}
+{66}{E:}{}{1}{}{0}{}
+{69}{Meraviglioso! Ecco i vostri soldi. Mi avete fatto davvero un grosso favore... sembra proprio che non dovrò dormire sul portico...}{Meraviglioso! Ecco i vostri soldi. Mi avete fatto davvero un grosso favore... sembra proprio che non dovrò dormire sul portico...}{}{}{}{$$150, qu1068 4}
+{70}{E:}{}{1}{}{-5}{lf2 1}
+{73}{Siete un vero bravo ragazzo... grazie ancora per il vostro aiuto...}{Siete una vera gentildonna... grazie ancora per il vostro aiuto...}{}{}{}{}
+{74}{}{}{}{}{}{}
+{75}{Come? Me l'ha regalato mia moglie! Appartiene a me, signore! Sono pronto a fare tutto il necessario per riaverlo da voi! [Stringe i pugni.]}{Come? Me l'ha regalato mia moglie! Appartiene a me, signora! Sono pronto a fare tutto il necessario per riaverlo da voi! [Stringe i pugni.]}{}{}{}{}
+{76}{Stavo solo scherzando, vecchio mio! Ecco l'anello! [Glielo porgete.]}{}{5}{}{80}{al +15, re +5, in 2809}
+{77}{Non avete mai commesso un errore più grande, Matthew...}{}{5}{}{}{co, fl 21}
+{78}{Va bene! Io solo scherzava! Tu può avere anello! [Glielo porgete.]}{}{-4}{}{80}{al +15, re +5, in 2809}
+{79}{AH! Tu no fa paura a me! Io uccide te!}{}{-4}{}{}{co, fl 21}
+{80}{[Vi rivolge uno sguardo diffidente.] Eh, d'accordo. Ecco i vostri soldi. Buona giornata...}{[Vi rivolge uno sguardo diffidente.] Eh, d'accordo. Ecco i vostri soldi. Buona giornata...}{}{}{}{$$150, qu1068 4}
+{81}{E:}{}{1}{}{-5}{lf2 1}

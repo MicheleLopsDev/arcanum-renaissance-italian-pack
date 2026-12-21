@@ -1,0 +1,114 @@
+{1}{Ehi, arrr compare! Non toccare mai la spalla del vecchio Salty! A meno che tu non voglia la fine del vecchio Ossa di Scheletro!}{Ehi, arrr signorina! Non toccare mai la spalla del vecchio Salty! A meno che tu non voglia la fine del vecchio Ossa di Scheletro!}{}{}{}{}
+{2}{Se sapessi chi è Ossa di Scheletro, la cosa potrebbe avere un senso.}{}{5}{me 0}{125}{}
+{3}{Chi è Ossasecche?}{}{-4}{me 0}{125}{}
+{4}{Pete lo Smilzo sapeva come trattare uomini come Ossasecche...}{}{5}{gf1027 1}{30}{}
+{5}{Ossasecche scemo a parlare di Piedi Puzzoni!}{}{-4}{gf1027 1}{30}{}
+{6}{Saluti, Salty. Posso parlarti un momento?}{}{5}{me 1}{20}{}
+{7}{Ehi Salty! Io parlo con te?}{}{-4}{me 1}{20}{}
+{8}{Perdonami, ti lascerò in pace.}{}{5}{}{0}{fl 121}
+{9}{Io dispiaciuto. Io lascio te solo.}{}{-4}{}{0}{fl 121}
+{20}{Aaarrrgghhh! Che cosa vuoi?}{Aaarrrgghhh! Che cosa vuoi?}{}{}{}{}
+{21}{Chi è esattamente il "vecchio Ossasecche"?}{}{5}{lf3 0}{125}{}
+{22}{Chi è Ossasecche?}{}{-4}{lf3 0}{125}{}
+{23}{Non ci sono molti uomini disposti a parlare di Pete lo Smilzo, Salty...}{}{5}{gf1027 0, lf3 1}{30}{}
+{24}{Io so di Puzzone Piede anche! Lui tipo spaventoso, Salty!}{}{-4}{gf1027 0, lf3 1}{30}{}
+{25}{Non ci sono molti uomini disposti a parlare di Pete lo Smilzo, Salty...}{}{5}{gf1027 1}{30}{}
+{26}{Io so di Puzzone Piede anche! Lui tipo spaventoso, Salty!}{}{-4}{gf1027 1}{30}{}
+{27}{Che cosa stavi dicendo prima sul tesoro sepolto?}{}{5}{lf4 1}{82}{}
+{28}{Prima tu parli di tesoro nascosto?}{}{-4}{lf4 1}{82}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Conosci la storia del vecchio Smilzo! Allora sai bene come mettersi contro il pirata sbagliato possa portarti dritto a una passerella molto corta!}{Conosci la storia del vecchio Smilzo! Allora sai bene come mettersi contro il pirata sbagliato possa portarti dritto a una passerella molto corta!}{}{}{}{}
+{31}{Forse potremmo bere qualcosa insieme e dimenticare tutto?}{}{5}{}{47}{}
+{32}{Noi beviamo e tu no arrabbiato?}{}{-4}{}{47}{}
+{35}{Non oserei mai mettermi contro un pirata come te. Addio.}{}{5}{}{0}{fl 121}
+{36}{Io non incrocio! Io vado ciao-ciao.}{}{-4}{}{0}{fl 121}
+{37}{Sì, sì... cosa stavi dicendo riguardo al tesoro sepolto?}{}{5}{lf4 1}{82}{}
+{38}{Sì! Ma prima tu parlavi di tesoro sepolto...}{}{-4}{lf4 1}{82}{}
+{40}{Nessuno fa vacillare questo vecchio lupo di mare! Ho affrontato innumerevoli prove e solcato mari con onde alte trenta metri, bada bene!}{Nessuno fa vacillare questo vecchio lupo di mare! Ho affrontato innumerevoli prove e solcato mari con onde alte trenta metri, bada bene!}{}{}{}{}
+{41}{Affascinante. Forse potresti raccontarmi di più davanti a un drink?}{}{5}{}{47}{}
+{42}{Uao! Beviamo insieme, grande uomo pirata!}{}{-4}{}{47}{}
+{43}{Sembra straordinario. Addio.}{}{5}{}{0}{fl 121}
+{44}{Mh. Ciao.}{}{-4}{}{0}{fl 121}
+{47}{Un drink, dici? Beh compare, una birra potrebbe forse oliare il temperamento arrugginito di questo vecchio pirata. Ehm... offro io il primo giro! Fammi vedere... [Fruga tra le tasche.]... hmm... devo aver lasciato il sacchetto d'oro sulla nave, compare. Ehm... forse potresti prendere tu il primo giro. Che ne dici? Solo 10 monete per la roba buona!}{Un drink, dici? Beh signorina, una birra potrebbe forse oliare il temperamento arrugginito di questo vecchio pirata. Ehm... offro io il primo giro! Fammi vedere... [Fruga tra le tasche.]... hmm... devo aver lasciato il sacchetto d'oro sulla nave, compare. Ehm... forse potresti prendere tu il primo giro. Che ne dici? Solo 10 monete per la roba buona!}{}{}{}{}
+{48}{[Offrigli da bere.]}{}{1}{$$10}{53}{$$-10}
+{49}{Pare che io non abbia denaro. Buona giornata...}{}{5}{$$-9}{0}{fl 121}
+{50}{Uh... io no avere soldi. Ciao-ciao}{}{-4}{$$-9}{0}{fl 121}
+{51}{Forse un'altra volta. Addio.}{}{5}{$$10}{0}{fl 121}
+{52}{Io cambio idea. Ciao-ciao.}{}{-4}{$$10}{0}{fl 121}
+{53}{Haaaarrrggh! Beviamo allora! Salty è il mio nome! Ho solcato i mari di Arcanum per mezzo secolo! [Scola l'intera pinta.] Aaaaahhhh....! Beh... non si può proprio chiamare una pinta un giro solo, vero compare?}{Haaaarrrgg! Beviamo allora! Salty è il mio nome! Ho solcato i mari di Arcanum per mezzo secolo! [Scola l'intera pinta.] Aaaaahhhh....! Beh... non si può proprio chiamare una pinta un giro solo, vero signorina?}{}{}{}{}
+{54}{[Offrigliene un'altra.]}{}{1}{$$10}{59}{$$-10}
+{55}{Sembra che io sia senza oro. Ti auguro buon viaggio...}{}{5}{$$-9}{0}{fl 121}
+{56}{Io finito soldi! Ciao-ciao!}{}{-4}{$$-9}{0}{fl 121}
+{57}{Penso che tu ne abbia avuto abbastanza. Buona giornata.}{}{5}{$$10}{0}{fl 121}
+{58}{Basta vecchio Salty uomo.}{}{-4}{$$10}{0}{fl 121}
+{59}{Haaarrggh!! Questa sì che è una bella passione, compare! Una volta stavo... [Finisce metà della pinta.]... cacciando un calamaro gigante col mio fidato arpione, Il Mite, e un... [Finisce il resto.]... Aaahhhhhh! Beh! Dov'ero arrivato! Oh sì, il mio fidato arpione, e, ah... tutto questo parlare mi sta seccando la gola come il mio occhio di legno...}{Haaarrgg!! Questa sì che è una bella passione, signorina! Una volta stavo... [Finisce metà della pinta.]... cacciando un calamaro gigante col mio fidato arpione, Il Mite, e un... [Finisce il resto.]... Aaahhhhhh! Beh! Dov'ero arrivato! Oh sì, il mio fidato arpione, e, ah... tutto questo parlare mi sta seccando la gola come il mio occhio di legno...}{}{}{}{}
+{60}{Secca, dici? Beh, scommetto che un'altra pinta potrebbe aiutare!}{}{5}{$$10}{67}{$$-10}
+{61}{Gola secca! Ecco, bevi un altro goccio!}{}{-4}{$$10}{67}{$$-10}
+{62}{Be', sembra che tu mi abbia prosciugato la borsa, lupo di mare. Buona giornata...}{}{5}{$$-9}{0}{fl 121}
+{63}{Non ho più soldi, Salty! Devo andare!}{}{-4}{$$-9}{0}{fl 121}
+{64}{Anche le tue storie si sono esaurite, amico mio. Addio.}{}{5}{$$10}{0}{fl 121}
+{65}{Tu fai venire sonno. Ciao-ciao.}{}{-4}{$$10}{0}{fl 121}
+{67}{Hhhaaaaarrrgghhhhhh!!!! [Rutto!] Comunque... la caccia ai calamari non è per tutti! [Prende un lungo sorso dalla pinta.] Ora la caccia al tesoro... questa è tutt'altra storia... [Svuota il resto della pinta.] Aahhhh....! EHI MARINAIO!! [Urla al barman.] Il compare qui vuole che tu me ne versi un'altra!}{Hhhaaaaarrrgghhhhhh!!!! [Rutto!] Comunque... la caccia ai calamari non è per tutti! [Prende un lungo sorso dalla pinta.] Ora la caccia al tesoro... questa è tutt'altra storia... [Svuota il resto della pinta.] Aahhhh....! EHI MARINAIO!! [Urla al barman.] La signorina qui vuole che tu me ne versi un'altra!}{}{}{}{}
+{68}{Sì, dagliene un'altra! Raccontami ancora, Salty...}{}{5}{$$10}{75}{$$-10}
+{69}{Sì! Io compra un altro per te! Ooo! Racconta ancora!}{}{-4}{$$10}{75}{$$-10}
+{70}{Vorrei poterlo fare, Salty, ma sembra che mi manchino i fondi. Addio...}{}{5}{$$-9}{0}{fl 121}
+{71}{Umm... ah... niente più monete, Salty! Io devo andare...}{}{-4}{$$-9}{0}{fl 121}
+{72}{Spiacente, Salty. Ti ho ascoltato anche troppo. Buona giornata.}{}{5}{$$10}{0}{fl 121}
+{73}{Basta, vecchio Salty. Ciao.}{}{-4}{$$10}{0}{fl 121}
+{75}{Ora, quasi tutti i pirati vanno dicendo di conoscere tesori segreti sepolti. [Hic!] Ma ascoltami bene, ragazzo! [Altra birra gli scivola giù per la gola.] Il vecchio Salty gli farà [BURP!] vedere a tutti quanti... [La pinta è di nuovo vuota.] Aahhhhh! UN'ALTRA, MOZZO!!!}{Ora, quasi tutti i pirati vanno dicendo di conoscere tesori segreti sepolti. [Hic!] Ma ascoltami bene, signorina! [Altra birra gli scivola giù per la gola.] Il vecchio Salty gli farà [BURP!] vedere a tutti quanti... [La pinta è di nuovo vuota.] Aahhhhh! UN'ALTRA, MOZZO!!!}{}{}{}{lf4 1}
+{76}{[Fai cenno al barista.]}{}{1}{$$10}{82}{$$-10}
+{77}{[Gli mostri le tasche vuote e ti allontani.]}{}{1}{$$-9}{0}{fl 121}
+{78}{Ho sentito abbastanza. Buona giornata signore.}{}{5}{$$10}{0}{fl 121}
+{79}{Io non importa più. Ciao.}{}{-4}{$$10}{0}{fl 121}
+{82}{[Hic!] Vedi, il vecchio Salty ha qualcosa di cui nessuno di quei luridi lupi di mare sa niente. [Hic!] Vedi, quando ho trovato quel vecchio calamaro gigante sulla spiaggia [Hic!] ho trovato anche qualcos'altro, bada bene... [Beve quasi tutta la pinta. Il resto gli finisce sulla camicia.] MOZZOOOO!}{[Hic!] Vedi, il vecchio Salty ha qualcosa di cui nessuno di quei luridi lupi di mare sa niente. [Hic!] Vedi, quando ho trovato quel vecchio calamaro gigante sulla spiaggia [Hic!] ho trovato anche qualcos'altro, bada bene... [Beve quasi tutta la pinta. Il resto gli finisce sulla camicia.] MOZZOOOO!}{}{}{}{}
+{83}{[Fai di nuovo cenno al barista.]}{}{1}{$$10}{89}{}
+{84}{Vorrei poterlo fare, Salty, ma sembra che mi manchino i fondi. Addio...}{}{5}{$$-9}{0}{fl 121}
+{85}{Umm... ah... niente più monete, Salty! Io devo andare...}{}{-4}{$$-9}{0}{fl 121}
+{86}{Penso che tu ne abbia avuto abbastanza. Buona giornata.}{}{5}{$$10}{0}{fl 121}
+{87}{Basta vecchio Salty uomo.}{}{-4}{$$10}{0}{fl 121}
+{89}{[Beve un altro sorso.] Ho aperto quel vecchio calamaro col mio coltello [Hic!] e il vecchio Salty ci ha trovato un sacco di roba... [Hic!] ...compreso un piccolo astuccio di cuoio sigillato... [Finisce la pinta.] Un astuccio con dentro una mappa...}{[Beve un altro sorso.] Ho aperto quel vecchio calamaro col mio coltello [Hic!] e il vecchio Salty ci ha trovato un sacco di roba... [Hic!] ...compreso un piccolo astuccio di cuoio sigillato... [Finisce la pinta.] Un astuccio con dentro una mappa...}{}{}{}{}
+{90}{Prendine un altro, Salty... e parlami della mappa!}{}{5}{$$10}{96}{$$-10}
+{91}{Io compro altro Salty amico. Racconta me di mappa!}{}{-4}{$$10}{96}{$$-10}
+{92}{Be', hai prosciugato ben più della tua birra, Salty. Devo andare...}{}{5}{$$-9}{0}{fl 121}
+{93}{Io tutto senza soldi! Io devo andare!}{}{-4}{$$-9}{0}{fl 121}
+{94}{Faresti meglio a chiudere la serata qui, Salty. Addio.}{}{5}{$$10}{0}{fl 121}
+{95}{Tu troppo ubriaco. Io vado ciao-ciao ora.}{}{-4}{$$10}{0}{fl 121}
+{96}{[Hic!] Non si separa mai da me, la mia mappa... [Picchietta una logora bisaccia sul fianco.] Il vecchio Salty non sa leggere né ci vede granché bene, bada... [Emette un rutto maleodorante.] Ma al vecchio Salty non servono gli occhi di un falco pescatore per capire cosa conta in questa vecchia mappa! [Si rovescia quasi tutta la birra in gola, e il resto sull'uomo dietro di lui.]}{[Hic!] Non si separa mai da me, la mia mappa... [Picchietta una logora bisaccia sul fianco.] Il vecchio Salty non sa leggere né ci vede granché bene, bada... [Emette un rutto maleodorante.] Ma al vecchio Salty non servono gli occhi di un falco pescatore per capire cosa conta in questa vecchia mappa! [Si rovescia quasi tutta la birra in gola, e il resto sull'uomo dietro di lui.]}{}{}{}{}
+{97}{Continuate, signore.}{}{5}{}{100}{}
+{98}{Racconta ancora!}{}{-4}{}{100}{}
+{100}{[Hic!] Forse ti stai chiedendo perché il vecchio Salty non abbia mai preso il suo oro, ragazzo. [Barcolla, guardando verso il barista.] Be', ti dirò perché non ho mai... [BURP!] ...preso il mio maledetto oro... [Barcolla. Si vede che sta per svenire.]}{[Hic!] Forse ti stai chiedendo perché il vecchio Salty non abbia mai preso il suo oro, signorina. [Barcolla, guardando verso il barista.] Be', ti dirò perché non ho mai... [BURP!] ...preso il mio maledetto oro... [Barcolla. Si vede che sta per svenire.]}{}{}{}{}
+{101}{Interessante. Per favore, continua...}{}{5}{}{104}{}
+{102}{Ancora! Ancora!}{}{-4}{}{104}{}
+{104}{Be', ragazzo, su quella mappa ho visto una cosa che fa venire i brividi persino a questo vecchio lupo di mare. [Ti tira debolmente verso di sé.] Sulla mappa, ragazzo... [Sussurra.] ...ho visto il malocchio di Pete lo Smilzo in persona! [Gli occhi gli si chiudono. Si aggrappa al bancone...]}{Be', signorina, su quella mappa ho visto una cosa che fa venire i brividi persino a questo vecchio lupo di mare. [Ti tira debolmente verso di sé.] Sulla mappa, signorina... [Sussurra.] ...ho visto il malocchio di Pete lo Smilzo in persona! [Gli occhi gli si chiudono. Si aggrappa al bancone...]}{}{}{}{}
+{105}{Incredibile...}{}{5}{}{151}{lf2 1}
+{106}{Uh... eh?}{}{-4}{}{151}{lf2 1}
+{121}{Sparisci allora, lurido ratto di sentina!}{Sparisci allora, lurido ratto di sentina!}{}{}{}{}
+{122}{[BURP!]}{[BURP!]}{}{}{}{}
+{123}{Non dire che il vecchio Salty non ti aveva avvertito, lurido ratto di sentina!}{Non dire che il vecchio Salty non ti aveva avvertito, lurido ratto di sentina!}{}{}{}{}
+{125}{Hhaaaaarrrrggghhhhh!!!! Il vecchio Jack Ossa di Scheletro era un pirata, compare! Un grande pirata, che fece l'errore di ubriacarsi una notte nebbiosa! Il vecchio Ossa si diede a bere per un bel pezzo, e cominciò a sbraitare e delirare sulle sue avventure per i mari! La dava a bere su questo e quello, bada bene. Urlava e strepitava di essere il più grande pirata che avesse mai solcato i mari.....}{Hhaaaaarrrrggghhhhh!!!! Il vecchio Jack Ossa di Scheletro era un pirata, signorina! Un grande pirata, che fece l'errore di ubriacarsi una notte nebbiosa! Il vecchio Ossa si diede a bere per un bel pezzo, e cominciò a sbraitare e delirare sulle sue avventure per i mari! La dava a bere su questo e quello, bada bene. Urlava e strepitava di essere il più grande pirata che avesse mai solcato i mari.....}{}{}{}{}
+{126}{[Ascolta.]}{}{1}{}{128}{}
+{128}{La sua ciurma rise di gusto col proprio capitano mentre lui vantava la sua grandezza, ma poi andò oltre. Disse che era persino più grande del vecchio Pezzente Pete in persona! Beh, la sua ciurma avrebbe dovuto avere il senno di zittire il vecchio capitano. Vedi, c'è una cosa di cui semplicemente non si parla, compare. Una linea che persino QUESTO vecchio pirata non varcherà mai. Dici e ti vanti di quel che vuoi, ma in ogni tono e nota che lascia le tue labbra salate....}{La sua ciurma rise di gusto col proprio capitano mentre lui vantava la sua grandezza, ma quando cominciò ad esagerare... beh, la sua ciurma avrebbe dovuto avere il senno di zittire il vecchio capitano. Vedi, c'è una cosa di cui semplicemente non si parla, signorina. Una linea che persino QUESTO vecchio pirata non varcherà mai. Dici e ti vanti di quel che vuoi, ma in ogni tono e nota che lascia le tue labbra salate....}{}{}{}{}
+{129}{[Ascolta.]}{}{1}{}{131}{}
+{131}{...con ogni singola parola che striscia fuori dalla tua bocca, compare, nomini una persona senza il massimo rispetto e io temo per la tua anima. [Si sporge in avanti e si guarda intorno con cautela.] Pezzente Pete è il nome di cui è meglio che tu parli con rispetto. Il vecchio Ossa di Scheletro non l'ha fatto e, beh, quella notte... Pezzente Pete è venuto a bussare...}{...con ogni singola parola che striscia fuori dalla tua bocca, signorina, nomini una persona senza il massimo rispetto e io temo per la tua anima. [Si sporge in avanti e si guarda intorno con cautela.] Pezzente Pete è il nome di cui è meglio che tu parli con rispetto. Il vecchio Ossa di Scheletro non l'ha fatto e, beh, quella notte... Pezzente Pete è venuto a bussare...}{}{}{}{}
+{132}{[Ascolta.]}{}{1}{}{134}{}
+{134}{La sua ciurma era un branco senza paura... persino il vecchio Edward Teach si fece le ossa sulla barca di Ossa di Scheletro... ma quella notte nessuno chiuse occhio. Quando Ossa svenne, la ciurma lo chiuse nella sua stanza... i suoi leali lupi di mare imbullonarono la porta. Avevano paura per il loro vecchio capitano. E poi la vedetta vide la nebbia all'orizzonte...}{La sua ciurma era un branco senza paura... persino il vecchio Edward Teach si fece le ossa sulla barca di Ossa di Scheletro... ma quella notte nessuno chiuse occhio. Quando Ossa svenne, la ciurma lo chiuse nella sua stanza... i suoi leali lupi di mare imbullonarono la porta. Avevano paura per il loro vecchio capitano. E poi la vedetta vide la nebbia all'orizzonte...}{}{}{}{}
+{135}{[Ascolta.]}{}{1}{}{137}{}
+{137}{I nostromi virarono bruscamente a tribordo, ma da qualunque parte girassero, la nebbia continuava a raggiungerli. Quando la foschia li avvolse, gli uomini udirono un urlo terribile, come uscito dalle torbide profondità dell'inferno stesso! Corsero alla cabina del capitano, temendo il peggio... le porte erano ancora sprangate. Tolsero i chiavistelli e aprirono lentamente la porta...}{I nostromi virarono bruscamente a tribordo, ma da qualunque parte girassero, la nebbia continuava a raggiungerli. Quando la foschia li avvolse, gli uomini udirono un urlo terribile, come uscito dalle torbide profondità dell'inferno stesso! Corsero alla cabina del capitano, temendo il peggio... le porte erano ancora sprangate. Tolsero i chiavistelli e aprirono lentamente la porta...}{}{}{}{}
+{138}{[Ascolta.]}{}{1}{}{140}{}
+{140}{Trovarono il loro capitano accasciato contro la parete, ragazzo. Le viscere tese come una ragnatela dal pavimento al soffitto. E tra gli occhi del vecchio Ossasecche trovarono un pugnale grondante di sangue! Sull'elsa del pugnale c'era un'incisione che ogni pirata conosceva fin troppo bene. Un marchio per ricordare a tutti di pesare le parole e portare il dovuto rispetto...}{Trovarono il loro capitano accasciato contro la parete, signorina. Le viscere tese come una ragnatela dal pavimento al soffitto. E proprio in mezzo agli occhi del vecchio Ossasecche trovarono un pugnale grondante di caldo sangue rosso. Sull'elsa del pugnale c'era un'incisione che ogni pirata conosceva fin troppo bene. Un marchio per ricordare a tutti di pesare le parole e portare il dovuto rispetto...}{}{}{}{}
+{141}{[Ascolta.]}{}{1}{}{143}{}
+{143}{Era il marchio del Capitano Pezzente Pete, compare! Il marchio del malocchio! Forse il vecchio Ossa pensava che Pete non si sarebbe fatto vivo, visto che è morto da oltre duecento anni. Che non ci siano fraintendimenti, compare. Ancora oggi, la nave del vecchio Pezzente solca i mari! Marinai e pirati conoscono la legge non scritta, e ti consiglio di rispettarla anche tu...}{Era il marchio del Capitano Pezzente Pete, signorina! Il marchio del malocchio! Forse il vecchio Ossa pensava che Pete non si sarebbe fatto vivo, visto che è morto da oltre duecento anni. Che non ci siano fraintendimenti, signorina. Ancora oggi, la nave del vecchio Pezzente solca i mari! Marinai e pirati conoscono la legge non scritta, e ti consiglio di rispettarla anche tu...}{}{}{}{ru 2084, lf3 1}
+{144}{Storia fantastica, signore. Beviamo qualcosa insieme.}{}{5}{}{47}{lf1 1}
+{145}{Uao. Io serve bere.}{}{-4}{}{47}{lf1 1}
+{146}{Dovete vivere nel terrore, signore.}{}{5}{}{40}{lf1 1}
+{147}{Uao. Tu devi avere tanta paura di Piedi Puzzoni!}{}{-4}{}{40}{lf1 1}
+{148}{Oooh, sono terrorizzato, vecchio pazzo. Devo proprio congedarmi.}{}{5}{}{0}{fl 121}
+{149}{Tu scemo e anche storia scema!}{}{-4}{}{0}{fl 121}
+{150}{}{}{}{}{}{}
+{151}{[Si regge a malapena al banco, barcollando in avanti.] Aaaarrrgggghhh! Mi hai fatto ubriacare, maledetto diavolo dei mari! Lasciami in pace! Tieni le mani dove posso vederle! Non accetterò più niente da uno come te!}{[Si regge a malapena al banco, barcollando in avanti.] Aaaarrrgggghhh! Mi hai fatto ubriacare, maledetto diavolo dei mari! Lasciami in pace! Tieni le mani dove posso vederle! Non accetterò più niente da uno come te!}{}{}{}{}
+{152}{Ma, signore! Pensavo fossimo amici...!}{}{5}{}{}{fl 157}
+{153}{Perché tu arrabbiato con me, Salty?}{}{-4}{}{}{fl 157}
+{154}{Non accetto simili parole da vecchi pirati finiti come te...}{}{5}{}{}{co, fl 156}
+{155}{Uh... tu fai arrabbiare me. Io uccide te...}{}{-4}{}{}{co, fl 156}
+{156}{Nessuno parla così al vecchio Salty! Ti passerò da parte a parte!}{Nessuno parla così al vecchio Salty! Ti passerò da parte a parte!}{}{}{}{}
+{157}{Vattene! Lascia stare me e la mia mappa!}{Vattene! Lascia stare me e la mia mappa!}{}{}{}{}

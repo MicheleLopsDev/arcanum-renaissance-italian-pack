@@ -1,0 +1,125 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve, Maestro. Posso chiedervi quale collegio padroneggiate?}{}{5}{lf1 0, re 41}{28}{}
+{3}{Di quale collegio siete maestra, grande maga?}{}{5}{lf1 0, re 41}{28}{}
+{4}{Quindi di cosa sei la maestra, maga?}{}{5}{lf1 0, re 41}{28}{}
+{5}{Perdonate la mia eventuale offesa grande maga. Posso chiedere il vostro nome?}{}{5}{lf1 0, re -40}{28}{re+5}
+{6}{Uh... posso chiedere il vostro nome, signore?}{}{5}{lf1 0, re -40}{28}{re+2}
+{7}{Abbastanza scortese per una "maestra". Voi chi siete, comunque?}{}{5}{lf1 0, re -40}{28}{}
+{8}{Ho una domanda.}{}{5}{lf1 1, re 41}{36}{}
+{9}{Maestro Raymond? Posso farvi una domanda?}{}{5}{lf1 1, re 41}{36}{}
+{10}{Posso rubarvi un momento del vostro tempo, signor Raymond?}{}{5}{lf1 1, re 41}{36}{}
+{11}{Uff! ...ho una domanda... "maestra".}{}{5}{lf1 1, re -40}{36}{}
+{12}{Perdonate la mia intrusione signor Raymond. Posso farvi una domanda?}{}{5}{lf1 1, re -40}{36}{re+2}
+{13}{Potrei avere un momento del vostro tempo, signor Raymond?}{}{5}{lf1 1, re -40}{36}{re+1}
+{14}{Ehm... Quale tuo nome?}{}{-4}{lf1 0, re 41}{28}{}
+{15}{Ehm... quale tuo nome, cattiva?}{}{-4}{lf1 0, re -40}{28}{}
+{16}{Uh... Io chiede cosa?}{}{-4}{lf1 1, re 41}{36}{}
+{17}{Ehm... Io chiede cosa, cattiva?}{}{-4}{lf1 1, re -40}{36}{}
+{18}{Ho migliorato le mie abilità nel meta, Maestro Raymond.}{}{5}{lf4 1, sc8 5, lf5 0}{78}{}
+{19}{Ho accresciuto la mia aura magica, Maestro Raymond.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{20}{Sono interessato a diventare maestro del meta.}{}{5}{gf2411 0, ma30, lf1 1, sc8 5}{101}{}
+{21}{Non ho ancora completato la prova per la maestria, signor Raymond.}{}{5}{LF7 1, gf2420 0}{115}{}
+{22}{Ho completato la prova e sono diventato maestro del meta!}{}{5}{gf2420 1, lf9 0}{119}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Sono il signor Liam Raymond, Maestro del Meta. Cosa posso fare per voi?}{Sono il signor Liam Raymond, Maestro del Meta. Cosa posso fare per voi?}{}{}{}{lf1 1}
+{29}{Sono onorato di conoscervi, signore.}{}{5}{sc8 1, sc8 -4, lf4 0}{73}{}
+{30}{Sono onorato di conoscervi, signore.}{}{5}{sc8 5, lf5 0}{78}{}
+{31}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{sc8 0, lf3 0}{65}{}
+{32}{Vi dispiace spiegarmi il meta?}{}{5}{sc8 0, lf2 0}{57}{}
+{33}{Che meta?}{}{-4}{sc8 0, lf2 0}{57}{}
+{34}{Tu pensa tecnulogia fa male a te?}{}{-4}{sc8 0, lf3 0}{65}{}
+{35}{E:}{}{1}{sc8 0}{0}{}
+{36}{Come posso aiutarvi, @pcname@?}{Come posso aiutarvi, @pcname@?}{}{}{}{}
+{37}{Ho migliorato le mie abilità nel meta, Maestro Raymond.}{}{5}{lf4 1, sc8 5, lf5 0}{78}{}
+{38}{Ho accresciuto la mia aura magica, Maestro Raymond.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{39}{Sono interessato a diventare maestro del meta.}{}{5}{gf2411 0, ma30, sc8 5}{101}{}
+{40}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{41}{Vi dispiace spiegarmi il meta?}{}{5}{lf2 0}{57}{}
+{42}{Che meta?}{}{-4}{lf2 0}{57}{}
+{43}{Tu pensa tecnulogia fa male a te?}{}{-4}{lf3 0}{65}{}
+{44}{F:}{}{1}{}{0}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Hai bisogno di altro?}{Hai bisogno di altro?}{}{}{}{}
+{47}{Ho migliorato le mie abilità nel meta, Maestro Raymond.}{}{5}{lf4 1, sc8 5, lf5 0}{78}{}
+{48}{Ho accresciuto la mia aura magica, Maestro Raymond.}{}{5}{lf8 1, lf6 0, ma 30, lf7 0}{95}{}
+{49}{Sono interessato a diventare maestro del meta.}{}{5}{gf2411 0, ma30, sc8 5}{101}{}
+{50}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{51}{Vi dispiace spiegarmi il meta?}{}{5}{lf2 0}{57}{}
+{52}{No. Grazie per il vostro tempo.}{}{5}{}{0}{}
+{53}{Che meta?}{}{-4}{lf2 0}{57}{}
+{54}{Tu pensa tecnulogia fa male a te?}{}{-4}{lf3 0}{65}{}
+{55}{No. Grazie.}{}{-4}{}{0}{}
+{56}{E:}{}{1}{}{0}{}
+{57}{Il modo più semplice per descrivere il collegio del Meta è come un insieme di incantesimi magici difensivi. Vengono impiegati per difendersi contro la magia ostile, o per disperdere la magia ostile che è stata scagliata contro qualcosa o qualcuno. Ritengo sia un collegio imperdibile per ogni "vero" mago.}{Il modo più semplice per descrivere il collegio del Meta è come un insieme di incantesimi magici difensivi. Vengono impiegati per difendersi contro la magia ostile, o per disperdere la magia ostile che è stata scagliata contro qualcosa o qualcuno. Ritengo sia un collegio imperdibile per ogni "vero" mago.}{}{}{}{lf2 1}
+{58}{Sì. È estremamente sciocco essere indifesi contro la magia ostile.}{}{5}{}{46}{re+2}
+{59}{Hmm... Affascinante.}{}{5}{}{46}{}
+{60}{Completamente inutile contro un tecnologo ostile!}{}{5}{ma-29}{123}{re-2}
+{61}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{62}{Tu pensa tecnulogia fa male a te?}{}{-4}{lf3 0}{65}{}
+{63}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Minacciato? ...A volte, forse. Tutte le cose hanno il loro tempo, @pcname@. Credo che il tempo della magia stia volgendo al termine... E il tempo della tecnologia stiel dando inizio. Mi rattrista, ma non cambierei l'ordine naturale delle cose, nemmeno se potessi.}{Minacciato? ...A volte, forse. Tutte le cose hanno il loro tempo, @pcname@. Credo che il tempo della magia stia volgendo al termine... E il tempo della tecnologia stiel dando inizio. Mi rattrista, ma non cambierei l'ordine naturale delle cose, nemmeno se potessi.}{}{}{}{lf3 1}
+{66}{[sembrando scioccato] Ma... Come potete pensare una cosa simile?}{}{5}{}{127}{re-3}
+{67}{È sorprendente sentire un'opinione così onesta provenire da Tulla.}{}{5}{ma-29}{46}{re+3}
+{68}{Dubito che molti qui condividano la vostra visione, mago.}{}{5}{}{127}{re-3}
+{69}{Vi dispiace spiegarmi il meta?}{}{5}{lf2 0}{57}{}
+{70}{Che meta?}{}{-4}{lf2 0}{57}{}
+{71}{Ehm... va bene. Grassie.}{}{-4}{}{0}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Ah... Sento che sei uno studente del college meta. Una scelta eccellente di studi, signore. Anch'io sono onorato di incontrarti, @pcname@.}{Ah... Sento che sei uno studente del college meta. Una scelta eccellente di studi, signora. Anch'io sono onorato di incontrarti, @pcname@.}{}{}{}{lf4 1}
+{74}{Grazie. Vi sentite minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{75}{Grazie, signore. Potreste spiegarmi il meta un po' più approfonditamente?}{}{5}{lf2 0}{57}{}
+{76}{Grazie, maestra.}{}{5}{}{0}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{Vedo che siete diventato competente in tutti i rami del meta. Sono impressionato. Siete preparato a qualsiasi situazione possa sorgere. Avete trovato difficile acquisire padronanza con l'incantesimo scudo riflettente?}{Vedo che siete diventato competente in tutti i rami del meta. Sono impressionato. Siete preparato a qualsiasi situazione possa sorgere. Avete trovato difficile acquisire padronanza con l'incantesimo scudo riflettente?}{}{}{}{lf5 1}
+{79}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma 30}{95}{}
+{80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
+{81}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma 30}{95}{}
+{82}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma -29}{89}{}
+{83}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma -29}{89}{}
+{84}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma -29}{89}{}
+{85}{È stato naturale per me, signore.}{}{5}{gf2411 1}{46}{}
+{86}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
+{87}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 1}{46}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Avete avuto successo in tutti gli aspetti del meta, eppure avverto una debolezza nella vostra aura magica. Suppongo che abbiate studiato anche la tecnologia. Ah... il futuro si avvicina sempre più in fretta... Se mai doveste aumentare le vostre capacità magiche, tornate da me. C'è altro da imparare...}{Avete avuto successo in tutti gli aspetti del meta, eppure la vostra aura di magia appare debole. Temo che siate stata contaminata dai capricci della tecnologia. Un vero peccato. ...se mai doveste aumentare le vostre capacità magiche, tornate da me. Potrei avere un'offerta da presentarvi.}{}{}{}{lf8 1}
+{90}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
+{91}{Preferisco rimanere in equilibrio tra magia e tecnologia.}{}{5}{}{46}{}
+{92}{Sì. Cerco conoscenza sia nella magia che nella tecnologia.}{}{5}{}{46}{}
+{93}{Sto lavorando per migliorare le mie capacità magiche, signore.}{}{5}{}{46}{}
+{94}{E:}{}{1}{}{0}{}
+{95}{Hmm... Emettete una forte aura di magia... Mi chiedo se potreste essere interessati a diventare maestro del meta.}{Hmm... Emettete una forte aura di magia... Mi chiedo se potreste essere interessati a diventare maestro del meta.}{}{}{}{lf6 1}
+{96}{Un maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{101}{}
+{97}{Cosa devo fare?}{}{5}{}{101}{}
+{98}{Per il momento no, grazie.}{}{5}{}{46}{}
+{100}{E:}{}{1}{}{0}{}
+{101}{Per diventare maestro, dovete prima superare una prova difficile e pericolosa. Coloro che riescono vengono ricompensati con un grande dono... lo sforzo richiesto per lanciare ogni incantesimo nel meta è notevolmente ridotto! ...Siete interessati a tentare la prova?}{Per diventare maestro, dovete prima superare una prova difficile e pericolosa. Coloro che riescono vengono ricompensati con un grande dono... lo sforzo richiesto per lanciare ogni incantesimo nel meta è notevolmente ridotto! ...Siete interessati a tentare la prova?}{}{}{}{}
+{102}{Sì, lo sono, signore.}{}{5}{}{106}{}
+{103}{Sì.}{}{5}{}{106}{}
+{104}{Per il momento no, grazie.}{}{5}{}{46}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Devo però avvertirvi... Potete ottenere la maestria in un solo collegio di magia. Volete tentare la prova e padroneggiare il collegio del meta, sopra ogni altro?}{Devo però avvertirvi... Potete ottenere la maestria in un solo collegio di magia. Volete tentare la prova e padroneggiare il collegio del meta, sopra ogni altro?}{}{}{}{}
+{107}{Sì, lo vorrei.}{}{5}{}{111}{}
+{108}{Ci rifletterò.}{}{5}{}{46}{}
+{109}{Per il momento no, grazie.}{}{5}{}{46}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{Una scelta eccellente. Ecco. [Si toglie il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi oltre il portale situato al centro di questo grande salone. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si toglie il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi oltre il portale situato al centro di questo grande salone. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2840, lf7 1, gf2411 1}
+{112}{Grazie.}{}{5}{}{0}{}
+{113}{A:}{}{5}{}{0}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{Sì... A volte è difficile prepararsi a una simile prova. Quando riterrete di aver raggiunto una preparazione adeguata, attraversate gli archi situati nel cuore di Tulla. Ricordate, dovete indossare il medaglione che ho creato per voi.}{}{}{}{}
+{116}{Completerò i miei preparativi ed eseguirò la prova. Addio.}{}{5}{}{0}{}
+{117}{Vado a diventare un maestro! Addio.}{}{5}{}{0}{}
+{118}{E:}{}{1}{}{0}{}
+{119}{Ottimo lavoro! Ottimo lavoro davvero @pcname@! Sono ben pochi coloro di cui ho avuto la gioia di congratularmi per un simile traguardo. Troverete che la vostra forza nel nostro collegio si è moltiplicata per due. Pertanto avvertirete metà dello sforzo quando lancerete un incantesimo. Di nuovo, vi congratulo.}{Ottimo lavoro! Ottimo lavoro davvero @pcname@! Sono ben pochi coloro di cui ho avuto la gioia di congratularmi per un simile traguardo. Troverete che la vostra forza nel nostro collegio si è moltiplicata per due. Pertanto avvertirete metà dello sforzo quando lancerete un incantesimo. Di nuovo, vi congratulo.}{}{}{}{lf9 1}
+{120}{Grazie, maestra.}{}{5}{}{0}{}
+{121}{Grazie signor Raymond. Posso chiedervi qualcos'altro?}{}{5}{}{46}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Ecco perché scoprirete che tutti gli studenti di Tulla si specializzano in almeno due collegi di magia. Uno prevalentemente offensivo, l'altro difensivo.}{Ecco perché scoprirete che tutti gli studenti di Tulla si specializzano in almeno due collegi di magia. Uno prevalentemente offensivo, l'altro difensivo.}{}{}{}{}
+{124}{Oh. È una regola saggia...}{}{5}{}{46}{}
+{125}{Capisco...}{}{5}{}{46}{}
+{126}{E:}{}{1}{}{0}{}
+{127}{I segni sono evidenti, per coloro che desiderano vederli, @pcname@. Purtroppo, i miei fratelli di Tulla sono più contenti di chiudere un occhio di fronte alla verità. Sarà la loro rovina.}{I segni sono evidenti, per coloro che desiderano vederli, @pcname@. Purtroppo, i miei fratelli di Tulla sono più contenti di chiudere un occhio di fronte alla verità. Sarà la loro rovina.}{}{}{}{}
+{128}{Beh... questa è la vostra opinione, comunque.}{}{5}{}{46}{}
+{129}{Vi starete sbagliando! Mi rifiuto di ascoltare questo! Addio!}{}{5}{}{0}{}
+{130}{E:}{}{1}{}{0}{}

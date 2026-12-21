@@ -1,0 +1,18 @@
+{1}{Ti piace mio motore a vapore? È mio. Io tiene pulito. Funziona bene.}{Ti piace mio motore a vapore? È mio. Io tiene pulito. Funziona bene.}{}{}{}{}
+{2}{Ehm, sì, capisco. Davvero... grazioso?}{}{5}{}{15}{}
+{3}{Uh. Mi piace. È lucido.}{}{-4}{}{15}{}
+{4}{Ritengo che sia un affronto alla società di questo luogo. Dovrebbe essere distrutto.}{}{5}{qa1034 1, qb1034 4}{25}{re-5}
+{13}{Io ora vado.}{}{-4}{}{0}{}
+{14}{Molto... grazioso. Ora devo proprio andare.}{}{5}{}{0}{}
+{15}{Sì! Sì! Lui lucido! Vedi? Mi piace vapore. Vapore è caldo. Fa rumore buffo.}{Sì! Sì! Lui lucido! Vedi? Mi piace vapore. Vapore è caldo. Fa rumore buffo.}{}{}{}{}
+{16}{E dite di prendervi cura di questo affare?}{}{5}{}{20}{}
+{17}{Uh uh. Buffo.}{}{-4}{}{20}{}
+{19}{E:}{}{1}{}{0}{}
+{20}{Io bravo con macchina. Io ripara bene. Ti piace mio motore a vapore? Lui lucido!}{Io bravo con macchina. Io ripara bene. Ti piace mio motore a vapore? Lui lucido!}{}{}{}{lf2 1}
+{21}{Capisco. Ebbene, è stata una conversazione intellettualmente stimolante, ma devo andare.}{}{5}{}{0}{}
+{22}{Io deve andare.}{}{-4}{}{0}{}
+{25}{No! Non fare male a motore a vapore! Motore mio amico. Io pulisce motore! Lui lucido!}{No! Non fare male a motore a vapore! Motore mio amico. Io pulisce motore! Lui lucido!}{}{}{}{lf2 1}
+{26}{Capisco. Ebbene, è stata una conversazione intellettualmente stimolante, ma devo andare.}{}{5}{}{0}{}
+{30}{Motore lucido lucido! Io vede mia faccia!}{Motore lucido lucido! Io vede mia faccia!}{}{}{}{}
+{31}{A me piace mio motore. Lui mio amico.}{A me piace mio motore. Lui mio amico.}{}{}{}{}
+{32}{Vapore caldo! Mi piace vapore! Vapore buffo fa rumore.}{Vapore caldo! Mi piace vapore! Vapore buffo fa rumore.}{}{}{}{}

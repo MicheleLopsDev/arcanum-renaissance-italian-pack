@@ -1,0 +1,296 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{W:}{}{5}{re41}{52}{lf1 1 }
+{3}{H:}{}{1}{re41}{46}{ }
+{4}{Perdonate la mia intrusione, signore. Non volevo offendere.}{}{5}{re-40, ch-9}{12}{ }
+{5}{Ritengo che il suo atteggiamento sia ingiustificato, signore.}{}{5}{re-40, ch10}{27}{re50 }
+{6}{Non mi piace il suo atteggiamento, signore.}{}{5}{re-40, ch-9}{32}{re-10 }
+{7}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1, re41}{46}{et13 310 }
+{8}{Io può fare domanda?}{}{-4}{}{12}{ }
+{9}{Hai ragione. Tu non mi piaci.}{}{-4}{re-40}{32}{ }
+{10}{T:10,13}{}{1}{re41}{46}{ }
+{11}{E:}{}{1}{}{0}{ }
+{12}{Di solito non parlo con quelli della tua risma, figliolo.}{Di solito non parlo con quelli della sua risma, signora.}{}{}{}{ }
+{13}{Le sarei immensamente grato se volesse fare un'eccezione per me.}{}{5}{}{18}{re41 }
+{14}{Non parlerete più con nessuno una volta che vi avrò strappato la lingua.}{}{5}{}{0}{fl 137 ,co}
+{15}{Per favoooore?}{}{-4}{}{18}{re41 }
+{16}{A me non piace tua bocca stupida. Io ammazza te!}{}{-4}{}{0}{fl 137 ,co}
+{17}{E:}{}{1}{}{0}{ }
+{18}{Benissimo. Vedo che conoscete il vostro posto. Cosa posso fare per voi?}{Benissimo. Vedo che conoscete il vostro posto. Cosa posso fare per voi?}{}{}{}{ }
+{19}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{20}{H:}{}{1}{}{46}{ }
+{21}{Il mio posto è a danzare sulla vostra tomba, cane!}{}{5}{}{0}{fl 137 ,co}
+{22}{Io non sa mio posto. Io picchia forte te, tipo cattivo.}{}{-4}{}{0}{fl 137 ,co}
+{23}{T:10,13}{}{1}{}{46}{ }
+{24}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1}{46}{et13 310 }
+{25}{Io vuole diventare epperto con le pistole!}{}{-4}{tr13 -1}{46}{et13 310 }
+{26}{E:}{}{1}{}{0}{ }
+{27}{Oh, perdonateci, signore! Io... uhm... vi chiedo scusa per qualsiasi offesa possa avervi arrecato! Vi prego, cosa posso fare per voi?}{Oh, perdonateci, signora! Io... uhm... vi chiedo scusa per qualsiasi offesa possa avervi arrecato! Vi prego, cosa posso fare per voi?}{}{}{}{ }
+{28}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{29}{H:}{}{1}{}{46}{ }
+{30}{Faresti bene a badare alle tue maniere in futuro, signore.}{}{5}{ch13}{37}{ }
+{31}{E:}{}{1}{}{0}{ }
+{32}{Non me ne importa un fico secco di cosa ti piace o non ti piace, ragazzo! Ti consiglio di filare via di qui prima che ti butti fuori a calci!}{Non me ne importa un fico secco di cosa ti piace o non ti piace, signorina! Ti consiglio di filare via di qui prima che ti butti fuori a calci!}{}{}{}{ }
+{33}{Perdonate la mia impudenza. Non sono degno del vostro rispetto.}{}{5}{}{18}{re41 }
+{34}{[Lo fissate in cagnesco.] Mi state mettendo alla prova, signore? Esigo rispetto!}{}{5}{sk13 4}{430}{re50 }
+{35}{[Lo fissate in cagnesco.] Mi state mettendo alla prova, signore? Esigo rispetto!}{}{5}{sk2 4, sk13 -3}{430}{re50 }
+{36}{Le consiglio di provarci, cane bavoso!}{}{5}{sk2 -3, sk13 -3}{0}{fl 137 ,co}
+{37}{Naturalmente. Non accadrà di nuovo. In cosa posso aiutarvi oggi, buon uomo?}{Naturalmente. Non accadrà di nuovo. In cosa posso aiutarvi oggi, buona donna?}{}{}{}{ }
+{38}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{39}{H:}{}{1}{}{46}{ }
+{40}{E:}{}{1}{}{0}{ }
+{46}{Ci sarà altro?}{Ci sarà altro?}{}{}{}{ }
+{47}{Posso chiedere il vostro nome?}{}{5}{lf1 0}{52}{lf1 1 }
+{48}{Chi tu?}{}{-4}{lf1 0}{52}{lf1 1 }
+{49}{T:10,13}{}{1}{}{46}{ }
+{50}{H:}{}{1}{}{46}{ }
+{51}{N:}{}{1}{}{0}{ }
+{52}{Da queste parti mi chiamano Doc Roberts. Voi chi sareste?}{Da queste parti mi chiamano Doc Roberts. Voi chi sareste?}{}{}{}{ }
+{53}{Sono @pcname@.}{}{5}{qu1059 0}{57}{ }
+{54}{Sono io.}{}{-4}{qu1059 0}{199}{ }
+{55}{Sono @pcname@.}{}{5}{qa1059 1}{380}{ }
+{56}{Sono io.}{}{-4}{qa1059 1}{380}{ }
+{57}{Bene, @pcname@, se non c'è altro, vi sarò grato se ve ne andrete.}{Bene, @pcname@, se non c'è altro, vi sarò grato se ve ne andrete.}{}{}{}{ }
+{58}{C'è del lavoro da sbrigare da queste parti?}{}{5}{gf2106 0, qu1060 0}{63}{ }
+{59}{Io serve lavoro.}{}{-4}{gf2106 0, qu1060 0}{67}{ }
+{60}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1}{46}{et13 310 }
+{61}{T:10,13}{}{1}{}{57}{ }
+{62}{E:}{}{1}{}{0}{ }
+{63}{[Questo vecchio scorbutico vi misura con lo sguardo, come valutando un potenziale che potreste possedere per puro caso.] Potrebbe esserci qualcosa, se non vi dispiace mettere la pelle in pericolo.}{[Questo vecchio scorbutico vi misura con lo sguardo, come valutando un potenziale che potreste possedere per puro caso.] Potrebbe esserci qualcosa, se non vi dispiace mettere la pelle in pericolo.}{}{}{}{ }
+{64}{Non disdegno un po' di pericolo, a patto che la paga sia giusta.}{}{5}{}{72}{ }
+{65}{Preferisco tenermi alla larga dalle beghe violente. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{67}{[Questo vecchio scorbutico vi misura con lo sguardo, come valutando un potenziale che potreste possedere per puro caso.] Siete un po' stupido, non è vero, giovanotto? Beh, in ogni caso, potrei usare un po' d'aiuto, se non vi spaventa un pizzico di pericolo.}{[Questo vecchio scorbutico vi misura con lo sguardo, come valutando un potenziale che potreste possedere per puro caso.] Siete un po' stupida, non è vero, signorina? Beh, in ogni caso, potrei usare un po' d'aiuto, se non vi spaventa un pizzico di pericolo.}{}{}{}{ }
+{68}{Io non ha paura se tu paga me tanti soldi.}{}{-4}{}{72}{ }
+{69}{A me non piace cose paurose. Ciao.}{}{-4}{}{0}{lf2 1 }
+{72}{Mi è giunta voce che la banda Bowen sta arrivando a rapinare la banca. Peccato per loro che i miei risparmi si trovino proprio lì dentro.}{Mi è giunta voce che la banda Bowen sta arrivando a rapinare la banca. Peccato per loro che i miei risparmi si trovino proprio lì dentro.}{}{}{}{qu1060 1 }
+{73}{Quindi che cosa vi serve da me?}{}{5}{}{82}{ }
+{74}{Perché serve me?}{}{-4}{}{82}{ }
+{75}{Un ubriacone al saloon mi ha chiesto di svaligiargli la banca.}{}{5}{qa1059 1, qb1059 3}{138}{qu1059 6, al+15 }
+{76}{Tizio puzzolente chiesto me rubare soldi in banca.}{}{-4}{qa1059 1, qb1059 3}{138}{qu1059 6, al+15 }
+{77}{Se siete così navigato, perché non fermate i ladri al ponte?}{}{5}{qa1032 1, gv1005 -3}{144}{ }
+{78}{Se tu così dire, come mai tu non fermare ladri al ponte?}{}{-4}{qa1032 1, gv1005 -3}{144}{ }
+{79}{Non avete menzionato quale fosse la paga.}{}{5}{}{90}{ }
+{80}{Quanti soldi tu dà a me?}{}{-4}{}{90}{ }
+{82}{Mi farebbe comodo qualcuno che mi guardi le spalle, e in questa città non c'è nessuno che valga il pane che mangia.}{Mi farebbe comodo qualcuno che mi guardi le spalle, e in questa città non c'è nessuno che valga il pane che mangia.}{}{}{}{ }
+{83}{Sembra intrigante. Quanto pagherete per il mio aiuto?}{}{5}{}{90}{ }
+{84}{Vuoi che ti procuro del sale?}{}{-4}{}{127}{ }
+{90}{Beh, tutto dipende, @pcname@. Vi considerate un mago o uno scienziato?}{Beh, tutto dipende, @pcname@. Vi considerate un mago o uno scienziato?}{}{}{}{ }
+{91}{Mi diletto talvolta nelle arti magiche.}{}{5}{}{97}{ }
+{92}{Prediligo le vie della tecnologia.}{}{5}{}{102}{ }
+{93}{Cerco di mantenere una via di mezzo, per così dire.}{}{5}{}{107}{ }
+{94}{Io non sa.}{}{-4}{}{107}{ }
+{97}{Qualche tempo fa sono entrato in possesso di una spada magica. Un idiota ha provato a minacciarmi con essa e sono stato costretto a mostrargli l'errore dei suoi modi, se capisci cosa intendo. Se mi coprissi le spalle quando inizieranno i guai, te la darei dopo.}{Qualche tempo fa sono entrato in possesso di una spada magica. Un idiota ha provato a minacciarmi con essa e sono stato costretto a mostrargli l'errore dei suoi modi, se capisci cosa intendo. Se mi coprissi le spalle quando inizieranno i guai, te la darei dopo.}{}{}{}{lf3 1 }
+{98}{La sua offerta mi incuriosisce. Cosa dovrei fare?}{}{5}{}{-32}{ }
+{99}{Sono incerto su tutta la faccenda. Devo rifletterci ancora.}{}{5}{}{122}{ }
+{100}{Va bene. Cosa devo fare?}{}{-4}{}{-32}{ }
+{101}{Io non sa cosa fare. Io torna più tardi.}{}{-4}{}{122}{ }
+{102}{Beh, in tal caso, ho qui una pistola ben fatta che potrei cedervi dopo, qualora mi copriate le spalle quando cominciano i guai.}{Beh, in tal caso, ho qui una pistola ben fatta che potrei cedervi dopo, qualora mi copriate le spalle quando cominciano i guai.}{}{}{}{lf4 1 }
+{103}{La sua offerta mi incuriosisce. Cosa dovrei fare?}{}{5}{}{-32}{ }
+{104}{Sono incerto su tutta la faccenda. Devo rifletterci ancora.}{}{5}{}{122}{ }
+{105}{Va bene. Cosa devo fare?}{}{-4}{}{-32}{ }
+{106}{Io non sa cosa fare. Io torna più tardi.}{}{-4}{}{122}{ }
+{107}{Essendo il cerusico della città, ho ereditato un bel po' di armi esotiche. Avventurieri erranti che tirano le cuoia sul tavolo operatorio e roba simile... io prendo tutto quello che hanno come pagamento, capisci. Credo di avere... [si guarda intorno] ...ah, sì! Eccola qui. Un'ascia da battaglia di pregevole fattura. Te la darò dopo, se mi copri le spalle quando inizieranno i guai.}{Essendo il cerusico della città, ho ereditato un bel po' di armi esotiche. Avventurieri erranti che tirano le cuoia sul tavolo operatorio e roba simile... io prendo tutto quello che hanno come pagamento, capisci. Credo di avere... [si guarda intorno] ...ah, sì! Eccola qui. Un'ascia da battaglia di pregevole fattura. Te la darò dopo, se mi copri le spalle quando inizieranno i guai.}{}{}{}{lf5 1 }
+{108}{La sua offerta mi incuriosisce. Cosa dovrei fare?}{}{5}{}{-32}{ }
+{109}{Sono incerto su tutta la faccenda. Devo rifletterci ancora.}{}{5}{}{122}{ }
+{110}{Va bene. Cosa devo fare?}{}{-4}{}{-32}{ }
+{111}{Io non sa cosa fare. Io torna più tardi.}{}{-4}{}{122}{ }
+{112}{Incontriamoci davanti alla banca. Terrò gli occhi aperti per l'inizio dei guai. Quando cominceranno, vi vorrò al mio fianco.}{Incontriamoci davanti alla banca. Terrò gli occhi aperti per l'inizio dei guai. Quando cominceranno, vi vorrò al mio fianco.}{}{}{}{lf6 1, gf2107 1 }
+{113}{Ci vediamo lì, allora.}{}{5}{re40}{-30}{ }
+{114}{Ci vediamo lì, allora.}{}{5}{re-39}{117}{ }
+{115}{Va bene. Vado ora.}{}{-4}{re40}{-30}{ }
+{116}{Va bene. Vado ora.}{}{-4}{re-39}{117}{ }
+{117}{[Vi guarda negli occhi.] Vi avverto, giovanotto, non pensate a fregarmi o a fare il codardo. Vi stendo senza pensarci due volte.}{[Vi guarda negli occhi.] Vi avverto, signorina, non pensate a fregarmi o a fare la codarda. Vi stendo senza pensarci due volte.}{}{}{}{ }
+{118}{Compreso. Ci vediamo allora.}{}{5}{}{-30}{ }
+{119}{Ti stendo proprio adesso, vecchio.}{}{5}{}{0}{fl 137 ,co}
+{120}{Okay. Ciao.}{}{-4}{}{-30}{ }
+{121}{Io uccide te ora, vecchio cattivo e stupido.}{}{-4}{}{0}{fl 137 ,co}
+{122}{Beh, se cambiate idea, sarò fuori dalla banca a sorvegliarla.}{Beh, se cambiate idea, sarò fuori dalla banca a sorvegliarla.}{}{}{}{gf2107 1, lf6 1 }
+{123}{Forse ci vedremo là, allora.}{}{5}{}{-34}{ }
+{124}{Io deve andare.}{}{-4}{}{-34}{ }
+{127}{No, idiota! Ho bisogno di qualcuno che mi aiuti a fermare la rapina!}{No, idiota! Ho bisogno di qualcuno che mi aiuti a fermare la rapina!}{}{}{}{ }
+{128}{Oh. Che cosa mi dai?}{}{-4}{}{90}{ }
+{129}{Non chiamarmi idiota. Idiota sei tu.}{}{-4}{}{132}{ }
+{132}{Ascolta, sempliciotto, non ho tempo per le tue stupidaggini. Mi aiuterai o no?}{Ascolta, sempliciotto, non ho tempo per le tue stupidaggini. Mi aiuterai o no?}{}{}{}{ }
+{133}{Va bene. Cosa mi dai?}{}{-4}{}{90}{ }
+{134}{Io accoppa te!}{}{-4}{}{0}{fl 137 ,co}
+{137}{Ti insegnerò a dar fiato alla bocca con me, giovanotto!}{Ti insegnerò a dar fiato alla bocca con me, signorina!}{}{}{}{ }
+{138}{Oh, ha fatto davvero? Maledetti Bens! Devo occuparmi di quel ragazzo! Beh, non importa, non è coinvolto con questi tizi che arrivano domani. Mi aiuterete con loro, o no?}{Oh, ha fatto davvero? Maledetti Bens! Devo occuparmi di quel ragazzo! Beh, non importa, non è coinvolto con questi tizi che arrivano domani. Mi aiuterete con loro, o no?}{}{}{}{gf2105 1 }
+{139}{Cosa volete che faccia?}{}{5}{}{82}{ }
+{140}{Perché serve me?}{}{-4}{}{82}{ }
+{141}{Dipende. Qual è la paga?}{}{5}{}{90}{ }
+{142}{Quanti soldi tu dà a me?}{}{-4}{}{90}{ }
+{144}{Quei cretini sanno bene di non dovermi infastidire. Li farei passare sotto la chiglia in un maledetto secondo se ci provassero. Oltre a ciò, sono buoni per gli affari, rompono le ossa alla gente e via dicendo. Ma non importa di quei folli, siete con me o no?}{Quei cretini sanno bene di non dovermi infastidire. Li farei passare sotto la chiglia in un maledetto secondo se ci provassero. Oltre a ciò, sono buoni per gli affari, rompono le ossa alla gente e via dicendo. Ma non importa di quei folli, siete con me o no?}{}{}{}{ }
+{145}{Cosa volete che faccia?}{}{5}{}{82}{ }
+{146}{Perché serve me?}{}{-4}{}{82}{ }
+{147}{Dipende. Qual è la paga?}{}{5}{}{90}{ }
+{148}{Quanti soldi tu dà a me?}{}{-4}{}{90}{ }
+{152}{Eccovi. Siete pronto a unirvi a me? Non ho ancora visto i ragazzi arrivare in città, ma questo non significa che non siano già qui.}{Eccovi. Siete pronto a unirvi a me? Non ho ancora visto i ragazzi arrivare in città, ma questo non significa che non siano già qui.}{}{}{}{ }
+{153}{Sono pronto.}{}{5}{}{-16}{gf2127 1 }
+{154}{Io tira.}{}{-4}{}{-16}{gf2127 1 }
+{155}{Non credo proprio.}{}{5}{}{157}{ }
+{156}{N:}{}{-4}{}{157}{ }
+{157}{Allora filate. Non vi voglio qui a impicciarvi quando cominciano i guai se non combattete al mio fianco.}{Allora filate. Non vi voglio qui a impicciarvi quando cominciano i guai se non combattete al mio fianco.}{}{}{}{ }
+{158}{Io resta quanto vuole io!}{}{-4}{}{162}{ }
+{159}{Me ne starò dove mi pare, vecchio.}{}{5}{}{162}{re -10 }
+{160}{E:}{}{-4}{}{0}{ }
+{162}{[Punta la pistola contro il vostro viso e la arma.] Non credo di avervi sentito, giovanotto.}{[Punta la pistola contro il vostro viso e la arma.] Non credo di avervi sentito, signorina.}{}{}{}{ }
+{163}{Togliete quel fucile o ve lo caccerò in gola.}{}{5}{}{0}{fl 137 ,co}
+{164}{Io sente bene. Tu solo stupido.}{}{-4}{}{0}{fl 137 ,co}
+{165}{Perdonate la mia scortesia. Vado per la mia strada.}{}{5}{}{0}{lf7 1 }
+{166}{Io scusa. Io va ora.}{}{-4}{}{0}{lf7 1 }
+{172}{Sei qui per mettere di nuovo alla prova la mia pazienza, imbecille?}{Sei qui per mettere di nuovo alla prova la mia pazienza, imbecille?}{}{}{}{ }
+{173}{Ho cambiato idea. Sono qui per aiutare.}{}{5}{}{-16}{ }
+{174}{Io scusa. Io qui per aiutare.}{}{-4}{}{-16}{ }
+{175}{Sono qui per testare la resistenza della vostra carne a un buon pestaggio.}{}{5}{}{0}{fl 137 ,co}
+{176}{Io qui per prendere a calci tua testa.}{}{-4}{}{0}{fl 137 ,co}
+{177}{E:}{}{1}{}{0}{ }
+{182}{Maledizione! Sono sgusciati dentro in qualche modo! Mandiamo questi idioti sei piedi sottoterra, ragazzo!}{Maledizione! Sono sgusciati dentro in qualche modo! Mandiamo questi idioti sei piedi sottoterra, signorina!}{}{}{}{ }
+{183}{Maledetto codardo senza spina dorsale! Questo è quello che ti meriti per non aver coperto le mie spalle!}{Maledetta sgualdrina senza spina dorsale! Questo è quello che ti meriti per non aver coperto le mie spalle!}{}{}{}{ }
+{184}{Traditore figlio di un cane randagio! Ti ucciderò per questo!}{Traditrice di una sgualdrina! Ti ucciderò per questo!}{}{}{}{ }
+{185}{Nessuno svaligia la banca finché ci sono io, cane!}{Nessuno svaligia la banca finché ci sono io, sgualdrina!}{}{}{}{ }
+{186}{Oh, già. [Si gratta la testa.] Vi devo qualcosa, non è vero? Beh, eccovi servito. E, uh, non ho molta esperienza nel ringraziare la gente, ma uh, grazie.}{Oh, già. [Si gratta la testa.] Vi devo qualcosa, non è vero? Beh, eccovi servito. E, uh, non ho molta esperienza nel ringraziare la gente, ma uh, grazie.}{}{}{}{qu1060 4, rp1049 }
+{187}{Piacere di fare affari.}{}{5}{lf3 1}{191}{in -2009 }
+{188}{Piacere di fare affari.}{}{5}{lf4 1}{191}{in -2010 }
+{189}{Piacere di fare affari.}{}{5}{lf5 1}{191}{in -2011 }
+{190}{Grazie.}{}{-4}{lf5 1}{191}{in -2011 }
+{191}{Beh, ci si vede in giro, forse. Buona fortuna.}{Beh, ci si vede in giro, forse. Buona fortuna.}{}{}{}{gf2108 1, re +10 }
+{192}{E:}{}{1}{}{-22}{ }
+{193}{Ti avevo detto di incontrarmi fuori dalla banca.}{Ti avevo detto di incontrarmi fuori dalla banca.}{}{}{}{ }
+{194}{Salve, amico, cosa posso fare per te?}{Salve, amico, cosa posso fare per te?}{}{}{}{ }
+{195}{H:}{}{1}{}{46}{ }
+{196}{T:10,13}{}{1}{}{46}{ }
+{197}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1}{46}{et13 310 }
+{198}{E:}{}{1}{}{0}{ }
+{199}{Il tuo nome, imbecille, qual è il tuo NOME?}{Il tuo nome, imbecille, qual è il tuo NOME?}{}{}{}{ }
+{200}{Io essere @pcname@.}{}{-4}{}{57}{ }
+{201}{A me non piace che mi insulti. Io uccide te!}{}{-4}{}{0}{fl 137 ,co}
+{205}{G:}{G:}{}{}{}{ }
+{206}{W:}{}{1}{re41, lf1 0}{52}{lf1 1 }
+{207}{H:}{}{1}{re41}{254}{ }
+{208}{Perdonate la mia intrusione, signore. Non volevo offendere.}{}{5}{re-40, ch-9, lf6 0}{218}{re +5 }
+{209}{Ritengo che il suo atteggiamento sia ingiustificato, signore.}{}{5}{re-40, ch10, lf6 0}{233}{re50 }
+{210}{Ho deciso di aiutarvi a fermare la rapina in banca.}{}{5}{gf2106 0, lf6 1}{0}{fl 390}
+{211}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1}{46}{et13 310 }
+{212}{Io scusa. Io può fare domanda?}{}{-4}{re-40}{218}{re +5 }
+{213}{Hai ragione. Tu non mi piaci.}{}{-4}{re-40}{240}{ }
+{214}{T:10,13}{}{1}{re40}{254}{ }
+{215}{C'è del lavoro da sbrigare da queste parti?}{}{5}{lf1 1, gf2106 0, lf6 0}{63}{ }
+{216}{Io serve lavoro.}{}{-4}{lf1 1, gf2106 0}{67}{ }
+{217}{E:}{}{1}{}{0}{ }
+{218}{Di solito non parlo con quelli della tua risma, figliolo.}{Di solito non parlo con quelli della sua risma, signora.}{}{}{}{ }
+{219}{Le sarei immensamente grato se volesse fare un'eccezione per me.}{}{5}{}{224}{re +5 }
+{220}{Non parlerete più con nessuno una volta che vi avrò strappato la lingua.}{}{5}{}{0}{fl 137 ,co}
+{221}{Per favoooore?}{}{-4}{}{224}{re +5 }
+{222}{A me non piace tua bocca stupida. Io ammazza te!}{}{-4}{}{0}{fl 137 ,co}
+{223}{E:}{}{1}{}{0}{ }
+{224}{Benissimo. Vedo che conoscete il vostro posto. Cosa posso fare per voi?}{Benissimo. Vedo che conoscete il vostro posto. Cosa posso fare per voi?}{}{}{}{ }
+{225}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{226}{H:}{}{1}{}{254}{ }
+{227}{Il mio posto è a danzare sulla vostra tomba, cane!}{}{5}{}{0}{fl 137 ,co}
+{228}{Io non sa mio posto. Io picchia forte te, tipo cattivo.}{}{-4}{}{0}{fl 137 ,co}
+{229}{T:10,13}{}{1}{}{254}{ }
+{230}{C'è del lavoro da sbrigare da queste parti?}{}{5}{lf1 1}{63}{ }
+{231}{Io serve lavoro.}{}{-4}{lf1 1}{67}{ }
+{232}{E:}{}{1}{}{0}{ }
+{233}{Oh, perdonateci, signore! Io... uhm... vi chiedo scusa per qualsiasi offesa possa avervi arrecato! Vi prego, cosa posso fare per voi?}{Oh, perdonateci, signora! Io... uhm... vi chiedo scusa per qualsiasi offesa possa avervi arrecato! Vi prego, cosa posso fare per voi?}{}{}{}{ }
+{234}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{235}{H:}{}{1}{}{254}{ }
+{236}{Faresti bene a badare alle tue maniere in futuro, signore.}{}{5}{ch13}{245}{ }
+{237}{C'è del lavoro da sbrigare da queste parti?}{}{5}{lf1 1, gf2106 0}{63}{ }
+{238}{Io serve lavoro.}{}{-4}{lf1 1, gf2106 0}{67}{ }
+{239}{E:}{}{1}{}{0}{ }
+{240}{Non me ne importa un fico secco di cosa ti piace o non ti piace, ragazzo! Ti consiglio di filare via di qui prima che ti butti fuori a calci!}{Non me ne importa un fico secco di cosa ti piace o non ti piace, signorina! Ti consiglio di filare via di qui prima che ti butti fuori a calci!}{}{}{}{ }
+{241}{Perdonate la mia impudenza. Non sono degno del vostro rispetto.}{}{5}{}{224}{re +5 }
+{242}{Le consiglio di provarci, cane bavoso!}{}{5}{}{0}{fl 137 ,co}
+{245}{Naturalmente. Non accadrà di nuovo. In cosa posso aiutarvi oggi, buon uomo?}{Naturalmente. Non accadrà di nuovo. In cosa posso aiutarvi oggi, buona donna?}{}{}{}{ }
+{246}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{247}{H:}{}{1}{}{254}{ }
+{251}{C'è del lavoro da sbrigare da queste parti?}{}{5}{lf1 1, gf2106 0}{63}{ }
+{252}{Io serve lavoro.}{}{-4}{lf1 1, gf2106 0}{67}{ }
+{253}{E:}{}{1}{}{0}{ }
+{254}{Ci sarà altro?}{Ci sarà altro?}{}{}{}{ }
+{255}{Posso chiedere il vostro nome?}{}{5}{lf1 0}{52}{lf1 1 }
+{256}{Chi tu?}{}{-4}{lf1 0}{52}{lf1 1 }
+{258}{H:}{}{1}{}{254}{ }
+{259}{T:10,13}{}{1}{}{254}{ }
+{260}{C'è del lavoro da sbrigare da queste parti?}{}{5}{lf1 1, gf2106 0}{63}{ }
+{261}{Io serve lavoro.}{}{-4}{lf1 1, gf2106 0}{67}{ }
+{262}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1}{46}{et13 310 }
+{263}{Io vuole diventare epperto con le pistole!}{}{-4}{tr13 -1}{46}{et13 310 }
+{264}{N:}{}{1}{}{0}{ }
+{265}{Maledizione! Sono sgusciati dentro in qualche modo! Mandiamo questi idioti sei piedi sottoterra, ragazzo!}{Maledizione! Sono sgusciati dentro in qualche modo! Mandiamo questi idioti sei piedi sottoterra, ragazzina!}{}{}{}{ }
+{266}{Sono con voi.}{}{5}{}{0}{ }
+{267}{All'improvviso, tutto ciò sembra un tantino troppo reale per i miei gusti. Me ne vado.}{}{5}{}{0}{lv, fl 183 ,co}
+{268}{Va bene.}{}{-4}{}{0}{ }
+{269}{Io ha paura. Io va ora.}{}{-4}{}{0}{lv, fl 183 ,co}
+{275}{Faresti meglio a filare in quella banca prima che ti cifri di piombo, giovanotto.}{Faresti meglio a filare in quella banca prima che ti cifri di piombo, signorina.}{}{}{}{ }
+{280}{Vi serve nient'altro prima che vada per la mia strada?}{Vi serve nient'altro prima che vada per la mia strada?}{}{}{}{ }
+{281}{H:}{}{1}{}{191}{ }
+{282}{N:}{}{1}{}{191}{ }
+{285}{Incontriamoci davanti alla banca domani. Terrò gli occhi aperti per l'inizio dei guai. Quando cominceranno, vi vorrò al mio fianco.}{Incontriamoci davanti alla banca domani. Terrò gli occhi aperti per l'inizio dei guai. Quando cominceranno, vi vorrò al mio fianco.}{}{}{}{lf6 1, gf2107 1 }
+{286}{Ci vediamo lì, allora.}{}{5}{re40}{-34}{ }
+{287}{Ci vediamo lì, allora.}{}{5}{re-39}{117}{ }
+{288}{Va bene. Vado ora.}{}{-4}{re40}{-34}{ }
+{289}{Va bene. Vado ora.}{}{-4}{re-39}{117}{ }
+{290}{Woah! Io arrivo fin qui. Volete il vostro compenso per avermi aiutato o no?}{Woah! Io arrivo fin qui. Volete il vostro compenso per avermi aiutato o no?}{}{}{}{ }
+{300}{Non credo che colpiranno stanotte. Resterò qui a fare la guardia. Dovresti andare a chiudere occhio e tornare domattina.}{Non credo che colpiranno stanotte. Resterò qui a fare la guardia. Dovresti andare a chiudere occhio e tornare domattina.}{}{}{}{ }
+{310}{Potrei aiutarti in questo... però ti costerà 500 monete.}{Potrei aiutarti in questo... però ti costerà 500 monete.}{}{}{}{ }
+{311}{Sembra accettabile. [Dategli i soldi.]}{}{5}{$$500}{320}{tr13 2, $$-500, rq2182 }
+{312}{Capisco. Dovrò rifletterci sopra.}{}{5}{$$500, lf1 1}{57}{ }
+{313}{Al momento non dispongo di una simile somma.}{}{5}{$$-499, lf1 1}{57}{ }
+{314}{Mi sembra un po' costoso, dovrò rifletterci su.}{}{5}{$$500, lf1 0}{340}{ }
+{315}{Al momento non dispongo di una simile somma.}{}{5}{$$-499, lf1 0}{340}{ }
+{316}{Va bene.}{}{-4}{$$500}{320}{tr13 2, $$-500, rq2182 }
+{317}{No. Quello troppo caro.}{}{-4}{}{57}{ }
+{320}{[Conta il denaro.] Beh, eccovi servito! Ora siete un esperto di armi da fuoco, figliolo.}{[Conta il denaro.] Beh, eccovi servita! Ora siete un'esperta di armi da fuoco, signorina.}{}{}{}{ }
+{321}{Dove posso trovare il maestro di armi da fuoco?}{}{5}{}{330}{ }
+{322}{Dove sta maestro di armi?}{}{-4}{}{330}{ }
+{330}{Quello sarebbe il vecchio Willy Thorndup! Credo viva dalle parti di Ashbury, adesso.}{Quello sarebbe il vecchio Willy Thorndup! Credo viva dalle parti di Ashbury, adesso.}{}{}{}{ru2172 }
+{331}{Grazie per il vostro tempo.}{}{5}{lf1 1}{57}{ }
+{332}{Grazie per il vostro tempo.}{}{5}{lf1 0}{350}{ }
+{333}{Grazie!}{}{-4}{lf1 1}{57}{ }
+{334}{Grazie!}{}{-4}{lf1 0}{350}{ }
+{340}{Beh, allora perché state sprecando il mio tempo? C'è qualcos'altro di cui vi interessa spettegolare?}{Beh, allora perché state sprecando il mio tempo? C'è qualcos'altro di cui vi interessa spettegolare?}{}{}{}{ }
+{341}{W:}{}{5}{}{52}{lf1 1 }
+{349}{No, grazie. Vado per la mia strada.}{}{5}{}{0}{ }
+{350}{C'è qualcos'altro di cui vi interessa spettegolare?}{C'è qualcos'altro di cui vi interessa spettegolare?}{}{}{}{ }
+{351}{W:}{}{1}{}{52}{lf1 1 }
+{358}{E:}{}{-4}{}{0}{ }
+{359}{No, grazie. Vado per la mia strada.}{}{5}{}{0}{ }
+{360}{Oh, ha fatto davvero? Maledetti Bens! Devo occuparmi di quel fool! [Vi misura con lo sguardo, come valutando un potenziale che potreste possedere per puro caso.] Sembrate una persona onesta, perlomeno. Siete interessati a del lavoro?}{Oh, ha fatto davvero? Maledetti Bens! Devo occuparmi di quel fool! [Vi misura con lo sguardo, come valutando un potenziale che potreste possedere per puro caso.] Sembrate una persona onesta, perlomeno. Siete interessati a del lavoro?}{}{}{}{ }
+{361}{Non disdegno un po' di pericolo, a patto che la paga sia giusta.}{}{5}{}{72}{ }
+{369}{Preferisco tenermi alla larga dalle beghe violente. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{370}{Oh, ha fatto davvero? Maledetti Bens! Devo occuparmi di quel fool! [Questo vecchio scorbutico vi misura con lo sguardo, come valutando un potenziale che potreste possedere per puro caso.] Siete un po' stupido, non è vero, giovanotto? Beh, in ogni caso, potrei usare un po' d'aiuto, se non vi spaventa un pizzico di pericolo.}{Oh, ha fatto davvero? Maledetti Bens! Devo occuparmi di quel fool! [Questo vecchio scorbutico vi misura con lo sguardo, come valutando un potenziale che potreste possedere per puro caso.] Siete un po' stupida, non è vero, signorina? Beh, in ogni caso, potrei usare un po' d'aiuto, se non vi spaventa un pizzico di pericolo.}{}{}{}{ }
+{371}{Io non ha paura se tu paga me tanti soldi.}{}{-4}{}{72}{ }
+{372}{A me non piace cose paurose. Ciao.}{}{-4}{}{0}{lf2 1 }
+{380}{Bene, @pcname@, se non c'è altro, vi sarò grato se ve ne andrete.}{Bene, @pcname@, se non c'è altro, vi sarò grato se ve ne andrete.}{}{}{}{ }
+{381}{C'è del lavoro da sbrigare da queste parti?}{}{5}{gf2106 0}{63}{ }
+{382}{Io serve lavoro.}{}{-4}{gf2106 0}{67}{ }
+{383}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1, re41}{46}{et13 310 }
+{384}{T:10,13}{}{1}{}{57}{ }
+{385}{Un ubriacone al saloon mi ha chiesto di svaligiargli la banca.}{}{5}{qa1059 1, qb1059 3}{360}{qu1059 6, re+10, al+15 }
+{386}{Tizio puzzolente chiesto me rubare soldi in banca.}{}{-4}{qa1059 1, qb1059 3}{370}{qu1059 6, re+10, al+15 }
+{387}{Io vuole diventare epperto con le pistole!}{}{-4}{tr13 -1}{46}{et13 310 }
+{389}{E:}{}{1}{}{0}{ }
+{390}{D'accordo allora. Vi vedrò fuori dalla banca domani.}{D'accordo allora. Vi vedrò fuori dalla banca domani.}{}{}{}{ }
+{400}{Salve, amico, cosa posso fare per te?}{Salve, amico, cosa posso fare per te?}{}{}{}{ }
+{401}{H:}{}{1}{}{46}{ }
+{402}{T:10,13}{}{1}{}{46}{ }
+{403}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1, re41}{46}{et13 310 }
+{404}{Un ubriacone al saloon mi ha chiesto di svaligiargli la banca.}{}{5}{qa1059 1, qb1059 3, gf2105 0}{410}{qu1059 6, al+15 }
+{405}{Tizio puzzolente chiesto me rubare soldi in banca.}{}{-4}{qa1059 1, qb1059 3, gf2105 0}{410}{qu1059 6, al+15 }
+{406}{Io vuole diventare epperto con le pistole!}{}{-4}{tr13 -1}{46}{et13 310 }
+{409}{E:}{}{1}{}{0}{ }
+{410}{Oh, ha fatto davvero? Maledetti Bens! Devo occuparmi di quel ragazzo! ...C'è altro?}{Oh, ha fatto davvero? Maledetti Bens! Devo occuparmi di quel ragazzo! ...C'è altro?}{}{}{}{gf2105 1 }
+{411}{H:}{}{1}{}{46}{ }
+{412}{T:10,13}{}{1}{}{46}{ }
+{413}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1}{46}{et13 310 }
+{414}{Io vuole diventare epperto con le pistole!}{}{-4}{tr13 -1}{46}{et13 310 }
+{419}{N:}{}{1}{}{0}{ }
+{420}{Torna dopo le 7:00. La banca sarà aperta, allora.}{Torna dopo le 7:00. La banca sarà aperta, allora.}{}{}{}{ }
+{430}{Eh, eh! Mi piace chi ha un po' di fegato! Cosa posso fare per te, figliolo?}{Eh, eh! Mi piace una donna con un po' di fegato! Cosa posso fare per te, signorina?}{}{}{}{ }
+{431}{W:}{}{1}{lf1 0}{52}{lf1 1 }
+{432}{H:}{}{1}{}{46}{ }
+{433}{T:10,13}{}{1}{}{46}{ }
+{434}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1}{46}{et13 310 }
+{435}{Io vuole diventare epperto con le pistole!}{}{-4}{tr13 -1}{46}{et13 310 }
+{439}{E:}{}{1}{}{0}{ }

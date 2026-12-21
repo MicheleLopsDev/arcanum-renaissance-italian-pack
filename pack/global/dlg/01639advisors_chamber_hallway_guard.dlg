@@ -1,0 +1,11 @@
+{1}{Cosa posso fare per voi?}{Cosa posso fare per voi?}{}{}{}{}
+{2}{Vorrei passare di qui, per favore...}{}{5}{qb1098 1, qa1098 3}{7}{}
+{3}{Sono qui per parlare con i consiglieri, guardia...}{}{5}{qu1098 2, gf2228 0, gf2227 0, gf2220 1}{10}{}
+{4}{Uh... io volere passare di qui!}{}{-4}{}{7}{}
+{5}{E:}{}{1}{}{0}{}
+{6}{}{}{}{}{}{}
+{7}{Spiacente... oltre queste porte c'è la sala del trono. Solo chi ha affari in sospeso con il Re e i suoi consiglieri può passare di qui. Buona giornata...}{Spiacente... oltre queste porte c'è la sala del trono. Solo chi ha affari in sospeso con il Re e i suoi consiglieri può passare di qui. Buona giornata...}{}{}{}{}
+{8}{E:}{}{1}{}{0}{}
+{9}{}{}{}{}{}{}
+{10}{Certamente, signor ambasciatore. Entrate pure... i consiglieri vi stanno aspettando...}{Certamente, signora ambasciatrice. Entrate pure... i consiglieri vi stanno aspettando...}{}{}{}{gf2726 1}
+{11}{E:}{}{1}{}{-2}{}

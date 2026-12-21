@@ -1,0 +1,170 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saluti, gentile signora. Posso chiedervi il vostro nome?}{}{5}{lf1 0, re 41}{46}{}
+{3}{Signora! Non c'era alcun bisogno di questo!}{}{5}{lf1 0, re -40}{27}{}
+{4}{Saluti, signora Morgan. Siete la madre di JT Morgan, non è vero?}{}{5}{lf1 1, gf2225 1, qu1112 0, gf2278 0}{77}{}
+{5}{Saluti, signora Morgan.}{}{5}{lf1 1, gf2225 0, qu1112 0, gf2278 0}{54}{}
+{6}{Ah. Signora Morgan. Ci incontriamo di nuovo...}{}{5}{gf 2277 1, gf 2278 0, qu1112 4, ni 2819}{60}{re +20}
+{7}{Ah. Signora Morgan. Ci incontriamo di nuovo...}{}{5}{gf 2277 1, gf 2278 0, qu1112 4, in 2819}{142}{}
+{8}{Ah. Signora Morgan. Ci incontriamo di nuovo...}{}{5}{gf 2278 1, qa1112 4}{0}{co, fl 146}
+{9}{Ho migliorato la mia abilità, signora Morgan...}{}{5}{lf2 1, tr14 2, tr14 -2, sk14 18}{134}{}
+{10}{Ho migliorato la mia abilità, signora Morgan...}{}{5}{lf2 1, tr14 -2, sk14 -17}{128}{}
+{11}{Ho deciso di aiutare JT.}{}{5}{qu1112 1}{114}{}
+{12}{Non ho ancora consegnato gli attrezzi a JT.}{}{5}{qu1112 2}{138}{}
+{13}{Ho un pacchetto per voi, signora Morgan.}{}{5}{qa1121 1, in5664}{147}{lf1 1, in 5664}
+{14}{Io avere pacchetto per te, signora Morgan.}{}{-4}{qa1121 1, in5664}{147}{lf1 1, in 5664}
+{15}{Ehi signora! Come ti chiami?}{}{-4}{re 41}{27}{}
+{16}{Ehi signora! Non è gentile...}{}{-4}{re -40}{27}{}
+{17}{Signora Morgan? Tu essere mamma di Jay Tee, vero?}{}{-4}{lf1 1, gf2225 1, qu1112 0, gf2278 0}{77}{}
+{18}{Uh... Salve signora Morgan.}{}{-4}{lf1 1, gf2225 0, qu1112 0, gf2278 0}{54}{}
+{19}{Io tornato, signora Morgan.}{}{-4}{gf 2277 1, gf 2278 0, qu1112 4, ni 2819}{60}{re +20}
+{20}{Io tornato, signora Morgan.}{}{-4}{gf 2277 1, gf 2278 0, qu1112 4, in 2819}{142}{}
+{21}{Io tornato, signora Morgan.}{}{-4}{gf 2278 1, qa1112 4}{0}{co, fl 146}
+{22}{Mia abilità essere buona ora, signora Morgan.}{}{-4}{lf2 1, tr14 2, tr14 -2, sk14 18}{134}{}
+{23}{Mia abilità essere buona ora, signora Morgan.}{}{-4}{lf2 1, tr14 -2, sk14 -17}{128}{}
+{24}{Io vuole aiutare Jay Tee.}{}{-4}{qu1112 1}{114}{}
+{25}{Io non dare roba a Jay Tee ancora.}{}{-4}{qu1112 2}{138}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{Avete una bella faccia tosta! ...a piombare così in casa altrui senza preavviso! Dove sono finite le buone maniere?!}{Avete una bella faccia tosta! ...a piombare così in casa altrui senza preavviso! Dove sono finite le buone maniere?!}{}{}{}{}
+{28}{Chiedo scusa. Sto cercando di rintracciare la signora Morgan.}{}{5}{gf 2225 1, lf1 0}{46}{re +10}
+{29}{Chiedo scusa, signora. Sono nuovo della zona. Posso chiedervi il vostro nome?}{}{5}{lf1 0, gf2225 0}{46}{re +5}
+{30}{Non porgete nemmeno un saluto a un ospite? ...Dove sono le vostre buone maniere?}{}{5}{}{35}{re -10}
+{31}{Uomo quale? Io non avere uomo? Uh...... cosa?}{}{-4}{}{35}{re -10}
+{32}{Io dispiaciuto. Io cerca signora Morgan.}{}{-4}{gf 2225 1, lf1 0}{46}{re +10}
+{33}{Io dispiaciuto. Io nuovo qui. Come ti chiami?}{}{-4}{lf1 0, gf2225 0}{46}{re +5}
+{34}{E:}{}{1}{}{0}{}
+{35}{Imbecille! Lasciate immediatamente la mia casa o sarò costretta a chiamare le autorità!}{Imbecille! Lasciate immediatamente la mia casa o sarò costretta a chiamare le autorità!}{}{}{}{}
+{36}{Vi prego, vorrei solo conoscere il vostro nome...}{}{5}{gf2225 1}{46}{}
+{37}{Vi prego, vorrei solo conoscere il vostro nome...}{}{5}{gf2225 0}{64}{}
+{38}{Vedo che la vostra saggezza non vale molto... Muori, donna scortese!}{}{5}{}{}{re -20, co, fl 45}
+{39}{Non ho tempo per la vostra scortesia! Addio!}{}{5}{}{0}{re -10}
+{40}{Prego... Io solo volere sapere tuo nome...}{}{-4}{gf2225 1}{46}{}
+{41}{Prego... Io solo volere sapere tuo nome...}{}{-4}{gf2225 0}{64}{}
+{42}{Uh, oh... OK. Io vado via. Io dispiaciuto.}{}{-4}{}{0}{re +10}
+{43}{Tu cattiva. Io fa male...}{}{-4}{}{}{re -20, co, fl 45}
+{44}{E:}{}{1}{}{0}{}
+{45}{Aiuto! Qualcuno mi aiuti!}{Aiuto! Qualcuno mi aiuti!}{}{}{}{}
+{46}{Oh. Certamente. Sono la signora Morgan.}{Oh. Certamente. Sono la signora Morgan.}{}{}{}{lf1 1}
+{47}{Oh, grazie al cielo! Vi stavo cercando.}{}{5}{tr14 1, gf2225 1, gf2278 0}{72}{re -5}
+{48}{Posso farti alcune domande?}{}{5}{tr14 -1, sk14 -4, gf2278 0}{54}{}
+{49}{Posso rubarvi un momento del vostro tempo?}{}{5}{gf2225 0, gf2278 0}{54}{}
+{50}{Oh bene! Io cercava te!}{}{-4}{tr14 1, gf2225 1, gf2278 0}{72}{re -5}
+{51}{Uh... Posso chiedere qualcosa?}{}{-4}{tr14 -1, sk14 -4, gf2278 0}{54}{}
+{52}{Uh... Posso chiedere qualcosa per favore?}{}{-4}{gf2225 0, gf2278 0}{54}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{Mi trovo nel bel mezzo di una piccola difficoltà. Temo di non avere tempo per voi. Vi dispiace scusare il mio maleducato comportamento. Addio.}{Mi trovo nel bel mezzo di una piccola difficoltà. Temo di non avere tempo per voi. Vi dispiace scusare il mio maleducato comportamento. Addio.}{}{}{}{}
+{55}{Forse potrei esservi d'aiuto?}{}{5}{tr14 -2, sk 14 -17}{70}{}
+{56}{Forse potrei esservi d'aiuto?}{}{5}{tr14 2, sk 14 18}{161}{}
+{57}{Forse io aiuto?}{}{-4}{tr14 -2, sk 14 -17}{70}{}
+{58}{Forse io aiuto?}{}{-4}{tr14 2, sk 14 18}{161}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Oh, che Dio vi benedica. Vi ringrazio immensamente per aver aiutato il mio JT a fuggire da quel vile posto! Stavo attendendo il vostro ritorno. Ho un regalo per voi. Ecco. Questo anello apparteneva al padre di JT. Vi aiuterà a muovervi con maggiore furtività quando lo indosserete. Indossatelo con la mia benedizione! Che gli dei vi sorridano sempre! Grazie ancora! Mi avete reso così felice, non avete idea.}{Oh, che Dio vi benedica. Vi ringrazio immensamente per aver aiutato il mio JT a fuggire da quel vile posto! Stavo attendendo il vostro ritorno. Ho un regalo per voi. Ecco. Questo anello apparteneva al padre di JT. Vi aiuterà a muovervi con maggiore furtività quando lo indosserete. Indossatelo con la mia benedizione! Che gli dei vi sorridano sempre! Grazie ancora! Mi avete reso così felice, non avete idea.}{}{}{}{in -2819}
+{61}{Grazie. Vostro figlio è veramente un Maestro. Sono felice di aver potuto aiutare.}{}{5}{}{0}{}
+{62}{Grazie. Tuo ragazzo bravo con serrature! Io felice di avere aiutato. Ciao ciao.}{}{-4}{}{0}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Chiedo scusa per la mia scortesia, ma mi trovo nel bel mezzo di una piccola difficoltà. Temo di non avere tempo per voi. Addio.}{Chiedo scusa per la mia scortesia, ma mi trovo nel bel mezzo di una piccola difficoltà. Temo di non avere tempo per voi. Addio.}{}{}{}{}
+{65}{Forse potrei esservi d'aiuto?}{}{5}{tr14 -2, sk 14 -17}{70}{}
+{66}{Forse potrei esservi d'aiuto?}{}{5}{tr14 2, sk 14 18}{161}{}
+{67}{Forse io aiuto?}{}{-4}{tr14 -2, sk 14 -17}{70}{}
+{68}{Forse io aiuto?}{}{-4}{tr14 2, sk 14 18}{161}{}
+{69}{E:}{}{1}{}{0}{}
+{70}{[Vi squadra lentamente da capo a piedi.] Avete l'aria di avere ben poca esperienza. Temo che non potreste essermi d'alcun aiuto. Vi ringrazio comunque per l'interessamento. Addio.}{[Vi squadra lentamente da capo a piedi.] Avete l'aria di avere ben poca esperienza. Temo che non potreste essermi d'alcun aiuto. Vi ringrazio comunque per l'interessamento. Addio.}{}{}{}{}
+{71}{E:}{}{5}{}{0}{}
+{72}{[Con sospetto] Cercate me? E perché mai dovreste cercare me?}{[Con sospetto] Cercate me? E perché mai dovreste cercare me?}{}{}{}{}
+{73}{Le guardie della prigione di JT hanno menzionato che eravate l'unica visitatrice ammessa.}{}{5}{}{77}{}
+{74}{Mi è stato detto che siete l'unica visitatrice autorizzata a vedere JT.}{}{5}{}{77}{}
+{75}{La guardia a Caladon dice che solo signora Morgan va a trovare Jay Tee.}{}{-4}{}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{È vero.}{È vero.}{}{}{}{}
+{78}{Speravo di attingere alla sua conoscenza come addestratore...}{}{5}{}{82}{}
+{79}{Vi compatisco... Che vostro figlio sia potuto diventare una simile feccia!}{}{5}{}{}{co, fl 45}
+{80}{Io vuole essere Maestro come Jay Tee. Lui addestrare me.}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{La cosa è un po' difficile, considerando la sua difficile situazione, non vi pare?}{La cosa è un po' difficile, considerando la sua difficile situazione, non vi pare?}{}{}{}{}
+{83}{Sì. Ma forse c'è qualcosa che posso fare per aiutare?}{}{5}{tr14 1, tr14 -1}{122}{}
+{84}{Sono d'accordo. Ma speravo che forse potessi esservi utile.}{}{5}{tr14 2, sk14 -17}{124}{}
+{85}{Sono d'accordo. Ma speravo che forse potessi esservi utile.}{}{5}{tr14 2, tr14 -2, sk14 18}{92}{}
+{86}{Sì. Ma forse c'è qualcosa che potrei fare al riguardo...}{}{5}{tr14 2, tr14 -2, sk14 18}{96}{}
+{87}{Forse io aiuto?}{}{-4}{tr14 1, tr14 -1}{122}{}
+{88}{Sì... Ma forse io utile per Signora Moorgan e Gei Ti?}{}{-4}{tr14 2, sk14 -17}{124}{}
+{89}{Sì... Ma forse io utile per Signora Moorgan e Gei Ti?}{}{-4}{tr14 2, tr14 -2, sk14 18}{92}{}
+{90}{Forse io aiuto?}{}{-4}{tr14 2, tr14 -2, sk14 18}{96}{}
+{91}{E:}{}{1}{}{0}{}
+{92}{Utile per me? In che senso?}{Utile per me? In che senso?}{}{}{}{}
+{93}{Forse c'è qualcosa che potrei fare per aiutare la sua "difficile situazione"?}{}{5}{}{96}{}
+{94}{Forse io aiuto?}{}{-4}{}{96}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Capisco. E se ci fosse qualcosa che potreste fare... Cosa chiedereste in cambio?}{Capisco. E se ci fosse qualcosa che potreste fare... Cosa chiedereste in cambio?}{}{}{}{}
+{97}{Solamente che mi addestri come Maestro, nient'altro.}{}{5}{}{100}{}
+{98}{Io vuole essere Maestro come Jay Tee. Lui addestrare me.}{}{-4}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Mh. È in grado di addestrarvi...}{Mh. È in grado di addestrarvi...}{}{}{}{}
+{101}{Credo sia una piccola richiesta, considerando i rischi che correrei...}{}{5}{}{104}{}
+{102}{Io chiedere poco... e io correre molto pericolo...}{}{-4}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Forse potete essermi d'aiuto. Lasciate che rifletta un momento... [fa una pausa, apparendo assorta nei pensieri per qualche istante. Poi, improvvisamente, tutto il suo volto si illumina d'ispirazione.] Ho un'idea! Ora ascoltate attentamente...}{Forse potete essermi d'aiuto. Lasciate che rifletta un momento... [fa una pausa, apparendo assorta nei pensieri per qualche istante. Poi, improvvisamente, tutto il suo volto si illumina d'ispirazione.] Ho un'idea! Ora ascoltate attentamente...}{}{}{}{}
+{105}{Sì?}{}{5}{}{108}{}
+{106}{Uh... sì?}{}{-4}{}{108}{}
+{107}{E:}{}{1}{}{0}{}
+{108}{Ho un set di attrezzi da scasso di JT. Se riusciste a farglieli avere, sono certa che riuscirebbe a evadere. Ve la sentite di affrontare questo compito?}{Ho un set di attrezzi da scasso di JT. Se riusciste a farglieli avere, sono certa che riuscirebbe a evadere. Ve la sentite di affrontare questo compito?}{}{}{}{qu1112 1}
+{109}{Ne sono capace. Ma potete assicurarmi che mi addestrerà?}{}{5}{}{114}{re +5}
+{110}{Non sono sicuro di essere all'altezza di un simile compito. Lasciate che ci rifletta.}{}{5}{}{0}{}
+{111}{Uh... sì. Ma lui addestra me?}{}{-4}{}{114}{re +5}
+{112}{Uh... Forse. Io rifletto su questo.}{}{-4}{}{0}{}
+{113}{E:}{}{1}{}{0}{}
+{114}{Oh, vi ringrazio! Andrò da lui domani e lo informerò del nostro accordo. Vi do la mia promessa di madre. Se farete arrivare questi attrezzi a lui, vi addestrerà.}{Oh, vi ringrazio! Andrò da lui domani e lo informerò del nostro accordo. Vi do la mia promessa di madre. Se farete arrivare questi attrezzi a lui, vi addestrerà.}{}{}{}{}
+{115}{Concordo. Mi fiderò della vostra parola, signora.}{}{5}{}{118}{}
+{116}{Va bene. Io fido di Jay Tee e signora Morgan.}{}{-4}{}{118}{}
+{117}{E:}{}{1}{}{0}{}
+{118}{Un consiglio. Ci sono diversi passaggi chiusi a chiave che dovrete attraversare, oltre alle ronde delle guardie. Siate molto cauti. Dovrete usare ogni singola oncia di abilità che possedete. Inoltre, la guardia notturna sembra un pigro fannullone. Forse questo sarà a vostro favore, forse no. Ecco gli attrezzi. Vi prego di aiutare mio figlio a uscire da quel vile posto! Grazie.}{Un consiglio. Ci sono diversi passaggi chiusi a chiave che dovrete attraversare, oltre alle ronde delle guardie. Siate molto cauti. Dovrete usare ogni singola oncia di abilità che possedete. Inoltre, la guardia notturna sembra un pigro fannullone. Forse questo sarà a vostro favore, forse no. Ecco gli attrezzi. Vi prego di aiutare mio figlio a uscire da quel vile posto! Grazie.}{}{}{}{qu1112 2, in -5659}
+{119}{Me ne vado. Avete la mia parola che sarà libero.}{}{5}{}{0}{}
+{120}{Io vado! Lui essere libero presto!}{}{-4}{}{0}{}
+{121}{E:}{}{1}{}{0}{}
+{122}{[Vi squadra lentamente da capo a piedi.] Avete l'aria di avere ben poca esperienza. JT è rinchiuso nella prigione di massima sicurezza di Caladon. Temo che dovreste possedere ben altra maestria per esserci d'aiuto. Tornate da me quando avrete maggiori capacità.}{[Vi squadra lentamente da capo a piedi.] Avete l'aria di avere ben poca esperienza. JT è rinchiuso nella prigione di massima sicurezza di Caladon. Temo che dovreste possedere ben altra maestria per esserci d'aiuto. Tornate da me quando avrete maggiori capacità.}{}{}{}{lf2 1}
+{123}{E:}{}{1}{}{0}{}
+{124}{[Vi squadra lentamente da capo a piedi.] Avete l'aria di avere poca esperienza. JT è rinchiuso nella prigione di massima sicurezza di Caladon. Temo che la vostra abilità non sia all'altezza della sfida.}{[Vi squadra lentamente da capo a piedi.] Avete l'aria di avere poca esperienza. JT è rinchiuso nella prigione di massima sicurezza di Caladon. Temo che la vostra abilità non sia all'altezza della sfida.}{}{}{}{lf2 1}
+{125}{Signora! Sono un Esperto nell'arte dello scasso!}{}{5}{}{128}{}
+{126}{Io essere Esperto!}{}{-4}{}{128}{}
+{127}{E:}{}{1}{}{0}{}
+{128}{Sì. Ma non credo che abbiate ancora i requisiti per intraprendere l'addestramento da Maestro. Forse avete solo bisogno di esercitarvi ancora un po'...}{Sì. Ma non credo che abbiate ancora i requisiti per intraprendere l'addestramento da Maestro. Forse avete solo bisogno di esercitarvi ancora un po'...}{}{}{}{}
+{129}{Concordo sul fatto che un po' di pratica in più mi farebbe comodo. Tornerò presto!}{}{5}{}{0}{}
+{130}{Come vi permettete di insultarmi in questo modo!}{}{5}{}{}{co, fl 45}
+{131}{Uh... va bene. Io vado a fare più pratica. Io tornare!}{}{-4}{}{0}{}
+{132}{Tu non parla a ME così! Io fa male...}{}{-4}{}{}{co, fl 45}
+{133}{E:}{}{1}{}{0}{}
+{134}{Così avete fatto...}{Così avete fatto...}{}{}{}{}
+{135}{Desidero aiutare vostro figlio a uscire dalla sua difficile situazione.}{}{5}{}{96}{}
+{136}{Io vuole aiutare Jay Tee.}{}{-4}{}{96}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{Vi prego di farglieli avere il più rapidamente possibile. Non sopporto l'idea che marcisca in quel luogo spaventoso!}{Vi prego di farglieli avere il più rapidamente possibile. Non sopporto l'idea che marcisca in quel luogo spaventoso!}{}{}{}{}
+{139}{Comprendo come vi sentiate. Mi muoverò più rapidamente.}{}{5}{}{0}{}
+{140}{Va bene. Io vado!}{}{-4}{}{0}{}
+{141}{E:}{}{1}{}{0}{}
+{142}{Vi ringrazio immensamente per aver aiutato mio figlio! Avete la mia eterna gratitudine.}{Vi ringrazio immensamente per aver aiutato mio figlio! Avete la mia eterna gratitudine.}{}{}{}{}
+{143}{È stato un piacere, signora Morgan}{}{5}{}{0}{}
+{144}{Che bello. Grazie, signora Morgan.}{}{-4}{}{0}{}
+{145}{E:}{}{1}{}{0}{}
+{146}{Assassino! Come osi mostrarti davanti a me! Il mio povero bambino! Assassinato da un codardo mentre era chiuso nella sua cella!}{Assassino! Come osi mostrarti davanti a me! Il mio povero bambino! Assassinato da un codardo mentre era chiuso nella sua cella!}{}{}{}{re -50}
+{147}{Ah, sì. Vi stavo aspettando. Non siete uno dei corrieri abituali... Perché hanno mandato proprio voi?}{Ah, sì. Vi stavo aspettando. Non siete uno dei corrieri abituali... Perché hanno mandato proprio voi?}{}{}{}{}
+{148}{Mi è stato detto di consegnarvi questo, non è stata fornita alcuna spiegazione.}{}{5}{}{151}{}
+{149}{Uomo dire di dare questo a te. Lui non dire altro.}{}{-4}{}{151}{}
+{150}{E:}{}{1}{}{0}{}
+{151}{Capisco. State venendo messo alla prova. Me la siete cavata molto bene. Ecco. Datemi il pacchetto.}{Capisco. State venendo messo alla prova. Me la siete cavata molto bene. Ecco. Datemi il pacchetto.}{}{}{}{}
+{152}{Ecco a voi.}{}{5}{}{155}{qu1121 3}
+{153}{Ecco.}{}{-4}{}{155}{qu1121 3}
+{154}{E:}{}{1}{}{155}{}
+{155}{Visto che non avete ulteriori istruzioni, vi darò la "compenso di gestione" standard. Grazie per il vostro impegno verso la Resistenza.}{Visto che non avete ulteriori istruzioni, vi darò la "compenso di gestione" standard. Grazie per il vostro impegno verso la Resistenza.}{}{}{}{$$ 250, qu1121 4}
+{156}{Grazie. È stato un piacere.}{}{5}{}{0}{}
+{157}{Grazie. È stato un piacere. Posso farvi una domanda?}{}{5}{}{54}{}
+{158}{Grazie.}{}{-4}{}{0}{}
+{159}{Grazie. Posso chiedere ti una cosa?}{}{-4}{}{54}{}
+{160}{E:}{}{1}{}{0}{}
+{161}{[Vi squadra lentamente da capo a piedi.] Avete davvero l'aria di avere molta esperienza. Avete sentito della difficile situazione di mio figlio?}{[Vi squadra lentamente da capo a piedi.] Avete davvero l'aria di avere molta esperienza. Avete sentito della difficile situazione di mio figlio?}{}{}{}{}
+{162}{Sì. È trattenuto nella prigione di massima sicurezza di Caladon.}{}{5}{}{77}{}
+{163}{No. Che cosa è successo?}{}{5}{}{167}{}
+{164}{Uh.. Sì. Lui essere in prigione di Caladon.}{}{-4}{}{77}{}
+{165}{No. Cosa è successo?}{}{-4}{}{167}{}
+{166}{E:}{}{1}{}{0}{}
+{167}{È stato sorpreso a introdursi nel Castello di Caladon e il Re lo ha condannato all'ergastolo!}{È stato sorpreso a introdursi nel Castello di Caladon e il Re lo ha condannato all'ergastolo!}{}{}{}{}
+{168}{Quindi è trattenuto nella prigione di massima sicurezza di Caladon?}{}{5}{}{77}{}
+{169}{Oh. Uh... Lui essere in prigione di Caladon?}{}{-4}{}{77}{}
+{170}{E:}{}{1}{}{0}{}

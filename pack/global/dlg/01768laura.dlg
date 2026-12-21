@@ -1,0 +1,171 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salute. Chi sei?}{}{5}{re 41, lf11 0}{23}{}
+{3}{Salute, Laura. Puoi aiutarmi con una cosa?}{}{5}{re 41, lf11 1, qb1125 2}{33}{}
+{4}{Non è possibile che tu viva qui, suburra. Chi sei?}{}{5}{re -40, lf11 0}{23}{}
+{5}{Ancora senza buone maniere? ...non importa. Ho bisogno del tuo aiuto.}{}{5}{re -40, lf11 1, qb1125 2}{33}{}
+{6}{Come tu chiama?}{}{-4}{re 41, lf11 0}{23}{}
+{7}{Ehi Laura... Posso chiederti una cosa?}{}{-4}{re 41, lf11 1, qb1125 2}{33}{}
+{8}{Come tu chiamarsi, cattivo?}{}{-4}{re -40, lf11 0}{23}{}
+{9}{Questo maleducato, Lara... Io chiede una cosa?}{}{-4}{re -40, lf11 1, qb1125 2}{33}{}
+{10}{I:}{}{1}{re -40}{0}{re -2}
+{11}{Mi serve quella collana, Laura!}{}{5}{lf12 1, lf13 0, lf 15 0, qb1125 2}{69}{}
+{12}{Dammi collo-lana, Lara!}{}{-4}{lf12 1, lf13 0, lf 15 0, qb1125 2}{69}{}
+{13}{Ho le 50 monete...}{}{5}{lf13 1, $$50, lf 15 0, qb1125 2}{109}{}
+{14}{Io avere 50 monete...}{}{-4}{lf13 1, $$50, lf 15 0, qb1125 2}{109}{}
+{15}{Ehm, Laura? ...Posso chiederti un'altra cosa?}{}{5}{QU1125 3}{33}{}
+{16}{Ehm... Lara? Io chiedere altro?}{}{-4}{QU1125 3}{33}{}
+{17}{E:}{}{1}{}{}{}
+{22}{Nooo! Aiuto! Aiuto!}{Nooo! Aiuto! Aiuto!}{}{}{}{}
+{23}{Sono Laura, la governante.}{Sono Laura, la governante.}{}{}{}{lf11 1}
+{24}{Non è questa la residenza dei Mooreland?}{}{5}{QU1125 2, lf 16 0}{29}{lf 16 1}
+{25}{Questa casa di Signor Più Terra?}{}{-4}{QU1125 2, lf 16 0}{29}{lf 16 1}
+{26}{Puoi aiutarmi con una cosa?}{}{5}{}{33}{}
+{27}{Io chiedere cosa?}{}{-4}{}{33}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Il signor e la signora Mooreland sono andati in vacanza.}{Il signor e la signora Mooreland sono andati in vacanza.}{}{}{}{}
+{30}{Ah, eccellente. Puoi aiutarmi con una cosa?}{}{5}{}{33}{}
+{31}{Oh bene. Tu prendere qualcosa per me?}{}{-4}{}{33}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Forse. Dipende dalla richiesta.}{Forse. Dipende dalla richiesta.}{}{}{}{}
+{34}{T:9}{}{1}{}{45}{}
+{35}{R:$0,1040-1049}{}{1}{}{45}{}
+{36}{Vengo da parte di Madam Lil...}{}{5}{QU1125 2}{59}{}
+{37}{Madam Lil manda me...}{}{-4}{QU1125 2}{59}{}
+{38}{Oh, volevo solo ringraziarti di nuovo per la collana. Addio.}{}{5}{QU1125 3}{0}{}
+{39}{Grazie ancora per la collana. Addio.}{}{-4}{QU1125 3}{0}{}
+{40}{E:}{}{1}{}{}{}
+{41}{}{}{}{}{}{}
+{42}{}{}{}{}{}{}
+{43}{}{}{}{}{}{}
+{44}{}{}{}{}{}{}
+{45}{C'è qualcos'altro?}{C'è qualcos'altro?}{}{}{}{}
+{46}{T:9}{}{1}{}{45}{}
+{47}{R:$0,1040-1049}{}{1}{}{45}{}
+{48}{Vengo da parte di Madam Lil...}{}{5}{QU1125 2}{59}{}
+{49}{Madam Lil manda me...}{}{-4}{QU1125 2}{59}{}
+{50}{E:}{}{1}{}{0}{}
+{59}{Ah, quindi è da lì che viene quel bel gingillo...}{Ah, quindi è da lì che viene quel bel gingillo...}{}{}{}{}
+{60}{Oh bene. Hai trovato la collana.}{}{5}{}{63}{}
+{61}{Tu avere collana?}{}{-4}{}{63}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{Oh sì. L'ho trovata subito dopo che quella sgualdrina di Cassie se n'è andata... Meno male... La signora Mooreland è tornata a casa e si è presa la briga di "ispezionare le mie pulizie" neanche un'ora dopo che se ne era andata. L'avrebbe trovata di sicuro!}{Oh sì. L'ho trovata subito dopo che quella sgualdrina di Cassie se n'è andata... Meno male... La signora Mooreland è tornata a casa e si è presa la briga di "ispezionare le mie pulizie" neanche un'ora dopo che se ne era andata. L'avrebbe trovata di sicuro!}{}{}{}{}
+{64}{Sono sicuro che Madam Lil sarà lieta che tu ci sia arrivata per prima. Dov'è?}{}{5}{}{69}{}
+{65}{Questo è bene. Damela.}{}{5}{}{69}{}
+{66}{Oh! Madam Lil essere felice tu trovato. Ecco. Dammi... Io riprendere.}{}{-4}{}{69}{}
+{67}{Ehm... Sì. Dare a me.}{}{-4}{}{69}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Ascolta, signore... L'ho nascosto alla signora Mooreland. Ho taciuto la cosa... L'ho tenuto al sicuro per tutto questo tempo... Cosa mi dai come ricompensa?}{Ascolta, signorina... L'ho nascosto alla signora Mooreland. Ho taciuto la cosa... L'ho tenuto al sicuro per tutto questo tempo... Cosa mi dai come ricompensa?}{}{}{}{lf12 1}
+{70}{Ricompensa! Non è per questo che il signor Mooreland ti paga, ragazza?}{}{5}{}{77}{}
+{71}{Ehm... Sì... Capisco che tu meriti qualcosa per il disturbo.}{}{5}{}{123}{}
+{72}{Beh, Madam Lil non ha fatto menzione di alcuna ricompensa...}{}{5}{ps 6}{161}{}
+{73}{Cosa! Signore Moor Land pagare te per quello! Niente ricompensa!}{}{-4}{}{77}{}
+{74}{Ehm... Sì... Io capire che intendi. Tu lavorare sodo...}{}{-4}{}{123}{}
+{75}{Ehm... Madam Lil dire niente di ricompensa...}{}{-4}{ps 6}{161}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Non pagano un accidente! Mi spacco la schiena per quei due, credi che apprezzino una ragazza, eh? Sbagliato! Mi danno sempre della pigra e dell'inutile. Ricchi sfondati e buoni a nulla! Se non fossi così disperata per i soldi... me ne andrei in un istante!}{Non pagano un accidente! Mi spacco la schiena per quei due, credi che apprezzino una ragazza, eh? Sbagliato! Mi danno sempre della pigra e dell'inutile. Ricchi sfondati e buoni a nulla! Se non fossi così disperata per i soldi... me ne andrei in un istante!}{}{}{}{}
+{78}{I tuoi rapporti di lavoro non mi riguardano. Dammi la collana.}{}{5}{}{83}{}
+{79}{Mi dispiace che tu non sia contenta, ma devo riprendermi quella collana.}{}{5}{}{83}{}
+{80}{Scusa tu triste... Ma io devo riprendere.}{}{-4}{}{83}{}
+{81}{A me non importa del tuo lavoro! Dammi la collana!}{}{-4}{}{83}{}
+{82}{E:}{}{1}{}{0}{}
+{83}{[mette il bronzo] Penso di meritare qualcosina per il mio sforzo!}{[mette il bronzo] Penso di meritare qualcosina per il mio sforzo!}{}{}{}{}
+{84}{Non è molto, ma ti andrebbero bene 25 monete?}{}{5}{$$25}{98}{}
+{85}{Ti meriterai una bella lezione se non me la dai...}{}{5}{}{91}{}
+{86}{[minaccioso] Dammela... adesso!}{}{5}{}{91}{}
+{87}{Tu felice io dare 25 monete per collana?}{}{-4}{$$25}{98}{}
+{88}{Tu farsi male se non dare a me...}{}{-4}{}{91}{}
+{89}{[minaccioso] Dare a me... ora!}{}{-4}{}{91}{}
+{90}{E:}{}{1}{}{0}{}
+{91}{[sbiancando dalla paura] Ecco! Prendila! Ora sparisci, prima che chiami le guardie!}{[sbiancando dalla paura] Ecco! Prendila! Ora sparisci, prima che chiami le guardie!}{}{}{}{re -10, in -2826, QU1125 3, lf 15 1}
+{92}{Che brava ragazza... È stato tutt'altro che un piacere...}{}{5}{}{0}{}
+{93}{Bah... più intelligente di quanto sembri. Addio.}{}{5}{}{0}{}
+{94}{È troppo tardi per questo... mi hai fatto arrabbiare. [i suoi occhi si spalancano]}{}{5}{}{}{co, fl 22}
+{95}{Così meglio. Ciao-ciao, cattiva.}{}{-4}{}{0}{}
+{96}{Hmm... Non sei così tonta come sembri. Addio...}{}{-4}{}{0}{}
+{97}{Non basta... Tu fare arrabbiare me adesso! [lei comincia a urlare]}{}{-4}{}{}{co, fl 22}
+{98}{25 monete! Ma è un insulto! Per tutto quello che ho fatto!}{25 monete! Ma è un insulto! Per tutto quello che ho fatto!}{}{}{}{}
+{99}{Mi dispiace Laura, ma è tutto quello che posso offrire...}{}{5}{sk9 6}{106}{}
+{100}{Mi dispiace Laura, ma è tutto quello che posso offrire...}{}{5}{sk9 -5}{115}{}
+{101}{Credo di essere stato generoso, accetta l'offerta... [minaccioso] o altrimenti...}{}{5}{}{91}{}
+{102}{Scusa Lara... Io non avere di più...}{}{-4}{sk9 6}{106}{}
+{103}{Scusa Lara... Io non avere di più...}{}{-4}{sk9 -5}{115}{}
+{104}{Io essere gentile! Tu prendere monete... [minaccioso] o io acchiappare te...}{}{-4}{}{91}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{Oh... Beh... Immagino che dovrà bastare, no? Ecco la collana. [la porge] Dammi le monete.}{Oh... Beh... Immagino che dovrà bastare, no? Ecco la collana. [la porge] Dammi le monete.}{}{}{}{$$-25, in -2826, QU1125 3, lf 15 1}
+{107}{Ecco a te. Grazie, Laura. Arrivederci.}{}{5}{}{0}{}
+{108}{Ecco. 'Razie Lara. Ciao-ciao.}{}{-4}{}{0}{}
+{109}{Così mi piaci. Eccoti accontentato. Un piacere fare affari con te.}{Così mi piaci. Eccoti accontentato. Un piacere fare affari con te.}{}{}{}{$$-50, in -2826, QU1125 3, lf 15 1}
+{110}{Arrivederci!}{}{5}{}{0}{}
+{111}{Ciao-ciao!}{}{-4}{}{0}{}
+{112}{Grazie! ...[minaccioso] E adesso, riguardo a quelle monete...}{}{5}{}{}{co, fl 22}
+{113}{Bene! [con tono minaccioso] ...Ora ridare soldi indietro...}{}{-4}{}{}{co, fl 22}
+{114}{E:}{}{1}{}{0}{}
+{115}{Ah! Non provare a mentirmi! So che ti manda Madame Lil... e quella "signora" nuota nell'oro! Voglio 50 monete, e non mi accontenterò di una moneta di meno!}{Ah! Non provare a mentirmi! So che ti manda Madame Lil... e quella "signora" nuota nell'oro! Voglio 50 monete, e non mi accontenterò di una moneta di meno!}{}{}{}{lf13 1}
+{116}{[brontolando] Va bene! Ecco. Dammi la collana!}{}{5}{$$50}{109}{}
+{117}{Credo di essere stato generoso, accetta l'offerta... [minaccioso] o altrimenti...}{}{5}{}{91}{}
+{118}{[brontolando] Ecco! Prendere monete! Ora dare collana a me!}{}{-4}{$$50}{109}{}
+{119}{Io essere gentile! Tu prendere monete... [minaccioso] o io acchiappare te...}{}{-4}{}{91}{}
+{120}{Tornerò quando ce l'avrò!}{}{5}{$$-49}{0}{}
+{121}{Vado a prendere altre monete!}{}{-4}{$$-49}{0}{}
+{122}{E:}{}{1}{}{0}{}
+{123}{Sì! Lavoro così duramente. Schiavizzata tutto il giorno. Mantenendo tutto bello e in ordine per i Mooreland... [sniff] Pensi che mi apprezzino? No! Nemmeno un po'! Mi danno sempre della pigra e dell'inutile. Ricchi sfondati e buoni a nulla! Se non fossi così disperata per i soldi... me ne andrei in un istante!}{Sì! Lavoro così duramente. Schiavizzata tutto il giorno. Mantenendo tutto bello e in ordine per i Mooreland... [sniff] Pensi che mi apprezzino? No! Nemmeno un po'! Mi danno sempre della pigra e dell'inutile. Ricchi sfondati e buoni a nulla! Se non fossi così disperata per i soldi... me ne andrei in un istante!}{}{}{}{}
+{124}{I tuoi rapporti di lavoro non mi riguardano. Dammi la collana.}{}{5}{}{83}{}
+{125}{Mi dispiace che tu non sia contenta, ma devo riprendermi quella collana.}{}{5}{}{83}{}
+{126}{Povera ragazza. Potresti fare molto di meglio nella vita.}{}{5}{}{131}{}
+{127}{Scusa tu triste... Ma io devo riprendere.}{}{-4}{}{83}{}
+{128}{A me non importa del tuo lavoro! Dammi la collana!}{}{-4}{}{83}{}
+{129}{Perché tu qui? Tu andare fare di meglio...}{}{-4}{}{131}{}
+{130}{E:}{}{1}{}{0}{}
+{131}{[guardandoti con le lacrime che brillano negli occhi] Che cosa vuoi dire?}{[guardandoti con le lacrime che brillano negli occhi] Che cosa vuoi dire?}{}{}{}{}
+{132}{Sei una bella ragazza... Dovresti sfruttarlo a tuo vantaggio...}{}{5}{}{137}{}
+{133}{Perché non approfittare della tua giovinezza e della tua bellezza...}{}{5}{}{137}{}
+{134}{Tu bella. Tu prendere vantaggio...}{}{-4}{}{137}{}
+{135}{Perché tu non prendere vantaggio di essere giovane e bella...}{}{-4}{}{137}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{Vantaggio? Ma di che stai parlando?}{Vantaggio? Ma di che stai parlando?}{}{}{}{}
+{138}{Beh... Hai mai visto le ragazze di Madam Lil?}{}{5}{}{140}{}
+{139}{Ehm... Tu vedere ragazze da Madam Lil?}{}{-4}{}{140}{}
+{140}{Da Madam Lil! Quelle ragazze devono essere le persone più ricche di tutto il mondo... sempre vestite della seta più fine, con gli abiti più belli... Non è che il loro lavoro sia "difficile". [sospira] Devono condurre una vita così meravigliosa...}{Da Madam Lil! Quelle ragazze devono essere le persone più ricche di tutto il mondo... sempre vestite della seta più fine, con gli abiti più belli... Non è che il loro lavoro sia "difficile". [sospira] Devono condurre una vita così meravigliosa...}{}{}{}{}
+{141}{Una giovane donna come te potrebbe trovare facilmente lavoro lì...}{}{5}{ch 9}{150}{}
+{142}{Una giovane donna come te potrebbe trovare facilmente lavoro lì...}{}{5}{ch -8}{173}{}
+{143}{Col tuo aspetto, potresti essere una di loro...}{}{5}{ps 4}{150}{}
+{144}{Col tuo aspetto, potresti essere una di loro...}{}{5}{ps -3}{173}{}
+{145}{Scommetto che sei una delle ragazze di Madam Lil...}{}{-4}{ch 9}{150}{}
+{146}{Scommetto che sei una delle ragazze di Madam Lil...}{}{-4}{ch -8}{173}{}
+{147}{Tu bella...}{}{-4}{ps 4}{150}{}
+{148}{Tu bella...}{}{-4}{ps -3}{173}{}
+{149}{E:}{}{1}{}{0}{}
+{150}{Tu... Tu lo pensi davvero?}{Tu... Tu lo pensi davvero?}{}{}{}{}
+{151}{Oh sì. Ecco. Dammi la collana, poi va' a parlarle.}{}{5}{}{154}{}
+{152}{Sì. Dare collana a me... poi andare parlare con Madam.}{}{-4}{}{154}{}
+{153}{E:}{}{1}{}{0}{}
+{154}{Dici sul serio? ...Quelle ragazze ...Sono bellissime! E raffinate! Come farò mai a diventare raffinata?}{Dici sul serio? ...Quelle ragazze ...Sono bellissime! E raffinate! Come farò mai a diventare raffinata?}{}{}{}{}
+{155}{Un po' di pratica e sarai una splendida debuttante. Ora va' a trovarla.}{}{5}{}{158}{}
+{156}{Tu solo servire pratica. Vedere. Tu essere il migliore. Adesso andare parlare.}{}{-4}{}{158}{}
+{157}{E:}{}{1}{}{0}{}
+{158}{Ehm... Va bene. Mi darò una ripulita... poi andrò a trovarla. [improvvisamente sorride ampiamente poi ti dà un bacio] ...Sai una cosa? Potresti essere la cosa migliore che mi sia mai capita. Ecco. Prendi la collana. [te la porge] Grazie infinite!}{Ehm... Va bene. Mi darò una ripulita... poi andrò a trovarla. [sorride ampiamente] ...Sai una cosa? Potresti essere la cosa migliore che mi sia mai capita. Ecco. Prendi la collana. [te la porge] Grazie infinite!}{}{}{}{in -2826, QU1125 3, GF2337 1 , lf 15 1}
+{159}{Prego. Magari ci rivedremo da quelle parti. Addio.}{}{5}{}{0}{}
+{160}{Grazie. Tu essere la ragazza migliore laggiù! Addio!}{}{-4}{}{0}{}
+{161}{Madam Lil! Naturalmente non le verrebbe in mente di offrire una ricompensa! Il denaro non significa nulla per lei! Lei e le sue ragazze ne hanno così tanto che non ci pensano nemmeno più...}{Madam Lil! Naturalmente non le verrebbe in mente di offrire una ricompensa! Il denaro non significa nulla per lei! Lei e le sue ragazze ne hanno così tanto che non ci pensano nemmeno più...}{}{}{}{}
+{162}{Ora senti, Laura, sono sicuro che le cose non stiano così...}{}{5}{}{165}{}
+{163}{Questo no vero...}{}{-4}{}{165}{}
+{164}{E:}{}{1}{}{0}{}
+{165}{Tu non sai! Non ci sei quando arrivano le ragazze! ...sempre vestite della seta più fine, con gli abiti più belli... [sospira]}{Tu non sai! Non ci sei quando arrivano le ragazze! ...sempre vestite della seta più fine, con gli abiti più belli... [sospira]}{}{}{}{}
+{166}{Hmm... sai... sei una donna piuttosto bella...}{}{5}{}{169}{}
+{167}{Ehm... Sai... Tu donna proprio bella...}{}{-4}{}{169}{}
+{168}{E:}{}{1}{}{0}{}
+{169}{Che cosa c'entra questo con il resto!}{Che cosa c'entra questo con il resto!}{}{}{}{}
+{170}{Sembri affascinata dalle ragazze di Madam Lil. Perché non ci lavori?}{}{5}{}{140}{}
+{171}{Penso che ti piacciano le ragazze di Madam Lil... Perché non ci lavori?}{}{-4}{}{140}{}
+{172}{E:}{}{1}{}{0}{}
+{173}{Ah! Certo! Non so che razza di storia stai cercando di rifilarmi, amico, ma così non otterrai la collana!}{Ah! Certo! Non so che razza di storia stai cercando di rifilarmi, signora, ma così non otterrai la collana!}{}{}{}{}
+{174}{No davvero... Penso che faresti un figurone da Madam Lil...}{}{5}{}{176}{}
+{175}{No! Io pensare tu essere brava da Madam Lil...}{}{-4}{}{176}{}
+{176}{Ah! Non provare a mentirmi! So che ti manda Madame Lil... Voglio 50 monete, e non mi accontenterò di una moneta di meno!}{Ah! Non provare a mentirmi! So che ti manda Madame Lil... Voglio 50 monete, e non mi accontenterò di una moneta di meno!}{}{}{}{lf13 1}
+{177}{[brontolando] Va bene! Ecco. Dammi la collana!}{}{5}{$$50}{109}{}
+{178}{Credo di essere stato generoso, accetta l'offerta... [minaccioso] o altrimenti...}{}{5}{}{91}{}
+{179}{[brontolando] Ecco! Prendere monete! Ora dare collana a me!}{}{-4}{$$50}{109}{}
+{180}{Io essere gentile! Tu prendere monete... [minaccioso] o io acchiappare te...}{}{-4}{}{91}{}
+{181}{Tornerò quando ce l'avrò!}{}{5}{$$-49}{0}{}
+{182}{Vado a prendere altre monete!}{}{-4}{$$-49}{0}{}
+{183}{E:}{}{1}{}{0}{}

@@ -1,0 +1,26 @@
+{1}{Salve, buon signore. Solo un minuto del vostro tempo, se non vi dispiace...}{Salve, signora. Solo un minuto del vostro tempo, se non vi dispiace...}{}{}{}{}
+{2}{Naturalmente...}{}{5}{}{5}{}
+{3}{No... devo andare immediatamente nelle stanze dei consiglieri...}{}{5}{}{8}{}
+{4}{}{}{}{}{}{}
+{5}{Non ci vorrà molto. Sono un membro di lunga data del Dipartimento dell'Agricoltura...}{Non ci vorrà molto. Sono un membro di lunga data del Dipartimento dell'Agricoltura...}{}{}{}{}
+{6}{Come posso aiutarti?}{}{5}{}{15}{}
+{7}{}{}{}{}{}{}
+{8}{Ehm... credo davvero che dovreste ascoltare ciò che ho da dire, signore. Dopotutto, È vostro compito conoscere tutte le questioni prima di partecipare ai negoziati...}{Ehm... credo davvero che dovreste ascoltare ciò che ho da dire, signora. Dopotutto, È vostro compito conoscere tutte le questioni prima di partecipare ai negoziati...}{}{}{}{}
+{9}{Molto bene. Continuate...}{}{5}{}{5}{}
+{10}{Te l'ho detto... non ho tempo per cose del genere...}{}{5}{}{12}{}
+{11}{}{}{}{}{}{}
+{12}{Beh, mi dispiace che la pensiate così, signore. Se doveste cambiare idea, tornate qui prima di entrare nei negoziati...}{Beh, mi dispiace che la pensiate così, signora. Se doveste cambiare idea, tornate qui prima di entrare nei negoziati...}{}{}{}{}
+{13}{}{}{}{}{}{}
+{14}{}{}{}{}{}{}
+{15}{Come saprete senz'altro, Tarant e gran parte del Regno Unificato dipendono dall'agricoltura di Caladon per il grano e altri generi alimentari. Per questo motivo i nostri agricoltori vivono molto bene e la nostra economia è assai stabile. Le nostre tasse e i dazi sull'esportazione alimentare fruttano una somma considerevole. Dobbiamo assicurarci che continui a essere così...}{Come saprete senz'altro, Tarant e gran parte del Regno Unificato dipendono dall'agricoltura di Caladon per il grano e altri generi alimentari. Per questo motivo i nostri agricoltori vivono molto bene e la nostra economia è assai stabile. Le nostre tasse e i dazi sull'esportazione alimentare fruttano una somma considerevole. Dobbiamo assicurarci che continui a essere così...}{}{}{}{gf2247 1}
+{16}{Come possiamo 'assicurarci' di ciò?}{}{5}{}{18}{}
+{17}{}{}{}{}{}{}
+{18}{Se potete garantire che le tasse sul grano rimarranno in vigore anche dopo l'adesione, allora sono certo che troveremo un compenso adeguato al servizio. Facciamo, diciamo, 600 monete d'oro?}{Se potete garantire che le tasse sul grano rimarranno in vigore anche dopo l'adesione, allora sono certo che troveremo un compenso adeguato al servizio. Facciamo, diciamo, 600 monete d'oro?}{}{}{}{}
+{19}{Mmh. La cosa potrebbe interessarmi...}{}{5}{}{}{lf1 1, fl 21}
+{20}{}{}{}{}{}{}
+{21}{Tornate qui quando i lavori saranno conclusi...}{Tornate qui quando i lavori saranno conclusi...}{}{}{}{}
+{22}{}{}{}{}{}{}
+{23}{Tanto di cappello, signore! Avete compiuto una grande impresa oggi! Questo è per voi... [Vi porge dell'oro.] 600, giusto? C'è tutto...}{Tanto di cappello, signora! Avete compiuto una grande impresa oggi! Questo è per voi... [Vi porge dell'oro.] 600, giusto? C'è tutto...}{}{}{}{$$600}
+{24}{Grazie, e buona giornata...}{}{5}{}{0}{lf2 1}
+{25}{}{}{}{}{}{}
+{26}{Gli agricoltori di Caladon vi ricorderanno per sempre, signore...}{Gli agricoltori di Caladon vi ricorderanno per sempre, signora...}{}{}{}{}

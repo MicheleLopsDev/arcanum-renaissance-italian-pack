@@ -1,0 +1,140 @@
+{1}{Che diamine ti fa pensare di poter rivolgere la parola a me, in nome di Alberich? Sputa il rospo, ragazzo!}{Che diamine ti fa pensare di poter rivolgere la parola a me, in nome di Alberich? Sputa il rospo, ragazza!}{}{}{}{}
+{2}{Uno dei tuoi ragazzi mi ha detto di venire a parlarti di un lavoretto.}{}{5}{gf2169 1}{10}{}
+{4}{Urgh.}{}{-4}{}{50}{lf1 1}
+{5}{Non so proprio cosa mi passasse per la testa. Tolgo il disturbo.}{}{5}{}{50}{lf1 1}
+{6}{Quel tizio laggiù. Lui dice parla di lavoro di soldi con te.}{}{-4}{gf2169 1}{10}{}
+{7}{Non sono qui per chiacchierare. Sono qui per farti strillare come una ragazzina.}{}{5}{}{0}{fl 79 ,co}
+{10}{Beh, così è un altro paio di maniche. Vuoi entrare nel clan di Damian Maug, eh? Ottima scelta. E pure salutare, se capisci cosa intendo. Ho un lavoretto facile per te: riscossione.}{Beh, così è un altro paio di maniche. Vuoi entrare nel clan di Damian Maug, eh? Ottima scelta. E pure salutare, se capisci cosa intendo. Ho un lavoretto facile per te: riscossione.}{}{}{}{}
+{11}{Vi ascolto.}{}{5}{}{20}{}
+{12}{Io ascolta.}{}{-4}{}{20}{}
+{13}{Io deve andare.}{}{-4}{lf1 1}{0}{fl 235 ,co}
+{14}{Mi piacerebbe molto saperne di più, ma devo proprio andare.}{}{5}{lf1 1}{0}{fl 235 ,co}
+{18}{Io deve andare.}{}{-4}{}{245}{re-10}
+{19}{Mi piacerebbe molto saperne di più, ma devo proprio andare.}{}{5}{lf1 0}{245}{re-10}
+{20}{C'è questo tipo, Larrs, che è rimasto un po' indietro coi pagamenti. Qualcuno, ovvero tu, deve fare un salto dal vecchio Larrs e riscuotere le 200 monete che ci deve. Ti darò, diciamo, 25 monete per il disturbo.}{C'è questo tipo, Larrs, che è rimasto un po' indietro coi pagamenti. Qualcuno, ovvero tu, deve fare un salto dal vecchio Larrs e riscuotere le 200 monete che ci deve. Ti darò, diciamo, 25 monete per il disturbo.}{}{}{}{qu1084 1}
+{21}{E se non ce li avesse?}{}{5}{}{30}{}
+{22}{E se lui non ce li ha?}{}{-4}{}{30}{}
+{25}{Ho già recuperato i tuoi soldi.}{}{5}{gf2171 1, $$200}{121}{}
+{26}{Io già preso tuoi soldi. Già.}{}{-4}{gf2171 1, $$200}{121}{}
+{27}{25 monete? Scordatelo.}{}{5}{}{80}{}
+{28}{Quello non basta.}{}{-4}{}{80}{}
+{30}{Ammazzatelo.}{Ammazzatelo.}{}{}{}{}
+{31}{D'accordo, dove vive questo tizio?}{}{5}{}{40}{}
+{32}{Va benone. Dove sta 'sto tizio?}{}{-4}{}{40}{}
+{33}{Quel tizio l'ho già sistemato.}{}{5}{gf2170 1}{90}{}
+{34}{Io ukkiso lui.}{}{-4}{gf2170 1}{90}{}
+{38}{Io non vuole fare cattivo.}{}{-4}{}{70}{}
+{39}{Non mi interessa fare il picchiatore. Buona giornata.}{}{5}{}{70}{}
+{40}{La sua baracca sta un po' più su, nel Boil nord-occidentale, sulla sinistra.}{La sua baracca sta un po' più su, nel Boil nord-occidentale, sulla sinistra.}{}{}{}{rp1002}
+{41}{Tornerò con i suoi soldi o con il suo sangue.}{}{5}{}{0}{qu1084 2}
+{42}{Io torna con soldi.}{}{-4}{}{0}{qu1084 2}
+{50}{Esatto, fila via, idiota. Tua fortuna che sono un tipo indulgente. Ti conviene non farti più vedere da queste parti, a meno che tu non abbia qualcosa di serio di cui parlarmi.}{Esatto, fila via, idiota. Tua fortuna che sono un tipo indulgente. Ti conviene non farti più vedere da queste parti, a meno che tu non abbia qualcosa di serio di cui parlarmi.}{}{}{}{}
+{51}{Sissignore. Me ne ricorderò.}{}{5}{}{0}{}
+{52}{Va bene. Io ricorda.}{}{-4}{}{0}{}
+{58}{Io ammazza te adesso, va bene?}{}{-4}{}{0}{fl 79 ,co}
+{59}{Che ne dici se organizzassimo il tuo funerale?}{}{5}{}{0}{fl 79 ,co}
+{60}{[Ti squadra da capo a piedi.] Tua fortuna che non sono dell'umore giusto per piantare grane qui, ragazzo. Non farti vedere da queste parti se non fai sul serio col lavoro. La prossima volta non sarai così fortunato.}{[Ti squadra da capo a piedi.] Tua fortuna che non sono dell'umore giusto per piantare grane qui, ragazzina. Non farti vedere da queste parti se non fai sul serio col lavoro. La prossima volta non sarai così fortunata.}{}{}{}{}
+{61}{Sissignore. Me ne ricorderò.}{}{5}{}{0}{lf1 1}
+{62}{La prossima volta potrei doverci pulire il pavimento, con la tua lingua.}{}{5}{}{0}{fl 79 ,co}
+{63}{Sì.}{}{-4}{}{0}{lf1 1}
+{64}{Tu non piace a me. Tu deve morire.}{}{-4}{}{0}{fl 79 ,co}
+{70}{Cosa? Credo di non aver sentito bene. Hai chiesto lavoro a me, e questo è il tuo incarico. Non hai più voce in capitolo sulla faccenda.}{Cosa? Credo di non aver sentito bene. Hai chiesto lavoro a me, e questo è il tuo incarico. Non hai più voce in capitolo sulla faccenda.}{}{}{}{}
+{71}{Capisco cosa intendi. Dove vive questo tizio?}{}{5}{}{40}{}
+{72}{Non sono d'accordo. La mia scelta è spezzarti la schiena, nano.}{}{5}{ra-2}{0}{fl 79 ,co}
+{73}{Non sono d'accordo. La mia scelta è spezzarti la schiena.}{}{5}{ra 2}{0}{fl 79 ,co}
+{74}{Va benone. Dove sta 'sto tizio?}{}{-4}{}{40}{}
+{75}{Tu non piace a me. Tu deve morire.}{}{-4}{}{0}{fl 79 ,co}
+{78}{}{}{}{}{}{}
+{79}{Ti sei scelto una fossa prematura, ragazzotto!}{Ti sei scelta una fossa prematura, signorina!}{}{}{}{}
+{80}{La paga non si tratta. Questo è quello che prendi, quindi chiudi il becco.}{La paga non si tratta. Questo è quello che prendi, quindi chiudi il becco.}{}{}{}{}
+{81}{Capisco cosa intendi. Dove vive questo tizio?}{}{5}{}{40}{}
+{82}{Va benone. Dove sta 'sto tizio?}{}{-4}{}{40}{}
+{83}{No. Non vale il mio tempo per così pochi soldi.}{}{5}{}{70}{}
+{84}{No. Tu sei tizio tirchio e schifoso.}{}{-4}{}{70}{}
+{90}{Hai fatto che?! Beh, visto che hai preso l'iniziativa senza il nostro permesso, ora il suo debito passa a te. 200 monete. Sputale fuori.}{Hai fatto che?! Beh, visto che hai preso l'iniziativa senza il nostro permesso, ora il suo debito passa a te. 200 monete. Sputale fuori.}{}{}{}{}
+{91}{Ma tanto volevi comunque che lo uccidessi.}{}{5}{}{100}{}
+{92}{Okay, ecco i tuoi soldi.}{}{5}{$$200}{130}{$$-200}
+{93}{Non ce l'ho.}{}{5}{$$-200}{110}{}
+{94}{Ma io doveva ammazza tizio per te.}{}{-4}{}{100}{}
+{95}{Va bene. Ecco soldi.}{}{-4}{$$200}{130}{$$-200}
+{96}{Io non ce l'ha.}{}{-4}{$$-200}{110}{}
+{100}{Hai ammazzato qualcuno sotto la nostra protezione senza il nostro permesso. Sei fortunato che te la faccio passare con 200 monete, ragazzo.}{Hai ammazzato qualcuno sotto la nostra protezione senza il nostro permesso. Sei fortunata che te la faccio passare con 200 monete, ragazzina.}{}{}{}{}
+{101}{Non ce l'ho.}{}{5}{}{110}{}
+{102}{Io non ce l'ha.}{}{-4}{}{110}{}
+{103}{Capisco il tuo punto di vista. Ecco qui. [Gli dai il denaro.]}{}{5}{$$200}{130}{$$-200}
+{104}{Va bene. Ecco roba di soldi.}{}{-4}{$$200}{130}{$$-200}
+{105}{Preferirei ucciderti, stolto.}{}{5}{}{0}{fl 79 ,co}
+{106}{Io ammazza te invece.}{}{-4}{}{0}{fl 79 ,co}
+{110}{Peccato per te. Adesso dovrò dare un esempio con la tua pelle, idiota.}{Peccato per te. Adesso dovrò dare un esempio con la tua pelle, idiota.}{}{}{}{}
+{111}{Lascia che ti mostri una morte dolorosa, porco.}{}{5}{}{0}{fl 79 ,co}
+{112}{AAAAGH! Tu muori!}{}{-4}{}{0}{fl 79 ,co}
+{113}{Ora me ne vado.}{}{5}{}{0}{fl 120 ,co}
+{114}{Io andare via adesso.}{}{-4}{}{0}{fl 120 ,co}
+{120}{Credo che preferirei ammazzarti.}{Credo che preferirei ammazzarti.}{}{}{}{}
+{121}{In circostanze normali mi arrabbierei a vederti derubare qualcuno sotto la nostra protezione. Ma mi piace chi ha spirito d'iniziativa. Dammi i soldi.}{In circostanze normali mi arrabbierei a vederti derubare qualcuno sotto la nostra protezione. Ma mi piace chi ha spirito d'iniziativa. Dammi i soldi.}{}{}{}{}
+{122}{Ecco qui. [Gli dai il denaro.]}{}{5}{$$200}{130}{$$-200}
+{123}{Va bene. Ecco roba di soldi.}{}{-4}{$$200}{130}{$$-200}
+{124}{Mi hai frainteso, non ho detto che te li avrei dati, idiota.}{}{5}{}{0}{fl 79 ,co}
+{125}{Io non dà a te, tizio scemo.}{}{-4}{}{0}{fl 79 ,co}
+{130}{Grazie per aver fatto il lavoro al posto nostro. Dovresti andare a parlare con Damian Maug in persona, vorrà scambiare due parole con la nostra nuova recluta. Sta a Boil Nord, al Bentley. Non puoi sbagliarti.}{Grazie per aver fatto il lavoro al posto nostro. Dovresti andare a parlare con Damian Maug in persona, vorrà scambiare due parole con la nostra nuova recluta. Sta a Boil Nord, al Bentley. Non puoi sbagliarti.}{}{}{}{ru2191}
+{139}{E:}{}{1}{}{0}{}
+{140}{Ti ho avvisato una volta, idiota. Ora dovrò darti una bella lezione.}{Ti ho avvisata una volta, sgualdrinella. Ora dovrò darti una bella lezione.}{}{}{}{}
+{141}{Calmati. Uno dei tuoi ragazzi mi ha detto di venire a parlare con te.}{}{5}{gf2169 1, lf4 0, lf10 0}{10}{lf4 1}
+{142}{Quel tizio laggiù. Lui dice parla di lavoro di soldi con te.}{}{-4}{gf2169 1, lf4 0, lf10 0}{10}{lf4 1}
+{143}{Aspetta, sono qui per unirmi a voi.}{}{5}{lf10 1}{255}{}
+{144}{Ma io qui per entrare in clan divertente!}{}{-4}{lf10 1}{255}{}
+{147}{Ti sbagli di grosso. Sono qui per picchiare TE.}{}{5}{}{0}{fl 79 ,co}
+{148}{Io accoppa te!}{}{-4}{}{0}{fl 79 ,co}
+{149}{Ti prego, non farmi del male.}{}{5}{}{0}{fl 152 ,co}
+{150}{Io non vuole male.}{}{-4}{}{0}{fl 152 ,co}
+{152}{Prendi le tue botte come un uomo, moccioso!}{Prendi le tue botte come una donna, mocciosa!}{}{}{}{}
+{162}{Com'è andata la visitina al signor Larrs?}{Com'è andata la visitina al signor Larrs?}{}{}{}{}
+{163}{Non riusciva a tirare fuori il denaro, così l'ho ucciso.}{}{5}{gf2170 1}{172}{qu1084 4}
+{164}{Ha pagato, dopo un po' di "persuasione". [Gli dai il denaro.]}{}{5}{gf2171 1, $$200}{182}{$$-200, qu1084 4}
+{165}{Io, ehm, non ho ancora fatto visita al nostro amico.}{}{5}{gf2170 0, gf2171 0}{192}{lf2 1, re-10}
+{166}{Niente soldi. Io ammazzato lui.}{}{-4}{gf2170 1}{172}{qu1084 4}
+{167}{Ecco soldi. [Gli dai il denaro.]}{}{-4}{gf2171 1, $$200}{182}{$$-200, qu1084 4}
+{168}{Io non visto tizio ancora.}{}{-4}{gf2170 0, gf2171 0}{192}{lf2 1, re-10}
+{169}{Non ho i suoi soldi con me.}{}{5}{}{210}{re -15, lf3 1}
+{170}{Io non ha soldi.}{}{-4}{}{210}{re -15, lf3 1}
+{172}{Devo dirtelo, ti avevo preso per un pivello incapace di sporcarsi le mani sul serio. A quanto pare mi sbagliavo, eh? Ecco le tue 25 monete. Dovresti andare a parlare con Damian Maug in persona, vorrà scambiare due parole con la nostra nuova recluta. Sta a Boil Nord, al Bentley. Non puoi sbagliarti.}{Devo dirtelo, ti avevo presa per una ragazzina incapace di sporcarsi le mani sul serio. A quanto pare mi sbagliavo, eh? Ecco le tue 25 monete. Dovresti andare a parlare con Damian Maug in persona, vorrà scambiare due parole con la nostra nuova recluta. Sta a Boil Nord, al Bentley. Non puoi sbagliarti.}{}{}{}{$$25, ru2191}
+{181}{E:}{}{1}{}{0}{}
+{182}{Temevo che avessi la mano troppo leggera per fare l'esattore come si deve, ma a quanto pare mi ero sbagliato su di te. Ecco le tue 25 monete. Dovresti andare a parlare con Damian Maug in persona, vorrà scambiare due parole con la nostra nuova recluta. Sta a Boil Nord, al Bentley. Non puoi sbagliarti.}{Temevo che avessi la mano troppo leggera per fare l'esattore come si deve, ma a quanto pare mi ero sbagliato su di te. Ecco le tue 25 monete. Dovresti andare a parlare con Damian Maug in persona, vorrà scambiare due parole con la nostra nuova recluta. Sta a Boil Nord, al Bentley. Non puoi sbagliarti.}{}{}{}{$$25, ru2191}
+{191}{E:}{}{1}{}{0}{}
+{192}{E allora cosa ci fai qui a scocciarmi? Se torni qui senza aver fatto il lavoro, ti ammazzo.}{E allora cosa ci fai qui a scocciarmi? Se torni qui senza aver fatto il lavoro, ti ammazzo.}{}{}{}{}
+{193}{Capisco. Buona giornata.}{}{5}{}{0}{lf3 1}
+{194}{Va bene.}{}{-4}{}{0}{lf3 1}
+{195}{Sono qui di nuovo per ficcarti un pugno in gola.}{}{5}{}{0}{fl 79 ,co, rp1004}
+{196}{Io qui per ammazza te, tizio scemo.}{}{-4}{}{0}{fl 79 ,co, rp1004}
+{200}{Non starmi a scocciare. Te l'ho già detto: se vuoi altro lavoro, parla con Milo.}{Non starmi a scocciare. Te l'ho già detto: se vuoi altro lavoro, parla con Milo.}{}{}{}{}
+{201}{La morte è fin troppo clemente per chi tradisce come te!}{La morte è fin troppo clemente per chi tradisce come te!}{}{}{}{}
+{202}{Qualsiasi membro della banda di Pollock è uomo morto per me!}{Qualsiasi membro della banda di Pollock è uomo morto per me!}{}{}{}{}
+{210}{[Ti afferra per il bavero.] La prossima volta che torni qui, vedi di avere i suoi soldi o il suo sangue sulle mani, altrimenti sei carne morta, chiaro?}{[Ti afferra per il bavero.] La prossima volta che torni qui, vedi di avere i suoi soldi o il suo sangue sulle mani, altrimenti sei carne morta, chiaro?}{}{}{}{}
+{211}{Capisco. Buona giornata.}{}{5}{}{0}{}
+{212}{Va bene.}{}{-4}{}{0}{}
+{213}{Il tuo sangue sta per finire sui muri.}{}{5}{}{0}{fl 79 ,co, rp1004}
+{214}{Tu muori.}{}{-4}{}{0}{fl 79 ,co, rp1004}
+{220}{Com'è andata la visitina al signor Larrs?}{Com'è andata la visitina al signor Larrs?}{}{}{}{}
+{221}{Non riusciva a tirare fuori il denaro, così l'ho ucciso.}{}{5}{gf2170 1}{172}{qu1084 4}
+{222}{Ha pagato, dopo un po' di "persuasione". [Gli dai il denaro.]}{}{5}{gf2171 1, $$200}{182}{$$-200, qu1084 4}
+{223}{Io, ehm, non ho ancora fatto visita al nostro amico.}{}{5}{}{0}{fl 235 ,co, rp1004}
+{224}{Niente soldi. Io ammazzato lui.}{}{-4}{gf2170 1}{172}{qu1084 4}
+{225}{Ecco soldi. [Gli dai il denaro.]}{}{-4}{gf2171 1, $$200}{182}{$$-200, qu1084 4}
+{226}{Io non visto tizio ancora.}{}{-4}{}{0}{fl 235 ,co, rp1004}
+{227}{Non ho i suoi soldi con me.}{}{5}{}{0}{fl 235 ,co, rp1004}
+{228}{Io non ha soldi.}{}{-4}{}{0}{fl 235 ,co, rp1004}
+{235}{Ti avevo avvisato prima, cane. Ora credo proprio che ti ammazzerò.}{Ti avevo avvisato prima, cane. Ora credo proprio che ti ammazzerò.}{}{}{}{}
+{245}{E allora sparisci, idiota. Se torni a seccarmi, ti conviene che sia per entrare nel clan. Altrimenti...}{E allora sparisci, idiota. Se torni a seccarmi, ti conviene che sia per entrare nel clan. Altrimenti...}{}{}{}{}
+{246}{Mi piace il vostro stile, signore. Tutto sommato vorrei unirmi a voi.}{}{5}{}{20}{}
+{247}{Mio cervello cambia. Io vuole entrare.}{}{-4}{}{20}{}
+{248}{Probabilmente sarà per farti leccare i miei stivali, idiota cerebroleso.}{}{5}{}{0}{fl 79 ,co, rp1004}
+{249}{Io ammazza te. Adesso.}{}{-4}{}{0}{fl 79 ,co, rp1004}
+{253}{Io va via.}{}{-4}{}{0}{lf10 1}
+{254}{Capisco. Allora me ne vado.}{}{5}{}{0}{lf10 1}
+{255}{Va bene, allora è un altro discorso. Ecco come stanno le cose: c'è questo tipo, Larrs, che è rimasto un po' indietro coi pagamenti. Qualcuno, ovvero tu, deve fare un salto dal vecchio Larrs e riscuotere le 200 monete che ci deve. Ti darò, diciamo, 25 monete per il disturbo.}{Va bene, allora è un altro discorso. Ecco come stanno le cose: c'è questo tipo, Larrs, che è rimasto un po' indietro coi pagamenti. Qualcuno, ovvero tu, deve fare un salto dal vecchio Larrs e riscuotere le 200 monete che ci deve. Ti darò, diciamo, 25 monete per il disturbo.}{}{}{}{qu1084 1}
+{256}{E se non ce li avesse?}{}{5}{}{30}{}
+{257}{E se lui non ce li ha?}{}{-4}{}{30}{}
+{260}{Ho già recuperato i tuoi soldi.}{}{5}{gf2171 1, $$200}{121}{}
+{261}{Io già preso tuoi soldi. Già.}{}{-4}{gf2171 1, $$200}{121}{}
+{262}{25 monete? Scordatelo.}{}{5}{}{80}{}
+{263}{Quello non basta.}{}{-4}{}{80}{}

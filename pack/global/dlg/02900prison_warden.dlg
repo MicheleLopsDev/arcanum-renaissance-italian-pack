@@ -1,0 +1,49 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{La prego, signore. Posso farle una domanda?}{}{5}{re-40}{10}{}
+{3}{Posso farle una domanda, signore?}{}{5}{re41}{31}{}
+{4}{Ehm... io chiede' quaccosa... pe' favo'e?}{}{-4}{re-40}{10}{}
+{5}{Ehm... io chiede' quaccosa?}{}{-4}{re41}{31}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Non voglio guai da queste parti, straniero. Ricordati solo che ti tengo d'occhio... Ora, che cosa vuoi?}{Non voglio guai da queste parti, straniero. Ricordati solo che ti tengo d'occhio... Ora, che cosa vuoi?}{}{}{}{}
+{11}{R:$0,1070-1080}{}{1}{}{46}{}
+{12}{C:}{}{1}{}{46}{}
+{13}{T:0, 1, 2, 3}{}{1}{}{46}{}
+{14}{Vorrei pagare la cauzione per Guido.}{}{5}{gf2679 1}{52}{}
+{15}{Vorrei pagare la cauzione per il signor Aymes.}{}{5}{gf2680 1}{62}{}
+{16}{Uh... io dà monete per Guiddo?}{}{-4}{gf2679 1}{52}{}
+{17}{Uh... io dà monete per signor Ayms?}{}{-4}{gf2680 1}{62}{}
+{18}{F:}{}{1}{}{0}{}
+{31}{Sì? Che cosa posso fare per voi, signore?}{Sì? Che cosa posso fare per voi, signora?}{}{}{}{}
+{32}{R:$0,1070-1080}{}{1}{}{46}{}
+{33}{C:}{}{1}{}{46}{}
+{34}{T:0, 1, 2, 3}{}{1}{}{46}{}
+{36}{Vorrei pagare la cauzione per Guido.}{}{5}{gf2678 0, gf2679 1}{52}{}
+{37}{Vorrei pagare la cauzione per il signor Aymes.}{}{5}{gf2677 0, gf2680 1}{62}{}
+{38}{Uh... io dà monete per Guiddo?}{}{-4}{gf2678 0, gf2679 1}{52}{}
+{39}{Uh... io dà monete per signor Ayms?}{}{-4}{gf2677 0, gf2680 1}{62}{}
+{40}{F:}{}{1}{}{0}{}
+{46}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{47}{R:$0,1070-1080}{}{1}{}{46}{}
+{48}{C:}{}{1}{}{46}{}
+{49}{T:0, 1, 2, 3}{}{1}{}{46}{}
+{51}{No, grazie. Buongiorno.}{}{1}{}{0}{}
+{52}{Quel ladro? È dentro per furto minore... la cauzione è di 500 monete. Vuoi davvero pagarla?}{Quel ladro? È dentro per furto minore... la cauzione è di 500 monete. Vuoi davvero pagarla?}{}{}{}{}
+{53}{Sì, lo sono.}{}{5}{$$500}{57}{}
+{54}{Beh... forse dovrei pensarci su.}{}{5}{$$-499}{0}{}
+{55}{Uh... sì.}{}{-4}{$$500}{57}{}
+{56}{Uh... io ci pensa.}{}{-4}{$$-499}{0}{}
+{57}{Beh, immagino che il denaro non abbia alcuna importanza per te. Non so cosa ti abbia raccontato, ma non ti restituirà "mai" i soldi, amico.}{Beh, immagino che il denaro non abbia alcuna importanza per te. Non so cosa ti abbia raccontato, ma non ti restituirà "mai" i soldi, signora.}{}{}{}{}
+{58}{Ecco il denaro.}{}{5}{}{-2}{$$-500, gf2678 1}
+{59}{Ecco monete}{}{-4}{}{-2}{$$-500, gf2678 1}
+{60}{F:}{}{1}{}{0}{}
+{61}{[Urla verso la cella di Guido.] Ehi Guido... non so che razza di trucco stai cercando di combinare, ma questo tizio ha appena pagato la tua cauzione! Sei libero di andartene. Che non ti riveda più qui dentro!}{[Urla verso la cella di Guido.] Ehi Guido... non so che razza di trucco stai cercando di combinare, ma questa signora ha appena pagato la tua cauzione! Sei libero di andartene. Che non ti riveda più qui dentro!}{}{}{}{}
+{62}{Quel manigoldo? È dentro per aver aggredito uno dei marinai giù al bar... la cauzione è di 500 monete. Vuoi davvero pagarla?}{Quel manigoldo? È dentro per aver aggredito uno dei marinai giù al bar... la cauzione è di 500 monete. Vuoi davvero pagarla?}{}{}{}{}
+{63}{Sì, lo sono.}{}{5}{$$500}{67}{}
+{64}{Beh... forse dovrei pensarci su.}{}{5}{$$-499}{0}{}
+{65}{Uh... sì.}{}{-4}{$$500}{67}{}
+{66}{Uh... io ci pensa.}{}{-4}{$$-499}{0}{}
+{67}{Beh, immagino che il denaro non abbia alcuna importanza per te. Non so cosa ti abbia raccontato, ma non ti restituirà "mai" i soldi, amico.}{Beh, immagino che il denaro non abbia alcuna importanza per te. Non so cosa ti abbia raccontato, ma non ti restituirà "mai" i soldi, signora.}{}{}{}{}
+{68}{Ecco il denaro.}{}{5}{}{-7}{$$-500, gf2677 1}
+{69}{Ecco monete}{}{-4}{}{-7}{$$-500, gf2677 1}
+{70}{F:}{}{1}{}{0}{}
+{71}{[Urla verso la cella di Jerrold.] Ehi Jerrold... non so che razza di trucco stai cercando di combinare, ma questo tizio ha appena pagato la tua cauzione! Sei libero di andartene. Che non ti riveda più qui dentro!}{[Urla verso la cella di Jerrold.] Ehi Jerrold... non so che razza di trucco stai cercando di combinare, ma questa signora ha appena pagato la tua cauzione! Sei libero di andartene. Che non ti riveda più qui dentro!}{}{}{}{}

@@ -1,0 +1,209 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Un piacere, signora. Posso chiedervi chi siete?}{}{5}{lf1 0}{10}{lf1 1}
+{3}{Salve, signora Misk. Avete un momento?}{}{5}{lf1 1}{20}{}
+{4}{Ciao signora! Tu chi?}{}{-4}{lf1 0}{10}{lf1 1}
+{5}{Ciao signora Misk! Io ha domande!}{}{-4}{lf1 1}{20}{}
+{6}{E:}{}{1}{}{0}{}
+{10}{[La giovane donna davanti a te indossa un abito blu scuro, con un cappellino e un velo. È di una bellezza straordinaria: i capelli sono di un'intensa tonalità ambrata, gli occhi azzurro ghiaccio ma un po' gonfi e arrossati... deduci che abbia pianto.] Sono Lillian Misk, moglie del fu Victor Misk.}{[La giovane donna davanti a te indossa un abito blu scuro, con un cappellino e un velo. È di una bellezza straordinaria: i capelli sono di un'intensa tonalità ambrata, gli occhi azzurro ghiaccio ma un po' gonfi e arrossati... deduci che abbia pianto.] Sono Lillian Misk, moglie del fu Victor Misk.}{}{}{}{gf2521 1}
+{11}{Il FU signor Misk? È morto?}{}{5}{}{15}{}
+{12}{Uh? Misk morto?}{}{-4}{}{15}{}
+{15}{Sì... è venuto a mancare di recente... lo abbiamo sepolto nemmeno quattro giorni fa.}{Sì... è venuto a mancare di recente... lo abbiamo sepolto nemmeno quattro giorni fa.}{}{}{}{qu1048 4}
+{16}{Sono davvero spiacente per la vostra perdita, signora. Avete un momento?}{}{5}{}{20}{}
+{17}{Ummm... ehh... fare domande?}{}{-4}{}{20}{}
+{20}{Certamente...}{Certamente...}{}{}{}{}
+{21}{Vorrei parlarvi di quel libro nella teca...}{}{5}{lf14 0, gf2653 1, lf15 0}{227}{}
+{22}{Uh... cos'è quel libro in scatola laggiù?}{}{-4}{lf14 0, gf2653 1, lf15 0}{227}{}
+{23}{Vorrei parlarvi de "Il Libro della Verità di Durin"...}{}{5}{lf14 0, gf2653 1, lf15 1}{207}{}
+{24}{Io deve parlare con te di "Dente di Der-un!"}{}{-4}{lf14 0, gf2653 1, lf15 1}{207}{}
+{25}{Potrei farvi qualche domanda su Victor?}{}{5}{lf4 0}{38}{}
+{26}{Fare domande su Vik-ter-r Mis-sk..?}{}{-4}{lf4 0}{38}{}
+{27}{Potrei chiedervi qualcosa riguardo a "Orrore tra gli Elfi Oscuri"?}{}{5}{lf4 0}{50}{}
+{28}{Uh... io serve sapere di libro di Elfo Cattivo...}{}{-4}{lf4 0}{50}{}
+{29}{Cosa sai di Roseborough o del suo negozio di souvenir?}{}{5}{ru2002, lf4 0}{164}{lf4 1}
+{30}{Cosa tu sai di Ro-os-b-o-ro?}{}{-4}{ru2002, lf4 0}{164}{lf4 1}
+{31}{Dev'essere un momento di grande solitudine... forse potrei, ehm, confortarla...}{}{5}{lf4 1, ch 18, qu1052 4, lf16 0}{174}{lf16 1}
+{32}{Dev'essere un momento di grande solitudine... forse potrei, ehm, confortarla...}{}{5}{lf4 1, ch -17, qu1052 4, lf16 0}{171}{lf16 1}
+{33}{Ho scoperto chi ha venduto le informazioni su Victor...}{}{5}{ru2194, lf12 0}{195}{lf12 1}
+{34}{E:}{}{1}{}{0}{}
+{38}{Cosa vorresti sapere su di lui?}{Cosa vorresti sapere su di lui?}{}{}{}{}
+{39}{Che cosa gli è successo?}{}{5}{lf2 0}{59}{lf2 1}
+{40}{Che successo a Vik-tor...?}{}{-4}{lf2 0}{59}{lf2 1}
+{41}{Che genere di deliri aveva?}{}{5}{lf2 1}{84}{}
+{42}{De-l-iri? Quali de-l-ir-i?}{}{-4}{lf2 1}{84}{}
+{43}{Che cosa è successo a suo padre?}{}{5}{lf2 1}{121}{}
+{44}{E papà-à di Vik-tor?}{}{-4}{lf2 1}{121}{}
+{45}{Dov'è sepolto Victor?}{}{5}{lf3 1}{137}{}
+{46}{Dove Vik-tor sepolto?}{}{-4}{lf3 1}{137}{}
+{47}{E:}{}{1}{}{0}{}
+{50}{Che cosa desidera sapere sul libro?}{Che cosa desidera sapere sul libro?}{}{}{}{}
+{51}{Ne possedete ancora una copia?}{}{5}{}{113}{}
+{52}{Tu hai libro di Elfo Cattivo?}{}{-4}{}{113}{}
+{53}{Come si è sparsa la voce che Victor possedesse ancora una copia...?}{}{5}{qb1052 1}{96}{}
+{54}{E:}{}{1}{}{0}{}
+{59}{È annegato... [Le lacrime le riempiono gli occhi.] L'hanno trovato giù al porto, trascinato a riva dalle onde. Non lo vedevamo da giorni, ma era stato... in quel modo... negli ultimi mesi...}{È annegato... [Le lacrime le riempiono gli occhi.] L'hanno trovato giù al porto, trascinato a riva dalle onde. Non lo vedevamo da giorni, ma era stato... in quel modo... negli ultimi mesi...}{}{}{}{}
+{60}{Cosa intende dire con 'in quel modo'?}{}{5}{}{66}{}
+{61}{Cosa intendi? Lui andato matto?}{}{-4}{}{66}{}
+{62}{Si ricomponga, donna!}{}{5}{}{155}{}
+{63}{E:}{}{1}{}{0}{}
+{66}{Victor divenne... [singhiozza] instabile... negli ultimi mesi della sua vita. Cominciò ad avere deliri, frequenti attacchi d'ansia... da quando pubblicarono quel libro maledetto...}{Victor divenne... [singhiozza] instabile... negli ultimi mesi della sua vita. Cominciò ad avere deliri, frequenti attacchi d'ansia... da quando pubblicarono quel libro maledetto...}{}{}{}{}
+{67}{Intende "La maledizione di T'sen-Ang" di Kendrick Wales?}{}{5}{}{74}{}
+{68}{Intendi libro su libro di Elfo Cattivo?}{}{-4}{}{74}{}
+{74}{Sì... una volta che il libro uscì qui a Caladon, si convinse che sarebbe stato la prossima vittima di quella cosiddetta maledizione. Cercai di confortarlo, di dirgli che erano solo congetture di un autore, ma non voleva ascoltare. Ripeteva: "Hanno preso il mio vecchio padre, e ora stanno venendo a prendere me..." Lo seppellimmo un mese dopo...}{Sì... una volta che il libro uscì qui a Caladon, si convinse che sarebbe stato la prossima vittima di quella cosiddetta maledizione. Cercai di confortarlo, di dirgli che erano solo congetture di un autore, ma non voleva ascoltare. Ripeteva: "Hanno preso il mio vecchio padre, e ora stanno venendo a prendere me..."}{}{}{}{ru 2091, lf3 1}
+{75}{Dov'è stato il funerale?}{}{5}{}{137}{}
+{76}{Dove lui sotto terra?}{}{-4}{}{137}{}
+{77}{Qualche altra domanda su Victor?}{}{5}{}{38}{}
+{78}{Altre domande su Vik-tor}{}{-4}{}{38}{}
+{79}{Qualche altra domanda sul libro?}{}{5}{}{50}{}
+{80}{Altre domande su libro!}{}{-4}{}{50}{}
+{81}{E:}{}{1}{}{0}{}
+{84}{Diceva che la gente lo seguiva... che figure incappucciate e ammantate apparivano tutt'intorno a lui, fissandolo, osservandolo. Diceva che gli si avvicinavano, pretendendo il libro e minacciando cose orribili se non glielo avesse consegnato. Quasi esattamente ciò che era stato descritto accadere ai precedenti proprietari del libro...}{Diceva che la gente lo seguiva... che figure incappucciate e ammantate apparivano tutt'intorno a lui, fissandolo, osservandolo. Diceva che gli si avvicinavano, pretendendo il libro e minacciando cose orribili se non glielo avesse consegnato. Quasi esattamente ciò che era stato descritto accadere ai precedenti proprietari del libro...}{}{}{}{}
+{85}{E voi non avete mai visto nulla di tutto ciò?}{}{5}{}{88}{}
+{86}{Anche tu visto gente paurosa?}{}{-4}{}{88}{}
+{88}{No... credo che tutte quelle storie abbiano fatto impazzire il mio povero Victor. Certo, ci fu un numero spropositato di collezionisti che vennero a bussare quando scoprirono che aveva ancora una copia del libro... ma erano tutti cortesi e professionali. Non c'era un solo malintenzionato tra loro...}{No... credo che tutte quelle storie abbiano fatto impazzire il mio povero Victor. Certo, ci fu un numero spropositato di collezionisti che vennero a bussare quando scoprirono che aveva ancora una copia del libro... ma erano tutti cortesi e professionali. Non c'era un solo malintenzionato tra loro...}{}{}{}{}
+{89}{Qualche altra domanda su Victor?}{}{5}{}{38}{}
+{90}{Altre domande su Vik-tor}{}{-4}{}{38}{}
+{91}{Qualche altra domanda sul libro?}{}{5}{}{50}{}
+{92}{Altre domande su libro!}{}{-4}{}{50}{}
+{93}{E:}{}{1}{}{0}{}
+{96}{[Con rabbia negli occhi.] Non lo so! Lo avevamo tenuto segreto per così tanto tempo... lo sapevamo solo io e Victor, oltre ad alcuni dei nostri servitori... ma nessuno di loro avrebbe mai detto nulla... sono come una famiglia per noi, e li abbiamo sempre trattati così bene...}{[Con rabbia negli occhi.] Non lo so! Lo avevamo tenuto segreto per così tanto tempo... lo sapevamo solo io e Victor, oltre ad alcuni dei nostri servitori... ma nessuno di loro avrebbe mai detto nulla... sono come una famiglia per noi, e li abbiamo sempre trattati così bene...}{}{}{}{ru 2093}
+{97}{Forse il signor Wales ha pagato profumatamente uno di loro per avere l'informazione...?}{}{5}{}{100}{}
+{100}{Sì, sì, lo so. E glielo abbiamo chiesto a tutti, ma ognuno di loro ha negato qualsiasi complicità nella faccenda. Io mi fido di tutti loro... e del resto non ho prove del contrario. Immagino che sarei grata se qualcuno indagasse sulla questione...}{Sì, sì, lo so. E glielo abbiamo chiesto a tutti, ma ognuno di loro ha negato qualsiasi complicità nella faccenda. Io mi fido di tutti loro... e del resto non ho prove del contrario. Immagino che sarei grata se qualcuno indagasse sulla questione...}{}{}{}{qu1052 1}
+{101}{Avrei l'onore di offrire i miei servigi...}{}{5}{qb1052 1}{105}{qu1052 2}
+{102}{Forse... ci rifletterò sopra...}{}{5}{qb1052 1}{105}{}
+{103}{K:}{}{1}{}{20}{}
+{104}{E:}{}{1}{}{0}{}
+{105}{Qualsiasi aiuto sarà apprezzato. I domestici sono in giro per la casa... parlate pure con loro...}{Qualsiasi aiuto sarà apprezzato. I domestici sono in giro per la casa... parlate pure con loro...}{}{}{}{}
+{106}{Forse lo farò. Qualche altra domanda su Victor?}{}{5}{}{38}{}
+{107}{Altre domande su Vik-tor}{}{-4}{}{38}{}
+{108}{Qualche altra domanda sul libro?}{}{5}{}{50}{}
+{109}{Altre domande su libro!}{}{-4}{}{50}{}
+{110}{E:}{}{1}{}{0}{}
+{113}{No... fino alle ultime due settimane, Victor lo portava sempre con sé. Poi un giorno tornò a casa e ci disse di averlo nascosto "in un posto che solo lui e il suo vecchio padre conoscevano". Lo trovammo tutti molto strano, ma ormai c'era ben poco in Victor che non lo fosse.}{No... fino alle ultime due settimane, Victor lo portava sempre con sé. Poi un giorno tornò a casa e ci disse di averlo nascosto "in un posto che solo lui e il suo vecchio padre conoscevano". Lo trovammo tutti molto strano, ma ormai c'era ben poco in Victor che non lo fosse.}{}{}{}{}
+{114}{Qualche altra domanda su Victor?}{}{5}{}{38}{}
+{115}{Altre domande su Vik-tor}{}{-4}{}{38}{}
+{116}{Qualche altra domanda sul libro?}{}{5}{}{50}{}
+{117}{Altre domande su libro!}{}{-4}{}{50}{}
+{118}{E:}{}{1}{}{0}{}
+{121}{Il padre di Victor, Phillip Misk, era un avido collezionista di libri... un tempo possedeva la collezione più grande di tutta Caladon. Morì in un incendio... si dedusse che si fosse addormentato nel suo studio mentre fumava un sigaro... qualcosa prese fuoco e lui rimase ucciso tra le fiamme. Gran parte della sua collezione andò perduta nell'incendio...}{Il padre di Victor, Phillip Misk, era un avido collezionista di libri... un tempo possedeva la collezione più grande di tutta Caladon. Morì in un incendio... si dedusse che si fosse addormentato nel suo studio mentre fumava un sigaro... qualcosa prese fuoco e lui rimase ucciso tra le fiamme. Gran parte della sua collezione andò perduta nell'incendio...}{}{}{}{}
+{122}{Ma non "Orrore tra gli Elfi Oscuri"...}{}{5}{}{125}{}
+{123}{Ma no libro Elfi Cattivi?}{}{-4}{}{125}{}
+{125}{No... ma Victor non lo trovò per molti anni... era rimasto nascosto in un vecchio baule nella soffitta della nostra casa estiva. Sembra che la paranoia di Victor fosse un tratto ereditario...}{No... ma Victor non lo trovò per molti anni... era rimasto nascosto in un vecchio baule nella soffitta della nostra casa estiva. Sembra che la paranoia di Victor fosse un tratto ereditario...}{}{}{}{}
+{126}{Non vi sembra strano che siano morti entrambi in circostanze piuttosto misteriose...?}{}{5}{}{129}{}
+{127}{Uh... tutti e due uccisi! Davvero strano!}{}{-4}{}{129}{}
+{129}{Non condivido questa opinione, signore. [Di nuovo le lacrime.] Non sono una donna superstiziosa. Il mio Victor mi manca più di ogni altra cosa, ma non do credito a simili sciocchezze. Sia Victor che suo padre sono stati vittime del caso e delle circostanze. Non voglio sentirne parlare oltre.}{Non condivido questa opinione, signora. [Di nuovo le lacrime.] Non sono una donna superstiziosa. Il mio Victor mi manca più di ogni altra cosa, ma non do credito a simili sciocchezze. Sia Victor che suo padre sono stati vittime del caso e delle circostanze. Non voglio sentirne parlare oltre.}{}{}{}{}
+{130}{Qualche altra domanda su Victor?}{}{5}{}{38}{}
+{131}{Altre domande su Vik-tor}{}{-4}{}{38}{}
+{132}{Qualche altra domanda sul libro?}{}{5}{}{50}{}
+{133}{Altre domande su libro!}{}{-4}{}{50}{}
+{134}{E:}{}{1}{}{0}{}
+{137}{Al cimitero di Caladon. È a nord-ovest da qui, vicino al Tempio Panarii...}{Al cimitero di Caladon. È a nord-ovest da qui, vicino al Tempio Panarii...}{}{}{}{gf2006 1, ru 2092}
+{138}{C'era qualcuno di strano al funerale?}{}{5}{}{147}{}
+{139}{Chi a funerale? Gente strana?}{}{-4}{}{147}{}
+{140}{Qualche altra domanda su Victor?}{}{5}{}{38}{}
+{141}{Altre domande su Vik-tor}{}{-4}{}{38}{}
+{142}{Qualche altra domanda sul libro?}{}{5}{}{50}{}
+{143}{Altre domande su libro!}{}{-4}{}{50}{}
+{144}{E:}{}{1}{}{0}{}
+{147}{Non che io ricordi. C'erano alcuni nostri amici, la servitù e qualche parente.}{Non che io ricordi. C'erano alcuni nostri amici, la servitù e qualche parente.}{}{}{}{}
+{148}{Qualche altra domanda su Victor?}{}{5}{}{38}{}
+{149}{Altre domande su Vik-tor}{}{-4}{}{38}{}
+{150}{Qualche altra domanda sul libro?}{}{5}{}{50}{}
+{151}{Altre domande su libro!}{}{-4}{}{50}{}
+{152}{E:}{}{1}{}{0}{}
+{155}{Come? Ho appena perso mio marito per colpa della follia! È forse senza cuore, signore?}{Come? Ho appena perso mio marito per colpa della follia! È forse senza cuore, signora?}{}{}{}{}
+{156}{Senza dubbio la sua pazzia è stata colpa vostra...}{}{5}{}{}{lf5 1, fl 161}
+{157}{Mi dispiace molto... Qualche altra domanda su Victor?}{}{5}{}{38}{}
+{158}{Mi dispiace molto... Qualche altra domanda sul libro?}{}{5}{}{50}{}
+{159}{E:}{}{1}{}{0}{}
+{161}{Come osate! Io amavo Victor! Potete pure trovare l'uscita da solo, signore! Non voglio più avere nulla a che fare con voi!}{Come osate! Io amavo Victor! Potete pure trovare l'uscita da sola, signora! Non voglio più avere nulla a che fare con voi!}{}{}{}{}
+{164}{Roseborough? Ci sono stata una volta sola... io e Victor ci andammo a visitare la tomba di suo padre. Non ci sono mai più tornata. Una cittadina piccola, piuttosto noiosa. Ecco, le mostro dov'è...}{Roseborough? Ci sono stata una volta sola... io e Victor ci andammo a visitare la tomba di suo padre. Non ci sono mai più tornata. Una cittadina piccola, piuttosto noiosa. Ecco, le mostro dov'è...}{}{}{}{ru 2094, mm 13, ss 13}
+{165}{Capisco. Grazie per il vostro aiuto, signora...}{}{5}{}{}{fl 168}
+{166}{Uh... va bene. Ciao, signora Misk!}{}{-4}{}{}{fl 168}
+{168}{Grazie, signore. E buona fortuna per i suoi viaggi...}{Grazie, signora. E buona fortuna per i suoi viaggi...}{}{}{}{}
+{171}{[Ti guarda con aria astuta.] Mi scusi, signore. Sarò anche giovane, ma conosco bene i modi degli uomini malvagi. Bel tentativo, ma sono una donna in lutto...}{[Ti guarda, un po' sorpresa.] Mi scusi, signora. Non voglio offenderla, ma sono in lutto. E devo ammettere che non sarebbe la mia solita... preferenza.}{}{}{}{}
+{172}{Capisco. Allora mi congedo da voi...}{}{5}{}{0}{lf6 1}
+{174}{[Ti guarda, riflettendo. Poi, tendendoti una mano...] Sì, è stato... estenuante. Forse potremmo trovare qualcosa per distrarmi da tutto questo...}{[Ti guarda con gli occhi sgranati, poi riflette. Quindi, tendendoti una mano...] Sì, è stato... estenuante. Forse qualcosa di... nuovo... potrebbe distrarmi da tutto questo...}{}{}{}{}
+{175}{Troveremo senz'altro una soluzione...}{}{5}{}{-12}{}
+{180}{[Si sporge verso di te, baciandoti dolcemente sulla guancia.] Sei stato un grande... 'conforto' per me, @PCNAME@. Forse quando la tua impresa sarà finita, potresti tornare da me? Non porterò il lutto per sempre... (ti guarda, in attesa...)}{[Si sporge verso di te, baciandoti dolcemente sulla guancia.] Sei stata un grande... 'conforto' per me. Ricorderò il tempo trascorso insieme... con affetto...}{}{}{}{}
+{181}{Anch'io, signora... buona giornata.}{0}{5}{}{}{lf7 1}
+{182}{Potrei proprio farlo, Lillian. Buona giornata a voi...}{1}{5}{}{}{lf 8 1, fl 185}
+{183}{Ne dubito. Ho una lunga lista di altre persone che richiedono la mia attenzione...}{1}{5}{}{}{lf9 1, fl 187}
+{185}{Attendo con ansia il vostro ritorno, @PCNAME@...}{Attendo con ansia il vostro ritorno, @PCNAME@...}{}{}{}{}
+{187}{Canaglia! Stia lontano da me! Spero di non rivederla mai più!}{Canaglia! Stia lontano da me! Spero di non rivederla mai più!}{}{}{}{}
+{189}{Mi hai... insegnato molte cose, @PCNAME@. Non ti dimenticherò mai...}{Mi hai... insegnato molte cose, @PCNAME@. Non ti dimenticherò mai...}{}{}{}{}
+{191}{Buona giornata a voi, signore.}{Buona giornata a voi, signora.}{}{}{}{}
+{193}{Sono davvero spiacente, ma stiamo affrontando delle... difficoltà... in famiglia. Non ho tempo per parlare adesso...}{Sono davvero spiacente, ma stiamo affrontando delle... difficoltà... in famiglia. Non ho tempo per parlare adesso...}{}{}{}{}
+{195}{Davvero? Chi era?}{Davvero? Chi era?}{}{}{}{}
+{196}{Chi altri? È stato il maggiordomo... [Raccontale la storia.]}{}{5}{}{199}{}
+{199}{Capisco. [C'è una grande tristezza nei suoi occhi.] Beh, suppongo che non si conosca mai davvero la gente. Nemmeno le persone più vicine. Forse c'era una qualche giustizia nella sua morte prematura. Grazie per il vostro aiuto, signore...}{Capisco. [C'è una grande tristezza nei suoi occhi.] Beh, suppongo che non si conosca mai davvero la gente. Nemmeno le persone più vicine. Forse c'era una qualche giustizia nella sua morte prematura. Grazie per il vostro aiuto, signora...}{}{}{}{qu1052 4}
+{200}{È un piacere. Qualche altra domanda, se non le dispiace...}{}{5}{gf2522 1}{20}{}
+{201}{Cosa intende con la sua 'morte prematura'?}{}{5}{gf2522 0}{204}{}
+{202}{E:}{}{1}{}{0}{}
+{204}{Non ne avete sentito parlare? È stato trovato in casa sua qualche giorno fa, con un coltello piantato nel cuore. Forse c'era davvero qualcosa di vero in quella maledizione, dopotutto. Ebbene, vi ringrazio per il vostro aiuto nella faccenda, signore...}{Non ne avete sentito parlare? È stato trovato in casa sua qualche giorno fa, con un coltello piantato nel cuore. Forse c'era davvero qualcosa di vero in quella maledizione, dopotutto. Ebbene, vi ringrazio per il vostro aiuto nella faccenda, signora...}{}{}{}{}
+{205}{È un piacere. Qualche altra domanda, se non le dispiace...}{}{5}{}{20}{}
+{206}{E:}{}{1}{}{0}{}
+{207}{"Il Libro della Verità di Durin"? Di cosa desiderate parlare?}{"Il Libro della Verità di Durin"? Di cosa desiderate parlare?}{}{}{}{}
+{208}{Capisco. È in vendita?}{}{5}{ru -2215}{237}{}
+{209}{Uh... io posso conprare libro da te?}{}{-4}{ru -2215}{237}{}
+{210}{Ho bisogno di quel libro. C'è un modo in cui possa procurarmelo?}{}{5}{ru 2215, lf8 0, lf9 0, lf10 0, lf11 0}{242}{}
+{211}{Serve a me! Serve a me!}{}{-4}{ru 2215, lf8 0, lf9 0, lf10 0, lf11 0}{242}{}
+{212}{Sono qui con il denaro che abbiamo concordato, signora...}{}{5}{lf8 1, $$2000}{298}{$$-2000}
+{215}{Non ho ancora le 2000 monete d'oro per il libro, signora...}{}{5}{lf8 1, $$-1999}{288}{}
+{216}{Sono qui con il denaro che abbiamo concordato, signora...}{}{5}{lf9 1, $$1750}{298}{$$-1750}
+{217}{Non ho ancora le 1750 monete d'oro per il libro, signora...}{}{5}{lf9 1, $$-1749}{288}{}
+{218}{Sono qui con il denaro che abbiamo concordato, signora...}{}{5}{lf10 1, $$1500}{298}{$$-1500}
+{219}{Non ho ancora le 1500 monete d'oro per il libro, signora...}{}{5}{lf10 1, $$-1499}{288}{}
+{220}{Sono qui con il denaro che abbiamo concordato, signora...}{}{5}{lf11 1, $$1250}{298}{$$-1250}
+{221}{Non ho ancora le 1250 monete d'oro per il libro, signora...}{}{5}{lf11 1, $$-1249}{288}{}
+{222}{Io porta soldi per libro!}{}{-4}{$$2000, lf13 1}{298}{$$-2000}
+{223}{Io non avere ancora 2000 oro per libro, signora...}{}{-4}{$$-1999, lf13 1}{288}{}
+{224}{K:}{}{1}{}{20}{}
+{225}{E:}{}{1}{}{0}{}
+{227}{Oh, quello si chiama il "Libro della Verità di Durin", un antico tomo nanico, credo. Era uno dei beni più preziosi di Victor... [Singhiozza leggermente, tamponandosi l'angolo dell'occhio con un fazzoletto.]}{Oh, quello si chiama il "Libro della Verità di Durin", un antico tomo nanico, credo. Era uno dei beni più preziosi di Victor... [Singhiozza leggermente, tamponandosi l'angolo dell'occhio con un fazzoletto.]}{}{}{}{lf15 1}
+{228}{Capisco. È in vendita?}{}{5}{ru -2215}{237}{}
+{229}{Uh... io posso conprare libro da te?}{}{-4}{ru -2215}{237}{}
+{230}{Ho bisogno di quel libro. C'è un modo in cui possa procurarmelo?}{}{5}{ru 2215}{242}{}
+{231}{Serve a me! Serve a me!}{}{-4}{ru 2215}{242}{}
+{232}{K:}{}{1}{}{20}{}
+{233}{E:}{}{1}{}{0}{}
+{237}{No, temo di no. Lo tengo qui... per valore affettivo...}{No, temo di no. Lo tengo qui... per valore affettivo...}{}{}{}{}
+{238}{K:}{}{1}{}{20}{}
+{239}{E:}{}{1}{}{0}{}
+{242}{Per quale motivo dovrebbe avere bisogno proprio di quel libro?}{Per quale motivo dovrebbe avere bisogno proprio di quel libro?}{}{}{}{}
+{243}{Vede, sto cercando il Clan del Ferro... [Raccontale la storia.]}{}{5}{}{252}{}
+{244}{Io deve trovare Klan del Fero! [Le raccontate la storia.]}{}{-4}{}{252}{}
+{245}{K:}{}{1}{}{20}{}
+{246}{E:}{}{1}{}{0}{}
+{252}{Mmmh. Una ricerca interessante, amico mio. Forse potrei essere interessata a venderlo, dopotutto. Vi interessa comprarlo?}{Mmmh. Una ricerca interessante, amico mio. Forse potrei essere interessata a venderlo, dopotutto. Vi interessa comprarlo?}{}{}{}{}
+{253}{Certamente. A che prezzo stava pensando?}{}{5}{}{258}{}
+{254}{Sì! Quanto costa?}{}{-4}{}{258}{}
+{255}{Comprare? Signora! Questo è un cimelio culturale! Non avete alcun pudore?}{}{5}{}{278}{}
+{256}{Uh... io no vuole comprare! Tu dà me libro!}{}{-4}{}{278}{}
+{257}{E:}{}{1}{}{0}{}
+{258}{Perché non fissiamo il prezzo a 2000 monete d'oro? Un prezzo più che onesto, considerando il suo valore...}{Perché non fissiamo il prezzo a 2000 monete d'oro? Un prezzo più che onesto, considerando il suo valore...}{}{}{}{}
+{259}{Affare fatto. [Le date il denaro.]}{}{5}{ha -6, $$2000}{298}{$$-2000}
+{260}{Fatto.}{}{5}{ha -6, $$-1999}{288}{lf8 1}
+{261}{Pensavo piuttosto a qualcosa intorno a 1750... [Le date il denaro.]}{}{5}{ha 7, ha -10, $$1750}{298}{$$-1750}
+{262}{Pensavo piuttosto a qualcosa intorno a 1750...}{}{5}{ha 7, ha -10, $$-1749}{288}{lf9 1}
+{263}{Perché non facciamo 1500... [Dalle il denaro.]}{}{5}{ha 11, ha -14, $$1500}{298}{$$-1500}
+{264}{Perché non facciamo 1500...}{}{5}{ha 11, ha -14, $$-1499}{288}{lf10 1}
+{265}{Forse 1250 è un prezzo più ragionevole... [Dalle il denaro.]}{}{5}{ha 15, $$1250}{298}{$$-1250}
+{266}{Forse 1250 è un prezzo più ragionevole.}{}{5}{ha 15, $$-1249}{288}{lf11 1}
+{267}{Va bene! [Dalle il denaro.]}{}{-4}{$$2000}{298}{$$-2000}
+{268}{Capito!}{}{-4}{$$-1999}{288}{lf13 1}
+{269}{Non credo che questo prezzo mi piaccia affatto, signora...}{}{5}{}{278}{}
+{270}{A me no piace!}{}{-4}{}{278}{}
+{271}{E:}{}{1}{}{0}{}
+{278}{[Ti lancia uno sguardo calcolatore.] Gli affari sono affari, amico mio. E non pensare di ottenere il libro con altri mezzi... quella bacheca ha un meccanismo di chiusura alquanto sgradevole. Quindi, prende il libro o no? Ora il prezzo per lei è 2000, prendere o lasciare.}{[Ti lancia uno sguardo calcolatore.] Gli affari sono affari, amico mio. E non pensare di ottenere il libro con altri mezzi... quella bacheca ha un meccanismo di chiusura alquanto sgradevole. Quindi, prende il libro o no? Ora il prezzo per lei è 2000, prendere o lasciare.}{}{}{}{lf8 1}
+{279}{Affare fatto. [Le date il denaro.]}{}{5}{$$2000}{298}{$$-2000}
+{280}{Fatto.}{}{5}{$$-1999}{288}{}
+{281}{Va bene! [Dalle il denaro.]}{}{-4}{$$2000}{298}{$$-2000}
+{282}{Capito!}{}{-4}{$$-1999}{288}{lf13 1}
+{283}{K:}{}{1}{}{20}{}
+{284}{E:}{}{1}{}{0}{}
+{288}{Vedo che non sembrate avere il denaro, amico mio. Tornate quando lo avrete...}{Vedo che non sembrate avere il denaro, amico mio. Tornate quando lo avrete...}{}{}{}{}
+{289}{K:}{}{1}{}{20}{}
+{290}{E:}{}{1}{}{0}{}
+{298}{La ringrazio. Ecco la chiave della bacheca. Prenda pure il libro con comodo.}{La ringrazio. Ecco la chiave della bacheca. Prenda pure il libro con comodo.}{}{}{}{in -4422, lf14 1}
+{299}{K:}{}{1}{}{20}{}
+{300}{E:}{}{1}{}{0}{}

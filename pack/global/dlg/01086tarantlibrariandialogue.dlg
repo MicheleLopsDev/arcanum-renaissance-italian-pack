@@ -1,0 +1,240 @@
+{1}{Mi perdoni, signore, ma possiede una tessera d'iscrizione?}{Mi perdoni, signora, ma possiede una tessera d'iscrizione?}{}{}{}{}
+{2}{Purtroppo no.}{}{5}{}{115}{}
+{3}{Iscrizione? Un'iscrizione a cosa?}{}{5}{}{115}{}
+{4}{Dove mi trovo?}{}{5}{}{169}{}
+{5}{Avete "T'sen-Ang: Orrore tra gli Elfi Oscuri"?}{}{5}{lf12 0,qa1022 1}{94}{lf12 1}
+{6}{ehm.......Salve.}{}{-4}{lf13 0}{204}{}
+{7}{Dove io sta?}{}{-4}{lf13 1}{202}{}
+{8}{uff.....libro.....Cercare libro.}{}{-4}{lf12 0, qa1022 1}{208}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Salve. Mi consenta di darLe il benvenuto alla Biblioteca di Tarant. Potrebbe interessarLe entrare a far parte dei nostri stimati soci?}{Salve. Mi consenta di darLe il benvenuto alla Biblioteca di Tarant. Potrebbe interessarLe entrare a far parte dei nostri stimati soci?}{}{}{}{}
+{11}{Iscrizione?}{}{5}{lf8 0}{98}{}
+{12}{Per favore, potrebbe parlarmi un po' della vostra struttura?}{}{5}{lf9 0}{103}{}
+{13}{Avete "T'sen-Ang: Orrore tra gli Elfi Oscuri"?}{}{5}{lf12 0,qa1022 1}{89}{lf12 1}
+{14}{uff.....libro.....Cercare libro.}{}{-4}{lf12 0,qa1022 1}{208}{}
+{15}{G:}{G:}{}{}{}{}
+{16}{Ho il denaro per la mia iscrizione, per favore.}{}{5}{lf10 1,$$ 1500, lf13 0}{165}{$$ -1500}
+{17}{Ho il denaro per la mia iscrizione, per favore.}{}{5}{lf4 1,$$ 2000,lf13 0}{165}{$$ -2000}
+{18}{Ho il denaro per la mia iscrizione, per favore.}{}{5}{lf6 1,$$ 1000,lf13 0}{165}{$$ -1000}
+{19}{Ho il denaro per la mia iscrizione, per favore.}{}{5}{lf7 1,$$ 500,lf13 0}{165}{$$ -500}
+{20}{Ho il denaro per la mia iscrizione, per favore.}{}{5}{lf3 1,$$ 5000,lf13 0}{165}{$$ -5000}
+{21}{Quant'era la quota d'iscrizione?}{}{5}{lf3 1,$$ -5000,lf13 0}{53}{}
+{22}{Quant'era la quota d'iscrizione?}{}{5}{lf10 1,$$ -1500,lf13 0}{56}{}
+{23}{Quant'era la quota d'iscrizione?}{}{5}{lf4 1,$$ -2000,lf13 0}{59}{}
+{24}{Quant'era la quota d'iscrizione?}{}{5}{lf6 1,$$ -1000,lf13 0}{62}{}
+{25}{Quant'era la quota d'iscrizione?}{}{5}{lf7 1,$$ -500,lf13 0}{65}{}
+{26}{Mi interessa l'iscrizione.}{}{5}{lf8 0,lf13 0}{98}{}
+{27}{Per favore, potrebbe parlarmi un po' della vostra struttura?}{}{5}{lf9 0}{103}{}
+{28}{Avete "T'sen-Ang: Orrore tra gli Elfi Oscuri"?}{}{5}{lf12 0,lf13 0,re 45,qa1022 1}{89}{lf12 1}
+{29}{Avete "T'sen-Ang: Orrore tra gli Elfi Oscuri"?}{}{5}{lf12 0,lf13 0,re -44,qa1022 1}{94}{lf12 1}
+{30}{"T'sen-Ang: Orrore tra gli Elfi Oscuri". Ne avete una copia?}{}{5}{lf17 0,lf13 1,qa1022 1}{183}{}
+{31}{Sono qui per consultare i libri. Buongiorno.}{}{5}{lf13 1}{0}{}
+{32}{I:}{}{5}{re -39,re 10}{0}{re -5}
+{33}{I:}{}{5}{re -9}{42}{}
+{34}{Ciao.}{}{-4}{}{204}{}
+{35}{Cerco libro.}{}{-4}{qa1022 1,lf13 0,lf17 0,lf20 0}{208}{}
+{36}{Cerco libro.}{}{-4}{qa1022 1,lf13 1,lf17 0}{223}{}
+{37}{uff.....libro.....Cercare libro.}{}{-4}{qa1022 1,lf13 0,lf17 0,lf20 1}{216}{}
+{38}{soldi! Ho monete per iscriversi!}{}{-4}{$$ 6000,lf18 1,lf13 0}{221}{$$ -6000}
+{39}{Io ha soldi per iscri-zione!}{}{-4}{$$ 5000,lf19 1,lf13 0}{221}{$$ -5000}
+{40}{E:}{}{1}{}{0}{}
+{41}{Devo informarLa con rammarico che la Sua presenza non è più gradita nella Biblioteca di Tarant. La prego di uscire.}{Devo informarLa con rammarico che la Sua presenza non è più gradita nella Biblioteca di Tarant. La prego di uscire.}{}{}{}{}
+{42}{Non abbiamo certo bisogno di quelli della Sua risma tra di noi! Consideri la Sua iscrizione revocata. Le chiedo di andarsene... SUBITO.}{Non abbiamo certo bisogno di quelli della Sua risma tra di noi! Consideri la Sua iscrizione revocata. Le chiedo di andarsene... SUBITO.}{}{}{}{}
+{43}{Aspetti, la prego! Stavo solo facendo la parte dell'idiota!}{}{5}{ch 19}{49}{}
+{44}{Aspetti! Stavo solo scherzando con Lei.}{}{5}{ch -18}{0}{fl 48}
+{45}{Mi restituisca i miei soldi.}{}{5}{}{0}{fl 48}
+{46}{Bene. Questo posto non vale comunque nulla.}{}{5}{}{0}{gf2011 1 }
+{47}{E:}{}{5}{}{0}{gf2011 1 }
+{48}{Fuori di qui, subito!!!}{Fuori di qui, subito!!!}{}{}{}{gf2011 1 }
+{49}{Perdonerò questo incidente, ma faccia attenzione a come si comporta.}{Perdonerò questo incidente, ma faccia attenzione a come si comporta.}{}{}{}{}
+{50}{A:}{}{5}{}{0}{re 39}
+{51}{I:}{}{5}{}{0}{fl 48}
+{52}{E:}{}{5}{}{0}{re 29}
+{53}{La nostra tariffa attuale è di 5000 monete per un'iscrizione a vita.}{La nostra tariffa attuale è di 5000 monete per un'iscrizione a vita.}{}{}{}{}
+{54}{Devo dire che il prezzo sembra un po' gonfiato.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{55}{E:}{}{1}{}{0}{}
+{56}{La nostra tariffa attuale è di 1500 monete per un'iscrizione a vita.}{La nostra tariffa attuale è di 1500 monete per un'iscrizione a vita.}{}{}{}{}
+{57}{Devo dire che il prezzo sembra un po' gonfiato.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{58}{E:}{}{1}{}{0}{}
+{59}{La nostra tariffa attuale è di 2000 monete per un'iscrizione a vita.}{La nostra tariffa attuale è di 2000 monete per un'iscrizione a vita.}{}{}{}{}
+{60}{Devo dire che il prezzo sembra un po' gonfiato.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{61}{E:}{}{1}{}{0}{}
+{62}{La nostra tariffa attuale è di 1000 monete per un'iscrizione a vita.}{La nostra tariffa attuale è di 1000 monete per un'iscrizione a vita.}{}{}{}{}
+{63}{Devo dire che il prezzo sembra un po' gonfiato.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{64}{E:}{}{1}{}{0}{}
+{65}{La nostra tariffa attuale è di 500 monete per un'iscrizione a vita.}{La nostra tariffa attuale è di 500 monete per un'iscrizione a vita.}{}{}{}{}
+{66}{Devo dire che il prezzo sembra un po' gonfiato.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{67}{E:}{}{1}{}{0}{}
+{68}{Come posso esserLe utile, signore?}{Come posso esserLe utile, signora?}{}{}{}{}
+{69}{Ho portato il denaro per la mia iscrizione, per favore.}{}{5}{lf10 1, $$ 1500, lf13 0}{165}{$$ -1500}
+{70}{Ho portato il denaro per la mia iscrizione, per favore.}{}{5}{lf4 1, $$ 2000, lf13 0}{165}{$$ -2000}
+{71}{Ho portato il denaro per la mia iscrizione, per favore.}{}{5}{lf6 1, $$ 1000, lf13 0}{165}{$$ -1000}
+{72}{Ho portato il denaro per la mia iscrizione, per favore.}{}{5}{lf7 1, $$ 500, lf13 0}{165}{$$ -500}
+{73}{Ho portato il denaro per la mia iscrizione, per favore.}{}{5}{lf3 1, $$ 5000, lf13 0}{165}{$$ -5000}
+{74}{Mi dica di nuovo, per favore, quant'era la quota d'iscrizione?}{}{5}{lf3 1, $$ -5000, lf13 0}{53}{}
+{75}{Mi dica di nuovo, per favore, quant'era la quota d'iscrizione?}{}{5}{lf10 1, $$ -1500, lf13 0}{56}{}
+{76}{Mi dica di nuovo, per favore, quant'era la quota d'iscrizione?}{}{5}{lf4 1, $$ -2000, lf13 0}{59}{}
+{77}{Mi dica di nuovo, per favore, quant'era la quota d'iscrizione?}{}{5}{lf6 1, $$ -1000, lf13 0}{62}{}
+{78}{Mi dica di nuovo, per favore, quant'era la quota d'iscrizione?}{}{5}{lf7 1, $$ -500, lf13 0}{65}{}
+{79}{Avete "T'sen-Ang: Orrore tra gli Elfi Oscuri"?}{}{5}{lf12 0, qa1022 1, lf13 0}{94}{lf12 1}
+{80}{Avete "T'sen-Ang: Orrore tra gli Elfi Oscuri"?}{}{5}{qa1022 1, lf13 1, lf17 0}{183}{}
+{81}{Ha parlato di una qualche iscrizione?}{}{5}{lf8 0}{98}{}
+{82}{Per favore, potrebbe parlarmi un po' della vostra struttura?}{}{5}{lf9 0}{103}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Che cosa sta cercando?}{Che cosa sta cercando?}{}{}{}{}
+{85}{Avete "T'sen-Ang: Orrore tra gli Elfi Oscuri"?}{}{5}{lf12 0, qa 1022 1, lf13 0}{94}{lf12 1}
+{86}{Ha parlato di una qualche iscrizione?}{}{5}{lf8 0}{98}{}
+{87}{Avete "T'sen-Ang: Orrore tra gli Elfi Oscuri"?}{}{5}{qa1022 1, lf13 1, lf17 0}{183}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Sospetto che potremmo benissimo averne una copia. Tuttavia, senza un'iscrizione, temo di non poterLa assistere.}{Sospetto che potremmo benissimo averne una copia. Tuttavia, senza un'iscrizione, temo di non poterLa assistere.}{}{}{}{}
+{90}{Iscrizione?}{}{5}{lf8 0}{98}{}
+{91}{Per favore, potrebbe parlarmi un po' della vostra struttura?}{}{5}{lf9 0}{103}{}
+{92}{K:}{}{5}{}{68}{}
+{93}{E:}{}{1}{}{0}{}
+{94}{Sospetto che potremmo benissimo averne una copia. Tuttavia, senza un'iscrizione, non mi è possibile lasciarGliela consultare.}{Sospetto che potremmo benissimo averne una copia. Tuttavia, senza un'iscrizione, non mi è possibile lasciarGliela consultare.}{}{}{}{}
+{95}{Iscrizione?}{}{5}{}{115}{}
+{96}{Cos'è questo posto?}{}{5}{lf10 0}{169}{}
+{97}{Mi ripete quant'era il prezzo dell'iscrizione?}{}{5}{lf10 1}{124}{}
+{98}{Esatto. Chiunque desideri consultare i nostri volumi di sapere deve prima associarsi. La Biblioteca di Tarant custodisce una miriade di testi che trattano gli argomenti più disparati.}{Esatto. Chiunque desideri consultare i nostri volumi di sapere deve prima associarsi. La Biblioteca di Tarant custodisce una miriade di testi che trattano gli argomenti più disparati.}{}{}{}{}
+{99}{Quanto costa iscriversi?}{}{5}{}{124}{lf8 1}
+{100}{Per favore, potrebbe parlarmi un po' della vostra struttura?}{}{5}{lf9 0}{103}{}
+{101}{K:}{}{5}{}{68}{}
+{102}{E:}{}{1}{}{0}{}
+{103}{Questa è la grande Biblioteca di Tarant. Fu fondata 60 anni fa, quando il Re scelse di rendere la propria vasta collezione accessibile al pubblico.}{Questa è la grande Biblioteca di Tarant. Fu fondata 60 anni fa, quando il Re scelse di rendere la propria vasta collezione accessibile al pubblico.}{}{}{}{}
+{104}{Un re? Tarant ha un re?}{}{5}{}{107}{}
+{105}{Ha accennato a una tessera d'iscrizione?}{}{5}{lf8 0}{98}{}
+{106}{E:}{}{1}{}{0}{}
+{107}{Tarant non ha più un re. È una storia straziante. Alcuni sostengono che, quando la tecnologia iniziò a prendere piede, il Re desiderasse industrializzare Tarant gradualmente. Altri pensavano che il Re stesse trattenendo il progresso tecnologico dal popolo. Sebbene il regno prosperasse, la corte reale era in subbuglio.}{Tarant non ha più un re. È una storia straziante. Alcuni sostengono che, quando la tecnologia iniziò a prendere piede, il Re desiderasse industrializzare Tarant gradualmente. Altri pensavano che il Re stesse trattenendo il progresso tecnologico dal popolo. Sebbene il regno prosperasse, la corte reale era in subbuglio.}{}{}{}{lf9 1}
+{108}{Continuate.}{}{5}{}{111}{}
+{109}{Ha accennato a una tessera d'iscrizione?}{}{5}{lf8 0}{98}{}
+{110}{E:}{}{1}{}{0}{}
+{111}{sì.......La Lega dei Mercanti Gnomi stava acquisendo potere. Un giorno il Re fu trovato morto. La Regina e il Principe erano scomparsi. Non essendoci eredi, la corte reale fu sciolta e la Gilda dei Mercanti Gnomi prese il controllo.}{sì.......La Lega dei Mercanti Gnomi stava acquisendo potere. Un giorno il Re fu trovato morto. La Regina e il Principe erano scomparsi. Non essendoci eredi, la corte reale fu sciolta e la Gilda dei Mercanti Gnomi prese il controllo.}{}{}{}{}
+{112}{Una storia davvero affascinante. Mi parli dell'iscrizione.}{}{5}{lf8 0}{98}{}
+{113}{K:}{}{5}{}{68}{}
+{114}{E:}{}{1}{}{0}{}
+{115}{Tutti i nostri eruditi frequentatori sono soci iscritti. La Biblioteca di Tarant richiede l'iscrizione a chiunque desideri consultare i nostri volumi. Troviamo che serva a tenere lontani i cattivi elementi.}{Tutti i nostri eruditi frequentatori sono soci iscritti. La Biblioteca di Tarant richiede l'iscrizione a chiunque desideri consultare i nostri volumi. Troviamo che serva a tenere lontani i cattivi elementi.}{}{}{}{lf12 1}
+{116}{Qual è il costo dell'iscrizione?}{}{5}{lf8 0}{120}{}
+{117}{Cos'è questo posto?}{}{5}{}{169}{}
+{118}{Mia cara signora, La prego di non giudicarmi dal mio aspetto.}{}{5}{ch 13}{179}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Dobbiamo davvero continuare questa farsa? Deve esserLe evidente che questo non è il Suo ambiente. Il pub si trova proprio in fondo alla strada.}{Dobbiamo davvero continuare questa farsa? Deve esserLe evidente che questo non è il Suo ambiente. Il pub si trova proprio in fondo alla strada.}{}{}{}{}
+{121}{La prego, mi dica soltanto quanto costa l'iscrizione.}{}{5}{ra -7,ra -8}{129}{lf8 1}
+{122}{La prego, mi dica soltanto quanto costa l'iscrizione.}{}{5}{ra -1,ra -2,ra -3,ra -4,ra -5,ra -6}{133}{lf8 1}
+{123}{Lasciamo perdere! Me ne vado al pub. Arrivederci!}{}{5}{}{0}{}
+{124}{Un'iscrizione a vita costa appena 1500 monete.}{Un'iscrizione a vita costa appena 1500 monete.}{}{}{}{lf10 1}
+{125}{Vorrei iscrivermi, ecco la quota.}{}{5}{lf10 1,$$ 1500}{165}{$$ -1500, lf13 1}
+{126}{Vorrei iscrivermi, ma la quota mi sembra un po' alta.}{}{5}{ha 14}{142}{}
+{127}{K:}{}{5}{}{68}{}
+{128}{E:}{}{1}{}{0}{}
+{129}{Un'iscrizione a vita costa appena 2000 monete.}{Un'iscrizione a vita costa appena 2000 monete.}{}{}{}{lf4 1}
+{130}{Mi interesserebbe sottoscrivere un'iscrizione.}{}{5}{}{137}{}
+{131}{K:}{}{5}{}{68}{}
+{132}{E:}{}{1}{}{0}{}
+{133}{Un'iscrizione a vita costa appena 5000 monete.}{Un'iscrizione a vita costa appena 5000 monete.}{}{}{}{lf3 1}
+{134}{Mi interesserebbe sottoscrivere un'iscrizione.}{}{5}{}{137}{}
+{135}{K:}{}{5}{}{68}{}
+{136}{E:}{}{1}{}{0}{}
+{137}{[Sconvolta] Davvero!? Oh cielo...}{[Sconvolta] Davvero!? Oh cielo...}{}{}{}{}
+{138}{Sì, grazie, ecco la mia quota d'iscrizione.}{}{5}{lf4 1,$$ 2000}{165}{$$ -2000, lf13 1}
+{139}{Sì, grazie, ecco la mia quota d'iscrizione.}{}{5}{lf3 1,$$ 5000}{165}{$$ -5000, lf13 1}
+{140}{Sì, certamente. Ma il prezzo mi sembra un po' eccessivo.}{}{5}{ha 14,lf16 0}{142}{lf16 1}
+{141}{Sì, ma non in questo momento. Tornerò più tardi.}{}{5}{}{0}{}
+{142}{La Biblioteca racchiude un tesoro di conoscenza ad uso esclusivo dei suoi facoltosi soci. Sono curiosa: quale ritiene che sarebbe un prezzo equo?}{La Biblioteca racchiude un tesoro di conoscenza ad uso esclusivo dei suoi facoltosi soci. Sono curiosa: quale ritiene che sarebbe un prezzo equo?}{}{}{}{}
+{143}{2000 monete}{}{5}{ha 14,lf3 1}{147}{lf3 0,lf4 1}
+{144}{1000 monete}{}{5}{ha 14,lf4 1}{151}{lf4 0,lf6 1}
+{145}{500 monete}{}{5}{ha 14,lf10 1}{155}{lf10 0, lf7 1}
+{146}{Non importa.}{}{5}{}{0}{}
+{147}{Ritengo la Sua offerta accettabile. Se dispone delle 2000 monete, l'iscrizione è Sua.}{Ritengo la Sua offerta accettabile. Se dispone delle 2000 monete, l'iscrizione è Sua.}{}{}{}{lf4 1}
+{148}{Ecco il pagamento. Grazie.}{}{5}{$$ 2000}{165}{$$ -2000, lf13 1}
+{149}{Eccolo qui.}{}{5}{$$ -1999}{159}{}
+{150}{Tornerò più tardi.}{}{5}{}{0}{}
+{151}{Trovo difficile resistere alla Sua offerta: affare fatto per 1000 monete!}{Trovo difficile resistere alla Sua offerta: affare fatto per 1000 monete!}{}{}{}{lf6 1}
+{152}{Ecco il pagamento. Grazie.}{}{5}{$$ 1000}{165}{$$ -1000, lf13 1}
+{153}{Eccolo qui.}{}{5}{$$ -999,lf4 1}{159}{}
+{154}{Tornerò più tardi.}{}{1}{}{0}{}
+{155}{Normalmente non accetterei una simile offerta, ma trovo che sia difficile resisterLe.}{Normalmente non accetterei una simile offerta, ma trovo che sia difficile resisterLe.}{}{}{}{lf7 1}
+{156}{Ecco il pagamento. Grazie.}{}{5}{$$ 500}{165}{$$ -500, lf13 1}
+{157}{Eccolo qui.}{}{5}{$$ -499,lf10 1}{162}{}
+{158}{Tornerò più tardi.}{}{1}{}{0}{}
+{159}{Proprio come pensavo! Torni quando avrà il denaro e vedremo per quell'iscrizione.}{Proprio come pensavo! Torni quando avrà il denaro e vedremo per quell'iscrizione.}{}{}{}{}
+{160}{K:}{}{5}{}{84}{}
+{161}{E:}{}{1}{}{0}{}
+{162}{Torni quando disporrà di denaro sufficiente. La Sua iscrizione La attenderà.}{Torni quando disporrà di denaro sufficiente. La Sua iscrizione La attenderà.}{}{}{}{}
+{163}{K:}{}{5}{}{68}{}
+{164}{E:}{}{1}{}{0}{}
+{165}{Grazie, Le do il benvenuto. Tutti i libri custoditi nella grande Biblioteca sono a Sua disposizione per essere consultati e presi in prestito.}{Grazie, Le do il benvenuto. Tutti i libri custoditi nella grande Biblioteca sono a Sua disposizione per essere consultati e presi in prestito.}{}{}{}{lf13 1}
+{166}{K:}{}{5}{re 45}{68}{}
+{167}{K:}{}{5}{re -44}{84}{}
+{168}{E:}{}{1}{}{0}{}
+{169}{Questa è la grande Biblioteca di Tarant. Avrà certamente letto l'insegna sopra l'ingresso... sempre che sappia leggere, s'intende.}{Questa è la grande Biblioteca di Tarant. Avrà certamente letto l'insegna sopra l'ingresso... sempre che sappia leggere, s'intende.}{}{}{}{lf1 1}
+{170}{Mi creda, signore, ho ricevuto un'ottima istruzione.}{}{15}{}{179}{}
+{171}{Mi perdoni, signore, cercavo soltanto di fare conversazione.}{}{10}{ch 13}{179}{}
+{172}{Io sa leggere... un pochino.}{}{-9}{}{176}{}
+{173}{Quanto costa l'iscrizione?}{}{5}{lf12 1}{120}{}
+{174}{Sì, certo che so leggere!}{}{10}{}{176}{}
+{175}{E:}{}{1}{}{0}{}
+{176}{Ne sono certa. Ma qui dentro non ne leggerà alcuno. I libri della Biblioteca di Tarant sono riservati esclusivamente ai soci.}{Ne sono certa. Ma qui dentro non ne leggerà alcuno. I libri della Biblioteca di Tarant sono riservati esclusivamente ai soci.}{}{}{}{}
+{177}{Quanto costa l'iscrizione?}{}{5}{}{120}{}
+{178}{E:}{}{1}{}{0}{}
+{179}{Oh? La prego di perdonarmi. Si direbbe che lavorare in una biblioteca avrebbe dovuto insegnarmi a non giudicare un libro dalla copertina. In cosa posso esserLe utile?}{Oh? La prego di perdonarmi. Si direbbe che lavorare in una biblioteca avrebbe dovuto insegnarmi a non giudicare un libro dalla copertina. In cosa posso esserLe utile?}{}{}{}{re 55}
+{180}{Per favore, potrebbe parlarmi un po' della vostra struttura?}{}{5}{lf9 0}{103}{}
+{181}{Ha accennato a una tessera d'iscrizione?}{}{5}{lf8 0}{98}{lf8 1}
+{182}{E:}{}{1}{}{0}{}
+{183}{"T'sen-Ang: Orrore tra gli Elfi Oscuri"? Suona inquietante...}{"T'sen-Ang: Orrore tra gli Elfi Oscuri"? Suona inquietante...}{}{}{}{}
+{184}{La biblioteca ne possiede una copia?}{}{5}{}{185}{}
+{185}{Sa per caso chi ne sia l'autore?}{Sa per caso chi ne sia l'autore?}{}{}{}{}
+{186}{Renford A. Terwilliger}{}{5}{}{187}{}
+{187}{Attenda qui un momento, vado a controllare.}{Attenda qui un momento, vado a controllare.}{}{}{}{}
+{188}{[attendi]}{}{5}{}{190}{}
+{189}{[Esci]}{}{5}{}{0}{}
+{190}{Mi dispiace, signore, ma non sono riuscita a trovare "T'sen-Ang: Orrore tra gli Elfi Oscuri". Tuttavia, ho trovato un altro volume che potrebbe interessarLe.}{Mi dispiace, signora, ma non sono riuscita a trovare "T'sen-Ang: Orrore tra gli Elfi Oscuri". Tuttavia, ho trovato un altro volume che potrebbe interessarLe.}{}{}{}{}
+{191}{No, grazie. Buongiorno.}{}{5}{}{0}{}
+{192}{Di che libro si tratterebbe?}{}{5}{}{193}{}
+{193}{Il libro si intitola "La Maledizione di T'sen-Ang". Sembra trattare proprio dell'argomento che sta cercando.}{Il libro si intitola "La Maledizione di T'sen-Ang". Sembra trattare proprio dell'argomento che sta cercando.}{}{}{}{}
+{194}{No, non è ciò di cui ho bisogno. Grazie comunque per aver cercato.}{}{5}{}{0}{}
+{195}{Sembra interessante. Posso prenderlo in prestito?}{}{5}{}{196}{}
+{196}{Sì, certamente, signore. [Ti porge il libro]}{Sì, certamente, signora. [Ti porge il libro]}{}{}{}{in -5206, lf17 1}
+{197}{Grazie.}{}{5}{}{199}{}
+{198}{E:}{}{1}{}{0}{}
+{199}{C'è qualcos'altro che posso aiutarLa a trovare?}{C'è qualcos'altro che posso aiutarLa a trovare?}{}{}{}{}
+{200}{K:}{}{5}{}{68}{}
+{201}{E:}{}{1}{}{0}{}
+{202}{Salve @pcname@, si ricordi di trattare con cura i libri.}{Salve @pcname@, si ricordi di trattare con cura i libri.}{}{}{}{}
+{203}{Va bene, io fa.}{}{-4}{}{0}{}
+{204}{La prego di andarsene! Questo non è un posto adatto a Lei. Non sa nemmeno leggere.}{La prego di andarsene! Questo non è un posto adatto a Lei. Non sa nemmeno leggere.}{}{}{}{}
+{205}{Cerco libro.}{}{-4}{lf12 0,qa1022 1,lf18 0,lf17 0}{208}{}
+{206}{Cerco libro.}{}{-4}{qa1022 1,lf18 1,lf13 1,lf17 0}{223}{}
+{207}{E:}{}{1}{}{0}{}
+{208}{Che cosa se ne farebbe di un libro? Non sa nemmeno leggere!}{Che cosa se ne farebbe di un libro? Non sa nemmeno leggere!}{}{}{}{}
+{209}{Eh?}{}{-4}{}{211}{}
+{210}{E:}{}{-4}{}{0}{}
+{211}{Ecco cosa posso fare per Lei. Mi consegni le 6000 monete necessarie per l'iscrizione e Le permetterò di consultare tutti i libri che abbiamo.}{Ecco cosa posso fare per Lei. Mi consegni le 6000 monete necessarie per l'iscrizione e Le permetterò di consultare tutti i libri che abbiamo.}{}{}{}{lf18 1,lf20 1}
+{212}{Tieni qua.}{}{-4}{$$ 6000}{221}{$$ -6000}
+{213}{Serve libro con elfi scuri che fa paura.}{}{-4}{}{216}{}
+{214}{No. Troppo. Troppo!! [Inizia a piangere]}{}{-4}{ps 14}{218}{}
+{215}{E:}{}{1}{}{0}{}
+{216}{Mi porti il denaro per l'iscrizione e provvederò ad assisterLa.}{Mi porti il denaro per l'iscrizione e provvederò ad assisterLa.}{}{}{}{}
+{217}{E:}{}{1}{}{0}{}
+{218}{Suvvia, calma, non fare scenate. Ehi... posso scendere a 5000, ma non di meno, e solo se smetti di piangere.}{Suvvia, calma, non fare scenate. Ehi... posso scendere a 5000, ma non di meno, e solo se smetti di piangere.}{}{}{}{lf19 1,lf18 0}
+{219}{Sniff, sob... Ecco... prendi moneta... sniff}{}{-4}{$$ 5000}{221}{$$ -5000}
+{220}{E:}{}{1}{}{0}{}
+{221}{Oh cielo!? Dove ha trovato LEI una somma di denaro tanto ingente?... Be', suppongo che un accordo sia un accordo. Può andare a guardare i libri, ma faccia molta attenzione... e non li strappi!}{Oh cielo!? Dove ha trovato LEI una somma di denaro tanto ingente?... Be', suppongo che un accordo sia un accordo. Può andare a guardare i libri, ma faccia molta attenzione... e non li strappi!}{}{}{}{lf13 1}
+{222}{Devo trovare libro con elfi scuri da paura.}{}{-4}{}{223}{}
+{223}{Deve dirmi di più su questo libro, altrimenti non sarò in grado di trovarlo!}{Deve dirmi di più su questo libro, altrimenti non sarò in grado di trovarlo!}{}{}{}{}
+{224}{Tang-sing - orri e elfi scuri.}{}{-4}{}{225}{}
+{225}{[visibilmente frustrato] È impossibile! Andrò a cercarti un libro che parli di elfi oscuri.}{[visibilmente frustrato] È impossibile! Andrò a cercarti un libro che parli di elfi oscuri.}{}{}{}{}
+{226}{[attendi]}{}{-4}{}{229}{}
+{227}{Voglio libro con elfi spaventosi.}{}{-4}{re 30}{233}{re -5}
+{228}{Voglio libro con elfi spaventosi.}{}{-4}{re -29}{237}{}
+{229}{[Fruga maldestramente tra una pila di libri in un armadio]}{[Fruga maldestramente tra una pila di libri in un armadio]}{}{}{}{}
+{230}{[attendi]}{}{-4}{}{239}{}
+{231}{Voglio libro con elfi spaventosi.}{}{-4}{re 30}{233}{re -5}
+{232}{Voglio libro con elfi spaventosi.}{}{-4}{re -29}{237}{}
+{233}{[Ti ignora mentre guarda in un armadio di libri]}{[Ti ignora mentre guarda in un armadio di libri]}{}{}{}{}
+{234}{[attendi]}{}{-4}{}{239}{}
+{235}{Voglio libro con elfi spaventosi.}{}{-4}{re 30}{233}{re -5}
+{236}{Voglio libro con elfi spaventosi.}{}{-4}{re -29}{237}{}
+{237}{Dovrà avere pazienza! Sto cercando di rintracciare il libro per Lei!}{Dovrà avere pazienza! Sto cercando di rintracciare il libro per Lei!}{}{}{}{}
+{238}{[attendi]}{}{-4}{}{229}{}
+{239}{Ecco! Questo libro parla di elfi oscuri, "T'sen-Ang: Orrore tra gli Elfi Oscuri"... Prendilo e vattene!}{Ecco! Questo libro parla di elfi oscuri, "T'sen-Ang: Orrore tra gli Elfi Oscuri"... Prendilo e vattene!}{}{}{}{in -5206,lf17 1}
+{240}{aaaaa.......felice io.}{}{-4}{}{0}{}

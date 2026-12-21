@@ -1,0 +1,713 @@
+{0}{}
+{6029}{}
+{6030}{}
+{6031}{}
+{6032}{}
+{6033}{}
+{6034}{}
+{6035}{}
+{6036}{}
+{6037}{}
+{6038}{}
+{6039}{}
+{6040}{Danni elettrici:10-40 Richiede cariche}
+{6041}{}
+{6042}{}
+{6043}{}
+{6044}{}
+{6045}{}
+{6046}{}
+{6047}{}
+{6048}{}
+{6049}{}
+{6050}{}
+{6051}{}
+{6052}{}
+{6053}{}
+{6054}{Danni:1-4 Fatica:1-2 (Mana:10)}
+{6055}{Danni:1-4 Fatica:1-2 (Velocità +4)}
+{6056}{}
+{6057}{}
+{6058}{}
+{6059}{}
+{6060}{}
+{6061}{}
+{6062}{}
+{6063}{}
+{6064}{Danni:1-8 Fatica:1-4 (CA +15)}
+{6065}{Danni:1-8(+4) Fatica:1-4 (Evoca animale)}
+{6066}{}
+{6067}{}
+{6068}{}
+{6069}{}
+{6070}{Danni:1-12(+10 Non morti) Fatica:1-9}
+{6071}{Danni:1-12 Fatica:1-9 (FO:+1 CO:+1)}
+{6072}{}
+{6073}{}
+{6074}{}
+{6075}{}
+{6076}{}
+{6077}{}
+{6078}{Danni:1-8 Fatica:1-10 (Colpo crit. +10%)}
+{6079}{}
+{6080}{}
+{6081}{}
+{6082}{}
+{6083}{}
+{6084}{}
+{6085}{}
+{6086}{}
+{6087}{}
+{6088}{}
+{6089}{}
+{6090}{}
+{6091}{}
+{6092}{}
+{6093}{}
+{6094}{Danni:4-16 Fatica:3-11 (Peso:20)}
+{6095}{}
+{6096}{}
+{6097}{}
+{6098}{}
+{6099}{Danni:1-10 Fatica:2-5 (Colpo crit. +50% Animali) Gittata:15}
+{6100}{Danni:1-12 Fatica:3-9 (Prob. di paura 5%) Gittata:20}
+{6101}{}
+{6102}{}
+{6103}{}
+{6104}{}
+{6105}{}
+{6106}{}
+{6107}{}
+{6108}{}
+{6109}{}
+{6110}{Danni elettrici:5-10 Richiede cariche}
+{6111}{}
+{6112}{Danni:1-8 Fatica:3-12 Guarigione maggiore}
+{6113}{Danni:1-8 Fatica:3-12 Guarigione maggiore, Charme animale, Rigenerazione}
+{6114}{Danni:1-8 Fatica:3-12 (Mana:50) Illuminazione, Scudo di protezione}
+{6115}{}
+{6116}{}
+{6117}{}
+{6118}{}
+{6119}{}
+{6120}{Danni:1-8(+12) Fatica:1-4 Effetto colpo crit.:+50%, Fallimento crit.:+20%}
+{6123}{Danni:1-4(+6) Fatica:1-2(+1) (Mana:5)}
+{6124}{Danni:1-4(+9) Fatica:1-2(+2) (Mana:10)}
+{6125}{Danni:1-6(+12) Fatica:1-2(+4) (Mana:20)}
+{6128}{Danni:1-8(+8) Fatica:1-4(+2) (Mana:4)}
+{6129}{Danni:1-8(+12) Fatica:1-4(+4) (Mana:8)}
+{6130}{Danni:1-8(+16) Fatica:1-4(+8) (Mana:16)}
+{6135}{Danni:1-12(+10) Fatica:1-9(+3) (Mana:4)}
+{6136}{Danni:1-13(+15) Fatica:1-9(+6) (Mana:8)}
+{6137}{Danni:3-14(+20) Fatica:2-10(+9) (Mana:16)}
+{6138}{Danni:1-5(+4) Fatica:1-9(+2) (Mana:8)}
+{6139}{Danni:2-5(+8) Fatica:2-9(+4) (Mana:16)}
+{6140}{Danni:1-9(+12) Fatica:1-12(+8) (Mana:24)}
+{6141}{Danni:3-9(+16) Fatica:3-12(+12) (Mana:32)}
+{6142}{Danni:4-16(+4) Fatica:3-11(+4) (Mana:8)}
+{6143}{Danni:4-16(+8) Fatica:3-11(+8) (Mana:12)}
+{6144}{Danni:4-16(+12) Fatica:3-11(+12) (Mana:16)}
+{6145}{Danni:4-16(+16) Fatica:3-11(+16) (Mana:20)}
+{6154}{Danni elettrici:10-80 Richiede cariche}
+{6160}{Danni:1-8 Fatica:3-12(+6) (Mana:20)}
+{6161}{Danni:1-8 Fatica:3-12(+12) (Mana:40)}
+{6162}{Danni:1-8 Fatica:3-12(+18) (Mana:60)}
+{6163}{Danni:1-8 Fatica:3-12(+24) (Mana:80)}
+{6164}{}
+{6165}{}
+{6166}{}
+{6167}{}
+{6168}{}
+{6169}{}
+{6170}{}
+{6171}{}
+{6172}{}
+{6173}{}
+{6174}{}
+{6175}{}
+{6176}{Danni:3-6 Ignora CA/RD}
+{7038}{Freccia}
+{7039}{Proiettile}
+{7040}{Batteria}
+{7041}{Carburante}
+{8042}{}
+{8043}{}
+{8044}{}
+{8045}{}
+{8046}{}
+{8047}{}
+{8048}{}
+{8049}{}
+{8050}{}
+{8051}{CA:2 RD:5 PE:-1}
+{8052}{}
+{8053}{}
+{8054}{}
+{8055}{}
+{8056}{}
+{8057}{DES:+2}
+{8058}{}
+{8059}{}
+{8060}{}
+{8061}{}
+{8062}{}
+{8063}{}
+{8064}{}
+{8065}{}
+{8066}{}
+{8067}{}
+{8068}{}
+{8069}{}
+{8070}{}
+{8071}{CA:9 RD:16 Res. fuoco:5 Furtività, Borseggio, Ind. trappole +1}
+{8072}{}
+{8073}{}
+{8074}{CA:5 RD:7 Res. fuoco:3 Furtività +2}
+{8075}{}
+{8076}{}
+{8077}{CA:2  RD:1  +20 Reazione}
+{8078}{}
+{8079}{CA:9 RD:14 Res. fuoco:5 Pen. rumore:+5 Furtività, Borseggio, Ind. trappole +1}
+{8080}{}
+{8081}{}
+{8082}{CA:5 RD:7 Res. fuoco:3 Furtività +2}
+{8083}{}
+{8084}{}
+{8085}{CA:2  RD:1  +20 Reazione}
+{8086}{}
+{8087}{CA:9 RD:18 Res. fuoco:5 Pen. rumore:-5 Furtività, Borseggio, Ind. trappole +1}
+{8088}{}
+{8089}{CA:2  RD:1  +20 Reazione}
+{8090}{}
+{8091}{}
+{8092}{}
+{8093}{}
+{8094}{}
+{8095}{}
+{8096}{}
+{8097}{}
+{8098}{}
+{8099}{}
+{8100}{}
+{8101}{}
+{8102}{}
+{8103}{}
+{8104}{}
+{8105}{}
+{8106}{}
+{8107}{}
+{8108}{}
+{8109}{}
+{8110}{}
+{8111}{}
+{8112}{}
+{8113}{}
+{8114}{}
+{8115}{}
+{8116}{}
+{8117}{}
+{8118}{}
+{8119}{}
+{8120}{}
+{8121}{}
+{8122}{}
+{8123}{}
+{8124}{}
+{8125}{}
+{8126}{}
+{8127}{}
+{8128}{}
+{8129}{}
+{8130}{}
+{8131}{}
+{8132}{}
+{8133}{}
+{8134}{}
+{8135}{}
+{8136}{CA:2  RD:1  +20 Reazione}
+{8137}{CA:2  RD:1  +20 Reazione}
+{8138}{CA:2  RD:1  +20 Reazione}
+{8139}{}
+{8140}{}
+{8141}{}
+{8142}{}
+{8143}{}
+{8144}{}
+{8145}{}
+{8146}{}
+{8147}{}
+{8148}{CA:8 RD:+14 Res. fuoco:+5 Guarigione accelerata, Richiede cariche}
+{8149}{CA:8 RD:+14 Res. fuoco:+5 Guarigione accelerata, Richiede cariche}
+{8150}{CA:8 RD:+14 Res. fuoco:+5 Guarigione accelerata, Richiede cariche}
+{8151}{}
+{8152}{}
+{8153}{}
+{8154}{CA:10 RD/Res. fuoco:+5 Pen. rumore:-10(+15) Pugnalata alle spalle, Furtività +2}
+{8155}{}
+{8156}{}
+{8157}{}
+{8158}{}
+{8159}{}
+{8160}{BE:+2}
+{8161}{Res. magica:+40}
+{8162}{}
+{8163}{}
+{8164}{}
+{8165}{Prob. colpo crit. +5, Gioco d'azzardo +1}
+{8166}{}
+{8167}{}
+{8168}{}
+{8169}{}
+{8170}{}
+{8171}{}
+{8172}{}
+{8173}{}
+{8174}{CA:5 RD:+6 Pen. rumore:-10 Velocità +5}
+{8175}{}
+{8176}{}
+{8177}{}
+{8178}{}
+{8179}{RD:+5 Bonus Borseggio}
+{8180}{RD:+5 DES:+2}
+{8181}{CA:6 RD:9 PE:-1}
+{8182}{CA:10 RD:12 PE:-1}
+{8183}{PE:+2}
+{8184}{PE:<8 +1 o -1}
+{8185}{}
+{8186}{}
+{8187}{RD:+20}
+{8188}{CA:3 RD:7 PE:-1 Luce}
+{8189}{CA:3(+15) RD:7 PE:-1}
+{8190}{}
+{8191}{}
+{8192}{}
+{8193}{}
+{8194}{Individua trappole, Richiede cariche}
+{8195}{CA:30 Danni elettrici:1-10 all'attaccante}
+{8196}{CA:10 CA = Allineamento malvagio/10}
+{8197}{}
+{8198}{}
+{8199}{CA:3 RD:7 PE:-1}
+{8200}{CA:2  RD:+1  PN:-10 Reazione +20}
+{8201}{}
+{8202}{}
+{8203}{Seguaci max: +1, Modificatore reazione aumentato}
+{8204}{CA:6 RD:9 PE:-1 Attitudine magica:+20 Allineamento -20}
+{8205}{CA:3, Carico: +1000, VO: -2}
+{8206}{Velocità guarigione veleno: x2, Modificatore reazione negativo: -5}
+{8207}{}
+{8208}{}
+{8209}{}
+{8210}{}
+{8211}{}
+{8212}{}
+{8213}{}
+{8214}{}
+{8215}{}
+{8216}{}
+{8217}{}
+{8218}{}
+{8219}{}
+{8220}{}
+{8221}{CA:12(+5) RD:23 Res. fuoco:5 Res. elettrica:-10 Tutte le resistenze(+5)}
+{8222}{CA:12(+5) RD:10 Res. fuoco:5 Res. elettrica:-10 Tutte le resistenze(+5)}
+{8223}{CA:12(+10) RD:23 Res. fuoco:5 Res. elettrica:-10 Tutte le resistenze(+10)}
+{8224}{CA:12(+10) RD:10 Res. fuoco:5 Res. elettrica:-10 Tutte le resistenze(+10)}
+{8225}{CA:12(+15) RD:23 Res. fuoco:5 Res. elettrica:-10 Tutte le resistenze(+15)}
+{8226}{CA:12(+15) RD:10 Res. fuoco:5 Res. elettrica:-10 Tutte le resistenze(+15)}
+{8227}{CA:12(+20) RD:23 Res. fuoco:5 Res. elettrica:-10 Tutte le resistenze(+20)}
+{8228}{CA:12(+20) RD:21 Res. fuoco:5 Res. elettrica:-10 Tutte le resistenze(+20)}
+{8229}{}
+{8230}{}
+{8231}{}
+{8232}{CA:3 RD:3 Res. fuoco:2(+10) Altre resistenze (+10)}
+{8233}{CA:3 RD:3 Res. fuoco:2(+10) Altre resistenze (+10)}
+{8234}{CA:3 RD:3 Res. fuoco:2(+20) Altre resistenze (+20)}
+{8235}{CA:3 RD:3 Res. fuoco:2(+20) Altre resistenze (+20)}
+{8236}{CA:3 RD:3 Res. fuoco:2(+35) Altre resistenze (+35)}
+{8237}{CA:3 RD:3 Res. fuoco:2(+35) Altre resistenze (+35)}
+{8238}{CA:3 RD:3 Res. fuoco:2(+50) Altre resistenze (+50)}
+{8239}{CA:3 RD:3 Res. fuoco:2(+50) Altre resistenze (+50)}
+{8240}{}
+{8241}{}
+{8242}{}
+{8243}{}
+{8244}{}
+{8245}{}
+{8246}{}
+{8247}{}
+{8248}{}
+{8249}{}
+{8250}{CA:15(+4) RD:36 Res. fuoco:10 Res. elettrica:-20 Tutte le resistenze(+4)}
+{8251}{CA:15(+4) RD:32 Res. fuoco:10 Res. elettrica:-20 Tutte le resistenze(+4)}
+{8252}{CA:15(+6) RD:36 Res. fuoco:10 Res. elettrica:-20 Tutte le resistenze(+6)}
+{8253}{CA:15(+6) RD:32 Res. fuoco:10 Res. elettrica:-20 Tutte le resistenze(+6)}
+{8254}{CA:15(+8) RD:36 Res. fuoco:10 Res. elettrica:-20 Tutte le resistenze(+8)}
+{8255}{CA:15(+8) RD:32 Res. fuoco:10 Res. elettrica:-20 Tutte le resistenze(+8)}
+{8256}{CA:15(+10) RD:36 Res. fuoco:10 Res. elettrica:-20 Tutte le resistenze(+10)}
+{8257}{CA:15(+10) RD:32 Res. fuoco:10 Res. elettrica:-20 Tutte le resistenze(+10)}
+{8258}{}
+{8259}{}
+{8260}{}
+{8261}{}
+{8262}{}
+{8263}{}
+{8264}{CA:10(+4) RD:12(+2) PE:-1}
+{8265}{CA:10(+6) RD:12(+4) PE:-1}
+{8266}{CA:10(+8) RD:12(+6) PE:-1}
+{8267}{CA:10(+10) RD:12(+8) PE:-1}
+{8268}{}
+{8269}{}
+{8270}{}
+{8271}{}
+{8272}{}
+{8273}{}
+{8274}{}
+{8275}{}
+{8276}{}
+{8277}{}
+{8278}{}
+{8279}{}
+{8280}{}
+{8281}{}
+{8282}{}
+{8283}{}
+{8284}{}
+{8285}{}
+{8286}{}
+{8287}{}
+{8288}{}
+{8289}{}
+{8290}{CA:6 RD:9 PE:+3}
+{9056}{}
+{10057}{}
+{10058}{}
+{10059}{Cura ferite leggere}
+{10060}{}
+{10061}{}
+{10062}{}
+{10063}{}
+{10064}{}
+{10065}{}
+{10066}{}
+{10067}{}
+{10068}{}
+{10069}{}
+{10070}{}
+{10071}{}
+{10072}{}
+{10073}{}
+{10074}{Cura fino a 20 punti Salute}
+{10075}{}
+{10076}{Cura fino a 60 punti Salute e Fatica}
+{10077}{Riduce i livelli di veleno}
+{10078}{}
+{10079}{}
+{10080}{}
+{10081}{}
+{10082}{}
+{10083}{}
+{10084}{}
+{10085}{}
+{10086}{}
+{10087}{}
+{10088}{}
+{10089}{}
+{10090}{}
+{10091}{}
+{10092}{}
+{10093}{}
+{10094}{}
+{10095}{}
+{10096}{}
+{10097}{}
+{10098}{}
+{10099}{}
+{10100}{}
+{10101}{}
+{10102}{}
+{10103}{}
+{10104}{}
+{10105}{}
+{10106}{}
+{10107}{}
+{10108}{}
+{10109}{}
+{10110}{}
+{10111}{}
+{10112}{}
+{10113}{}
+{10114}{}
+{10115}{}
+{10116}{}
+{10117}{}
+{10118}{}
+{10119}{}
+{10120}{}
+{10121}{}
+{10122}{}
+{10123}{}
+{10124}{}
+{10125}{}
+{10126}{}
+{10127}{}
+{10128}{}
+{10129}{}
+{10130}{}
+{10131}{}
+{10132}{}
+{10133}{}
+{10134}{Cura fino a 80 punti Salute.}
+{10135}{Ripristina fino a 30 punti Fatica.}
+{10136}{Ripristina fino a 70 punti Fatica.}
+{10137}{Cura fino a 120 punti Veleno.}
+{10138}{Cura fino a 120 punti Salute, Veleno e Fatica.}
+{10139}{Rallenta il consumo di Fatica.}
+{10140}{Aumenta l'Intelligenza.}
+{10141}{Aumenta la Velocità.}
+{10142}{Aumenta la Resistenza ai Danni.}
+{10143}{Aumenta la Resistenza al Veleno.}
+{10144}{Ripristina la vita del bersaglio.}
+{11059}{Disarma l'avversario.}
+{11060}{Ti permette di aprire porte e contenitori chiusi.}
+{11061}{Respinge un avversario lontano da te.}
+{11062}{Ti permette di teletrasportarti di qualche passo in qualsiasi direzione.}
+{11063}{Ti permette di teletrasportarti verso luoghi conosciuti.}
+{11064}{Ti permette di divinare l'allineamento di una creatura.}
+{11065}{Ti permette di vedere il contenuto di un contenitore.}
+{11066}{Ti permette di conoscere le caratteristiche di una creatura.}
+{11067}{Ti permette di vedere trappole nascoste e creature invisibili.}
+{11068}{Ti permette di identificare oggetti sconosciuti.}
+{11069}{Aumenta la Costituzione del bersaglio.}
+{11070}{Crea una nube velenosa.}
+{11071}{Solleva un vento magico che sposta i tuoi avversari.}
+{11072}{Trasforma il bersaglio in un Elementale dell'Aria.}
+{11073}{Evoca un Elementale dell'Aria.}
+{11074}{Aumenta la Forza del bersaglio.}
+{11075}{Scaglia una pietra magica contro i tuoi avversari.}
+{11076}{Crea un muro di pietra magico.}
+{11077}{Trasforma il bersaglio in un Elementale della Terra.}
+{11078}{Evoca un Elementale della Terra.}
+{11079}{Aumenta la Destrezza del bersaglio.}
+{11080}{Crea un muro di fuoco magico.}
+{11081}{Scaglia una palla di fuoco magica contro i tuoi avversari.}
+{11082}{Trasforma il bersaglio in un Elementale del Fuoco}
+{11083}{Evoca un Elementale del Fuoco.}
+{11084}{Aumenta la Bellezza del bersaglio.}
+{11085}{Crea un banco di nebbia per confondere i tuoi avversari.}
+{11086}{Crea una feroce tempesta di ghiaccio.}
+{11087}{Trasforma il bersaglio in un Elementale dell'Acqua.}
+{11088}{Evoca un Elementale dell'Acqua.}
+{11089}{Crea uno scudo magico.}
+{11090}{Folgora qualsiasi avversario entro pochi passi dall'incantatore.}
+{11091}{Crea un muro di forza magico.}
+{11092}{Scaglia un dardo di puro fulmine}
+{11093}{Disintegra sia oggetti che avversari.}
+{11094}{Aumenta la reazione degli altri nei tuoi confronti.}
+{11095}{Stordisce i tuoi avversari per qualche istante.}
+{11096}{Diminuisce la Volontà dei tuoi avversari.}
+{11097}{Fa fuggire i tuoi avversari in preda al terrore.}
+{11098}{Trasforma gli avversari in schiavi privi di volontà.}
+{11099}{Aumenta la resistenza magica del bersaglio.}
+{11100}{Annulla tutti gli incantesimi sul bersaglio.}
+{11101}{Aumenta notevolmente la resistenza magica del bersaglio.}
+{11102}{Impedisce al bersaglio di lanciare incantesimi magici.}
+{11103}{Riflette gli incantesimi magici contro l'incantatore.}
+{11104}{Aumenta i danni degli attacchi senz'armi.}
+{11105}{Diminuisce la Forza del bersaglio.}
+{11106}{Rimpicciolisce il bersaglio.}
+{11107}{Trasforma il bersaglio in pietra.}
+{11108}{Trasforma il bersaglio in un animale.}
+{11109}{Addomestica qualsiasi animale preso di mira.}
+{11110}{Evoca rampicanti magici per intrappolare gli avversari.}
+{11111}{Evoca un famiglio animale magico.}
+{11113}{Aumenta la velocità di guarigione tua e del tuo gruppo.}
+{11114}{Danneggia il bersaglio, riducendone la vitalità.}
+{11115}{Permette a chi lo usa di parlare con i morti.}
+{11116}{Evoca un seguace non morto dall'oltretomba.}
+{11117}{Crea un seguace non morto da qualsiasi cadavere nelle vicinanze.}
+{11118}{Uccide il bersaglio rubandogli l'anima.}
+{11119}{Aumenta la vitalità del bersaglio.}
+{11120}{Cura i veleni nel corpo del bersaglio.}
+{11121}{Aumenta la vitalità del bersaglio.}
+{11122}{Permette al bersaglio di camminare tra i non morti.}
+{11123}{Riporta in vita il bersaglio dai morti.}
+{11124}{Diffonde una luce intorno al bersaglio.}
+{11125}{Acceca i tuoi avversari.}
+{11126}{Rende il bersaglio più difficile da colpire.}
+{11127}{Evoca un mostro illusorio.}
+{11128}{Rende il bersaglio invisibile.}
+{11129}{Evoca uno sciame di insetti magici.}
+{11130}{Evoca un temibile orco per combattere al tuo fianco.}
+{11131}{Evoca un possente ogre per combattere al tuo fianco.}
+{11132}{Evoca un terribile demone per combattere al tuo fianco.}
+{11133}{Evoca un potente famiglio per combattere al tuo fianco.}
+{11134}{Chiude magicamente porte e contenitori.}
+{11135}{Rallenta il tempo per i tuoi nemici, rendendoli più lenti.}
+{11136}{Aumenta la velocità del bersaglio.}
+{11137}{Rende il bersaglio immobile.}
+{11138}{Aumenta la tua velocità, rallentando al contempo i tuoi avversari.}
+{11139}{}
+{11140}{}
+{11141}{}
+{12060}{}
+{13061}{}
+{14062}{}
+{14063}{}
+{14064}{}
+{14065}{}
+{14066}{}
+{14067}{}
+{14068}{}
+{14069}{}
+{14070}{}
+{14071}{}
+{15065}{}
+{15066}{}
+{15067}{}
+{15068}{}
+{15069}{}
+{15070}{}
+{15071}{}
+{15072}{}
+{15073}{}
+{15074}{}
+{15075}{}
+{15076}{}
+{15077}{}
+{15078}{}
+{15079}{}
+{15080}{}
+{15081}{}
+{15082}{}
+{15083}{}
+{15084}{}
+{15085}{}
+{15086}{}
+{15087}{}
+{15088}{}
+{15089}{}
+{15090}{}
+{15091}{}
+{15092}{}
+{15093}{}
+{15094}{}
+{15095}{}
+{15096}{}
+{15097}{Questa fotocamera leggermente bruciacchiata sembra aver visto giorni migliori.}
+{15098}{}
+{15099}{}
+{15100}{}
+{15101}{}
+{15102}{}
+{15103}{}
+{15104}{}
+{15105}{}
+{15106}{}
+{15107}{}
+{15108}{}
+{15109}{}
+{15110}{}
+{15111}{}
+{15112}{Crea una cortina di fuoco}
+{15113}{}
+{15114}{}
+{15115}{}
+{15116}{}
+{15117}{}
+{15118}{}
+{15119}{}
+{15120}{}
+{15121}{}
+{15122}{}
+{15123}{}
+{15124}{}
+{15125}{}
+{15126}{}
+{15127}{}
+{15128}{}
+{15129}{}
+{15130}{}
+{15131}{}
+{15132}{Danni:5-30 Fatica:5-30}
+{15133}{}
+{15134}{Danni:100-200 Fatica:5-20}
+{15135}{}
+{15136}{}
+{15137}{}
+{15138}{}
+{15139}{}
+{15140}{}
+{15141}{}
+{15142}{}
+{15143}{}
+{15144}{}
+{15145}{}
+{15146}{}
+{15147}{}
+{15148}{}
+{15149}{}
+{15150}{Acceca il bersaglio}
+{15151}{Crea una cortina di fumo}
+{15152}{Stordisce il bersaglio}
+{15153}{Barriera di fuoco}
+{15154}{}
+{15155}{}
+{15156}{}
+{15157}{Primo componente necessario per creare un oggetto tecnologico}
+{15158}{Secondo componente necessario per creare un oggetto tecnologico}
+{15159}{Lancia un incantesimo casuale}
+{15160}{}
+{15161}{Fa perdere i sensi al bersaglio}
+{15162}{Mette in fuga il bersaglio}
+{15163}{Danni:1-5 Danni elettrici:5-30}
+{15164}{Danni:25-50 Fatica:10-20}
+{15165}{Paralizza il bersaglio}
+{15166}{Crea una cortina di veleno}
+{15167}{}
+{15168}{}
+{15169}{}
+{15170}{}
+{15171}{}
+{15172}{}
+{15173}{}
+{15174}{}
+{15175}{}
+{15176}{}
+{15177}{}
+{15178}{}
+{15179}{}
+{15180}{}
+{15181}{}
+{15182}{}
+{15183}{}
+{15184}{}
+{15185}{}
+{15186}{}
+{15187}{}
+{15188}{Conferisce un bonus di Competenza pari all'Intelligenza. Cumulabile.}
+{15189}{Conferisce un bonus di Competenza pari all'Intelligenza. Cumulabile.}
+{15190}{Conferisce un bonus di Competenza pari all'Intelligenza. Cumulabile.}
+{15191}{Conferisce un bonus di Competenza pari all'Intelligenza. Cumulabile.}
+{15192}{Conferisce un bonus di Competenza pari all'Intelligenza. Cumulabile.}
+{15193}{Conferisce un bonus di Competenza pari all'Intelligenza. Cumulabile.}
+{15194}{Conferisce un bonus di Competenza pari all'Intelligenza. Cumulabile.}
+{15195}{Conferisce un bonus di Competenza pari all'Intelligenza. Cumulabile.}
+{15196}{}
+{15197}{}
+{15198}{}
+{15199}{}
+{15200}{}
+{15201}{}
+{15202}{}
+{15203}{}
+{15204}{}
+{15205}{}
+{15206}{}
+{15207}{}
+{15208}{}
+{15209}{Danni:3-15 Fatica:3-15}
+{15210}{}
+{15211}{}
+{15212}{}
+{15213}{Condividi la tua esperienza con il resto del gruppo}

@@ -1,0 +1,15 @@
+{1}{A quanto pare sta diventando un'abitudine. [Ride.] Grazie per avermi restituito a questo mondo.}{A quanto pare sta diventando un'abitudine. [Ride.] Grazie per avermi restituito a questo mondo.}{}{1}{}{}
+{2}{Non vale nemmeno la pena parlarne, davvero. Vuoi unirti di nuovo a me?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Tu unire.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{  lf30 1}
+{10}{Certamente. Non occorre nemmeno chiederlo.}{Certamente. Non occorre nemmeno chiederlo.}{}{2}{}{}
+{11}{Andiamo, allora.}{}{5}{}{-10}{}
+{12}{Va bene.}{}{-4}{}{-10}{}
+{15}{Ci sarà altro?}{Ci sarà altro?}{}{3}{}{}
+{16}{N:}{}{1}{}{0}{}
+{20}{Se non desiderate riportarmi in vita, vi prego di lasciarmi riposare in pace.}{Se non desiderate riportarmi in vita, vi prego di lasciarmi riposare in pace.}{}{4}{}{}
+{25}{Grazie ancora per avermi riportato indietro. Cosa posso fare per voi?}{Grazie ancora per avermi riportato indietro. Cosa posso fare per voi?}{}{5}{}{}
+{26}{Non vale nemmeno la pena parlarne, davvero. Vuoi unirti di nuovo a me?}{}{5}{}{15}{jo 0 10}
+{27}{Tu unire.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{}
+{34}{A quanto pare sta diventando un'abitudine. [Ride.] Grazie per avermi restituito a questo mondo.}{A quanto pare sta diventando un'abitudine. [Ride.] Grazie per avermi restituito a questo mondo.}{}{6}{}{}

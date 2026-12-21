@@ -1,0 +1,47 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:11, 4}{}{1}{}{25}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Oh! Vedo che hai fatto molta pratica, mago. È un onore incontrare un uomo della tua potenza. Come posso servirvi?}{Oh! Vedo che hai fatto molta pratica, maga. È un onore incontrare una signora della tua potenza. Come posso servirvi?}{}{}{}{}
+{9}{T:11, 4}{}{1}{}{25}{}
+{10}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{11}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Sei tornato. Ti porto i miei saluti, grande. Di cosa hai bisogno?}{Sei tornato. Ti porto i miei saluti, grande. Di cosa hai bisogno?}{}{}{}{}
+{15}{T:11, 4}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Fermati! La presenza della tecnologia ti circonda... vattene da questo luogo! Non hai affari qui.}{Fermati! La presenza della tecnologia ti circonda... vattene da questo luogo! Non hai affari qui.}{}{}{}{}
+{20}{I:}{}{1}{}{0}{re -3}
+{21}{F:}{}{1}{}{0}{re -1}
+{22}{E:}{}{1}{}{0}{}
+{23}{}{}{}{}{}{}
+{24}{}{}{}{}{}{}
+{25}{C'è nient'altro?}{C'è nient'altro?}{}{}{}{}
+{26}{T:11, 4}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Dispongo di oggetti per la magia offensiva e la negromanzia oscura. Bastoni incantati, pergamene e pozioni, cose di cui un mago può aver bisogno per agire con sicurezza in ogni situazione. Per favore, guarda pure in giro e fammi sapere se hai domande.}{Dispongo di oggetti per la magia offensiva e la negromanzia oscura. Bastoni incantati, pergamene e pozioni, cose di cui un mago può aver bisogno per agire con sicurezza in ogni situazione. Per favore, guarda pure in giro e fammi sapere se hai domande.}{}{}{}{}
+{31}{T:11, 4}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Cosa vuoi @pcname@?}{Cosa vuoi @pcname@?}{}{}{}{}
+{36}{T:11, 4}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}
+{40}{[Un'espressione di riconoscimento attraversa il volto del mago.] Sei tornato a tentare la sorte, eh? Non sei che uno sciocco! Vattene da qui all'istante... prima che tu faccia agire la magia in modo innaturale!}{[Un'espressione di riconoscimento attraversa il volto del mago.] Sei tornato a tentare la sorte, eh? Non sei che uno sciocco! Vattene da qui all'istante... prima che tu faccia agire la magia in modo innaturale!}{}{}{}{}
+{41}{I:}{}{1}{}{0}{re -3}
+{42}{F:}{}{1}{}{0}{re -1}
+{43}{E:}{}{1}{}{0}{}
+{44}{Vattene da questo luogo, abominio tecnologico!}{Vattene da questo luogo, abominio tecnologico!}{}{}{}{}
+{45}{I:}{}{1}{}{0}{re -3}
+{46}{F:}{}{1}{}{0}{re -1}
+{47}{E:}{}{1}{}{0}{}

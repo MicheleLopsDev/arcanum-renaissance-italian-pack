@@ -1,0 +1,22 @@
+{1}{Benvenuti sulla Linea di Brackenton. Offriamo servizi ferroviari in tutto il Regno Unito. Dove volete andare oggi?}{Benvenuti sulla Linea di Brackenton. Offriamo servizi ferroviari in tutto il Regno Unito. Dove volete andare oggi?}{}{}{}{}
+{2}{Ashbury.}{}{5}{lf 5 0}{-14}{}
+{3}{Radice Nera.}{}{5}{lf 6 0}{-20}{}
+{4}{Tarant.}{}{5}{lf 7 0}{-26}{}
+{5}{Devo ottenere un rimborso.}{}{5}{}{12}{}
+{6}{E:}{}{5}{}{0}{}
+{7}{Io vado ad Ashbury!}{}{-4}{lf 5 0}{-14}{}
+{8}{Io vado a Radicenera.}{}{-4}{lf 6 0}{-20}{}
+{9}{Io vado a Tarant.}{}{-4}{lf 7 0}{-26}{}
+{10}{Io voglio soldi indietro.}{}{-4}{}{12}{}
+{11}{E:}{}{-4}{}{0}{}
+{12}{[Sospira.] Oh davvero? C'è una tassa non rimborsabile di 25 monete a prenotazione per la maggior parte dei servizi di viaggio. Qual era la vostra destinazione di viaggio?}{[Sospira.] Oh davvero? C'è una tassa non rimborsabile di 25 monete a prenotazione per la maggior parte dei servizi di viaggio. Qual era la vostra destinazione di viaggio?}{}{}{}{}
+{13}{Ashbury.}{}{5}{lf 5 0}{-17}{}
+{14}{Radice Nera.}{}{5}{lf 6 0}{-23}{}
+{15}{Tarant.}{}{5}{lf 7 0}{-29}{}
+{16}{Io stavo andando ad Ashbury.}{}{-4}{lf 5 0}{-17}{}
+{17}{Io stavo andando a Radicenera.}{}{-4}{lf 6 0}{-23}{}
+{18}{Io stavo andando a Tarant.}{}{-4}{lf 7 0}{-29}{}
+{19}{F:}{}{1}{}{0}{}
+{20}{G:}{}{}{}{}{}
+{21}{E:}{}{1}{}{0}{}
+{22}{}{}{}{}{}{}

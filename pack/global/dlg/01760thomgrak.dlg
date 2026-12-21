@@ -1,0 +1,74 @@
+{1}{Salve, compare! Il mio nome è Thom Grak. Senti, non è che per caso conosci un tizio di nome de Cesare?}{Salve, signora! Il mio nome è Thom Grak. Senti, non è che per caso conosci un tizio di nome de Cesare?}{}{}{}{ }
+{2}{Un Mezzorco si degna di rivolgermi la parola? Che disgusto.}{}{5}{ra1}{20}{lf1 1 }
+{3}{Lasciano che i Mezzorchi vaghino senza meta per le strade qui, eh?}{}{5}{ra2}{25}{lf1 1 }
+{4}{Un Mezzorco si degna di rivolgermi la parola? Che disgusto.}{}{5}{ra3}{30}{lf1 1 }
+{5}{Un Mezzorco si degna di rivolgermi la parola? Che disgusto.}{}{5}{ra4}{35}{lf1 1 }
+{9}{Lasciano che i Mezzorchi vaghino senza meta per le strade qui, eh?}{}{5}{ra5}{40}{lf1 1 }
+{10}{Lasciano che i Mezzorchi vaghino senza meta per le strade qui, eh?}{}{5}{ra6}{45}{lf1 1 }
+{11}{No, temo di non averne avuto il piacere.}{}{5}{}{60}{lf1 1 }
+{12}{Oh, uh, sì, ho avuto il piacere di conoscerlo. [Menti]}{}{5}{gf2343 0}{80}{al-25, re+5, lf1 1 }
+{13}{Ma certo, l'ho incontrato.}{}{5}{gf2343 1}{90}{lf1 1 }
+{14}{Urgh?}{}{-4}{}{110}{lf1 1 }
+{19}{E:}{}{1}{}{0}{ }
+{20}{[Finge sconcerto.] Oh, scusami, che sfacciataggine la mia nel rivolgermi a qualcuno della tua statura. [Ride.] Ma piantala, compare! Fino all'invenzione del vaporetto di Bates voi umani eravate considerati poco meglio di noi, dico bene?}{[Finge sconcerto.] Oh, scusami, che sfacciataggine la mia nel rivolgermi a qualcuno della tua statura. [Ride.] Ma piantala, signorina! Fino all'invenzione del vaporetto di Bates voi umani eravate considerati poco meglio di noi, dico bene?}{}{}{}{ }
+{21}{Suppongo che tu abbia ragione. Cosa mi stavi chiedendo?}{}{5}{}{50}{ }
+{22}{Ti ringrazierei se ricordassi il tuo posto, mezzosangue.}{}{5}{}{100}{re-5 }
+{25}{[Ride di te per un momento prima di tirare fuori una pila di carte dalla tasca e sventolarla davanti alla tua faccia.] Guarda qui, compare! Ho tutte le mie carte - sono un cittadino rispettoso della legge, io. Registrato e tutto il resto. [Ride di nuovo.] Sono civilizzato sul serio, io. Almeno quanto un nano di città, eh?}{[Ride di te per un momento prima di tirare fuori una pila di carte dalla tasca e sventolarla davanti alla tua faccia.] Guarda qui, signorina! Ho tutte le mie carte - sono un cittadino rispettoso della legge, io. Registrato e tutto il resto. [Ride di nuovo.] Sono civilizzato sul serio, io. Almeno quanto un nano di città, eh?}{}{}{}{ }
+{26}{Chiedo scusa, non intendevo offendere. Cosa mi stavi chiedendo?}{}{5}{}{50}{ }
+{27}{Ti ringrazierei se ricordassi il tuo posto, mezzosangue.}{}{5}{}{100}{re-5 }
+{30}{[Finge sconcerto.] Oh, scusami, che sfacciataggine la mia nel rivolgermi a un elfo tanto alto e possente. [Ride.] Ma piantala, compare! Le mie orecchie sono appuntite quasi quanto le tue, eh? Scommetto che abbiamo dello stesso sangue nelle vene, che ne dici?}{[Finge sconcerto.] Oh, scusami, che sfacciataggine la mia nel rivolgermi a un'elfa tanto alta e possente. [Ride.] Ma piantala, signorina! Le mie orecchie sono appuntite quasi quanto le tue, eh? Scommetto che abbiamo dello stesso sangue nelle vene, che ne dici?}{}{}{}{ }
+{31}{Chiedo scusa, non intendevo offendere. Cosa mi stavi chiedendo?}{}{5}{}{50}{ }
+{32}{Come osi paragonare la tua razza a quella degli elfi, mezzosangue!}{}{5}{}{100}{re-5 }
+{35}{[Finge sconcerto.] Oh, scusami, che sfacciataggine la mia nel rivolgermi a qualcuno dell"alta società". [Ride.] Ma piantala, compare! Le mie orecchie sono appuntite quasi quanto le tue, eh? Scommetto che abbiamo dello stesso sangue nelle vene, eh? Noi mezzosangue dobbiamo restare uniti.}{[Finge sconcerto.] Oh, scusami, che sfacciataggine la mia nel rivolgermi a qualcuno dell"alta società". [Ride.] Ma piantala, signorina! Le mie orecchie sono appuntite quasi quanto le tue, eh? Scommetto che abbiamo dello stesso sangue nelle vene, eh? Noi mezzosangue dobbiamo restare uniti.}{}{}{}{ }
+{36}{Chiedo scusa, non intendevo offendere. Cosa mi stavi chiedendo?}{}{5}{}{50}{ }
+{37}{Come osi paragonare la tua razza alla mia, Orco!}{}{5}{}{100}{ }
+{40}{[Ride di te per un momento prima di tirare fuori una pila di carte dalla tasca e sventolarla davanti alla tua faccia.] Guarda qui, compare! Ho tutte le mie carte - sono un cittadino rispettoso della legge, io. Registrato e tutto il resto. [Ride di nuovo.] Sono civilizzato sul serio, io. Almeno quanto un gnomo altolocato, eh?}{[Ride di te per un momento prima di tirare fuori una pila di carte dalla tasca e sventolarla davanti alla tua faccia.] Guarda qui, signorina! Ho tutte le mie carte - sono un cittadino rispettoso della legge, io. Registrato e tutto il resto. [Ride di nuovo.] Sono civilizzato sul serio, io. Almeno quanto un gnomo altolocato, eh?}{}{}{}{ }
+{41}{Chiedo scusa, non intendevo offendere. Cosa mi stavi chiedendo?}{}{5}{}{50}{ }
+{42}{Ti ringrazierei se ricordassi il tuo posto, mezzosangue.}{}{5}{}{100}{re-5 }
+{45}{[Ride di te per un momento prima di tirare fuori una pila di carte dalla tasca e sventolarla davanti alla tua faccia.] Guarda qui, compare! Ho tutte le mie carte - sono un cittadino rispettoso della legge, io. Registrato e tutto il resto. [Ride di nuovo.] Sono civilizzato sul serio, io. Almeno quanto un halfling di città, eh?}{[Ride di te per un momento prima di tirare fuori una pila di carte dalla tasca e sventolarla davanti alla tua faccia.] Guarda qui, signorina! Ho tutte le mie carte - sono un cittadino rispettoso della legge, io. Registrato e tutto il resto. [Ride di nuovo.] Sono civilizzato sul serio, io. Almeno quanto un halfling di città, eh?}{}{}{}{ }
+{46}{Chiedo scusa, non intendevo offendere. Cosa mi stavi chiedendo?}{}{5}{}{50}{ }
+{47}{Ti ringrazierei se ricordassi il tuo posto, mezzosangue.}{}{5}{}{100}{re-5 }
+{50}{Chiedevo se avevi familiarità con Sir M. de Cesare, ubric... emh, esquire, intendevo. [Ti sorride largamente.]}{Chiedevo se avevi familiarità con Sir M. de Cesare, ubric... emh, esquire, intendevo. [Ti sorride largamente.]}{}{}{}{ }
+{51}{No, temo di non averne avuto il piacere.}{}{5}{}{60}{ }
+{52}{Oh, uh, sì, ho avuto il piacere di conoscerlo. [Menti]}{}{5}{gf2343 0}{80}{al-25, re+5 }
+{53}{Ma certo, l'ho incontrato.}{}{5}{gf2343 1}{90}{ }
+{54}{No, non lo conosco. Buona giornata.}{}{5}{}{0}{ }
+{60}{Ah! Questo è ovvio, altrimenti non l'avresti definito un "piacere". Be', se ti capita di vederlo, potresti dirgli di muovere il sedere fino al chiosco sotterraneo di Kensington Broadway? Avrebbe dovuto incontrarmi qui più di un'ora fa.}{Ah! Questo è ovvio, altrimenti non l'avresti definito un "piacere". Be', se ti capita di vederlo, potresti dirgli di muovere il sedere fino al chiosco sotterraneo di Kensington Broadway? Avrebbe dovuto incontrarmi qui più di un'ora fa.}{}{}{}{qu1130 1 }
+{61}{Assolutamente.}{}{5}{}{0}{qu1130 2, fl 70}
+{62}{Le sembro forse un investigatore privato? Credo che declinerò.}{}{5}{}{0}{fl 71}
+{63}{Qualche idea su dove possa trovarsi questo tizio?}{}{5}{}{75}{ }
+{70}{Splendido! Molte grazie, signore. Buona giornata.}{Splendido! Molte grazie, signora. Buona giornata.}{}{}{}{ }
+{71}{Ah, be'. Fai come ti pare. Scusa per il disturbo.}{Ah, be'. Fai come ti pare. Scusa per il disturbo.}{}{}{}{ }
+{75}{Molto probabilmente in fondo a una bottiglia da qualche parte, a meno che io non mi sbagli.}{Molto probabilmente in fondo a una bottiglia da qualche parte, a meno che io non mi sbagli.}{}{}{}{ }
+{76}{Gli farò sapere che lo stai cercando, se lo vedo.}{}{5}{}{0}{qu1130 2, fl 70}
+{77}{Preferisco non frequentare ubriaconi, signore.}{}{5}{}{0}{fl 71}
+{80}{Ah! Bugiardo! Prendi in giro il vecchio Thom! Mi piaci, ragazzo! So che stai mentendo sul fatto di conoscerlo, perché nessuno definirebbe un "piacere" incontrarlo! Be', se ti capita di vederlo, potresti dirgli di muovere il sedere fino al chiosco sotterraneo di Kensington Broadway? Avrebbe dovuto incontrarmi qui più di un'ora fa.}{Ah! Bugiarda! Prendi in giro il vecchio Thom! Mi piaci, signorina! So che stai mentendo sul fatto di conoscerlo, perché nessuno definirebbe un "piacere" incontrarlo! Be', se ti capita di vederlo, potresti dirgli di muovere il sedere fino al chiosco sotterraneo di Kensington Broadway? Avrebbe dovuto incontrarmi qui più di un'ora fa.}{}{}{}{ }
+{81}{Assolutamente.}{}{5}{}{0}{qu1130 2, fl 70}
+{82}{Le sembro forse un investigatore privato? Credo che declinerò.}{}{5}{}{0}{fl 71}
+{83}{Qualche idea su dove possa trovarsi questo tizio?}{}{5}{}{75}{ }
+{90}{Davvero? Dov'è quel vecchio bacucco?}{Davvero? Dov'è quel vecchio bacucco?}{}{}{}{ }
+{91}{È al Club dei Gentiluomini, ubriaco fradicio.}{}{5}{}{150}{ }
+{100}{[Ti poggia una mano sul braccio.] Suvvia, non ce n'è bisogno, no? Siamo tutti civilizzati in un modo o nell'altro, o sbaglio?}{[Ti poggia una mano sul braccio.] Suvvia, non ce n'è bisogno, no? Siamo tutti civilizzati in un modo o nell'altro, o sbaglio?}{}{}{}{ }
+{101}{Suppongo tu abbia ragione. Cosa mi stavi chiedendo?}{}{5}{}{50}{ }
+{102}{Toglimi le mani di dosso, maledetta scimmia lurida!}{}{5}{}{0}{re-10, fl 71}
+{103}{Preferirei non continuare questa conversazione.}{}{5}{}{0}{fl 71}
+{110}{Acciderba! Un completo idiota! Ah! Felice di conoscerti, ragazzo! Come ti tratta la gente da queste parti?}{Acciderba! Un'idiota fatta e finita! Ah! Felice di conoscerti, ragazza! Come ti tratta la gente da queste parti?}{}{}{}{ }
+{111}{Io non idiota.}{}{-4}{}{120}{ }
+{119}{E:}{}{1}{}{0}{ }
+{120}{Certo che no. Forse un po' danneggiato nella testa, niente di più, eh? Beh, lo conosci quel tizio di de Cesare o no?}{Certo che no. Forse un po' danneggiato nella testa, niente di più, eh? Beh, lo conosci quel tizio di de Cesare o no?}{}{}{}{ }
+{121}{Ugh.}{}{-4}{}{130}{ }
+{129}{E:}{}{1}{}{0}{ }
+{130}{Esatto. Be', se lo vedi in giro, digli che il vecchio Thom Grak lo sta aspettando al chiosco sotterraneo di Kensington Broadway. Capito?}{Esatto. Be', se lo vedi in giro, digli che il vecchio Thom Grak lo sta aspettando al chiosco sotterraneo di Kensington Broadway. Capito?}{}{}{}{qu1130 1 }
+{131}{Urk.}{}{-4}{}{0}{qu1130 2, fl 70}
+{140}{Felice di rivederti. Spero che le cose ti vadano bene.}{Felice di rivederti. Spero che le cose ti vadano bene.}{}{}{}{ }
+{143}{Non ho ancora trovato il tuo amico.}{}{5}{qu1130 2}{0}{fl 160}
+{144}{Io non trova tizio.}{}{-4}{qu1130 2}{0}{fl 160}
+{145}{Se trovo il tuo amico, gli dirò che lo stai cercando.}{}{5}{qu1130 1}{0}{qu1130 2, fl 70}
+{146}{Io va a trovare tuo amico.}{}{-4}{qu1130 1}{0}{qu1130 2, fl 70}
+{147}{Di cosa parlavamo l'ultima volta che ci siamo incontrati?}{}{5}{qu1130 0}{50}{ }
+{148}{Di che parlamo noi?}{}{-4}{qu1130 0}{50}{ }
+{149}{E:}{}{1}{}{0}{ }
+{150}{Ottimo! Potresti portargli un messaggio da parte mia? Digli di muovere il sedere fino al chiosco sotterraneo di Kensington Broadway, avrebbe dovuto incontrarmi qui più di un'ora fa. Preferirei non, ehm, andare a cercarlo al club di persona, nel caso si sia già messo in cammino verso di qui. Mi dispiacerebbe perderlo...}{Ottimo! Potresti portargli un messaggio da parte mia? Digli di muovere il sedere fino al chiosco sotterraneo di Kensington Broadway, avrebbe dovuto incontrarmi qui più di un'ora fa. Preferirei non, ehm, andare a cercarlo al club di persona, nel caso si sia già messo in cammino verso di qui. Mi dispiacerebbe perderlo...}{}{}{}{ }
+{151}{Certamente.}{}{5}{}{0}{qu1130 2, fl 70}
+{152}{Le sembro forse un messaggero? Credo che declinerò, signore.}{}{5}{}{0}{fl 71}
+{160}{Bene, fammi sapere se lo trovi, eh?}{Bene, fammi sapere se lo trovi, eh?}{}{}{}{ }

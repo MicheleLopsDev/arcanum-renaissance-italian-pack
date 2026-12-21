@@ -1,0 +1,84 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Sei Fahrkus?}{}{5}{lf1 0, re41, lf5 0}{20}{lf1 1 }
+{3}{Devo averti sentito male...}{}{5}{re-40, ch10, lf5 0}{120}{re50 }
+{4}{La prego, perdoni la mia presenza, signore. Non intendo offenderla.}{}{5}{re-40, ch-9, lf5 0}{130}{ }
+{5}{Parlami di nuovo in quel modo e te ne pentirai amaramente.}{}{5}{re-40, sk2 4, lf5 0}{150}{re45 }
+{6}{Tu essere tipo Fargus?}{}{-4}{lf1 0, lf5 0}{100}{lf1 1 }
+{7}{Sono tornato per cercare di convincerti a darmi il manufatto.}{}{5}{lf3 1, lf5 0}{160}{ }
+{8}{Io volere cosa di Arboolah!}{}{-4}{lf3 1, lf5 0}{160}{ }
+{9}{Volevo farti sapere che ho mentito sul fatto che Arbalah rimuovesse la maledizione.}{}{5}{lf2 1, lf6 0}{80}{ }
+{10}{Io mentire a te su Arboodah che togliere maledizione via!}{}{-4}{lf2 1, lf6 0}{80}{ }
+{11}{Apprezzerei se ti rivolgessi a me con rispetto, signore.}{}{5}{re-40, sk2 4, lf5 0}{150}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{[Questo tipo dall'aria burbera ti squadra con sospetto.] Chi lo vuole sapere? Che ci fai in...[si guarda intorno]...casa mia?}{[Questo tipo dall'aria burbera ti squadra con sospetto.] Chi lo vuole sapere? Che ci fai in...[si guarda intorno]...casa mia?}{}{}{}{ }
+{21}{Sono qui per conto di Arbalah. Gli restituirai ciò che è suo, o morirai.}{}{5}{sk2 4}{30}{ }
+{22}{Sono venuto a recuperare ciò che hai rubato ad Arbalah.}{}{5}{}{110}{ }
+{23}{Sono venuto ad avvertirti di una maledizione che è stata scagliata contro di te.}{}{5}{}{50}{ }
+{30}{[All'improvviso sembra molto insicuro.] Che... che vuoi dire? Io, ehm, non ho, ehm, idea di cosa tu stia parlando.}{[All'improvviso sembra molto insicuro.] Che... che vuoi dire? Io, ehm, non ho, ehm, idea di cosa tu stia parlando.}{}{}{}{ }
+{31}{[Lo afferri.] Questo è il tuo ultimo avvertimento, verme senza spina dorsale!}{}{5}{}{40}{ }
+{40}{Ecco! Eccolo! Ti prego, non farmi del male! [Ti porge frettolosamente il manufatto.]}{Ecco! Eccolo! Ti prego, non farmi del male! [Ti porge frettolosamente il manufatto.]}{}{}{}{in -5697, lf5 1 }
+{41}{Grazie. Per ora puoi vivere. Buona giornata.}{}{5}{}{0}{ }
+{42}{In verità, penso che ti ucciderò, semplicemente per il gusto di farlo.}{}{5}{}{0}{fl 179 ,co}
+{43}{Va bene. Io non fare male a te. Ciao ciao.}{}{-4}{}{0}{ }
+{44}{Però voglio farti molto male comunque. Sarà divertente!}{}{-4}{}{0}{fl 179 ,co}
+{50}{Ma... di che stai p..parlando? Quale m...maledizione?}{Ma... di che stai p..parlando? Quale m...maledizione?}{}{}{}{ }
+{51}{Arbalah ha maledetto te e Brehgo. Il tuo spirito è intrappolato qui.}{}{5}{}{60}{ }
+{60}{Quel dannato prete! D...deve essere quello che ho sentito mentre fuggivo dalla caverna. Il f...fantasma di Brehgo!}{Quel dannato prete! D...deve essere quello che ho sentito mentre fuggivo dalla caverna. Il f...fantasma di Brehgo!}{}{}{}{ }
+{61}{Dammi il manufatto e Arbalah rimuoverà la maledizione. [Mentendo.]}{}{5}{ps4}{70}{ }
+{62}{Dammi il manufatto e Arbalah rimuoverà la maledizione. [Mentendo.]}{}{5}{ps-3}{90}{ }
+{63}{Dammi cosa e Arbuuloh togliere maledizione via!}{}{-4}{}{90}{ }
+{64}{Dammi il manufatto e non ti ucciderò.}{}{5}{sk2 -3}{0}{re-10, fl 209}
+{65}{Dammi il manufatto e non ti ucciderò.}{}{5}{sk2 4}{30}{ }
+{69}{E:}{}{1}{}{0}{ }
+{70}{Ecco! Eccolo! Ti prego, portaglielo indietro, presto! [Ti porge frettolosamente il manufatto.]}{Ecco! Eccolo! Ti prego, portaglielo indietro, presto! [Ti porge frettolosamente il manufatto.]}{}{}{}{in -5697 }
+{71}{Grazie. Buona giornata, signore.}{}{5}{}{0}{lf2 1, lf3 0 }
+{72}{Oh, in verità, ho mentito riguardo all'intera faccenda del "rimuovere la maledizione".}{}{5}{}{80}{re-10 }
+{73}{Grazie. Ora posso ucciderti senza sporcarmi di sangue.}{}{5}{}{0}{fl 179 ,co}
+{80}{C..che intendi dire? Cosa stai dicendo?}{C..che intendi dire? Cosa stai dicendo?}{}{}{}{lf6 1 }
+{81}{Ascolta attentamente, imbecille. La maledizione non sarà tolta. Ho mentito.}{}{5}{}{0}{fl 179 ,co}
+{82}{Ha hah! Sciocco credulone! Mi hai creduto!}{}{-4}{}{0}{fl 179 ,co}
+{90}{Devi credermi piuttosto stupido! Non farebbe mai nulla per aiutarmi dopo quello che noi, cioè, ehm, Brehgo ha fatto a lui e alla sua famiglia!}{Devi credermi piuttosto stupido! Non farebbe mai nulla per aiutarmi dopo quello che noi, cioè, ehm, Brehgo ha fatto a lui e alla sua famiglia!}{}{}{}{ }
+{91}{Non è niente in confronto a ciò che sto per farti!}{}{5}{sk2 4}{40}{ }
+{92}{Ti faccio molto male se non tu dare me cosa!!}{}{-4}{sk2 4}{40}{ }
+{93}{Non è niente in confronto a ciò che sto per farti!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{94}{Ti faccio molto male se non tu dare me cosa!!}{}{-4}{sk2 -3}{0}{fl 179 ,co}
+{98}{Se è questo che senti, ti lascerò in pace.}{}{5}{}{0}{lf3 1 }
+{99}{Va bene. Io andare via allora.}{}{-4}{}{0}{lf3 1 }
+{100}{[Questo tipo dall'aria burbera ti squadra con sospetto.] Vattene via di qui e lasciami in pace, sempliciotto!}{[Questo tipo dall'aria burbera ti squadra con sospetto.] Vattene via di qui e lasciami in pace, sempliciotto!}{}{}{}{lf3 1 }
+{101}{Abdooler ha maledetto te. Tu fantasma intrappolato qui!}{}{-4}{}{60}{ }
+{102}{Dammi la roba di Arbuddah o ti spacco la testa!}{}{-4}{sk2 4}{40}{ }
+{110}{Io... uh... n... non ho alcuna idea di cosa stiate parlando!}{Io... uh... n... non ho alcuna idea di cosa stiate parlando!}{}{}{}{ }
+{111}{Deve essere estremamente prezioso per valere una maledizione eterna.}{}{5}{}{50}{ }
+{112}{Sono stanco di te e della tua balbuzie. Dammi il manufatto!}{}{5}{sk2 4}{30}{ }
+{120}{Io, uh, devo aver, uh, non sapevo, cioè, io uh, vi avevo scambiato per qualcun altro, temo. Vi prego di perdonarmi...}{Io, uh, devo aver, uh, non sapevo, cioè, io uh, vi avevo scambiato per qualcun altro, temo. Vi prego di perdonarmi...}{}{}{}{ }
+{121}{Sono qui per conto di Arbalah. Gli restituirai ciò che è suo, o morirai.}{}{5}{sk2 4}{30}{ }
+{122}{Sono venuto a recuperare ciò che hai rubato ad Arbalah.}{}{5}{}{110}{ }
+{123}{Sono venuto ad avvertirti di una maledizione che è stata scagliata contro di te.}{}{5}{}{50}{ }
+{130}{Non ci sono scuse per degli sciocchi buoni a nulla come te!}{Non ci sono scuse per degli sciocchi buoni a nulla come te!}{}{}{}{ }
+{131}{[Lo schiaffeggi.] Pretendo soddisfazione, cane!}{}{5}{sk2 4}{150}{re45 }
+{132}{[Lo schiaffeggi.] Pretendo soddisfazione, cane!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{133}{Vi prego, signore, solo un momento, so di non essere degno di parlarvi.}{}{5}{}{140}{re41 }
+{140}{D'accordo allora, finché capisci il tuo posto... cosa vuoi?}{D'accordo allora, finché capisci il tuo posto... cosa vuoi?}{}{}{}{ }
+{141}{Il mio posto è ballare sulla vostra tomba, sciocco!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{142}{Sono venuto a recuperare ciò che hai rubato ad Arbalah.}{}{5}{}{110}{ }
+{143}{Sono venuto ad avvertirti di una maledizione che è stata scagliata contro di te.}{}{5}{}{50}{ }
+{144}{Il mio posto è ballare sulla vostra tomba, sciocco!}{}{5}{sk2 4}{150}{re45 }
+{150}{[Urla e si copre il volto con le mani.] P..p..per favore, signore, non mi faccia del male... Mi dispiace per qualsiasi offesa io le abbia recato...}{[Urla e si copre il volto con le mani.] P..p..per favore, signora, non mi faccia del male... Mi dispiace per qualsiasi offesa io le abbia recato...}{}{}{}{ }
+{151}{Sono qui per conto di Arbalah. Gli restituirai ciò che è suo, o morirai.}{}{5}{sk2 4}{30}{ }
+{160}{Te l'ho già detto prima di lasciarmi in pace!}{Te l'ho già detto prima di lasciarmi in pace!}{}{}{}{ }
+{161}{Arbalah ha raddoppiato la maledizione...}{}{5}{ps4}{170}{ }
+{162}{[Lo afferri.] Dammi il manufatto di Arbalah o muori, cane!}{}{5}{sk2 4}{40}{ }
+{163}{[Lo afferri.] Dammi il manufatto di Arbalah o muori, cane!}{}{5}{sk2 -3}{0}{fl 179 ,co}
+{164}{Dammi la roba di Arbuddah o ti spacco la testa!}{}{-4}{sk2 4}{40}{ }
+{168}{E:}{}{-4}{}{0}{ }
+{169}{Se è questo che pensi, così sia.}{}{5}{}{0}{ }
+{170}{C...che cosa? Che vuoi dire?}{C...che cosa? Che vuoi dire?}{}{}{}{ }
+{171}{Dammi il suo manufatto, e lui ti libererà... [Mentendo.]}{}{5}{}{70}{ }
+{180}{D...dove sono?... Che dolore! Ti prego... liberami!}{D...dove sono?... Che dolore! Ti prego... liberami!}{}{}{}{ }
+{181}{Sei morto.}{}{5}{}{190}{ }
+{182}{Tu essere mortato!}{}{-4}{}{190}{ }
+{190}{Cosa? Nooooooo!}{Cosa? Nooooooo!}{}{}{}{ }
+{191}{Sì. Oh, e sei condannato a restare intrappolato qui per sempre...}{}{5}{}{-6}{ }
+{192}{Eeeheehee. Tu rimani bloccato qui per sempre! Eeeheeheehee...}{}{-4}{}{-6}{ }
+{200}{Aaaaaaaaagh!!!! Per favore.... no.... Per favore....}{Aaaaaaaaagh!!!! Per favore.... no.... Per favore....}{}{}{}{ }
+{209}{Lasciami in pace, sciocco.}{Lasciami in pace, sciocco.}{}{}{}{ }

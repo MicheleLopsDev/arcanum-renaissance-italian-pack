@@ -1,0 +1,197 @@
+{1}{G:}{}{}{}{}{}
+{2}{Combattimento}{}{1}{}{8}{}
+{3}{Furto}{}{1}{}{14}{}
+{4}{Sociale}{}{1}{}{20}{}
+{5}{Tecnologico}{}{1}{}{26}{}
+{6}{Varie - Allineamento, Attitudine Tecnologica, Attitudine Magica, Maestria}{}{1}{}{128}{}
+{7}{}{}{}{}{}{}
+{8}{Addestramento al Combattimento Accelerato}{Addestramento al Combattimento Accelerato}{}{}{}{}
+{9}{Arco}{}{1}{}{32}{}
+{10}{Schivata}{}{1}{}{38}{}
+{11}{Mischia}{}{1}{}{44}{}
+{12}{Lancio}{}{1}{}{50}{}
+{13}{Altro Addestramento}{}{1}{}{1}{}
+{14}{Addestramento da Ladro Accelerato}{Addestramento da Ladro Accelerato}{}{}{}{}
+{15}{Occultamento}{}{1}{}{56}{}
+{16}{Borseggiare}{}{1}{}{62}{}
+{17}{Movimento Silenzioso}{}{1}{}{68}{}
+{18}{Individuare Trappole}{}{1}{}{74}{}
+{19}{Altro Addestramento}{}{1}{}{1}{}
+{20}{Addestramento Sociale Accelerato}{Addestramento Sociale Accelerato}{}{}{}{}
+{21}{Gioco d'azzardo}{}{1}{}{80}{}
+{22}{Contrattazione}{}{1}{}{86}{}
+{23}{Guarigione}{}{1}{}{92}{}
+{24}{Persuasione}{}{1}{}{98}{}
+{25}{Altro Addestramento}{}{1}{}{1}{}
+{26}{Istituto Tecnico di Arcanum.}{Istituto Tecnico di Arcanum.}{}{}{}{}
+{27}{Riparazione}{}{1}{}{104}{}
+{28}{Armi da fuoco}{}{1}{}{110}{}
+{29}{Scassinare}{}{1}{}{116}{}
+{30}{Arma Trappola}{}{1}{}{122}{}
+{31}{Altro Addestramento}{}{1}{}{1}{}
+{32}{Addestramento con l'arco}{Addestramento con l'arco}{}{}{}{}
+{33}{T:0}{}{1}{}{32}{}
+{34}{Esperto}{}{1}{}{32}{tr 0 2}
+{35}{Maestro}{}{1}{}{32}{tr 0 3}
+{36}{altra Mischia}{}{1}{}{8}{}
+{37}{E:}{}{1}{}{}{}
+{38}{Schivata}{Schivata}{}{}{}{}
+{39}{T:1}{}{1}{}{38}{}
+{40}{Esperto}{}{1}{}{38}{tr 1 2}
+{41}{Maestro}{}{1}{}{38}{tr 1 3}
+{42}{altra Mischia}{}{1}{}{8}{}
+{43}{E:}{}{1}{}{}{}
+{44}{Mischia}{Mischia}{}{}{}{}
+{45}{T:2}{}{1}{}{44}{}
+{46}{Esperto}{}{1}{}{44}{tr 2 2}
+{47}{Maestro}{}{1}{}{44}{tr 2 3}
+{48}{altra Mischia}{}{1}{}{8}{}
+{49}{E:}{}{1}{}{}{}
+{50}{Lancio}{Lancio}{}{}{}{}
+{51}{T:3}{}{1}{}{50}{}
+{52}{Esperto}{}{1}{}{50}{tr 3 2}
+{53}{Maestro}{}{1}{}{50}{tr 3 3}
+{54}{altra Mischia}{}{1}{}{8}{}
+{55}{E:}{}{1}{}{}{}
+{56}{Occultamento}{Occultamento}{}{}{}{}
+{57}{T:4}{}{1}{}{56}{}
+{58}{Esperto}{}{1}{}{56}{tr 4 2}
+{59}{Maestro}{}{1}{}{56}{tr 4 3}
+{60}{altro Furto}{}{1}{}{14}{}
+{61}{E:}{}{1}{}{}{}
+{62}{Borseggiare}{Borseggiare}{}{}{}{}
+{63}{T:5}{}{1}{}{62}{}
+{64}{Esperto}{}{1}{}{62}{tr 5 2}
+{65}{Maestro}{}{1}{}{62}{tr 5 3}
+{66}{altro Furto}{}{1}{}{14}{}
+{67}{E:}{}{1}{}{}{}
+{68}{Movimento Silenzioso}{Movimento Silenzioso}{}{}{}{}
+{69}{T:6}{}{1}{}{68}{}
+{70}{Esperto}{}{1}{}{68}{tr 6 2}
+{71}{Maestro}{}{1}{}{68}{tr 6 3}
+{72}{altro Furto}{}{1}{}{14}{}
+{73}{E:}{}{1}{}{}{}
+{74}{Individuare Trappole}{Individuare Trappole}{}{}{}{}
+{75}{T:7}{}{1}{}{74}{}
+{76}{Esperto}{}{1}{}{74}{tr 7 2}
+{77}{Maestro}{}{1}{}{74}{tr 7 3}
+{78}{altro Furto}{}{1}{}{14}{}
+{79}{E:}{}{1}{}{}{}
+{80}{Gioco d'azzardo}{Gioco d'azzardo}{}{}{}{}
+{81}{T:8}{}{1}{}{80}{}
+{82}{Esperto}{}{1}{}{80}{tr 8 2}
+{83}{Maestro}{}{1}{}{80}{tr 8 3}
+{84}{altro Sociale}{}{1}{}{20}{}
+{85}{E:}{}{1}{}{}{}
+{86}{Contrattare}{Contrattare}{}{}{}{}
+{87}{T:9}{}{1}{}{86}{}
+{88}{Esperto}{}{1}{}{86}{tr 9 2}
+{89}{Maestro}{}{1}{}{86}{tr 9 3}
+{90}{altro Sociale}{}{1}{}{20}{}
+{91}{E:}{}{1}{}{}{}
+{92}{Guarigione}{Guarigione}{}{}{}{}
+{93}{T:10}{}{1}{}{92}{}
+{94}{Esperto}{}{1}{}{92}{tr 10 2}
+{95}{Maestro}{}{1}{}{92}{tr 10 3}
+{96}{altro Sociale}{}{1}{}{20}{}
+{97}{E:}{}{1}{}{}{}
+{98}{Persuasione}{Persuasione}{}{}{}{}
+{99}{T:11}{}{1}{}{98}{}
+{100}{Esperto}{}{1}{}{98}{tr 11 2}
+{101}{Maestro}{}{1}{}{98}{tr 11 3}
+{102}{altro Sociale}{}{1}{}{20}{}
+{103}{E:}{}{1}{}{}{}
+{104}{Riparazione}{Riparazione}{}{}{}{}
+{105}{T:12}{}{1}{}{104}{}
+{106}{Esperto}{}{1}{}{104}{tr 12 2}
+{107}{Maestro}{}{1}{}{104}{tr 12 3}
+{108}{altra Tecnologia}{}{1}{}{26}{}
+{109}{E:}{}{1}{}{}{}
+{110}{Armi da fuoco}{Armi da fuoco}{}{}{}{}
+{111}{T:13}{}{1}{}{110}{}
+{112}{Esperto}{}{1}{}{110}{tr 13 2}
+{113}{Maestro}{}{1}{}{110}{tr 13 3}
+{114}{altra Tecnologia}{}{1}{}{26}{}
+{115}{E:}{}{1}{}{}{}
+{116}{Scassinare}{Scassinare}{}{}{}{}
+{117}{T:14}{}{1}{}{116}{}
+{118}{Esperto}{}{1}{}{116}{tr 14 2}
+{119}{Maestro}{}{1}{}{116}{tr 14 3}
+{120}{altra Tecnologia}{}{1}{}{26}{}
+{121}{E:}{}{1}{}{}{}
+{122}{Arma Trappola}{Arma Trappola}{}{}{}{}
+{123}{T:15}{}{1}{}{122}{}
+{124}{Esperto}{}{1}{}{122}{tr 15 2}
+{125}{Maestro}{}{1}{}{122}{tr 15 3}
+{126}{altra Tecnologia}{}{1}{}{26}{}
+{127}{E:}{}{1}{}{}{}
+{128}{Effetti vari per il dialogo}{Effetti vari per il dialogo}{}{}{}{}
+{129}{Cambia il Mio Allineamento}{}{1}{}{134}{}
+{130}{Dammi la Maestria in un Collegio di Magia}{}{1}{}{168}{}
+{131}{Rendimi Magico}{}{1}{}{150}{}
+{132}{Rendimi Tecnologico}{}{1}{}{156}{}
+{133}{Dammi una Reputazione}{}{1}{}{162}{}
+{134}{Sarai Buono :)  o Malvagio :(  ??????}{Sarai Buono :)  o Malvagio :(  ??????}{}{}{}{}
+{135}{Rendimi Malvagio}{}{1}{}{138}{}
+{136}{Rendimi Buono}{}{1}{}{144}{}
+{137}{E:}{}{1}{}{0}{}
+{138}{Bontà}{Bontà}{}{}{}{}
+{139}{imposta a 200}{}{1}{}{138}{al +200}
+{140}{imposta a 400}{}{1}{}{138}{al +400}
+{141}{imposta a 600}{}{1}{}{138}{al +600}
+{142}{imposta a 800}{}{1}{}{138}{al +800}
+{143}{E:}{}{1}{}{}{}
+{144}{Malvagità}{Malvagità}{}{}{}{}
+{145}{imposta a 200}{}{1}{}{144}{al -200}
+{146}{imposta a 400}{}{1}{}{144}{al -400}
+{147}{imposta a 600}{}{1}{}{144}{al -600}
+{148}{imposta a 800}{}{1}{}{144}{al -800}
+{149}{E:}{}{1}{}{}{}
+{150}{Attitudine Magica}{Attitudine Magica}{}{}{}{}
+{151}{imposta a 200}{}{1}{}{150}{ma + 200}
+{152}{imposta a 400}{}{1}{}{150}{ma + 400}
+{153}{imposta a 600}{}{1}{}{150}{ma + 600}
+{154}{imposta a 800}{}{1}{}{150}{ma + 800}
+{155}{E:}{}{1}{}{}{}
+{156}{Attitudine Tecnologica}{Attitudine Tecnologica}{}{}{}{}
+{157}{imposta a 200}{}{1}{}{156}{ta + 200}
+{158}{imposta a 400}{}{1}{}{156}{ta + 400}
+{159}{imposta a 600}{}{1}{}{156}{ta + 600}
+{160}{imposta a 800}{}{1}{}{156}{ta + 800}
+{161}{E:}{}{1}{}{}{}
+{162}{Attitudine Tecnologica}{Attitudine Tecnologica}{}{}{}{}
+{163}{Sottobosco dei Ladri}{}{1}{}{162}{rp 1001}
+{164}{imposta a 400}{}{1}{}{162}{}
+{165}{imposta a 600}{}{1}{}{162}{}
+{166}{imposta a 800}{}{1}{}{162}{}
+{167}{E:}{}{1}{}{}{}
+{168}{Quale Collegio per la maestria}{}{}{}{}{}
+{169}{Collegio 0 ( Trasporto )}{}{1}{}{-2}{}
+{170}{Collegio 1 ( Divinazione )}{}{1}{}{-4}{}
+{171}{Collegio 2 ( Aria )}{}{1}{}{-6}{}
+{172}{Collegio 3 ( Terra )}{}{1}{}{-8}{}
+{173}{Altra Maestria o Esci}{}{1}{}{174}{}
+{174}{Quale Collegio per la maestria}{}{}{}{}{}
+{175}{Collegio 4 ( Fuoco )}{}{1}{}{-10}{}
+{176}{Collegio 5 (Acqua)}{}{1}{}{-12}{}
+{177}{Collegio 6 (Forza)}{}{1}{}{-14}{}
+{178}{Collegio 7 (Mentale)}{}{1}{}{-16}{}
+{179}{Altra Maestria o Esci}{}{1}{}{180}{}
+{180}{Quale Collegio per la maestria}{}{}{}{}{}
+{181}{Collegio 8 (Meta)}{}{1}{}{-18}{}
+{182}{Collegio 9 (Morfosi)}{}{1}{}{-20}{}
+{183}{Collegio 10 ( Natura )}{}{1}{}{-22}{}
+{184}{Collegio 11 ( Negromanzia Malvagia )}{}{1}{}{-24}{}
+{185}{Altra Maestria o Esci}{}{1}{}{186}{}
+{186}{Quale Collegio per la maestria}{}{}{}{}{}
+{187}{Collegio 12 ( Negromanzia Buona )}{}{1}{}{-26}{}
+{188}{Collegio 13 ( Fantasmi )}{}{1}{}{-28}{}
+{189}{Collegio 14 ( Evocazione )}{}{1}{}{-30}{}
+{190}{Collegio 15 ( Temporale )}{}{1}{}{-32}{}
+{191}{Esci}{}{1}{}{0}{}
+{192}{Quale flag impostare.}{}{}{}{}{}
+{193}{Uccidi Caleb Malloy}{}{1}{}{192}{gf2187 1}
+{194}{Resuscita Caleb Malloy}{}{1}{}{192}{gf2187 0}
+{195}{Imposta Missione su Menzionata}{}{1}{}{192}{qu 1089 1}
+{196}{Imposta Missione su Accettata}{}{1}{}{192}{qu 1089 2}
+{197}{E:}{}{1}{}{}{}

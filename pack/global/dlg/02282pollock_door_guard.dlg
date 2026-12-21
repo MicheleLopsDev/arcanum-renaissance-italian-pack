@@ -1,0 +1,33 @@
+{1}{Cosa vuoi?}{Cosa vuoi?}{}{}{}{}
+{2}{Di chi è questa casa?}{}{5}{lf1 0}{12}{}
+{3}{Sono qui per vedere Pollock...}{}{5}{lf1 1, qb1089 1, gf2189 1}{19}{}
+{4}{Sono qui per vedere Pollock...}{}{5}{lf1 1, qu1089 2, gf2188 0}{34}{}
+{5}{Sono qui per vedere Pollock...}{}{5}{lf1 1, qu1089 2, gf2188 1}{37}{}
+{6}{Uh... chi abitare qui?}{}{-4}{lf1 0}{12}{}
+{7}{Io volere vedere Pollack!}{}{-4}{lf1 1, qb1089 1, gf2189 1}{19}{}
+{8}{Io volere vedere Pollack!}{}{-4}{lf1 1, qu1089 2, gf2188 0}{34}{}
+{9}{Io volere vedere Pollack!}{}{-4}{lf1 1, qu1089 2, gf2188 1}{37}{}
+{10}{Niente. Me ne vado adesso...}{}{5}{lf1 1}{0}{}
+{11}{Niente. Ciao ciao.}{}{-4}{lf1 1}{0}{}
+{12}{Questa è la casa di Pollock, e non gli piace che gli sconosciuti gironzolino qui intorno...}{Questa è la casa di Pollock, e non gli piace che gli sconosciuti gironzolino qui intorno...}{}{}{}{lf1 1}
+{13}{Non sono un estraneo. Miranda Tears mi ha detto di venire a parlare con lui...}{}{5}{gf2189 1}{19}{}
+{14}{Non mi interessa quello che gli piace o non gli piace...}{}{5}{}{26}{}
+{15}{Miranda dire di venire!}{}{-4}{gf2189 1}{19}{}
+{16}{Uh... a me non fregare niente di quel che piace a lui.}{}{-4}{}{26}{}
+{17}{E:}{}{1}{}{0}{}
+{19}{Oh... sei tu. [Bussa alla porta.] Ehi capo! C'è il nuovo arrivato... è qui per parlare con te...}{Oh... sei tu. Già, ti sta aspettando. [Bussa alla porta.] Ehi capo! C'è la nuova arrivata... è qui per parlare con te...}{}{}{}{}
+{20}{[Aspetta.]}{}{1}{}{-2}{}
+{22}{Entra pure. E se sentiamo guai, sei un uomo morto.}{Entra pure. E se sentiamo guai, sei morta.}{}{}{}{}
+{23}{Me ne ricorderò...}{}{5}{}{0}{}
+{24}{Capito!}{}{-4}{}{0}{}
+{26}{Cosa? Ragazzo, non sai in quale genere di guai ti stai cacciando. Faresti meglio a filartela finché sei in tempo...}{Cosa? Ragazza, non sai in quale genere di guai ti stai cacciando. Faresti meglio a filartela finché sei in tempo...}{}{}{}{}
+{27}{Va bene. Buona giornata.}{}{5}{}{0}{}
+{28}{Lui muore subito dopo che ho ammazzato te.}{}{5}{}{}{co,fl 32}
+{29}{Ciao-ciao.}{}{-4}{}{0}{}
+{30}{Forse ammazzo tutti quanti...}{}{-4}{}{}{co,fl 32}
+{32}{Brutta mossa, ragazzo. Nessuno scherza con la gang di Pollock...}{Brutta mossa, ragazza. Nessuno scherza con la gang di Pollock...}{}{}{}{}
+{34}{Spiacente. Il capo ha detto che non devi farti vedere qui in giro finché non gli arriva voce che Maug è morto. Ti consiglio di non tornare finché non l'hai fatto...}{Spiacente. Il capo ha detto che non devi farti vedere qui in giro finché non gli arriva voce che Maug è morto. Ti consiglio di non tornare finché non l'hai fatto...}{}{}{}{}
+{35}{E:}{}{1}{}{0}{}
+{37}{Ehi! Ho sentito che ti sei sbarazzato di Maug alla grande. Ottimo lavoro. Entra... il capo ti sta aspettando...}{Ehi! Ho sentito che ti sei sbarazzato di Maug alla grande. Ottimo lavoro. Entra... il capo ti sta aspettando...}{}{}{}{}
+{38}{Grazie.}{}{5}{}{-11}{}
+{39}{Grazie!}{}{-4}{}{-11}{}

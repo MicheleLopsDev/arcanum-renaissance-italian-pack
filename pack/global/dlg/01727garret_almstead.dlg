@@ -1,0 +1,235 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. È lei il fabbro del posto?}{}{5}{re 41, lf1 0}{23}{}
+{3}{Salve, Garret. Puoi aiutarmi con una faccenda?}{}{5}{re 41, lf1 1}{33}{}
+{4}{È stata una scortesia. Sei tu il fabbro?}{}{5}{re -40, lf1 0}{23}{}
+{5}{Ehm... sì. Posso farti una domanda, Garret?}{}{5}{re -40, lf1 1}{27}{}
+{6}{Sei ancora disposto a restituire il forziere per 50 monete, Garret?}{}{5}{lf4 1, qb1083 2}{134}{}
+{7}{Ecco le 80 monete su cui eravamo d'accordo per la cassa, Garret.}{}{5}{lf5 1, qb1083 2}{154}{$$ -80}
+{8}{Ci hai ripensato? Abbasserai il prezzo del forziere?}{}{5}{lf6 1, qb1083 2}{138}{}
+{9}{Tu ancora dare cassa indietro per 50 monete Garret?}{}{-4}{lf4 1, qb1083 2}{134}{}
+{10}{Ecco. Io preso 80 moneta. Io riporto cassa a signor Hallaway?}{}{-4}{lf5 1, qb1083 2}{154}{$$ -80}
+{11}{Tu pensato ancora? Tu abbassare prezzo di forziere?}{}{-4}{lf6 1, qb1083 2}{138}{}
+{12}{Tu essere fabbro?}{}{-4}{re 41, lf1 0}{23}{}
+{13}{Ehi Garret... Posso chiederti una cosa?}{}{-4}{re 41, lf1 1}{33}{}
+{14}{Tu essere fabbro, cattifone?}{}{-4}{re -40, lf1 0}{23}{}
+{15}{Ehi! Che maleducato Garret... Posso chiedere una cosa?}{}{-4}{re -40, lf1 1}{27}{}
+{16}{I:}{}{1}{re -40, lf2 0}{0}{lf2 1, re -5}
+{17}{I:}{}{1}{re -40, lf2 1}{0}{co, fl 45}
+{18}{Vorrei ricevere l'addestramento da Esperto di Riparazione.}{}{5}{tr12-1}{39}{et12 216}
+{19}{Io volere essere Esperto Riparazione.}{}{-4}{tr12-1}{39}{et12 216}
+{20}{Vorrei ricevere l'addestramento da Esperto in Scasso.}{}{5}{tr14-1}{39}{et14 193}
+{21}{Io volere essere Esperto Scasso.}{}{-4}{tr14-1}{39}{et14 193}
+{22}{E:}{}{1}{}{0}{}
+{23}{Io sono. Mi chiamo Garret Almstead}{Io sono. Mi chiamo Garret Almstead}{}{}{}{lf1 1}
+{24}{Posso farti una domanda?}{}{5}{}{27}{}
+{25}{Io chiedere cosa?}{}{-4}{}{27}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{Che c'è? Fa' presto, non ho mica tutto il giorno.}{Che c'è? Fa' presto, non ho mica tutto il giorno.}{}{}{}{}
+{28}{T:12, 14, 15}{}{1}{}{39}{}
+{29}{U:12}{}{1}{}{39}{}
+{30}{[altro]}{}{1}{}{46}{}
+{31}{B:}{}{1}{}{39}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{In cosa posso aiutarti, @pcname@?}{In cosa posso aiutarti, @pcname@?}{}{}{}{}
+{34}{T:12, 14, 15}{}{1}{}{39}{}
+{35}{U:12}{}{1}{}{39}{}
+{36}{B:}{}{1}{}{39}{}
+{37}{[altro]}{}{1}{}{46}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{Cos'altro ti serve?}{Cos'altro ti serve?}{}{}{}{}
+{40}{T:12, 14, 15}{}{1}{}{39}{}
+{41}{U:12}{}{1}{}{39}{}
+{42}{[altro]}{}{1}{}{46}{}
+{43}{B:}{}{1}{}{39}{}
+{44}{E:}{}{1}{}{0}{}
+{45}{I:}{I:}{}{}{}{}
+{46}{C'è qualcos'altro?}{C'è qualcos'altro?}{}{}{}{}
+{47}{Sono appena stato alla locanda a parlare con il signor Hallaway...}{}{5}{qa1083 1, qb 1083 2}{70}{}
+{48}{Mi risulta che tu stia trattenendo della roba di proprietà del signor Hallaway, il locandiere.}{}{5}{qa1083 1, qb 1083 2}{70}{}
+{49}{Com'è che un mezzorco è diventato il fabbro del villaggio?}{}{5}{lf3 0}{55}{}
+{50}{C:}{}{1}{}{39}{}
+{51}{Io parlato con signor Hallaway alla locanda...}{}{-4}{qa1083 1, qb 1083 2}{70}{}
+{52}{Signor Hallaway dire a me che tu tieni sua roba!}{}{-4}{qa1083 1, qb 1083 2}{70}{}
+{53}{Come fatto mezzorco a diventare fabbro?}{}{-4}{lf3 0}{55}{}
+{54}{[indietro]}{}{1}{}{39}{}
+{55}{Me lo dicono spesso. Sono stato abbandonato da bambino. Ho passato diversi anni a vivere per strada, arrangiandomi e rubando quel che mi serviva per sopravvivere. Non mi sono mai fermato a lungo nello stesso posto... Finché non sono venuto a Radice Nera.}{Me lo dicono spesso. Sono stato abbandonato da bambino. Ho passato diversi anni a vivere per strada, arrangiandomi e rubando quel che mi serviva per sopravvivere. Non mi sono mai fermato a lungo nello stesso posto... Finché non sono venuto a Radice Nera.}{}{}{}{}
+{57}{Cosa c'era di diverso a Radice Nera?}{}{5}{}{60}{}
+{58}{Che succedere quando tu arrivare qua?}{}{-4}{}{60}{}
+{59}{E:}{}{1}{}{0}{}
+{60}{Il vecchio fabbro, Gurney, non aveva figli. Ma voleva che qualcuno mandasse avanti la bottega dopo la sua dipartita. Così ha avuto pietà di me e mi ha preso come suo apprendista. Mi ha fatto fare turni lunghi e faticosi. Eppure è stato un uomo giusto. È passato a miglior vita qualche anno fa... Ancora mi manca.}{Il vecchio fabbro, Gurney, non aveva figli. Ma voleva che qualcuno mandasse avanti la bottega dopo la sua dipartita. Così ha avuto pietà di me e mi ha preso come suo apprendista. Mi ha fatto fare turni lunghi e faticosi. Eppure è stato un uomo giusto. È passato a miglior vita qualche anno fa... Ancora mi manca.}{}{}{}{}
+{61}{Sì, beh, la gente muore. Peccato. Ho un'altra domanda...}{}{5}{}{39}{re -5, lf3 1}
+{62}{Una storia davvero interessante. Posso chiederti qualcos'altro?}{}{5}{}{39}{lf3 1}
+{63}{Oh! Hai avuto una vita dura. Mi dispiace anche per la tua perdita.}{}{5}{}{67}{re +10, lf3 1}
+{64}{Uh... Questo brutto. Io chiedere altra cosa?}{}{-4}{}{39}{re -5, lf3 1}
+{65}{Quella sembrare vita dura. Io dispiace lui morto. Io sapere che rendere te triste...}{}{-4}{}{67}{re +10, lf3 1}
+{66}{E:}{}{1}{}{0}{lf3 1}
+{67}{Sai... Alla maggior parte della gente non importa un accidente di me... Parlano sempre del fatto che sono un mezzosangue bastardo e via dicendo. Alcuni me lo dicono pure in faccia. Sono davvero in pochi a preoccuparsi di rivolgermi una gentile parola. Grazie. Tieni... Prendi questo. È una cosina che ho fatto io. Un regalo, per la tua gentilezza.}{Sai... Alla maggior parte della gente non importa un accidente di me... Parlano sempre del fatto che sono un mezzosangue bastardo e via dicendo. Alcuni me lo dicono pure in faccia. Sono davvero in pochi a preoccuparsi di rivolgermi una gentile parola. Grazie. Tieni... Prendi questo. È una cosina che ho fatto io. Un regalo, per la tua gentilezza.}{}{}{}{in -2824}
+{68}{Ma... grazie! Posso chiederti qualcos'altro?}{}{5}{}{39}{}
+{69}{Oh! Grazie! Io chiedere ancora cosa?}{}{-4}{}{39}{}
+{70}{Quel gretto spilorcio! Scommetto che ti ha raccontato vita e miracoli di come sto cercando di spennarlo per la sua preziosa cassaforte, eh? Ha il locale più bello della città e vuole fare storie per quattro monete...}{Quel gretto spilorcio! Scommetto che ti ha raccontato vita e miracoli di come sto cercando di spennarlo per la sua preziosa cassaforte, eh? Ha il locale più bello della città e vuole fare storie per quattro monete...}{}{}{}{}
+{71}{Ha accennato all'accaduto. Puoi dirmi cos'è successo?}{}{5}{}{75}{}
+{72}{Quindi ti ha portato lui la cassa?}{}{5}{}{75}{}
+{73}{Sì. Lui dire a me. Lui dire che portare cassa a te, e tu tenere.}{}{-4}{}{75}{}
+{74}{E:}{}{1}{}{0}{}
+{75}{Ha portato il suo forziere a riparare. Mi ha detto che il chiavistello si inceppava e mi ha chiesto di sistemarlo. Gli ho fatto un preventivo di 50 monete. Mentre ce l'avevo qui, ho notato che i cardini erano rovinati, così li ho sostituiti, e uno degli angolari era scheggiato, quindi l'ho riparato. Il prezzo finale è arrivato a 137 monete.}{Ha portato il suo forziere a riparare. Mi ha detto che il chiavistello si inceppava e mi ha chiesto di sistemarlo. Gli ho fatto un preventivo di 50 monete. Mentre ce l'avevo qui, ho notato che i cardini erano rovinati, così li ho sostituiti, e uno degli angolari era scheggiato, quindi l'ho riparato. Il prezzo finale è arrivato a 137 monete.}{}{}{}{}
+{76}{Quindi hai riparato cose che lui non ti aveva chiesto di sistemare?}{}{5}{}{82}{}
+{77}{Non ha approvato queste modifiche, vero?}{}{5}{}{82}{}
+{78}{Mi sembra che stessi cercando di fregarono... cioè di truffarlo...}{}{5}{}{82}{}
+{79}{Tu riparare roba che lui non dire a te di fare?}{}{-4}{}{82}{}
+{80}{Io penso che tu provi a fregare lui...}{}{-4}{}{82}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Ascolta. Quando faccio una cosa, la faccio per bene. Lui conosce la qualità del mio lavoro. Se mi avesse portato le cose quando cominciavano a mostrare segni d'usura, non costerebbe così tanto farle riparare! Finché non paga, la cassa resta chiusa a chiave nella mia bottega!}{Ascolta. Quando faccio una cosa, la faccio per bene. Lui conosce la qualità del mio lavoro. Se mi avesse portato le cose quando cominciavano a mostrare segni d'usura, non costerebbe così tanto farle riparare! Finché non paga, la cassa resta chiusa a chiave nella mia bottega!}{}{}{}{}
+{83}{Il signor Hallaway è stato un buon cliente nel corso degli anni?}{}{5}{ch 7}{94}{}
+{84}{Il signor Hallaway è stato un buon cliente nel corso degli anni?}{}{5}{ch -6}{157}{}
+{85}{[con tono minaccioso] Faresti meglio a restituirgli la cassa... adesso.}{}{5}{na -50}{177}{re -5}
+{86}{[con tono minaccioso] Faresti meglio a restituirgli la cassa... adesso.}{}{5}{na 49}{138}{}
+{87}{Voglio quella cassa... Devo forse ricorrere alla violenza?...}{}{5}{na -50}{177}{re -5}
+{88}{Signor Hallaway essere buon cliente per molto tempo?}{}{-4}{ch 7}{94}{}
+{89}{Signor Hallaway essere buon cliente per molto tempo?}{}{-4}{ch -6}{157}{}
+{90}{[minaccioso] Io pensare che tu fare meglio a ridare cassa... adesso.}{}{-4}{na -50}{177}{re -5}
+{91}{[minaccioso] Io pensare che tu fare meglio a ridare cassa... adesso.}{}{-4}{na 49}{138}{}
+{92}{Io volere cassa. Tu dare, o volere che io fare male a te?}{}{-4}{na -50}{177}{re -5}
+{93}{E:}{}{1}{}{0}{}
+{94}{Beh. Sì. Lo fa. Mi porta roba regolarmente. Paga sempre in fretta. È piuttosto benestante, sai com'è.}{Beh. Sì. Lo fa. Mi porta roba regolarmente. Paga sempre in fretta. È piuttosto benestante, sai com'è.}{}{}{}{}
+{95}{Ti dà mai una mano? Ti manda altri clienti?}{}{5}{ch 11}{100}{}
+{96}{Quindi avercelo contro potrebbe danneggiare seriamente i tuoi affari?}{}{5}{ch -10}{104}{}
+{97}{Lui aiutare te? Dare a te lavoro da gente di locanda?}{}{-4}{ch 11}{100}{}
+{98}{Quindi se lui arrabbiarsi con te, fare male a te, non solo a lui?}{}{-4}{ch -10}{104}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Ora che me lo fai notare... Se i suoi ospiti hanno bisogno di qualcosa da riparare, mi manda sempre clienti di corsa.}{Ora che me lo fai notare... Se i suoi ospiti hanno bisogno di qualcosa da riparare, mi manda sempre clienti di corsa.}{}{}{}{}
+{101}{Quindi avercelo contro potrebbe danneggiare seriamente i tuoi affari?}{}{5}{}{104}{}
+{102}{Quindi se lui arrabbiarsi con te, fare male a te, non solo a lui?}{}{-4}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Hmm. Credo che tu abbia ragione. Magari fare pace con lui sarebbe una buona mossa. Come suggerisci di farlo?}{Hmm. Credo che tu abbia ragione. Magari fare pace con lui sarebbe una buona mossa. Come suggerisci di farlo?}{}{}{}{}
+{105}{Beh. Prima di tutto, perché non lasci che sia io a portargli indietro quella cassa?}{}{5}{}{108}{}
+{106}{Penso che se tu ridai cassa a lui, lui essere felice di nuovo.}{}{-4}{}{108}{}
+{107}{E:}{}{1}{}{0}{}
+{108}{Gratis!?!}{Gratis!?!}{}{}{}{}
+{109}{Sarebbe una dimostrazione di buona fede. Non vorrai mica perderlo come cliente...}{}{5}{ch 15}{146}{re +5}
+{110}{Sarebbe una dimostrazione di buona fede. Non vorrai mica perderlo come cliente...}{}{5}{ch -14}{114}{re -5}
+{111}{Fa fare bella figura a te. Tu non volere che lui non tornare più... o no?}{}{-4}{ch 15}{146}{re +5}
+{112}{Fa fare bella figura a te. Tu non volere che lui non tornare più... o no?}{}{-4}{ch -14}{114}{re -5}
+{113}{E:}{}{1}{}{0}{}
+{114}{Non ho alcuna intenzione di lasciare che tutto quel lavoro vada sprecato! Non m'importa se questo mi costerà la sua clientela!}{Non ho alcuna intenzione di lasciare che tutto quel lavoro vada sprecato! Non m'importa se questo mi costerà la sua clientela!}{}{}{}{}
+{115}{Capisco. E se gli chiedessi solo le 50 monete pattuite inizialmente?}{}{5}{ch 11}{134}{}
+{116}{Capisco. E se gli chiedessi solo le 50 monete pattuite inizialmente?}{}{5}{ch 7, ch -10}{122}{re -5}
+{117}{Capisco. E se gli chiedessi solo le 50 monete pattuite inizialmente?}{}{5}{ch -6}{138}{re -10}
+{118}{Va bene. E se tu chiedere solo 50 monete come detto all'inizio?}{}{-4}{ch 11}{134}{}
+{119}{Va bene. E se tu chiedere solo 50 monete come detto all'inizio?}{}{-4}{ch 7, ch -10}{122}{re -5}
+{120}{Va bene. E se tu chiedere solo 50 monete come detto all'inizio?}{}{-4}{ch -6}{138}{re -10}
+{121}{E:}{}{1}{}{0}{}
+{122}{Non se ne parla proprio. Ho passato troppo tempo a lavorare su quella cassaforte. Per poterla finire ho persino dovuto rifiutare un lavoro per riparare il carro del signor Werther. ...Certo che mi dispiacerebbe perderlo come cliente. E se abbassassi il prezzo a 80 monete?}{Non se ne parla proprio. Ho passato troppo tempo a lavorare su quella cassaforte. Per poterla finire ho persino dovuto rifiutare un lavoro per riparare il carro del signor Werther. ...Certo che mi dispiacerebbe perderlo come cliente. E se abbassassi il prezzo a 80 monete?}{}{}{}{lf5 1}
+{123}{Questo è più ragionevole. Ecco le monete. Gli porto io la cassa.}{}{5}{$$80}{154}{$$ -80}
+{124}{È una cifra esagerata! Non accetterà mai e poi mai!}{}{5}{}{128}{}
+{125}{Quello essere prezzo migliore. Ecco. Io avere monete. Io portare forziere a lui.}{}{-4}{$$80}{154}{$$ -80}
+{126}{Quello troppo! Lui no pagare quello!}{}{-4}{}{128}{}
+{127}{E:}{}{1}{}{0}{}
+{128}{Beh, allora mi sa che mi sono tenuto una cassaforte d'antiquariato! Arrivederci!}{Beh, allora mi sa che mi sono tenuto una cassaforte d'antiquariato! Arrivederci!}{}{}{}{}
+{129}{Aspetta! 80 andranno bene. Ecco. Prendi i soldi, gli porto io la cassa.}{}{5}{$$80}{154}{$$ -80}
+{130}{Dammi quel forziere, Garret!}{}{5}{}{138}{}
+{131}{Aspetta! Io dare 80 a te. Ecco. Io portare cassa a lui.}{}{-4}{$$80}{154}{$$ -80}
+{132}{Dare a me quel forziere, Garret!}{}{-4}{}{138}{}
+{133}{E:}{}{1}{}{0}{}
+{134}{...Immagino che potrei lasciarlo andare per quella cifra. Ho perso un altro lavoro per finirlo... E di certo mi secca perdere anche questi soldi. Ma immagino sarebbe molto peggio perdere il signor Hallaway come cliente. Sì. Glielo restituirò se avrò le 50 monete di cui avevamo parlato all'inizio.}{...Immagino che potrei lasciarlo andare per quella cifra. Ho perso un altro lavoro per finirlo... E di certo mi secca perdere anche questi soldi. Ma immagino sarebbe molto peggio perdere il signor Hallaway come cliente. Sì. Glielo restituirò se avrò le 50 monete di cui avevamo parlato all'inizio.}{}{}{}{lf4 1}
+{135}{Sarà felicissimo, ne sono certo. Ecco. Ho le monete. Gli porto io la cassa.}{}{5}{$$50}{154}{$$ -50}
+{136}{Io scommettere che fare contento lui. Io avere moneta. Io portare cassa a lui.}{}{-4}{$$50}{154}{$$ -50}
+{137}{E:}{}{1}{}{0}{}
+{138}{Ah! Non credo proprio. Digli a quello spilorcio che quando vorrà il suo forziere, potrà venire a pagarmi le 137 monete... più gli interessi! Digli proprio così!}{Ah! Non credo proprio. Digli a quello spilorcio che quando vorrà il suo forziere, potrà venire a pagarmi le 137 monete... più gli interessi! Digli proprio così!}{}{}{}{lf6 1, lf5 0, lf4 0}
+{139}{Ti avevo avvertito... È l'ora di morire!}{}{5}{}{}{co, fl 45}
+{140}{Ecco! Pagerò e basta. È ridicolo! Ecco 140! [Gli paghi la somma.]}{}{5}{$$140}{171}{$$-140}
+{141}{[con tono minaccioso] Faresti meglio a restituirgli la cassa... adesso.}{}{5}{na -50}{177}{re -5}
+{142}{[con tono minaccioso] Faresti meglio a restituirgli la cassa... adesso.}{}{5}{na 49}{165}{re -5}
+{143}{Basta così! Io uccidere te e prendere forziere! 'tupido Garret...}{}{-4}{}{}{co, fl 45}
+{144}{Ecco! Prendi schei. Io do lui. Ecco esser 140! [Gli paghi la somma.]}{}{-4}{$$140}{171}{$$-140}
+{145}{F:}{}{1}{}{0}{}
+{146}{Pensi davvero che sistemerebbe le cose?}{Pensi davvero che sistemerebbe le cose?}{}{}{}{}
+{147}{Davvero. Lascia che la prenda io. Gliela porterò io da parte tua.}{}{5}{}{151}{}
+{148}{Farà miracoli. Lascia che gliela porti io, come regalo da parte tua.}{}{5}{}{151}{}
+{149}{Giusto. ...Dammi cassa. Io portare a lui. Essere regalo da te.}{}{-4}{}{151}{}
+{150}{E:}{}{1}{}{0}{}
+{151}{Va bene. Riporta la cassaforte al signor Hallaway. Digli che mi scuso per il nostro malinteso. È nel baule, vicino alla porta della mia camera da letto. Ecco la chiave. Grazie @pcname@. Sei stato di grande aiuto.}{Va bene. Riporta la cassaforte al signor Hallaway. Digli che mi scuso per il nostro malinteso. È nel baule, vicino alla porta della mia camera da letto. Ecco la chiave. Grazie @pcname@. Sei stato di grande aiuto.}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{152}{Ne sarà entusiasta. Non te ne pentirai.}{}{5}{}{0}{}
+{153}{Lui essere felice. 'razie.}{}{-4}{}{0}{}
+{154}{D'accordo. Riporta il forziere al signor Hallaway. Digli che mi scuso per il malinteso e che spero potremo fare ancora affari insieme. È nel baule, là vicino alla porta della mia camera da letto. Ecco la chiave.}{D'accordo. Riporta il forziere al signor Hallaway. Digli che mi scuso per il malinteso e che spero potremo fare ancora affari insieme. È nel baule, là vicino alla porta della mia camera da letto. Ecco la chiave.}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{155}{Gliela consegnerò io. Grazie.}{}{5}{}{0}{}
+{156}{Grazie. Io portare a lui.}{}{-4}{}{0}{}
+{157}{Non m'importa che tipo di cliente sia stato. Se non mi paga... non si riprende la sua cassa!}{Non m'importa che tipo di cliente sia stato. Se non mi paga... non si riprende la sua cassa!}{}{}{}{}
+{158}{Andiamo... Sii ragionevole... Perché non abbassi un po' il prezzo?}{}{5}{}{138}{}
+{159}{[con tono minaccioso] Faresti meglio a restituirgli la cassa... adesso.}{}{5}{na -50}{177}{re -5}
+{160}{[con tono minaccioso] Faresti meglio a restituirgli la cassa... adesso.}{}{5}{na 49}{165}{re -5}
+{161}{Per favore... Sii gentile... Fai costare un po' meno?}{}{-4}{}{138}{}
+{162}{[minaccioso] Io pensare che tu fare meglio a ridare cassa... adesso.}{}{-4}{na -50}{177}{re -5}
+{163}{[minaccioso] Io pensare che tu fare meglio a ridare cassa... adesso.}{}{-4}{na 49}{165}{re -5}
+{164}{E:}{}{1}{}{0}{}
+{165}{Pagherà il prezzo intero... e questa è l'ultima parola!}{Pagherà il prezzo intero... e questa è l'ultima parola!}{}{}{}{}
+{166}{Va bene! Anche la violenza funzionerà altrettanto bene...}{}{5}{}{}{co, fl 45}
+{167}{Basta così! Io uccidere te e prenderlo!}{}{-4}{}{}{co, fl 45}
+{168}{Va bene! Ecco 150 monete. Dovrebbero bastare. Dammi il forziere!}{}{5}{$$150}{171}{$$ -150}
+{169}{Va bene! Ecco 150. Questo bastare! Dammi cassa, io restituire!}{}{-4}{$$150}{171}{$$ -150}
+{170}{F:}{}{1}{}{0}{}
+{171}{Questo mi piace di più! Qualcosina in più per il disturbo, eh? Avanti, riporta la cassaforte al signor Hallaway. È nel baule, vicino alla porta della mia camera da letto. Ecco la chiave. Digli che la prossima volta farebbe meglio a venire a saldare i suoi debiti di persona, non ho bisogno di parlare con nessun lacchè!}{Questo mi piace di più! Qualcosina in più per il disturbo, eh? Avanti, riporta la cassaforte al signor Hallaway. È nel baule, vicino alla porta della mia camera da letto. Ecco la chiave. Digli che la prossima volta farebbe meglio a venire a saldare i suoi debiti di persona, non ho bisogno di parlare con nessun lacchè!}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{172}{Arrivederci!}{}{5}{}{0}{}
+{173}{Io prendere cassa, poi andare!}{}{-4}{}{0}{}
+{174}{Basta! Mi hai insultato troppe volte...}{}{5}{}{}{co, fl 45}
+{175}{Ora basta! Tu offendere me troppo!}{}{-4}{}{}{co, fl 45}
+{176}{E:}{}{1}{}{0}{}
+{177}{Mi stai minacciando?!?}{Mi stai minacciando?!?}{}{}{}{}
+{178}{[con tono minaccioso] Puoi scommetterci...}{}{5}{}{184}{re -10}
+{179}{[con tono minaccioso] Ah, vedo che mi capisci. Adesso dammi la cassa!}{}{5}{}{184}{re -10}
+{180}{Pensavo che fosse stato un buon cliente per te. A quanto pare mi sbagliavo.}{}{5}{}{94}{}
+{181}{Io solo pensato lui essere buon cliente. Forse no.}{}{-4}{}{94}{}
+{182}{[minaccioso] Sì, quello che io fare...}{}{-4}{}{184}{re -10}
+{183}{E:}{}{1}{}{184}{}
+{184}{[con aria preoccupata] Senti. Non voglio problemi. L'ultima cosa che mi serve sono le guardie addosso... Ma non posso mica regalargli la cassa... Mi è costato soldi sistemarla... Ho perso un altro lavoro che avrei potuto accettare perché la cassaforte non era ancora pronta... Non possiamo lasciare che i ricchi ci calpestino così... Proprio non possiamo!}{[con aria preoccupata] Senti. Non voglio problemi. L'ultima cosa che mi serve sono le guardie addosso... Ma non posso mica regalargli la cassa... Mi è costato soldi sistemarla... Ho perso un altro lavoro che avrei potuto accettare perché la cassaforte non era ancora pronta... Non possiamo lasciare che i ricchi ci calpestino così... Proprio non possiamo!}{}{}{}{}
+{185}{O mi dai quella cassa, o qui finisce molto male.}{}{5}{}{190}{re -5}
+{186}{Non me ne frega niente dei tuoi problemi da strapazzo. Dammi la cassa!}{}{5}{}{190}{re -5}
+{187}{Tu dare me quella cassa, o qua esserci un sacco di guai...}{}{-4}{}{190}{re -5}
+{188}{Io non fregare un cazzo di tuoi problemi! Dammi quella cassa!}{}{-4}{}{190}{re -5}
+{189}{E:}{}{1}{}{0}{}
+{190}{Va bene! Prendilo! È nel baule, là vicino alla porta della mia camera da letto. Ecco la chiave. Prendilo e vattene!}{Va bene! Prendilo! È nel baule, là vicino alla porta della mia camera da letto. Ecco la chiave. Prendilo e vattene!}{}{}{}{qu1083 3, gf 2325 1, in-4420}
+{191}{Questo mi piace di più. È stato un piacere fare affari con te, Garret.}{}{5}{}{0}{}
+{192}{Quello meglio. Ciao-ciao, Garret.}{}{-4}{}{0}{}
+{193}{Sì... posso farlo. Però voglio 500 monete in anticipo come compenso per l'addestramento.}{Sì... posso farlo. Però voglio 500 monete in anticipo come compenso per l'addestramento.}{}{}{}{}
+{194}{Accetto. Sono pronto per l'addestramento.}{}{5}{$$500, sk14 9}{207}{}
+{195}{Va bene. Facciamola finita.}{}{5}{$$500, sk14 9}{207}{}
+{196}{Accetto. Sono pronto per l'addestramento.}{}{5}{$$500, sk14 -8}{203}{}
+{197}{Va bene. Facciamola finita.}{}{5}{$$500, sk14 -8}{203}{}
+{198}{Dovrò tornare più tardi con più monete. Arrivederci.}{}{5}{$$-499}{0}{}
+{199}{Uh... Va bene. Io pronto.}{}{-4}{$$500, sk14 9}{207}{}
+{200}{Uh... Va bene. Io pronto.}{}{-4}{$$500, sk14 -8}{203}{}
+{201}{Uh... Io andare a prendere altra moneta. Tornare dopo.}{}{-4}{$$-499}{0}{}
+{202}{F:}{}{1}{}{0}{}
+{203}{Aspetta un attimo... [ti scruta da capo a piedi] È palese che tu abbia "qualche" abilità come scassinatore, ma non credo che tu sia pronto per passare a Esperto. Vatti ad addestrare ancora un po', poi ne riparleremo.}{Aspetta un attimo... [ti scruta da capo a piedi] È palese che tu abbia "qualche" abilità come scassinatore, ma non credo che tu sia pronto per passare a Esperto. Vatti ad addestrare ancora un po', poi ne riparleremo.}{}{}{}{}
+{204}{D'accordo. Tornerò presto.}{}{5}{}{0}{}
+{205}{Va bene. Io tornare.}{}{-4}{}{0}{}
+{206}{F:}{}{1}{}{0}{}
+{207}{Grazie. [Prende le monete dalle tue mani] Ecco, fammi mostrare qualche trucchetto. [Procede a espandere in dettaglio la tua conoscenza sulle varianti dei meccanismi di chiusura.] ...Bene, @pcname@. Sei diventato un Mastro Scassinatore. Grazie per le monete.}{Grazie. [Prende le monete dalle tue mani] Ecco, fammi mostrare qualche trucchetto. [Procede a espandere in dettaglio la tua conoscenza sulle varianti dei meccanismi di chiusura.] ...Bene, @pcname@. Sei diventato un Mastro Scassinatore. Grazie per le monete.}{}{}{}{tr14 2, $$-500, rq2183}
+{208}{Grazie. Adesso, dove posso trovare il Maestro Scassinatore?}{}{5}{}{210}{}
+{209}{Grazie. Dove Maestro Scasso addestrare uomo trovarsi?}{}{-4}{}{210}{}
+{210}{Heh! [con aria leggermente divertita] So esattamente dove si trova! Quello che cerchi è J.T. Morgan. È facilissimo da trovare adesso, visto che sta scontando l'ergastolo nella prigione di Caladon. Buona fortuna per diventare un Maestro Scassinatore!}{Heh! [con aria leggermente divertita] So esattamente dove si trova! Quello che cerchi è J.T. Morgan. È facilissimo da trovare adesso, visto che sta scontando l'ergastolo nella prigione di Caladon. Buona fortuna per diventare un Maestro Scassinatore!}{}{}{}{ru2173}
+{211}{Beh... la cosa potrebbe essere problematica. Grazie comunque. Arrivederci.}{}{5}{}{0}{}
+{212}{Pare proprio che mi servirà! Grazie per l'addestramento. Arrivederci.}{}{5}{}{0}{}
+{213}{Oh! Questo non buono. Uh... Grazie per addestrare me. Ciao ciao.}{}{-4}{}{0}{}
+{214}{Uh!... A me servire fortuna forse! Grazie per addestramento. Io andare adesso. Ciao ciao.}{}{-4}{}{0}{}
+{215}{E:}{}{1}{}{0}{}
+{216}{Sì... posso farlo. Però voglio 500 monete in anticipo come compenso per l'addestramento.}{Sì... posso farlo. Però voglio 500 monete in anticipo come compenso per l'addestramento.}{}{}{}{}
+{217}{Accetto. Sono pronto per l'addestramento.}{}{5}{$$500, sk12 9}{230}{}
+{218}{Va bene. Facciamola finita.}{}{5}{$$500, sk12 9}{230}{}
+{219}{Accetto. Sono pronto per l'addestramento.}{}{5}{$$500, sk12 -8}{226}{}
+{220}{Va bene. Facciamola finita.}{}{5}{$$500, sk12 -8}{226}{}
+{221}{Dovrò tornare più tardi con più monete. Arrivederci.}{}{5}{$$-499}{0}{}
+{222}{Uh... Va bene. Io pronto.}{}{-4}{$$500, sk12 9}{230}{}
+{223}{Uh... Va bene. Io pronto.}{}{-4}{$$500, sk12 -8}{226}{}
+{224}{Uh... Io andare a prendere altra moneta. Tornare dopo.}{}{-4}{$$-499}{0}{}
+{225}{F:}{}{1}{}{0}{}
+{226}{[Dopo aver lavorato con te per qualche istante si ferma.] Aspetta un attimo... È palese che tu abbia "qualche" abilità nelle riparazioni, ma non credo che tu sia pronto per passare a Esperto. Vatti ad addestrare ancora un po', poi ne riparleremo.}{[Dopo aver lavorato con te per qualche istante si ferma.] Aspetta un attimo... È palese che tu abbia "qualche" abilità nelle riparazioni, ma non credo che tu sia pronto per passare a Esperto. Vatti ad addestrare ancora un po', poi ne riparleremo.}{}{}{}{}
+{227}{D'accordo. Tornerò presto.}{}{5}{}{0}{}
+{228}{Va bene. Io tornare.}{}{-4}{}{0}{}
+{229}{F:}{}{1}{}{0}{}
+{230}{Grazie. [Prende le monete dalle tue mani] Ecco, fammi mostrare qualche trucchetto. [Procede ad ampliare la tua conoscenza sulla riparazione di vari dispositivi.] ...Molto bene, @pcname@. Sei diventato un Esperto di riparazioni. Grazie per le monete.}{Grazie. [Prende le monete dalle tue mani] Ecco, fammi mostrare qualche trucchetto. [Procede ad ampliare la tua conoscenza sulla riparazione di vari dispositivi.] ...Molto bene, @pcname@. Sei diventato un Esperto di riparazioni. Grazie per le monete.}{}{}{}{tr12 2, $$-500}
+{231}{Grazie. Ora, dove potrei trovare il Maestro delle riparazioni?}{}{5}{}{233}{}
+{232}{Grazie. Dove Maestro riparazione addestrare uomo trovarsi?}{}{-4}{}{233}{}
+{233}{Parli di Hieronymous Maxim. Si è fatto costruire una fabbrica enorme laggiù a Caladon. Uno spettacolo notevole.}{Parli di Hieronymous Maxim. Si è fatto costruire una fabbrica enorme laggiù a Caladon. Uno spettacolo notevole.}{}{}{}{ru2171}
+{234}{Non vedo l'ora di vederlo. Grazie e arrivederci.}{}{5}{}{0}{}
+{235}{Ooo! Io volere vedere quello! Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{236}{E:}{}{1}{}{0}{}

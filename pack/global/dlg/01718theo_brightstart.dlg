@@ -1,0 +1,186 @@
+{1}{G:}{}{}{}{}{}
+{2}{Saluti halfling. Posso chiedere il vostro nome?}{}{5}{lf1 0, re 41}{32}{}
+{3}{Questo è stato molto maleducato.}{}{5}{lf1 0, re -40}{45}{}
+{4}{Ti ho offeso in qualche modo, Theo?}{}{5}{lf1 1, lf2 0}{56}{}
+{5}{Ciao di nuovo, Theo. Potrei rubarti un altro po' del tuo tempo?}{}{5}{lf1 1, lf2 1, lf5 0, re 41}{62}{}
+{6}{Ti ho offeso in qualche modo, Theo?}{}{5}{lf1 1, lf2 1, re -40}{52}{}
+{7}{Penso che mi occuperò di quei maiali per te. Qual è la paga?}{}{5}{qu1117 1}{97}{}
+{8}{Non mi sono ancora occupato dei maiali...}{}{5}{qu1117 2}{113}{}
+{9}{Mi sono occupato dei maiali, come richiesto.}{}{5}{lf3 0, qu1117 3}{116}{re +10}
+{10}{Mi sono occupato dei maiali, come richiesto.}{}{5}{lf3 1, qu1117 3}{121}{re +10}
+{11}{Forse sposterò quei massi. Quanto mi pagherai?}{}{5}{qu1118 1}{135}{}
+{12}{Ho qualche problemino con quei massi...}{}{5}{qu1118 2, gf2321 0}{143}{}
+{13}{Ho spostato i massi.}{}{5}{lf4 0, gf 2321 1, qb1118 3}{159}{re +10}
+{14}{Ho spostato i massi.}{}{5}{lf4 1, gf 2321 1, qb1118 3}{164}{re +10}
+{15}{So che hai detto di andarmene... ma avevo un'altra domanda...}{}{5}{lf5 1}{}{co, fl 51}
+{16}{Ho spostato i massi.}{}{5}{lf5 0, qu1118 6}{169}{re -15}
+{17}{Ehilà, signore. Come vi chiamate?}{}{-4}{lf1 0, re 41}{32}{}
+{18}{Non è stato molto gentile...}{}{-4}{lf1 0, re -40}{45}{}
+{19}{Ciao Theo. Io chiedere qualcosa?}{}{-4}{lf1 1, lf2 0}{56}{}
+{20}{Ciao Theo. Io chiedere qualcosa?}{}{-4}{lf1 1, lf2 1, lf5 0}{62}{}
+{21}{Io prendere maiali per te. Cosa tu paghi?}{}{-4}{qu1117 1}{97}{}
+{22}{Io non prendere maiali ancora...}{}{-4}{qu1117 2}{113}{}
+{23}{Io prendere maiali... Io prendere maiali!}{}{-4}{lf3 0, qu1117 3}{116}{re +10}
+{24}{Io prendere maiali... Io prendere maiali!}{}{-4}{lf3 1, qu1117 3}{121}{re +10}
+{25}{Forse io spostare rocce. Cosa tu pagare me?}{}{-4}{qu1118 1}{135}{}
+{26}{Quelle rocce difficili da spostare...}{}{-4}{qu1118 2, gf2321 0}{143}{}
+{27}{Io spostare rocce!}{}{-4}{lf4 0, gf 2321 1, qb1118 3}{159}{re +10}
+{28}{Io spostare rocce!}{}{-4}{lf4 1, gf 2321 1, qb1118 3}{164}{re +10}
+{29}{Io so tu dire vai... ma io volere chiedere altra cosa...}{}{-4}{lf5 1}{}{co, fl 51}
+{30}{Io spostare rocce!}{}{-4}{lf5 0, qu1118 6}{169}{re -15}
+{31}{E:}{}{1}{}{0}{}
+{32}{Il mio nome è Theo Brightstart. Tu chi sei?}{Il mio nome è Theo Brightstart. Tu chi sei?}{}{}{}{lf1 1}
+{33}{Mi chiamo @pcname@.}{}{5}{}{62}{lf2 1}
+{34}{La cosa non vi riguarda.}{}{5}{}{39}{re-10}
+{35}{Non amo particolarmente conversare con razze inferiori...}{}{5}{ra-6}{39}{re-15}
+{36}{Io chiama @pcname@.}{}{-4}{}{62}{lf2 1}
+{37}{No.}{}{-4}{ra-4}{39}{re-10}
+{38}{Io non piacere tu, ometto.}{}{-4}{ra 4}{39}{re-15}
+{39}{Allora... Non voglio parlare con te!}{Allora... Non voglio parlare con te!}{}{}{}{}
+{40}{È stato scortese da parte mia. Chiedo scusa. Il mio nome è @pcname@.}{}{5}{}{62}{re+5, lf2 1}
+{41}{Nessun bisogno di parlare... Dato che sarai morto tra un attimo!}{}{5}{}{}{co, fl 51}
+{42}{Scusa. Io stato cattivo. Io chiama @pcname@.}{}{-4}{}{62}{re+5, lf2 1}
+{43}{Nessun bisogno di parlare... Tu essere morto...}{}{-4}{}{}{co, fl 51}
+{44}{E:}{}{1}{}{0}{}
+{45}{I:}{I:}{}{}{}{}
+{46}{Bene... farò la persona civilizzata. Posso chiedere il vostro nome, signore?}{}{5}{}{32}{}
+{47}{Basta così! Mi avete insultato abbastanza! Difendetevi!}{}{5}{}{}{co, fl 51}
+{48}{Uh, va bene. Uh... Qual è tuo nome?}{}{-4}{}{32}{}
+{49}{Tu non buono... molto cattivo! Deve morire!}{}{-4}{}{}{co, fl 51}
+{50}{E:}{}{1}{}{0}{}
+{51}{Augh! Vi acchiappo!}{Augh! Vi acchiappo!}{}{}{}{}
+{52}{Ti arrabbi proprio in fretta.}{Ti arrabbi proprio in fretta. Proprio come una signora...}{}{}{}{}
+{53}{Ehm... Ho una domanda.}{}{5}{}{62}{}
+{54}{Vedo che hai ancora bisogno di imparare le buone maniere. Ho una domanda.}{}{5}{}{62}{}
+{55}{E:}{}{5}{}{0}{}
+{56}{Non vuoi dirmi il tuo nome... Non mi piace parlare con gli sconosciuti...}{Non vuoi dirmi il tuo nome... Non mi piace parlare con gli sconosciuti...}{}{}{}{}
+{57}{Oh, vi prego di perdonarmi. Sono @pcname@.}{}{5}{}{62}{lf2 1}
+{58}{Ti diverti a farti massacrare dagli estratti?}{}{5}{}{}{co, fl 51}
+{59}{Io dispiace. Io chiama @pcname@.}{}{-4}{}{62}{lf2 1}
+{60}{Forse a te piacere straniero fare te morto?}{}{-4}{}{}{co, fl 51}
+{61}{E:}{}{1}{}{0}{}
+{62}{Beh... Cosa vuoi, @pcname@?}{Beh... Cosa vuoi, @pcname@?}{}{}{}{}
+{63}{C:}{}{1}{}{72}{}
+{64}{T:6, 3}{}{1}{}{72}{}
+{65}{Puoi addestrarmi come Esperto di lancio?}{}{5}{tr3 -1}{72}{et3 177}
+{66}{Io volere essere Esperto per tirare roba.}{}{-4}{tr3 -1}{72}{et3 177}
+{67}{Hai un lavoro che potrei svolgere?}{}{5}{qu1117 0}{82}{}
+{68}{Tu avere lavoro io fare?}{}{-4}{qu1117 0}{82}{}
+{69}{C'è qualcosa in cui potrei aiutarti?}{}{5}{qu1117 4, qu1118 0}{126}{}
+{70}{Lavoro per me?}{}{-4}{qu1117 4, qu1118 0}{126}{}
+{71}{E:}{}{1}{}{0}{}
+{72}{Cos'altro ti serve, @pcname@?}{Cos'altro ti serve, @pcname@?}{}{}{}{}
+{73}{C:}{}{1}{}{72}{}
+{74}{T:6, 3}{}{1}{}{72}{}
+{75}{Puoi addestrarmi come Esperto di lancio?}{}{5}{tr3 -1}{72}{et3 177}
+{76}{Io volere essere Esperto per tirare roba.}{}{-4}{tr3 -1}{72}{et3 177}
+{77}{Hai un lavoro che potrei svolgere?}{}{5}{qu1117 0}{82}{}
+{78}{Tu avere lavoro io fare?}{}{-4}{qu1117 0}{82}{}
+{79}{C'è qualcos'altro in cui posso esserle utile?}{}{5}{qu1117 4, qu1118 0}{126}{}
+{80}{Altro lavoro per me?}{}{-4}{qu1117 4, qu1118 0}{126}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{Ho un piccolo problema. Proprio non riesco a risolverlo. Forse potresti farlo tu?}{Ho un piccolo problema. Proprio non riesco a risolverlo. Forse potresti farlo tu?}{}{}{}{}
+{83}{Cosa ti serve?}{}{5}{}{86}{}
+{84}{Cosa tu volere io faccia?}{}{-4}{}{86}{}
+{85}{E:}{}{1}{}{0}{}
+{86}{Passo ogni giorno qui, ad arare, piantare, raccogliere... a lavorare la terra che amo. Tempo fa dei maiali selvatici si sono stabiliti nella zona. Non importa cosa faccia, non riesco a sbarazzarmene, e quelle bestiacce stanno davvero iniziando a rovinare i miei raccolti. Quei maiali sono troppo astuti per me! Pensi di poterti sbarazzare di qualche maiale? Ti pagherò.}{Passo ogni giorno qui, ad arare, piantare, raccogliere... a lavorare la terra che amo. Tempo fa dei maiali selvatici si sono stabiliti nella zona. Non importa cosa faccia, non riesco a sbarazzarmene, e quelle bestiacce stanno davvero iniziando a rovinare i miei raccolti. Quei maiali sono troppo astuti per me! Pensi di poterti sbarazzare di qualche maiale? Ti pagherò.}{}{}{}{qu1117 1}
+{87}{Oh, sono sicuro di potercela fare. Qual è la paga?}{}{5}{}{97}{}
+{88}{Non ne sono sicuro. Non sono tipo da violenza gratuita...}{}{5}{}{92}{}
+{89}{Non so. Significa che devo fare male a loro?}{}{-4}{}{92}{}
+{90}{Sì! Io uccide maiali! Facile! Quanto tu paga?}{}{-4}{}{97}{}
+{91}{E:}{}{1}{}{0}{}
+{92}{Beh... Non ti facevo il tipo schizzinoso. Immagino che dovrò pensarci io.}{Beh... Non ti facevo il tipo schizzinoso. Immagino che dovrò pensarci io.}{}{}{}{}
+{93}{Sì, forse dovresti. Non è qualcosa che farei.}{}{5}{}{72}{}
+{94}{Ripensandoci... Lo farò. Qual è la paga?}{}{5}{}{97}{}
+{95}{Uh uh...}{}{-4}{}{72}{}
+{96}{Hmm... Io prendo loro! Quanto tu paghi?}{}{-4}{}{97}{}
+{97}{Non è un grosso lavoro. Non credo valga più di 50 monete. Che ne dici?}{Non è un grosso lavoro. Non credo valga più di 50 monete. Che ne dici?}{}{}{}{}
+{98}{Mi sembra giusto. Tornerò a breve.}{}{5}{}{0}{qu1117 2}
+{99}{Penso proprio che il mio tempo valga 75 monete. Siamo d'accordo?}{}{5}{ch -7}{105}{re -5}
+{100}{Penso proprio che il mio tempo valga 75 monete. Siamo d'accordo?}{}{5}{ch 8}{109}{re +5}
+{101}{Va bene. Io prendere loro. Tornare presto.}{}{-4}{}{0}{qu1117 2}
+{102}{Io forte. Io volere 75 monete. Va bene?}{}{-4}{ch -7}{105}{re -5}
+{103}{Io forte. Io volere 75 monete. Va bene?}{}{-4}{ch 8}{109}{re +5}
+{104}{E:}{}{1}{}{0}{}
+{105}{Ha! Per chi mi prendi... Un re? 50 è la mia offerta finale... prendere o lasciare.}{Ha! Per chi mi prendi... Un re? 50 è la mia offerta finale... prendere o lasciare.}{}{}{}{}
+{106}{D'accordo. Tornerò a breve.}{}{5}{}{0}{qu1117 2}
+{107}{Va bene. Io prendere loro. Tornare presto.}{}{-4}{}{0}{qu1117 2}
+{108}{E:}{}{1}{}{0}{}
+{109}{Sai trattare davvero bene. E sia per 75. Siamo d'accordo?}{Sai trattare davvero bene. E sia per 75. Siamo d'accordo?}{}{}{}{lf3 1}
+{110}{D'accordo. Tornerò a breve.}{}{5}{}{0}{qu1117 2}
+{111}{Va bene. Io prendere loro. Tornare presto.}{}{-4}{}{0}{qu1117 2}
+{112}{E:}{}{1}{}{0}{}
+{113}{Per favore, occupatene presto! Dipendo dai miei raccolti. Non posso permettere che vengano divorati da bestie selvagge!}{Per favore, occupatene presto! Dipendo dai miei raccolti. Non posso permettere che vengano divorati da bestie selvagge!}{}{}{}{}
+{114}{K:}{}{1}{}{72}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Ben fatto! Ecco le 50 monete su cui eravamo d'accordo. Grazie per l'aiuto.}{Ben fatto! Ecco le 50 monete su cui eravamo d'accordo. Grazie per l'aiuto.}{}{}{}{$$ 50,  qu1117 4}
+{117}{Grazie @npcname@. Addio.}{}{5}{}{0}{}
+{118}{Grazie @npcname@. Posso chiedervi una cosa?}{}{5}{}{72}{}
+{119}{Grazie @npcname@. Ciao ciao.}{}{-4}{}{0}{}
+{120}{Grazie @npcname@. Io chiedere altra cosa?}{}{-4}{}{72}{}
+{121}{Ben fatto! Ecco le 75 monete su cui eravamo d'accordo. Grazie per l'aiuto.}{Ben fatto! Ecco le 75 monete su cui eravamo d'accordo. Grazie per l'aiuto.}{}{}{}{$$ 75, qu1117 4}
+{122}{Grazie @npcname@. Addio.}{}{5}{}{0}{}
+{123}{Grazie @npcname@. Posso chiedervi una cosa?}{}{5}{}{72}{}
+{124}{Grazie @npcname@. Ciao ciao.}{}{-4}{}{0}{}
+{125}{Grazie @npcname@. Io chiedere altra cosa?}{}{-4}{}{72}{}
+{126}{Hai proprio voglia di lavorare, eh amico? C'è un'altra cosa... Vedi quei grossi massi intorno al mio campo? Rendono difficile arare... devo girarci intorno. Pensi di essere abbastanza forte da caricarli tutti su quel carro laggiù?}{Hai proprio voglia di lavorare, eh signora? C'è un'altra cosa... Vedi quei grossi massi intorno al mio campo? Rendono difficile arare. Pensi di essere abbastanza forte da caricarli tutti su quel carro laggiù?}{}{}{}{qu1118 1}
+{127}{Credo di poterci riuscire. Qual è la paga?}{}{5}{}{135}{}
+{128}{Non ne sono sicuro. Sembrano piuttosto pesanti...}{}{5}{}{143}{}
+{129}{Non sarei mai in grado di sollevarli!}{}{5}{}{143}{}
+{130}{E se li facessi saltare in mille pezzi?}{}{5}{}{147}{}
+{131}{Io forte! Io fare quello! Cosa tu pagare me?}{}{-4}{}{135}{}
+{132}{Io non sapere. Loro sembra pesanti...}{}{-4}{}{143}{}
+{133}{Io non raccogliere loro! Troppo pesanti.}{}{-4}{}{143}{}
+{134}{Quelle sembrano troppo pesanti... E se io fare esplodere?}{}{-4}{}{147}{}
+{135}{Mi danno fastidio da molto tempo. E posso dirti con certezza che non sarò mai in grado di sollevarli da solo... Che ne dici di 50 monete?}{Mi danno fastidio da molto tempo. E posso dirti con certezza che non sarò mai in grado di sollevarli da solo... Che ne dici di 50 monete?}{}{}{}{}
+{136}{D'accordo. Li sposterò per 50 monete. Spariranno in un batter d'occhio.}{}{5}{}{0}{qu1118 2}
+{137}{50!?! Per spostare quella roba! Lo farò per 100, non una moneta di meno!}{}{5}{ch -7}{154}{re -5}
+{138}{50!?! Per spostare quella roba! Lo farò per 100, non una moneta di meno!}{}{5}{ch 8}{151}{}
+{139}{Va bene. Io fare. Io tornare.}{}{-4}{}{0}{qu1118 2}
+{140}{50!?! E' grandissimi! Io faccio per 100, nient'altro!}{}{-4}{ch -7}{154}{re -5}
+{141}{50!?! E' grandissimi! Io faccio per 100, nient'altro!}{}{-4}{ch 8}{151}{}
+{142}{E:}{}{1}{}{0}{}
+{143}{Già. Immaginavo che fossero troppo per te. Be', grazie comunque per l'offerta. Sarà meglio che torni a badare ai miei raccolti. Arrivederci.}{Già. Immaginavo che fossero troppo per te. Be', grazie comunque per l'offerta. Sarà meglio che torni a badare ai miei raccolti. Arrivederci.}{}{}{}{}
+{144}{Aspetta! Cercherò di spostarli. Quanto mi pagherete?}{}{5}{}{135}{}
+{145}{Aspetta! Io provare a spostare loro. Cosa tu pagare me?}{}{-4}{}{135}{}
+{146}{E:}{}{1}{}{0}{}
+{147}{No! Non farlo! Spargeresti detriti dappertutto nel mio campo! Se pensi di non poterli spostare, allora lascia perdere. Non ho nient'altro per te.}{No! Non farlo! Spargeresti detriti dappertutto nel mio campo! Se pensi di non poterli spostare, allora lascia perdere. Non ho nient'altro per te.}{}{}{}{}
+{148}{Aspetta! Cercherò di spostarli. Quanto mi pagherete?}{}{5}{}{135}{}
+{149}{Aspetta! Io provare a spostare loro. Cosa tu pagare me?}{}{-4}{}{135}{}
+{150}{E:}{}{1}{}{0}{}
+{151}{Già. Va bene. Capisco cosa intendi. Sono sicuro che vali 100. Affare fatto.}{Già. Va bene. Capisco cosa intendi. Sono sicuro che vali 100. Affare fatto.}{}{}{}{lf4 1}
+{152}{Li farò spostare in un batter d'occhio!}{}{5}{}{0}{qu1118 2}
+{153}{Va bene. Io fare. Io tornare.}{}{-4}{}{0}{qu1118 2}
+{154}{Non ti pagherò mai 100 monete per spostare due rocce! O accetti le 50, o niente affari.}{Non ti pagherò mai 100 monete per spostare due rocce! O accetti le 50, o niente affari.}{}{}{}{}
+{155}{Va bene. Li sposterò per 50. Avrò finito presto.}{}{5}{}{0}{qu1118 2}
+{156}{Allora lasciate perdere. Addio.}{}{5}{}{0}{}
+{157}{Va bene. Io spostare loro per 50. Io tornare.}{}{-4}{}{0}{qu1118 2}
+{158}{Assolutamente no. Ciao ciao.}{}{-4}{}{0}{}
+{159}{Bel lavoro. Ecco le 50 monete che avevo promesso. Grazie. È meglio che torni a occuparmi dei miei raccolti. Addio.}{Bel lavoro. Ecco le 50 monete che avevo promesso. Grazie. È meglio che torni a occuparmi dei miei raccolti. Addio.}{}{}{}{$$ 50, qu1118 4}
+{160}{Grazie @npcname@. Addio.}{}{5}{}{0}{}
+{161}{Grazie @npcname@. Posso chiedervi una cosa?}{}{5}{}{72}{}
+{162}{Grazie @npcname@. Ciao ciao.}{}{-4}{}{0}{}
+{163}{Grazie @npcname@. Io chiedere altra cosa?}{}{-4}{}{72}{}
+{164}{Bel lavoro. Ecco le 100 monete che avevo promesso. Grazie. È meglio che torni a occuparmi dei miei raccolti. Addio.}{Bel lavoro. Ecco le 100 monete che avevo promesso. Grazie. È meglio che torni a occuparmi dei miei raccolti. Addio.}{}{}{}{$$ 100, qu1118 4}
+{165}{Grazie @npcname@. Addio.}{}{5}{}{0}{}
+{166}{Grazie @npcname@. Posso chiedervi una cosa?}{}{5}{}{72}{}
+{167}{Grazie @npcname@. Ciao ciao.}{}{-4}{}{0}{}
+{168}{Grazie @npcname@. Io chiedere altra cosa?}{}{-4}{}{72}{}
+{169}{Non posso credere che tu l'abbia fatto! Guarda che pasticcio hai combinato nel mio campo! Mi ci vorrà un'eternità per ripulire tutte queste macerie. ...Credo sia ora che tu te ne vada. Non mettere più piede sulla mia proprietà!}{Non posso credere che tu l'abbia fatto! Guarda che pasticcio hai combinato nel mio campo! Mi ci vorrà un'eternità per ripulire tutte queste macerie. ...Credo sia ora che tu te ne vada. Non mettere più piede sulla mia proprietà!}{}{}{}{lf5 1}
+{170}{Oh! Mi dispiace @npcname@. È stato un errore...}{}{5}{}{173}{}
+{171}{Io scusa. Io non volere fare pasticcio....}{}{-4}{}{173}{}
+{172}{E:}{}{1}{}{0}{}
+{173}{Ho detto di andare! Fuori dalla mia proprietà!}{Ho detto di andare! Fuori dalla mia proprietà!}{}{}{}{lf5 1}
+{174}{Ho detto che è stato un incidente! Io resto proprio qui!}{}{5}{}{}{co, fl 51}
+{175}{Io dire scusa. Io non andare in nessun posto!}{}{-4}{}{}{co, fl 51}
+{176}{E:}{}{1}{}{0}{}
+{177}{Già. Me la cavo piuttosto bene a lanciare roba. Faccio un sacco di pratica tirando sassi ai corvi da queste parti. Però chiedo 500 per l'addestramento. Non possiamo mica regalare i segreti del mestiere, no?}{Già. Me la cavo piuttosto bene a lanciare roba. Faccio un sacco di pratica tirando sassi ai corvi da queste parti. Però chiedo 500 per l'addestramento. Non possiamo mica regalare i segreti del mestiere, no?}{}{}{}{}
+{178}{Posso pagare questa cifra. Eccoci.}{}{5}{$$500}{183}{}
+{179}{Dovrò guadagnare qualche moneta e tornare più tardi.}{}{5}{$$-499}{0}{}
+{180}{Sì. Io ce l'ha. Ecco.}{}{-4}{$$500}{183}{}
+{181}{Uh... Io andare. Prendere più monete.}{}{-4}{$$-499}{0}{}
+{182}{F:}{}{1}{}{0}{}
+{183}{La ringrazio molto, @pcname@. [Proceda a spiegarvi le sottigliezze del calcolo della mira e della distanza, correggendo la vostra postura e commentando le vostre abilità mentre dimostrate la vostra abilità di lancio.] Questo è tutto ciò che c'è da sapere. Ora siete un lanciatore Esperto. Se volete diventare un Maestro, andate a cercare Clarissa Shalmo. Credo sia a Radice Nera in questo momento.}{La ringrazio molto, @pcname@. [Proceda a spiegarvi le sottigliezze del calcolo della mira e della distanza, correggendo la vostra postura e commentando le vostre abilità mentre dimostrate la vostra abilità di lancio.] Questo è tutto ciò che c'è da sapere. Ora siete un lanciatore Esperto. Se volete diventare un Maestro, andate a cercare Clarissa Shalmo. Credo sia a Radice Nera in questo momento.}{}{}{}{$$-500, rq2180, tr3 2, ru2165}
+{184}{Grazie. Addio.}{}{5}{}{0}{}
+{185}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{186}{K:}{}{1}{}{72}{}

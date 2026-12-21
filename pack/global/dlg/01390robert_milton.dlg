@@ -1,0 +1,22 @@
+{1}{Salve, compagno. Un posto strano in cui andare a passeggiare. Ti dispiace dirmi cosa ci fai qui fuori?}{Salve, ragazzina. Un posto strano in cui andare a passeggiare. Ti dispiace dirmi cosa ci fai qui fuori?}{}{}{}{}
+{2}{Sì. Sono venuto qui per ucciderti...}{}{5}{gf2159 1}{15}{}
+{3}{In verità, potrei avere una proposta d'affari per voi...}{}{5}{gf2159 1, al -500}{11}{}
+{4}{Uh... mi sto solo godendo una tranquilla passeggiata nelle Lande...}{}{5}{gf2159 1}{7}{}
+{7}{Nessuno fa una passeggiata rilassante nelle Lande Oscure, compagno. Sputa il rospo, o dovrai vedertela con me...}{Nessuno fa una passeggiata rilassante nelle Lande Oscure, ragazzina. Sputa il rospo, o dovrai vedertela con me...}{}{}{}{}
+{8}{Se proprio lo vuoi sapere, sono qui per ucciderti...}{}{5}{}{15}{}
+{11}{Davvero? E quale sarebbe?}{Davvero? E quale sarebbe?}{}{}{}{}
+{12}{Conosco la posizione dell'accampamento dei Bedokaan...}{}{5}{}{25}{}
+{15}{Davvero? [Ti guarda con diffidenza, facendo cenno ai suoi compagni.] Posso chiederti il perché?}{Davvero? [Ti guarda con diffidenza, facendo cenno ai suoi compagni.] Posso chiederti il perché?}{}{}{}{}
+{16}{Sono stato mandato qui dai Bedokaan...}{}{5}{}{18}{}
+{18}{Ha! Abbiamo un fottuto amatore di lucertole qui, ragazzi! Pensavo che gente come voi vivesse solo nelle grandi città, a piangere per le povere lucertole, mentre indossate stivali fatti con le loro pelli inutili...}{Ha! Abbiamo un fottuto amatore di lucertole qui, ragazzi! Pensavo che gente come voi vivesse solo nelle grandi città, a piangere per le povere lucertole, mentre indossate stivali fatti con le loro pelli inutili...}{}{}{}{}
+{19}{Valide ultime parole, assassino. Preparati a morire...}{}{5}{}{21}{}
+{21}{[Ride di nuovo, ancora più forte.] Senti, compagno. Ho un'idea migliore. Perché non mi dici dove sono quelle lucertole, e ti pago una bella ricompensa... diciamo mille monete d'oro?}{[Ride di nuovo, ancora più forte.] Senti, ragazzina. Ho un'idea migliore. Perché non mi dici dove sono quelle lucertole, e ti pago una bella ricompensa... diciamo mille monete d'oro?}{}{}{}{}
+{22}{Devi stare scherzando. Ti spacco il cranio solo per averlo pensato...}{}{5}{}{}{co, fl 33}
+{23}{Mh. Un'offerta interessante... quali sono i termini?}{}{5}{}{25}{}
+{25}{Heh... sapevo che parlavamo la stessa lingua. Mi chiamo Robert Milton. Tu mi dai la posizione dell'accampamento delle lucertole, e ci incontreremo lì. Se le lucertole sono tutte lì, ti pagherò mille monete d'oro... che ne dici, compagno?}{Heh... sapevo che parlavamo la stessa lingua. Tu mi dai la posizione dell'accampamento delle lucertole, e ci incontreremo lì. Se le lucertole sono tutte lì, ti pagherò mille monete d'oro... che ne dici, ragazzina?}{}{}{}{}
+{26}{Affare fatto, Robert. Ecco dove si trovano... [Glielo mostri sulla mappa.]}{}{5}{}{29}{qu1079 6, qu1080 6}
+{27}{Stupido bastardo di un Milton. Non tradirei mai i Bedokaan!}{}{5}{}{}{co, fl 33}
+{29}{Molto bene. Ci incontreremo lì... se sono davvero lì, guadagnerai una bella sommetta...}{Molto bene. Ci incontreremo lì... se sono davvero lì, guadagnerai una bella sommetta...}{}{}{}{lf1 1}
+{30}{E:}{}{5}{}{-5}{}
+{33}{Ha! Sclereremo anche te, compagno! Prendetelo, ragazzi!}{Ha! Sclereremo anche te, ragazzina! Prendetela, ragazzi!}{}{}{}{}
+{34}{}{}{}{}{}{}

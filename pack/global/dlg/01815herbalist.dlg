@@ -1,0 +1,67 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{36}{}
+{3}{T:10}{}{1}{}{36}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{43}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{43}{}
+{6}{H:}{}{1}{}{36}{}
+{7}{Potete addestrarmi per diventare un Guaritore Esperto?}{}{5}{tr10 -1}{36}{et10 58}
+{8}{Io vole esse guaritor' espert'...}{}{-4}{tr10 -1}{36}{et10 58}
+{9}{E:}{}{1}{}{0}{}
+{10}{Percepisco che siete un grande mago. Sono onorata di essere alla vostra presenza, signore. Come posso esservi utile?}{Percepisco che siete una grande maga. Sono onorata di essere alla vostra presenza, signora. Come posso esservi utile?}{}{}{}{re +10}
+{11}{B:}{}{1}{}{36}{}
+{12}{Che genere di merce trattate qui?}{}{5}{}{43}{}
+{13}{Uh... Che c'hai 'qui?}{}{-4}{}{43}{}
+{14}{T:10}{}{1}{}{36}{}
+{15}{H:}{}{1}{}{36}{}
+{16}{Potete addestrarmi per diventare un Guaritore Esperto?}{}{5}{tr10 -1}{36}{et10 58}
+{17}{Io vole esse guaritor' espert'...}{}{-4}{tr10 -1}{36}{et10 58}
+{18}{E:}{}{1}{}{0}{}
+{19}{Ci incontriamo di nuovo, o grande. In cosa posso esservi utile?}{Ci incontriamo di nuovo, o grande. In cosa posso esservi utile?}{}{}{}{}
+{20}{B:}{}{1}{}{36}{}
+{21}{T:10}{}{1}{}{36}{}
+{22}{C:}{}{1}{}{36}{}
+{23}{H:}{}{1}{}{36}{}
+{24}{Potete addestrarmi per diventare un Guaritore Esperto?}{}{5}{tr10 -1}{36}{et10 58}
+{25}{Io vole esse guaritor' espert'...}{}{-4}{tr10 -1}{36}{et10 58}
+{26}{E:}{}{1}{}{0}{}
+{27}{Percepisco una grande aura tecnologica attorno a voi, signore. Sono onorata di fare la vostra conoscenza. Come posso esservi utile?}{Percepisco una grande aura tecnologica attorno a voi, signora. Sono onorata di fare la vostra conoscenza. Come posso esservi utile?}{}{}{}{re +10}
+{28}{B:}{}{1}{}{36}{}
+{29}{Che genere di merce trattate qui?}{}{5}{}{43}{}
+{30}{Uh... Che c'hai 'qui?}{}{-4}{}{43}{}
+{31}{H:}{}{1}{}{36}{}
+{32}{T:10}{}{1}{}{36}{}
+{33}{Potete addestrarmi per diventare un Guaritore Esperto?}{}{5}{tr10 -1}{36}{et10 58}
+{34}{Io vole esse guaritor' espert'...}{}{-4}{tr10 -1}{36}{et10 58}
+{35}{E:}{}{1}{}{0}{}
+{36}{Vi serve altro?}{Vi serve altro?}{}{}{}{}
+{37}{B:}{}{1}{}{36}{}
+{38}{H:}{}{1}{}{36}{}
+{39}{T:10}{}{1}{}{36}{}
+{40}{Potete addestrarmi per diventare un Guaritore Esperto?}{}{5}{tr10 -1}{36}{et10 58}
+{41}{Io vole esse guaritor' espert'...}{}{-4}{tr10 -1}{36}{et10 58}
+{42}{E:}{}{1}{}{0}{}
+{43}{Tengo solo le erbe più pregiate e gli infusi migliori. Raccolgo ogni pianta al culmine della stagione, per garantirne una potenza impareggiabile, poi la essicco all'ombra alla perfezione. I miei decotti nascono da antiche ricette di famiglia, tramandate di generazione in generazione. C'è qualcosa in particolare in cui possa esservi utile, signore?}{Tengo solo le erbe più pregiate e gli infusi migliori. Raccolgo ogni pianta al culmine della stagione, per garantirne una potenza impareggiabile, poi la essicco all'ombra alla perfezione. I miei decotti nascono da antiche ricette di famiglia, tramandate di generazione in generazione. C'è qualcosa in particolare in cui possa esservi utile, signora?}{}{}{}{}
+{44}{B:}{}{1}{}{36}{}
+{45}{H:}{}{1}{}{36}{}
+{46}{T:10}{}{1}{}{36}{}
+{47}{Potete addestrarmi per diventare un Guaritore Esperto?}{}{5}{tr10 -1}{36}{et10 58}
+{48}{Io vole esse guaritor' espert'...}{}{-4}{tr10 -1}{36}{et10 58}
+{49}{E:}{}{1}{}{0}{}
+{50}{Cosa volete, "signore"?}{Cosa volete, "signora"?}{}{}{}{}
+{51}{B:}{}{1}{}{36}{}
+{52}{T:10}{}{1}{}{36}{}
+{53}{H:}{}{1}{}{36}{}
+{54}{C:}{}{1}{}{36}{}
+{55}{Potete addestrarmi per diventare un Guaritore Esperto?}{}{5}{tr10 -1}{36}{et10 58}
+{56}{Io vole esse guaritor' espert'...}{}{-4}{tr10 -1}{36}{et10 58}
+{57}{E:}{}{1}{}{0}{}
+{58}{Sì, signore. Offro addestramento come guaritore esperto. Tuttavia chiedo un compenso di 500 monete. Desiderate ricevere l'addestramento adesso?}{Sì, signora. Offro addestramento come guaritore esperto. Tuttavia chiedo un compenso di 500 monete. Desiderate ricevere l'addestramento adesso?}{}{}{}{}
+{59}{Sì, per favore.}{}{5}{$$500}{64}{}
+{60}{Dovrò prima mettere insieme qualche moneta.}{}{5}{$$-499}{36}{}
+{61}{Uh... sì.}{}{-4}{$$500}{64}{}
+{62}{Io prima prende monete.}{}{-4}{$$-499}{36}{}
+{63}{F:}{}{1}{}{0}{}
+{64}{Grazie. [Prende le monete da voi e dedica un po' di tempo a istruirvi sulle più recenti tecniche di guarigione.] Il vostro addestramento è ora completo. Congratulazioni, siete un Guaritore Esperto. ...Qualora desideraste mai diventare un Maestro Guaritore, dovrete cercare Fawn. Vive a Qintarra.}{Grazie. [Prende le monete da voi e dedica un po' di tempo a istruirvi sulle più recenti tecniche di guarigione.] Il vostro addestramento è ora completo. Congratulazioni, siete un Guaritore Esperto. ...Qualora desideraste mai diventare un Maestro Guaritore, dovrete cercare Fawn. Vive a Qintarra.}{}{}{}{$$-500, tr10 2, ru2170}
+{65}{Grazie.}{}{5}{}{36}{}
+{66}{Uh... Grassie.}{}{-4}{}{36}{}
+{67}{E:}{}{-4}{}{0}{}

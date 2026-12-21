@@ -1,0 +1,28 @@
+{1}{Saluti, signore. Sono Renard. Vi stavo aspettando. Siete stato mandato dal signor Willoughsby, vero?}{Saluti, signora. Sono Renard. Vi stavo aspettando. Siete stata mandata dal signor Willoughsby, vero?}{}{}{}{}
+{2}{Sì, Renard. Sono qui per i negoziati...}{}{5}{}{5}{}
+{3}{E:}{}{5}{}{}{fl 36}
+{5}{Sì, sì, certo che lo siete. [Renard abbassa la voce.] Non siete di Caladon? No? ODIO questo posto... una fossa di vipere! [Sputa per terra.] Sono un politico e so che a volte il gioco è duro... ma questi caladoniani, ahimè! Non ho mai visto così tante pugnalate alle spalle e leccate di stivali in tutti i miei giorni...}{Sì, sì, certo che lo siete. [Renard abbassa la voce.] Non siete di Caladon? No? ODIO questo posto... una fossa di vipere! [Sputa per terra.] Sono un politico e so che a volte il gioco è duro... ma questi caladoniani, ahimè! Non ho mai visto così tante pugnalate alle spalle e leccate di stivali in tutti i miei giorni...}{}{}{}{}
+{6}{Interessante. Avete qualche consiglio?}{}{5}{}{9}{}
+{7}{E:}{}{5}{}{}{fl 36}
+{9}{Sì... tenetevi stretto il portafoglio! Così tanto denaro passa di mano in mano qui... ho ricevuto tangenti persino dai mendicanti, qui! Che Dio mi benedica, l'ho fatto! [Fa un segno sul petto, inchinando la fronte.] Prego gli dèi di sopravvivere a questo malvagio posto. Ahimè!}{Sì... tenetevi stretto il portafoglio! Così tanto denaro passa di mano in mano qui... ho ricevuto tangenti persino dai mendicanti, qui! Che Dio mi benedica, l'ho fatto! [Fa un segno sul petto, inchinando la fronte.] Prego gli dèi di sopravvivere a questo malvagio posto. Ahimè!}{}{}{}{}
+{10}{Veniamo al punto, Renard...}{}{5}{}{13}{}
+{11}{E:}{}{5}{}{}{fl 36}
+{13}{Le mie scuse, signore. Non ho mai passato un momento così terribile... non importa. [Si sistema il cappotto.] Proseguirete attraverso queste porte, dritti davanti a voi, fino alle grandi porte in fondo al cortile interno. Le guardie lì saranno istruite per lasciar passare una volta terminata la nostra conversazione qui...}{Le mie scuse, signora. Non ho mai passato un momento così terribile... non importa. [Si sistema il cappotto.] Proseguirete attraverso queste porte, dritti davanti a voi, fino alle grandi porte in fondo al cortile interno. Le guardie lì saranno istruite per lasciar passare una volta terminata la nostra conversazione qui...}{}{}{}{}
+{14}{E poi?}{}{5}{}{17}{}
+{15}{E:}{}{5}{}{}{fl 36}
+{17}{Una volta oltrepassate quelle porte, camminerete direttamente fino in fondo a quel lungo corridoio verso un altro set di grandi porte. Attraverso quelle porte c'è il consiglio. Procederete verso il podio e i consiglieri cominceranno a farvi domande...}{Una volta oltrepassate quelle porte, camminerete direttamente fino in fondo a quel lungo corridoio verso un altro set di grandi porte. Attraverso quelle porte c'è il consiglio. Procederete verso il podio e i consiglieri cominceranno a farvi domande...}{}{}{}{}
+{18}{Che succede dopo?}{}{5}{}{21}{}
+{19}{E:}{}{5}{}{}{fl 36}
+{21}{Una volta terminati i negoziati, otterrete da loro l'accordo firmato e lascerete i locali immediatamente. Il signor Willoughsby vi incontrerà proprio qui con me una volta conclusi i negoziati. Verrete pagati allora.}{Una volta terminati i negoziati, otterrete da loro l'accordo firmato e lascerete i locali immediatamente. Il signor Willoughsby vi incontrerà proprio qui con me una volta conclusi i negoziati. Verrete pagati allora.}{}{}{}{}
+{22}{Sembra abbastanza chiaro...}{}{5}{}{25}{}
+{23}{E:}{}{5}{}{}{fl 36}
+{25}{Qualche consiglio personale? Senza dubbio verrete avvicinati da non poche persone lungo la via per le camere dei consiglieri. Questi individui rappresenteranno vari interessi qui a Caladon e tenteranno di influenzare la vostra posizione su un qualsiasi numero di punti dettagliati nel dossier che avete ricevuto...}{Qualche consiglio personale? Senza dubbio verrete avvicinati da non poche persone lungo la via per le camere dei consiglieri. Questi individui rappresenteranno vari interessi qui a Caladon e tenteranno di influenzare la vostra posizione su un qualsiasi numero di punti dettagliati nel dossier che avete ricevuto...}{}{}{}{}
+{26}{Dunque...?}{}{5}{}{29}{}
+{27}{E:}{}{5}{}{}{fl 36}
+{29}{Dunque? Non parlate con loro, non prendete denaro da loro e, per l'amore degli dèi! Non cambiate la vostra posizione su nessuno dei punti! Il futuro economico stesso di Arcanum dipende dall'accettazione di Caladon nel Regno Unito! Comprendete?}{Dunque? Non parlate con loro, non prendete denaro da loro e, per l'amore degli dèi! Non cambiate la vostra posizione su nessuno dei punti! Il futuro economico stesso di Arcanum dipende dall'accettazione di Caladon nel Regno Unito! Comprendete?}{}{}{}{}
+{30}{Sì. Buona giornata a voi, Renard...}{}{5}{}{33}{}
+{33}{Bene. Manderò a dire alle guardie di aspettarvi... buona fortuna per i negoziati...}{Bene. Manderò a dire alle guardie di aspettarvi... buona fortuna per i negoziati...}{}{}{}{gf2220 1}
+{34}{E:}{}{5}{}{0}{lf1 1}
+{36}{Vi prego di tornare il prima possibile. Non vi sarà permesso entrare finché non avremo finito di parlare dei negoziati...}{Vi prego di tornare il prima possibile. Non vi sarà permesso entrare finché non avremo finito di parlare dei negoziati...}{}{}{}{}
+{38}{Buona fortuna per i negoziati, signore...}{Buona fortuna per i negoziati, signora...}{}{}{}{}
+{40}{Dovrete parlare con il signor Willoughsby, signore.}{Dovrete parlare con il signor Willoughsby, signora.}{}{}{}{}

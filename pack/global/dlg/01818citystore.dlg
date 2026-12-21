@@ -1,0 +1,39 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:9, 11}{}{1}{}{25}{}
+{4}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{5}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{6}{C:}{}{1}{}{25}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{Ahh... Sento che davanti a me si trova un grande mago. Ne sono davvero onorato. Come posso esservi utile, buon signore?}{Ahh... Sento che davanti a me si trova una grande maga. Ne sono davvero onorato. Come posso esservi utile, signora?}{}{}{}{re +10}
+{9}{T:9, 11}{}{1}{}{25}{}
+{10}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{11}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{Mi onorate con il vostro ritorno, @pcname@. Grazie, la vostra clientela è un dono generoso. Siete alla ricerca di qualcosa in particolare durante questa visita?}{Mi onorate con il vostro ritorno, @pcname@. Grazie, la vostra clientela è un dono generoso. Siete alla ricerca di qualcosa in particolare durante questa visita?}{}{}{}{}
+{15}{T:9, 11}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{C:}{}{1}{}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Vedo che davanti a me si trova un uomo di grande saggezza. Sono onorato di fare la conoscenza di un tecnologo così straordinario. Come posso esservi utile?}{Vedo che davanti a me si trova una donna di grande saggezza. Sono onorato di fare la conoscenza di una tecnologa così straordinaria. Come posso esservi utile?}{}{}{}{re +10}
+{20}{T:9, 11}{}{1}{}{25}{}
+{21}{Che genere di merce trattate qui?}{}{5}{}{30}{}
+{22}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{C'è qualcos'altro che posso fare per voi, signore?}{C'è qualcos'altro che posso fare per voi, signora?}{}{}{}{}
+{26}{T:9, 11}{}{1}{}{25}{}
+{27}{C:}{}{1}{}{25}{}
+{28}{B:}{}{1}{}{25}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Vendo un'ampia varietà di merci generiche. Tutte di eccellente qualità e fattura. Vedo che la mia selezione vi lascia a bocca aperta! Beh, non meravigliatevi. Date pure un'occhiata in giro e fatemi sapere se posso esservi d'aiuto.}{Vendo un'ampia varietà di merci generiche. Tutte di eccellente qualità e fattura. Vedo che la mia selezione vi lascia a bocca aperta! Beh, non meravigliatevi. Date pure un'occhiata in giro e fatemi sapere se posso esservi d'aiuto.}{}{}{}{}
+{31}{T:9, 11}{}{1}{}{25}{}
+{32}{C:}{}{1}{}{25}{}
+{33}{B:}{}{1}{}{25}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Cosa desiderate, signore?}{Cosa desiderate, signora?}{}{}{}{}
+{36}{T:9, 11}{}{1}{}{25}{}
+{37}{B:}{}{1}{}{25}{}
+{38}{C:}{}{1}{}{25}{}
+{39}{E:}{}{1}{}{0}{}

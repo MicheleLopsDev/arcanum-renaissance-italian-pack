@@ -1,0 +1,47 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Salve. Posso chiedere di cosa si tratta?}{}{5}{lf1 0, re41}{15}{lf1 1 }
+{3}{Che essere sta roba?}{}{-4}{lf1 0}{30}{lf1 1 }
+{4}{Sto, uhm, cercando qualcuno. Devis entrare nelle fosse.}{}{5}{lf1 1, re41, qa1050 1, qb1050 3}{40}{ }
+{5}{Io dovere entra' ne' pitz.}{}{-4}{lf1 1}{40}{ }
+{6}{Vorrei entrare nelle fosse.}{}{5}{lf1 1, re41, qu1050 0}{40}{ }
+{11}{Dicevate con me? Non c'è alcun bisogno di essere scortesi, signore.}{}{5}{re-40, ch10}{65}{re50 }
+{12}{Chiedo umilmente perdono, signore. Posso farvi una domanda?}{}{5}{re-40, ch-9}{90}{re41 }
+{13}{Come osate parlarmi in questo modo! Esigo soddisfazione!}{}{5}{re-40, ch-9}{50}{re-5 }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Queste sono le famigerate Fosse di Dernholm. È qui che finirete se vi metterete dalla parte sbagliata della legge qui a Dernholm.}{Queste sono le famigerate Fosse di Dernholm. È qui che finirete se vi metterete dalla parte sbagliata della legge qui a Dernholm.}{}{}{}{ }
+{16}{Sto, uhm, cercando qualcuno. Devis entrare nelle fosse.}{}{5}{qa1050 1, qb1050 3}{40}{ }
+{17}{Posso entrare?}{}{5}{qu1050 0}{40}{ }
+{29}{E:}{}{1}{}{0}{ }
+{30}{Ascoltate, imbecille, queste sono le Fosse di Dernholm. È qui che finirete se vi metterete dalla parte sbagliata della legge qui a Dernholm.}{Ascoltate, imbecille, queste sono le Fosse di Dernholm. È qui che finirete se vi metterete dalla parte sbagliata della legge qui a Dernholm.}{}{}{}{ }
+{31}{Io dovere entra' ne' pitz.}{}{-4}{}{40}{ }
+{39}{E:}{}{1}{}{0}{ }
+{40}{Ah! O state scherzando con me o siete un perfetto imbecille. Nessuno di quelli che entra nelle fosse ne esce mai vivo. Ci buttiamo dentro i peggiori rifiuti della società e buttiamo via la chiave.}{Ah! O state scherzando con me o siete un perfetto imbecille. Nessuno di quelli che entra nelle fosse ne esce mai vivo. Ci buttiamo dentro i peggiori rifiuti della società e buttiamo via la chiave.}{}{}{}{ }
+{41}{Sono assolutamente serio. Devo entrare nelle fosse.}{}{5}{}{50}{re-5 }
+{42}{Io no scemo. Io dovere entra' nei pitz.}{}{-4}{}{50}{re-5 }
+{49}{E:}{}{1}{}{0}{ }
+{50}{Ascoltate, state iniziando a mettere alla prova la mia pazienza. Se non ve ne Andate da qui all'istante, VI getterò nelle fosse. Viassicuro che non lo volete.}{Ascoltate, state iniziando a mettere alla prova la mia pazienza. Se non ve ne Andate da qui all'istante, VI getterò nelle fosse. Viassicuro che non lo volete.}{}{}{}{ }
+{51}{Non avete il fegato, cane. Avanti, gettatemi nelle fosse!}{}{5}{ss18}{-2}{re-5 }
+{52}{Va bene. Buttare me nei pitz.}{}{-4}{ss18}{-2}{re-5 }
+{53}{Siete proprio sicuro che non ci sia modo per me di entrare?}{}{5}{ss-17}{0}{fl 60}
+{54}{Ma io volere.}{}{-4}{ss-17}{0}{fl 60}
+{58}{Avete ragione. Me ne vado, adesso.}{}{5}{}{0}{ }
+{59}{Io andare via adesso.}{}{-4}{}{0}{ }
+{60}{No. In cammino, giovanotto.}{No. In cammino, signorina.}{}{}{}{ }
+{65}{Oh, scusate, non mi ero reso conto, uh, insomma, in cosa posso esservi utile?}{Oh, scusate, non mi ero reso conto, uh, insomma, in cosa posso esservi utile?}{}{}{}{ }
+{66}{Salve. Posso chiedere di cosa si tratta?}{}{5}{lf1 0, re41}{70}{lf1 1 }
+{69}{E:}{}{1}{}{0}{ }
+{70}{Queste sono le famigerate Fosse di Dernholm. È qui che finiscono i feccia, gli assassini e i ladri a Dernholm.}{Queste sono le famigerate Fosse di Dernholm. È qui che finiscono i feccia, gli assassini e i ladri a Dernholm.}{}{}{}{ }
+{71}{Sto, uhm, cercando qualcuno. Devis entrare nelle fosse.}{}{5}{qa1050 1, qb1050 3}{75}{ }
+{72}{Posso entrare?}{}{5}{qu1050 0}{40}{ }
+{74}{E:}{}{1}{}{0}{ }
+{75}{Penso che vi stiate sbagliando, signore. Nessuno di quelli che entra nelle fosse ne esce mai vivo. Ci buttiamo dentro i peggiori rifiuti della società e buttiamo via la chiave.}{Penso che vi stiate sbagliando, madam. Nessuno di quelli che entra nelle fosse ne esce mai vivo. Ci buttiamo dentro i peggiori rifiuti della società e buttiamo via la chiave.}{}{}{}{ }
+{76}{Sono assolutamente serio. Devo entrare nelle fosse.}{}{5}{}{80}{re-5 }
+{79}{E:}{}{1}{}{0}{ }
+{80}{SIGNORE, non credo che stiate ascoltando ciò che vi sto dicendo. Questa è la peggiore prigione di tutto Arcanum. Se entrate, non uscirete mai più.}{MADAM, non credo che stiate ascoltando ciò che vi sto dicendo. Questa è la peggiore prigione di tutto Arcanum. Se entrate, non uscirete mai più.}{}{}{}{ }
+{81}{Ascoltate, guardia, ho intenzione di entrare!}{}{5}{}{50}{re-5 }
+{90}{Immagino che non guasti. Di che si tratta?}{Immagino che non guasti. Di che si tratta?}{}{}{}{ }
+{91}{Posso chiedere di cosa si tratta?}{}{5}{lf1 0}{15}{lf1 1 }
+{93}{Sto, uhm, cercando qualcuno. Devis entrare nelle fosse.}{}{5}{qa1050 1, qb1050 3, lf1 1}{40}{ }
+{94}{Vorrei entrare nelle fosse.}{}{5}{qu1050 0, lf1 1}{40}{ }
+{99}{E:}{}{1}{}{0}{ }
+{100}{Ah! Fuori dai piedi, cane! Buon divertimento nelle fosse!}{Ah! Fuori dai piedi, sgualdrina! Buon divertimento nelle fosse!}{}{}{}{ }

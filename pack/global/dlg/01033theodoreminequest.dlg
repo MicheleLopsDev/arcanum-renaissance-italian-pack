@@ -1,0 +1,111 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{C'è qualche avventura da vivere da queste parti?}{}{5}{qu1008 0, re 41}{10}{ }
+{3}{Ho deciso di ispezionare la casa dello scienziato per Lei.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{4}{Non ho ancora recuperato la sua armatura.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{5}{Ho la sua armatura.}{}{5}{qu1008 2, in 2803}{100}{ }
+{6}{La prego, Le chiedo perdono, signore.}{}{5}{re-40, ch-9}{215}{re45 }
+{7}{Come prego?}{}{5}{re-40, ch10}{226}{re50 }
+{8}{Se mi rivolgerà ancora parole dure, saranno le sue ultime!}{}{5}{re-40, ch-9, sk2 8}{240}{re45 }
+{9}{E:}{}{1}{}{0}{ }
+{10}{È curioso che me lo chieda. Ho un piccolo problema...}{È curioso che me lo chieda. Ho un piccolo problema...}{}{}{}{ }
+{11}{Mi lasci azzardare un'ipotesi. Ha bisogno del mio aiuto.}{}{5}{}{80}{re -5 }
+{12}{È evidente solo a guardarla.}{}{5}{sk2 -7}{80}{re-15 }
+{13}{Vi ascolto.}{}{5}{}{20}{ }
+{14}{È evidente solo a guardarla.}{}{5}{sk2 8}{250}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{C'è uno scienziato piuttosto eccentrico che vive qui in città. Non se n'è vista neppure l'ombra da due settimane.}{C'è uno scienziato piuttosto eccentrico che vive qui in città. Non se n'è vista neppure l'ombra da due settimane.}{}{}{}{ }
+{21}{Cosa c'entra questo con Lei?}{}{5}{}{30}{ }
+{30}{Avevo ingaggiato questo tizio affinché usasse la sua "tecnologia" per migliorare una vecchia armatura a piastre che possedevo.}{Avevo ingaggiato questo tizio affinché usasse la sua "tecnologia" per migliorare una vecchia armatura a piastre che possedevo.}{}{}{}{ }
+{31}{Perché ha bisogno del mio aiuto?}{}{5}{}{200}{ }
+{40}{È un'impresa troppo ardua per me, ma un uomo del suo ingegno potrebbe entrare tranquillamente in casa sua e riprendermi l'armatura.}{È un'impresa troppo ardua per me, ma una donna del suo ingegno potrebbe entrare tranquillamente in casa sua e riprendermi l'armatura.}{}{}{}{qu1008 1 }
+{41}{Cosa ci guadagno io?}{}{5}{}{50}{ }
+{42}{Lasciamo perdere. Sembra una trappola.}{}{5}{}{60}{ }
+{50}{Le darò 200 monete per aver recuperato la mia armatura a piastre.}{Le darò 200 monete per aver recuperato la mia armatura a piastre.}{}{}{}{ }
+{51}{Va contro il mio buon senso, ma lo farò.}{}{5}{}{70}{qu1008 2 }
+{52}{Mi spiace, non è abbastanza per rischiare la vita.}{}{5}{}{60}{ }
+{53}{Non è abbastanza per rischiare la vita. Buona giornata.}{}{5}{}{0}{ }
+{60}{Peccato. Avrebbe potuto essere vantaggioso per entrambi.}{Peccato. Avrebbe potuto essere vantaggioso per entrambi.}{}{}{}{ }
+{61}{Mmm. Va bene, lo farò.}{}{5}{}{70}{qu1008 2 }
+{62}{E:}{}{5}{}{0}{ }
+{70}{Ottimo! Aspetterò qui fuori il suo ritorno.}{Ottimo! Aspetterò qui fuori il suo ritorno.}{}{}{}{ }
+{71}{E:}{}{5}{}{0}{ }
+{80}{Non c'è alcun bisogno del suo atteggiamento sprezzante né dei commenti che lo accompagnano, signore.}{Non c'è alcun bisogno del suo atteggiamento sprezzante né dei commenti che lo accompagnano, signora.}{}{}{}{ }
+{81}{Le mie scuse, qual è il suo problema?}{}{5}{}{20}{ }
+{82}{E che ne dice di una bella scarica di legnate in accompagnamento?}{}{5}{}{0}{fl 210 ,co}
+{83}{E:}{}{5}{}{0}{ }
+{90}{Mi tenga informato sui suoi progressi.}{Mi tenga informato sui suoi progressi.}{}{}{}{ }
+{91}{E:}{}{5}{}{0}{ }
+{100}{Eccellente! Me la dia.}{Eccellente! Me la dia.}{}{}{}{ }
+{101}{Eccolo qui.}{}{5}{}{110}{in 2803, qu1008 4 }
+{102}{Farsi strada là dentro valeva ben più di 200 monete.}{}{5}{ha4}{120}{ }
+{103}{Ho deciso di tenerla.}{}{5}{}{160}{re-15 }
+{110}{Ed ecco le sue 200 monete. Buona giornata, signore.}{Ed ecco le sue 200 monete. Buona giornata, signora.}{}{}{}{$$200 }
+{111}{A:}{}{5}{}{0}{ }
+{120}{Certo che lo è! Le darò 300 per il disturbo. La prego, ora mi dia l'armatura.}{Certo che lo è! Le darò 300 per il disturbo. La prego, ora mi dia l'armatura.}{}{}{}{ }
+{121}{Eccolo qui.}{}{5}{}{140}{in 2803, qu1008 4 }
+{122}{Ho deciso di tenerla.}{}{5}{}{170}{ }
+{123}{Penso che potrei ricavarne 400 in un'armeria.}{}{5}{ha8}{130}{ }
+{130}{400, allora. Ma è la mia ultima offerta.}{400, allora. Ma è la mia ultima offerta.}{}{}{}{ }
+{131}{Affare fatto.}{}{5}{}{150}{in 2803, qu1008 4 }
+{132}{Dopotutto, ho deciso di tenerla.}{}{5}{}{0}{fl 210 ,co}
+{140}{Ed ecco le sue 300 monete. Buona giornata, signore.}{Ed ecco le sue 300 monete. Buona giornata, signora.}{}{}{}{$$300 }
+{141}{A:}{}{5}{}{0}{ }
+{150}{Ed ecco le sue monete. Buona giornata, signore.}{Ed ecco le sue monete. Buona giornata, signora.}{}{}{}{$$400 }
+{151}{A:}{}{5}{}{0}{ }
+{160}{La prego, me la dia. Le darò 250 monete.}{La prego, me la dia. Le darò 250 monete.}{}{}{}{ }
+{161}{Affare fatto.}{}{5}{}{180}{in 2803, qu1008 4 }
+{162}{N:}{}{5}{}{0}{fl 210 ,co}
+{170}{La prego, me la dia. Le darò 350 monete.}{La prego, me la dia. Le darò 350 monete.}{}{}{}{ }
+{171}{Affare fatto.}{}{5}{}{190}{in 2803, qu1008 4 }
+{172}{N:}{}{5}{}{0}{fl 210 ,co}
+{180}{Ed ecco le sue monete. Buona giornata, signore.}{Ed ecco le sue monete. Buona giornata, signora.}{}{}{}{$$250 }
+{181}{A:}{}{5}{}{0}{ }
+{190}{Ed ecco le sue monete. Buona giornata, signore.}{Ed ecco le sue monete. Buona giornata, signora.}{}{}{}{$$350 }
+{191}{A:}{}{5}{}{0}{ }
+{200}{Sono andato a casa sua due giorni fa, per cercarlo. La porta non era chiusa a chiave, così sono entrato. Sono stato subito assalito da ogni sorta di marchingegni e costretto a fuggire.}{Sono andato a casa sua due giorni fa, per cercarlo. La porta non era chiusa a chiave, così sono entrato. Sono stato subito assalito da ogni sorta di marchingegni e costretto a fuggire.}{}{}{}{ }
+{201}{Si aspetta che io entri là dentro al posto suo?}{}{5}{}{40}{ }
+{202}{Non ho bisogno di combattere contro le invenzioni di qualche scienziato.}{}{5}{}{60}{ }
+{210}{Zoticone ignorante! Avrò la tua pelle per questo!}{Rozza villana! Avrò la tua pelle per questo!}{}{}{}{ }
+{215}{Cosa vuole da me un individuo spregevole come Lei?}{Cosa vuole da me una donna spregevole come Lei?}{}{}{}{ }
+{216}{Se potessi solo parlarle per un momento, signore.}{}{5}{}{220}{re+5 }
+{217}{Voglio infliggerle una quantità incredibile di dolore.}{}{5}{}{0}{fl 210 ,co}
+{220}{Visto che sa trattare i suoi superiori con rispetto, aiutarla è il minimo che possa fare. Di cosa desiderava parlarmi?}{Visto che sa trattare i suoi superiori con rispetto, aiutarla è il minimo che possa fare. Di cosa desiderava parlarmi?}{}{}{}{ }
+{221}{C'è qualche avventura da vivere da queste parti?}{}{5}{qu1008 0, re 41}{10}{ }
+{222}{Ho deciso di ispezionare la casa dello scienziato per Lei.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{223}{Non ho ancora recuperato la sua armatura.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{224}{Ho la sua armatura.}{}{5}{qu1008 2, in 2803}{100}{ }
+{225}{Mi perdoni, devo andare.}{}{5}{}{0}{ }
+{226}{La prego, scusi la mia scortesia, signore. Ho parlato a sproposito. Non so cosa avessi in testa. In cosa posso aiutarla?}{La prego, scusi la mia scortesia, signora. Ho parlato a sproposito. Non so cosa avessi in testa. In cosa posso aiutarla?}{}{}{}{ }
+{227}{C'è qualche avventura da vivere da queste parti?}{}{5}{qu1008 0, re 41}{10}{ }
+{228}{Ho deciso di ispezionare la casa dello scienziato per Lei.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{229}{Non ho ancora recuperato la sua armatura.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{230}{Ho la sua armatura.}{}{5}{qu1008 2, in 2803}{100}{ }
+{231}{Mi perdoni, devo andare.}{}{5}{}{0}{ }
+{240}{La prego, non mi faccia del male, signore. Non so proprio cosa mi sia saltato in mente. C'è qualcosa che posso fare per Lei?}{La prego, non mi faccia del male, signora. Non so proprio cosa mi sia saltato in mente. C'è qualcosa che posso fare per Lei?}{}{}{}{ }
+{241}{C'è qualche avventura da vivere da queste parti?}{}{5}{qu1008 0, re 41}{10}{ }
+{242}{Ho deciso di ispezionare la casa dello scienziato per Lei.}{}{5}{qu1008 1}{50}{qu1008 2 }
+{243}{Non ho ancora recuperato la sua armatura.}{}{5}{ni 2803, qu1008 2}{90}{ }
+{244}{Ho la sua armatura.}{}{5}{qu1008 2, in 2803}{100}{ }
+{245}{Me ne vado.}{}{5}{}{0}{ }
+{249}{}{}{}{}{}{ }
+{250}{Eh, eh. È proprio un bello scherzo, signore.}{Eh, eh. È proprio un bello scherzo, signora.}{}{}{}{ }
+{251}{Qual è il suo problema?}{}{5}{}{20}{ }
+{260}{Ehi! Quella che indossa è la mia armatura!}{Ehi! Quella che indossa è la mia armatura!}{}{}{}{ }
+{261}{E con ciò?}{}{5}{sk2 8}{270}{ }
+{262}{E con ciò?}{}{5}{sk2 -7}{290}{ }
+{263}{Verissimo. Eccola. [Gliela dai.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{264}{Gliela darò per 400 monete.}{}{5}{ha8}{280}{ }
+{270}{[Si ritrae timoroso.] Ehm... niente? È solo che io, ecco... la vorrei indietro?}{[Si ritrae timoroso.] Ehm... niente? È solo che io, ecco... la vorrei indietro?}{}{}{}{ }
+{271}{Certamente. Le costerà 400 monete.}{}{5}{}{280}{ }
+{272}{Certamente. Eccola. [Gliela dai.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{280}{Ma è il doppio di quanto avevo detto che avrei pagato per averla!}{Ma è il doppio di quanto avevo detto che avrei pagato per averla!}{}{}{}{ }
+{281}{È il prezzo corrente. Potrei darle una bella lezione e prendermi ciò che voglio, se lo desiderassi.}{}{5}{}{130}{ }
+{282}{Ha ragione, errore mio. Eccola. [Gliela dai.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{290}{La prenderò con la forza, se necessario.}{La prenderò con la forza, se necessario.}{}{}{}{ }
+{291}{Provi pure, prego.}{}{5}{}{0}{fl 210 ,co}
+{292}{Non ce n'è bisogno. Eccola. [Gliela dai.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{300}{Ehi! Quella che ha addosso il suo amico è la mia armatura!}{Ehi! Quella che ha addosso il suo amico è la mia armatura!}{}{}{}{ }
+{301}{E con ciò?}{}{5}{sk2 8}{270}{ }
+{302}{E con ciò?}{}{5}{sk2 -7}{290}{ }
+{303}{Verissimo. Eccola. [Gliela dai.]}{}{5}{}{110}{in 2803, qu1008 4 }
+{304}{Gliela darò per 400 monete.}{}{5}{ha8}{280}{ }

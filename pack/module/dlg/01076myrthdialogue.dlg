@@ -1,0 +1,328 @@
+{1}{Ah... Scusate, buon uomo. Che diavolo credete di fare a casa mia?}{Ah... Mi scuserete, signora. Ma che diavolo pensate di fare esattamente a casa mia?}{}{}{}{}
+{2}{Vi prego di scusare l'intrusione, ma speravo che poteste aiutarmi.}{}{5}{re -35}{115}{re 20}
+{3}{Scusate VOI, elfo, ma andrò esattamente dove mi pare...}{}{5}{re -35}{130}{re 10}
+{4}{Vi prego di scusare l'intrusione, ma speravo che poteste aiutarmi.}{}{5}{re 36,re -59,ra -6}{91}{re 40}
+{5}{Vi prego di scusare l'intrusione, ma speravo che poteste aiutarmi.}{}{5}{re 36,re -59,ra 6}{14}{re 50}
+{6}{Vi prego di scusare l'intrusione, ma speravo che poteste aiutarmi.}{}{5}{re 60}{11}{}
+{7}{Mi è stato detto che potreste sapere dove si trova Qintarra...}{}{5}{qu1043 0, gf2754 1}{152}{}
+{8}{Scusate. Vi lascio alla vostra compagnia.}{}{5}{}{0}{fl 89}
+{9}{Ugh.}{}{-4}{}{0}{fl 89}
+{10}{Dove gente elfa vive??}{}{-4}{ss 8,ss-8}{237}{re 20}
+{11}{Nessuna intrusione, amico mio! Mi avete solo spaventato. Che cosa posso fare per voi?}{Nessuna intrusione, amico mio! Mi avete solo spaventato. Che cosa posso fare per voi?}{}{}{}{}
+{12}{K:}{}{5}{}{91}{}
+{13}{E:}{}{5}{}{0}{}
+{14}{Il problema della vostra statura non è qualcosa che possa risolvere io, amico mio!}{Il problema della vostra statura non è qualcosa che possa risolvere io, amico mio!}{}{}{}{}
+{15}{[Con sarcasmo.] Davvero MOLTO divertente.}{}{5}{}{18}{}
+{16}{Non accetterò certo simili sciocchezze da un elfo!}{}{5}{}{21}{}
+{17}{Ne ho abbastanza di voi e della vostra bocca. Addio.}{}{5}{}{21}{}
+{18}{Pensavo lo fosse... Quindi cosa posso fare per voi?}{Pensavo lo fosse... Quindi cosa posso fare per voi?}{}{}{}{}
+{19}{K:}{}{5}{}{91}{}
+{20}{E:}{}{5}{}{0}{}
+{21}{Nessun motivo per agitarsi... l'umorismo fa bene all'anima. Ora, in cosa posso aiutarvi?}{Nessun motivo per agitarsi... l'umorismo fa bene all'anima. Ora, in cosa posso aiutarvi?}{}{}{}{}
+{22}{K:}{}{5}{}{91}{}
+{23}{Devo proprio andare.}{}{5}{}{0}{re -5}
+{24}{G:}{G:}{}{}{}{}
+{25}{Dove gente elfa vive??}{}{-4}{ss 8,ss-8,qu1043 0,qu 1018 2}{237}{}
+{26}{Ho trovato la cosa pelosa! Per voi!}{}{-4}{qu1043 2,in 5612,qu 1018 2}{250}{}
+{27}{Dove Gigante?}{}{-4}{qu1043 2,ni 5612,qu 1018 2}{246}{}
+{28}{Ecco. Un Gigante intero. [Gli mostrate la gabbia.]}{}{-4}{qu1043 2,in 5610,lf7 0,qu 1018 2}{261}{lf7 1}
+{29}{Ho catturato il Gigante. Date un'occhiata... [Gli mostrate la gabbia.]}{}{5}{qu1043 2,in 5610,lf7 0,qu 1018 2}{37}{lf7 1}
+{30}{Ecco... vi ho portato la pelliccia...}{}{5}{qu1043 2,in 5612,qu 1018 2}{48}{}
+{31}{Non volevate questa pelliccia?}{}{5}{lf16 1,lf17 0}{100}{lf17 1}
+{32}{K:}{}{5}{}{91}{}
+{33}{Mi è stato detto che potreste sapere dove si trova Qintarra...}{}{5}{qu1043 0,qu 1018 2}{152}{}
+{34}{Ho parlato con un zoologo e ha detto che il Gigante di Acquachiara è una bufala.}{}{5}{qu1043 2,gf1054 1,gf1065 0,ni 5612,qu 1018 2}{57}{}
+{35}{Ho parlato con un zoologo e ha detto che il Gigante di Acquachiara è una bufala.}{}{5}{qu1043 2,gf1054 1,gf1065 1,ni 5612,qu 1018 2}{51}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Per chi mi prendete, per uno sciocco? Dovrete fare molto di meglio. Come se potessi cascare in questo misero inganno...!}{Per chi mi prendete, per uno sciocco? Dovrete fare molto di meglio. Come se potessi cascare in questo misero inganno...!}{}{}{}{}
+{38}{Questo è il Gigante! Ma al momento si trova nella sua forma di "coniglio"...}{}{5}{}{41}{}
+{39}{Ecco. Questo vi convincerà? [Gli mostrate la pelliccia]}{}{5}{qu1043 2,in 5612}{48}{}
+{40}{Non importa, me ne sto andando. Addio.}{}{5}{}{0}{}
+{41}{Ascoltate, amico. Sapete cosa bisogna fare. Basta con questa pagliacciata! Voglio dire, mi piace fare qualche scherzo tanto quanto a qualsiasi altro elfo... ma questo è ridicolo! Portatemi la pelliccia e vi darò le informazioni che desiderate...}{Ascoltate, signora. Sapete cosa bisogna fare. Basta con questa pagliacciata! Voglio dire, mi piace fare qualche scherzo tanto quanto a qualsiasi altro elfo... ma questo è ridicolo! Portatemi la pelliccia e vi darò le informazioni che desiderate...}{}{}{}{}
+{42}{Ma...}{}{5}{}{44}{}
+{43}{Ecco. Questo vi convincerà? [Gli mostrate la pelliccia]}{}{5}{qu1043 2,in 5612}{48}{}
+{44}{E non andrà bene nemmeno una pelle di coniglio tinta di blu.}{E non andrà bene nemmeno una pelle di coniglio tinta di blu.}{}{}{}{}
+{45}{K:}{}{5}{re 21}{91}{}
+{46}{Ecco. Questo vi convincerà? [Gli mostrate la pelliccia]}{}{5}{qu1043 2,in 5612}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{[Un'espressione sinceramente sconvolta gli balena sul volto] Cosa!?}{[Un'espressione sinceramente sconvolta gli balena sul volto] Cosa!?}{}{}{}{}
+{49}{La pelle che volevate. Eccola qui.}{}{5}{}{203}{}
+{50}{Non importa. Addio.}{}{5}{}{0}{}
+{51}{Una montatura? Ma guarda un po'. [Un leggero ghigno, quasi impercettibile.]}{Una montatura? Ma guarda un po'. [Un leggero ghigno, quasi impercettibile.]}{}{}{}{}
+{52}{Sì, una bufala. Non mi starete mica prendendo in giro, vero?}{}{5}{}{54}{}
+{53}{Basta con questi giochi! Dov'è Qintarra?}{}{5}{}{81}{re 20}
+{54}{[Ridendo] Mi avete scoperto! Ma avete saputo stare al gioco! Ecco, vi mostrerò sulla vostra mappa dove si trova Qintarra.}{[Ridendo] Mi avete scoperto! Ma avete saputo stare al gioco! Ecco, vi mostrerò sulla vostra mappa dove si trova Qintarra.}{}{}{}{}
+{55}{A:}{}{5}{}{0}{}
+{56}{K:}{}{5}{}{91}{}
+{57}{Bah! Cosa ne sa uno scienziato delle creature magiche?}{Bah! Cosa ne sa uno scienziato delle creature magiche?}{}{}{}{}
+{58}{Era molto convincente.}{}{5}{}{60}{}
+{59}{Vi prego... è molto importante che io trovi Qintarra!}{}{5}{}{109}{}
+{60}{Ne sono sicuro, ma questo non cambia la nostra situazione. Dovete comunque portarmi la pelliccia, a prescindere dalle opinioni disinformate di questo indubbiamente nobile zoologo...}{Ne sono sicuro, ma questo non cambia la nostra situazione. Dovete comunque portarmi la pelliccia, a prescindere dalle opinioni disinformate di questo indubbiamente nobile zoologo...}{}{}{}{}
+{61}{K:}{}{5}{re 21}{91}{}
+{62}{E:}{}{5}{}{0}{}
+{63}{Ancora voi. Fareste meglio ad avere una buona ragione per disturbarmi di nuovo...}{Ancora voi. Fareste meglio ad avere una buona ragione per disturbarmi di nuovo...}{}{}{}{}
+{64}{Dove gente elfa vive??}{}{-4}{ss 8,ss-8, qu1043 0}{237}{}
+{65}{Ecco. Vi ho portato la pelliccia del Gigante...}{}{5}{qu1043 2,in 5612}{48}{}
+{66}{Ho trovato la cosa pelosa! Per voi!}{}{-4}{qu1043 2,in 5612}{250}{}
+{67}{Dove Gigante?}{}{-4}{qu1043 2,ni 5612}{246}{}
+{68}{Ecco. Un Gigante intero. [Gli mostrate la gabbia.]}{}{-4}{qu1043 2,in 5610,lf7 0}{261}{}
+{69}{Ho catturato il Gigante. Date un'occhiata... [Gli mostrate la gabbia.]}{}{5}{qu1043 2,in 5610,lf7 0}{37}{}
+{70}{Mi è stato detto che potreste sapere dove si trova Qintarra...}{}{5}{qu1043 0}{152}{lf3 1}
+{71}{Ho solo una domanda... potreste rispondermi?}{}{5}{ch 10}{141}{}
+{72}{Ho solo una domanda... potreste rispondermi?}{}{5}{ch -9}{89}{}
+{73}{Ho parlato con un zoologo e ha detto che il Gigante di Acquachiara è una bufala.}{}{5}{qu1043 1,gf1054 1,gf1065 0,ni 5612}{57}{}
+{74}{Ho parlato con un zoologo e ha detto che il Gigante di Acquachiara è una bufala.}{}{5}{qu1043 1,gf1054 1,gf1065 1,ni 5612}{78}{}
+{75}{Non volevate questa pelliccia?}{}{5}{lf16 1,lf17 0}{103}{lf17 1}
+{76}{Vi prego, perdonatemi. Non ho alcun desiderio di avervi come nemico...}{}{5}{ch 14}{86}{}
+{77}{E:}{}{1}{}{0}{}
+{78}{[Incredulo.] Cosa!? Davvero una bufala?}{[Incredulo.] Cosa!? Davvero una bufala?}{}{}{}{}
+{79}{Sì, è proprio quel che ha detto.}{}{5}{}{81}{}
+{80}{Ne ho abbastanza dei vostri giochi! [Attaccatelo.]}{}{5}{}{0}{co}
+{81}{Ha! Certo che era una fandonia, testa di rapa! Stavo solo cercando di sbarazzarmi di voi! Ecco, datemi la vostra mappa... non solo siete irritante, ma siete anche incredibilmente ottuso...}{Ha! Certo che era una fandonia, testa di rapa! Stavo solo cercando di sbarazzarmi di voi! Ecco, datemi la vostra mappa... non solo siete irritante, ma siete anche incredibilmente ottuso...}{}{}{}{}
+{82}{[Porgigli la tua mappa]}{}{5}{}{84}{}
+{83}{Proverei molta più soddisfazione ad uccidervi.}{}{5}{}{0}{co}
+{84}{Proprio lì. E questo è il passo che dovrete attraversare per arrivarci. [Indica un punto sulla mappa, poi ve la lancia indietro.] Ora fuori di qui! Non voglio mai più vedervi!}{Proprio lì. E questo è il passo che dovrete attraversare per arrivarci. [Indica un punto sulla mappa, poi ve la lancia indietro.] Ora fuori di qui! Non voglio mai più vedervi!}{}{}{}{mm 17, mm 6, qu1018 4, ss 9, gf2681 1}
+{85}{E:}{}{5}{}{0}{}
+{86}{Consideratevi perdonato. Che cosa posso fare per voi?}{Consideratevi perdonato. Che cosa posso fare per voi?}{}{}{}{re 50}
+{87}{K:}{}{5}{}{91}{}
+{88}{E:}{}{5}{}{0}{}
+{89}{Vi consiglio di andarvene il più rapidamente possibile.}{Vi consiglio di andarvene il più rapidamente possibile.}{}{}{}{}
+{90}{E:}{}{5}{}{0}{}
+{91}{Che cosa desiderate sapere?}{Che cosa desiderate sapere?}{}{}{}{}
+{92}{C:}{}{5}{ss -7}{106}{}
+{93}{Potreste indicarmi la via per la città elfica di Qintarra?}{}{5}{ss 8,ss-8,qu1043 0,qu 1018 2}{152}{lf3 1}
+{94}{Vi prego, non potete proprio dirmi dove si trova Qintarra?}{}{5}{ss 8,ss-8,qu1043 2,qu 1018 2}{109}{lf3 1}
+{95}{C:}{}{5}{ss 9}{106}{}
+{96}{Venite forse dalla città elfica di Qintarra?}{}{5}{lf1 0,lf3 1}{397}{lf1 1}
+{97}{Perché vivete qui e non a Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra 3}{402}{lf2 1}
+{98}{Perché vivete qui e non a Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra -3}{405}{lf2 1}
+{99}{E:}{}{5}{}{0}{}
+{100}{Certo che no! Non l'ho mai voluto, fin dall'inizio.}{Certo che no! Non l'ho mai voluto, fin dall'inizio.}{}{}{}{}
+{101}{K:}{}{5}{}{91}{}
+{102}{E:}{}{5}{}{0}{}
+{103}{NO! Non l'ho mai voluta. Ora vi consiglio di andarvene subito.}{NO! Non l'ho mai voluta. Ora vi consiglio di andarvene subito.}{}{}{}{re -5}
+{104}{K:}{}{5}{}{0}{fl 89}
+{105}{E:}{}{5}{}{0}{}
+{106}{Avete bisogno di ulteriore assistenza?}{Avete bisogno di ulteriore assistenza?}{}{}{}{}
+{107}{K:}{}{5}{}{91}{}
+{108}{E:}{}{5}{}{0}{}
+{109}{No. Come ho già detto, dovete portarmi la pelle. Consideratelo una sorta di... "rito di passaggio". [Sorride.]}{No. Come ho già detto, dovete portarmi la pelle. Consideratelo una sorta di... "rito di passaggio". [Sorride.]}{}{}{}{}
+{110}{Potreste darmi qualche indizio su dove trovarla?}{}{5}{}{112}{}
+{111}{E:}{}{5}{}{0}{}
+{112}{Mi dispiace, ma siete solo voi e voi stesso.}{Mi dispiace, ma siete solo voi e voi stesso.}{}{}{}{}
+{113}{K:}{}{5}{}{91}{}
+{114}{E:}{}{5}{}{0}{}
+{115}{La speranza è una cosa meravigliosa. Ma cosa vi fa pensare che aiuterei mai uno come voi?}{La speranza è una cosa meravigliosa. Ma cosa vi fa pensare che aiuterei mai uno come voi?}{}{}{}{}
+{116}{Forse potrei aiutarvi...}{}{5}{}{119}{}
+{117}{Potrei persuadervi a rispondere a una sola domanda?}{}{5}{ps 13}{141}{}
+{118}{Non importa. Vi lascio alla vostra compagnia...}{}{5}{}{0}{fl 89}
+{119}{Cosa? Non ho bisogno del VOSTRO aiuto. Siete fuori di senno? Non necessito di alcuna assistenza, né ne ho mai chiesta...}{Cosa? Non ho bisogno del VOSTRO aiuto. Siete fuori di senno? Non necessito di alcuna assistenza, né ne ho mai chiesta...}{}{}{}{}
+{120}{Vi prego di scusare l'intrusione. Tornerò più tardi...}{}{5}{}{0}{fl 89}
+{121}{Siamo partiti con il piede sbagliato... potremmo ricominciare daccapo?}{}{5}{ch 15}{91}{}
+{122}{Siamo partiti con il piede sbagliato... potremmo ricominciare daccapo?}{}{5}{ch -14}{89}{}
+{123}{Direi che NON siete un ospite molto accomodante...}{}{5}{}{127}{re 20}
+{124}{Bene... che cosa vi occorre esattamente?}{Bene... che cosa vi occorre esattamente?}{}{}{}{re +5}
+{125}{K:}{}{5}{}{141}{}
+{126}{Non vorrei sprecare altro del vostro tempo. Buona giornata...}{}{5}{}{0}{}
+{127}{Ospite accondiscendente...?! Faresti meglio ad andartene da qui, amico. ORA.}{Ospite accondiscendente...?! Faresti meglio ad andartene da qui, signora. ORA.}{}{}{}{}
+{128}{Non mi ero mai reso conto di quanto sia ridicolo un elfo arrabbiato...}{}{5}{}{0}{co}
+{129}{Lo farò. Buona giornata a voi, signore...}{}{5}{}{0}{}
+{130}{Non cerco guai, qui. Vi prego, lasciatemi in pace...}{Non cerco guai, qui. Vi prego, lasciatemi in pace...}{}{}{}{}
+{131}{C'è un problema... l'avete già trovato, e si mette male. [Attacca.]}{}{5}{}{0}{co}
+{132}{Bene. Me ne vado...}{}{5}{}{0}{}
+{133}{Presto, dunque. Cosa volete esattamente da me?}{Presto, dunque. Cosa volete esattamente da me?}{}{}{}{}
+{134}{Posso farvi una domanda?}{}{5}{}{135}{}
+{135}{Ve l'ho detto... rapidamente.}{Ve l'ho detto... rapidamente.}{}{}{}{}
+{136}{C:}{}{5}{ss -7}{147}{}
+{137}{Potreste cortesemente indicarmi la via per la città elfica di Qintarra?}{}{5}{ss 8,ss-8,qu1043 0}{152}{}
+{138}{Potreste cortesemente indicarmi la via per la città elfica di Qintarra?}{}{5}{ss 8,ss-8,qu1043 1}{89}{}
+{139}{C:}{}{5}{ss 9}{147}{}
+{140}{Le cattive maniere sono una caratteristica di TUTTI gli elfi?}{}{5}{ra -3}{89}{}
+{141}{Una domanda.}{Una domanda.}{}{}{}{}
+{142}{C:}{}{5}{ss -7}{147}{}
+{143}{Potreste cortesemente indicarmi la via per la città elfica di Qintarra?}{}{5}{ss 8,ss-8,qu1043 0}{152}{}
+{144}{Potreste cortesemente indicarmi la via per la città elfica di Qintarra?}{}{5}{ss 8,ss-8,qu1043 2,qu1018 2}{0}{fl 265}
+{145}{C:}{}{5}{ss 9}{147}{}
+{146}{Gli elfi sono tutti sgarbati come voi?}{}{5}{ra -3}{89}{}
+{147}{Alla vostra domanda è stata data risposta. Andatevene. Ora.}{Alla vostra domanda è stata data risposta. Andatevene. Ora.}{}{}{}{lf0 1}
+{148}{Bene. Me ne vado...}{}{5}{}{0}{}
+{149}{Ne ho abbastanza di voi! Fuori!}{Ne ho abbastanza di voi! Fuori!}{}{}{}{}
+{150}{Bene. Me ne vado...}{}{5}{}{0}{}
+{151}{Non finché non avrete risposto alla mia domanda...}{}{5}{}{0}{co}
+{152}{Qintarra? Cercate Qintarra?}{Qintarra? Cercate Qintarra?}{}{}{}{}
+{153}{Sì, è proprio quel che ho detto. Sapete dove si trova?}{}{5}{ra -3}{155}{lf15 1}
+{154}{Sì. Sapete dove si trova?}{}{5}{ra 3}{267}{lf15 1}
+{155}{È nella foresta. Lo sa anche uno sciocco.}{È nella foresta. Lo sa anche uno sciocco.}{}{}{}{}
+{156}{Realizzo che si trova nella foresta...}{}{5}{}{158}{}
+{157}{Dove? In quale punto della foresta?}{}{5}{}{168}{}
+{158}{[Sorridendo] Allora perché mi chiedete dove si trova?}{[Sorridendo] Allora perché mi chiedete dove si trova?}{}{}{}{}
+{159}{Sapete o no dove si trova Qintarra?}{}{5}{}{161}{}
+{160}{Sono stufo di voi. Lo troverò da solo.}{}{5}{}{0}{re -10}
+{161}{Sì.}{Sì.}{}{}{}{}
+{162}{Sputate il rospo, buon uomo!}{}{5}{}{164}{}
+{163}{Lasciate stare!}{}{5}{}{0}{re -10}
+{164}{Nella Foresta Scintillante. [Cerca vistosamente di trattenere le risate.]}{Nella Foresta Scintillante. [Cerca vistosamente di trattenere le risate.]}{}{}{}{}
+{165}{Dove si trova esattamente Qintarra, nella foresta?}{}{5}{}{168}{}
+{166}{Questa è una farsa. Penso che vi spaccherò la testa e la faremo finita.}{}{5}{lf15 1}{0}{co}
+{167}{Ne ho abbastanza di questi giochi. Buona giornata, signore...}{}{5}{}{0}{re -10}
+{168}{Tra gli alberi. [Accennando un leggero sorriso]}{Tra gli alberi. [Accennando un leggero sorriso]}{}{}{}{}
+{169}{In quali alberi?!}{}{5}{lf14 0}{164}{lf14 1}
+{170}{Vi prego. È urgente che io trovi Qintarra...}{}{5}{}{173}{}
+{171}{Immagino che dovrò estorcerervi le informazioni a forza...}{}{5}{lf15 1}{0}{co}
+{172}{Lasciate perdere. Questa è una perdita di tempo. Addio.}{}{5}{}{0}{re -10}
+{173}{Perché è così importante per voi trovare Qintarra, se non vi dispiace la domanda?}{Perché è così importante per voi trovare Qintarra, se non vi dispiace la domanda?}{}{}{}{}
+{174}{No, non mi dispiace affatto che chiediate.}{}{5}{}{176}{}
+{175}{Vi prego, ditemi soltanto ciò che devo sapere.}{}{5}{lf13 0}{155}{lf13 1}
+{176}{Ebbene? ... Perché è così importante?}{Ebbene? ... Perché è così importante?}{}{}{}{}
+{177}{Un intero clan di nani è scomparso...}{}{5}{lf12 0}{189}{}
+{178}{[Lascialo aspettare]}{}{5}{}{180}{}
+{179}{Lasciate stare!}{}{5}{}{0}{}
+{180}{Ebbene...?}{Ebbene...?}{}{}{}{}
+{181}{Un intero clan di nani è scomparso...}{}{5}{lf12 0}{189}{lf12 1}
+{182}{[Lascialo aspettare]}{}{5}{}{183}{}
+{183}{Allora, me lo direte oppure no?}{Allora, me lo direte oppure no?}{}{}{}{}
+{184}{D'accordo... un intero clan di nani è scomparso...}{}{5}{lf12 0}{191}{lf12 1}
+{185}{Ho detto che non mi dispiaceva che chiedeste, non che vi avrei risposto.}{}{5}{}{187}{}
+{186}{Mi annoiate. Troverò queste informazioni in qualche altro modo.}{}{5}{}{0}{re -10}
+{187}{Ha! Ottimo! Un uomo secondo i miei gusti! [Ride] Qintarra... sì, so dove si trova.}{Ha! Ottimo! Una donna secondo i miei gusti! [Ride] Qintarra... sì, so dove si trova.}{}{}{}{re +10}
+{188}{Sapete dirmi dove si trova?}{}{5}{}{194}{}
+{189}{Continuate.}{Continuate.}{}{}{}{}
+{190}{Qualcuno a Qintarra potrebbe saper dirmi cos'è successo.}{}{5}{}{191}{}
+{191}{[Vi guarda con aria scettica.]}{[Vi guarda con aria scettica.]}{}{}{}{}
+{192}{Volete dirmi dove si trova la città di Qintarra?}{}{5}{}{161}{}
+{193}{Sono stufo di questo. Buona giornata, buon uomo...}{}{5}{}{0}{}
+{194}{Hmmm. Gli elfi non vanno in giro a rivelare certe informazioni così facilmente... MA! Possono comprendere la vostra situazione. Vi mostrerò dove si trova Qintarra... ma prima dovete dimostrare il vostro valore.}{Hmmm. Gli elfi non vanno in giro a rivelare certe informazioni così facilmente... MA! Possono comprendere la vostra situazione. Vi mostrerò dove si trova Qintarra... ma prima dovete dimostrare il vostro valore.}{}{}{}{}
+{195}{E come dovrei procedere?}{}{5}{}{196}{}
+{196}{Non sono affatto sicuro che sareste all'altezza del compito... questo è un rito di passaggio per i giovani elfi, una tradizione culturale. Molto antica e MOLTO difficile. [Sorride ampiamente]}{Non sono affatto sicuro che sareste all'altezza del compito... questo è un rito di passaggio per i giovani elfi, una tradizione culturale. Molto antica e MOLTO difficile. [Sorride ampiamente]}{}{}{}{}
+{197}{Posso farlo. Ditemi solo cosa devo fare.}{}{5}{}{198}{}
+{198}{Dovete portarmi la pelle del mistico Gigante di Acquachiara. Solo allora vi confiderò l'ubicazione della città madre...}{Dovete portarmi la pelle del mistico Gigante di Acquachiara. Solo allora vi confiderò l'ubicazione della città madre...}{}{}{}{qu1043 2}
+{199}{Che fortuna! Io ho proprio la cosa che cercate...}{}{5}{qu1043 2,in 5612}{203}{}
+{200}{La stessa creatura a cui hanno eretto una statua nella piazza della città?}{}{5}{gf1067 1,lf6 0,ni 5612}{234}{lf6 1}
+{201}{Il Gigante di Acquachiara. Mmm. Cosa potete dirmi al riguardo?}{}{5}{ni 5612}{230}{}
+{202}{Dove, esattamente, posso trovare questa creatura mistica?}{}{5}{ni 5612}{226}{}
+{203}{Davvero. [Sorride con aria compiaciuta.] E esattamente dove l'avete presa?}{Davvero. [Sorride con aria compiaciuta.] E esattamente dove l'avete presa?}{}{}{}{}
+{204}{È una lunga storia, ma ne ho catturato e scuoiato uno da solo...}{}{5}{re -20}{218}{}
+{205}{È una lunga storia, ma ne ho catturato e scuoiato uno da solo...}{}{5}{re 21}{207}{re -10}
+{206}{In verità, l'ho rubato dal museo di H.T. Parnell a Tarant...}{}{5}{}{223}{re +10}
+{207}{[Il suo sorriso svanisce.] Fatico a crederci, amico mio.}{[Il suo sorriso svanisce.] Fatico a crederci, mia signora.}{}{}{}{}
+{209}{Sì! Lo so... anch'io ho faticato a crederci! Ma è tutto vero...}{}{5}{ps 8}{211}{}
+{210}{In verità, l'ho rubato dal museo di H.T. Parnell a Tarant...}{}{5}{}{223}{}
+{211}{[Stupito.] Credevo... credevo fosse soltanto una leggenda! Come avete fatto?}{[Stupito.] Credevo... credevo fosse soltanto una leggenda! Come avete fatto?}{}{}{}{re +10,in 5612,qu1043 4}
+{212}{I dettagli sono spaventosi e raccapriccianti... ma ho prevalso.}{}{5}{}{213}{}
+{213}{Davvero, davvero impressionante. Ho incontrato ben pochi uomini come voi...}{Davvero, davvero impressionante. Ho incontrato ben poche donne come voi...}{}{}{}{}
+{214}{I miei ringraziamenti. E Qintarra? Sapete dirmi dove trovarla?}{}{5}{}{215}{}
+{215}{Oh, sì! Certamente! Le vostre imprese vi hanno fatto guadagnare questo diritto. Qintarra è proprio lì, e questo è il passo montano che dovrete attraversare per raggiungerla. [Indica un punto sulla vostra mappa]}{Oh, sì! Certamente! Le vostre imprese vi hanno fatto guadagnare questo diritto. Qintarra è proprio lì, e questo è il passo montano che dovrete attraversare per raggiungerla. [Indica un punto sulla vostra mappa]}{}{}{}{mm17, re +5,mm 6,qu1018 4,ss 9, gf2681 1}
+{216}{K:}{}{5}{re 50}{91}{}
+{217}{E:}{}{5}{}{0}{}
+{218}{Impossibile, imbecille! Il Gigante di Acquachiara è solo una leggenda, una favola per bambini! Vi ho mandato a cercarlo solo perché pensavo che non sareste mai più tornato! Eravate una seccatura ed era il modo più semplice per liberarmi di voi...}{Impossibile, imbecille! Il Gigante di Acquachiara è solo una leggenda, una favola per bambini! Vi ho mandato a cercarlo solo perché pensavo che non sareste mai più tornato! Eravate una seccatura ed era il modo più semplice per liberarmi di voi...}{}{}{}{lf16 1,qu1043 4}
+{219}{Va bene. Datemi solo la posizione di Qintarra e liberatevi di me...}{}{5}{}{221}{}
+{220}{Capisco. Forse vi strapperò le informazioni con le cattive.}{}{5}{}{0}{co}
+{221}{Ottimo! Datemi la vostra mappa!}{Ottimo! Datemi la vostra mappa!}{}{}{}{gf2681 1}
+{222}{[Porgigli la tua mappa]}{}{5}{}{84}{}
+{223}{Ha! Ottimo! Siete un tipo furbo e anche uno sportivo! Vi siete guadagnato la posizione di Qintarra. Ecco, lasciate che ve la mostri sulla mappa... [vi mostra due luoghi sulla mappa]... ed ecco il passo di montagna che dovrete prendere per arrivarci.}{Ha! Ottimo! Siete un tipo furbo e anche uno sportivo! Vi siete guadagnato la posizione di Qintarra. Ecco, lasciate che ve la mostri sulla mappa... [vi mostra due luoghi sulla mappa]... ed ecco il passo di montagna che dovrete prendere per arrivarci.}{}{}{}{qu1043 4, qu1018 4,lf16 1, mm17, mm6, ss9, gf2702 1, gf2681 1}
+{224}{A:}{}{5}{}{0}{}
+{225}{K:}{}{5}{re 21}{91}{}
+{226}{Vi consiglio di parlare con Stanley Xavier Hippington... è l'esperto locale del Gigante di Acquachiara.}{Vi consiglio di parlare con Stanley Xavier Hippington... è l'esperto locale del Gigante di Acquachiara.}{}{}{}{}
+{227}{Cosa potete dirmi di questo Gigante di Acquachiara?}{}{5}{lf4 0}{230}{lf4 1}
+{228}{La stessa creatura a cui hanno eretto una statua nella piazza della città?}{}{5}{gf1067 1,lf6 0}{234}{lf6 1}
+{229}{E:}{}{5}{}{0}{}
+{230}{È una creatura antica e mistica. Di un'epoca precedente all'Età delle Leggende. Una bestia temibile, dotata a quanto si dice di poteri magici.}{È una creatura antica e mistica. Di un'epoca precedente all'Età delle Leggende. Una bestia temibile, dotata a quanto si dice di poteri magici.}{}{}{}{}
+{231}{E dove potrei trovare questo Gigante di Acquachiara?}{}{5}{lf5 0}{226}{lf5 1}
+{232}{La stessa creatura a cui hanno eretto una statua nella piazza della città?}{}{5}{gf1067 1,lf6 0}{234}{lf6 1}
+{233}{E:}{}{5}{}{0}{}
+{234}{Sì.}{Sì.}{}{}{}{}
+{235}{Cosa potete dirmi di questo Gigante di Acquachiara?}{}{5}{lf4 0}{230}{lf4 1}
+{236}{E dove potrei trovarlo?}{}{5}{lf5 0}{226}{lf5 1}
+{237}{Qintarra?}{Qintarra?}{}{}{}{}
+{238}{Già! Dove?}{}{-4}{}{239}{}
+{239}{Direi che la vostra idiozia fa di voi un candidato improbabile per trovare la posizione di Qintarra..}{Direi che la vostra idiozia fa di voi un candidato improbabile per trovare la posizione di Qintarra..}{}{}{}{}
+{240}{So... Dove Kinn..Tar.. A.}{}{-4}{}{241}{}
+{241}{Va bene. [Ci pensa un momento.]}{Va bene. [Ci pensa un momento.]}{}{}{}{}
+{242}{Merf??}{}{-4}{}{244}{}
+{243}{Eh?}{}{-4}{}{244}{}
+{244}{[Sorridendo.] Vi dirò dove si trova Qintarra se mi porterete la pelle del Gigante di Acquachiara...}{[Sorridendo.] Vi dirò dove si trova Qintarra se mi porterete la pelle del Gigante di Acquachiara...}{}{}{}{qu1043 2}
+{245}{Cosaa??}{}{-4}{}{246}{}
+{246}{Portatemi la pelle del Gigante di Acquachiara. Andate da Stanley Hippington... forse lui potrà aiutarvi.}{Portatemi la pelle del Gigante di Acquachiara. Andate da Stanley Hippington... forse lui potrà aiutarvi.}{}{}{}{}
+{247}{Dove Stan?}{}{-4}{}{0}{fl 249}
+{248}{Ecco! Ecco, ne ho uno qui!!! Per voi! Prendetelo!}{}{-4}{qu1043 2,in 5612}{250}{}
+{249}{È in giro... qui ad Acquachiara. Andate a trovarlo. Ora andatevene.}{È in giro... qui ad Acquachiara. Andate a trovarlo. Ora andatevene.}{}{}{}{}
+{250}{[Un'espressione sinceramente sconvolta gli balena sul volto] Cosa!?}{[Un'espressione sinceramente sconvolta gli balena sul volto] Cosa!?}{}{}{}{}
+{251}{Trovato per voi! Ecco, guardate!}{}{-4}{}{252}{}
+{252}{Questa è una vecchia pelle d'orso ammuffita con delle corna appiccicate sopra.}{Questa è una vecchia pelle d'orso ammuffita con delle corna appiccicate sopra.}{}{}{}{}
+{253}{No. Io preso da mus..e..o, è veeero.}{}{-4}{}{254}{re +40}
+{254}{[Si piega in due, ridendo in modo incontrollabile.]}{[Si piega in due, ridendo in modo incontrollabile.]}{}{}{}{}
+{255}{Di cosa tu ridi???}{}{-4}{}{257}{}
+{256}{Tu non ridi di me!! [Attaccalo.]}{}{-4}{}{0}{co}
+{257}{Siete proprio un bel tipo, mio ingenuo amico. [Continua a ridere.] Ve la siete cavata benissimo, @PCNAME@.}{Siete proprio un bel tipo, mio ingenuo amico. [Continua a ridere.] Ve la siete cavata benissimo, @PCNAME@.}{}{}{}{}
+{258}{Tu dice a me dov'è Kinn.. Tar.. A.}{}{-4}{}{259}{}
+{259}{Certo. Certo... È proprio lì. E questo è il passo montano che dovrete prendere per arrivarci. [Indica un punto sulla vostra mappa.] Buona fortuna. Forse non siete così incapace come pensavo...}{Certo. Certo... È proprio lì. E questo è il passo montano che dovrete prendere per arrivarci. [Indica un punto sulla vostra mappa.] Buona fortuna. Forse non siete così incapace come pensavo...}{}{}{}{mm 6,qu1018 4,ss 9, mm17,qu1043 4, gf2681 1}
+{260}{Ciau ciau.}{}{-4}{}{0}{}
+{261}{Cosa? Questo non è un Gigante! È un coniglio, razza d'idiota! E per giunta blu! Portatemi la pelle del Gigante se volete sapere dove si trova Qintarra!}{Cosa? Questo non è un Gigante! È un coniglio, razza d'idiota! E per giunta blu! Portatemi la pelle del Gigante se volete sapere dove si trova Qintarra!}{}{}{}{}
+{262}{Va beeene...}{}{-4}{}{0}{fl 263}
+{263}{E non voglio nemmeno che torniate qui con la pelle di un coniglio blu...}{E non voglio nemmeno che torniate qui con la pelle di un coniglio blu...}{}{}{}{}
+{264}{Tornate domani...}{Tornate domani...}{}{}{}{}
+{265}{Vi ho già detto cosa dovete fare. Portatemi la pelliccia e vi darò la posizione di Qintarra.}{Vi ho già detto cosa dovete fare. Portatemi la pelliccia e vi darò la posizione di Qintarra.}{}{}{}{}
+{267}{Qintarra? Ma siete un elfo! Avete perso il senno?}{Qintarra? Ma siete un elfo! Avete perso il senno?}{}{}{}{}
+{268}{No che non lo sono! È solo che non vengo da queste parti.}{}{5}{}{272}{}
+{269}{Niente affatto, Myrth. Vedete, non vengo da questo continente.}{1}{5}{re 60, ch 19}{279}{}
+{270}{[Sbattendo le ciglia] No, non sono di queste parti, Myrth.}{0}{5}{re 60, ch 10, lf8 0}{279}{}
+{271}{E:}{}{1}{}{0}{}
+{272}{Immaginate! Un elfo che non conosce la posizione di Qintarra? Non è possibile!}{Immaginate! Un elfo che non conosce la posizione di Qintarra? Non è possibile!}{}{}{}{}
+{273}{Non conosco affatto la sua posizione, signore. Non vengo da questo continente.}{}{5}{}{276}{}
+{274}{Certamente sarebbe un compito semplice indicarmi la sua posizione, no?}{}{5}{}{155}{re-2}
+{275}{E:}{}{1}{}{0}{}
+{276}{[È evidente che non vi crede.] [Con sarcasmo] Ma certo. Un elfo proveniente da qualche terra lontana si presenta alla mia porta chiedendo indicazioni per Qintarra... Succede tutti i giorni.}{[È evidente che non vi crede.] [Con sarcasmo] Ma certo. Un elfo proveniente da qualche terra lontana si presenta alla mia porta chiedendo indicazioni per Qintarra... Succede tutti i giorni.}{}{}{}{}
+{277}{È la verità! Ora vi prego! Devo conoscerne la posizione.}{}{5}{}{155}{}
+{278}{E:}{}{1}{}{0}{}
+{279}{Ah... Questo spiega molte cose. Ebbene, permettetemi di assistervi nel vostro viaggio, signore. [Indica un luogo sulla vostra mappa] Quella è la posizione di Qintarra. Ma attenzione. Il sentiero per Qintarra passa attraverso il Passo di Hardin, un luogo pericoloso pieno di fiere feroci e infide lastre di ghiaccio. Vi auguro buon viaggio. Siate prudente nei vostri viaggi, fratello.}{[Arrossisce leggermente] Ah... Questo spiega molte cose, mia signora. Ebbene, permettetemi di assistervi nel vostro viaggio. [Indica un punto sulla vostra mappa] È lì che sorge Qintarra. Ma dovete essere prudente! Il sentiero per Qintarra attraversa il Passo di Hardin, un luogo pericoloso, pieno di bestie feroci e insidiose lastre di ghiaccio. Vi auguro un buon viaggio, @pcname@.}{}{}{}{mm17,mm 6,qu1018 4,ss 9}
+{280}{Grazie.}{}{5}{}{0}{}
+{281}{E:}{}{1}{}{0}{}
+{372}{È così buio... così freddo..... perché...?}{È così buio... freddo..... perché?....}{}{}{}{}
+{373}{È perché siete morto, purtroppo.}{}{5}{}{382}{}
+{374}{Devo solo fare una domanda e vi lascerò in pace...}{}{5}{ss 8.ss -8}{385}{}
+{375}{Dov'è il Gigante di Acquachiara che mi avete chiesto di trovare?}{}{5}{qu1043 2}{376}{}
+{376}{Nessuno...}{Nessuno...}{}{}{}{}
+{377}{Che intendete dire? Che non ce ne sono da trovare?}{}{5}{}{378}{}
+{378}{Sì.}{Sì.}{}{}{}{}
+{379}{Non avrei mai trovato il Gigante di Acquachiara?}{}{5}{}{380}{}
+{380}{No....}{No....}{}{}{}{}
+{381}{Allora rispondetemi a questo. Dov'è Qintarra?}{}{5}{}{387}{}
+{382}{Morte??...}{Morte??...}{}{}{}{}
+{383}{Devo solo fare una domanda e vi lascerò in pace...}{}{5}{ss 8.ss -8}{385}{}
+{384}{Riposate in pace.}{}{5}{}{}{}
+{385}{Aiutatemi... vi prego...}{Aiutatemi... vi prego...}{}{}{}{}
+{386}{Dov'è Qintarra?}{}{5}{}{387}{}
+{387}{Qintarra?}{Qintarra?}{}{}{}{}
+{388}{Sì, Qintarra.}{}{5}{}{389}{}
+{389}{Nella foresta...}{Nella foresta...}{}{}{}{}
+{390}{Dove nella foresta?}{}{5}{}{391}{}
+{391}{Alberi....}{Alberi....}{}{}{}{}
+{392}{Dove vivono gli elfi di Qintarra?}{}{5}{}{393}{}
+{393}{Talans....}{Talans....}{}{}{}{}
+{394}{Ecco, mostratemelo. [Sollevate la mappa verso lo spirito.]}{}{5}{}{395}{}
+{395}{Ecco... [L'apparizione indica un luogo nel profondo della Foresta Scintillante.]... ed ecco il passo di montagna di cui avrete bisogno per arrivarci...}{Ecco... [L'apparizione indica un luogo nel profondo della Foresta Scintillante.]... ed ecco il passo di montagna di cui avrete bisogno per arrivarci...}{}{}{}{mm 6,qu1018 4,ss 9, mm17}
+{396}{Riposate in pace.}{}{5}{}{0}{}
+{397}{Sì. Vengo da Qintarra.}{Sì. Vengo da Qintarra.}{}{}{}{}
+{398}{Perché vivete qui e non a Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra 3}{402}{lf2 1}
+{399}{Perché vivete qui e non a Qintarra?}{}{5}{lf1 1, lf2 0,lf3 1,ra -3}{405}{lf2 1}
+{400}{K:}{}{5}{}{91}{}
+{401}{E:}{}{5}{}{0}{}
+{402}{Sapete... essere un elfo a volte è così. Tendiamo a diventare irrequieti, a cercare nuove esperienze. Ogni centinaio d'anni circa mi sposto, assumo una nuova identità, provo qualcosa di diverso...}{Sapete... essere un elfo a volte è così. Tendiamo a diventare irrequieti, a cercare nuove esperienze. Ogni centinaio d'anni circa mi sposto, assumo una nuova identità, provo qualcosa di diverso...}{}{}{}{}
+{403}{K:}{}{5}{}{91}{}
+{404}{E:}{}{1}{}{0}{}
+{405}{Forse non lo sapete, ma ben pochi elfi restano nello stesso luogo molto a lungo. La maggior parte degli elfi inizia una nuova vita ogni 100 anni circa. È semplicemente la nostra natura...}{Forse non lo sapete, ma ben pochi elfi restano nello stesso luogo molto a lungo. La maggior parte degli elfi inizia una nuova vita ogni 100 anni circa. È semplicemente la nostra natura...}{}{}{}{}
+{406}{K:}{}{5}{}{91}{}
+{407}{E:}{}{1}{}{0}{}
+{408}{G:}{G:}{}{}{}{}
+{409}{Dove gente elfa vive??}{}{-4}{ss 8,ss-8,qu1043 0}{237}{}
+{410}{Ho trovato la cosa pelosa! Per voi!}{}{-4}{qu1043 2,in 5612}{250}{}
+{411}{Dove Gigante?}{}{-4}{qu1043 2,ni 5612}{246}{}
+{412}{Ecco. Un Gigante intero. [Gli mostrate la gabbia.]}{}{-4}{qu1043 2,in 5610,lf7 0}{261}{lf7 1}
+{413}{Ciao Merf!}{}{-4}{qu1043 4}{0}{fl 418}
+{414}{Tu no vuole pelliccia di gigante.}{}{-4}{qu1043 4,in 5612}{422}{}
+{415}{Tu fa scherzi a me. Tu no piace a me.}{}{-4}{qu1043 4}{0}{re -10, fl 421}
+{418}{Spero non ci siano rancori, mio semplice amico. Siete stato uno sportivo.}{Spero non ci siano rancori, mio semplice amico. Siete stato uno sportivo.}{}{}{}{}
+{421}{Immagino siate troppo tonto per capire uno scherzo. Speriamo che non siate troppo tonto per uscire... Ora filate.}{Immagino siate troppo tonto per capire uno scherzo. Speriamo che non siate troppo tonto per uscire... Ora filate.}{}{}{}{}
+{422}{No, no. Va bene così, potete tenerlo.}{No, no. Va bene così, potete tenerlo.}{}{}{}{}
+{423}{Ehm...? Ok ciao.}{}{-4}{}{0}{}
+{424}{Tu non sei buono, tu inganna me! Tu no piace a me.}{}{-4}{}{0}{re -10, fl 421}

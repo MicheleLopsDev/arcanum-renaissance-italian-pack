@@ -1,0 +1,15 @@
+{1}{Aah! La morte è stata ingannata ancora una volta. E ancora una volta, vi devo la mia gratitudine.}{Aah! La morte è stata ingannata ancora una volta. E ancora una volta, vi devo la mia gratitudine.}{}{1}{}{}
+{2}{Non vale nemmeno la pena parlarne, davvero. Vuoi unirti di nuovo a me?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Tu unire.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{9}{E:}{}{1}{}{0}{}
+{10}{[Si inginocchia davanti a voi.] Sarei onorato di combattere ancora una volta al vostro servizio, signore.}{[Si inginocchia davanti a voi.] Sarei onorato di combattere ancora una volta al vostro servizio, signore.}{}{2}{}{}
+{11}{Bene. Andiamo.}{}{5}{}{-10}{}
+{12}{Va bene. Noi va ora.}{}{-4}{}{-10}{}
+{15}{Ci sarà altro?}{Ci sarà altro?}{}{3}{}{}
+{16}{N:}{}{1}{}{0}{}
+{20}{Il dolore della morte non è una novità per me, ma vi ringrazio comunque per avermi liberato.}{Il dolore della morte non è una novità per me, ma vi ringrazio comunque per avermi liberato.}{}{4}{}{}
+{25}{Avete fatto ritorno per chiedermi di unirmi nuovamente a voi?}{Avete fatto ritorno per chiedermi di unirmi nuovamente a voi?}{}{5}{}{}
+{26}{Sì, lo faresti?}{}{5}{}{15}{jo 0 10}
+{27}{Tu unire.}{}{-4}{}{15}{jo 0 10}
+{33}{E:}{}{1}{}{0}{}
+{34}{Ancora una volta vi devo ringraziare per avermi aiutato a sfuggire alla fredda mano della morte.}{Ancora una volta vi devo ringraziare per avermi aiutato a sfuggire alla fredda mano della morte.}{}{6}{}{}

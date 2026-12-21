@@ -1,0 +1,10 @@
+{1}{Ah... eccolo qui. Bentornato, amico mio...}{Ah... eccola qui. Bentornata, signora...}{}{}{}{}
+{2}{Salve, Heinrich. Sono qui per riscuotere il mio denaro...}{}{5}{}{5}{}
+{3}{Ciao Jenks! Io venuto per prendere miei soldi!}{}{-4}{}{5}{}
+{5}{Certamente, certamente. Ha agito egregiamente, signore. E ha reso un grande servigio a Tarant. Gli eroi esistono in tutte le forme e dimensioni, e lei, signore, è un vero eroe. [Le rivolge il saluto.]}{Certamente, certamente. Ha agito egregiamente, signore. E ha reso un grande servigio a Tarant. Gli eroi esistono in tutte le forme e dimensioni, e lei, signore, è un vero eroe. [Le rivolge il saluto.]}{}{}{}{}
+{6}{Sì, sì. Mi dia soltanto il denaro...}{}{5}{}{9}{}
+{7}{Uh, va bene! Adesso io vuole soldi!}{}{-4}{}{9}{}
+{9}{Giusto, giusto. [Le porge furtivamente un pingue sacco d'oro.] Grazie ancora. Sarà ricordato per sempre, signore!}{Giusto, giusto. [Le porge furtivamente un pingue sacco d'oro.] Grazie ancora. Sarà ricordata per sempre, signora!}{}{}{}{}
+{10}{E:}{}{5}{}{0}{qu1104 4, $$20000, lf1 1, fp}
+{11}{E:}{}{-4}{}{0}{qu1104 4, $$5000, lf1 1, fp}
+{13}{Lei è un eroe, signore. Un vero eroe...}{Lei è un'eroina, signora. Una vera eroina...}{}{}{}{}

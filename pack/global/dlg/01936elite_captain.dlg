@@ -1,0 +1,59 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Vorrei ottenere il grado di Esperto con l'arco.}{}{5}{re 41, tr0 -1}{0}{et0 25}
+{3}{Vorrei ottenere il grado di Esperto con l'arco.}{}{5}{re -40, tr0 -1}{0}{et0 55}
+{6}{Vorrei ottenere il grado di Esperto in Furtività.}{}{5}{re 41, tr6 -1}{0}{et6 45}
+{7}{Vorrei ottenere il grado di Esperto in Furtività.}{}{5}{re -40, tr6 -1}{0}{et6 75}
+{8}{Salve, signore. Posso farvi qualche domanda?}{}{5}{re 41, lf1 0}{}{fl 85}
+{9}{Salve. Posso farvi qualche domanda?}{}{5}{re 41, lf1 1}{}{fl 85}
+{10}{Ehm... Potrei farvi qualche domanda, "signore"?}{}{5}{re -40, lf1 0}{}{fl 85}
+{11}{Ehm... Posso farvi qualche altra domanda?}{}{5}{re -40, lf1 1}{}{fl 85}
+{13}{Io vole esse Espe'to con arco.}{}{-4}{re 41, tr0 -1}{0}{et0 25}
+{14}{Io vole esse Espe'to con arco.}{}{-4}{re -40, tr0 -1}{0}{et0 55}
+{17}{Io vole esse Espe'to in furtivtà.}{}{-4}{re 41, tr6 -1}{0}{et6 45}
+{18}{Io vole esse Espe'to in furtivtà.}{}{-4}{re -40, tr6 -1}{0}{et6 75}
+{19}{Ciao! Io chiede quacosa?}{}{-4}{re 41, lf1 0}{}{fl 85}
+{20}{Uh... Io chiede ancora quacosa?}{}{-4}{re 41, lf1 1}{}{fl 85}
+{21}{Ehi! Quello no bello... Ehm... Io chiede cosa?}{}{-4}{re -40, lf1 0}{}{fl 85}
+{22}{Uh... Io chiede ancora quacosa?}{}{-4}{re -40, lf1 1}{}{fl 85}
+{24}{E:}{}{1}{}{0}{}
+{25}{Certamente. Chiedo un compenso di 500 monete per l'addestramento. È accettabile?}{Certamente. Chiedo un compenso di 500 monete per l'addestramento. È accettabile?}{}{}{}{}
+{26}{Sì. Ecco a voi. [gli porge le monete]}{}{5}{}{31}{}
+{27}{Raccoglierò altre monete e tornerò.}{}{5}{}{0}{}
+{28}{Uh... sì. [gli porge le monete]}{}{-4}{}{31}{}
+{29}{Io prende più soldi. Io torna.}{}{-4}{}{0}{}
+{30}{F:}{}{1}{}{0}{}
+{31}{Vi ringrazio. [Si prende il tempo di valutare la vostra abilità con l'arco e di mostrarvi alcune nuove tecniche.] Ora siete Esperto con l'arco. Se desiderate ottenere la Maestria, dovreste cercare Kietzel Pearce a Radice Nera. Fate buon uso della vostra nuova abilità, @pcname@.}{Vi ringrazio. [Si prende il tempo di valutare la vostra abilità con l'arco e di mostrarvi alcune nuove tecniche.] Ora siete Esperto con l'arco. Se desiderate ottenere la Maestria, dovreste cercare Kietzel Pearce a Radice Nera. Fate buon uso della vostra nuova abilità, @pcname@.}{}{}{}{$$-500, tr0 2, ru2162}
+{32}{Grazie. Arrivederci.}{}{5}{}{0}{}
+{33}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{34}{E:}{}{1}{}{0}{}
+{45}{Sì. Tuttavia, chiedo un compenso di 500 monete per i miei servigi. È accettabile?}{Sì. Tuttavia, chiedo un compenso di 500 monete per i miei servigi. È accettabile?}{}{}{}{}
+{46}{Sì. Ecco a voi. [gli porge le monete]}{}{5}{}{51}{}
+{47}{Raccoglierò altre monete e tornerò.}{}{5}{}{0}{}
+{48}{Uh... sì. [gli porge le monete]}{}{-4}{}{51}{}
+{49}{Io prende più soldi. Io torna.}{}{-4}{}{0}{}
+{50}{F:}{}{1}{}{0}{}
+{51}{D'accordo. [Vi mostra alcune nuove tecniche.] Ora siete Esperto in Furtività. Ecco, prendete questo biglietto. Se, per qualche ragione, desiderate ottenere la Maestria, dovrete seguire gli indizi sul biglietto per localizzare il Maestro.}{D'accordo. [Vi mostra alcune nuove tecniche.] Ora siete Esperto in Furtività. Ecco, prendete questo biglietto. Se, per qualche ragione, desiderate ottenere la Maestria, dovrete seguire gli indizi sul biglietto per localizzare il Maestro.}{}{}{}{$$-500, tr6 2, ru2161, in-5233}
+{52}{Grazie. Arrivederci.}{}{5}{}{0}{}
+{53}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{54}{E:}{}{1}{}{0}{}
+{55}{Ne sono certo... [sospiro] Posso addestrarvi. Tuttavia, vi costerà caro. Voglio 600 monete.}{Ne sono certo... [sospiro] Posso addestrarvi. Tuttavia, vi costerà caro. Voglio 600 monete.}{}{}{}{}
+{56}{D'accordo. Tenete. [gli porge le monete]}{}{5}{$$600}{61}{}
+{57}{Raccoglierò altre monete e tornerò.}{}{5}{$$-599}{0}{}
+{58}{Uh... va bene. [gli porge le monete]}{}{-4}{$$600}{61}{}
+{59}{Io prende più soldi. Io torna.}{}{-4}{$$-599}{0}{}
+{60}{F:}{}{1}{}{0}{}
+{61}{Umpf. Non mi aspettavo che possedeste una tale ricchezza. Molto bene... [Dedica pochissimo tempo a dimostrarvi alcune nuove tecniche.] Ora siete Esperto con l'arco. Se per qualche ragione desiderate ottenere la Maestria, andate a cercare Kietzel Pearce a Radice Nera. Addio.}{Umpf. Non mi aspettavo che possedeste una tale ricchezza. Molto bene... [Dedica pochissimo tempo a dimostrarvi alcune nuove tecniche.] Ora siete Esperto con l'arco. Se per qualche ragione desiderate ottenere la Maestria, andate a cercare Kietzel Pearce a Radice Nera. Addio.}{}{}{}{$$-600, tr0 2, ru2162}
+{62}{Grazie. Arrivederci.}{}{5}{}{0}{}
+{63}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{64}{E:}{}{1}{}{0}{}
+{75}{Sì. Chiedo un compenso di 600 monete per simili perdite del mio tempo.}{Sì. Chiedo un compenso di 600 monete per simili perdite del mio tempo.}{}{}{}{}
+{76}{Ehm... d'accordo. Ecco a voi. [gli porge le monete]}{}{5}{$$600}{81}{}
+{77}{Raccoglierò altre monete e tornerò.}{}{5}{$$-599}{0}{}
+{78}{Uh... sì. [gli porge le monete]}{}{-4}{$$600}{81}{}
+{79}{Io prende più soldi. Io torna.}{}{-4}{$$-599}{0}{}
+{80}{F:}{}{1}{}{0}{}
+{81}{Umpf. Va bene. [Vi mostra controvoglia alcune nuove tecniche.] Ora avete il grado di Esperto in Furtività. Ecco. Prendete questo biglietto. Se desiderate diventare Maestro, cosa di cui dubito sarete mai all'altezza... dovrete seguire gli indizi sul biglietto per trovare il Maestro.}{Umpf. Va bene. [Vi mostra controvoglia alcune nuove tecniche.] Ora avete il grado di Esperto in Furtività. Ecco. Prendete questo biglietto. Se desiderate diventare Maestro, cosa di cui dubito sarete mai all'altezza... dovrete seguire gli indizi sul biglietto per trovare il Maestro.}{}{}{}{$$-600, tr6 2, ru2161, in-5233}
+{82}{Grazie. Arrivederci.}{}{5}{}{0}{}
+{83}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{Vi chiedo scusa, signore. Non ho tempo di parlare con voi al momento. Addio.}{Vi chiedo scusa, madama. Non ho tempo di parlare con voi al momento. Addio.}{}{}{}{}

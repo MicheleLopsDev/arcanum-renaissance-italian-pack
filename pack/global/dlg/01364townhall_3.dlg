@@ -1,0 +1,15 @@
+{1}{Poiché il monumento sarà esposto all'aperto, quali materiali suggerite di usare? Che tipo di statua dovremmo costruire?}{Poiché il monumento sarà esposto all'aperto, quali materiali suggerite di usare? Che tipo di statua dovremmo costruire?}{}{}{}{}
+{2}{Una delicata statua di marmo, incastonata di gemme, con intarsi d'oro.}{}{5}{}{-2}{gv1014 0}
+{3}{Una statua di bronzo durevole, trattata contro le intemperie, su base di granito.}{}{15}{ta 10}{-2}{gv1014 3}
+{4}{Probabilmente una statua di metallo di qualche tipo. Durerà più a lungo.}{}{13}{}{-2}{gv1014 2}
+{5}{Una statua in lega d'acciaio resistente alle intemperie su base di granito.}{}{10}{ta 25}{-2}{gv1014 3}
+{6}{Una semplice statua come tutte le altre che sono state fatte.}{}{10}{}{-2}{gv1014 1}
+{7}{E:}{}{-4}{}{-27}{}
+{8}{}{}{}{}{}{}
+{9}{}{}{}{}{}{}
+{10}{Vogliamo onorare il più grande figlio di Ashbury, Oliver Bettington, con il nostro monumento. Tuttavia, non c'è accordo per l'epitaffio. Oliver era un grande oratore, e una delle sue citazioni farebbe l'epitaffio perfetto. Quale citazione suggerite di usare?}{Vogliamo onorare il più grande figlio di Ashbury, Oliver Bettington, con il nostro monumento. Tuttavia, non c'è accordo per l'epitaffio. Oliver era un grande oratore, e una delle sue citazioni farebbe l'epitaffio perfetto. Quale citazione suggerite di usare?}{}{}{}{}
+{11}{"Prendi un pollice e avrai un miglio."}{}{-25}{}{-10}{gv1014 3}
+{12}{"Tutte le cose belle arrivano a chi ha un cannone più grosso."}{}{-13}{}{-10}{gv1014 2}
+{13}{"Fai le cose per bene la prima volta, o se fallisci, la seconda."}{}{-12}{}{-10}{gv1014 1}
+{14}{"Quella è una pecora sospetta quanto se ne possa mai vedere una."}{}{-10}{}{-10}{gv1014 0}
+{15}{Uh... Non conosco citazioni di Bettington.}{}{-9}{}{-10}{gv1014 0}

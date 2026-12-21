@@ -1,0 +1,31 @@
+{1}{Sei pronto ad affrontare Arronax?}{Sei pronto ad affrontare Arronax?}{}{1}{}{ }
+{2}{Sì.}{}{5}{gf2463 1, gf2465 1}{40}{ }
+{3}{Sìì. Io essere pronto!}{}{-4}{gf2463 1, gf2465 1}{40}{ }
+{4}{Sì.}{}{5}{gf2463 1, gf2465 0}{20}{ }
+{5}{Sìì. Io essere pronto!}{}{-4}{gf2463 1, gf2465 0}{20}{ }
+{6}{Sì.}{}{5}{gf2463 0}{40}{ }
+{7}{Sìì. Io essere pronto!}{}{-4}{gf2463 0}{40}{ }
+{8}{Non ancora.}{}{5}{}{30}{ }
+{9}{Io non essere ancora pronto per andare!}{}{-4}{}{30}{ }
+{10}{Aspetta, cos'è successo qui? [Indichi il cadavere di K'an Hua.]}{}{5}{lf1 0, gf2035 1}{50}{lf1 1 }
+{11}{Cosa essere successo qui? [Indichi il cadavere di K'an Hua.]}{}{-4}{lf1 0, gf2035 1}{50}{lf1 1 }
+{19}{}{}{}{}{}{ }
+{20}{Sembra che la principessa Raven sia scomparsa. Avrai bisogno di lei nell'imminente battaglia. Trovala, e poi torna da me...}{Sembra che la principessa Raven sia scomparsa. Avrai bisogno di lei nell'imminente battaglia. Trovala, e poi torna da me...}{}{2}{}{ }
+{21}{E:}{}{1}{}{0}{ }
+{30}{Perché indugi? Il tempo stringe!}{Perché indugi? Il tempo stringe!}{}{3}{}{ }
+{31}{Hai ragione. Allora sono pronto per essere bandito.}{}{5}{}{40}{ }
+{32}{Va bene. Io va ora!}{}{-4}{}{40}{ }
+{33}{Ho le mie ragioni. Tornerò.}{}{5}{}{0}{ }
+{34}{Io non vuole andare ora! Io va via!}{}{-4}{}{0}{ }
+{40}{Allora è giunto il momento. Che i tuoi dèi ti accompagnino dall'altra parte e ti aiutino a fermare Arronax.}{Allora è giunto il momento. Che i tuoi dèi ti accompagnino dall'altra parte e ti aiutino a fermare Arronax.}{}{4}{}{qu1111 2, qu1051 4, ss20 }
+{41}{Eh?}{}{-4}{}{-2}{ }
+{42}{Gli conviene, altrimenti saremo tutti nei guai.}{}{5}{}{-2}{ }
+{50}{Oh, quello. Davvero bizzarro... ha iniziato a urlare "non puoi essere ancora vivo" e mi ha attaccato. Ho dovuto ucciderlo, maledetto sciocco. Credo fosse qui per impedire che tu venissi bandito, anche se non ho idea di come sapesse cosa sarebbe accaduto qui. Ma abbiamo faccende più urgenti di cui occuparci... hai tutto pronto?}{Oh, quello. Davvero bizzarro... ha iniziato a urlare "non puoi essere ancora vivo" e mi ha attaccato. Ho dovuto ucciderlo, maledetto sciocco. Credo fosse qui per impedire che tu venissi bandito, anche se non ho idea di come sapesse cosa sarebbe accaduto qui. Ma abbiamo faccende più urgenti di cui occuparci... hai tutto pronto?}{}{5}{}{ }
+{51}{Sì.}{}{5}{gf2463 1, gf2465 1}{40}{ }
+{52}{Sìì. Io essere pronto!}{}{-4}{gf2463 1, gf2465 1}{40}{ }
+{53}{Sì.}{}{5}{gf2463 1, gf2465 0}{20}{ }
+{54}{Sìì. Io essere pronto!}{}{-4}{gf2463 1, gf2465 0}{20}{ }
+{55}{Sì.}{}{5}{gf2463 0}{40}{ }
+{56}{Sìì. Io essere pronto!}{}{-4}{gf2463 0}{40}{ }
+{59}{Non ancora.}{}{5}{}{30}{ }
+{60}{Io non essere ancora pronto per andare!}{}{-4}{}{30}{ }

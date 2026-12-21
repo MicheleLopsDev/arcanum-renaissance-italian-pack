@@ -1,0 +1,51 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Cos'è questo posto?}{}{5}{re41}{15}{lf1 1 }
+{3}{Mi scusi? Non si stava rivolgendo a me, vero?}{}{5}{re-40, ch10}{25}{re45 }
+{4}{La prego di scusare una povera anima in pena che cerca solo una o due risposte.}{}{5}{re-40, ch-9}{30}{re+10 }
+{5}{Le consiglio di cambiare tono, prima che glielo faccia cambiare io.}{}{5}{re-40}{60}{re-10 }
+{6}{Mi scusi, sono qui per aiutare con i sabotatori.}{}{5}{gf2438 1, re -40}{70}{ }
+{7}{Sono qui per aiutare con i sabotatori.}{}{5}{gf2438 1, re 41, lf1 1}{0}{fl 24}
+{9}{Che esse questo posto?}{}{-4}{re-40}{80}{ }
+{10}{Che esse questo posto?}{}{-4}{re41}{80}{re40 }
+{14}{E:}{}{1}{}{0}{ }
+{15}{Questa è la Fabbrica di Motori Bates. Cosa posso fare per te?}{Questa è la Fabbrica di Motori Bates. Cosa posso fare per te?}{}{}{}{ }
+{16}{Sono qui per aiutare con il problema dei sabotatori.}{}{5}{gf2438 1}{0}{fl 24}
+{17}{Nulla al momento. Buona giornata.}{}{5}{gf2438 0}{0}{ }
+{24}{Entra pure, allora.}{Entra pure, allora.}{}{}{}{lf2 1 }
+{25}{Oh, signore, ehm, vi prego di scusarmi, ehm, vi avevo scambiato per qualcun altro. Ehm, in cosa posso esservi utile?}{Oh, signora, ehm, vi prego di scusarmi, ehm, vi avevo scambiata per qualcun'altra. Ehm, in cosa posso esservi utile?}{}{}{}{ }
+{26}{Cos'è questo posto?}{}{5}{}{15}{ }
+{27}{Sono qui per aiutare con il problema dei sabotatori.}{}{5}{gf2438 1}{0}{fl 24}
+{29}{Nulla al momento. Buona giornata.}{}{5}{}{0}{ }
+{30}{Finché distogli lo sguardo da me, suppongo di poterti parlare per un momento. Non mi piace essere fissato da quelli della tua risma.}{Finché distogli lo sguardo da me, suppongo di poterti parlare per un momento. Non mi piace essere fissato da quelli della tua risma.}{}{}{}{ }
+{31}{Sì, certamente. Posso chiedere che posto sia questo?}{}{5}{re-30}{40}{lf1 1 }
+{32}{Sì, certamente. Posso chiedere che posto sia questo?}{}{5}{re31}{51}{lf1 1 }
+{35}{Ti piace che quelli della mia risma ti infilzino con un bastone appuntito?}{}{5}{}{60}{re-10 }
+{36}{Le sarei grato se mi mostrasse un po' di rispetto. Sono qui per aiutare.}{}{5}{gf2438 1}{70}{ }
+{37}{La prego, signore, sono qui solo per aiutare con il problema dei sabotatori.}{}{5}{gf2438 1}{50}{ }
+{39}{Allora tolgo il disturbo. Buona giornata.}{}{5}{}{0}{ }
+{40}{Questa è la Fabbrica di Motori Bates. Ora, per favore, vattene. Non sopporto il tuo fetore.}{Questa è la Fabbrica di Motori Bates. Ora, per favore, vattene. Non sopporto il tuo fetore.}{}{}{}{ }
+{41}{Sono qui per aiutare con il problema dei sabotatori.}{}{5}{gf2438 1}{0}{fl 50}
+{42}{Sarà ancora più difficile quando ti strapperò lo stomaco.}{}{5}{}{0}{fl 95 ,co}
+{49}{Certamente. Buona giornata, signore.}{}{5}{}{0}{ }
+{50}{Beh, entra pure, allora. Ma ti terrò d'occhio. Per quanto ne so, potresti essere in combutta con i sabotatori stessi, o magari un agente del vecchio Appleby, eh?}{Beh, entra pure, allora. Ma ti terrò d'occhio. Per quanto ne so, potresti essere in combutta con i sabotatori stessi, o magari un agente del vecchio Appleby, eh?}{}{}{}{lf2 1 }
+{51}{Questa è la Fabbrica di Motori Bates.}{Questa è la Fabbrica di Motori Bates.}{}{}{}{ }
+{52}{Sono qui per aiutare con il problema dei sabotatori.}{}{5}{gf2438 1}{0}{fl 50}
+{59}{Grazie. Buona giornata.}{}{5}{}{0}{ }
+{60}{Ti consiglio di lasciare questi locali all'istante, prima di ritrovarti morto.}{Ti consiglio di lasciare questi locali all'istante, prima di ritrovarti morto.}{}{}{}{ }
+{61}{Le sarei grato se mi mostrasse un po' di rispetto. Sono qui per aiutare.}{}{5}{gf2438 1}{70}{ }
+{62}{La prego, signore, sono qui solo per aiutare con il problema dei sabotatori.}{}{5}{gf2438 1}{50}{ }
+{64}{Preferirei trovare morto te, porco!}{}{5}{}{0}{fl 95 ,co}
+{69}{Sissignore. Me ne vado subito, signore.}{}{5}{}{0}{ }
+{70}{[Sogghigna con disprezzo, come se avesse appena sentito un odore particolarmente rancido.] Tu? E in cosa mai potresti aiutarci?}{[Sogghigna con disprezzo, come se avesse appena sentito un odore particolarmente rancido.] Tu? E in cosa mai potresti aiutarci?}{}{}{}{ }
+{71}{Sono qui per fermare i sabotatori.}{}{5}{}{0}{fl 50}
+{72}{Sono qui per aiutarti a finire nella tomba prima del tempo.}{}{5}{}{0}{fl 95 ,co}
+{80}{Oh, magnifico. Proprio quello che mancava alla mia giornata, una chiacchierata con lo scemo del villaggio. Questa è la Fabbrica di Motori Bates, imbecille.}{Oh, magnifico. Proprio quello che mancava alla mia giornata, una chiacchierata con lo scemo del villaggio. Questa è la Fabbrica di Motori Bates, imbecille.}{}{}{}{ }
+{81}{Io no imbe cille. Io qui per fermà sabottori.}{}{-4}{gf2438 1}{50}{ }
+{82}{Io no imbe cille. Tu imbecilo!}{}{-4}{gf2438 0}{90}{ }
+{89}{Io va via.}{}{-4}{}{0}{ }
+{90}{Va bene, genio, come dici tu.}{Va bene, genio, come dici tu.}{}{}{}{ }
+{91}{Va bene. Io va via. Adesso.}{}{-4}{}{0}{ }
+{95}{Mi divertirò a infilzarti, leccapiedi!}{Mi divertirò a infilzarti, leccapiedi!}{}{}{}{ }
+{96}{Grazie per l'aiuto, cittadino.}{Grazie per l'aiuto, cittadino.}{}{}{}{ }
+{97}{Buona giornata, cittadino.}{Buona giornata, cittadino.}{}{}{}{ }
+{98}{Ti tengo ancora d'occhio...}{Ti tengo ancora d'occhio...}{}{}{}{ }

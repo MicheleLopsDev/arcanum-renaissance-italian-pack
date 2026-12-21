@@ -1,0 +1,351 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve. Posso farvi una domanda?}{}{5}{me 0, re41, lf13 1}{19}{}
+{3}{È stato piuttosto scortese. Vorrei farvi una domanda...}{}{5}{me 0, re -40, lf13 1}{26}{}
+{4}{Salve. Posso farvi una domanda?}{}{5}{me0, re41, ss2, ss-13, lf13 0}{53}{}
+{5}{È stato piuttosto scortese. Vorrei farvi una domanda...}{}{5}{me0, re-40, ss13, ss-13, lf13 0}{61}{}
+{6}{Salve. Posso farvi una domanda?}{}{5}{me 1, re41, lf13 1}{39}{}
+{7}{È stato piuttosto scortese. Vorrei farvi una domanda...}{}{5}{me 1, re-40, lf13 1}{46}{}
+{8}{Salve. Posso farvi una domanda?}{}{5}{me1, re41, ss13, ss-13, lf13 0}{77}{}
+{9}{È stato piuttosto scortese. Vorrei farvi una domanda...}{}{5}{me1, re-40, ss13, ss-13, lf13 0}{69}{}
+{10}{Uh... Ciao. Io chiede cosa?}{}{-4}{me 0, re41, lf13 1}{19}{}
+{11}{Uh... Io chiede cosa?}{}{-4}{me 0, re -40, lf13 1}{26}{}
+{12}{Uh... Ciao. Io chiede cosa?}{}{-4}{me0, re41, ss13, ss-13, lf13 0}{53}{}
+{13}{Uh... Io chiede cosa?}{}{-4}{me0, re-40, ss13, ss-13, lf13 0}{61}{}
+{14}{Uh... Ciao. Io chiede cosa?}{}{-4}{me 1, re41, lf13 1}{39}{}
+{15}{Uh... Io chiede cosa?}{}{-4}{me 1, re-40, lf13 1}{46}{}
+{16}{Uh... Ciao. Io chiede cosa?}{}{-4}{me1, re41, ss13, ss-13, lf13 0}{77}{}
+{17}{Uh... Io chiede cosa?}{}{-4}{me1, re-40, ss13, ss-13, lf13 0}{69}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Cosa posso fare per voi, signore?}{Cosa posso fare per voi, signora?}{}{}{}{}
+{20}{R:$0, 1155-1165}{}{1}{}{33}{}
+{22}{C:}{}{1}{}{33}{}
+{23}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{24}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{25}{E:}{}{1}{}{0}{}
+{26}{Che c'è?}{Che c'è?}{}{}{}{}
+{27}{R:$0, 1155-1165}{}{1}{}{33}{}
+{28}{C:}{}{1}{}{33}{}
+{29}{I:}{}{1}{}{0}{re-2}
+{30}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{31}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{}
+{34}{R:$0, 1155-1165}{}{1}{}{33}{}
+{35}{C:}{}{1}{}{33}{}
+{36}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{37}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{38}{E:}{}{1}{}{0}{}
+{39}{Ma guarda, salve di nuovo, @pcname@. Spero stiate bene. Di cosa avete bisogno?}{Ma guarda, salve di nuovo, @pcname@. Spero stiate bene. Di cosa avete bisogno?}{}{}{}{}
+{40}{R:$0, 1155-1165}{}{1}{}{33}{}
+{42}{C:}{}{1}{}{33}{}
+{43}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{44}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{45}{E:}{}{1}{}{0}{}
+{46}{Cosa c'è, @pcname@?}{Cosa c'è, @pcname@?}{}{}{}{}
+{47}{R:$0, 1155-1165}{}{1}{}{33}{}
+{48}{I:}{}{1}{}{0}{re-2}
+{49}{C:}{}{1}{}{33}{}
+{50}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{51}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Cosa posso fare per voi, signore?}{Cosa posso fare per voi, signora?}{}{}{}{}
+{54}{R:$0, 1155-1165}{}{1}{}{90}{}
+{56}{Potete indicarmi la casa di Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{57}{Io cerca casa Misk?}{}{-4}{ss12, 22-13}{85}{}
+{58}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{59}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{60}{E:}{}{1}{}{0}{}
+{61}{Che c'è?}{Che c'è?}{}{}{}{}
+{62}{R:$0, 1155-1165}{}{1}{}{90}{}
+{63}{I:}{}{1}{}{0}{re-2}
+{64}{Potete indicarmi la casa di Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{65}{Io cerca casa Misk?}{}{-4}{ss12, 22-13}{85}{}
+{66}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{67}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{68}{E:}{}{1}{}{0}{}
+{69}{Cosa c'è, @pcname@?}{Cosa c'è, @pcname@?}{}{}{}{}
+{70}{R:$0, 1155-1165}{}{1}{}{90}{}
+{71}{I:}{}{1}{}{0}{re-2}
+{72}{Potete indicarmi la casa di Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{73}{Io cerca casa Misk?}{}{-4}{ss12, 22-13}{85}{}
+{74}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{75}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Ma guarda, salve di nuovo, @pcname@. Spero stiate bene. Di cosa avete bisogno?}{Ma guarda, salve di nuovo, @pcname@. Spero stiate bene. Di cosa avete bisogno?}{}{}{}{}
+{78}{R:$0, 1155-1165}{}{1}{}{33}{}
+{79}{A:}{}{1}{}{33}{re+2}
+{80}{Potete indicarmi la casa di Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{81}{Io cerca casa Misk?}{}{-4}{ss12, 22-13}{85}{}
+{82}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{83}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{84}{E:}{}{1}{}{0}{}
+{85}{Oh. La residenza Misk e a 9 Gray Wolf Terrace.}{Oh. La residenza Misk e a 9 Gray Wolf Terrace.}{}{}{}{lf13 1}
+{86}{R:$0, 1155-1165}{}{1}{}{33}{}
+{87}{A:}{}{1}{}{33}{re+2}
+{88}{C:}{}{1}{}{33}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{}
+{91}{R:$0, 1155-1165}{}{1}{}{90}{}
+{92}{Potete indicarmi la casa di Victor Misk?}{}{5}{ss12, 22-13}{85}{}
+{93}{Io cerca casa Misk?}{}{-4}{ss12, 22-13}{85}{}
+{94}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{351}{}
+{95}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{351}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{}{}{}{}{}{}
+{98}{}{}{}{}{}{}
+{99}{}{}{}{}{}{}
+{100}{}{}{}{}{}{}
+{101}{}{}{}{}{}{}
+{102}{}{}{}{}{}{}
+{103}{}{}{}{}{}{}
+{104}{}{}{}{}{}{}
+{105}{}{}{}{}{}{}
+{106}{}{}{}{}{}{}
+{107}{}{}{}{}{}{}
+{108}{}{}{}{}{}{}
+{109}{}{}{}{}{}{}
+{110}{}{}{}{}{}{}
+{111}{}{}{}{}{}{}
+{112}{}{}{}{}{}{}
+{113}{}{}{}{}{}{}
+{114}{}{}{}{}{}{}
+{115}{}{}{}{}{}{}
+{116}{}{}{}{}{}{}
+{117}{}{}{}{}{}{}
+{118}{}{}{}{}{}{}
+{119}{}{}{}{}{}{}
+{120}{}{}{}{}{}{}
+{121}{}{}{}{}{}{}
+{122}{}{}{}{}{}{}
+{123}{}{}{}{}{}{}
+{124}{}{}{}{}{}{}
+{125}{}{}{}{}{}{}
+{126}{}{}{}{}{}{}
+{127}{}{}{}{}{}{}
+{128}{}{}{}{}{}{}
+{129}{}{}{}{}{}{}
+{130}{}{}{}{}{}{}
+{131}{}{}{}{}{}{}
+{132}{}{}{}{}{}{}
+{133}{}{}{}{}{}{}
+{134}{}{}{}{}{}{}
+{135}{}{}{}{}{}{}
+{136}{}{}{}{}{}{}
+{137}{}{}{}{}{}{}
+{138}{}{}{}{}{}{}
+{139}{}{}{}{}{}{}
+{140}{}{}{}{}{}{}
+{141}{}{}{}{}{}{}
+{142}{}{}{}{}{}{}
+{143}{}{}{}{}{}{}
+{144}{}{}{}{}{}{}
+{145}{}{}{}{}{}{}
+{146}{}{}{}{}{}{}
+{147}{}{}{}{}{}{}
+{148}{}{}{}{}{}{}
+{149}{}{}{}{}{}{}
+{150}{}{}{}{}{}{}
+{151}{}{}{}{}{}{}
+{152}{}{}{}{}{}{}
+{153}{}{}{}{}{}{}
+{154}{}{}{}{}{}{}
+{155}{}{}{}{}{}{}
+{156}{}{}{}{}{}{}
+{157}{}{}{}{}{}{}
+{158}{}{}{}{}{}{}
+{159}{}{}{}{}{}{}
+{160}{}{}{}{}{}{}
+{161}{}{}{}{}{}{}
+{162}{}{}{}{}{}{}
+{163}{}{}{}{}{}{}
+{164}{}{}{}{}{}{}
+{165}{}{}{}{}{}{}
+{166}{}{}{}{}{}{}
+{167}{}{}{}{}{}{}
+{168}{}{}{}{}{}{}
+{169}{}{}{}{}{}{}
+{170}{}{}{}{}{}{}
+{171}{}{}{}{}{}{}
+{172}{}{}{}{}{}{}
+{173}{}{}{}{}{}{}
+{174}{}{}{}{}{}{}
+{175}{}{}{}{}{}{}
+{176}{}{}{}{}{}{}
+{177}{}{}{}{}{}{}
+{178}{}{}{}{}{}{}
+{179}{}{}{}{}{}{}
+{180}{}{}{}{}{}{}
+{181}{}{}{}{}{}{}
+{182}{}{}{}{}{}{}
+{183}{}{}{}{}{}{}
+{184}{}{}{}{}{}{}
+{185}{}{}{}{}{}{}
+{186}{}{}{}{}{}{}
+{187}{}{}{}{}{}{}
+{188}{}{}{}{}{}{}
+{189}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{}{}{}{lf15 1}
+{190}{T: 4, 5, 6, 7}{}{1}{}{197}{}
+{191}{R:$0, 1145-1151}{}{1}{}{-7}{}
+{192}{Dove si trova il mercato nero?}{}{5}{gf2390 0}{205}{}
+{194}{Dove io trovo mercato nero?}{}{-4}{gf2390 0}{205}{}
+{196}{E:}{}{1}{}{0}{}
+{197}{Cos'altro ti serve?}{Cos'altro ti serve?}{}{}{}{lf15 1}
+{198}{T: 4, 5, 6, 7}{}{1}{}{197}{}
+{199}{R:$0, 1145-1151}{}{1}{}{-7}{}
+{200}{Dove si trova il mercato nero?}{}{5}{gf2390 0}{205}{}
+{201}{Dove posso trovare un addestratore esperto nell'individuazione delle trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{248}{}
+{202}{Dove io trovo mercato nero?}{}{-4}{gf2390 0}{205}{}
+{203}{Dove esperto per trovare trappola sta?}{}{-4}{tr7 1, tr7 -1, ru-2181}{248}{}
+{204}{E:}{}{1}{}{0}{}
+{205}{Lo puoi trovare nascosto nel retrobottega della Cipolla in Lutto.}{Lo puoi trovare nascosto nel retrobottega della Cipolla in Lutto.}{}{}{}{}
+{206}{K:}{}{1}{}{197}{}
+{207}{E:}{}{1}{}{0}{}
+{208}{Cosa posso fare per voi, @pcname@?}{Cosa posso fare per voi, @pcname@?}{}{}{}{lf15 1}
+{209}{T: 4, 5, 6, 7}{}{1}{}{217}{}
+{210}{Ci sono novità?}{}{5}{}{228}{}
+{211}{Altre notizie?}{}{-4}{}{228}{}
+{212}{Dove si trova il mercato nero?}{}{5}{gf2390 0}{226}{}
+{214}{Dove io trovo mercato nero?}{}{-4}{gf2390 0}{226}{}
+{216}{E:}{}{1}{}{0}{}
+{217}{Cos'altro ti serve?}{Cos'altro ti serve?}{}{}{}{lf15 1}
+{218}{T: 4, 5, 6, 7}{}{1}{}{217}{}
+{219}{Ci sono nuovi "lavoretti"?}{}{5}{}{228}{}
+{220}{Ci so' altri "lavoretti"?}{}{-4}{}{228}{}
+{221}{Dove si trova il mercato nero?}{}{5}{gf2390 0}{226}{}
+{222}{Dove posso trovare un addestratore esperto nell'individuazione delle trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{248}{}
+{223}{Dove io trovo mercato nero?}{}{-4}{gf2390 0}{226}{}
+{224}{Dove esperto per trovare trappola sta?}{}{-4}{tr7 1, tr7 -1, ru-2181}{248}{}
+{225}{E:}{}{1}{}{0}{}
+{226}{Lo puoi trovare nascosto nel retrobottega della Cipolla in Lutto.}{Lo puoi trovare nascosto nel retrobottega della Cipolla in Lutto.}{}{}{}{}
+{227}{E:}{}{1}{}{0}{}
+{228}{Scusa @pcname@... Il capo ritiene che tu abbia troppi incarichi in sospeso. Forse dovresti sbrigare i tuoi affari prima. Poi potremo parlare di altre opportunità...}{Scusa @pcname@... Il capo ritiene che tu abbia troppi incarichi in sospeso. Forse dovresti sbrigare i tuoi affari prima. Poi potremo parlare di altre opportunità...}{}{}{}{}
+{229}{K:}{}{1}{}{217}{}
+{230}{F:}{}{1}{}{0}{}
+{231}{Dove si trova il mercato nero?}{}{5}{gf2390 0}{226}{}
+{232}{Dove io trovo mercato nero?}{}{-4}{gf2390 0}{226}{}
+{233}{E:}{}{1}{}{0}{}
+{234}{Levati di torno! Sappiamo tutto del signor Razzia... La Sotterranea non ha bisogno di traditori assassini!}{Levati di torno! Sappiamo tutto del signor Razzia... La Sotterranea non ha bisogno di traditori assassini!}{}{}{}{}
+{235}{Assassino! Credevi che nessuno avrebbe notato la morte del signor Black? Vattene da qui, traditore!}{Assassina! Credevi che nessuno avrebbe notato la morte del signor Black? Vattene da qui, traditrice!}{}{}{}{}
+{236}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{}{}{}{lf 14 1, lf 15 1}
+{237}{T: 4, 5, 6, 7}{}{1}{}{197}{}
+{238}{R:$0, 1145-1151}{}{1}{}{-7}{}
+{239}{Dove si trova il mercato nero?}{}{5}{gf2389 0}{226}{}
+{240}{Dove io trovo mercato nero?}{}{-4}{gf2389 0}{226}{}
+{241}{E:}{}{1}{}{0}{}
+{242}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{}{}{}{lf 14 1, lf 15 1}
+{243}{T: 4, 5, 6, 7}{}{1}{}{197}{}
+{244}{R:$0, 1145-1151}{}{1}{}{228}{}
+{245}{Dove si trova il mercato nero?}{}{5}{gf2389 0}{226}{}
+{246}{Dove io trovo mercato nero?}{}{-4}{gf2389 0}{226}{}
+{247}{E:}{}{1}{}{0}{}
+{248}{Un addestratore esperto per individuare trappole? Meno male... Prova a Radice Nera... o forse al Clan della Ruota. Potresti dover controllare un paio di posti per trovare qualcuno di affidabile.}{Un addestratore esperto per individuare trappole? Meno male... Prova a Radice Nera... o forse al Clan della Ruota. Potresti dover controllare un paio di posti per trovare qualcuno di affidabile.}{}{}{}{ru2181}
+{249}{}{}{}{}{}{}
+{250}{}{}{}{}{}{}
+{251}{}{}{}{}{}{}
+{252}{}{}{}{}{}{}
+{253}{}{}{}{}{}{}
+{254}{}{}{}{}{}{}
+{255}{}{}{}{}{}{}
+{256}{}{}{}{}{}{}
+{257}{}{}{}{}{}{}
+{258}{}{}{}{}{}{}
+{259}{}{}{}{}{}{}
+{260}{G:}{}{}{}{}{}
+{261}{Che diavolo state cercando di combinare?}{}{5}{}{264}{}
+{262}{Ehi! Che tu credi fare?}{}{-4}{}{264}{}
+{263}{E:}{}{1}{}{0}{}
+{264}{Chiedo scusa, signore!}{Chiedo scusa, signora!}{}{}{}{}
+{265}{Non prendermi in giro!}{}{5}{}{268}{}
+{266}{Ehi! Tu no sa quel che io parlo!}{}{-4}{}{268}{}
+{267}{E:}{}{1}{}{0}{}
+{268}{Non so di cosa stiate parlando e gradirei non essere affrontato in questo modo!}{Non so di cosa stiate parlando e gradirei non essere affrontato in questo modo!}{}{}{}{}
+{269}{Avete appena cercato di sgraffignarmi la borsa! Vi ho visto!}{}{5}{}{272}{}
+{270}{Tu solo prova a prendere mia roba! Io vedo te!}{}{-4}{}{272}{}
+{271}{E:}{}{1}{}{0}{}
+{272}{Non ho fatto nulla del genere! Davvero! Accusare proprio "me" di una simile barbarie! È scandaloso!}{Non ho fatto nulla del genere! Davvero! Accusare proprio "me" di una simile barbarie! È scandaloso!}{}{}{}{}
+{273}{Non mentirmi, ladro!}{}{5}{}{}{lf12 0, fl 276}
+{274}{Tu non menti! Tu sei ladro!}{}{-4}{}{}{lf12 0, fl 276}
+{275}{E:}{}{1}{}{0}{}
+{276}{[Con un sussurro minaccioso] Volete davvero attaccare briga, compare? Chi credete che crederanno le guardie... un cittadino perbene o un qualche "straniero"? Fossi in voi lascerei perdere.}{[Con un sussurro minaccioso] Volete davvero attaccare briga, signora? Chi credete che crederanno le guardie... un cittadino perbene o un qualche "straniero"? Fossi in voi lascerei perdere.}{}{}{}{}
+{277}{}{}{}{}{}{}
+{278}{}{}{}{}{}{}
+{279}{}{}{}{}{}{}
+{280}{}{}{}{}{}{}
+{281}{}{}{}{}{}{}
+{282}{}{}{}{}{}{}
+{283}{}{}{}{}{}{}
+{284}{}{}{}{}{}{}
+{285}{}{}{}{}{}{}
+{286}{}{}{}{}{}{}
+{287}{}{}{}{}{}{}
+{288}{}{}{}{}{}{}
+{289}{}{}{}{}{}{}
+{290}{}{}{}{}{}{}
+{291}{}{}{}{}{}{}
+{292}{}{}{}{}{}{}
+{293}{}{}{}{}{}{}
+{294}{}{}{}{}{}{}
+{295}{}{}{}{}{}{}
+{296}{}{}{}{}{}{}
+{297}{}{}{}{}{}{}
+{298}{}{}{}{}{}{}
+{299}{}{}{}{}{}{}
+{300}{}{}{}{}{}{}
+{301}{}{}{}{}{}{}
+{302}{}{}{}{}{}{}
+{303}{}{}{}{}{}{}
+{304}{}{}{}{}{}{}
+{305}{}{}{}{}{}{}
+{306}{}{}{}{}{}{}
+{307}{}{}{}{}{}{}
+{308}{}{}{}{}{}{}
+{309}{}{}{}{}{}{}
+{310}{}{}{}{}{}{}
+{311}{}{}{}{}{}{}
+{312}{}{}{}{}{}{}
+{313}{}{}{}{}{}{}
+{314}{}{}{}{}{}{}
+{315}{}{}{}{}{}{}
+{316}{}{}{}{}{}{}
+{317}{}{}{}{}{}{}
+{318}{}{}{}{}{}{}
+{319}{}{}{}{}{}{}
+{320}{}{}{}{}{}{}
+{321}{}{}{}{}{}{}
+{322}{}{}{}{}{}{}
+{323}{}{}{}{}{}{}
+{324}{}{}{}{}{}{}
+{325}{}{}{}{}{}{}
+{326}{}{}{}{}{}{}
+{327}{}{}{}{}{}{}
+{328}{}{}{}{}{}{}
+{329}{}{}{}{}{}{}
+{330}{}{}{}{}{}{}
+{331}{}{}{}{}{}{}
+{332}{}{}{}{}{}{}
+{333}{}{}{}{}{}{}
+{334}{}{}{}{}{}{}
+{335}{}{}{}{}{}{}
+{336}{}{}{}{}{}{}
+{337}{}{}{}{}{}{}
+{338}{}{}{}{}{}{}
+{339}{}{}{}{}{}{}
+{340}{}{}{}{}{}{}
+{341}{}{}{}{}{}{}
+{342}{}{}{}{}{}{}
+{343}{}{}{}{}{}{}
+{344}{}{}{}{}{}{}
+{345}{}{}{}{}{}{}
+{346}{}{}{}{}{}{}
+{347}{}{}{}{}{}{}
+{348}{}{}{}{}{}{}
+{349}{}{}{}{}{}{}
+{350}{}{}{}{}{}{}
+{351}{Mhm... non ne sono certo. Forse dovreste chiedere ai buoni cittadini di Acquachiara.}{Mhm... non ne sono certo. Forse dovreste chiedere ai buoni cittadini di Acquachiara.}{}{}{}{}
+{352}{Vi ringrazio per le informazioni.}{}{5}{}{0}{}
+{353}{Grazie.}{}{-4}{}{0}{}
+{354}{Posso chiedervi dove si trova Acquachiara?}{}{5}{}{356}{}
+{355}{Dove sta Acqua Kiara?}{}{-4}{}{356}{}
+{356}{Ma certo. E proprio li. [Indicano un punto sulla vostra mappa.]}{Ma certo. E proprio li. [Indicano un punto sulla vostra mappa.]}{}{}{}{mm10}
+{357}{Vi ringrazio per le informazioni.}{}{5}{}{0}{}
+{358}{Grazie.}{}{-4}{}{0}{}

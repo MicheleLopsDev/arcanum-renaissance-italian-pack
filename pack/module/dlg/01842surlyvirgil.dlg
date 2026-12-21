@@ -1,0 +1,173 @@
+{1}{}{}{}{}{}{}
+{300}{Sì. Che c'è?}{Sì. Che c'è?}{}{1}{}{}
+{301}{B:}{}{1}{wa 0}{}{}
+{302}{H:}{}{1}{wa 0}{300}{}
+{303}{K:}{}{1}{wa 0}{310}{}
+{304}{Vorrei che tu facessi una cosa per me, Virgil...}{}{5}{wa 0}{420}{}
+{305}{Devi fa' na cosa, Voigool.}{}{-4}{wa 0}{420}{}
+{306}{E:}{}{1}{wa 0}{0}{}
+{307}{Puoi smetterla di aspettare adesso, Virgil...}{}{5}{wa 1}{447}{uw 0 433}
+{308}{Tu pija e smetti de aspettà, Voigool.}{}{-4}{wa 1}{447}{uw 0 433}
+{310}{Eh, perché no?}{Eh, perché no?}{}{2}{}{}
+{311}{Vorrei sapere alcune cose su di te, Virgil...}{}{5}{}{}{ce}
+{312}{Vojo sape' cose. Su di te. Virgoo.}{}{-4}{}{}{ce}
+{313}{Cosa dovremmo fare adesso?}{}{5}{ss 15, ss-15, qb1025 1}{462}{}
+{314}{Cosa noi fa ora?}{}{-4}{ss 15, ss-15, qb1025 1}{462}{}
+{315}{Cosa dovremmo fare adesso?}{}{5}{ss16, ss-16, qb1025 1}{465}{}
+{316}{Cosa noi fa ora?}{}{-4}{ss16, ss-16, qb1025 1}{465}{}
+{317}{Cosa dovremmo fare adesso?}{}{5}{ss17, ss-17, qb1025 1}{468}{}
+{318}{Cosa noi fa ora?}{}{-4}{ss17, ss-17, qb1025 1}{468}{}
+{319}{Cosa dovremmo fare adesso?}{}{5}{ss18, ss-18, qa1027  2}{471}{}
+{320}{Cosa noi fa ora?}{}{-4}{ss18, ss-18, qa1027  2}{471}{}
+{321}{Cosa dovremmo fare adesso?}{}{5}{ss18, ss-18, qa1051  2}{474}{}
+{322}{Cosa noi fa ora?}{}{-4}{ss18, ss-18, qa1051  2}{474}{}
+{323}{Cosa dovremmo fare adesso?}{}{5}{ss19, ss-19, qa1027  2}{477}{}
+{324}{Cosa noi fa ora?}{}{-4}{ss19, ss-19, qa1027  2}{477}{}
+{325}{Cosa dovremmo fare adesso?}{}{5}{ss19, ss-19, qa1051  2}{480}{}
+{326}{Cosa noi fa ora?}{}{-4}{ss19, ss-19, qa1051  2}{480}{}
+{327}{Cosa dovremmo fare adesso?}{}{5}{ss20, ss-21, gf2010 1}{483}{}
+{328}{Cosa noi fa ora?}{}{-4}{ss20, ss-21, gf2010 1}{483}{}
+{329}{Cosa dovremmo fare adesso?}{}{5}{ss20, ss-21, gf2010 0}{486}{}
+{330}{Cosa noi fa ora, Virgil?}{}{-4}{ss20, ss-21, gf2010 0}{486}{}
+{331}{Cosa dovremmo fare adesso?}{}{5}{ss22, ss-22}{489}{}
+{332}{Cosa noi fa ora?}{}{-4}{ss22, ss-22}{489}{}
+{333}{Cosa dovremmo fare adesso?}{}{5}{ss23, ss-23}{492}{}
+{334}{Cosa noi fa ora?}{}{-4}{ss23, ss-23}{492}{}
+{349}{Cosa sai di questo posto?}{}{5}{ia 4}{495}{}
+{350}{Tu cosa sa di questo posto?}{}{-4}{ia 4}{495}{}
+{351}{Cosa sai di questo posto?}{}{5}{ss-17, ia 14}{498}{}
+{352}{Tu cosa sa di questo posto?}{}{-4}{ss-17, ia 14}{498}{}
+{353}{Cosa sai di questo posto?}{}{5}{ia21}{501}{}
+{354}{Tu cosa sa di questo posto?}{}{-4}{ia21}{501}{}
+{355}{Cosa dovremmo fare adesso?}{}{5}{ss15, ss-15, qa1025 2, qb1025 3}{504}{}
+{356}{Cosa noi fa ora, Virgil?}{}{-4}{ss15, ss-15, qa1025 2}{504}{}
+{359}{Cosa dovremmo fare adesso?}{}{5}{ss15, ss-15, qa1026 1, qb1026 2}{507}{}
+{360}{Cosa noi fa ora, Virgil?}{}{-4}{ss15, ss-15, qa1026 1, qb1026 2}{507}{}
+{361}{Cosa sai di questo posto?}{}{5}{ia10, qu1025 2, gf2010 0}{510}{}
+{362}{Tu cosa sa di questo posto?}{}{-4}{ia10, qu1025 2, gf2010 0}{510}{}
+{363}{Cosa sai di questo posto?}{}{5}{ia 1, ia -1}{516}{}
+{364}{Tu cosa sa di questo posto?}{}{-4}{ia 1, ia -1}{516}{}
+{365}{Sembri diverso, Virgil. C'è qualcosa che non va?}{}{5}{qa1053 0, lf2 0}{519}{lf2 1}
+{367}{Dal momento che Nasrudin è ancora vivo, non posso essere io il Vivente, eh?}{}{5}{qa1053 1, lf1 0}{513}{lf1 1}
+{368}{Dal momento che Nasrudin è ancora vivo, non posso essere io il Vivente, eh?}{}{5}{qu1053 0, gf2063 1, lf1 0}{513}{lf1 1}
+{369}{Sei arrabbiato con me? C'è qualcosa che possa fare?}{}{5}{re-20}{530}{}
+{370}{Tu arrabbiato con me? Cosa io fa per te per fare meglio?}{}{-4}{re-20}{530}{}
+{418}{E:}{}{1}{}{0}{}
+{419}{Il Vivente! Ah! Sistemo subito la faccenda, porco!}{Il Vivente! Ah! Sistemo subito la faccenda, porco!}{}{3}{}{}
+{420}{Suppongo di sì.}{Suppongo di sì.}{}{4}{}{}
+{421}{Allontanati, Virgil.}{}{5}{}{0}{so}
+{422}{Sparisci, Virgil!}{}{-4}{}{0}{so}
+{423}{Avvicinati un po', Virgil.}{}{5}{}{0}{sc}
+{424}{Vieni qui, Virgil!}{}{-4}{}{0}{sc}
+{425}{Aspetta qui per un po'...}{}{5}{wa 0}{436}{wa}
+{426}{Uh... aspetta qui un minutino...}{}{-4}{wa 0}{436}{wa}
+{427}{Puoi smetterla di aspettare adesso, Virgil...}{}{5}{wa 1}{447}{uw 1 433}
+{428}{Basta aspettare, Virgil!}{}{-4}{wa 1}{447}{uw 1 433}
+{429}{Credo sia meglio che tu lasci il gruppo.}{}{5}{}{439}{lv}
+{430}{Io non vuole più te in gruppo...}{}{-4}{}{439}{lv}
+{431}{[Indietro]}{}{1}{}{300}{}
+{432}{}{}{}{}{}{}
+{433}{Mettiamoci in cammino. Non mi alletta l'idea di restare qui ad aspettare in eterno, sai.}{Mettiamoci in cammino. Non mi alletta l'idea di restare qui ad aspettare in eterno, sai.}{}{5}{}{}
+{434}{E:}{}{1}{}{0}{}
+{435}{}{}{}{}{}{}
+{436}{Beh, non lasciarmi qui ad aspettare troppo a lungo, signore, o non mi troverai più al tuo ritorno.}{Beh, non lasciarmi qui ad aspettare troppo a lungo, signora, o non mi troverai più al tuo ritorno.}{}{6}{}{}
+{437}{E:}{}{1}{}{0}{}
+{438}{}{}{}{}{}{}
+{439}{Bene! Dopo tutto questo tempo passato ad aiutarti e a uccidere i tuoi nemici, mi abbandoni così!}{Bene! Dopo tutto questo tempo passato ad aiutarti e a uccidere i tuoi nemici, mi abbandoni così!}{}{7}{}{lf31 1, re-10}
+{440}{E:}{}{1}{}{0}{}
+{441}{}{}{}{}{}{}
+{442}{[Virgil ti rivolge un ghigno sprezzante. Le sue parole grondano sarcasmo.] Sono così lieto che tu sia sano e salvo, signore. Immagino che tu dia per scontato che io colga al volo l'occasione di tornare all'avventura al tuo fianco, eh? Scarse possibilità, se posso permettermi.}{[Virgil ti rivolge un ghigno sprezzante. Le sue parole grondano sarcasmo.] Sono così lieto che tu sia sana e salva, signora. Immagino che tu dia per scontato che io colga al volo l'occasione di tornare all'avventura al tuo fianco, eh? Scarse possibilità, se posso permettermi.}{}{8}{}{}
+{443}{Non essere rancoroso, Virgil. Unisciti di nuovo a me, per favore.}{}{5}{}{447}{jo 1 450}
+{444}{Tu unisce a me ancora, va bene? Io dispiace.}{}{-4}{}{447}{jo 1 450}
+{445}{Forse ti piacerebbe sentire il morso della mia lama, sciocco!}{}{5}{}{0}{co, fl 419}
+{446}{F:}{}{1}{}{0}{}
+{447}{Lasciami in pace, idiota.}{Lasciami in pace, idiota.}{}{9}{}{}
+{448}{Che c'è? C'è qualcosa che posso fare?}{}{1}{re-20}{530}{}
+{449}{E:}{}{1}{}{0}{}
+{450}{Hmmm. D'accordo, viaggerò di nuovo con te. Non è che abbia niente di meglio da fare.}{Hmmm. D'accordo, viaggerò di nuovo con te. Non è che abbia niente di meglio da fare.}{}{10}{}{lf31 0}
+{451}{E:}{}{1}{}{0}{}
+{453}{Beh, era davvero ora che tornassi a prendermi. Stavo per andarmene. Ho di meglio da fare che restare qui ad aspettarti.}{Beh, era davvero ora che tornassi a prendermi. Stavo per andarmene. Ho di meglio da fare che restare qui ad aspettarti.}{}{11}{}{}
+{454}{Andiamo, Virgil.}{}{5}{}{447}{jo 1 458}
+{455}{Noi va adesso, Virgool!}{}{-4}{}{447}{jo 1 458}
+{456}{E:}{}{1}{}{0}{}
+{457}{}{}{}{}{}{}
+{458}{Beh, non stavo aspettando qui per puro piacere. Partiamo prima che cambi idea.}{Beh, non stavo aspettando qui per puro piacere. Partiamo prima che cambi idea.}{}{12}{}{}
+{459}{E:}{}{1}{}{0}{}
+{462}{Quella "Dama d'Argento" sa cosa significa tutto questo, ne sono certo. E farà bene a darci le informazioni che ci servono su questo "Arronax", altrimenti potremmo semplicemente dover dare alle fiamme il villaggio elfico, eh? Ahahah. [Ti dà una pacca sulla spalla.]}{Quella "Dama d'Argento" sa cosa significa tutto questo, ne sono certo. E farà bene a darci le informazioni che ci servono su questo "Arronax", altrimenti potremmo semplicemente dover dare alle fiamme il villaggio elfico, eh? Ahahah. [Ti dà una pacca sulla spalla.]}{}{13}{}{}
+{463}{K:}{}{1}{}{300}{}
+{464}{E:}{}{1}{}{0}{}
+{465}{La Dama d'Argento non ci ha detto nulla! Che diavolo dovrebbe significare in nome degli dèi "la nostra risposta giace con Nasrudin"? Ne ho abbastanza di tutte queste sciocchezze misteriose. [Rimugina per un momento.] Andiamo a Caladon, i resti di Nasrudin sono sepolti sotto il tempio Panarii laggiù. Quella vecchia strega doveva riferirsi a questo, no?}{La Dama d'Argento non ci ha detto nulla! Che diavolo dovrebbe significare in nome degli dèi "la nostra risposta giace con Nasrudin"? Ne ho abbastanza di tutte queste sciocchezze misteriose. [Rimugina per un momento.] Andiamo a Caladon, i resti di Nasrudin sono sepolti sotto il tempio Panarii laggiù. Quella vecchia strega doveva riferirsi a questo, no?}{}{14}{}{}
+{466}{K:}{}{1}{}{300}{}
+{467}{E:}{}{1}{}{0}{}
+{468}{Beh, ovviamente dobbiamo andare a Thanatos a cercare la vera tomba di Nasrudin. La cosa non mi piace affatto; insomma, non la chiamano l'Isola della Morte senza motivo.}{Beh, ovviamente dobbiamo andare a Thanatos a cercare la vera tomba di Nasrudin. La cosa non mi piace affatto; insomma, non la chiamano l'Isola della Morte senza motivo.}{}{15}{}{}
+{469}{K:}{}{1}{}{300}{}
+{470}{E:}{}{1}{}{0}{}
+{471}{Andiamo a prendere quel congegno di Vendigroth per quel vecchio svitato di K'an Hua.}{Andiamo a prendere quel congegno di Vendigroth per quel vecchio svitato di K'an Hua.}{}{16}{}{}
+{472}{K:}{}{1}{}{300}{}
+{473}{E:}{}{1}{}{0}{}
+{474}{Andiamo a prendere quel congegno di Vendigroth per quel vecchio svitato di Nasrudin.}{Andiamo a prendere quel congegno di Vendigroth per quel vecchio svitato di Nasrudin.}{}{17}{}{}
+{475}{K:}{}{1}{}{300}{}
+{476}{E:}{}{1}{}{0}{}
+{477}{[Virgil sembra irritato con te.] Non ascolti mai? Dobbiamo incontrare K'an Hua all'Anello di Brodgar.}{[Virgil sembra irritato con te.] Non ascolti mai? Dobbiamo incontrare K'an Hua all'Anello di Brodgar.}{}{18}{}{}
+{478}{K:}{}{1}{}{300}{}
+{479}{E:}{}{1}{}{0}{}
+{480}{[Virgil sembra irritato con te.] Non ascolti mai? Ora che abbiamo il congegno, dobbiamo incontrare Nasrudin all'Anello di Brodgar.}{[Virgil sembra irritato con te.] Non ascolti mai? Ora che abbiamo il congegno, dobbiamo incontrare Nasrudin all'Anello di Brodgar.}{}{19}{}{}
+{481}{K:}{}{1}{}{300}{}
+{482}{E:}{}{1}{}{0}{}
+{483}{Tutto ciò che dobbiamo fare è trovare Arronax. Devo dire che vorrei stringere la mano a quel tipo. Sapeva cosa doveva fare e l'ha fatto. Non ha dato ascolto a nessuno di quei membri del consiglio senza spina dorsale quando hanno cercato di fiaccare la sua risolutezza!}{Tutto ciò che dobbiamo fare è trovare Arronax. Devo dire che vorrei stringere la mano a quel tipo. Sapeva cosa doveva fare e l'ha fatto. Non ha dato ascolto a nessuno di quei membri del consiglio senza spina dorsale quando hanno cercato di fiaccare la sua risolutezza!}{}{20}{}{}
+{484}{K:}{}{1}{}{300}{}
+{485}{E:}{}{1}{}{0}{}
+{486}{Beh, è proprio verso questo che la nostra impresa ha puntato fin dall'inizio, non è vero? [Sorride in modo folle. Non ne hai la certezza, ma ti sembra di scorgere un lampo di pazzia nei suoi occhi.] Dobbiamo scovare e uccidere il famigerato Arronax. Io, dal canto mio, non vedo l'ora. Sarà una battaglia gloriosa!}{Beh, è proprio verso questo che la nostra impresa ha puntato fin dall'inizio, non è vero? [Sorride in modo folle. Non ne hai la certezza, ma ti sembra di scorgere un lampo di pazzia nei suoi occhi.] Dobbiamo scovare e uccidere il famigerato Arronax. Io, dal canto mio, non vedo l'ora. Sarà una battaglia gloriosa!}{}{21}{}{}
+{487}{K:}{}{1}{}{300}{}
+{488}{E:}{}{1}{}{0}{}
+{489}{Non posso credere a quanto sia diventato debole Arronax! Lasciarsi catturare in quel modo. Non vedo l'ora di trovare questo Kerghan. Voglio vedere l'uomo che ha sconfitto il famigerato Arronax.}{Non posso credere a quanto sia diventato debole Arronax! Lasciarsi catturare in quel modo. Non vedo l'ora di trovare questo Kerghan. Voglio vedere l'uomo che ha sconfitto il famigerato Arronax.}{}{22}{}{}
+{490}{K:}{}{1}{}{300}{}
+{491}{E:}{}{1}{}{0}{}
+{492}{Dannazione! A quanto pare avremmo dovuto tenerci stretto quel congegno di Vendigroth. Sarà meglio trovare questa potente arma di cui parlava quel tale Bane.}{Dannazione! A quanto pare avremmo dovuto tenerci stretto quel congegno di Vendigroth. Sarà meglio trovare questa potente arma di cui parlava quel tale Bane.}{}{23}{}{}
+{493}{K:}{}{1}{}{300}{}
+{494}{E:}{}{1}{}{0}{}
+{495}{Caladon. Io, ehm, ho vissuto qui un tempo. [Si guarda intorno nervosamente.] Odio questo posto.}{Caladon. Io, ehm, ho vissuto qui un tempo. [Si guarda intorno nervosamente.] Odio questo posto.}{}{24}{}{}
+{496}{K:}{}{1}{}{300}{}
+{497}{E:}{}{1}{}{0}{}
+{498}{Questo è l'Anello di Brodgar. I Panarii un tempo avevano a che fare con questo luogo. Credo fosse importante per loro, per qualche motivo.}{Questo è l'Anello di Brodgar. I Panarii un tempo avevano a che fare con questo luogo. Credo fosse importante per loro, per qualche motivo.}{}{25}{}{}
+{499}{K:}{}{1}{}{300}{}
+{500}{E:}{}{1}{}{0}{}
+{501}{Tarant? Non ne so, ehm, granché di quel posto. [Virgil sembra a disagio.] Non amo molto le città... mi fanno sempre sentire così soffocato, in trappola. Preferirei non aggiungere altro al riguardo...}{Tarant? Non ne so, ehm, granché di quel posto. [Virgil sembra a disagio.] Non amo molto le città... mi fanno sempre sentire così soffocato, in trappola. Preferirei non aggiungere altro al riguardo...}{}{26}{}{}
+{502}{K:}{}{1}{}{300}{}
+{503}{E:}{}{1}{}{0}{}
+{504}{Non so bene perché tu l'abbia fatto, ma ci hai impegnati a massacrare tutti ad Acquachiara, quindi suppongo che sia il nostro prossimo passo. Comincio a vedere la forza della tua determinazione, e la cosa mi colpisce.}{Non so bene perché tu l'abbia fatto, ma ci hai impegnati a massacrare tutti ad Acquachiara, quindi suppongo che sia il nostro prossimo passo. Comincio a vedere la forza della tua determinazione, e la cosa mi colpisce.}{}{27}{}{}
+{505}{K:}{}{1}{}{300}{}
+{506}{E:}{}{1}{}{0}{}
+{507}{Dobbiamo trovare K'an Hua, ovviamente. Devo ammettere che sono rimasto colpito dalla spietatezza che hai dimostrato ad Acquachiara. Bel lavoro.}{Dobbiamo trovare K'an Hua, ovviamente. Devo ammettere che sono rimasto colpito dalla spietatezza che hai dimostrato ad Acquachiara. Bel lavoro.}{}{28}{}{}
+{508}{K:}{}{1}{}{300}{}
+{509}{E:}{}{1}{}{0}{}
+{510}{Acquachiara? [Sorride malignamente.] So che tutta questa gente sta per morire.}{Acquachiara? [Sorride malignamente.] So che tutta questa gente sta per morire.}{}{29}{}{}
+{511}{K:}{}{1}{}{300}{}
+{512}{E:}{}{1}{}{0}{}
+{513}{Cosa, quel vecchio stolto? È morto da secoli, solo che ancora non lo sa. Tu possiedi il vero spirito di Nasrudin, facendo piovere morte su chiunque osi opporsi a te! Non m'intendo di religioni, profezie o reincarnazioni, ma hai dimostrato di meritare la mia lealtà.}{Cosa, quel vecchio stolto? È morto da secoli, solo che ancora non lo sa. Tu possiedi il vero spirito di Nasrudin, facendo piovere morte su chiunque osi opporsi a te! Non m'intendo di religioni, profezie o reincarnazioni, ma hai dimostrato di meritare la mia lealtà.}{}{30}{}{}
+{514}{K:}{}{1}{}{300}{}
+{515}{E:}{}{1}{}{0}{}
+{516}{Questo posto? Sai... è qui che è cominciato tutto questo maledetto circo. Il Vivente che ritorna su ali di fuoco e tutto il resto. Le cose erano molto diverse allora, eh?}{Questo posto? Sai... è qui che è cominciato tutto questo maledetto circo. Il Vivente che ritorna su ali di fuoco e tutto il resto. Le cose erano molto diverse allora, eh?}{}{31}{}{}
+{517}{K:}{}{1}{}{300}{}
+{518}{E:}{}{1}{}{0}{}
+{519}{Qualcosa che non va? Niente affatto. Semmai, sono più me stesso di quanto non lo sia stato da molto tempo. Mi hai mostrato che non devo vivere secondo un codice morale ridicolmente rigido. Posso essere chi voglio, quando voglio. Quindi non c'è proprio nulla che non vada in me. Anzi, dovrei ringraziarti. Perciò grazie...}{Qualcosa che non va? Niente affatto. Semmai, sono più me stesso di quanto non lo sia stato da molto tempo. Mi hai mostrato che non devo vivere secondo un codice morale ridicolmente rigido. Posso essere chi voglio, quando voglio. Quindi non c'è proprio nulla che non vada in me. Anzi, dovrei ringraziarti. Perciò grazie...}{}{32}{}{}
+{520}{K:}{}{1}{}{300}{}
+{521}{E:}{}{1}{}{0}{}
+{530}{Cosa puoi fare per me? Hmmm... mi piace come suona. Credo che una bottiglia di buon vecchio assenzio farebbe proprio al caso mio, in questo momento.}{Cosa puoi fare per me? Hmmm... mi piace come suona. Credo che una bottiglia di buon vecchio assenzio farebbe proprio al caso mio, in questo momento.}{}{34}{}{}
+{531}{Certamente non è necessario, vero?}{}{5}{ch17}{540}{re+20}
+{532}{Certo, ne ho un po' proprio qui.}{}{5}{in3617, ch-16}{-4}{re+20}
+{533}{Io ce l'ha quello! Io dà a te!}{}{-4}{in3617, ch-16}{-4}{re+20}
+{534}{Capisco. Forse ne prenderò un po' per te, Virgil...}{}{5}{in-3617, ch-16}{0}{fl 560}
+{535}{Forse io prende un po' per te, Voibal.}{}{-4}{in-3617, ch-16}{0}{fl 560}
+{536}{Ne ho abbastanza dei tuoi lamenti. Non ho tempo per queste sciocchezze.}{}{5}{}{0}{re-5, fl 570}
+{537}{Tu sciocco. Io no prende quello.}{}{-4}{}{0}{re-5, fl 570}
+{540}{Certo, hai ragione. Non ne ho bisogno. A cosa stavo pensando?}{Certo, hai ragione. Non ne ho bisogno. A cosa stavo pensando?}{}{35}{}{}
+{541}{Andiamo.}{}{5}{pa6409}{0}{}
+{542}{Vuoi unirti di nuovo a me, Virgil?}{}{5}{pa-6409}{447}{jo 0 450}
+{550}{[Ti strappa la bottiglia di mano e la beve tutta d'un fiato.] Ne avevo proprio bisogno. Grazie. Non sei poi così male, dopotutto.}{[Ti strappa la bottiglia di mano e la beve tutta d'un fiato.] Ne avevo proprio bisogno. Grazie. Non sei poi così male, dopotutto.}{}{36}{}{}
+{551}{Andiamo.}{}{5}{pa6409}{0}{}
+{552}{Noi andiamo ora.}{}{-4}{pa6409}{0}{}
+{553}{Vuoi unirti di nuovo a me, Virgil?}{}{5}{pa-6409}{447}{jo 0 450}
+{554}{Tu unisce a me!}{}{-4}{pa-6409}{447}{jo 0 450}
+{560}{Vedi di farlo, o non resterò ancora a lungo nei paraggi a salvarti.}{Vedi di farlo, o non resterò ancora a lungo nei paraggi a salvarti.}{}{37}{}{}
+{570}{Sopporto solo fino a un certo punto prima di andarmene... "amico".}{Sopporto solo fino a un certo punto prima di andarmene... "amico".}{}{38}{}{}

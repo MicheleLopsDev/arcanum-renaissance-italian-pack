@@ -1,0 +1,29 @@
+{1}{Salve, signore. C-Come posso aiutarvi?}{Salve, signora. Come posso aiutarvi?}{}{}{}{}
+{2}{Sì. Posso chiedervi chi siete?}{}{5}{me 0}{8}{}
+{3}{Salve, Brinda. Hai un momento?}{}{5}{me 1}{16}{}
+{4}{Ehm... salve! Tu chi?}{}{-4}{me 0}{8}{}
+{5}{Ciao Binda! Io parlare a te?}{}{-4}{me 1}{13}{}
+{6}{E:}{}{1}{me 1}{}{}
+{8}{S-sì, io Brinda... Voglio dire, IO SONO Brinda, la cameriera. [Sembra lottare con le parole. Ha un forte accento orchesco.]}{S-sì, io Brinda... Voglio dire, IO SONO Brinda, la cameriera. [Sembra lottare con le parole. Ha un forte accento orchesco.]}{}{}{}{}
+{9}{Capisco. Posso farti qualche domanda, Brinda?}{}{5}{}{16}{}
+{10}{Ciao! Io fare qualche domanda Binda?}{}{-4}{}{13}{}
+{11}{E:}{}{1}{}{0}{}
+{13}{[Sembra incapace di comprendere i vostri farfugliamenti infantili.] Scusate, signore. Io non parlare... voglio dire, io NON parlo così bene. Io vado ora...}{[Sembra incapace di comprendere i vostri farfugliamenti infantili.] Scusate, signora. Io non parlare... voglio dire, io NON parlo così bene. Io vado ora...}{}{}{}{}
+{14}{E:}{}{1}{}{0}{}
+{16}{C-certo, signore...}{C-certo, signora...}{}{}{}{}
+{17}{Dove posso trovare il signor Victor Misk?}{}{5}{gf2521 0, lf1 0}{20}{lf1 1}
+{18}{Ho alcune domande su La Maledizione di T sen-Ang...}{}{5}{gf2521 1, qa1052 1}{25}{}
+{19}{Nessuna domanda per ora, Brinda. Ti auguro una buona giornata...}{}{5}{}{0}{}
+{20}{[Sembra ritrarsi alla domanda.] Oh, io, ehm... voi non parlare con me di questo. Voglio dire, ehm... forse trovare signora Misk. Lei nell'altra... Lei È nell'altra stanza, signore...}{[Sembra ritrarsi alla domanda.] Oh, io, ehm... voi no parlare con me di questo. Voglio dire, ehm... forse voi trovare signor Misk... oh no, signora Misk. Lei nell altra... Lei È nell altra stanza, signora...}{}{}{}{}
+{21}{La troverò. Grazie, Brinda...}{}{5}{}{0}{}
+{25}{[Sembra molto nervosa.] Ehm... perché chiedere di quel brutto libro? Quel libro portato signor Misk alla morte! Io non volere parlare di questo...}{[Sembra molto nervosa.] Ehm... perché chiedere di quel brutto libro? Quel libro portato signor Misk alla morte! Io non volere parlare di questo...}{}{}{}{}
+{26}{Sto investigando sulla faccenda per la signora Misk...}{}{5}{}{28}{}
+{28}{Oh. Ehm, c-cosa volete sapere, signore?}{Oh. Ehm, c-cosa volete sapere, signora?}{}{}{}{}
+{29}{Sai come ha fatto il signor Wales a scoprire che il signor Misk aveva il libro?}{}{5}{}{31}{}
+{31}{No... Io... [Si guarda intorno, spaventata.] Io non so niente di tutto ciò... Voglio dire, io voglio bene al signor e alla signora Misk... Non farei mai nulla per far del male a loro... Io, ehm... [Sembra confusa, incapace di trovare le parole.]}{No... Io... [Si guarda intorno, spaventata.] Io non so niente di tutto ciò... Voglio dire, io voglio bene al signor e alla signora Misk... Non farei mai nulla per far del male a loro... Io, ehm... [Sembra confusa, incapace di trovare le parole.]}{}{}{}{}
+{32}{Sembri terribilmente sulla difensiva al riguardo, Brinda...}{}{5}{}{35}{}
+{33}{Non ti sto accusando. Hai qualche informazione che possa aiutarmi?}{}{5}{}{38}{}
+{35}{[Si guarda intorno balbettando.] Io no... Io già parlato con polizia! Io mai fatto male! Mai! Grrrr! [Un guizzo di rabbia le attraversa gli occhi.] Lasciatemi in pace! Io no volere parlare più di questo!}{[Si guarda intorno balbettando.] Io no... Io già parlato con polizia! Io mai fatto male! Mai! Grrrr! [Un guizzo di rabbia le attraversa gli occhi.] Lasciatemi in pace! Io no volere parlare più di questo!}{}{}{}{lf2 1}
+{36}{Sono sicuro che ci rivedremo, Brinda. Buona giornata...}{}{5}{}{0}{}
+{38}{[Sembra calmarsi leggermente.] Ehm... Io so niente... Io fare solo mio lavoro... Cercare di fare soldi per mia famiglia. [Il suo viso arrossisce; è evidentemente agitata dal vostro interrogatorio.] Io so niente, signore. Io solo sperare che signor Misk tornasse.}{[Sembra calmarsi leggermente.] Ehm... Io so niente... Io fare solo mio lavoro... Cercare di fare soldi per mia famiglia. [Il suo viso arrossisce; è evidentemente agitata dal vostro interrogatorio.] Io so niente, signora. Io solo sperare che signor Misk tornasse.}{}{}{}{lf2 1}
+{39}{Io no volere parlare, signore.}{Io no volere parlare, signora.}{}{}{}{}

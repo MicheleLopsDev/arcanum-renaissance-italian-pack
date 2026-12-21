@@ -1,0 +1,388 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Con chi ho il piacere di parlare?}{}{5}{me 0, re 41}{20}{ }
+{3}{Con chi ho il piacere di parlare?}{}{5}{me 0, re -40, ch 12}{40}{re 41 }
+{4}{Vorrei parlarvi di un paio di questioni.}{}{5}{me 1, re 41, lf2 0}{30}{ }
+{5}{Con chi ho il piacere di parlare?}{}{5}{me 0, re -40, ch -11}{60}{ }
+{6}{Desidero soltanto ascoltare la vostra saggezza su un paio di questioni, saggio signore.}{}{5}{me1, re -40, ch -11}{70}{ }
+{7}{Signore, non credo che ci sia alcun bisogno della vostra scortesia.}{}{5}{me1, re -40, ch12}{50}{re 50 }
+{8}{Cosa sapete di Gilbert Bates?}{}{5}{ lf1 0, re41}{100}{lf1 1 }
+{9}{Devo parlarvi di quel... accordo che avevamo.}{}{5}{lf2 1}{400}{ }
+{10}{Ho deciso di occuparmi di quella... faccenda per conto vostro.}{}{5}{lf2 0, gf1019 1, qu1041 1}{437}{ }
+{11}{Il vostro atteggiamento merita una vigorosa lezione, signore.}{}{5}{re-40}{395}{ }
+{15}{Tu chi sei?}{}{-4}{me 0}{20}{ }
+{16}{Voi signor Bates, vero?}{}{-4}{me 1}{415}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Il mio dispiacere sarebbe incommensurabile se credessi che davvero non conoscete il genio di Cedric Appleby. Pochi possono crogiolarsi nella mia presenza senza sentirsi umiliati.}{Il mio dispiacere sarebbe incommensurabile se credessi che davvero non conoscete il genio di Cedric Appleby. Pochi possono crogiolarsi nella mia presenza senza sentirsi umiliati.}{}{}{}{ }
+{21}{Non avevo idea che foste IL Cedric Appleby.}{}{5}{}{80}{ }
+{22}{Vorrei parlarvi di un paio di questioni, se posso.}{}{5}{}{30}{ }
+{23}{La vostra opinione di voi stesso è travolgente quanto il vostro genio.}{}{5}{ch13}{390}{ }
+{24}{Pochi riescono a crogiolarsi alla vostra presenza senza provare nausea.}{}{5}{}{395}{ }
+{25}{Domanda per voi?}{}{-4}{}{330}{ }
+{26}{Ho... trovato il diario di Gilbert Bates. Vi piacerebbe comprarlo?}{}{5}{in 5202, qb1039 1}{490}{ }
+{27}{Ehm... tu voi libro? [Gli mostri il diario di Bates.]}{}{-4}{in 5202, qb1039 1}{535}{ }
+{29}{E:}{}{1}{}{0}{ }
+{30}{Sono certo che saprei rispondere a qualsiasi domanda vogliate pormi. Qual è il vostro quesito?}{Sono certo che saprei rispondere a qualsiasi domanda vogliate pormi. Qual è il vostro quesito?}{}{}{}{ }
+{31}{Cosa sapete di Gilbert Bates?}{}{5}{lf1 0}{100}{lf1 1 }
+{32}{Devo parlarvi di quel... accordo che avevamo.}{}{5}{lf2 1}{400}{ }
+{33}{Ho sentito dire che state cercando una persona piena di risorse.}{}{5}{gf1006 1}{230}{ }
+{34}{Ho qualcosa che potrebbe interessarvi.}{}{5}{in 5202, qb1039 1}{485}{ }
+{35}{Non ho tempo per i convenevoli, sto cercando lavoro.}{}{5}{qu1041 0}{130}{ }
+{36}{Devo entrare in casa di Bates per parlargli. Potete aiutarmi?}{}{5}{qu1041 0}{150}{lf3 1 }
+{37}{Ho deciso di accettare la vostra "offerta".}{}{5}{qu1041 1, qa1040 1}{210}{qu1041 2, lf2 1, qu1040 6}
+{38}{Ho deciso di accettare la vostra "offerta".}{}{5}{qu1041 1, qu1040 0}{210}{qu1041 2, lf2 1}
+{39}{F:}{}{5}{}{0}{ }
+{40}{Scusate il mio comportamento irruento, signore. Devo avervi scambiato per... qualcun altro. Sono Cedric Appleby, avrete certamente sentito parlare del mio nome e delle mie imprese.}{Scusate il mio comportamento irruento, madama. Devo avervi scambiata per... qualcun'altra.}{}{}{}{ }
+{41}{Non avevo idea che foste IL Cedric Appleby.}{}{5}{}{80}{ }
+{42}{Vorrei parlarvi di un paio di questioni, se posso.}{}{5}{}{30}{ }
+{43}{Ho... trovato il diario di Gilbert Bates. Vi piacerebbe comprarlo?}{}{5}{in 5202, qb1039 1}{490}{ }
+{44}{Essere il più grande idiota di tutta Tarant è un bel primato.}{}{5}{}{395}{re -15 }
+{45}{E:}{}{5}{}{0}{ }
+{50}{Scusate il mio comportamento irruento, signore. Devo avervi scambiato per... qualcun altro.}{Scusate il mio comportamento irruento, madama. Devo avervi scambiata per... qualcun'altra.}{}{}{}{ }
+{51}{Non disturbatevi. Ora, avrei qualche domanda...}{}{5}{}{30}{ }
+{60}{Un piacere di cui un essere come voi non è affatto degno, ve lo assicuro, rospo cretino. Siete al cospetto di Cedric Appleby.}{Un piacere di cui una donna come voi non è affatto degna, ve lo assicuro, sgualdrina. Siete al cospetto di Cedric Appleby.}{}{}{}{ }
+{61}{Non sapevo chi foste. Non merito nemmeno di pulirvi i piedi, signore.}{}{5}{}{20}{re +5 }
+{62}{STAVO al cospetto di Cedric Appleby. È morto.}{}{5}{}{0}{fl 660 ,co}
+{63}{Ho... trovato il diario di Gilbert Bates. Vi piacerebbe comprarlo?}{}{5}{in 5202, qb1039 1}{490}{ }
+{69}{E:}{}{5}{}{0}{ }
+{70}{La mia vasta riserva di saggezza non è adatta alle orecchie di un miserabile come voi.}{La mia vasta riserva di saggezza non è adatta alle orecchie di un miserabile come voi.}{}{}{}{ }
+{71}{Vi prego di graziare un povero diavolo come me con qualche risposta.}{}{5}{}{30}{re41 }
+{72}{Immagino che dovrò estrarmi le risposte dal vostro cervello a mani nude.}{}{5}{}{0}{fl 660 ,co}
+{79}{E:}{}{5}{}{0}{ }
+{80}{Questo è corretto, signore. Cedric Appleby. Studiosi, galantuomo, uomo d'affari e proprietario della seconda più grande società di motori a vapore di tutta Tarant.}{Questo è corretto, signora. Cedric Appleby. Studiosi, galantuomo, uomo d'affari e proprietario della seconda più grande società di motori a vapore di tutta Tarant.}{}{}{}{ }
+{81}{Cosa sapete di Gilbert Bates?}{}{5}{lf1 0}{100}{lf1 1 }
+{82}{Il secondo più grande? Come mai non siete il più grande?}{}{5}{}{90}{ }
+{83}{Che bella spacconata, visto che ce ne sono solo due, stolto pomposo.}{}{5}{}{395}{re -15 }
+{89}{E:}{}{5}{}{0}{ }
+{90}{È quel maledetto ciarlatano di Bates, acclamato come un eroe... Hah! Sputo su di lui! La sua intelligenza è pari a quella di un moscerino in confronto alla mia!}{È quel maledetto ciarlatano di Bates, acclamato come un eroe... Hah! Sputo su di lui! La sua intelligenza è pari a quella di un moscerino in confronto alla mia!}{}{}{}{ }
+{91}{Cosa sapete di Gilbert Bates?}{}{5}{lf1 0}{100}{lf1 1 }
+{92}{I vostri deliri sono più grandi della vostra testa gonfia.}{}{5}{}{395}{re -15 }
+{100}{Gilbert Bates è un volgare ladro, niente di più. Lo conosco fin dall'infanzia, fino a quando non iniziò a frequentare i nani. Gli hanno dato loro il motore a vapore, ne sono certo! E tutti credono che l'abbia inventato lui!}{Gilbert Bates è un volgare ladro, niente di più. Lo conosco fin dall'infanzia, fino a quando non iniziò a frequentare i nani. Gli hanno dato loro il motore a vapore, ne sono certo! E tutti credono che l'abbia inventato lui!}{}{}{}{ }
+{101}{Quel cialtrone! Ma come ha fatto a inventare così tanto da allora?}{}{5}{}{110}{ }
+{102}{Qualcuno dovrebbe mostrargli l'errore dei suoi modi.}{}{5}{}{180}{ }
+{103}{Sapete nulla del recente attentato alla sua vita?}{}{5}{gf1028 1, lf8 0}{120}{ }
+{110}{Mi ha rubato tutto! So per certo che ha assoldato dei maghi per leggermi nel pensiero e carpire tutti i suoi progetti. Non si contano le volte in cui stavo ideando la mia ultima invenzione e lui l'ha messa in produzione!}{Mi ha rubato tutto! So per certo che ha assoldato dei maghi per leggermi nel pensiero e carpire tutti i suoi progetti. Non si contano le volte in cui stavo ideando la mia ultima invenzione e lui l'ha messa in produzione!}{}{}{}{ }
+{111}{Ehm... posso capire la vostra frustrazione. Ma cosa si può fare?}{}{5}{}{180}{ }
+{112}{Basta una parola e strapperò il cuore a quel bastardo!}{}{5}{}{120}{re +10 }
+{113}{Aiutatemi a entrare in casa sua per smascherarlo per il bugiardo che è.}{}{5}{}{160}{lf3 1 }
+{119}{Beh, qualcuno vi ha rubato il senno, per lo meno.}{}{5}{}{395}{re -10 }
+{120}{Eh, eh. Ho spesso accarezzato simili fantasie, ma la morte è una via troppo facile, cosa che quello zotico di un assassino ovviamente non ha compreso. Deve essere smascherato, umiliato, fatto soffrire... proprio come ha fatto soffrire me in tutti questi lunghi anni!}{Eh, eh. Ho spesso accarezzato simili fantasie, ma la morte è una via troppo facile, cosa che quello zotico di un assassino ovviamente non ha compreso. Deve essere smascherato, umiliato, fatto soffrire... proprio come ha fatto soffrire me in tutti questi lunghi anni!}{}{}{}{gf1028 1 }
+{121}{Se niente violenza brutale, allora cosa?}{}{5}{}{130}{ }
+{122}{La morte è tutto ciò che merita. Non avete fegato, codardo?}{}{5}{}{395}{re -10 }
+{123}{Un assassino? Qualcuno ha attentato alla vita di Bates?}{}{5}{lf8 0}{676}{ }
+{129}{Vi lascio alle vostre fantasie, allora.}{}{5}{}{0}{ }
+{130}{Non sono certo che meritiate la mia fiducia. La fiducia di Cedric Appleby non è cosa facile da guadagnare, poiché so leggere la maggior parte degli uomini come fossero un tomo aperto.}{Non sono certo che meritiate la mia fiducia. La fiducia di Cedric Appleby non è cosa facile da guadagnare, poiché so leggere la maggior parte degli uomini come fossero un tomo aperto.}{}{}{}{ }
+{131}{Vi assicuro che potete fidarvi di me.}{}{5}{}{140}{ }
+{138}{Riuscite a leggere il mio profondo disgusto e odio nei vostri confronti?}{}{5}{}{0}{fl 660 ,co}
+{139}{Se la mettete su questo piano, toglierò il disturbo.}{}{5}{}{0}{ }
+{140}{Vedremo quel che vedremo. Vi interesserebbe dimostrare che posso fidarmi di voi?}{Vedremo quel che vedremo. Vi interesserebbe dimostrare che posso fidarmi di voi?}{}{}{}{ }
+{141}{Sì, finché potete farmi entrare in casa sua.}{}{5}{lf3 1}{160}{ }
+{142}{Y:}{}{5}{}{170}{ }
+{149}{Non in questo momento. Buona giornata.}{}{5}{}{0}{ }
+{150}{Certo che potrei procurarvi l'accesso alla casa di Gilbert Bates, posso fare tutto ciò che voglio. Ma perché mai dovrei aiutarvi a incontrare quel ladro ignorante?}{Potrei procurarvi l'accesso alla dimora di Gilbert Bates, ma perché mai dovrei aiutarvi a incontrare quel ladro ignorante?}{}{}{}{ }
+{151}{Non vi sta simpatico Gilbert?}{}{5}{ lf1 0}{100}{lf1 1 }
+{152}{Io... beh, vado lì per procurargli gravi lesioni personali.}{}{5}{}{120}{ }
+{153}{Non provo alcun affetto per quell'uomo, devo solo chiedergli una cosa.}{}{5}{}{180}{ }
+{159}{F:}{}{5}{}{0}{ }
+{160}{Tutto a suo tempo. Ma prima ho bisogno di qualcosa da voi.}{Tutto a suo tempo. Ma prima ho bisogno di qualcosa da voi.}{}{}{}{ }
+{161}{Cosa sarebbe?}{}{5}{}{170}{ }
+{169}{Devo rifletterci sopra. Buona giornata.}{}{5}{}{0}{ }
+{170}{Bates sta lavorando a un nuovo progetto di motore a vapore, che ovviamente ha rubato a me. Ho bisogno che distruggiate il prototipo.}{Bates sta lavorando a un nuovo progetto di motore a vapore, che ovviamente ha rubato a me. Ho bisogno che distruggiate il prototipo.}{}{}{}{qu1041 1 }
+{172}{Se lo faccio per voi, mi farete entrare a casa sua?}{}{5}{lf3 1, gf1019 0}{190}{ }
+{173}{Non sono un grande sabotatore. Il furto è più il mio genere.}{}{5}{sk14 8}{260}{ }
+{174}{In che modo questo lo umilierà e lo smaschererà?}{}{5}{}{190}{ }
+{175}{Se lo faccio per voi, mi farete entrare a casa sua?}{}{5}{lf3 0, gf1019 0}{200}{lf3 1 }
+{176}{Ho già distrutto il prototipo.}{}{5}{gf1019 1, lf9 0}{440}{lf9 1 }
+{179}{Non mi interessa. Addio.}{}{5}{}{0}{ }
+{180}{Deve essere umiliato! Smascherato per l'impostore che è!}{Deve essere umiliato! Smascherato per l'impostore che è!}{}{}{}{ }
+{181}{Cosa avete intenzione di fare al riguardo?}{}{5}{}{130}{ }
+{189}{Capisco... beh, ora tolgo il disturbo.}{}{5}{}{0}{ }
+{190}{È chiaro a qualcuno con le mie capacità superiori che il vostro intelletto ha difficoltà a seguire il mio ragionamento. Consideratelo un preambolo all'inevitabile rovina di un certo Gilbert Bates, nonché una prova della vostra affidabilità.}{È chiaro a qualcuno con le mie capacità superiori che il vostro intelletto ha difficoltà a seguire il mio ragionamento. Consideratelo un preambolo all'inevitabile rovina di un certo Gilbert Bates, nonché una prova della vostra affidabilità.}{}{}{}{ }
+{191}{Accetto la vostra proposta. [Menzogna]}{}{5}{}{210}{lf2 1 }
+{192}{Accetto la vostra proposta. [Verità]}{}{5}{}{210}{qu1041 2, lf2 1, qu1040 6 }
+{198}{Vediamo se riuscite a seguire il mio ragionamento. Io ti taglio, tu sanguini.}{}{5}{}{0}{fl 660 ,co}
+{199}{Dovrò ponderare ulteriormente la questione. Buona giornata.}{}{5}{}{0}{ }
+{200}{Certo che potrei procurarvi l'accesso alla casa di Gilbert Bates, posso fare tutto ciò che voglio. Ma perché mai dovreste desiderare di incontrare quel ladro ignorante?}{Certo che potrei procurarvi l'accesso alla casa di Gilbert Bates, posso fare tutto ciò che voglio. Ma perché mai dovreste desiderare di incontrare quel ladro ignorante?}{}{}{}{ }
+{201}{I miei motivi sono miei. Come faremo a smascherarlo?}{}{5}{}{190}{ }
+{202}{Per dirgli che state cercando di distruggerlo, ovviamente.}{}{5}{ch 13}{220}{ }
+{210}{Stupendo! Ecco della dinamite per accelerare la vostra missione di distruzione. La sua fabbrica si trova nelle immediate vicinanze della sua casa, non potete mancarla. In fondo a Vicolo delle Dieci Mani, per essere precisi.}{Stupendo! Ecco della dinamite per accelerare la vostra missione di distruzione. La sua fabbrica si trova nelle immediate vicinanze della sua casa, non potete mancarla. In fondo a Vicolo delle Dieci Mani, per essere precisi.}{}{}{}{in -5668 }
+{211}{Tornerò quando il lavoro sarà concluso.}{}{5}{}{0}{ }
+{220}{Ah! Questa è bella! Avete fortuna che il mio senso dell'umorismo sia sviluppato quanto tutte le mie altre facoltà. Un uomo inferiore si sarebbe offeso per una simile burla! Ma eseguirete i miei ordini?}{Ah! Questa è bella! Avete fortuna che il mio senso dell'umorismo sia sviluppato quanto tutte le mie altre facoltà. Un uomo inferiore si sarebbe offeso per una simile burla! Ma eseguirete i miei ordini?}{}{}{}{ }
+{221}{Accetto la vostra proposta. [Menzogna]}{}{5}{}{210}{lf2 1 }
+{222}{Accetto la vostra proposta. [Verità]}{}{5}{}{210}{qu1041 2, lf2 1, qu1040 6 }
+{229}{Dovrò ponderare ulteriormente la questione. Buona giornata.}{}{5}{}{0}{ }
+{230}{La verità delle vostre informazioni dipende dalla fonte, non è vero? Cedric Appleby ha molti nemici. Fortunatamente, il mio intelletto li tiene a bada.}{La verità delle vostre informazioni dipende dalla fonte, non è vero? Cedric Appleby ha molti nemici. Fortunatamente, il mio intelletto li tiene a bada.}{}{}{}{ }
+{231}{Il Mausoleo di Bates contiene elementi interessanti, eh?}{}{5}{}{240}{ }
+{239}{F:}{}{5}{}{0}{ }
+{240}{Decisamente sì, decisamente sì! Ma quei segreti rimarranno insoluti per chiunque non sia il più abile dei ladri.}{Decisamente sì, decisamente sì! Ma quei segreti rimarranno insoluti per chiunque non sia il più abile dei ladri.}{}{}{}{ }
+{241}{Beh, sono l'uomo adatto a quel lavoro, se la cosa vi interessa.}{1}{5}{}{250}{ }
+{242}{Beh, sono la donna adatta a quel lavoro, se la cosa vi interessa.}{0}{5}{}{250}{ }
+{243}{Sì, devo concordare. Posso farvi una domanda?}{}{5}{}{30}{ }
+{249}{Beh, questo mi esclude. Buona giornata.}{}{5}{}{0}{ }
+{250}{La cosa mi interesserebbe molto. Siete al corrente di ciò che l'incarico comporta?}{La cosa mi interesserebbe molto. Siete al corrente di ciò che l'incarico comporta?}{}{}{}{ }
+{251}{Ne ho una vaga idea. Forse potreste fornirmi qualche dettaglio in più.}{}{5}{}{290}{ }
+{252}{Y:}{}{5}{}{310}{ }
+{260}{Oh, davvero? Dà il caso che io abbia un lavoro che potrebbe fare al caso vostro.}{Oh, davvero? Dà il caso che io abbia un lavoro che potrebbe fare al caso vostro.}{}{}{}{ }
+{261}{Cosa comporterebbe questo lavoro?}{}{5}{}{270}{ }
+{270}{C'è un passaggio che Bates usava per lasciare la sua casa ed evitare i giornalisti e simili, prima che diventasse un recluso. Io ho la chiave di questo passaggio.}{C'è un passaggio che Bates usava per lasciare la sua casa ed evitare i giornalisti e simili, prima che diventasse un recluso. Io ho la chiave di questo passaggio.}{}{}{}{ }
+{271}{Continuate.}{}{5}{}{280}{ }
+{280}{Il problema è che il passaggio è bloccato da diverse porte chiuse a chiave. Alcune sono persino trappolate. Ho bisogno di qualcuno che affronti questo difficile compito per me.}{Il problema è che il passaggio è bloccato da diverse porte chiuse a chiave. Alcune sono persino trappolate. Ho bisogno di qualcuno che affronti questo difficile compito per me.}{}{}{}{ }
+{281}{Dove si trova questo passaggio?}{}{5}{}{290}{ }
+{282}{Mi sembra troppo difficile per me. Prenderò l'incarico del sabotatore. [Verità]}{}{5}{}{210}{qu1041 2, lf2 1, qu1040 6 }
+{283}{Mi sembra troppo difficile per me. Prenderò l'incarico del sabotatore. [Mentire]}{}{5}{}{210}{lf2 1 }
+{289}{Dovrò pensarci su. Buona giornata.}{}{5}{}{0}{ }
+{290}{L'ingresso al passaggio per la casa di Bates è nascosto nella cripta dei Bates al centro del cimitero di Tarant. Voglio che mi portiate qualsiasi prova incriminante troviate.}{L'ingresso al passaggio per la casa di Bates è nascosto nella cripta dei Bates al centro del cimitero di Tarant. Voglio che mi portiate qualsiasi prova incriminante troviate.}{}{}{}{ }
+{291}{Lo farò. [Menzogna]}{}{5}{}{310}{lf2 1 }
+{292}{Lo farò. [Verità]}{}{5}{}{310}{qu1039 2, lf2 1 }
+{293}{Che cosa intendete per prove incriminanti?}{}{5}{}{300}{ }
+{294}{Oh, intende forse il suo diario personale? [Gli mostri il diario.]}{}{5}{in 5202, qb1039 1}{490}{ }
+{299}{Dovrò pensarci su. Buona giornata.}{}{5}{}{0}{ }
+{300}{Un diario, un appunto, qualsiasi cosa che dimostri che non ha inventato lui il motore a vapore. Ah! Già assaporo le lacrime della sua disfatta!}{Un diario, un appunto, qualsiasi cosa che dimostri che non ha inventato lui il motore a vapore. Ah! Già assaporo le lacrime della sua disfatta!}{}{}{}{ }
+{301}{Lo farò. [Menzogna]}{}{5}{}{310}{lf2 1 }
+{302}{Lo farò. [Verità]}{}{5}{}{310}{qu1039 2, lf2 1 }
+{303}{Diario? Il suo diario personale? Guarda caso ce l'ho proprio qui.}{}{5}{in 5202, qb1039 1}{490}{ }
+{309}{Dovrò pensarci su. Buona giornata.}{}{5}{}{312}{re -10 }
+{310}{Eccellente! Ecco una chiave che si dice apra la porta del mausoleo. Non l'ho provata di persona, capirete, tra trappole e quant'altro.}{Eccellente! Ecco una chiave che si dice apra la porta del mausoleo. Non l'ho provata di persona, capirete, tra trappole e quant'altro.}{}{}{}{in -4401 }
+{311}{Tornerò quando il lavoro sarà concluso.}{}{5}{}{680}{ }
+{312}{No! Non potete rifiutarvi proprio adesso! Pretendo soddisfazione! Dovete farlo per me: Gilbert Bates deve pagare per la mia miseria!}{No! Non potete rifiutarvi proprio adesso! Pretendo soddisfazione! Dovete farlo per me: Gilbert Bates deve pagare per la mia miseria!}{}{}{}{ }
+{320}{Va bene, va bene. Lo farò. [Mentire]}{}{5}{}{310}{lf2 1 }
+{321}{Va bene, va bene. Lo farò. [Verità]}{}{5}{}{310}{qu1039 2, lf2 1 }
+{322}{Siete un uomo malato, malatissimo. Dovrò liberarvi dalle vostre sofferenze.}{}{5}{}{0}{fl 660 ,co}
+{330}{Oh, cielo. Mi sembrate un po' più ottusi del solito stupido con cui ho a che fare. Anche se non di molto.}{Oh, cielo. Mi sembrate un po' più ottusi del solito stupido con cui ho a che fare. Anche se non di molto.}{}{}{}{ }
+{331}{Io serve parlare Bates.}{}{-4}{gf1009 0}{340}{ }
+{332}{Eh?}{}{-4}{}{340}{ }
+{339}{Io vado?}{}{-4}{}{0}{ }
+{340}{Hmm. Ci vorrà una considerevole dose di intelletto per trasmettere i miei complessi pensieri a un individuo come voi. Per vostra fortuna, sono più che all'altezza del compito.}{Hmm. Ci vorrà una considerevole dose di intelletto per trasmettere i miei complessi pensieri a un individuo come voi. Per vostra fortuna, sono più che all'altezza del compito.}{}{}{}{ }
+{341}{Serve parlare con Bates? Aiuto?}{}{-4}{gf1009 0}{350}{ }
+{343}{Tu stupido come me. Bates intelligente.}{}{-4}{}{423}{ }
+{349}{E:}{}{-4}{}{0}{ }
+{350}{Potrò procurarvi l'ingresso nella tutt'altro che umile dimora di Bates, ma prima dovrete svolgere un piccolo incarico per me.}{Potrò procurarvi l'ingresso nella tutt'altro che umile dimora di Bates, ma prima dovrete svolgere un piccolo incarico per me.}{}{}{}{ }
+{351}{Tu aiuti? Bates parla?}{}{-4}{gf1009 0}{360}{ }
+{353}{Stupido uomo brutto e buffo. Bates intelligente.}{}{-4}{}{430}{ }
+{359}{c'ao.}{}{-4}{}{0}{ }
+{360}{Se distruggete il nuovo motore a vapore prototipo di Bates, vi farò entrare.}{Se distruggete il nuovo motore a vapore prototipo di Bates, vi farò entrare.}{}{}{}{ }
+{361}{Serve parlare con Bates? Aiuto?}{}{-4}{gf1009 0}{370}{ }
+{369}{ciao.}{}{-4}{}{0}{ }
+{370}{FAI SALTARE MACCHINA, IO FA ENTRARE TE!}{FAI SALTARE MACCHINA, IO FA ENTRARE TE!}{}{}{}{qu1041 1, lf2 1 }
+{371}{Va bene. [Mentire]}{}{-4}{gf1019 0}{380}{lf2 1}
+{372}{Va bene. [Verità]}{}{-4}{gf1019 0}{380}{qu1041 2, lf2 1, qu1040 6}
+{373}{Io fatto.}{}{-4}{gf1019 1}{440}{ }
+{378}{Tu stupido scemo. Bates intelligente.}{}{-4}{}{0}{fl 660 ,co}
+{379}{E:}{}{-4}{}{0}{ }
+{380}{Ecco dina... bastone che fa bum. Metti in macchina nella fabbrica di Bates, ehm, posto con tante macchine. La fabbrica si trova all'estremità di Vicolo delle Dieci Mani, per la precisione.}{Ecco dina... bastone che fa bum. Metti in macchina nella fabbrica di Bates, ehm, posto con tante macchine. La fabbrica si trova all'estremità di Vicolo delle Dieci Mani, per la precisione.}{}{}{}{in -5668 }
+{381}{oofah.}{}{-4}{}{0}{ }
+{390}{Siete un uomo coraggioso a scambiare battute di spirito con un gigante della mente come me. In cosa posso aiutarvi?}{Siete una donna coraggiosa a scambiare battute di spirito con un gigante della mente come me.}{}{}{}{ }
+{391}{Vorrei parlarvi di un paio di questioni, se posso.}{}{5}{}{30}{ }
+{392}{Voi siete Cedric Appleby, dico bene?}{}{5}{}{80}{ }
+{393}{Il vuoto tra le vostre orecchie risucchia la vita degli altri, no?}{}{5}{}{0}{fl 660 ,co}
+{395}{Non apprezzo i vostri goffi tentativi di fare spirito, sono ben al di sotto del mio livello.}{Non apprezzo i vostri goffi tentativi di fare spirito, sono ben al di sotto del mio livello.}{}{}{}{ }
+{396}{Le mie scuse, signore. Con chi ho il piacere di parlare?}{}{5}{me0}{60}{ }
+{397}{Le mie scuse, signore. Vorrei farvi una domanda o due.}{}{5}{me1}{70}{ }
+{398}{Che ne dite di una bella pedata in testa? È al di sotto della vostra dignità?}{}{5}{}{0}{fl 660 ,co}
+{399}{E:}{}{5}{}{0}{ }
+{400}{E cosa avete nello specifico da condividere con me riguardo a tale accordo?}{E cosa avete nello specifico da condividere con me riguardo a tale accordo?}{}{}{}{ }
+{401}{Ho distrutto il prototipo per voi.}{}{5}{gf1019 1, qb1041 2}{440}{qu1041 4 }
+{402}{Non ho ancora distrutto il prototipo.}{}{5}{gf1019 0}{460}{ }
+{403}{Non ho ancora trovato alcuna prova schiacciante.}{}{5}{ni 5202, qu1039 2}{460}{ }
+{404}{Potete farmi entrare nella casa di Bates, ora?}{}{5}{lf4 0, qu1041 4}{450}{ }
+{405}{Ho trovato qualcosa che vi interesserà moltissimo.}{}{5}{in 5202, lf5 0}{485}{ }
+{406}{Sono pronto a vendervi il diario di Bates.}{}{5}{in 5202, lf5 1}{490}{ }
+{414}{Niente al momento.}{}{5}{}{0}{ }
+{415}{Se non sapessi che è fuori dalla vostra portata, potrei pensare che stiate cercando di provocarmi. Ovviamente non sono Bates, sciocco che non siete altro. Bates è a malapena più intelligente di voi, mentre io possiedo una delle menti più grandi della nostra epoca.}{Se non sapessi che è fuori dalla vostra portata, potrei pensare che stiate cercando di provocarmi. Ovviamente non sono Bates, sciocco che non siete altro.}{}{}{}{ }
+{417}{lavoro? Entra casa Bate?}{}{-4}{qu1041 0}{350}{ }
+{418}{Macchina fa boom.}{}{-4}{gf1019 1, qb1041 3}{440}{qu1041 4 }
+{419}{Bates furbo. Tu stupido?}{}{-4}{}{423}{ }
+{420}{Tu vuoi comprare libro?}{}{-4}{in 5202}{535}{ }
+{422}{Tuttidue.}{}{-4}{}{0}{ }
+{423}{Urrrgh. È molto... umoristico. Meno male che sono troppo sofisticato per lasciarmi intimidire dai vostri commenti insulsi. Voi la vedete al rovescio, sempliciotto. Appleby intelligente, Bates stupido.}{Urrrgh. È molto... umoristico. Meno male che sono troppo sofisticato per lasciarmi intimidire dai vostri commenti insulsi. Voi la vedete al rovescio, sempliciotto. Appleby intelligente, Bates stupido.}{}{}{}{ }
+{424}{Ahah. Bates fa rumore buffo.}{}{-4}{}{430}{ }
+{426}{lavoro? Entra casa Bate?}{}{-4}{qu1041 0}{350}{ }
+{429}{ciao.}{}{-4}{}{0}{ }
+{430}{No. Ancora una volta, io sono APPLEBY. Non sono una persona da prendere alla leggera. Sono una persona rispettabile. Capisco che la vostra limitata intelligenza trovi la cosa divertente, ma io sono al di sopra di simili futili emozioni.}{No. Ancora una volta, io sono APPLEBY. Non sono una persona da prendere alla leggera. Sono una persona rispettabile. Capisco che la vostra limitata intelligenza trovi la cosa divertente, ma io sono al di sopra di simili futili emozioni.}{}{}{}{ }
+{431}{A me piace Bates. Lui tipo più furbo di mondo.}{}{-4}{}{434}{ }
+{433}{ciao.}{}{-4}{}{0}{ }
+{434}{SE DICI UN'ALTRA PAROLA SU BATES TI UCCID- no. Macerò la mia dignità. Sei un uomo semplice. Non posso ridurmi al tuo livello. È al di sotto di me.}{SE DICI UN'ALTRA PAROLA SU BATES TI UCCID- no. Macerò la mia dignità. Sei una donna semplice. Non posso ridurmi al tuo livello. È al di sotto di me.}{}{}{}{ }
+{435}{Bates Bates Bates Bates Bates Bates Bates Bates. Ih ih.}{}{-4}{}{0}{fl 436 ,co}
+{436}{AAAAAAAHHHHHHHH! MUORI, MISERABILE IGNORANTE!}{AAAAAAAHHHHHHHH! MUORI, MISERABILE IGNORANTE!}{}{}{}{ }
+{437}{Sarebbe il... ehr... settore dei prototipi, corretto?}{Sarebbe il... ehr... settore dei prototipi, corretto?}{}{}{}{ }
+{438}{Y:}{}{5}{}{440}{qu1041 4 }
+{440}{Ih ih ih. Dovrete perdonare la mia risatina, questo è un dolce momento per me. 300 monete d'oro per voi, la soddisfazione per me.}{Ih ih ih. Dovrete perdonare la mia risatina, questo è un dolce momento per me. 300 monete d'oro per voi, la soddisfazione per me.}{}{}{}{$$300 }
+{441}{Ora che ho fatto il vostro lavoro, potete farmi entrare a casa di Bates?}{}{5}{lf3 0, in -2805}{450}{ }
+{442}{Adesso mi farete entrare in casa di Bates?}{}{5}{lf3 1, in  -2805}{450}{ }
+{443}{Io in casa di Bates?}{}{-4}{in -2805}{450}{ }
+{444}{Io in casa di Bates?}{}{-4}{ni -2805}{661}{ }
+{445}{Ora che ho fatto il vostro lavoro, potete farmi entrare a casa di Bates?}{1}{5}{lf3 0, ni -2805}{661}{ }
+{446}{Adesso mi farete entrare in casa di Bates?}{1}{5}{lf3 1, ni -2805}{661}{ }
+{447}{Ora che ho fatto il vostro lavoro, potete farmi entrare a casa di Bates?}{0}{5}{lf3 0, ni -2818}{661}{ }
+{448}{Adesso mi farete entrare in casa di Bates?}{0}{5}{lf3 1, ni -2818}{661}{ }
+{449}{Grazie, buona giornata.}{}{5}{}{0}{ }
+{450}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore. Dite alle guardie all'ingresso che siete il nuovo sostituto.}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore. Dite alle guardie all'ingresso che siete il nuovo sostituto.}{}{}{}{lf4 1 }
+{451}{tappeto?}{1}{-4}{ra-2, ra-5, ra-6 ra-8}{480}{ in -2805 }
+{452}{A:}{0}{5}{ra-2, ra-5, ra-6 ra-8}{470}{lf4 1, in -2818 }
+{453}{A:}{1}{5}{ra-2, ra-5, ra-6 ra-8}{470}{lf4 1, in -2805 }
+{454}{Questi sono abiti umani, non posso indossarli.}{}{5}{ra8}{700}{in -2805 }
+{455}{Questi sono abiti umani, non posso indossarli.}{}{5}{ra-1, ra-3, ra-4, ra-7, ra-8}{700}{in -2805 }
+{456}{tappeto?}{}{-4}{ra8}{480}{in-2822 }
+{457}{tappeto?}{}{-4}{ra-1, ra-3, ra-4, ra-7, ra-8}{480}{in-2823 }
+{458}{tappeto?}{0}{-4}{ra-2, ra-5, ra-6 ra-8}{480}{ in -2818 }
+{460}{Beh, allora perché mi disturbate? Il mio tempo è estremamente prezioso.}{Beh, allora perché mi disturbate? Il mio tempo è estremamente prezioso.}{}{}{}{ }
+{461}{S:}{}{5}{}{0}{ }
+{470}{Quando sarete all'interno del domicilio di Bates, vi sarei eternamente grato se "trovaste" una qualche prova incriminante per aiutarmi a umiliare ed esporre Bates per il fraudolento che è.}{Quando sarete all'interno del domicilio di Bates, vi sarei eternamente grato se "trovaste" una qualche prova incriminante per aiutarmi a umiliare ed esporre Bates per il fraudolento che è.}{}{}{}{qu1039 1 }
+{471}{Consideratelo "trovato". [Verità]}{}{5}{}{0}{qu1039 2 }
+{472}{Consideratelo "trovato". [Menzogna]}{}{5}{}{0}{ }
+{479}{Il furto comune è al di sotto della mia dignità. Preferisco la distruzione. Addio.}{}{5}{}{0}{ }
+{480}{Preso dall'entusiasmo mi ero dimenticato di quanto foste ottuso. METTETEVI DEI VESTITI, ENTRATE DALLA PORTA PRINCIPALE.}{Preso dall'entusiasmo mi ero dimenticato di quanto foste ottuso. METTETEVI DEI VESTITI, ENTRATE DALLA PORTA PRINCIPALE.}{}{}{}{ }
+{481}{ciao.}{}{-4}{}{0}{qu1039 2 }
+{485}{Oh, la cosa si fa molto intrigante. Che cosa avete, di grazia, da suscitare il mio interesse?}{Oh, la cosa si fa molto intrigante. Che cosa avete, di grazia, da suscitare il mio interesse?}{}{}{}{ }
+{486}{Ho il diario di Bates. Racconta della sua vita tra i nani.}{}{5}{}{490}{ }
+{490}{Il mio giorno è finalmente arrivato! Vendicato alla fine! Datemi il libro, vi prego.}{Il mio giorno è finalmente arrivato! Vendicato alla fine! Datemi il libro, vi prego.}{}{}{}{ }
+{491}{Non così in fretta. Questa vale un bel po' di monete.}{}{5}{qa1039 1, gf2706 1}{500}{ }
+{492}{Devo prima leggerlo. Ve lo riporterò quando avrò finito.}{}{5}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{493}{Un oggetto del genere non si ottiene a buon mercato, amico mio.}{}{5}{qu1039 0, gf2706 1}{500}{ }
+{500}{Vi darò 500 monete per il diario. Vi prego, consegnatemelo.}{Vi darò 500 monete per il diario. Vi prego, consegnatemelo.}{}{}{}{ }
+{501}{Eccolo qui. [Consegnagli il diario]}{}{5}{}{-15}{$$500, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{502}{Non è un po' poco per il diario personale di Bates?}{}{5}{ha 11}{510}{ }
+{503}{Non è un po' poco per il diario personale di Bates?}{}{5}{ha -10}{525}{ }
+{509}{Questa faccenda non mi convince. Dovrò rifletterci sopra.}{}{5}{}{525}{ }
+{510}{Avete perfettamente ragione. Alzero la mia offerta a 700. Ora datemi quel libro!}{Avete perfettamente ragione. Alzero la mia offerta a 700. Ora datemi quel libro!}{}{}{}{ }
+{511}{Eccolo qui. [Consegnagli il diario]}{}{5}{}{-15}{$$700, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{512}{La vita di un uomo vale molto più di questo.}{}{5}{}{515}{ }
+{514}{Questa faccenda non mi convince. Dovrò rifletterci sopra.}{}{5}{}{515}{ }
+{515}{700 è la mia ultima offerta. Datemelo, o sarò costretto a prenderlo con la forza.}{700 è la mia ultima offerta. Datemelo, o sarò costretto a prenderlo con la forza.}{}{}{}{ }
+{516}{Va bene, va bene. Eccolo qui. [Gli dai il diario]}{}{5}{}{-15}{$$700, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{519}{Questa faccenda non mi convince. Dovrò rifletterci sopra.}{}{5}{}{530}{ }
+{520}{Non vedo l'ora di vendere tutto questo ai giornali! Ah! È scritto tutto qui, di come rubò il motore a quei poveri nani...}{Non vedo l'ora di vendere tutto questo ai giornali! Ah! È scritto tutto qui, di come rubò il motore a quei poveri nani...}{}{}{}{ }
+{521}{Vi lascio alle vostre bave. Buona giornata.}{}{5}{}{0}{ }
+{524}{E:}{}{-4}{}{0}{ }
+{525}{[Comincia a urlarvi contro, perdendo ogni parvenza di autocontrollo che poteva aver avuto.] QUESTA NON È UNA NEGOZIAZIONE! [Si ferma, cercando di controllarsi.] Scusate. Le mie emozioni hanno avuto la meglio su di me per un momento. 500 monete è ciò che riceverete per avermi portato il libro. O posso semplicemente prendervelo.}{[Comincia a urlarvi contro, perdendo ogni parvenza di autocontrollo che poteva aver avuto.] QUESTA NON È UNA NEGOZIAZIONE! [Si ferma, cercando di controllarsi.] Scusate. Le mie emozioni hanno avuto la meglio su di me per un momento. 500 monete è ciò che riceverete per avermi portato il libro. O posso semplicemente prendervelo.}{}{}{}{ }
+{526}{Va bene, va bene. Eccolo qui. [Gli dai il diario]}{}{5}{}{-15}{$$500, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{529}{Vorrei proprio vedervi provare, vecchio. Niente affare.}{}{5}{}{0}{fl 660 ,co}
+{530}{[Comincia a urlarvi contro, perdendo ogni parvenza di autocontrollo che poteva aver avuto.] QUESTA NON È UNA NEGOZIAZIONE! [Si ferma, cercando di controllarsi.] Scusate. Le mie emozioni hanno avuto la meglio su di me per un momento. 700 monete è ciò che riceverete per avermi portato il libro. O posso semplicemente prendervelo.}{[Comincia a urlarvi contro, perdendo ogni parvenza di autocontrollo che poteva aver avuto.] QUESTA NON È UNA NEGOZIAZIONE! [Si ferma, cercando di controllarsi.] Scusate. Le mie emozioni hanno avuto la meglio su di me per un momento. 700 monete è ciò che riceverete per avermi portato il libro. O posso semplicemente prendervelo.}{}{}{}{ }
+{531}{Va bene, va bene. Eccolo qui. [Gli dai il diario]}{}{5}{}{-15}{$$700, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{534}{Vorrei proprio vedervi provare, vecchio. Niente affare.}{}{5}{}{0}{fl 660 ,co}
+{535}{Oh, per tutti gli dèi! Oh, beh, sì, suppongo che potrei darvi, diciamo, 25 monete in cambio.}{Oh, per tutti gli dèi! Oh, beh, sì, suppongo che potrei darvi, diciamo, 25 monete in cambio.}{}{}{}{ }
+{536}{D'accordo!}{}{-4}{}{-15}{$$25, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{537}{Voglio ancora.}{}{-4}{}{540}{ }
+{538}{Prima io deve leggerlo!}{}{-4}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{540}{50 monete. Ora datemelo.}{50 monete. Ora datemelo.}{}{}{}{ }
+{541}{D'accordo!}{}{-4}{}{-15}{$$50, qu1039 4, in 5202, gf2094 1, rp1011, fp }
+{542}{no.}{}{-4}{}{0}{fl 436 ,co}
+{545}{Cosa posso fare per voi oggi, signore?}{Cosa posso fare per voi oggi, signora?}{}{}{}{ }
+{546}{E:}{}{5}{lf2 0}{0}{ }
+{547}{Devo parlarvi di quel... accordo che avevamo.}{}{5}{lf2 1}{550}{ }
+{550}{Non so nulla di alcun accordo con... Io... ehm... ritengo che il signor Bates sia il più grande... uhm... genio. Non vi conosco. Vi prego, andatevene.}{Non so nulla di alcun accordo con... Io... ehm... ritengo che Gilbert Bates sia il più grande... uhm... genio. Non vi conosco. Vi prego, andatevene.}{}{}{}{ }
+{551}{Di cosa state blaterando? Avevamo un accordo d'affari!}{}{5}{}{555}{ }
+{552}{E:}{}{5}{}{0}{ }
+{555}{VI STATE SBAGLIANDO SIGNORE. Salve, Chukka, porgete i miei saluti al signor Bates.}{VI STATE SBAGLIANDO SIGNORA. Salve, Chukka, porgete i miei saluti al signor Bates.}{}{}{}{ }
+{556}{E:}{}{5}{}{0}{ }
+{560}{Ah, che giornata gloriosa! Come state, amico mio?}{Ah, che giornata gloriosa! Come state, amico mio?}{}{}{}{ }
+{561}{Bates è morto.}{}{5}{gf1009 1}{565}{ }
+{564}{Sto bene, grazie.}{}{5}{}{0}{ }
+{565}{Non è meraviglioso? Non solo smascherato e umiliato, ma morto! Oh, fossi stato vivo per vedere questo giorno!}{Non è meraviglioso? Non solo smascherato e umiliato, ma morto! Oh, fossi stato vivo per vedere questo giorno!}{}{}{}{ }
+{566}{Ma a nessuno sembra importare. Pensano ancora che fosse un genio.}{}{5}{}{570}{ }
+{567}{Vi state palesemente divertendo. Vi lascerò in pace ora.}{}{5}{}{0}{ }
+{570}{Potrà sembrare così alla vostra ristretta percezione, ma so che tutti ridono di lui. Proprio come ridevano di me.}{Potrà sembrare così alla vostra ristretta percezione, ma so che tutti ridono di lui. Proprio come ridevano di me.}{}{}{}{ }
+{571}{Ora me ne vado.}{}{5}{}{0}{ }
+{572}{Sento che è ora di porre fine al mio supplizio togliendovi di mezzo.}{}{5}{}{0}{fl 660 ,co}
+{575}{G:}{G:}{}{}{}{ }
+{576}{Avete saputo della morte di Gilbert Bates?}{}{5}{}{580}{ }
+{577}{Bates morto.}{}{-4}{}{580}{ }
+{578}{buh.}{}{-4}{}{0}{ }
+{579}{E:}{}{5}{}{0}{ }
+{580}{Sì. Doveva accadere, prima o poi. Imbroglioni e ciarlatani ricevono sempre quel che si meritano, dico io.}{Sì. Doveva accadere, prima o poi. Imbroglioni e ciarlatani ricevono sempre quel che si meritano, dico io.}{}{}{}{ }
+{581}{Avete qualche incarico da affidarmi?}{}{5}{lf2 0}{596}{ }
+{582}{Mi sono occupato di quel motore prototipo per voi.}{}{5}{gf1019 1, qu1041 2}{616}{qu1041 4 }
+{583}{Non ho ancora distrutto il motore prototipo.}{}{5}{gf1019 0, qu1041 2}{616}{qu1041 6 }
+{584}{Ho una cosetta che potrebbe interessarvi.}{}{5}{in 5202}{485}{ }
+{585}{Non ho ancora recuperato alcuna prova incriminante.}{}{5}{qu1039 2, ni 5202}{460}{ }
+{586}{Conoscevate Gilbert Bates?}{}{5}{lf1 0}{601}{lf1 1 }
+{589}{Hai lavoro?}{}{-4}{lf2 0}{645}{ }
+{590}{Io fatto saltare mac-china.}{}{-4}{gf1019 1, qu1041 2}{650}{qu1041 4 }
+{591}{Tu vuoi questo libro?}{}{-4}{in 5202}{535}{ }
+{593}{Ho ucciso Gilbert Bates.}{}{5}{lf10 0}{630}{ }
+{594}{urf.}{}{-4}{}{0}{ }
+{595}{E:}{}{5}{}{0}{ }
+{596}{Anche se Bates è morto, sembra una vittoria vuota. Deve essere smascherato affinché io possa prendere il mio posto tra i giganti intellettuali della nostra epoca!}{Anche se Bates è morto, sembra una vittoria vuota. Deve essere smascherato affinché io possa prendere il mio posto tra i giganti intellettuali della nostra epoca!}{}{}{}{ }
+{597}{Sembrate un po' turbato dal suo ricordo.}{}{5}{lf1 0}{601}{lf1 1 }
+{598}{Cosa vorresti che facessi?}{}{5}{}{606}{ }
+{600}{E:}{}{5}{}{0}{ }
+{601}{Gilbert Bates era un volgare ladro, niente di più. Lo conoscevo fin dall'infanzia, fino a quando non iniziò a frequentare i nani. Gli hanno dato loro il motore a vapore, ne sono certo! E tutti credono che l'abbia inventato lui!}{Gilbert Bates era un volgare ladro, niente di più. Lo conoscevo fin dall'infanzia, fino a quando non iniziò a frequentare i nani. Gli hanno dato loro il motore a vapore, ne sono certo! E tutti credono che l'abbia inventato lui!}{}{}{}{ }
+{602}{Cosa si può fare, ora che è morto, però?}{}{5}{}{606}{ }
+{603}{E:}{}{5}{}{0}{ }
+{606}{Se riusciste a entrare in casa sua e a recuperare una qualche prova per smascherarlo, vi pagherei generosamente.}{Se riusciste a entrare in casa sua e a recuperare una qualche prova per smascherarlo, vi pagherei generosamente.}{}{}{}{qu1039 1 }
+{607}{Mi sembra ottimo. Ma come faccio ad entrare? Non mi vedono di buon occhio laggiù.}{}{5}{}{611}{ }
+{608}{Non mi interessa. Buona giornata.}{}{5}{}{0}{ }
+{611}{Non ne ho la minima idea. Sono problemi vostri, non miei.}{Non ne ho la minima idea. Sono problemi vostri, non miei.}{}{}{}{ }
+{612}{Ci proverò.}{}{5}{}{0}{lf2 1, qu1039 2 }
+{613}{Lasciamo perdere, allora.}{}{5}{}{0}{ }
+{616}{Non importa, ora che Bates è morto. Quello che mi serve adesso è un modo per infangare la sua memoria.}{Non importa, ora che Bates è morto. Ecco 100 monete. Quello che mi serve adesso è un modo per infangare la sua memoria.}{}{}{}{ }
+{617}{Cosa posso fare per aiutarvi?}{}{5}{}{606}{ }
+{618}{Che mi dite del mio compenso per aver distrutto il motore?}{}{5}{lf7 0}{621}{lf7 1 }
+{620}{Peccato. Buona giornata.}{}{5}{}{0}{ }
+{621}{Ecco 100 monete. Siete disponibile a svolgere un altro incarico per me?}{Ecco 100 monete. Siete disponibile a svolgere un altro incarico per me?}{}{}{}{$$100 }
+{622}{Cosa vorresti che facessi?}{}{5}{}{606}{ }
+{623}{F:}{}{5}{}{0}{ }
+{630}{Cane! Non doveva morire finché non avessi avuto l'occasione di umiliarlo! Mi avete derubato della mia vittoria definitiva!}{Cane! Non doveva morire finché non avessi avuto l'occasione di umiliarlo! Mi avete derubato della mia vittoria definitiva!}{}{}{}{ }
+{631}{Vi ho fatto un favore. Dovreste pagarmi.}{}{5}{}{633}{ }
+{632}{S:}{}{5}{}{0}{ }
+{633}{Cosa... cosa volete dire? Non vi pagero per questo.}{Cosa... cosa volete dire? Non vi pagero per questo.}{}{}{}{ }
+{634}{Quello che e successo a lui potrebbe succedere a voi.}{}{5}{}{640}{ }
+{635}{F:}{}{5}{}{0}{ }
+{640}{Questo e un punto eccellente. Ecco 200 monete per voi, signore.}{È un'ottima osservazione. Ecco 200 monete per voi, signora.}{}{}{}{$$200, lf10 1 }
+{641}{C'è altro che volete che faccia?}{}{5}{qu1039 0}{606}{ }
+{644}{A:}{}{5}{}{0}{ }
+{645}{Per voi, mio ottuso amico? Ebbene, se riusciste a trovare dei fogli di carta scritti nella casa di Bates, vi pagherei.}{Per voi, mio ottuso amico? Ebbene, se riusciste a trovare dei fogli di carta scritti nella casa di Bates, vi pagherei.}{}{}{}{ }
+{646}{vabene.}{}{-4}{}{0}{qu1039 2, lf2 1 }
+{647}{no.}{}{-4}{}{0}{ }
+{650}{Sembra piuttosto inutile, ora. Be', fa niente, ecco 50 monete per il disturbo.}{Sembra piuttosto inutile, ora. Be', fa niente, ecco 50 monete per il disturbo.}{}{}{}{$$50 }
+{651}{altro lavoro?}{}{-4}{}{645}{ }
+{652}{compro.}{}{-4}{}{0}{ }
+{660}{Porco ignorante! Pagherai il tuo affronto con la tua vita sfortunata!}{Megera ignorante! Pagherai il tuo affronto con la tua vita sfortunata!}{}{}{}{ }
+{661}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore... mhm, sono certo di aver messo dei vestiti da servitore qui da qualche parte...}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore... mhm, sono certo di aver messo dei vestiti da servitore qui da qualche parte...}{}{}{}{lf4 1 }
+{662}{Abiti da domestico? A quale scopo?}{}{5}{}{665}{ }
+{663}{Abiti da domestico?}{}{-4}{}{665}{ }
+{665}{Avrete potuto usare gli abiti da servo per guadagnare l'ingresso a casa di Bates. Se mai doveste entrare nel domicilio di Bates, vi sarei eternamente grato se "trovaste" una qualche prova incriminante per aiutarmi a umiliare ed esporre Bates per il fraudolento che è.}{Avrete potuto usare gli abiti da servo per guadagnare l'ingresso a casa di Bates. Se mai doveste entrare nel domicilio di Bates, vi sarei eternamente grato se "trovaste" una qualche prova incriminante per aiutarmi a umiliare ed esporre Bates per il fraudolento che è.}{}{}{}{qu1039 1 }
+{666}{Consideratelo "trovato". [Verità]}{}{5}{}{0}{qu1039 2 }
+{667}{Consideratelo "trovato". [Menzogna]}{}{5}{}{0}{ }
+{668}{Se mai cosa? Avevi promesso di farmi entrare, porco!}{}{5}{lf9 0}{670}{ }
+{669}{Il furto comune è al di sotto della mia dignità. Preferisco la distruzione. Addio.}{}{5}{}{0}{ }
+{670}{Beh, ecco, mi spiazzate. Non si dica mai che Cedric Appleby non e un uomo di parola, vi daro 200 monete per i vostri fastidi, dato che non sembro avere gli abiti da servo a portata di mano.}{Beh, ecco, mi spiazzate. Non si dica mai che Cedric Appleby non e un uomo di parola, vi daro 200 monete per i vostri fastidi, dato che non sembro avere gli abiti da servo a portata di mano.}{}{}{}{$$200 }
+{671}{Molto gentile. Tornero con delle prove.}{}{5}{}{0}{qu1039 2 }
+{672}{A:}{}{5}{}{0}{ }
+{673}{Non basta, Cedric. Voglio il mio pagamento nel SANGUE!}{}{5}{}{0}{fl 660 , co}
+{675}{Non desidero conversare con nessuno, men che meno con chi si accompagna a Gilbert Bates.}{Non desidero conversare con nessuno, men che meno con chi si accompagna a Gilbert Bates.}{}{}{}{ }
+{676}{Sì, si. Qualche stolto e entrato di forza in casa sua nel disgraziato tentativo di porre fine alla sua marcia vita. Quel dannato idiota si e fatto spezzare il collo dal domestico di Bates prima di poter colpire.}{Sì, si. Qualche stolto e entrato di forza in casa sua nel disgraziato tentativo di porre fine alla sua marcia vita. Quel dannato idiota si e fatto spezzare il collo dal domestico di Bates prima di poter colpire.}{}{}{}{lf8 1 }
+{677}{Se non volete che muoia, qual è il vostro piano?}{}{5}{}{130}{ }
+{678}{Che sfortuna. Devo congedarmi, signore.}{}{5}{}{0}{ }
+{680}{Oh, e guardatevi dal domestico di Bates. Ha spezzato il collo a quel recente aspirante assassino come fosse un ramoscello, senza fare domande. Una faccenda vergognosa, davvero. Beh, andate pure.}{Oh, e guardatevi dal domestico di Bates. Ha spezzato il collo a quel recente aspirante assassino come fosse un ramoscello, senza fare domande. Una faccenda vergognosa, davvero. Beh, andate pure.}{}{}{}{gf1028 1 }
+{681}{Grazie per questa informazione piuttosto importante. Allora vado.}{}{5}{}{0}{ }
+{690}{Eccome! Eccome! Fatelo pure, ma tornate da me non appena avrete finito, e vi pagherò generosamente.}{Eccome! Eccome! Fatelo pure, ma tornate da me non appena avrete finito, e vi pagherò generosamente.}{}{}{}{ }
+{691}{Per favore, non disturbatemi adesso, sto riflettendo sulle complessità del mio nuovo progetto. È geniale, se è per questo. Buona giornata.}{Per favore, non disturbatemi adesso, sto riflettendo sulle complessità del mio nuovo progetto. È geniale, se è per questo. Buona giornata.}{}{}{}{ }
+{700}{Per favore, scusate il mio passo falso. Eccoli a voi.}{Per favore, scusate il mio passo falso. Eccoli a voi.}{}{}{}{ }
+{701}{A:}{}{5}{ra 8}{470}{in-2822, lf4 1 }
+{702}{A:}{}{5}{ra-8}{470}{in-2823, lf4 1 }
+{710}{Non so cosa possa volere da me un complice del signor Bates; Cedric Appleby è semplicemente un onesto uomo d'affari!}{Non so cosa possa volere da me un complice del signor Bates; Cedric Appleby è semplicemente un onesto uomo d'affari!}{}{}{}{ }
+{711}{Di cosa stai parlando?}{}{5}{qu1041 0, lf15 0}{720}{lf15 1 }
+{712}{Che mi dite dell'accordo d'affari che mi avete offerto?}{}{5}{qa1041 1, qb1041 5, lf15 0}{720}{lf15 1 }
+{719}{Ehm... d'accordo? Buona giornata a voi, signore.}{}{5}{}{0}{lf15 1 }
+{720}{Non ho nulla a che fare con quei sabotatori, ve lo assicuro!}{Non ho nulla a che fare con quei sabotatori, ve lo assicuro!}{}{}{}{ }
+{721}{Chi ha parlato di sabotatori?}{}{5}{}{0}{fl 725}
+{725}{[Improvvisamente diventa molto agitato.] Sabotatori? Non so di cosa stiate parlando. Io... io, ehm, sono un uomo occupato, devo tornare al mio lavoro. Buona giornata.}{[Improvvisamente diventa molto agitato.] Sabotatori? Non so di cosa stiate parlando. Io... io, ehm, sono un uomo occupato, devo tornare al mio lavoro. Buona giornata.}{}{}{}{ }
+{730}{Non desidero conversare con nessuno, men che meno con chi si accompagna a Gilbert Bates.}{Non desidero conversare con nessuno, men che meno con chi si accompagna a Gilbert Bates.}{}{}{}{ }
+{731}{Oh? Immagino che dovrò andare a vendere il diario del signor Bates altrove.}{}{5}{qb1039 3, in5202}{740}{ }
+{732}{Che mi dite dell'accordo d'affari che mi avete offerto?}{}{5}{qa1041 1, qb1041 5, lf15 0}{720}{lf15 1 }
+{733}{Ma io c'ho libro del tizio Bates!}{}{-4}{qb1039 3, in5202}{740}{ }
+{738}{Va bene! Ciao!}{}{-4}{}{0}{ }
+{739}{Capisco. Buona giornata allora, signore.}{}{5}{}{0}{ }
+{740}{[I suoi occhi quasi schizzano fuori dalle orbite.] Cosa?! Devo averlo! Datemelo!!!}{[I suoi occhi quasi schizzano fuori dalle orbite.] Cosa?! Devo averlo! Datemelo!!!}{}{}{}{ }
+{741}{Credevo non voleste conversare con me.}{}{5}{}{750}{ }
+{742}{Non così in fretta. Questa vale un bel po' di monete.}{}{5}{qa1039 1, gf2706 1}{500}{ }
+{743}{Devo prima leggerlo. Ve lo riporterò quando avrò finito.}{}{5}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{744}{Un oggetto del genere non si ottiene a buon mercato, amico mio.}{}{5}{qu1039 0, gf2706 1}{500}{ }
+{745}{Capito!}{}{-4}{qa1039 1, gf2706 1}{535}{ }
+{746}{Tu da me soldi!}{}{-4}{qu1039 0, gf2706 1}{535}{ }
+{747}{Prima io deve leggerlo!}{}{-4}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{750}{Le mie più umili scuse, signore. Mi sono sbagliato. [Comincia a sudare strofinandosi freneticamente le mani.]}{Le mie più umili scuse, signora. Mi sono sbagliato. [Comincia a sudare strofinandosi freneticamente le mani.]}{}{}{}{ }
+{751}{Non così in fretta. Questa vale un bel po' di monete.}{}{5}{qa1039 1, gf2706 1}{500}{ }
+{752}{Devo prima leggerlo. Ve lo riporterò quando avrò finito.}{}{5}{lf5 0, gf2706 0}{0}{lf5 1, fl 690}
+{753}{Un oggetto del genere non si ottiene a buon mercato, amico mio.}{}{5}{qu1039 0, gf2706 1}{500}{ }
+{754}{Non credo proprio. Non penso che mi andiate affatto a genio, signore.}{}{5}{}{525}{re-10 }

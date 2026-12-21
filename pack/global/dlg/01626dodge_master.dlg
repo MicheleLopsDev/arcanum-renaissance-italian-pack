@@ -1,0 +1,374 @@
+{1}{Alt! Non sai che riesco a fiutare la tua presenza, stolto?!}{Alt! Non sai che riesco a fiutare la tua presenza, stolto?!}{}{}{}{re 30 }
+{2}{Ehm, saluti, signore. Posso chiedere chi siete?}{}{5}{lf1 0}{16}{re 30 }
+{3}{Salute, Adkin. Potrei parlarle un momento?}{}{5}{lf1 1}{154}{re 30 }
+{4}{Le ho portato un dono da parte di Lady Druella.}{}{5}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{re +50, lf 14 1 }
+{5}{Ho gli occhi di Sir Garrick Stout!}{}{5}{in 5660, lf 15 0, qu1105 3}{162}{re +50, lf 15 1 }
+{6}{Ho gli occhi di Sir Garrick Stout!}{}{5}{in 5660, lf 15 0, qu1116 3}{257}{re +50, lf 15 1 }
+{7}{Ho migliorato la mia abilità. La prego, mi addestri.}{}{5}{qu1116 4, tr1 2, tr1 -2, sk1 20}{271}{ }
+{8}{Io più bravo ora. Tu addestra me?}{}{-4}{qu1116 4, tr1 2, tr1 -2, sk1 20}{271}{ }
+{9}{Io preso occhi! Io preso occhi!}{}{-4}{in 5660, lf 15 0, qu1105 3}{162}{re +50, lf 15 1 }
+{10}{Io preso occhi! Io preso occhi!}{}{-4}{in 5660, lf 15 0, qu1116 3}{257}{re +50, lf 15 1 }
+{11}{Uh... sì... Io chiedere a te qualcosina?}{}{-4}{lf1 1}{154}{re 30 }
+{12}{Uh... Io puzzare?}{}{-4}{lf1 0}{16}{re 30 }
+{13}{Io ha bella bottiglia da signora gentile.}{}{-4}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{re +50, lf 14 1 }
+{15}{E:}{}{1}{}{0}{ }
+{16}{Hai davvero pensato di potermi cogliere di sprovvista, non è vero? Chi ti manda?!}{Hai davvero pensato di potermi cogliere di sprovvista, non è vero? Chi ti manda?!}{}{}{}{ }
+{17}{Non le voglio alcun male. Potrebbe dirmi il suo nome, signore?}{}{5}{}{21}{ }
+{19}{Io no mandato... uh... come chiama tu?}{}{-4}{}{21}{ }
+{20}{E:}{}{1}{}{0}{ }
+{21}{Nomi... nomi... che importanza hanno? Sono solo uno strumento che i nostri nemici usano per distruggerci! Qual è il nome che sarà la tua rovina?}{Nomi... nomi... che importanza hanno? Sono solo uno strumento che i nostri nemici usano per distruggerci! Qual è il nome che sarà la tua rovina?}{}{}{}{ }
+{22}{Ehm, sì... mi chiamo @pcname@. Posso chiedere il vostro?}{}{5}{}{26}{ }
+{23}{Il mio nome è tanto insignificante quanto il tuo.}{}{5}{}{0}{ }
+{24}{Urgh?}{}{-4}{}{103}{ }
+{25}{E:}{}{1}{}{0}{ }
+{26}{Perché sei venuto a disturbare un vecchio cieco, @pcname@? Ti ha mandato lui a finire il lavoro? Ti ha mandato?!}{Perché sei venuto a disturbare un vecchio cieco, @pcname@? Ti ha mandato lui a finire il lavoro? Ti ha mandato?!}{}{}{}{ }
+{27}{Non so di cosa stia parlando. Nessuno mi ha mandato.}{}{5}{}{46}{ }
+{29}{Senta, tutto ciò che le ho chiesto è il suo nome! Mi sta mettendo alla prova...}{}{5}{}{33}{ }
+{30}{Io no capisce.}{}{-4}{}{46}{ }
+{31}{Tu fare me arrabbiato... no rispondere a cosa io chiedere!}{}{-4}{}{33}{ }
+{32}{È giunto il momento che ti dia una lezione...}{È giunto il momento che ti dia una lezione...}{}{}{}{re -15 }
+{33}{Allora sparisci dalla mia vista! Non ho bisogno di imbecilli che fissano la maschera grottesca che un tempo mi dava la vista. Non disturbarmi ulteriormente!}{Allora sparisci dalla mia vista! Non ho bisogno di imbecilli che fissano la maschera grottesca che un tempo mi dava la vista. Non disturbarmi ulteriormente!}{}{}{}{ }
+{35}{Chi è che sta cercando di farti del male?}{}{5}{}{46}{ }
+{36}{Non so che farmene di un folle vaneggiante! Me ne vado!}{}{5}{}{40}{ }
+{37}{Servire aiuto? Chiamare cattivo per legare uomo?}{}{-4}{}{46}{ }
+{38}{Chi fare male a te?}{}{-4}{}{46}{ }
+{39}{Tu matto! Io andare via!}{}{-4}{}{40}{ }
+{40}{Aspetta un momento! Bada bene... se dovessi rivelare il nostro incontro qui, troveresti il tuo nome sulla lista di morte di quel malvagio, accanto al mio. [Ride in modo maniacale.] Malvagio. MALVAGIO! Ladro della vista! Distruttore degli innocenti!}{Aspetta un momento! Bada bene... se dovessi rivelare il nostro incontro qui, troveresti il tuo nome sulla lista di morte di quel malvagio, accanto al mio. [Ride in modo maniacale.] Malvagio. MALVAGIO! Ladro della vista! Distruttore degli innocenti!}{}{}{}{ }
+{41}{Credo che lei sia rimasto qui fuori da solo per fin troppo tempo.}{}{5}{}{0}{ }
+{42}{Cieco o no... siete semplicemente troppo fastidioso per essere lasciato in vita!}{}{5}{}{}{co, fl 32}
+{44}{Tu ragazzo pazzo! Io andare via ora.}{}{-4}{}{0}{ }
+{45}{Io muore?!? No! TU MUORI!}{}{-4}{}{}{co, fl 32}
+{46}{Non mi ha mai trovato, sai... e mai ci riuscirà! Non me! Il Maestro della Schivata è troppo scaltro per gente come Stout! ...mai, mai, mai...}{Non mi ha mai trovato, sai... e mai ci riuscirà! Non me! Il Maestro della Schivata è troppo scaltro per gente come Stout! ...mai, mai, mai...}{}{}{}{ }
+{47}{Tu sei Adkin Chambers... il Maestro della schivata?}{}{5}{tr1 2, tr1 -2}{64}{lf1 1 }
+{48}{Maestro della Schivata? Lei è il Maestro della Schivata?!?}{}{5}{tr1 -1}{55}{ }
+{49}{Tu sei un Maestro? Ah ah ah... raccontane un'altra, storpio.}{}{5}{tr1 -1}{55}{ }
+{50}{Tu Maestro doge? A'ken Chabers? Io cercare te!}{}{-4}{tr1 2, tr1 -2}{64}{lf1 1 }
+{53}{Ah ah ah... Uomo cieco fa ridere! Chi essere tu davveeero?}{}{-4}{tr1 -1}{55}{ }
+{54}{E:}{}{1}{}{0}{ }
+{55}{Non sai con chi stai parlando, stolto? Sono Adkin Chambers... Maestro della Schivata!}{Non sai con chi stai parlando, stolto? Sono Adkin Chambers... Maestro della Schivata!}{}{}{}{lf1 1, gf2280 1 }
+{56}{Se lei è il "Maestro"... perché non mi addestra?}{}{5}{}{81}{ }
+{57}{Il Maestro della schivata è un vecchio cieco pazzo... Dimostralo!}{}{5}{}{}{co, fl 32}
+{58}{Posso farle una domanda, signor Chambers?}{}{5}{}{139}{ }
+{60}{Tu Mastru eh? Se vero, allora tu addestrare @pcname@!}{}{-4}{}{81}{ }
+{61}{Ok buffo uomo schivatore... tu tanto bravo... schiva QUESTO!}{}{-4}{}{}{co, fl 32}
+{62}{Io chiede qualcosa?}{}{-4}{}{139}{ }
+{63}{E:}{}{1}{}{0}{ }
+{64}{Chi te lo ha detto?! Cosa ne sai? Pensavo che non sapessi nulla... e ora hai il mio nome... Bugiardo! Sono ancora il migliore... non mi ucciderai!}{Chi te lo ha detto?! Cosa ne sai? Pensavo che non sapessi nulla... e ora hai il mio nome... Bugiardo! Sono ancora il migliore... non mi ucciderai!}{}{}{}{ }
+{65}{La sto cercando, ma solo per l'addestramento, per nessun altro scopo.}{}{5}{tr1 2, tr1 -2}{69}{ }
+{67}{Io no mente! Io vuole solo addestrare. Tu fai?}{}{-4}{tr1 2, tr1 -2}{69}{ }
+{68}{E:}{}{1}{}{0}{ }
+{69}{Menti! Ti ha mandato lui a finirmi! Non è vero!?! Non gli bastava avermi rubato Druella, vero!?! Né avermi accecato e lasciato a morire?}{Menti! Ti ha mandato lui a finirmi! Non è vero!?! Non gli bastava avermi rubato Druella, vero!?! Né avermi accecato e lasciato a morire?}{}{}{}{ }
+{70}{No, signore. Sono venuto solo in cerca della vostra saggezza come istruttore.}{}{5}{}{75}{ }
+{73}{Io vuole solo addestramento!}{}{-4}{}{75}{ }
+{74}{E:}{}{1}{}{0}{ }
+{75}{Ti aspetti che creda che tu abbia cercato un vecchio cieco per completare il tuo addestramento da Maestro della schivata? Che sciocco devi credermi!}{Ti aspetti che creda che tu abbia cercato un vecchio cieco per completare il tuo addestramento da Maestro della schivata? Che sciocco devi credermi!}{}{}{}{ }
+{76}{È la verità, signore. Non c'è altra ragione, a parte l'addestramento.}{}{5}{}{81}{ }
+{79}{Uomo cieco ancora addestrare? O troppo difficile?}{}{-4}{}{81}{ }
+{80}{E:}{}{1}{}{0}{ }
+{81}{[Sarcasticamente] Come farò a verificare il tuo livello di saggezza nell'arte della schivata? Se sei veramente esperto, sarai in grado di anticipare QUESTO... [allunga improvvisamente il braccio per colpirti...]}{[Sarcasticamente] Come farò a verificare il tuo livello di saggezza nell'arte della schivata? Se sei veramente esperto, sarai in grado di anticipare QUESTO... [allunga improvvisamente il braccio per colpirti...]}{}{}{}{ }
+{82}{Cosa diavolo? [Schiva]}{}{5}{tr1 2, tr1 -2, sk1 20}{179}{ }
+{83}{Cosa diavolo? [Schiva]}{}{5}{tr1 2, tr1 -2, sk1 -19}{191}{ }
+{84}{Cosa diavolo? [Schiva]}{}{5}{tr1 1, tr1 -1}{186}{ }
+{85}{Ehi! Vecchio pazzo! [Schiva]}{}{5}{tr1 -1}{186}{ }
+{86}{Urgh? [Schiva]}{}{-4}{tr1 2, tr1 -2, sk1 20}{179}{ }
+{87}{Urgh? [Schiva]}{}{-4}{tr1 2, tr1 -2, sk1 -19}{191}{ }
+{88}{Urgh? [Schiva]}{}{-4}{tr1 1, tr1 -1}{186}{ }
+{89}{Ehi! Tu essere pazzo! [Schiva]}{}{-4}{tr1 -1}{186}{ }
+{90}{Ah! Bene! Ti "crederò". Se è davvero l'addestramento da Maestro ciò che cerchi, ho un incarico che devi portare a termine prima che ti riveli i miei segreti.}{Ah! Bene! Ti "crederò". Se è davvero l'addestramento da Maestro ciò che cerchi, ho un incarico che devi portare a termine prima che ti riveli i miei segreti.}{}{}{}{ }
+{91}{Qualsiasi cosa, Maestro.}{}{5}{}{96}{ }
+{92}{Cosa devo fare per dimostrare la mia abilità?}{}{5}{}{96}{ }
+{94}{Cosa io fa?}{}{-4}{}{96}{ }
+{95}{E:}{}{1}{}{0}{ }
+{96}{Morte! Voglio la morte! Uccidi Sir Garrick Stout, il Maestro di Mischia! Ah ah! Ecco! Dimostra che non è il tuo maestro, e allora ti ricompenserò con l'addestramento!}{Morte! Voglio la morte! Uccidi Sir Garrick Stout, il Maestro di Mischia! Ah ah! Ecco! Dimostra che non è il tuo maestro, e allora ti ricompenserò con l'addestramento!}{}{}{}{qu1105 1 }
+{97}{Vuoi che uccida il Maestro del combattimento ravvicinato? Ma perché?}{}{5}{gf2291 0}{107}{ }
+{98}{A quale scopo servirebbe la sua morte?}{}{5}{gf2291 0}{107}{ }
+{99}{Ho già ucciso quello stolto arrogante.}{}{5}{gf2291  1}{336}{ }
+{100}{Perché io uccidere Mastru maylay?}{}{-4}{gf2291 0}{107}{ }
+{101}{Cosa lui fatto a te?}{}{-4}{gf2291 0}{107}{ }
+{102}{Io già ucciso uomo cattivo.}{}{-4}{gf2291  1}{336}{ }
+{103}{Ah! Vedo che ha mandato un idiota a portare a termine il suo incarico. Non poteva trovare di meglio?! Ti ho chiesto il tuo nome, stolto!}{Ah! Vedo che ha mandato un idiota a portare a termine il suo incarico. Non poteva trovare di meglio?! Ti ho chiesto il tuo nome, stolto!}{}{}{}{ }
+{104}{Oh... @pcname@. Quello mio nome.}{}{-4}{}{26}{ }
+{105}{Io no idiota! Cuello fa me arrabbiare! Ora io prende te!}{}{-4}{}{}{co, fl 32}
+{106}{E:}{}{-4}{}{0}{ }
+{107}{Perché dovrebbe morire? PERCHÉ DOVREBBE MORIRE?!? Per aver distrutto la mia vita e avermi accecato, sciocco! Druella era mia! Mia, dico io! Lui lo sapeva, sapeva che mi amava... Ecco perché la voleva per sé!}{Perché dovrebbe morire? PERCHÉ DOVREBBE MORIRE?!? Per aver distrutto la mia vita e avermi accecato, sciocco! Druella era mia! Mia, dico io! Lui lo sapeva, sapeva che mi amava... Ecco perché la voleva per sé!}{}{}{}{ }
+{108}{L'ha accecata per una donna?}{}{5}{}{112}{ }
+{110}{Tu lottare per ragazza?}{}{-4}{}{112}{ }
+{111}{E:}{}{1}{}{0}{ }
+{112}{Io e lui eravamo sempre stati in disaccordo. Ma poi mi sfidò a duello per la sua mano. Ero furioso! Quel maiale pomposo! Ero orgoglioso, così accettai, nonostante le sue proteste... Ben poco sapevo di quanto fosse diventato ossessionato da Druella...}{Io e lui eravamo sempre stati in disaccordo. Ma poi mi sfidò a duello per la sua mano. Ero furioso! Quel maiale pomposo! Ero orgoglioso, così accettai, nonostante le sue proteste... Ben poco sapevo di quanto fosse diventato ossessionato da Druella...}{}{}{}{ }
+{113}{Com'è possibile che l'abbia accecata, ma non uccisa?}{}{5}{}{118}{ }
+{116}{Lui accecato te durante budello? Quello no sembra giusto.}{}{-4}{}{118}{ }
+{117}{E:}{}{1}{}{0}{ }
+{118}{Feci un errore di calcolo, e lui mi ebbe in pugno. Mi arresi, ma lui continuò a infierire... tentò di costringermi a decantare la sua prodezza come combattente. Quando rifiutai, mi disse che si sarebbe assicurato che non mi ritenessi mai più suo pari. Poi mi accecò con la spada. L'ultimo suono che udii mentre il dolore mi toglieva i sensi fu l'urlo di Druella.}{Feci un errore di calcolo, e lui mi ebbe in pugno. Mi arresi, ma lui continuò a infierire... tentò di costringermi a decantare la sua prodezza come combattente. Quando rifiutai, mi disse che si sarebbe assicurato che non mi ritenessi mai più suo pari. Poi mi accecò con la spada. L'ultimo suono che udii mentre il dolore mi toglieva i sensi fu l'urlo di Druella.}{}{}{}{ }
+{119}{Cosa accadde allora?}{}{5}{}{124}{ }
+{120}{Cercherò vendetta per lei! Cosa dovrò portarle come prova?}{}{5}{}{134}{qu1105 2 }
+{121}{E allora?}{}{-4}{}{124}{ }
+{122}{Io prende lui per te!}{}{-4}{}{134}{qu1105 2 }
+{124}{Mentre guarivo in un'infermeria, sfigurato e cieco, il mio odio per Stout è cresciuto fino a diventare una sete inestinguibile. Consuma ogni mio momento di veglia. Voi siete lo strumento che mi è stato inviato. Sarete i miei occhi!}{Mentre guarivo in un'infermeria, sfigurato e cieco, il mio odio per Stout è cresciuto fino a diventare una sete inestinguibile. Consuma ogni mio momento di veglia. Voi siete lo strumento che mi è stato inviato. Sarete i miei occhi!}{}{}{}{ }
+{125}{Cercherò vendetta in suo nome!}{}{5}{}{134}{qu1105 2 }
+{126}{Io prende lui per te!}{}{-4}{}{134}{qu1105 2 }
+{127}{È un avversario formidabile. Dovrò pensarci su...}{}{5}{}{0}{ }
+{128}{Lui uomo grosso. Io no sicuro... Io torna.}{}{-4}{}{0}{ }
+{129}{Ho sentito vociferare che Druella sia sfuggita alle sue grinfie. È l'unico pensiero lieto che esista nella mia vita. Forse la incontrerai nei tuoi viaggi. Gradirei notizie su di lei, se ne dovessi avere. [Torna improvvisamente alla sua ossessione...] Pagherà finalmente per aver distrutto la nostra vita, Druella, amore mio. Pagherà finalmente!!! ...VA'! Annienta il demone noto come Garrick Stout e riportami i suoi occhi!!!}{Ho sentito vociferare che Druella sia sfuggita alle sue grinfie. È l'unico pensiero lieto che esista nella mia vita. Forse la incontrerai nei tuoi viaggi. Gradirei notizie su di lei, se ne dovessi avere. [Torna improvvisamente alla sua ossessione...] Pagherà finalmente per aver distrutto la nostra vita, Druella, amore mio. Pagherà finalmente!!! ...VA'! Annienta il demone noto come Garrick Stout e riportami i suoi occhi!!!}{}{}{}{ }
+{130}{Me ne vado!}{}{5}{}{0}{ }
+{131}{Lo farò! Ho una domanda prima di andarmene...}{}{5}{}{139}{ }
+{132}{Io prende lui!}{}{-4}{}{0}{ }
+{133}{Sì! Ma io chiedere ancora prima...}{}{-4}{}{139}{ }
+{134}{[Ridacchiando diabolicamente] Portami i suoi occhi. Quella sarà prova sufficiente che è morto.}{[Ridacchiando diabolicamente] Portami i suoi occhi. Quella sarà prova sufficiente che è morto.}{}{}{}{ }
+{135}{Considerali tuoi. Se posso chiedere, cos'è successo a Druella?}{}{5}{}{129}{ }
+{137}{Io va a prenderli! Cosa successo a ragazza?}{}{-4}{}{129}{ }
+{138}{E:}{}{1}{}{0}{ }
+{139}{Che c'è?}{Che c'è?}{}{}{}{ }
+{140}{Mi addestrerete come Maestro della schivata?}{}{5}{qb 1105 0, qb 1116 0}{75}{ }
+{143}{Ucciderò Stout per lei.}{}{5}{qu1105 1}{134}{qu1105 2 }
+{144}{Ho gli occhi del suo nemico!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
+{145}{Le ho portato un dono da parte di Lady Druella.}{}{5}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{ }
+{146}{Io ha qualcosa per te... da tua Dama!}{}{-4}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{ }
+{147}{Insegnare a me mast'ro schivata?}{}{-4}{qb 1105 0, qb 1116 0}{75}{ }
+{149}{Io prende Stout per te!}{}{-4}{qu1105 1}{134}{qu1105 2 }
+{150}{Io preso occhi! Io preso occhi!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
+{151}{E:}{}{1}{}{0}{ }
+{152}{Non ho ancora preso gli occhi di Stout.}{}{5}{qu1105 2, ni5660}{157}{ }
+{153}{Io no preso occhi ancora.}{}{-4}{qu1105 2, ni5660}{157}{ }
+{154}{Oh, sei tu @pcname@. Pensavo di aver riconosciuto la tua puzza!}{Oh, sei tu @pcname@. Pensavo di aver riconosciuto il tuo profumo!}{}{}{}{ }
+{155}{Ho una domanda...}{}{5}{}{139}{ }
+{156}{Io chiede?}{}{-4}{}{139}{ }
+{157}{Allora perché sei qui!?! Non ho nulla per te finché Stout non sarà morto! UCCIDILO!}{Allora perché sei qui!?! Non ho nulla per te finché Stout non sarà morto! UCCIDILO!}{}{}{}{ }
+{158}{K:}{}{1}{}{139}{ }
+{159}{E:}{}{1}{}{0}{ }
+{162}{[Comincia a ridere maniacalmente.] Sì! SÌ!! Sapevo che ne eri capace! Dammi i suoi occhi!}{[Comincia a ridere maniacalmente.] Sì! SÌ!! Sapevo che ne eri capace! Dammi i suoi occhi!}{}{}{}{lf 15 1 }
+{163}{Ecco, li prenda.}{}{5}{}{167}{in 5660 }
+{164}{Per favore, prendi queste cose disgustose!}{}{5}{}{167}{in 5660 }
+{165}{Va bene. Eccoli.}{}{-4}{}{167}{in 5660 }
+{166}{Prendi il schifoso schifoso oggetto!}{}{-4}{}{167}{in 5660 }
+{167}{[Inizia a parlare agli occhi.] Sapevo che avrei avuto la mia punizione! Ora avete pagato per i vostri crimini! La vendetta è MIA! [Schiaccia con gioia gli occhi nei pugni chiusi, ridendo continuamente.]}{[Inizia a parlare agli occhi.] Sapevo che avrei avuto la mia punizione! Ora avete pagato per i vostri crimini! La vendetta è MIA! [Schiaccia con gioia gli occhi nei pugni chiusi, ridendo continuamente.]}{}{}{}{ }
+{168}{Ehm. Signor Chambers, potrei avere il mio addestramento adesso?}{}{5}{}{170}{ }
+{169}{Ummm.... Io prendere addestramento ora?}{}{-4}{}{170}{ }
+{170}{Sì, figlio mio! Qualsiasi cosa desideriate per aver liberato il mondo da quella creatura vile! Nell'uccidere Stout, hai dimostrato la tua abilità nella nostra arte. Permettimi di conferirti il titolo di Maestro della schivata. Grazie. Grazie mille.}{Sì, signora! Qualsiasi cosa desideriate per aver liberato il mondo da quella creatura vile! Nell'uccidere Stout, hai dimostrato la tua abilità nella nostra arte. Permettimi di conferirti il titolo di Maestro della schivata. Grazie. Grazie mille.}{}{}{}{tr1 3, qu1105 4, rq2163, rp1013 }
+{171}{Grazie. Continuerò le mie avventure...}{}{5}{}{-15}{ }
+{172}{Ora devo sbarazzarmi di te. Ci può essere un solo maestro.}{}{5}{}{}{co, fl 32}
+{173}{Porto un dono... da parte di Lady Druella!}{}{5}{ in3603, lf 14 0, qa1115 1, qb 1115 2}{198}{lf 14 1 }
+{175}{Grazie, Maestro}{}{-4}{}{-15}{ }
+{176}{Io ha qualcosa per te... da tua Dama!}{}{-4}{ in3603, lf 14 0, qa1115 1, qb 1115 2}{198}{lf 14 1 }
+{177}{Va bene. Ora tu morire! Io essere unico maestro!}{}{-4}{}{}{co, fl 32}
+{178}{E:}{}{1}{}{-15}{ }
+{179}{[Riesci a schivare il suo colpo.] Vedo che hai raggiunto lo status di Esperto nella nostra abilità...}{[Riesci a schivare il suo colpo.] Vedo che hai raggiunto lo status di Esperto nella nostra abilità...}{}{}{}{ }
+{180}{Le ho detto che cercavo soltanto l'addestramento!}{}{5}{}{90}{ }
+{181}{Basta, cieco! Difenditi!}{}{5}{}{}{co, fl 32}
+{183}{Ehi! Uomo pazzo, io vuole solo addestramento!}{}{-4}{}{90}{ }
+{184}{Tu provare a fare male a me! Io prendere te!}{}{-4}{}{}{co, fl 32}
+{185}{E:}{}{1}{}{0}{ }
+{186}{[Vieni colpito dal colpo sorprendentemente potente del cieco.] Ha! Sapevo che stavi mentendo! Non hai neanche lontanamente l'abilità richiesta per addestrarti come Maestro, devi sicuramente essere una spia! Vattene, o affronta le conseguenze!}{[Vieni colpito dal colpo sorprendentemente potente del cieco.] Ha! Sapevo che stavi mentendo! Non hai neanche lontanamente l'abilità richiesta per addestrarti come Maestro, devi sicuramente essere una spia! Vattene, o affronta le conseguenze!}{}{}{}{ }
+{187}{Basta, sei pazzo! Me ne vado!}{}{5}{}{40}{ }
+{188}{Me la pagherai per questo, cieco...}{}{5}{}{}{co, fl 32}
+{189}{Tu matto! Io andare via!}{}{-4}{}{40}{ }
+{190}{Ehi! Tu colpito me! Ora io colpisce te!}{}{-4}{}{}{co, fl 32}
+{191}{[Cerchi di schivare il colpo, ma vieni sfiorato dalla sorprendente rapidità del cieco.] Hmmm... Vedo che hai raggiunto il livello di Esperto nell'arte della schivata. Eppure la tua abilità non è ancora adeguata per diventare un Maestro. Migliorati - allora, forse ti addestrerò.}{[Cerchi di schivare il colpo, ma vieni sfiorato dalla sorprendente rapidità del cieco.] Hmmm... Vedo che hai raggiunto il livello di Esperto nell'arte della schivata. Eppure la tua abilità non è ancora adeguata per diventare un Maestro. Migliorati - allora, forse ti addestrerò.}{}{}{}{ }
+{192}{Migliorerò le mie capacità e tornerò.}{}{5}{}{0}{ }
+{193}{Basta, cieco! Difenditi!}{}{5}{}{}{co, fl 32}
+{195}{Io diventa più bravo. Poi torna.}{}{-4}{}{0}{ }
+{196}{Tu provare a fare male a me! Io prendere te!}{}{-4}{}{}{co, fl 32}
+{197}{E:}{}{1}{}{0}{ }
+{198}{Lady Druella! L'hai vista! Cosa ha mandato?}{Lady Druella! L'hai vista! Cosa ha mandato?}{}{}{}{ }
+{199}{Una pozione. Mi è stato detto che vi restituirà la vista!}{}{5}{ gf2291 1}{203}{ }
+{200}{Una pozione. Ti fa vedere di nuovo!}{}{-4}{gf2291 1}{203}{ }
+{201}{Una pozione. Mi è stato detto che vi restituirà la vista!}{}{5}{gf2291 0}{-10}{ }
+{202}{Una pozione. Ti fa vedere di nuovo!}{}{-4}{ gf2291 0}{-10}{ }
+{203}{Restituire la vista?! Come ha fatto a procurarsi una simile cosa? È forse una specie di buffonata?}{Restituire la vista?! Come ha fatto a procurarsi una simile cosa? È forse una specie di buffonata?}{}{}{}{ }
+{204}{Garrick ha tentato di ricattarla con quello per costringerla a sposarlo.}{}{5}{}{206}{ }
+{205}{Gareek provato a farla sposare lui per ridare occhi a te.}{}{-4}{}{206}{ }
+{206}{Quella bestia malvagia e astuta! Non c'era fine alle atrocità di cui era capace? Hai fatto bene a liberare il mondo dalla sua presenza. Che cosa aspetti? Dammi la pozione!}{Quella bestia malvagia e astuta! Non c'era fine alle atrocità di cui era capace? Hai fatto bene a liberare il mondo dalla sua presenza. Che cosa aspetti? Dammi la pozione!}{}{}{}{ }
+{207}{Ecco. Beva questo fino in fondo.}{}{5}{}{-10}{ }
+{209}{Tieni. Bevi cuesto.}{}{-4}{}{-10}{ }
+{211}{Ci vedo! Ci vedo! Siano lodati gli dèi! Non ho mai sentito parlare di una magia simile prima d'ora! Quel mostro deve aver pagato a caro prezzo questo intruglio! Oh, grazie infinite! Ti prego... che ne è di Druella?}{Ci vedo! Ci vedo! Siano lodati gli dèi! Non ho mai sentito parlare di una magia simile prima d'ora! Quel mostro deve aver pagato a caro prezzo questo intruglio! Oh, grazie infinite! Ti prego... che ne è di Druella?}{}{}{}{gf 2292 1, qu 1115 4, in 3603, al +100, fp }
+{212}{Lei è a Dernholm - non era sicura che tu la amassi ancora.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{213}{È diventata la sposa di Sir Garrick, in cambio della tua vista.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{214}{Temo che non ce l'abbia fatta. L'ha amata fino all'ultimo.}{}{5}{gf2290 1}{229}{ }
+{215}{Era fastidiosa. L'ho uccisa, come sto per fare con te.}{}{5}{gf2290 1}{}{co, fl 234}
+{216}{Lei aspettare a Dernholm. Lei non sapere se tu ancora amare lei.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{217}{Lei a Dernholm, sposare Sir Gareek, così tu potere vedere.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{218}{Io dispiacere. Lei amare te finché morire...}{}{-4}{gf2290 1}{229}{ }
+{219}{Lei seccatura. Io uccidere lei, proprio come volere uccidere te!}{}{-4}{gf2290 1}{}{co, fl 234}
+{220}{Il mio amore per lei non è mai venuto meno. Parto ssubito! Grazie di tutto ciò che hai fatto per noi. Sei un guerriero onorevole. Che gli dei ti benedicano nel tuo cammino! Addio!}{Il mio amore per lei non è mai venuto meno. Parto ssubito! Grazie di tutto ciò che hai fatto per noi. Sei un guerriero onorevole. Che gli dei ti benedicano nel tuo cammino! Addio!}{}{}{}{ }
+{221}{Addio.}{}{5}{}{-15}{ }
+{222}{C'è una cosa che potreste fare per me... Maestro della schivata...}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{223}{Devo dirle che Sir Garrick è morto. Ho i suoi occhi.}{}{5}{lf 15 0, in 5660, qu 1105 3}{162}{ }
+{224}{Ora che sarà un combattimento leale... ti ucciderò!}{}{5}{}{}{co, fl 32}
+{225}{Gareek lui morto! Io preso suoi oooocchi!}{}{-4}{lf 15 0, in 5660, qu 1105 3}{162}{ }
+{226}{Sì. Io molto scattoso. Io volere imparare a essere Maestro Schivata.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{227}{Ciao-ciao.}{}{-4}{}{-15}{ }
+{228}{Ora tu potere vedere me uccidere te!!}{}{-4}{}{}{co, fl 32}
+{229}{NOOOO! Di' che non è vero! Oh! Che prezzo ha avuto questa visione! Che prezzo! La baratterei in un istante se solo lei fosse viva! [Il suo dolore lo scuote con singulti] Per favore... lasciami, affinché io possa piangere in solitudine.}{NOOOO! Di' che non è vero! Oh! Che prezzo ha avuto questa visione! Che prezzo! La baratterei in un istante se solo lei fosse viva! [Il suo dolore lo scuote con singulti] Per favore... lasciami, affinché io possa piangere in solitudine.}{}{}{}{ }
+{230}{Mi dispiace, Adkin. Me ne andrò. Addio.}{}{5}{}{0}{ }
+{231}{Vediamo se sarai facile da uccidere quanto lo è stata lei...}{}{5}{}{}{co, fl 234}
+{232}{Io dispiacere A'ken. Ciao ciao.}{}{-4}{}{0}{ }
+{233}{Io vedere se tu facile da uccidere come lei. Tu strillare come femmina?}{}{-4}{}{}{co, fl 234}
+{234}{Cosa!?! Tu! Come osi tornare a crogiolarti nel trionfo! Avrò la mia vendetta su di te!}{Cosa!?! Tu! Come osi tornare a crogiolarti nel trionfo! Avrò la mia vendetta su di te!}{}{}{}{ }
+{235}{}{}{}{}{}{ }
+{236}{}{}{}{}{}{ }
+{237}{}{}{}{}{}{ }
+{238}{}{}{}{}{}{ }
+{239}{}{}{}{}{}{ }
+{240}{Lady Druella! L'hai vista! Cosa ha mandato?}{Lady Druella! L'hai vista! Cosa ha mandato?}{}{}{}{ }
+{241}{Una pozione. Mi è stato detto che vi restituirà la vista!}{}{5}{}{-10}{ }
+{242}{Una pozione. Ti fa vedere di nuovo! Ecco. Bevi questo.}{}{-4}{}{-10}{ }
+{244}{}{}{}{}{}{ }
+{245}{}{}{}{}{}{ }
+{246}{}{}{}{}{}{ }
+{247}{}{}{}{}{}{ }
+{248}{}{}{}{}{}{ }
+{249}{}{}{}{}{}{ }
+{252}{[Ci pensa un momento.]...I suoi occhi. [Ride diabolicamente] Sì. I suoi occhi! Questa è la prova che voglio. Portami gli occhi di Sir Garrick Stout e ti insegnerò la Maestria della schivata.}{[Ci pensa un momento.]...I suoi occhi. [Ride diabolicamente] Sì. I suoi occhi! Questa è la prova che voglio. Portami gli occhi di Sir Garrick Stout e ti insegnerò la Maestria della schivata.}{}{}{}{ }
+{253}{Tornerò con essi tra breve.}{}{5}{}{0}{qu1116 2 }
+{254}{Mi dispiace. Non desidero ucciderlo. Addio.}{}{5}{}{0}{ }
+{255}{Io va a prenderli. Torna presto.}{}{-4}{}{0}{qu1116 2 }
+{256}{No. Io no volere uccidere Sir Gareek. Ciao ciao.}{}{-4}{}{0}{ }
+{257}{[Comincia a ridere maniacalmente.] Sì! SÌ!! Sapevo che ne eri capace! Dammi i suoi occhi!}{[Comincia a ridere maniacalmente.] Sì! SÌ!! Sapevo che ne eri capace! Dammi i suoi occhi!}{}{}{}{lf 15 1 }
+{258}{Ecco, li prenda.}{}{5}{}{262}{in 5660 }
+{259}{Per favore, prendi queste cose disgustose!}{}{5}{}{262}{in 5660 }
+{260}{Va bene. Eccoli.}{}{-4}{}{262}{in 5660 }
+{261}{Prendi schifoso schifoso oggetto!}{}{-4}{}{262}{in 5660 }
+{262}{[Inizia a parlare agli occhi.] Sapevo che avrei avuto la mia punizione! Ora avete pagato per i vostri crimini! La vendetta è MIA! [Schiaccia con gioia gli occhi nei pugni chiusi, ridendo continuamente.]}{[Inizia a parlare agli occhi.] Sapevo che avrei avuto la mia punizione! Ora avete pagato per i vostri crimini! La vendetta è MIA! [Schiaccia con gioia gli occhi nei pugni chiusi, ridendo continuamente.]}{}{}{}{ }
+{263}{Ehm. Adkin, potrei avere il mio addestramento adesso?}{}{5}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{264}{Ummm.... Io prendere addestramento ora?}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{265}{Ehm. Adkin, potrei avere il mio addestramento adesso?}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{266}{Ummm.... Io prendere addestramento ora?}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{267}{Ehm. Adkin, potrei avere il mio addestramento adesso?}{}{5}{tr 1 -1}{285}{ }
+{268}{Ummm.... Io prendere addestramento ora?}{}{-4}{tr 1 -1}{285}{ }
+{271}{Sì, figlio mio! Qualsiasi cosa desideriate per aver liberato il mondo da quella creatura vile! Nell'uccidere Stout, hai dimostrato la tua abilità nella nostra arte. Permettimi di conferirti il titolo di Maestro della schivata. Grazie. Grazie mille. ...E della mia amata Druella che mi dici?}{Sì, figlia mia! Qualsiasi cosa desideriate per aver liberato il mondo da quella creatura vile! Nell'uccidere Stout, hai dimostrato la tua abilità nella nostra arte. Permettimi di conferirti il titolo di Maestro della schivata. Grazie. Grazie mille. ...E della mia amata Druella che mi dici?}{}{}{}{tr1 3, qu1116 4, Rq2163, rp1013 }
+{272}{Lei è a Dernholm - non era sicura che tu la amassi ancora.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{273}{È diventata la sposa di Sir Garrick, in cambio della tua vista.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{274}{Temo che non ce l'abbia fatta. L'ha amata fino all'ultimo.}{}{5}{gf2290 1}{229}{ }
+{275}{Era fastidiosa. L'ho uccisa, come sto per fare con te.}{}{5}{gf2290 1}{}{co, fl 234}
+{276}{Lei aspettare a Dernholm. Lei non sapere se tu ancora amare lei.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{277}{Lei a Dernholm, sposare Sir Gareek, così tu potere vedere.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{278}{Io dispiacere. Lei amare te finché morire...}{}{-4}{gf2290 1}{229}{ }
+{279}{Lei seccatura. Io uccidere lei, proprio come volere uccidere te!}{}{-4}{gf2290 1}{}{co, fl 234}
+{280}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Ma questo è tutto ciò che ho da offrire...}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Ma questo è tutto ciò che ho da offrire...}{}{}{}{ }
+{281}{Svilupperò le mie abilità. Quale sarà la prova della sua morte?}{}{5}{}{252}{qu1116 2 }
+{283}{Io diventa più bravo. Io uccide lui. Cosa vuoi prova che lui morto?}{}{-4}{}{252}{qu1116 2 }
+{284}{E:}{}{1}{}{0}{ }
+{285}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Torna da me quando avrai sviluppato la tua abilità. Ti addestrerò.}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Torna da me quando avrai sviluppato la tua abilità. Ti addestrerò.}{}{}{}{ }
+{286}{Migliorerò le mie capacità e tornerò.}{}{5}{}{0}{ }
+{288}{Io diventa più bravo. Poi torna.}{}{-4}{}{0}{ }
+{289}{E:}{}{1}{}{0}{ }
+{292}{}{}{}{}{}{ }
+{293}{}{}{}{}{}{ }
+{294}{}{}{}{}{}{ }
+{295}{}{}{}{}{}{ }
+{296}{Sì, figlio mio! Qualsiasi cosa desideriate per aver liberato il mondo da quella creatura vile! Nell'uccidere Stout, hai dimostrato la tua abilità come combattente. Ogni volta... Presto spero... che tu sia pronto ad imparare, ti conferirò il titolo di Maestro della schivata. Grazie. Grazie mille. ...E della mia amata Druella che mi dici?}{Sì, figlia mia! Qualsiasi cosa desideriate per aver liberato il mondo da quella creatura vile! Nell'uccidere Stout, hai dimostrato la tua abilità come combattente. Ogni volta... Presto spero... che tu sia pronta ad imparare, ti conferirò il titolo di Maestro della schivata. Grazie. Grazie mille. ...E della mia amata Druella che mi dici?}{}{}{}{ }
+{297}{Lei è a Dernholm - non era sicura che tu la amassi ancora.}{}{5}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{298}{È diventata la sposa di Sir Garrick, in cambio della tua vista.}{}{5}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{299}{Temo che non ce l'abbia fatta. L'ha amata fino all'ultimo.}{}{5}{gf2290 1}{229}{ }
+{300}{Era fastidiosa. L'ho uccisa, come sto per fare con te.}{}{5}{gf2290 1}{}{co, fl 260}
+{301}{Lei aspettare a Dernholm. Lei non sapere se tu ancora amare lei.}{}{-4}{qu1114 4, gf2290 0, gf2291 1}{-19}{ }
+{302}{Lei a Dernholm, sposare Sir Gareek, così tu potere vedere.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
+{303}{Io dispiacere. Lei amare te finché morire...}{}{-4}{gf2290 1}{229}{ }
+{304}{Lei seccatura. Io uccidere lei, proprio come volere uccidere te!}{}{-4}{gf2290 1}{}{co, fl 260}
+{309}{Alla fine avete padroneggiato l'abilità necessaria. Vi conferisco il titolo di Maestro di Schivata!}{Alla fine avete padroneggiato l'abilità necessaria. Vi conferisco il titolo di Maestro di Schivata!}{}{}{}{tr1 3, qu1116 4, rq2163, rp1013 }
+{310}{Grazie per la vostra pazienza.}{}{5}{}{0}{ }
+{312}{Io dice graziiie a maestro!}{}{-4}{}{0}{ }
+{313}{E:}{}{1}{}{0}{ }
+{314}{G:}{G:}{}{}{}{ }
+{315}{Ho gli occhi di Garrick Stout, come ha richiesto!}{}{5}{in5660, lf 13 0}{262}{lf 13 1, in 5660 }
+{316}{Sto ancora cercando di uccidere Stout e portarle i suoi occhi!}{}{5}{ni5660, lf 13 0}{0}{ }
+{317}{Sono pronto per l'addestramento da maestro.}{}{5}{lf 13 1, tr 1 2, tr 1 -2, sk1 18}{309}{ }
+{318}{Sto ancora lavorando sul mio addestramento.}{}{5}{tr 1 -1, tr 1 1}{0}{ }
+{319}{Sto ancora lavorando sulla mia abilità.}{}{5}{sk1 -17, tr 1 1}{0}{ }
+{320}{Non sono pronto per l'addestramento.}{}{5}{}{0}{ }
+{321}{Io ha occhi di uomo cattivo.}{}{-4}{in5660, lf 13 0}{262}{lf 13 1, in 5660 }
+{322}{Io presto avere occhi di uomo cattivo.}{}{-4}{ni5660, lf 13 0}{0}{ }
+{323}{Ugh io addestrare. Ora!}{}{-4}{lf 13 1, tr 1 2, tr 1 -2, sk1 18}{309}{ }
+{324}{Ugh io no addestrare. Io servire addestramento. Io andare ora!}{}{-4}{tr 1 -1, tr 13 1}{0}{ }
+{325}{Ugh io no addestrare. Io servire abilità. Io andare ora!}{}{-4}{sk1 -17, tr 13 1}{0}{ }
+{326}{Ugh io non pronto a imparare.}{}{-4}{}{0}{ }
+{327}{A meno che tu non mi porti gli occhi di Sir Garrick Stout, non manterrò il nostro patto. Portami i suoi occhi!}{A meno che tu non mi porti gli occhi di Sir Garrick Stout, non manterrò il nostro patto. Portami i suoi occhi!}{}{}{}{ }
+{328}{E:}{}{1}{}{0}{ }
+{330}{[Ridendo] Sei già un maestro! Ti auguro buona fortuna in tutte le tue avventure!}{[Ridendo] Sei già un maestro! Ti auguro buona fortuna in tutte le tue avventure!}{}{}{}{qu 1116 4 }
+{331}{E:}{}{1}{}{0}{ }
+{335}{Uccidi Stout! E portami i suoi occhi!}{Uccidi Stout! E portami i suoi occhi!}{}{}{}{ }
+{336}{[La sua bocca si spalanca per l'incredulità.] Cosa dici? Garrick Stout è morto?}{[La sua bocca si spalanca per l'incredulità.] Cosa dici? Garrick Stout è morto?}{}{}{}{ }
+{337}{Sì.}{}{5}{}{339}{ }
+{338}{Sì! Lui morto.}{}{-4}{}{339}{ }
+{339}{Che prove hai? Era il maestro del Combattimento ravvicinato. Non poteva essere sconfitto così facilmente.}{Che prove hai? Era il maestro del Combattimento ravvicinato. Non poteva essere sconfitto così facilmente.}{}{}{}{ }
+{340}{Le dico che è morto. Dubiti pure di me a suo rischio e pericolo.}{}{5}{}{343}{ }
+{341}{Non metta in dubbio il mio onore, signore.}{}{5}{}{343}{ }
+{342}{Lui molto molto morto. Io sicuro!}{}{-4}{}{343}{ }
+{343}{[Egli accetta ciò come verità.] Finché ci sono dei in Arcanum, sapevo che un giorno avrei avuto la mia punizione! La vendetta è MIA, finalmente! Ha Ha Ha Ha}{[Egli accetta ciò come verità.] Finché ci sono dei in Arcanum, sapevo che un giorno avrei avuto la mia punizione! La vendetta è MIA, finalmente! Ha Ha Ha Ha}{}{}{}{ }
+{344}{Ehm. Adkin, potremmo discutere dell'addestramento?}{}{5}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{345}{Ummm.... Io prendere addestramento ora?}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{271}{ }
+{346}{Ehm. Adkin, potremmo discutere dell'addestramento?}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{347}{Ummm.... Io prendere addestramento ora?}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{285}{ }
+{348}{Ehm. Adkin, potremmo discutere dell'addestramento?}{}{5}{tr 1 -1}{285}{ }
+{349}{Ummm.... Io prendere addestramento ora?}{}{-4}{tr 1 -1}{285}{ }
+{350}{Ma certamente... sarebbe un onore per me, dopo tutto ciò che hai fatto @pcname@, mostrarti il segreto della Schivata. Dovremo dedicare qualche ora all'addestramento. Su, cominciamo...}{Ma certamente... sarebbe un onore per me, dopo tutto ciò che hai fatto @pcname@, mostrarti il segreto della Schivata. Dovremo dedicare qualche ora all'addestramento. Su, cominciamo...}{}{}{}{ }
+{351}{[inizia l'addestramento]}{}{1}{}{0}{tr 1 3 , rq2163, rp1013 }
+{352}{}{}{}{}{}{ }
+{353}{Non ho alcun bene... aspetta! Sono molto abile. Dopotutto, sono il Maestro della Schivata. Ti offro l'addestramento da Maestro, se lo uccidi.}{Non ho alcun bene... aspetta! Sono molto abile. Dopotutto, sono il Maestro della Schivata. Ti offro l'addestramento da Maestro, se lo uccidi.}{}{}{}{qu1116 1 }
+{354}{Lo ucciderò per lei.}{}{5}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{355}{Non sono abbastanza abile per diventare Maestro.}{}{5}{sk1 -17, tr 1 2, tr 1 -2}{280}{ }
+{356}{Non sono un sicario prezzolato, rifiuto.}{}{5}{}{157}{ }
+{357}{Oh! Io piacere essere Maestro. Io uccidere lui.}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{358}{Quello suona bene. Ma io no abbastanza bravo per essere Maestro.}{}{-4}{sk1 -17, tr 1 2, tr 1 -2}{280}{ }
+{359}{Io no vuole uccidere lui. Io dice no.}{}{-4}{}{157}{ }
+{360}{}{}{}{}{}{ }
+{361}{Salute @pcname@, non ti ringrazierò mai abbastanza per avermi ridato la vista. Sarò per sempre in debito con te.}{Salute @pcname@, non ti ringrazierò mai abbastanza per avermi ridato la vista. Sarò per sempre in debito con te.}{}{}{}{ }
+{362}{C'è una cosa che potreste fare per me... Maestro della schivata...}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{363}{Sì. Io molto scattoso. Io volere imparare a essere Maestro Schivata.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
+{364}{Mi addestrerete dunque a diventare un Maestro della schivata?}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 0}{373}{ }
+{365}{Io volere essere maest'ro di Schivata. Tu insegnare a me?}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 0}{373}{ }
+{366}{Ho riflettuto sulla sua proposta di uccidere Stout.}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 1}{392}{ }
+{367}{Io pensato a uccidere Stout.}{}{-4}{sk1 18, tr 1 2, tr 1 -2, gf2291 0, qu 1105 1}{392}{ }
+{368}{Ho gli occhi di Sir Garrick Stout!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
+{369}{Io preso occhi! Io preso occhi!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
+{370}{Non ho ancora preso gli occhi di Stout.}{}{5}{qu1105 2, ni5660}{157}{ }
+{371}{Io no preso occhi ancora.}{}{-4}{qu1105 2, ni5660}{157}{ }
+{372}{E:}{}{1}{}{0}{ }
+{373}{[pensieroso] Sì, ma a una condizione... Che Garrick Stout deve morire. UCCIDILO e ti addestrerò.}{[pensieroso] Sì, ma a una condizione... Che Garrick Stout deve morire. UCCIDILO e ti addestrerò.}{}{}{}{ }
+{374}{Se lo uccido, mi addestrerà come ricompensa?}{}{5}{}{383}{ }
+{375}{No. Non ho alcuna contesa con lui. Non lo farò.}{}{5}{}{0}{ }
+{376}{È così che lo ripaghi? Devi morire!}{}{5}{}{}{co, fl 32}
+{377}{Io uccide lui poi tu addestra me?}{}{-4}{}{383}{ }
+{378}{No. Io no arrabbiato con Sir Gareek. Io no uccidere lui.}{}{-4}{}{0}{ }
+{379}{Lui sistemato te! Tu quello che deve morire!}{}{-4}{}{}{co, fl 32}
+{380}{}{}{}{}{}{ }
+{381}{}{}{}{}{}{ }
+{382}{}{}{}{}{}{ }
+{383}{Sì, offro l'addestramento da Maestro, se lo uccidi.}{Sì, offro l'addestramento da Maestro, se lo uccidi.}{}{}{}{qu1116 1 }
+{384}{Lo ucciderò per lei.}{}{5}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{385}{Non sono un sicario prezzolato, rifiuto.}{}{5}{}{157}{ }
+{386}{Oh! Io piacere essere Maestro. Io uccidere lui.}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{252}{ }
+{387}{Io no vuole uccidere lui. Io dice no.}{}{-4}{}{157}{ }
+{388}{}{}{}{}{}{ }
+{389}{}{}{}{}{}{ }
+{390}{}{}{}{}{}{ }
+{391}{}{}{}{}{}{ }
+{392}{[Ridacchiando diabolicamente] Portami i suoi occhi. Quella sarà prova sufficiente che è morto.}{[Ridacchiando diabolicamente] Portami i suoi occhi. Quella sarà prova sufficiente che è morto.}{}{}{}{ }
+{393}{Considerali tuoi.}{}{5}{}{0}{qu 1105 2 }
+{394}{E:}{}{5}{}{0}{ }
+{395}{Io va a prenderli}{}{-4}{}{0}{qu 1105 2 }
+{396}{E:}{}{1}{}{0}{ }
+{397}{}{}{}{}{}{ }
+{398}{}{}{}{}{}{ }
+{399}{}{}{}{}{}{ }
+{400}{[Inorridito] No! ...Che prezzo ha avuto questa visione! Che prezzo! Non le avrei mai chiesto di sposare quel mostro! ...Deve morire! Ma ha dimostrato che non sono alla sua altezza... Tu sembri forte. Distruggerai questa vile bestia? Che ne dici?}{[Inorridito] No! ...Che prezzo ha avuto questa visione! Che prezzo! Non le avrei mai chiesto di sposare quel mostro! ...Deve morire! Ma ha dimostrato che non sono alla sua altezza... Tu sembri forte. Distruggerai questa vile bestia? Che ne dici?}{}{}{}{ }
+{401}{Che compenso offrite?}{}{5}{qu 1105 0}{353}{ }
+{402}{Hai già suggerito di uccidere Stout in passato.}{}{5}{qa 1105 1, qb 1105 2}{414}{ }
+{403}{Ho gli occhi di Sir Garrick Stout!}{}{5}{qu1105 3, in5660, lf 15 0}{162}{ }
+{404}{Io preso occhi! Io preso occhi!}{}{-4}{qu1105 3, in5660, lf 15 0}{162}{ }
+{405}{No. Non ho alcuna contesa con lui. Non lo farò.}{}{5}{}{0}{ }
+{406}{È così che lo ripaghi? Devi morire!}{}{5}{}{}{co, fl 32}
+{407}{Cosa tu dare a me per uccidere lui?}{}{-4}{qu 1105 0}{353}{ }
+{408}{Tu dire me di uccidere Stout prima.}{}{-4}{qa 1105 1, qb 1105 2}{414}{ }
+{409}{Non ho ancora preso gli occhi di Stout.}{}{5}{qu1105 2, ni5660}{157}{ }
+{410}{Io no preso occhi ancora.}{}{-4}{qu1105 2, ni5660}{157}{ }
+{411}{No. Io no arrabbiato con Sir Gareek. Io no uccidere lui.}{}{-4}{}{0}{ }
+{412}{Lui sistemato te! Tu quello che deve morire!}{}{-4}{}{}{co, fl 32}
+{413}{E:}{}{1}{}{0}{ }
+{414}{Sì... e il mio desiderio di vendetta è immutato! UCCIDI Stout e portami i suoi occhi come prova! Fa' questo... e ti addestrerò come Maestro della schivata!}{Sì... e il mio desiderio di vendetta è immutato! UCCIDI Stout e portami i suoi occhi come prova! Fa' questo... e ti addestrerò come Maestro della schivata!}{}{}{}{ }
+{415}{Lo ucciderò per lei e tornerò.}{}{5}{sk1 18, tr 1 2, tr 1 -2}{0}{qu 1105 2 }
+{416}{Non sono un sicario prezzolato, rifiuto.}{}{5}{}{0}{ }
+{417}{Oh! Io piacere essere Maestro. Io uccidere lui.}{}{-4}{sk1 18, tr 1 2, tr 1 -2}{0}{qu 1105 2 }
+{418}{Io no vuole uccidere lui. Io dice no.}{}{-4}{}{0}{ }
+{419}{E:}{}{1}{}{0}{ }
+{420}{}{}{}{}{}{ }
+{421}{}{}{}{}{}{ }

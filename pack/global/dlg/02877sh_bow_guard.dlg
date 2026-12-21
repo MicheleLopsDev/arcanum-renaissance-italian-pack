@@ -1,0 +1,32 @@
+{1}{G:}{}{}{}{}{}
+{2}{Salve, signore. Posso farvi qualche domanda?}{}{5}{re 41, lf1 0}{13}{}
+{3}{Salve. Posso farvi qualche domanda?}{}{5}{re 41, lf1 1}{24}{}
+{4}{Ehm... Potrei farvi qualche domanda, "signore"?}{}{5}{re -40, lf1 0}{13}{}
+{5}{Ehm... Posso farvi qualche altra domanda?}{}{5}{re -40, lf1 1}{24}{}
+{6}{Ciao! Io chiede quacosa?}{}{-4}{re 41, lf1 0}{13}{}
+{7}{Uh... Io chiede ancora quacosa?}{}{-4}{re 41, lf1 1}{24}{}
+{8}{Ehi! Quello no bello... Ehm... Io chiede cosa?}{}{-4}{re -40, lf1 0}{13}{}
+{9}{Uh... Io chiede ancora quacosa?}{}{-4}{re -40, lf1 1}{24}{}
+{10}{E:}{}{1}{}{0}{}
+{11}{}{}{}{}{}{}
+{12}{}{}{}{}{}{}
+{13}{Certamente. Di cosa avete bisogno?}{Certamente. Di cosa avete bisogno?}{}{}{}{lf1 1}
+{14}{T:0, 6}{}{1}{}{19}{}
+{15}{Chi può addestrarmi a livello Esperto con l'arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{16}{Uh... Io chiede ancora quacosa?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{17}{R:$0, 1020-1033}{}{1}{}{19}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{C'è qualcos'altro?}{C'è qualcos'altro?}{}{}{}{}
+{20}{T:0, 6}{}{1}{}{19}{}
+{21}{Chi può addestrarmi a livello Esperto con l'arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{22}{Uh... Io chiede ancora quacosa?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{23}{E:}{}{1}{}{0}{}
+{24}{Certamente, @pcname@.}{Certamente, @pcname@.}{}{}{}{}
+{25}{T:0, 6}{}{1}{}{19}{}
+{26}{Chi può addestrarmi a livello Esperto con l'arco?}{}{5}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{27}{Uh... Io chiede ancora quacosa?}{}{-4}{tr0 1, tr0 -1, sk0 10, lf3 0}{30}{}
+{28}{R:$0, 1020-1033}{}{1}{}{19}{}
+{29}{E:}{}{1}{}{0}{}
+{30}{Nessuno da queste parti, questo è poco ma sicuro! Dovrai viaggiare fino a Dernholm o Caladon per un addestramento simile. Buona fortuna, signore.}{Nessuno da queste parti, questo è poco ma sicuro! Dovrai viaggiare fino a Dernholm o Caladon per un addestramento simile. Buona fortuna, signora.}{}{}{}{lf3 1}
+{31}{K:}{}{1}{}{19}{}
+{32}{E:}{}{1}{}{0}{}

@@ -1,0 +1,389 @@
+{1}{G:1 3,2 8,3 13,4 18,5 23,6 28,7 33,8 38,9 43}{G:1 3,2 6,3 9,4 12,5 15,6 18,7 21,8 24,9 27}{}{}{}{}
+{3}{Saluti. Viaggiate con compagni stravaganti. I nani hanno pochissima pazienza per simili cose...}{Saluti. Viaggiate con compagni stravaganti. I nani hanno pochissima pazienza per simili cose...}{}{}{}{}
+{4}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{5}{Salve, Randver. Avete un momento per parlare...?}{}{5}{me 1}{61}{}
+{6}{Duh... ehm, ki sei?}{}{-4}{me 0}{490}{}
+{7}{Ehi, Randy! Tu parlare con me?}{}{-4}{me 1}{500}{}
+{8}{So che siete qui. Noi nani abbiamo pochissima pazienza per simili inganni.}{So che siete qui. Noi nani abbiamo pochissima pazienza per simili inganni.}{}{}{}{}
+{9}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{10}{Salve, Randver. Avete un momento per parlare...?}{}{5}{me 1}{61}{}
+{11}{Duh... ehm, ki sei?}{}{-4}{me 0}{490}{}
+{12}{Ehi, Randy! Tu parlare con me?}{}{-4}{me 1}{500}{}
+{13}{Sembra che siate ferrato nelle vie della magia, ma qui non avete bisogno dei vostri travestimenti...}{Sembra che siate ferrato nelle vie della magia, ma qui non avete bisogno dei vostri travestimenti...}{}{}{}{}
+{14}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{15}{Salve, Randver. Avete un momento per parlare...?}{}{5}{me 1}{61}{}
+{16}{Duh... ehm, ki sei?}{}{-4}{me 0}{490}{}
+{17}{Ehi, Randy! Tu parlare con me?}{}{-4}{me 1}{500}{}
+{18}{Sembra che non siate proprio voi stesso. Questo è il prezzo di flirtare con la magia...}{Sembra che non siate proprio voi stesso. Questo è il prezzo di flirtare con la magia...}{}{}{}{}
+{19}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{20}{Salve, Randver. Avete un momento per parlare...?}{}{5}{me 1}{61}{}
+{21}{Duh... ehm, ki sei?}{}{-4}{me 0}{490}{}
+{22}{Ehi, Randy! Tu parlare con me?}{}{-4}{me 1}{500}{}
+{23}{Ho poca pazienza per questa duplicità. Parliamo da uomini...}{Ho poca pazienza per questa duplicità. Parliamo da uomini...}{}{}{}{}
+{24}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{25}{Salve, Randver. Avete un momento per parlare...?}{}{5}{me 1}{61}{}
+{26}{Duh... ehm, ki sei?}{}{-4}{me 0}{490}{}
+{27}{Ehi, Randy! Tu parlare con me?}{}{-4}{me 1}{500}{}
+{28}{Un uomo non si misura dalla statura, ma spesso perde valore a causa della sua magia. Sembra che tu lo sappia...}{Un uomo non si misura dalla statura, ma spesso perde valore a causa della sua magia. Sembra che tu lo sappia...}{}{}{}{}
+{29}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{30}{Salve, Randver. Avete un momento per parlare...?}{}{5}{me 1}{61}{}
+{31}{Duh... ehm, ki sei?}{}{-4}{me 0}{490}{}
+{32}{Ehi, Randy! Tu parlare con me?}{}{-4}{me 1}{500}{}
+{33}{Vi consiglio di indossare un po' di coperture. La pietra è vita, ma anche fredda...}{Vi consiglio di indossare un po' di coperture. La pietra è vita, ma anche fredda...}{}{}{}{}
+{34}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{35}{Salve, Randver. Avete un momento per parlare...?}{}{5}{me 1}{61}{}
+{36}{Duh... ehm, ki sei?}{}{-4}{me 0}{490}{}
+{37}{Ehi, Randy! Tu parlare con me?}{}{-4}{me 1}{500}{}
+{38}{Strani abiti indossi, viaggiatore. Erano anni che non vedevo l'equipaggiamento di un barbaro...}{Strani abiti indossi, viaggiatore. Erano anni che non vedevo l'equipaggiamento di un barbaro...}{}{}{}{}
+{39}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{40}{Salve, Randver. Avete un momento per parlare...?}{}{5}{me 1}{61}{}
+{41}{Duh... ehm, ki sei?}{}{-4}{me 0}{490}{}
+{42}{Ehi, Randy! Tu parlare con me?}{}{-4}{me 1}{500}{}
+{43}{Saluti, viaggiatore.}{Saluti, viaggiatore.}{}{}{}{}
+{44}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
+{45}{Salve, Randver. Avete un momento per parlare...?}{}{5}{me 1}{61}{}
+{46}{Duh... ehm, ki sei?}{}{-4}{me 0}{490}{}
+{47}{Ehi, Randy! Tu parlare con me?}{}{-4}{me 1}{500}{}
+{51}{Io sono Randver Thunder Stone, figlio di Loghaire Thunder Stone. Sono il capo clan e Re in Attesa di tutti i nani, sia di sopra che di sotto i monti, nelle terre di Arcanum. Benvenuti nelle caverne del Clan della Ruota.}{Io sono Randver Thunder Stone, figlio di Loghaire Thunder Stone. Sono il capo clan e Re in Attesa di tutti i nani, sia di sopra che di sotto i monti, nelle terre di Arcanum. Benvenuti nelle caverne del Clan della Ruota.}{}{}{}{ru 2041}
+{52}{Piacere di conoscerti, Randver. Avrei qualche domanda...}{}{5}{}{61}{}
+{53}{Piacere di conoscerti, ma devo andare...}{}{5}{}{0}{}
+{61}{Certamente... di cosa hai bisogno?}{Certamente... di cosa hai bisogno?}{}{}{}{}
+{62}{Porto notizie di Thorvald Two Stones...}{}{5}{qu1042 2, lf11 1, lf12 0, gf1052 0}{77}{}
+{63}{Hai detto di essere un Re in Attesa...?}{}{5}{lf13 0}{99}{lf13 1}
+{64}{Vengo con notizie di natura assai funesta...}{}{5}{lf17 0}{109}{lf17 1}
+{65}{Devo trovare vostro padre. Lui sa cosa sta succedendo qui...}{}{5}{lf16 0, lf17 1, lf6 0}{127}{}
+{66}{Che cosa accadde dopo che tuo padre se ne andò?}{}{5}{lf18 0, lf16 1, lf6 0, lf19 0}{160}{}
+{67}{Dimmi di nuovo dove potrei trovare tuo padre.}{}{5}{qu1017 2, lf6 1, lf15 0, lf19 0, lf14 0}{220}{}
+{68}{Dimmi di nuovo dove potrei trovare tuo padre.}{}{5}{qu1017 2, lf6 1, lf14 1, lf15 0, lf19 0}{284}{}
+{69}{Dimmi di nuovo dove potrei trovare tuo padre.}{}{5}{qu1017 2, lf15 1, lf19 0}{224}{}
+{70}{Dimmi di nuovo dove potrei trovare tuo padre.}{}{5}{qu1017 2, lf19 1}{224}{}
+{71}{Ho trovato vostro padre...}{}{5}{gf2737 1}{575}{}
+{72}{Ho trovato vostro padre. Mi ha dato le informazioni di cui avevo bisogno.}{}{5}{qu1017 4, gf1050 0, gf2737 0}{}{fl  461}
+{73}{Ho trovato vostro padre. Sta tornando a regnare ancora una volta...}{}{5}{qu1017 4, gf1050 1, gf2737 0}{}{fl  462}
+{74}{Ho alcune domande su ciò che mi avete detto finora...}{}{5}{lf16 1}{467}{}
+{75}{E:}{}{5}{}{0}{}
+{77}{Thorvald! È via da parecchio tempo... stavamo valutando di inviare una squadra di ricerca. Insomma, sono passati circa 100 anni... d'altro canto, Thorvald è sempre stato un tipo solitario. Quali notizie hai su di lui?}{Thorvald! È via da parecchio tempo... stavamo valutando di inviare una squadra di ricerca. Insomma, sono passati circa 100 anni... d'altro canto, Thorvald è sempre stato un tipo solitario. Quali notizie hai su di lui?}{}{}{}{}
+{78}{È sull'Isola della Disperazione... [Parlagli di Thorvald.]}{}{5}{qu1042 2, gf1049 0}{84}{qu1042 4}
+{79}{L'ho riportato indietro dall'Isola della Disperazione... [Racconta il resto.]}{}{5}{gf1049 1}{87}{}
+{80}{L'ho riportato indietro dall'Isola della Disperazione... [Racconta il resto.]}{}{5}{gf1046 1}{90}{}
+{81}{Sfortunatamente è morto. [Raccontagli la storia.]}{}{5}{gf1052 1}{93}{}
+{82}{Ehm... avevo solo sentito voci secondo cui sarebbe scomparso...}{}{5}{qb1042 1, gf1052 0, gf1046 0, gf1049 0,}{96}{}
+{84}{Vi ringrazio per averci avvisati. Manderò un distaccamento il prima possibile... lo riporteremo a casa...}{Vi ringrazio per averci avvisati. Manderò un distaccamento il prima possibile... lo riporteremo a casa...}{}{}{}{lf12 1}
+{85}{Piacere di sentirlo. Un paio di cose ancora...}{}{5}{}{61}{}
+{87}{Ti ringrazio molto per avercelo riportato. È sempre un bene quando un fratello perduto torna a casa.}{Ti ringrazio molto per avercelo riportato. È sempre un bene quando un fratello perduto torna a casa.}{}{}{}{lf12 1}
+{88}{Il piacere è mio. Ancora una o due cose...}{}{5}{}{61}{}
+{90}{Sì... è tornato da noi non molto tempo fa e ci ha raccontato tutta la storia. Grazie per avercelo restituito. È sempre un bene quando un fratello perduto torna a casa.}{Sì... è tornato da noi non molto tempo fa e ci ha raccontato tutta la storia. Grazie per avercelo restituito. È sempre un bene quando un fratello perduto torna a casa.}{}{}{}{lf12 1}
+{91}{Il piacere è mio. Ancora una o due cose...}{}{5}{}{61}{}
+{93}{Una tragedia. Vorrei più di ogni altra cosa che l'avessimo saputo... piangeremo la perdita del nostro fratello...}{Una tragedia. Vorrei più di ogni altra cosa che l'avessimo saputo... piangeremo la perdita del nostro fratello...}{}{}{}{lf12 1}
+{94}{Era proprio un gran bel nano. Un paio di cose ancora...}{}{5}{}{61}{}
+{96}{Sì... non abbiamo mai più avuto notizie da quando se n'è andato. Un vero peccato...}{Sì... non abbiamo mai più avuto notizie da quando se n'è andato. Un vero peccato...}{}{}{}{lf12 1}
+{97}{Ne sono sicuro... Un paio di cose ancora...}{}{5}{}{61}{}
+{99}{Sì. Mio padre è... indisponibile, e io governo al suo posto. Ma io non sono il vero Re, e non lo sarò finché mio padre vivrà. Sono solo un Re in Attesa.}{Sì. Mio padre è... indisponibile, e io governo al suo posto. Ma io non sono il vero Re, e non lo sarò finché mio padre vivrà. Sono solo un Re in Attesa.}{}{}{}{}
+{100}{Capisco. Avrei bisogno del vostro aiuto...}{}{5}{}{61}{}
+{109}{Natura funesta? Di cosa state parlando?}{Natura funesta? Di cosa state parlando?}{}{}{}{}
+{110}{Ho una storia da raccontare... [Raccontagli cosa è successo.]}{}{5}{}{114}{}
+{114}{[Randver rimane in silenzio per un po'.] Capisco. E dici di essere stato all'Isola della Disperazione per confermare la storia di Gudmund l'Orafo?}{[Randver rimane in silenzio per un po'.] Capisco. E dici di essere stato all'Isola della Disperazione per confermare la storia di Gudmund l'Orafo?}{}{}{}{lf11 1}
+{115}{Sì. C'ero e non c'era traccia dei nani del CDM.}{}{5}{}{122}{}
+{116}{Ero lì. E porto notizie di Thorvald Two Stones...}{}{5}{qu1042 2, lf11 1, lf12 0, gf1052 0}{77}{}
+{117}{E:}{}{5}{}{0}{}
+{122}{Questo mi turba, amico mio. Ci erano state date garanzie, da Alberich! Garanzie! Maledetti impiccioni... oh, che possano finire tutti negli abissi più oscuri!}{Questo mi turba, amico mio. Ci erano state date garanzie, da Alberich! Garanzie! Maledetti impiccioni... oh, che possano finire tutti negli abissi più oscuri!}{}{}{}{}
+{123}{Acciderbina a chi? Agli elfi? Che sta succedendo qui?}{}{5}{}{127}{}
+{124}{E:}{}{5}{}{0}{}
+{127}{È una vecchia e oscura faccenda... la faccenda di mio padre. E poiché sono il suo erede, spetta a me porvi rimedio. Ma non so cosa fare! Mi ha detto così poco...}{È una vecchia e oscura faccenda... la faccenda di mio padre. E poiché sono il suo erede, spetta a me porvi rimedio. Ma non so cosa fare! Mi ha detto così poco...}{}{}{}{}
+{128}{Che fine ha fatto tuo padre, Randver?}{}{5}{}{134}{}
+{134}{[Visibilmente scosso.] Mio padre! Il grande e saldo Loghaire Thunder Stone! Re dei Nani! Lo conosci, straniero? Le storie del suo coraggio, della sua forza, della sua saggezza? Mio padre, pietra tra le pietre... dalla follia delle Guerre dei Clan ci ha uniti sotto un'unica bandiera, sotto un unico Re, attraverso la sola forza della sua volontà...}{[Visibilmente scosso.] Mio padre! Il grande e saldo Loghaire Thunder Stone! Re dei Nani! Lo conosci, straniero? Le storie del suo coraggio, della sua forza, della sua saggezza? Mio padre, pietra tra le pietre... dalla follia delle Guerre dei Clan ci ha uniti sotto un'unica bandiera, sotto un unico Re, attraverso la sola forza della sua volontà...}{}{}{}{}
+{135}{Dov'è, Randver? Che cosa gli è successo?}{}{5}{}{146}{}
+{136}{Le Guerre dei Clan?}{}{5}{}{138}{}
+{138}{Sì... un periodo triste nella nostra storia. Per cinquecento anni c' una spaccatura tra i nani. Costruimmo grandi macchine da guerra e ci scagliammo l'uno contro l'altro, e interi clan andarono perduti nelle battaglie. Un tempo oscuro, il tempo della follia di Lorek. Parliamo molto poco di quel periodo...}{Sì... un periodo triste nella nostra storia. Per cinquecento anni c' una spaccatura tra i nani. Costruimmo grandi macchine da guerra e ci scagliammo l'uno contro l'altro, e interi clan andarono perduti nelle battaglie. Un tempo oscuro, il tempo della follia di Lorek. Parliamo molto poco di quel periodo...}{}{}{}{}
+{139}{Chi era Lorek?}{}{5}{}{142}{}
+{140}{Dov'è Loghaire, Randver? Che gli è successo?}{}{5}{}{146}{}
+{142}{Ho detto che non ne parliamo spesso. Forse è una conversazione per un altro momento...}{Ho detto che non ne parliamo spesso. Forse è una conversazione per un altro momento...}{}{}{}{}
+{143}{Dov'è Loghaire, Randver? Che gli è successo?}{}{5}{}{146}{}
+{146}{Gli ha spezzato il cuore... quel pesante cuore di pietra! Colui che ha combattuto contro Lorek l'Abjurer nel passo di Gorgoth... che, nella vittoria, ha bruciato vivo Lorek insieme a diecimila dei suoi seguaci nani. E questo! Questo lo ha spezzato come un bambino sulle pietre del mondo...}{Gli ha spezzato il cuore... quel pesante cuore di pietra! Colui che ha combattuto contro Lorek l'Abjurer nel passo di Gorgoth... che, nella vittoria, ha bruciato vivo Lorek insieme a diecimila dei suoi seguaci nani. E questo! Questo lo ha spezzato come un bambino sulle pietre del mondo...}{}{}{}{}
+{147}{Ti prego, Randver. Ho bisogno di sapere cosa è accaduto qui...}{}{5}{}{152}{}
+{152}{[Randver si calma.] È come ti ha detto l'Orafo. Mio padre ha permesso l'esilio della sua stessa gente. Per mano degli elfi. Li ha visti mandare via, ha sentito le loro grida, con una durezza nata da cento generazioni di Thunder Stone...}{[Randver si calma.] È come ti ha detto l'Orafo. Mio padre ha permesso l'esilio della sua stessa gente. Per mano degli elfi. Li ha visti mandare via, ha sentito le loro grida, con una durezza nata da cento generazioni di Thunder Stone...}{}{}{}{}
+{153}{E dov'è adesso?}{}{5}{}{157}{}
+{157}{Mio padre tornò a casa e, in ginocchio, invocò a gran voce i suoi fratelli perduti e stolti. Lacrime di rimorso, straniero. Rimorso, vergogna e dolore. Le caverne tremarono per la sua furia, tremarono sotto i colpi delle sue mani sulla nuda pietra. Si strappò gli abiti di dosso e scagliò la propria mole contro le pareti e i pavimenti, e il suo dolore rimase impresso nel sangue...}{Mio padre tornò a casa e, in ginocchio, invocò a gran voce i suoi fratelli perduti e stolti. Lacrime di rimorso, straniero. Rimorso, vergogna e dolore. Le caverne tremarono per la sua furia, tremarono sotto i colpi delle sue mani sulla nuda pietra. Si strappò gli abiti di dosso e scagliò la propria mole contro le pareti e i pavimenti, e il suo dolore rimase impresso nel sangue...}{}{}{}{}
+{158}{E poi?}{}{5}{}{160}{lf4 1}
+{160}{Ve l'ho detto. Ci ha lasciati... si è inoltrato nelle vecchie caverne senz'altro che Harrow, la prima ascia dei Thunder Stones. E con quell'arma è scomparso, esiliato dal suo stesso dolore, e ha abbandonato il Clan della Ruota. Non è più tornato.}{Ve l'ho detto. Ci ha lasciati... si è inoltrato nelle vecchie caverne senz'altro che Harrow, la prima ascia dei Thunder Stones. E con quell'arma è scomparso, esiliato dal suo stesso dolore, e ha abbandonato il Clan della Ruota. Non è più tornato.}{}{}{}{lf16 1}
+{161}{Mi dispiace molto. Cosa c'entrano gli elfi in tutto questo?}{}{5}{lf2 0}{170}{lf2 1}
+{162}{Gudmund ha parlato di un legame con Gilbert Bates...}{}{5}{lf1 0}{185}{lf1 1}
+{163}{Sembra che dovrò parlare con Loghaire. Dov'è?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{164}{Che cosa aveva fatto la tecnologia agli elfi?}{}{5}{lf2 1, lf3 0}{193}{lf3 1}
+{165}{Che dissero gli altri clan?}{}{5}{lf5 0}{214}{lf5 1}
+{166}{E:}{}{5}{}{0}{}
+{170}{Gli elfi? Furono loro a esigere l'esilio del Clan della Montagna Nera per i loro crimini. Ma quanto alle ragioni... come ho detto, ne so ben poco. Mio padre non mi rivelò mai i dettagli dei colloqui con loro, solo che ciò che era stato deciso era necessario, e che la responsabilità sarebbe ricaduta su di lui...}{Gli elfi? Furono loro a esigere l'esilio del Clan della Montagna Nera per i loro crimini. Ma quanto alle ragioni... come ho detto, ne so ben poco. Mio padre non mi rivelò mai i dettagli dei colloqui con loro, solo che ciò che era stato deciso era necessario, e che la responsabilità sarebbe ricaduta su di lui...}{}{}{}{ru 2042}
+{171}{Quali crimini? Che aveva fatto il Clan della Montagna Nera?}{}{5}{}{178}{}
+{172}{Che dissero gli altri clan?}{}{5}{lf5 0}{214}{lf5 1}
+{173}{Chi erano questi elfi?}{}{5}{}{193}{}
+{178}{La Tecnologia! La manipolazione delle forze naturali, gli ingranaggi e le opere in pietra che rendono gli uomini simili a dèi! Questa, la nostra eredità, consegnata nelle mani di fanciulli sconsiderati. E il morbo si è diffuso... e a quale prezzo, straniero! Oh, quale prezzo di sangue...!}{La Tecnologia! La manipolazione delle forze naturali, gli ingranaggi e le opere in pietra che rendono gli uomini simili a dèi! Questa, la nostra eredità, consegnata nelle mani di fanciulli sconsiderati. E il morbo si è diffuso... e a quale prezzo, straniero! Oh, quale prezzo di sangue...!}{}{}{}{}
+{179}{Gudmund ha parlato di Gilbert Bates...?}{}{5}{lf1 0}{185}{lf1 1}
+{180}{Chi erano questi elfi?}{}{5}{lf2 1, lf3 0}{193}{lf3 1}
+{181}{Dov'è Loghaire? Che cosa gli è accaduto?}{}{5}{lf4 0}{146}{}
+{182}{Sembra che dovrò parlare con Loghaire. Dov'è?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{183}{Che dissero gli altri clan?}{}{5}{lf5 0}{214}{lf5 1}
+{184}{E:}{}{5}{}{0}{}
+{185}{Bates! È stato Bates a diffondere la tecnologia e il suo morbo... e chi siamo noi per biasimarlo? Umani! Maledetti dalla brevità della vita, privi di pazienza, privi di discernimento. Ho trascorso INTERE VITE umane a decidere quale tipo di pietra usare per un murale, e guarda cosa hanno fatto loro in appena qualche giro di luna. E con ciò questi elfi vennero da noi, parlando di punizioni...}{Bates! È stato Bates a diffondere la tecnologia e il suo morbo... e chi siamo noi per biasimarlo? Umani! Maledetti dalla brevità della vita, privi di pazienza, privi di discernimento. Ho trascorso INTERE VITE umane a decidere quale tipo di pietra usare per un murale, e guarda cosa hanno fatto loro in appena qualche giro di luna. E con ciò questi elfi vennero da noi, parlando di punizioni...}{}{}{}{}
+{186}{Gli elfi? Qual è stato il loro ruolo in tutto questo?}{}{5}{lf2 0}{170}{lf2 1}
+{187}{Chi erano questi elfi?}{}{5}{lf2 1, lf3 0}{193}{lf3 1}
+{188}{Dov'è Loghaire? Che cosa gli è accaduto?}{}{5}{lf4 0}{146}{}
+{189}{Sembra che dovrò parlare con Loghaire. Dov'è?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{190}{Che dissero gli altri clan?}{}{5}{lf5 0}{214}{lf5 1}
+{191}{E:}{}{5}{}{0}{}
+{193}{Non ne ho idea. E non so perché mio padre abbia ritenuto necessario parlare con loro, né cedere alle loro richieste. Come Re, mio padre non avrebbe mai dovuto permettere loro di interferire, ma per qualche ragione lo ha permesso. Non ne ha mai pronunciato parola da allora.}{Non ne ho idea. E non so perché mio padre abbia ritenuto necessario parlare con loro, né cedere alle loro richieste. Come Re, mio padre non avrebbe mai dovuto permettere loro di interferire, ma per qualche ragione lo ha permesso. Non ne ha mai pronunciato parola da allora.}{}{}{}{}
+{194}{E Gilbert Bates? Che ruolo ha avuto?}{}{5}{lf1 0}{185}{lf1 1}
+{195}{Gli elfi? Qual è stato il loro ruolo in tutto questo?}{}{5}{lf2 0}{170}{lf2 1}
+{196}{Sembra che dovrò parlare con Loghaire. Dov'è?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{197}{Dove è scomparso tuo padre?}{}{5}{lf4 0}{146}{}
+{198}{Che dissero gli altri clan?}{}{5}{lf5 0}{214}{lf5 1}
+{199}{E:}{}{5}{}{0}{}
+{214}{Gli altri clan non seppero mai che gli elfi fossero coinvolti nell'esilio. Fu detto loro soltanto che il Clan della Montagna Nera era stato bandito, punito per i suoi crimini, e mio padre era il solo presente quando fu emessa la sentenza...}{Gli altri clan non seppero mai che gli elfi fossero coinvolti nell'esilio. Fu detto loro soltanto che il Clan della Montagna Nera era stato bandito, punito per i suoi crimini, e mio padre era il solo presente quando fu emessa la sentenza...}{}{}{}{}
+{215}{E Gilbert Bates? Che ruolo ha avuto?}{}{5}{lf1 0}{185}{lf1 1}
+{216}{Gli elfi? Qual è stato il loro ruolo in tutto questo?}{}{5}{lf2 0}{170}{lf2 1}
+{217}{Dov'è Loghaire? Che cosa gli è accaduto?}{}{5}{lf4 0}{146}{}
+{218}{Sembra che dovrò parlare con Loghaire. Dov'è?}{}{5}{lf1 1, lf2 1, lf3 1,lf4 1}{220}{lf18 1}
+{219}{E gli elfi che lo avvicinarono? Chi erano?}{}{5}{lf2 1, lf3 0}{193}{lf3 1}
+{220}{Ve l'ho detto... si è autoesiliato. Si è inoltrato nel Dredge e non è più tornato...}{Ve l'ho detto... si è autoesiliato. Si è inoltrato nel Dredge e non è più tornato...}{}{}{}{lf6 1}
+{221}{La Draga? Che cos'è, e dove posso trovarla?}{}{5}{}{228}{lf8 1}
+{222}{Cosa devo aspettarmi di trovare in questo... ehm... Dredge?}{}{5}{}{234}{lf7 1}
+{224}{Si trova nelle profondità del Dredge... le vecchie caverne minerarie del Clan della Ruota. L'ingresso si trova appena fuori dalle Stanze Reali, verso sudest.}{Si trova nelle profondità del Dredge... le vecchie caverne minerarie del Clan della Ruota. L'ingresso si trova appena fuori dalle Stanze Reali, verso sudest.}{}{}{}{}
+{225}{Grazie. Solo un'altra cosa...}{}{5}{}{61}{}
+{228}{La Draga è un antico sistema di caverne — una miniera, a dire il vero — poco distante da qui. L'ingresso si trova appena oltre l'entrata di queste sale, verso sud-est. Lì troverai un arco di pietra. Oltre quell'arco si apre la Draga, nella quale mio padre è scomparso...}{La Draga è un antico sistema di caverne — una miniera, a dire il vero — poco distante da qui. L'ingresso si trova appena oltre l'entrata di queste sale, verso sud-est. Lì troverai un arco di pietra. Oltre quell'arco si apre la Draga, nella quale mio padre è scomparso...}{}{}{}{}
+{229}{TU devi sapere dove si trova. Posso convincerti a dirtelo?}{}{5}{lf7 1, lf8 1, ps 8}{244}{}
+{230}{TU devi sapere dove si trova. Posso convincerti a dirtelo?}{}{5}{lf7 1, lf8 1, ps -7}{241}{}
+{231}{Sono confuso. Perché, esattamente, vostro padre si vergognava così tanto?}{}{5}{lf7 1, lf8 1, lf10 0}{346}{lf10 1, lc1 1}
+{232}{Cosa devo aspettarmi di trovare in questo... ehm... Dredge?}{}{5}{lf7 0}{234}{lf7 1}
+{234}{Al momento non serve a molto, se non a ospitare una moltitudine di creature immonde. Ci sono binari per i carrelli da miniera e qualche magazzino sparso. Nessuno si avventura più laggiù, quindi non so dirti altro...}{Al momento non serve a molto, se non a ospitare una moltitudine di creature immonde. Ci sono binari per i carrelli da miniera e qualche magazzino sparso. Nessuno si avventura più laggiù, quindi non so dirti altro...}{}{}{}{ru 2043}
+{235}{TU devi sapere dove si trova. Posso convincerti a dirtelo?}{}{5}{lf7 1, lf8 1, ps 8}{244}{}
+{236}{TU devi sapere dove si trova. Posso convincerti a dirtelo?}{}{5}{lf7 1, lf8 1, ps -7}{241}{}
+{237}{Sono confuso. Perché, esattamente, vostro padre si vergognava così tanto?}{}{5}{lf7 1, lf8 1, lf10 0}{346}{lf10 1, lc1 2}
+{238}{Cos'è esattamente il Dredge, e dove lo trovo?}{}{5}{lf8 0}{228}{lf8 1}
+{241}{Uh... no. Non ho LA PIÙ PALLIDA IDEA di dove sia. Se lo cerchi, dovrai trovarlo da solo nel Dredge. Dirò alle guardie di lasciarti passare. Spero che tu trovi le tue risposte, straniero.}{Uh... no. Non ho LA PIÙ PALLIDA IDEA di dove sia. Se lo cerchi, dovrai trovarlo da solo nel Dredge. Dirò alle guardie di lasciarti passare. Spero che tu trovi le tue risposte, straniero.}{}{}{}{gf2650 1}
+{242}{Capisco. Allora ora vado a trovarlo.}{}{5}{}{571}{lf15 1}
+{244}{Perché mai penseresti una cosa del genere? Se un nano vuole stare da solo, un nano sta da solo...}{Perché mai penseresti una cosa del genere? Se un nano vuole stare da solo, un nano sta da solo...}{}{}{}{}
+{245}{Sei suo figlio e suo erede. Saresti dovuto andare a cercarlo...}{}{5}{}{249}{}
+{246}{Sono confuso. Perché, esattamente, vostro padre si vergognava così tanto?}{}{5}{lf10 0}{346}{lf10 1, lc1 3}
+{247}{Sono stufo di questi giochi. Ora vado a trovarlo io stesso.}{}{5}{}{571}{lf19 1}
+{249}{E perché mai? Mi ha lasciato qui a governare un regno, e lo governerò! Che genere di figlio sarei se... uh... andassi a correre al buio in cerca di un padre a cui non importa...?}{E perché mai? Mi ha lasciato qui a governare un regno, e lo governerò! Che genere di figlio sarei se... uh... andassi a correre al buio in cerca di un padre a cui non importa...?}{}{}{}{}
+{250}{La tua rabbia è vuota. Non hai bisogno di proteggerlo da me.}{}{5}{pe 8}{258}{re +10}
+{251}{E cosa ha lasciato dietro di sé per te, Randver?}{}{5}{}{264}{}
+{252}{Ti prego, chiariscimi perché provasse tanta vergogna per le sue azioni.}{}{5}{lf10 0}{346}{lf10 1, lc1 4}
+{253}{Non lo so e non me ne importa più. Vado a cercarlo io stesso adesso.}{}{5}{}{571}{lf19 1}
+{258}{[Sospira] Vedi più della maggior parte delle persone, amico mio. Hai ragione... non provo alcun astio verso mio padre. Il mio cuore si spezza ogni giorno in cui lui è lontano...}{[Sospira] Vedi più della maggior parte delle persone, amico mio. Hai ragione... non provo alcun astio verso mio padre. Il mio cuore si spezza ogni giorno in cui lui è lontano...}{}{}{}{}
+{259}{Cerco la verità. Penso che anche vostro padre lo vorrebbe.}{}{5}{}{261}{}
+{261}{Vi credo, straniero. Davvero. Potrei anche essere in grado di indicarvi la giusta direzione.}{Vi credo, straniero. Davvero. Potrei anche essere in grado di indicarvi la giusta direzione.}{}{}{}{}
+{262}{Qualsiasi aiuto vorrai darmi sarebbe apprezzato...}{}{5}{}{280}{}
+{264}{Per me? Ha lasciato un clan in rovina... la sua gente confusa e spaventata dai cambiamenti del nostro mondo, ferita dall'abbandono del loro padre del clan e Re. E tocca a me... proprio a me!... tenerci uniti...}{Per me? Ha lasciato un clan in rovina... la sua gente confusa e spaventata dai cambiamenti del nostro mondo, ferita dall'abbandono del loro padre del clan e Re. E tocca a me... proprio a me!... tenerci uniti...}{}{}{}{}
+{265}{Hai fatto del tuo meglio, Randver. Tuo padre sarebbe fiero.}{}{5}{}{268}{re +10}
+{266}{Tu sei un Thunder Stone. Inizia a comportarti come tale, per tuo padre...}{}{5}{lf9 0}{299}{lf9 1}
+{268}{Ma sono così giovane. Il rispetto della mia gente deriva più dal mio nome che dalla mia esperienza. Eppure... "Un pugno di pietra lodata pesa più di un bracciolo di pomice." Me lo dice ancora... uh, voglio dire, me lo diceva...}{Ma sono così giovane. Il rispetto della mia gente deriva più dal mio nome che dalla mia esperienza. Eppure... "Un pugno di pietra lodata pesa più di un bracciolo di pomice." Me lo dice ancora... uh, voglio dire, me lo diceva...}{}{}{}{}
+{269}{Lo sapevo! L'avete visto! Dov'è?}{}{5}{}{288}{re -5}
+{270}{Sembra un uomo molto saggio. Spero un giorno di conoscerlo...}{}{5}{}{273}{}
+{271}{Mh. Non sono ancora sicuro del perché si vergognasse così tanto...}{}{5}{lf10 0}{346}{lf10 1, lc1 5}
+{273}{Credo che apprezzerebbe la vostra compagnia. Mio padre è un uomo di verità e rispetta gli uomini tagliati nella stessa pietra...}{Credo che apprezzerebbe la vostra compagnia. Mio padre è un uomo di verità e rispetta gli uomini tagliati nella stessa pietra...}{}{}{}{}
+{274}{Ne sono sicuro. Perché, esattamente, provava tanta vergogna?}{}{5}{lf10 0}{346}{lf10 1, lc1 6}
+{275}{Grazie. Credo sia meglio che vada... devo provare a trovarlo.}{}{5}{}{277}{}
+{277}{No, aspetta!...}{No, aspetta!...}{}{}{}{}
+{278}{Sì?}{}{5}{}{280}{}
+{280}{Devo ammetterlo... avete ragione. Lo vedo, quasi ogni giorno, sebbene dica pochissime parole. Vive nelle profondità del Dredge, ma ho un passaggio segreto attraverso cui viaggio, e al suo interno non incontrerete alcun problema. Entrate pure qui... c'è un passaggio segreto sotto il trono. Mi fido di voi, straniero. Trovate le vostre risposte. Fate la cosa giusta. Prego che vi dica ciò che avete bisogno di sapere...}{Devo ammetterlo... avete ragione. Lo vedo, quasi ogni giorno, sebbene dica pochissime parole. Vive nelle profondità del Dredge, ma ho un passaggio segreto attraverso cui viaggio, e al suo interno non incontrerete alcun problema. Entrate pure qui... c'è un passaggio segreto sotto il trono. Mi fido di voi, straniero. Trovate le vostre risposte. Fate la cosa giusta. Prego che vi dica ciò che avete bisogno di sapere...}{}{}{}{lf14 1, gf1056 1, ru 2045}
+{281}{Certamente ci proverò. Grazie per il vostro aiuto, Randver.}{}{5}{}{-9}{}
+{284}{È nel Dredge... ma come vi ho detto, c'è un passaggio segreto che vi condurrà dritto da lui. Si trova sul pavimento della mia stanza...}{È nel Dredge... ma come vi ho detto, c'è un passaggio segreto che vi condurrà dritto da lui. Si trova sul pavimento della mia stanza...}{}{}{}{}
+{285}{Grazie. Un'altra cosa...}{}{5}{}{61}{}
+{286}{Vado da lui immediatamente...}{}{5}{}{0}{}
+{288}{C-cosa? Mi dai del bugiardo? Sono stanco di parlare, straniero. Ti auguro la migliore fortuna, ma non posso darti altro...}{C-cosa? Mi dai del bugiardo? Sono stanco di parlare, straniero. Ti auguro la migliore fortuna, ma non posso darti altro...}{}{}{}{}
+{289}{Certamente no. Sto solo cercando di scoprire la verità...}{}{5}{}{293}{re +5}
+{290}{Tuo padre disapproverebbe questo atteggiamento, Randver...}{}{5}{lf9 0}{299}{lf9 1, re -10}
+{291}{Mi dispiace che la pensiate così. Ora vado a trovare vostro padre...}{}{5}{}{571}{lf19 1}
+{293}{Davvero? La posta in gioco è altissima in questa partita che stiamo giocando... come posso conoscere la roccia su cui poggia la tua anima?}{Davvero? La posta in gioco è altissima in questa partita che stiamo giocando... come posso conoscere la roccia su cui poggia la tua anima?}{}{}{}{}
+{294}{Fidati del tuo istinto. Cerco solo di far luce su tutta questa vicenda...}{}{5}{}{261}{re +5}
+{295}{Fai attenzione. Abbiamo già visto UNA VOLTA i frutti di un giudizio avventato...}{}{5}{lf9 1}{309}{re -10}
+{296}{Sembra che soffriate della stessa viltà di vostro padre...}{}{5}{lf9 0}{299}{lf9 1, re -10}
+{297}{Immagino di no. Ti lascio andare a cercarlo.}{}{5}{}{571}{lf19 1}
+{299}{Non parlare MAI più della mia famiglia, del mio onore o di mio padre! Ti fracasserei il cranio piuttosto che sentirti pronunciare un'altra parola insensata!}{Non parlare MAI più della mia famiglia, del mio onore o di mio padre! Ti fracasserei il cranio piuttosto che sentirti pronunciare un'altra parola insensata!}{}{}{}{}
+{300}{Perdonatemi, voglio solo fare la cosa giusta...}{}{5}{}{304}{re +5}
+{301}{Le tue minacce sono vuote, Re in Attesa. Non tirare la corda...}{}{5}{}{312}{re -10}
+{302}{Forse ho esagerato. Andrò a cercarlo per conto mio.}{}{5}{}{571}{lf19 1}
+{304}{Davvero? Come posso esserne certo? State parlando di mio padre... della mia gente! C'è così tanto in gioco! Come posso saperlo?}{Davvero? Come posso esserne certo? State parlando di mio padre... della mia gente! C'è così tanto in gioco! Come posso saperlo?}{}{}{}{}
+{305}{Fidati del tuo istinto. Cerco solo di far luce su tutta questa vicenda...}{}{5}{}{261}{re +5}
+{306}{Fai attenzione. Abbiamo già visto UNA VOLTA i frutti di un giudizio avventato...}{}{5}{lf9 1}{309}{re -10}
+{307}{Immagino di no. Ti lascio andare a cercare Loghaire.}{}{5}{}{571}{lf19 1}
+{309}{Credo di aver sentito abbastanza vostre parole. Lasciatemi, straniero... vi lascio a cercare mio padre da solo.}{Credo di aver sentito abbastanza vostre parole. Lasciatemi, straniero... vi lascio a cercare mio padre da solo.}{}{}{}{gf2650 1}
+{310}{Allora vi lascio. Vado a trovare vostro padre.}{}{5}{}{0}{lf19 1}
+{312}{Minacciami ancora, straniero, e giuro sul mio nome che il tuo sangue scorrerà.}{Minacciami ancora, straniero, e giuro sul mio nome che il tuo sangue scorrerà.}{}{}{}{}
+{313}{Capisco. Forse sarebbe meglio se me ne andassi. Addio.}{}{5}{}{0}{}
+{314}{Vi sfido, Blunder Stone. Preparatevi a morire.}{}{5}{}{}{co, fl 316}
+{316}{Stupido forestiero! La pagherete con la vita!}{Stupido forestiero! La pagherete con la vita!}{}{}{}{}
+{321}{Dovrei dissentire. Penso che sia meglio riprendere la nostra precedente discussione...}{Dovrei dissentire. Penso che sia meglio riprendere la nostra precedente discussione...}{}{}{}{}
+{322}{TU devi sapere dove si trova. Posso convincerti a dirtelo?}{}{5}{lf7 1, lf8 1, ps 8, lc1 1}{244}{}
+{323}{TU devi sapere dove si trova. Posso convincerti a dirtelo?}{}{5}{lf7 1, lf8 1, ps -7, lc1 1}{241}{}
+{324}{Cosa devo aspettarmi di trovare in questo... ehm... Dredge?}{}{5}{lf7 0, lc1 1}{234}{lf7 1}
+{325}{TU devi sapere dove si trova. Posso convincerti a dirtelo?}{}{5}{lf7 1, lf8 1, ps 8, lc1 2}{244}{}
+{326}{TU devi sapere dove si trova. Posso convincerti a dirtelo?}{}{5}{lf7 1, lf8 1, ps -7, lc1 2}{241}{}
+{327}{Cos'è esattamente il Dredge, e dove lo trovo?}{}{5}{lf8 0, lc1 2}{228}{lf8 1}
+{328}{D'accordo... sei suo figlio. Saresti andato a cercarlo...}{}{5}{lc1 3}{249}{}
+{329}{D'accordo. Ma avverto che la tua rabbia verso tuo padre è vuota...}{}{5}{pe 8, lc1 4}{258}{re +10}
+{330}{Bene. Cosa vi ha lasciato vostro padre, Randver?}{}{5}{lc1 4}{264}{}
+{331}{Bene! Ma i vostri modi vi tradiscono! L'avete visto...!}{}{5}{lc1 5}{288}{}
+{332}{Loghaire sembra un uomo molto saggio. Spero un giorno di conoscerlo...}{}{5}{lc1 5}{273}{}
+{333}{Capisco. Penso che sia meglio che vada... devo cercare di trovarlo.}{}{5}{lc1 6}{277}{}
+{346}{È un discorso complesso, amico mio. Uno molto lungo che non sono certo tu possa comprendere appieno...}{È un discorso complesso, amico mio. Uno molto lungo che non sono certo tu possa comprendere appieno...}{}{}{}{}
+{347}{Credo che le mie facoltà mentali siano all'altezza del compito...}{}{10}{}{351}{}
+{348}{Credo che le mie facoltà mentali siano all'altezza del compito...}{}{-9}{}{321}{}
+{349}{Forse hai ragione... riprendiamo la nostra discussione di prima...}{}{5}{}{444}{}
+{351}{Mh. Forse avete ragione. Bene. I motivi della partenza di mio padre sono legati a una tradizione senza tempo... in verità, a suo parere, non aveva altra scelta che lasciare il suo clan. Stava solo facendo quella che considerava la sua unica scelta...}{Mh. Forse avete ragione. Bene. I motivi della partenza di mio padre sono legati a una tradizione senza tempo... in verità, a suo parere, non aveva altra scelta che lasciare il suo clan. Stava solo facendo quella che considerava la sua unica scelta...}{}{}{}{}
+{352}{Hai parlato di tradizioni naniche... di quali parli?}{}{5}{}{360}{}
+{353}{Hai detto "a suo parere...". Sei in disaccordo con la sua scelta?}{}{5}{}{355}{}
+{355}{Forse dovresti chiederlo più tardi, dopo aver ascoltato ciò che ho da dire...}{Forse dovresti chiederlo più tardi, dopo aver ascoltato ciò che ho da dire...}{}{}{}{}
+{356}{Certamente... ti prego, continua. Stavi parlando della tradizione?}{}{5}{}{360}{}
+{360}{Forse tradizione non è la parola giusta. Filosofia sarebbe più adatta, sebbene noi nani raramente ci consideriamo filosofi. Una filosofia, per come la intende la maggior parte della gente, implica un certo grado di opinione soggettiva e una particolare apertura mentale verso altri filoni di pensiero. Ciò di cui parlo è diverso...}{Forse tradizione non è la parola giusta. Filosofia sarebbe più adatta, sebbene noi nani raramente ci consideriamo filosofi. Una filosofia, per come la intende la maggior parte della gente, implica un certo grado di opinione soggettiva e una particolare apertura mentale verso altri filoni di pensiero. Ciò di cui parlo è diverso...}{}{}{}{}
+{361}{Non esistono AFFATTO filosofi nani?}{}{5}{}{364}{}
+{362}{A cosa ti riferisci esattamente?}{}{5}{}{367}{}
+{364}{Vi sono stati coloro che potresti considerare filosofi. Ricordi prima, quando ho menzionato Lorek l'Abiuratore e le Guerre dei Clan? Lorek era ciò che definiresti un filosofo. Sfortunatamente, le sue vedute erano terribilmente, terribilmente distorte. Chiedimi di lui più tardi...}{Vi sono stati coloro che potresti considerare filosofi. Ricordi prima, quando ho menzionato Lorek l'Abiuratore e le Guerre dei Clan? Lorek era ciò che definiresti un filosofo. Sfortunatamente, le sue vedute erano terribilmente, terribilmente distorte. Chiedimi di lui più tardi...}{}{}{}{}
+{365}{Lo farò. Di cosa parlavate prima...?}{}{5}{}{367}{}
+{367}{Sto parlando della sostanza delle anime naniche, dei principi secondo cui viviamo, del nostro tessuto morale... sebbene la morale non c'entri nulla. Non la morale come la intendono i più. Quello di cui parlo, amico, è ciò che è noto come la Pietra e la Forma...}{Sto parlando della sostanza delle anime naniche, dei principi secondo cui viviamo, del nostro tessuto morale... sebbene la morale non c'entri nulla. Non la morale come la intendono i più. Quello di cui parlo, amico, è ciò che è noto come la Pietra e la Forma...}{}{}{}{}
+{368}{Continuate, vi prego...}{}{5}{}{375}{}
+{369}{Aspetta... che intendi quando dici che la moralità non c'entra nulla...?}{}{5}{}{371}{}
+{371}{La moralità, al suo livello più elementare, presuppone una scelta, amico mio. Vivere secondo un codice "morale" implica che ne esista, per sua natura, uno "immorale". Non sono termini che impieghiamo nelle discussioni riguardanti i principi intangibili dei nani. Se comprendi questo, il resto sarà più semplice. Come ti ho detto prima, noi facciamo riferimento a ciò che è noto come la Pietra e la Forma...}{La moralità, al suo livello più elementare, presuppone una scelta, amico mio. Vivere secondo un codice "morale" implica che ne esista, per sua natura, uno "immorale". Non sono termini che impieghiamo nelle discussioni riguardanti i principi intangibili dei nani. Se comprendi questo, il resto sarà più semplice. Come ti ho detto prima, noi facciamo riferimento a ciò che è noto come la Pietra e la Forma...}{}{}{}{}
+{372}{Grazie per averlo chiarito. Ti prego, continua...}{}{5}{}{375}{}
+{373}{Sono stufo di questo. Continuiamo la nostra precedente discussione...}{}{5}{}{444}{}
+{375}{Essere un Nano... cosa significa? Il nostro carattere è definito dall'immobilità, dalla solidità della pietra. Noi nani non vediamo l'anima come qualcosa di effimero o transitorio... bensì radicata in questa realtà quanto le montagne in cui scolpiamo le nostre dimore... comprendi?}{Essere un Nano... cosa significa? Il nostro carattere è definito dall'immobilità, dalla solidità della pietra. Noi nani non vediamo l'anima come qualcosa di effimero o transitorio... bensì radicata in questa realtà quanto le montagne in cui scolpiamo le nostre dimore... comprendi?}{}{}{}{}
+{376}{Chiaramente... state parlando della comunanza nanica...?}{}{5}{}{382}{}
+{377}{Credo di sì, ma potreste spiegarmi un po' meglio...?}{}{5}{}{379}{}
+{379}{Prendi questo monte... vederlo stagliarsi all'orizzonte può infiammarci il cuore, e con grida roche e rotte dal pianto gli rivolgiamo il nostro saluto o il nostro addio. Ma vivere dentro di lui! Sentirlo muoversi e assestarsi, scricchiolare, con le vene ricolme di sangue d'oro e d'argento... ed egli è al contempo duro e generoso, e noi gioiamo di entrambe le cose perché siamo Nani.}{Prendi questo monte... vederlo stagliarsi all'orizzonte può infiammarci il cuore, e con grida roche e rotte dal pianto gli rivolgiamo il nostro saluto o il nostro addio. Ma vivere dentro di lui! Sentirlo muoversi e assestarsi, scricchiolare, con le vene ricolme di sangue d'oro e d'argento... ed egli è al contempo duro e generoso, e noi gioiamo di entrambe le cose perché siamo Nani.}{}{}{}{}
+{380}{Tratti nanici comuni, sì... ma c'è dell'altro?}{}{5}{}{382}{}
+{382}{Sì!... Parlo sia in senso metaforico che letterale... noi siamo nani, e c'è molto in noi che è simile alla pietra. Non ci sentiamo mai così a casa come quando essa ci circonda, e ci porta il ruggito dei grandi flussi fusi, o il lento lamento dei fiumi oceanici sotterranei, o, quando tutto è tranquillo, sussurri montani così intrisi di tempo che perfino le stelle erano giovani quando furono pronunciati per la prima volta...}{Sì!... Parlo sia in senso metaforico che letterale... noi siamo nani, e c'è molto in noi che è simile alla pietra. Non ci sentiamo mai così a casa come quando essa ci circonda, e ci porta il ruggito dei grandi flussi fusi, o il lento lamento dei fiumi oceanici sotterranei, o, quando tutto è tranquillo, sussurri montani così intrisi di tempo che perfino le stelle erano giovani quando furono pronunciati per la prima volta...}{}{}{}{}
+{383}{E quindi...}{}{5}{}{385}{}
+{385}{E quindi... comprendere questo significa comprendere parte di ciò che ci rende nani... questi amori sono immobili e immutabili, e così noi siamo come la Pietra.}{E quindi... comprendere questo significa comprendere parte di ciò che ci rende nani... questi amori sono immobili e immutabili, e così noi siamo come la Pietra.}{}{}{}{}
+{386}{Stai dicendo che tutti i nani sono uguali?}{}{5}{}{390}{}
+{387}{Capisco. Ma che mi dite della Forma?}{}{5}{}{397}{}
+{388}{Sono stufo di questo. Continuiamo la nostra precedente discussione...}{}{5}{}{444}{}
+{390}{Certamente no. Esistono molti tipi di pietra. Ciò di cui parlo è la materia da cui siamo tutti intagliati, non l'aspetto che assumiamo in seguito. Quello, amico mio, è ciò che chiamiamo la Forma. È molto importante comprendere la differenza... la comprendi?}{Certamente no. Esistono molti tipi di pietra. Ciò di cui parlo è la materia da cui siamo tutti intagliati, non l'aspetto che assumiamo in seguito. Quello, amico mio, è ciò che chiamiamo la Forma. È molto importante comprendere la differenza... la comprendi?}{}{}{}{}
+{391}{Sì... ti prego, dimmi di più...}{}{5}{}{397}{}
+{392}{Sono ancora un po' confuso... potreste spiegarvi meglio?}{}{5}{}{394}{}
+{394}{Quando parlo della Pietra, parlo di quelle cose immutabili e innegabili che fanno di noi dei nani. Per fare un paragone... la pietra è pietra a causa di comuni proprietà fisiche e minerali. Io dico che l'anima dei nani è la stessa...}{Quando parlo della Pietra, parlo di quelle cose immutabili e innegabili che fanno di noi dei nani. Per fare un paragone... la pietra è pietra a causa di comuni proprietà fisiche e minerali. Io dico che l'anima dei nani è la stessa...}{}{}{}{}
+{395}{Grazie. E la Forma?}{}{5}{}{397}{}
+{397}{La Forma è ciò che ci PLASMA, ciò che definisce il nostro essere, il nostro scopo e le cose che diciamo e facciamo. Come vi sono molti tipi di pietra, così vi sono altrettante forme. Il granito per i mattoni, lo scisto per le pietre da affilatura, il marmo per le statue e il cristallo per ciò che è fragile e preciso.}{La Forma è ciò che ci PLASMA, ciò che definisce il nostro essere, il nostro scopo e le cose che diciamo e facciamo. Come vi sono molti tipi di pietra, così vi sono altrettante forme. Il granito per i mattoni, lo scisto per le pietre da affilatura, il marmo per le statue e il cristallo per ciò che è fragile e preciso.}{}{}{}{}
+{398}{Aspetta... è la Forma che definisce ciò che la Pietra diventa?}{}{5}{}{409}{}
+{399}{Spiegatevi un po' meglio, vi prego...}{}{5}{}{402}{}
+{400}{Ne ho abbastanza. Per quanto riguarda ciò di cui discutevamo prima...}{}{5}{}{444}{}
+{402}{Come posso rendervi la cosa più chiara?... una pietra restituisce ciò che racchiude già dentro di sé, e così noi, in quanto nani, guardiamo dentro di noi e vediamo ciò che siamo destinati a diventare.}{Come posso rendervi la cosa più chiara?... una pietra restituisce ciò che racchiude già dentro di sé, e così noi, in quanto nani, guardiamo dentro di noi e vediamo ciò che siamo destinati a diventare.}{}{}{}{}
+{403}{Quindi, simbolicamente, il 'quarzo' sarebbe la Forma di una Pietra...}{}{5}{}{406}{}
+{404}{Aspetta... è la Forma che definisce ciò che la Pietra diventa?}{}{5}{}{409}{}
+{406}{'Quarzo' non è la Forma, ma la sua Forma è legata al suo essere quarzo... sia l'alabastro sia il marmo sono pietra, ma le Forme che possono assumere sono profondamente diverse... non è difficile da comprendere, ma è importante...}{'Quarzo' non è la Forma, ma la sua Forma è legata al suo essere quarzo... sia l'alabastro sia il marmo sono pietra, ma le Forme che possono assumere sono profondamente diverse... non è difficile da comprendere, ma è importante...}{}{}{}{}
+{407}{Capisco. E la Forma definisce ciò che la Pietra diventa...?}{}{5}{}{409}{}
+{409}{Questo è il concetto più importante. L'una non può esistere senza l'altra. Entro una certa misura, la Forma definisce ciò che la Pietra diviene... la selce produce un buon acciarino... ma è altrettanto vero il contrario... non puoi fabbricare un buon acciarino senza selce. La Forma scaturisce dalla Pietra, ma la Pietra dipende dalla Forma... comprendi?}{Questo è il concetto più importante. L'una non può esistere senza l'altra. Entro una certa misura, la Forma definisce ciò che la Pietra diviene... la selce produce un buon acciarino... ma è altrettanto vero il contrario... non puoi fabbricare un buon acciarino senza selce. La Forma scaturisce dalla Pietra, ma la Pietra dipende dalla Forma... comprendi?}{}{}{}{}
+{410}{Voglio essere sicuro di aver capito...}{}{5}{}{412}{}
+{412}{Forse è espresso in modo più semplice così. Come l'ardesia si sfalda e si spacca sotto lo scalpello dello scultore, così farà un nano che non conosce il proprio scopo, non conosce la propria Forma.}{Forse è espresso in modo più semplice così. Come l'ardesia si sfalda e si spacca sotto lo scalpello dello scultore, così farà un nano che non conosce il proprio scopo, non conosce la propria Forma.}{}{}{}{}
+{413}{Capisco. Interessante. Dunque, per quanto riguarda vostro padre...}{}{5}{}{428}{}
+{414}{Quindi... la Pietra e la Forma definiscono la vostra "moralità"...}{}{5}{}{418}{}
+{415}{Sembra che il Fato stia giocando un ruolo molto importante qui...}{}{5}{}{423}{}
+{416}{Sono stufo di questo. Vorrei tornare alla nostra precedente discussione...}{}{5}{}{444}{}
+{418}{Esattamente... sembri comprenderlo molto bene. La moralità nanica... le scelte che compiamo... al livello più profondo, è definita dal nostro stesso essere nani. L'etica del lavoro, l'amore per la famiglia, il rispetto per la saggezza... questa è la nostra moralità. Non le vediamo come scelte, perché, in quanto nani, rappresentano semplicemente ciò che siamo. La Pietra è l'esistenza di tali cose... la Forma ne è l'espressione.}{Esattamente... sembri comprenderlo molto bene. La moralità nanica... le scelte che compiamo... al livello più profondo, è definita dal nostro stesso essere nani. L'etica del lavoro, l'amore per la famiglia, il rispetto per la saggezza... questa è la nostra moralità. Non le vediamo come scelte, perché, in quanto nani, rappresentano semplicemente ciò che siamo. La Pietra è l'esistenza di tali cose... la Forma ne è l'espressione.}{}{}{}{}
+{419}{Capisco. Ma il Fato sembra giocare un ruolo molto importante qui...}{}{5}{}{423}{}
+{420}{Quindi, parlando di Pietra e Forma in relazione a tuo padre...}{}{5}{}{428}{}
+{423}{Se intendete dire che siamo "destinati" fin dalla nascita a essere un particolare tipo di persona, vi sbagliate, sebbene possa capire da dove derivi questa conclusione. Ho detto solo che la vostra Forma deve essere fedele alla vostra Pietra. L'uso della parola "destino" presuppone una linea unica e inalterabile. Lo scopo nanico è una stanza con molte porte...}{Se intendete dire che siamo "destinati" fin dalla nascita a essere un particolare tipo di persona, vi sbagliate, sebbene possa capire da dove derivi questa conclusione. Ho detto solo che la vostra Forma deve essere fedele alla vostra Pietra. L'uso della parola "destino" presuppone una linea unica e inalterabile. Lo scopo nanico è una stanza con molte porte...}{}{}{}{}
+{424}{Quindi, parlando di Pietra e Forma in relazione a tuo padre...}{}{5}{}{428}{}
+{425}{Pertanto, la Pietra e la Forma definiscono la vostra "moralità"...}{}{5}{}{418}{}
+{426}{Sono stufo di questo. Vorrei tornare alla nostra precedente discussione...}{}{5}{}{444}{}
+{428}{Mio padre ci ha lasciato perché sentiva di aver tradito sia la propria Pietra sia la propria Forma. Sentiva che permettere agli elfi di bandire i suoi fratelli fosse un tradimento della sua Pietra. Quel medesimo atto era anche un tradimento della sua Forma, essendo egli il Re dei Nani. Privo di entrambe, era vuoto.}{Mio padre ci ha lasciato perché sentiva di aver tradito sia la propria Pietra sia la propria Forma. Sentiva che permettere agli elfi di bandire i suoi fratelli fosse un tradimento della sua Pietra. Quel medesimo atto era anche un tradimento della sua Forma, essendo egli il Re dei Nani. Privo di entrambe, era vuoto.}{}{}{}{}
+{429}{E qual è la tua opinione, Randver? È stato un tradimento?}{}{5}{}{438}{}
+{430}{E Lorek l'Abiuratore?}{}{5}{}{432}{gf1064 1}
+{432}{Lorek era un nano che aveva tradito la sua Pietra... credeva che il suo clan fosse superiore a quello degli altri nani e che per questo solo loro fossero degni di regnare. Chiunque si opponesse a lui veniva messo a morte. Le sue parole erano malvagie, ma le pronunciava bene. Molti nani lo seguirono e molti altri morirono a causa di ciò.}{Lorek era un nano che aveva tradito la sua Pietra... credeva che il suo clan fosse superiore a quello degli altri nani e che per questo solo loro fossero degni di regnare. Chiunque si opponesse a lui veniva messo a morte. Le sue parole erano malvagie, ma le pronunciava bene. Molti nani lo seguirono e molti altri morirono a causa di ciò.}{}{}{}{}
+{433}{La Pietra di Lorek era imperfetta... la sua Forma non poteva essere diversa...}{}{5}{}{435}{}
+{435}{Ben detto, amico mio. Possiedi una saggezza superiore ai tuoi anni...}{Ben detto, amico mio. Possiedi una saggezza superiore ai tuoi anni...}{}{}{}{}
+{436}{E la tua opinione sulla scelta di tuo padre?}{}{5}{}{438}{}
+{438}{Vi sono momenti, amico mio, in cui le scelte che siamo costretti a compiere non possono restare fedeli sia alla Forma sia alla Pietra. Ho riflettuto a lungo e intensamente sulla questione... non ho le risposte. Ma so che mio padre è un nano tra i nani. C'è un detto fra noi... "Pesa la tua stessa Pietra." Non spetta a me decidere...}{Vi sono momenti, amico mio, in cui le scelte che siamo costretti a compiere non possono restare fedeli sia alla Forma sia alla Pietra. Ho riflettuto a lungo e intensamente sulla questione... non ho le risposte. Ma so che mio padre è un nano tra i nani. C'è un detto fra noi... "Pesa la tua stessa Pietra." Non spetta a me decidere...}{}{}{}{}
+{439}{Grazie, Randver. Sento di comprendere meglio tuo padre...}{}{5}{}{441}{}
+{441}{No, grazie a te, amico mio. Sono pochi i forestieri a cui importerebbe anche solo chiedere. È un bene che oggi abbia condiviso queste cose con te...}{No, grazie a te, amico mio. Sono pochi i forestieri a cui importerebbe anche solo chiedere. È un bene che oggi abbia condiviso queste cose con te...}{}{}{}{gf1051 1, ru 2044}
+{442}{Possiamo continuare la nostra precedente discussione?}{}{6}{}{444}{}
+{444}{Certamente... dove eravamo rimasti?}{Certamente... dove eravamo rimasti?}{}{}{}{}
+{445}{Di certo TU avrai qualche idea di dove si trovi?}{}{5}{lf7 1, lf8 1, ps 8, lc1 1}{244}{}
+{446}{Di certo TU avrai qualche idea di dove si trovi?}{}{5}{lf7 1, lf8 1, ps -7, lc1 1}{241}{}
+{447}{Cosa devo aspettarmi di trovare in questo... ehm... Dredge?}{}{5}{lf7 0, lc1 1}{234}{lf7 1}
+{448}{Di certo TU avrai qualche idea di dove si trovi?}{}{5}{lf7 1, lf8 1, ps 8, lc1 2}{244}{}
+{449}{Di certo TU avrai qualche idea di dove si trovi?}{}{5}{lf7 1, lf8 1, ps -7, lc1 2}{241}{}
+{450}{Cos'è esattamente il Dredge, e dove lo trovo?}{}{5}{lf8 0, lc1 2}{228}{lf8 1}
+{451}{Sei suo figlio. Immaginavo che saresti andato a cercarlo...}{}{5}{lc1 3}{249}{}
+{452}{Sento che la vostra rabbia verso vostro padre è vuota, Randver...}{}{5}{pe 8, lc1 4}{258}{re +10}
+{453}{Che cosa ti ha lasciato tuo padre, Randver?}{}{5}{lc1 4}{264}{}
+{454}{Le tue parole mi dicono che lo vedi spesso. Ora dov'è?}{}{5}{lc1 5}{288}{}
+{455}{Loghaire sembra un uomo molto saggio. Spero un giorno di conoscerlo...}{}{5}{lc1 5}{273}{}
+{456}{Penso che sia meglio che vada... devo cercare di trovare vostro padre.}{}{5}{lc1 6}{277}{}
+{460}{Vi auguro la migliore delle fortune nel trovarlo, amico mio...}{Vi auguro la migliore delle fortune nel trovarlo, amico mio...}{}{}{}{}
+{461}{Ne sono molto felice. Buona fortuna per la vostra ricerca. Spero che troviate la verità...}{Ne sono molto felice. Buona fortuna per la vostra ricerca. Spero che troviate la verità...}{}{}{}{}
+{462}{I nani sono per sempre in debito con te. Grazie infinite per il tuo aiuto, e che la buona sorte ti accompagni nella tua impresa...}{I nani sono per sempre in debito con te. Grazie infinite per il tuo aiuto, e che la buona sorte ti accompagni nella tua impresa...}{}{}{}{}
+{467}{Cosa non ti è chiaro?}{Cosa non ti è chiaro?}{}{}{}{}
+{468}{Raccontami di quando tuo padre se ne andò...}{}{5}{lf16 1}{477}{}
+{469}{E per quanto riguarda i motivi dietro l'esilio del CDM?}{}{5}{lf18 1}{481}{}
+{470}{Nulla, per ora. Ancora qualche domanda di carattere generale...}{}{5}{}{61}{}
+{477}{D'accordo. Sai che il Clan della Montagna Nera fu bandito, e sai che gli elfi vi erano coinvolti. Quando tornammo dal bando, la vergogna di mio padre per l'accaduto lo spinse all'esilio...}{D'accordo. Sai che il Clan della Montagna Nera fu bandito, e sai che gli elfi vi erano coinvolti. Quando tornammo dal bando, la vergogna di mio padre per l'accaduto lo spinse all'esilio...}{}{}{}{}
+{478}{Grazie... ancora qualche domanda generale...}{}{5}{}{61}{}
+{479}{Potrei aver bisogno di qualche chiarimento su un'altra questione...}{}{5}{}{467}{}
+{481}{Il Clan della Montagna Nera aveva mostrato a Gilbert Bates alcuni dei segreti della tecnologia. Per questo motivo, la tecnologia si diffuse a un ritmo allarmante in tutta Arcanum e, poco dopo, alcuni elfi si presentarono a mio padre esigendo una punizione. Chi fossero questi elfi, non lo so. La pena fu l'esilio del Clan della Montagna Nera, che mio padre approvò.}{Il Clan della Montagna Nera aveva mostrato a Gilbert Bates alcuni dei segreti della tecnologia. Per questo motivo, la tecnologia si diffuse a un ritmo allarmante in tutta Arcanum e, poco dopo, alcuni elfi si presentarono a mio padre esigendo una punizione. Chi fossero questi elfi, non lo so. La pena fu l'esilio del Clan della Montagna Nera, che mio padre approvò.}{}{}{}{}
+{482}{Grazie... ancora qualche domanda generale...}{}{5}{}{61}{}
+{483}{Potrei aver bisogno di qualche chiarimento su un'altra questione...}{}{5}{}{467}{}
+{490}{Io sono Randver Thunder Stone, figlio di Loghaire Thunder Stone. Sono il capo clan e Re in Attesa di tutti i nani, sia di sopra che di sotto i monti, nelle terre di Arcanum. Benvenuti nelle caverne del Clan della Ruota. Vi sembrate un po'... ehm... semplice, amico mio?}{Io sono Randver Thunder Stone, figlio di Loghaire Thunder Stone. Sono il capo clan e Re in Attesa di tutti i nani, sia di sopra che di sotto i monti, nelle terre di Arcanum. Benvenuti nelle caverne del Clan della Ruota. Vi sembrate un po'... ehm... semplice, amico mio?}{}{}{}{ru 2041}
+{491}{Semplice...? Uh, sì! Ho domande, Randy!}{}{-4}{}{500}{}
+{492}{Uh... io va.}{}{-4}{}{0}{}
+{500}{Certamente... come posso aiutarvi?}{Certamente... come posso aiutarvi?}{}{}{}{}
+{501}{Thor pelato due pietre chiuso in disperazione!}{}{-4}{qu1042 2, lf21 0, gf1052 0}{509}{lf21 1}
+{502}{Ho brutte notizie!}{}{-4}{lf23 0, lf24 0, lf25 0}{515}{}
+{503}{Tu no dove trovo Logare, Randy?}{}{-4}{lf23 1, lf24 1, lf25 1}{531}{}
+{504}{Ho trovato Logare!}{}{-4}{gf2737 1}{575}{}
+{505}{Ho trovato Logare. Mi ha detto cose!}{}{-4}{qu1017 4, gf2737 0}{}{fl 541}
+{506}{Deve anna.}{}{-4}{}{0}{}
+{509}{Thor pelato due... cosa? Aspetta! Intendi forse Thorvald Due Pietre?}{Thor pelato due... cosa? Aspetta! Intendi forse Thorvald Due Pietre?}{}{}{}{}
+{510}{Sì! Sì! Intrappolato nella disperazione!}{}{-4}{}{512}{}
+{512}{Capisco! È intrappolato sull'Isola della Disperazione! È via già da un bel pezzo... non c'è da stupirsi se non abbiamo avuto sue notizie! Manderemo subito un distaccamento a recuperarlo! Grazie per l'informazione...}{Capisco! È intrappolato sull'Isola della Disperazione! È via già da un bel pezzo... non c'è da stupirsi se non abbiamo avuto sue notizie! Manderemo subito un distaccamento a recuperarlo! Grazie per l'informazione...}{}{}{}{qu1042 4}
+{513}{Certo Randy! Ho altre domande...}{}{-4}{}{500}{}
+{515}{Brutte notizie, dici? Che c'è, mio semplice amico?}{Brutte notizie, dici? Che c'è, mio semplice amico?}{}{}{}{}
+{516}{So cose... [Digli quello che sai.]}{}{-4}{}{518}{}
+{518}{Capisco. Questa è una situazione molto grave, e nota appieno solo a mio padre. Non mi ha mai raccontato i dettagli dietro l'esilio del CDM...}{Capisco. Questa è una situazione molto grave, e nota appieno solo a mio padre. Non mi ha mai raccontato i dettagli dietro l'esilio del CDM...}{}{}{}{lf20 1}
+{519}{Ehm... io parlo con lui! Dov'è Loghaire?}{}{-4}{}{522}{}
+{522}{Mi dispiace, mio semplice amico. Mio padre è andato in esilio e non vedrà né parlerà con nessuno. In qualità di suo figlio, devo rispettare i suoi desideri...}{Mi dispiace, mio semplice amico. Mio padre è andato in esilio e non vedrà né parlerà con nessuno. In qualità di suo figlio, devo rispettare i suoi desideri...}{}{}{}{}
+{523}{Es-s-sil-lio...?}{}{-4}{lf24 0}{527}{lf24 1}
+{524}{Sai dove lo trovo, Randy?}{}{-4}{lf23 0}{531}{lf24 1}
+{527}{Sì. Dopo l'esilio del Clan della Montagna Nera, era così pieno di vergogna e dolore che lasciò il clan e scomparve nel Dredge... non è mai tornato.}{Sì. Dopo l'esilio del Clan della Montagna Nera, era così pieno di vergogna e dolore che lasciò il clan e scomparve nel Dredge... non è mai tornato.}{}{}{}{}
+{528}{Sai dove lo trovo, Randy?}{}{-4}{lf23 0}{531}{lf23 1}
+{529}{Tr-r-re-eg-gio?}{}{-4}{lf25 0}{536}{lf25 1}
+{531}{Ehm... mi spiace, ma non ne ho idea. Mi dice... cioè, mi disse, sai, quando partì... che il suo esilio non doveva mai essere disturbato. Mi dispiace. Se vuoi parlare con lui, dovrai trovarlo tu stesso nella Draga...}{Ehm... mi spiace, ma non ne ho idea. Mi dice... cioè, mi disse, sai, quando partì... che non doveva mai essere disturbato. Mi dispiace. Se vuoi parlare con lui, dovrai trovarlo tu stessa nella Draga...}{}{}{}{}
+{532}{Tr-r-re-eg-gio?}{}{-4}{lf25 0}{536}{lf25 1}
+{533}{Cos'è l'e-e-esi-i-lio?}{}{-4}{lf24 0}{527}{lf24 1}
+{534}{Io va ora.}{}{-4}{}{571}{}
+{536}{La Draga è una rete di vecchie miniere e caverne poco distante da qui... dove mio padre si è autoesiliato. L'ingresso si trova appena oltre l'entrata di queste sale, verso sud-est.}{La Draga è una rete di vecchie miniere e caverne poco distante da qui... dove mio padre si è autoesiliato. L'ingresso si trova appena oltre l'entrata di queste sale, verso sud-est.}{}{}{}{ru 2043}
+{537}{Sai dove lo trovo, Randy?}{}{-4}{lf23 0}{531}{lf23 1}
+{538}{Cos'è l'e-e-esi-i-lio?}{}{-4}{lf24 0}{527}{lf24 1}
+{539}{Io va ora.}{}{-4}{}{571}{}
+{541}{Sono contento che vi abbia parlato. Buona fortuna per la vostra ricerca.}{Sono contento che vi abbia parlato. Buona fortuna per la vostra ricerca.}{}{}{}{}
+{544}{Arrrggghhh! Tu! Mi hai ucciso! Non era ancora giunta la mia ora! Avevo ancora così tanto da fare! Ahhh! Il dolore... è insopportabile...}{Arrrggghhh! Tu! Mi hai ucciso! Non era ancora giunta la mia ora! Avevo ancora così tanto da fare! Ahhh! Il dolore... è insopportabile...}{}{}{}{}
+{545}{Sì, sì, lo so. Ma ho delle domande e tu risponderai...}{}{5}{}{548}{}
+{546}{E:}{}{5}{}{0}{}
+{548}{Non risponderò a nulla per voi, assassino... grrrrrr... ahhhh!!! Mi s-s-s-sentite? N-Nulla!}{Non risponderò a nulla per voi, assassino... grrrrrr... ahhhh!!! Mi s-s-s-sentite? N-Nulla!}{}{}{}{}
+{549}{Bene... posso aspettare qui tutto il giorno...}{}{5}{}{552}{}
+{550}{E:}{}{5}{}{0}{}
+{552}{Ooohhh! Ti combatterò per tutta l'eternità, se necessario...}{Ooohhh! Ti combatterò per tutta l'eternità, se necessario...}{}{}{}{}
+{553}{[Fischietta.]}{}{5}{}{556}{}
+{554}{E:}{}{5}{}{0}{}
+{556}{Nnnnnggghh! Ti prego! Lasciami in pace! Hai già preso abbastanza!!!}{Nnnnnggghh! Ti prego! Lasciami in pace! Hai già preso abbastanza!!!}{}{}{}{}
+{557}{Risposte o no?}{}{5}{}{560}{}
+{558}{E:}{}{5}{}{0}{}
+{560}{Va bene! Ahhh! Cosa vuoi sapere?}{Va bene! Ahhh! Cosa vuoi sapere?}{}{}{}{}
+{561}{Loghaire Thunder Stone... dov'è?}{}{5}{}{564}{}
+{562}{E:}{}{5}{}{0}{}
+{564}{Mio padre? Se n'è andato! Si è autoesiliato dopo il bando del Clan della Montagna Nera! Ti prego... oh dio...!}{Mio padre? Se n'è andato! Si è autoesiliato dopo il bando del Clan della Montagna Nera! Ti prego... oh dio...!}{}{}{}{}
+{565}{Dove è andato? Presto...}{}{5}{}{568}{}
+{566}{E:}{}{5}{}{0}{}
+{568}{Si è inoltrato nelle caverne del Dredge! L'ingresso si trova appena a sudest di qui... Aaaarrggghhh!!!}{Si è inoltrato nelle caverne del Dredge! L'ingresso si trova appena a sudest di qui... Aaaarrggghhh!!!}{}{}{}{lf26 1}
+{569}{Riposa in pace....}{}{5}{}{0}{}
+{570}{Lasciatemi in pace! Fa così male tornare indietro! Non conosco nient'altro! Aaaaarrrggghhh!}{Lasciatemi in pace! Fa così male tornare indietro! Non conosco nient'altro! Aaaaarrrggghhh!}{}{}{}{}
+{571}{Sì... devi procedere per la tua strada in questa faccenda, straniero. Dirò alle guardie all'entrata del Dredge di lasciarti passare. Buona giornata...}{Sì... devi procedere per la tua strada in questa faccenda, straniero. Dirò alle guardie all'entrata del Dredge di lasciarti passare. Buona giornata...}{}{}{}{gf2650 1}
+{572}{E:}{}{1}{}{0}{}
+{575}{Davvero? E cosa ti ha detto?}{Davvero? E cosa ti ha detto?}{}{}{}{}
+{576}{Beh, vediamo... sarebbe prima o dopo che l'ho ucciso?}{}{5}{}{}{rp 1072, rp -1054, co, fl 595}
+{577}{Ehm... non molto. Temo che non lo rivedrete più, purtroppo...}{}{5}{}{585}{}
+{578}{Uh... lui fa fatica a parlare dopo che io ucciso lui!}{}{-4}{}{}{rp 1072, rp -1054, co, fl 595}
+{579}{Uhm... ehm... lui dice che non torna! Mai!}{}{-4}{}{585}{}
+{585}{Capisco. [Randver china il capo.] Scusatemi. Preferirei essere lasciato solo...}{Capisco. [Randver china il capo.] Scusatemi. Preferirei essere lasciato solo...}{}{}{}{lf27 1}
+{586}{E:}{}{1}{}{0}{}
+{590}{[Randver è silenzioso, perso nei suoi pensieri.]}{[Randver è silenzioso, perso nei suoi pensieri.]}{}{}{}{}
+{595}{Cosa?! Traditore! Guardie! Mio padre è stato assassinato! Uccidetelo immediatamente!}{Cosa?! Traditrice! Guardie! Mio padre è stato assassinato! Uccidetela immediatamente!}{}{}{}{}

@@ -1,0 +1,129 @@
+{1}{G:}{G:}{}{}{}{lf 16 0}
+{2}{Cosa potete dirmi di Ashbury?}{}{5}{lf 12 0 , re 41}{27}{lf 12 1}
+{3}{Scusate, devo aver sentito male...}{}{5}{re-40, ch9}{19}{re50}
+{4}{Vi prego, scusatemi, signore. Mi spiace disturbarvi, signore.}{}{5}{re-40, ch-8}{23}{}
+{5}{Un'altra osservazione del genere e sarà l'ultima.}{}{5}{lf 10 0, re-40, sk2 10}{11}{re45, lf 10 1}
+{6}{Non devo certo subire certi insulti da uno come voi!}{}{5}{lf 10 1, re-40, sk2 10}{15}{re45}
+{7}{K:}{}{1}{re 41}{27}{}
+{9}{E:}{}{1}{}{0}{}
+{10}{Aiuto! Aiuto! Guardie!}{Aiuto! Aiuto! Guardie!}{}{}{}{ }
+{11}{[Si ammorbidisce nei vostri confronti.] Mmm... non vi ho mai visto prima... cosa volete da me?}{[Si ammorbidisce nei vostri confronti.] Mmm... non vi ho mai visto prima... cosa volete da me?}{}{}{}{}
+{12}{Voglio che paghiate per la vostra mancanza di rispetto, sciocco!}{}{5}{}{}{co, fl 10}
+{13}{Semplicemente un attimo del vostro tempo.}{}{5}{}{27}{}
+{14}{Nulla. Arrivederci.}{}{5}{}{0}{ }
+{15}{Oh, siete voi... di nuovo.}{Oh, siete voi... di nuovo.}{}{}{}{}
+{16}{È ora di pagare per la vostra mancanza di rispetto, verme!}{}{5}{}{}{co, fl 10}
+{17}{Ho un paio di cosette di cui parlarvi.}{}{5}{}{27}{}
+{18}{F:}{}{5}{}{0}{ }
+{19}{Eh? [Vi osserva come se avesse notato qualcosa che prima gli era sfuggito.] Voi, ehm, mi avete colto di sorpresa e, ehm, mi avete fatto prendere un bello spavento. Vi chiedo scusa per il mio commento, signore.}{Eh? [Vi osserva come se avesse notato qualcosa che prima gli era sfuggito.] Voi, ehm, mi avete colto di sorpresa e, ehm, mi avete fatto prendere un bello spavento. Vi chiedo scusa per il mio commento, signora.}{}{}{}{ }
+{21}{È già dimenticato.}{}{5}{}{27}{ }
+{22}{E:}{}{5}{}{0}{ }
+{23}{[Sembra molto impaziente con voi.] Perché mai dovrei degnarmi di parlare con qualcuno del vostro... lignaggio... o della sua totale mancanza?}{[Sembra molto impaziente con voi.] Perché mai dovrei degnarmi di parlare con qualcuno del vostro... lignaggio... o della sua totale mancanza?}{}{}{}{ }
+{24}{Vi prego, signore, chiedo soltanto un istante del vostro tempo.}{}{5}{}{27}{re41}
+{26}{E:}{}{5}{}{0}{ }
+{27}{Cos'è, allora?}{Cos'è, allora?}{}{}{}{}
+{28}{W:}{}{1}{lf 11 0}{38}{}
+{29}{C:}{}{1}{lf 16 0}{32}{lf 16 1}
+{30}{R:($0, 1070-1075)}{}{1}{lf 15 0}{32}{lf 15 1}
+{31}{E:}{}{1}{}{0}{}
+{32}{Altro?}{Altro?}{}{}{}{}
+{33}{W:}{}{1}{lf 11 0}{38}{}
+{34}{C:}{}{1}{lf 16 0}{32}{lf 16 1}
+{35}{Sembra che la fortuna vi abbia voltato le spalle, "Amico".}{}{5}{sk 5 10, lf4 0, lf 11 1}{43}{}
+{36}{R:($0, 1070-1075)}{}{1}{lf 15 0}{32}{lf 15 1}
+{37}{E:}{}{1}{}{0}{}
+{38}{Potete chiamarmi "amico", per ora. Non mi piace rispondere a troppe domande, può essere pericoloso per la salute.}{Potete chiamarmi "amico", per ora. Non mi piace rispondere a troppe domande, può essere pericoloso per la salute.}{}{}{}{lf 11 1}
+{39}{Sembra che la fortuna non vi sorrida, "amico".}{}{5}{sk 5 10, lf4 0, lf 11 1}{43}{}
+{40}{K:}{}{1}{}{32}{}
+{41}{E:}{}{1}{}{0}{}
+{43}{Ho visto giorni migliori, questo è certo. Come vi chiamate, signore?}{Ho visto giorni migliori, questo è certo. Come vi chiamate, signore?}{}{}{}{lf4 1}
+{44}{Mi chiamo @pcname@.}{}{5}{re -49}{60}{}
+{45}{Mi chiamo @pcname@.}{}{5}{re 50}{47}{}
+{46}{Il mio nome non ha importanza.}{}{5}{}{60}{}
+{47}{[Vi squadra da capo a piedi.] Lasciate che vi dia un consiglio, @pcname@. Nel nostro mestiere non è propriamente saggio raccontare troppo di sé agli estranei. [Nota il vostro disagio.] Ma state tranquillo, ragazzo mio, con Phineas McGee non correte alcun pericolo! [Ride.] Per caso conoscete un mio amico di nome Pollock, a Tarant?}{[Vi squadra da capo a piedi.] Lasciate che vi dia un consiglio, @pcname@. Nel nostro mestiere non è propriamente saggio raccontare troppo di sé agli estranei. [Nota il vostro disagio.] Ma state tranquilla, signorina, con Phineas McGee non correte alcun pericolo! [Ride.] Per caso conoscete un mio amico di nome Pollock, a Tarant?}{}{}{}{}
+{48}{No, non credo di averne avuto il piacere.}{}{5}{}{67}{}
+{49}{Sì, ho sentito parlare di lui.}{}{5}{qa 1089 1}{54}{re -5}
+{50}{Ah! Quel cane è già due metri sottoterra!}{}{5}{gf2187 1}{127}{re + 15, lf 13 1}
+{51}{Si potrebbe dire che io e lui abbiamo avuto... dei trascorsi.}{}{5}{qa 1089 2}{54}{re -5}
+{52}{Sì, lo conosco quel lurido verme doppiogiochista!}{}{5}{qa 1089 1}{69}{re + 10}
+{53}{E:}{}{5}{}{0}{}
+{54}{[Sembra improvvisamente un po' nervoso.] Beh, ehm, dico sempre che ogni amico di Pollock è anche amico mio. Ehm... come posso aiutarvi?}{[Sembra improvvisamente un po' nervoso.] Beh, ehm, dico sempre che ogni amico di Pollock è anche amico mio. Ehm... come posso aiutarvi?}{}{}{}{lf 17 1}
+{55}{R:($0, 1070-1075)}{}{5}{}{133}{}
+{56}{Ho detto che conosco Pollock... NON è mio amico.}{}{5}{}{67}{lf 17 0}
+{57}{C:}{}{5}{}{133}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{}{}{}{}{}{}
+{60}{Mmm... non credo che ci siamo mai incontrati. Conoscete un mio amico di nome Pollock?}{Mmm... non credo che ci siamo mai incontrati. Conoscete un mio amico di nome Pollock?}{}{}{}{}
+{61}{No, non credo di averne avuto il piacere.}{}{5}{}{67}{}
+{62}{Sì, ho sentito parlare di lui.}{}{5}{qa 1089 1}{54}{}
+{63}{Ah! Quel cane è già due metri sottoterra!}{}{5}{gf2187 1}{127}{re + 15, lf 13 1}
+{64}{Si potrebbe dire che io e lui abbiamo avuto... dei trascorsi.}{}{5}{qa 1089 2}{54}{}
+{65}{Sì, lo conosco quel lurido verme doppiogiochista!}{}{5}{qa 1089 1}{69}{}
+{66}{E:}{}{5}{}{0}{}
+{67}{Beh... come posso aiutarvi?}{Beh... come posso aiutarvi?}{}{}{}{}
+{68}{Cos'è successo alla vostra fortuna, "amico"?}{}{5}{}{72}{}
+{69}{Nemmeno io nutro alcuna simpatia per lui!}{Nemmeno io nutro alcuna simpatia per lui!}{}{}{}{}
+{70}{Cos'avete contro Pollock?}{}{5}{}{72}{}
+{71}{Cosa potete dirmi di Ashbury?}{}{5}{}{117}{}
+{72}{Beh, è una lunga storia, ma è stato proprio Pollock a porre fine alla mia carriera professionale. Che sia maledetto, maledetto il giorno in cui è nato!}{Beh, è una lunga storia, ma è stato proprio Pollock a porre fine alla mia carriera professionale. Che sia maledetto, maledetto il giorno in cui è nato!}{}{}{}{}
+{73}{Capisco, potreste raccontarmi qualcosa di più?}{}{5}{}{76}{}
+{74}{Brutta storia, amico. Avrei però qualche domanda...}{}{5}{}{117}{}
+{76}{È stata in parte colpa mia, lo ammetto. Ero nuovo a Tarant e non sapevo nulla, soprattutto delle bande del Bollore. Così eccomi lì, in una taverna chiamata da Caleb Malloy, a praticare il mio mestiere sui clienti del posto, quando vedo un grosso Mezzogre dall'aria tonta con la borsa che scoppia dalle cuciture, che praticamente mi supplicava di alleggerirlo.}{È stata in parte colpa mia, lo ammetto. Ero nuovo a Tarant e non sapevo nulla, soprattutto delle bande del Bollore. Così eccomi lì, in una taverna chiamata da Caleb Malloy, a praticare il mio mestiere sui clienti del posto, quando vedo un grosso Mezzogre dall'aria tonta con la borsa che scoppia dalle cuciture, che praticamente mi supplicava di alleggerirlo.}{}{}{}{}
+{77}{Sarebbe stato difficile resistere a un'occasione simile.}{}{5}{}{80}{}
+{78}{Avrei consigliato cautela, in circostanze simili.}{}{5}{}{80}{}
+{79}{E:}{}{1}{}{0}{}
+{80}{Beh, il Mezzogre non era così stupido come sembrava. Appena ho provato a tagliargli la borsa, se n'è accorto subito e, prima ancora che capissi cosa mi avesse colpito, mi teneva a testa in giù per una caviglia urlando che mi avrebbe dato una lezione, che avrebbe insegnato a tutti di non mettersi mai contro Pollock!}{Beh, il Mezzogre non era così stupido come sembrava. Appena ho provato a tagliargli la borsa, se n'è accorto subito e, prima ancora che capissi cosa mi avesse colpito, mi teneva a testa in giù per una caviglia urlando che mi avrebbe dato una lezione, che avrebbe insegnato a tutti di non mettersi mai contro Pollock!}{}{}{}{}
+{81}{Santo cielo. Che cosa terribile!}{}{5}{}{85}{}
+{82}{Lasciate che indovini... questa storia non finisce bene per voi.}{}{5}{}{85}{}
+{83}{E:}{}{1}{}{0}{}
+{85}{Non sapevo cosa stesse per fare, ma ho iniziato a implorare pietà! Sapete, a supplicare per la mia vita! E a Pollock è spuntato quel ghigno folle da Mezzogre, e mi fa: "Tu non ruberai mai più niente!"}{Non sapevo cosa stesse per fare, ma ho iniziato a implorare pietà! Sapete, a supplicare per la mia vita! E a Pollock è spuntato quel ghigno folle da Mezzogre, e mi fa: "Tu non ruberai mai più niente!"}{}{}{}{}
+{86}{Cosa intendeva dire con questo?}{}{5}{}{90}{}
+{87}{[Vedete le sue mani deformate.] Capisco.}{}{5}{pe 13}{95}{}
+{88}{E:}{}{1}{}{0}{}
+{90}{[Solleva le mani.] Ecco cosa intendeva! Mi ha afferrato le mani e ha iniziato a stringere con tutta la sua forza da Mezzogre. E rideva, il maledetto! Riesco ancora a vedere la sua brutta faccia sorridere mentre mi stritolava le mani... dannato cane! Guardate... mi ha spezzato ogni singolo osso!}{[Solleva le mani.] Ecco cosa intendeva! Mi ha afferrato le mani e ha iniziato a stringere con tutta la sua forza da Mezzogre. E rideva, il maledetto! Riesco ancora a vedere la sua brutta faccia sorridere mentre mi stritolava le mani... dannato cane! Guardate... mi ha spezzato ogni singolo osso!}{}{}{}{}
+{91}{C'è qualcosa che posso fare per aiutare?}{}{5}{}{95}{}
+{92}{Dura lezione, amico mio.}{}{5}{}{95}{}
+{93}{E:}{}{5}{}{0}{}
+{95}{Non va poi così male... me la cavo ancora bene. Devo solo stare più attento ai miei progetti e cercare anche di farmi i fatti miei. Non voglio più avere grane con la banda di Pollock. Eh eh! Ashbury è quasi una pensione, rispetto al Bollore.}{Non va poi così male... me la cavo ancora bene. Devo solo stare più attento ai miei progetti e cercare anche di farmi i fatti miei. Non voglio più avere grane con la banda di Pollock. Eh eh! Ashbury è quasi una pensione, rispetto al Bollore.}{}{}{}{lf3 1}
+{96}{Di che genere di progetti state parlando?}{}{5}{}{102}{}
+{97}{Quanto varrebbe per voi vedere Pollock morto?}{}{5}{gf2187 0, lf 12 0}{110}{lf 12 1}
+{98}{Ho notizie per voi: Pollock è deceduto.}{}{5}{gf2187 1, lf 13 0}{114}{lf 13 1}
+{99}{Sì, questo è un posto decisamente migliore.}{}{5}{}{117}{}
+{100}{E:}{}{1}{}{0}{}
+{102}{Beh, per esempio, accetto solo lavoretti a basso rischio. Come lavorare tra la folla a Tarant, o in queste patetiche assemblee cittadine qui ad Ashbury. La gente è distratta e non bada alle proprie tasche. Eh! Anche con queste mani riesco ancora a sfilare una borsa o due. Basta non essere troppo avidi e assicurarsi di filarsela prima che l'assemblea finisca!}{Beh, per esempio, accetto solo lavoretti a basso rischio. Come lavorare tra la folla a Tarant, o in queste patetiche assemblee cittadine qui ad Ashbury. La gente è distratta e non bada alle proprie tasche. Eh! Anche con queste mani riesco ancora a sfilare una borsa o due. Basta non essere troppo avidi e assicurarsi di filarsela prima che l'assemblea finisca!}{}{}{}{lf0 1}
+{103}{Molto interessante.}{}{5}{}{106}{}
+{104}{E:}{}{1}{}{0}{}
+{106}{Vedete, quando la gente ha l'attenzione fissa altrove è una preda facile, amico mio! Bisogna soltanto essere svelti e non restare nei paraggi a vedere cosa succede.}{Vedete, quando la gente ha l'attenzione fissa altrove è una preda facile, amico mio! Bisogna soltanto essere svelti e non restare nei paraggi a vedere cosa succede.}{}{}{}{}
+{107}{Grazie della lezione, Phineas.}{}{5}{}{117}{}
+{108}{Cosa potete dirmi della prossima assemblea?}{}{5}{}{124}{}
+{109}{E:}{}{1}{}{}{}
+{110}{Ehi, beh, non voglio altri guai con Pollock, né con la sua banda! Però posso dire che, se doveste venirmi a dire che è morto, apprezzerei molto la notizia.}{Ehi, beh, non voglio altri guai con Pollock, né con la sua banda! Però posso dire che, se doveste venirmi a dire che è morto, apprezzerei molto la notizia.}{}{}{}{lf1 1}
+{111}{Non vi biasimo. Quella banda porta solo guai.}{}{5}{}{117}{}
+{112}{Beh, ho buone notizie, signore. Pollock, in effetti, è morto.}{}{5}{gf2187 1}{114}{lf 13 1}
+{114}{Pollock è morto! È la notizia migliore che sento da un bel pezzo. Ih ih ih. Posso solo sperare che sia stata lenta e dolorosa!}{Pollock è morto! È la notizia migliore che sento da un bel pezzo. Ih ih ih. Posso solo sperare che sia stata lenta e dolorosa!}{}{}{}{}
+{115}{A volte la gente riceve ciò che si merita.}{}{5}{}{117}{}
+{116}{La sua morte è stata inevitabile. È stato un peccato.}{}{5}{}{133}{}
+{117}{Ebbene, cosa vorreste sapere?}{Ebbene, cosa vorreste sapere?}{}{}{}{}
+{118}{Che mi dite del progetto di cui parlavate?}{}{5}{lf0 0, lf3 1}{102}{}
+{119}{Quanto varrebbe per voi vedere Pollock morto?}{}{5}{gf2187 0, lf 12 0}{110}{lf 12 1}
+{120}{Ho notizie per voi: Pollock è deceduto.}{}{5}{gf2187 1, lf 13 0}{114}{lf 13 1}
+{121}{R:($0, 1070-1075)}{}{5}{}{133}{}
+{122}{E:}{}{1}{}{0}{}
+{124}{La prossima assemblea? Che faccia vi sembro avere, la segretaria del Sindaco? Eh eh eh. Tengono quelle sciocche riunioni in continuazione. Chiedetelo pure al Sindaco, ve lo dirà lui.}{La prossima assemblea? Che faccia vi sembro avere, la segretaria del Sindaco? Eh eh eh. Tengono quelle sciocche riunioni in continuazione. Chiedetelo pure al Sindaco, ve lo dirà lui.}{}{}{}{}
+{125}{A:}{}{5}{}{117}{}
+{127}{Pollock è morto! È la notizia migliore che sento da un bel pezzo. Ih ih ih. Posso solo sperare che sia stata lenta e dolorosa!}{Pollock è morto! È la notizia migliore che sento da un bel pezzo. Ih ih ih. Posso solo sperare che sia stata lenta e dolorosa!}{}{}{}{}
+{128}{Come? Mi state confondendo. Pensavo fosse vostro amico.}{}{5}{}{130}{}
+{130}{Io e Pollock abbiamo incrociato le nostre strade molto tempo fa. A volte penso che mi dia ancora la caccia, quindi sto molto attento agli estranei. Se qualcuno dice di conoscerlo, cerco di capire da che parte sta prima di sbilanciarmi. Tra me e Pollock non corre altro che cattivo sangue.}{Io e Pollock abbiamo incrociato le nostre strade molto tempo fa. A volte penso che mi dia ancora la caccia, quindi sto molto attento agli estranei. Se qualcuno dice di conoscerlo, cerco di capire da che parte sta prima di sbilanciarmi. Tra me e Pollock non corre altro che cattivo sangue.}{}{}{}{}
+{131}{La prudenza non è mai troppa. Cos'è successo?}{}{5}{}{72}{}
+{133}{Altro?}{Altro?}{}{}{}{}
+{134}{R:($0, 1070-1075)}{}{5}{lf 17 0}{133}{}
+{135}{E:}{}{5}{}{0}{}
+{136}{[Trema nervosamente per la paura.] Ehm, salve di nuovo... ehm... cosa posso fare per voi?}{[Trema nervosamente per la paura.] Ehm, salve di nuovo... ehm... cosa posso fare per voi?}{}{}{}{re -10}
+{137}{R:($0, 1070-1075)}{}{5}{}{140}{}
+{138}{E:}{}{5}{}{0}{ fl  139}
+{139}{[Sembra sollevato] Arrivederci.}{[con aria sollevata] Arrivederci.}{}{}{}{}
+{140}{[Il suo corpo trema ancora dalla paura] Questo è tutto quello che so... davvero... vi prego, non fatemi del male!}{[Il suo corpo trema ancora dalla paura] Questo è tutto quello che so... davvero... vi prego, non fatemi del male!}{}{}{}{}
+{143}{E:}{}{1}{}{0}{ fl  139}
+{144}{}{}{}{}{}{}
+{145}{}{}{}{}{}{}
+{146}{}{}{}{}{}{}

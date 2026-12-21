@@ -1,0 +1,94 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signora. Posso chiedere chi siete?}{}{5}{me 0, re 41}{28}{}
+{3}{Salve, Whysper. Avete un momento?}{}{5}{me 1, re 41}{80}{}
+{4}{Signora! Non ci conosciamo nemmeno, eppure dite queste cose!}{}{5}{me 0, re -40}{11}{}
+{5}{Whysper! Che cosa succede?}{}{5}{me 1, re -40}{11}{}
+{7}{Ciao! Chi essere tu?}{}{-4}{me 0}{28}{}
+{8}{Ehi Sorella! Tu parli con me...?}{}{-4}{me 1}{80}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{[Solleva il mento in aria, voltando lo sguardo altrove.] Voi... sul serio, andatevene via da me. Riesco a sopportare a malapena la vostra vista!}{[Solleva il mento in aria, voltando lo sguardo altrove.] Voi... sul serio, andatevene via da me. Riesco a sopportare a malapena la vostra vista!}{}{}{}{}
+{12}{La ragione e la cortesia non sono forse sacre virtù elfiche?}{}{5}{me 0}{24}{re +10}
+{13}{Whysper... non c'è proprio modo di trovare un accordo?}{}{5}{me 1}{24}{re +10}
+{14}{Non sono tipo da fare del male a una signora, ma il vostro atteggiamento mi disturba...}{1}{5}{}{17}{re -5}
+{15}{In quanto donna, vi avverto di muovervi con molta cautela...}{0}{5}{}{17}{}
+{16}{E:}{}{5}{}{0}{}
+{17}{[Sgrana gli occhi.] Cosa? Osereste minacciarmi qui a Qintarra? Non lo tollererò! Fatelo ancora e chiamerò le guardie...!}{[Sgrana gli occhi.] Cosa? Osereste minacciarmi qui a Qintarra? Non lo tollererò! Fatelo ancora e chiamerò le guardie...!}{}{}{}{}
+{18}{Non credo che sarà necessario. Forse ho parlato troppo presto...}{}{5}{}{24}{re +10}
+{19}{Mi dispiacerà dover fare questo a una signora...}{}{5}{}{}{co, fl 22}
+{20}{Siete una maledizione per la femminilità, svergognata...}{}{5}{}{}{co, fl 22}
+{21}{E:}{}{5}{}{0}{}
+{22}{Non accetterò un simile trattamento da gente come voi!}{Non accetterò un simile trattamento da gente come voi!}{}{}{}{}
+{24}{[Sorride calorosamente.] Mi dispiace. A volte le mie emozioni hanno la meglio su di me, signore. Vi prego, parliamo da eguali...}{[Sorride calorosamente.] Mi dispiace. A volte le mie emozioni hanno la meglio su di me, signora. Vi prego, parliamo da eguali...}{}{}{}{}
+{25}{Sì, facciamo così. Posso chiedere chi siete?}{}{5}{me 0}{28}{re +5}
+{26}{È già dimenticato, Whysper. Potrei farvi qualche domanda?}{}{5}{me 1}{80}{}
+{27}{E:}{}{5}{}{0}{}
+{28}{[La donna elfa sorride. Sebbene sia ancora molto bella, i suoi occhi tradiscono una grande età e saggezza, oltre alla vivace scintilla di una giovinezza conservata.] Naturalmente. Nella vostra lingua mi chiamo Whysper. Posso chiedere chi siete, signore...?}{[La donna elfa sorride. Sebbene sia ancora molto bella, i suoi occhi tradiscono una grande età e saggezza, oltre alla vivace scintilla di una giovinezza conservata.] Naturalmente. Nella vostra lingua mi chiamo Whysper. Posso chiedere chi siete, signora...?}{}{}{}{}
+{29}{Sì, certamente. Io sono @PCNAME@...}{}{5}{}{34}{}
+{31}{Io chiamare @PCNAME@!}{}{-4}{}{34}{}
+{32}{E:}{}{1}{}{0}{}
+{34}{È un piacere conoscervi, @PCNAME@. Cosa vi porta a Qintarra?}{È un piacere conoscervi, @PCNAME@. Cosa vi porta a Qintarra?}{}{}{}{}
+{35}{Oh, sono solo di passaggio. Per assaporare l'atmosfera locale e quant'altro...}{}{5}{}{39}{re -5}
+{36}{A dire il vero, è una lunga storia. [Le raccontate tutto ciò che è successo.]}{}{5}{}{126}{re +5}
+{37}{Uh... non so. Cose strane succedere, e ora io qui...}{}{-4}{}{39}{}
+{39}{Capisco. [Inarca un sopracciglio, rivolgendovi un lieve sorrisetto.] Qintarra è uno strano posto in cui passare per una visita di cortesia. Be', comunque sia... in cosa posso aiutarvi?}{Capisco. [Inarca un sopracciglio, rivolgendovi un lieve sorrisetto.] Qintarra è uno strano posto in cui passare per una visita di cortesia. Be', comunque sia... in cosa posso aiutarvi?}{}{}{}{}
+{40}{Avevo qualche domanda, se non vi dispiace...}{}{5}{}{80}{}
+{42}{Io fa a te qualche domanda, Sorella?}{}{-4}{}{80}{}
+{43}{E:}{}{1}{}{0}{}
+{46}{Immagino che potreste definirmi... [Si sporge verso di voi per sussurrare.] ...una scienziata. Shhh! Se qualcuno qui mi sentisse dirlo, verrei gettata giù sul suolo della foresta! [Ride bonariamente.]}{Immagino che potreste definirmi... [Si sporge verso di voi per sussurrare.] ...una scienziata. Shhh! Se qualcuno qui mi sentisse dirlo, verrei gettata giù sul suolo della foresta! [Ride bonariamente.]}{}{}{}{}
+{47}{Una scienziata? Che cosa state studiando, Whysper?}{}{5}{}{52}{}
+{48}{Uh... sc-i-e-n-z-a...? Quale sc-i-e-n-z-a?}{}{-4}{}{52}{}
+{52}{Bene, sto studiando la fauna locale... ci sono molte creature strane e magiche nella Foresta Brillante, e nessuno si è mai preso davvero il tempo di catalogarle tutte, studiandone le caratteristiche uniche. Io lo sto facendo...}{Bene, sto studiando la fauna locale... ci sono molte creature strane e magiche nella Foresta Brillante, e nessuno si è mai preso davvero il tempo di catalogarle tutte, studiandone le caratteristiche uniche. Io lo sto facendo...}{}{}{}{}
+{53}{Quali creature state studiando in questo momento?}{}{5}{}{60}{}
+{54}{Quali animali tu studi adesso?}{}{-4}{}{60}{}
+{60}{Proprio ora sto catalogando tutti i diversi tipi di Fuochi Fatui in base alla loro particolare essenza. Ho quasi finito, ma non riesco proprio a raccogliere un campione del raro Fuoco Fatuo Vol'ars...}{Proprio ora sto catalogando tutti i diversi tipi di Fuochi Fatui in base alla loro particolare essenza. Ho quasi finito, ma non riesco proprio a raccogliere un campione del raro Fuoco Fatuo Vol'ar...}{}{}{}{}
+{61}{Cosa intendevate per essenza...?}{}{5}{}{110}{}
+{62}{Cos'è questo 'Fuoco Fatuo di Vol'ars'?}{}{5}{}{118}{}
+{63}{Forse potrei aiutarvi a raccogliere un po' di essenza...?}{}{5}{}{70}{}
+{65}{Che cos'è l'-e-e-ss-e-n-zza?}{}{-4}{}{110}{}
+{66}{Uh... che vuoi dire 'F-f-uoco F-f-atuo d-d-i Vol'ars'?}{}{-4}{}{118}{}
+{67}{Forse io prende un po' di e-s-sen-za, Sorella?}{}{-4}{}{70}{}
+{68}{E:}{}{1}{}{0}{}
+{70}{Sì, forse potreste farlo. Sono stata molto occupata qui e non sono riuscita a uscire a caccia di fuochi fatui. Se mi portaste un po' di essenza di Fuoco Fatuo di Vol'ars, potrei offrirvi una pergamena magica. Vi interesserebbe qualcosa del genere?}{Sì, forse potreste farlo. Sono stata molto occupata qui e non sono riuscita a uscire a caccia di fuochi fatui. Se mi portaste un po' di essenza di Fuoco Fatuo di Vol'ars, potrei offrirvi una pergamena magica. Vi interesserebbe qualcosa del genere?}{}{}{}{qu1082 1}
+{71}{Lo farò e tornerò...}{}{5}{}{76}{qu1082 2}
+{72}{Forse. Ti auguro una buona giornata...}{}{5}{}{0}{}
+{73}{Uh... va bene! Io fa!}{}{-4}{}{76}{qu1082 2}
+{74}{Uh... noi parla dopo...}{}{-4}{}{0}{}
+{76}{È meraviglioso! Se viaggiate abbastanza a lungo all'interno della Foresta Brillante, dovreste imbattervi in un Fuoco Fatuo di Vol'ars. Buona fortuna, amico mio!}{È meraviglioso! Se viaggiate abbastanza a lungo all'interno della Foresta Brillante, dovreste imbattervi in un Fuoco Fatuo di Vol'ars. Buona fortuna, amico mio!}{}{}{}{}
+{77}{E:}{}{1}{}{0}{}
+{80}{Certamente...}{Certamente...}{}{}{}{}
+{81}{Cosa fate qui a Qintarra, Whysper...?}{}{5}{qu1082 0}{46}{}
+{82}{Che cosa intendevate per essenza...?}{}{5}{qu1082 1, ni 5642}{110}{}
+{83}{Cos'è un Fuoco Fatuo di Vol'ars?}{}{5}{qu1082 1, ni 5642}{118}{}
+{84}{Forse potrei procurarvi dell'essenza di fuoco fatuo...}{}{5}{qu1082 1, ni 5642}{70}{}
+{85}{Devo ancora raccogliere l'essenza di fuoco fatuo...}{}{5}{qu1082 2, ni 5642}{98}{}
+{86}{Ho raccolto dell'essenza di fuoco fatuo... ecco a voi...}{}{5}{qa1082 1,  in 5642}{103}{in 5642}
+{88}{Cosa tu fai qui, Sorella?}{}{-4}{qu1082 0}{46}{}
+{89}{Uh... che vuoi dire 'F-f-uoco F-f-atuo d-d-i Vol'ars'?}{}{-4}{qu1082 1, ni 5642}{118}{}
+{90}{Che cos'è l'-e-e-ss-e-n-zza?}{}{-4}{qu1082 1, ni 5642}{110}{}
+{91}{Forse io prende un po' di e-s-sen-za per te, Sorella?}{}{-4}{qu1082 1, ni 5642}{70}{}
+{92}{Io ancora non prende nessuna e-s-sen-za...}{}{-4}{qu1082 2, ni 5642}{98}{}
+{93}{Io preso e-s-sen-za per te...!}{}{-4}{qa1082 1,  in 5642}{103}{in 5642}
+{94}{E:}{}{1}{}{0}{}
+{98}{Spero che ne troviate un po' molto presto! Non posso continuare i miei studi senza...}{Spero che ne troviate un po' molto presto! Non posso continuare i miei studi senza...}{}{}{}{}
+{99}{K:}{}{1}{}{80}{}
+{100}{E:}{}{1}{}{0}{}
+{103}{Lo avete fatto! Splendido! Grazie infinite! Ed ecco la pergamena che vi avevo promesso... [Vi porge una pergamena logora.] Credo che vi sarà utile, soprattutto qui nella foresta. Buona fortuna, amico mio!}{Lo avete fatto! Splendido! Grazie infinite! Ed ecco la pergamena che vi avevo promesso... [Vi porge una pergamena logora.] Credo che vi sarà utile, soprattutto qui nella foresta. Buona fortuna, amico mio!}{}{}{}{qu1082 4, in -4002, lf2 1}
+{104}{E:}{}{1}{}{0}{}
+{110}{Alcuni Fuochi Fatui, quando muoiono, lasciano dietro di sé quella che è nota come la loro essenza. È una manifestazione fisica delle loro proprietà magiche. A volte viene usata in pozioni magiche e veleni. Qui a Qintarra abbiamo uno speziale, il signor Sharpe, che è specializzato in questo genere di cose...}{Alcuni Fuochi Fatui, quando muoiono, lasciano dietro di sé quella che è nota come la loro essenza. È una manifestazione fisica delle loro proprietà magiche. A volte viene usata in pozioni magiche e veleni. Qui a Qintarra abbiamo uno speziale, il signor Sharpe, che è specializzato in questo genere di cose...}{}{}{}{}
+{111}{Capisco. Forse potrei essere d'aiuto?}{}{5}{}{70}{re +5}
+{112}{Cos'è questo 'Fuoco Fatuo di Vol'ars'?}{}{5}{}{118}{}
+{114}{Forse io aiuta te a trovare essenza, Sorella?}{}{-4}{}{70}{re +5}
+{115}{Uh... che vuoi dire 'F-f-uoco F-f-atuo d-d-i Vol'ars'?}{}{-4}{}{118}{}
+{116}{E:}{}{1}{}{0}{}
+{118}{Il Fuoco Fatuo di Vol'ars è una specie speciale di fuoco fatuo, molto rari e tipicamente ostili. Si riconoscono dalla loro tonalità blu... i fuochi fatui sono di tutti i colori, ma solo il Fuoco Fatuo di Vol'ars è blu. Ho avuto grandissime difficoltà a trovarne uno e a raccoglierne l'essenza...}{Il Fuoco Fatuo di Vol'ars è una specie speciale di fuoco fatuo, molto rari e tipicamente ostili. Si riconoscono dalla loro tonalità blu... i fuochi fatui sono di tutti i colori, ma solo il Fuoco Fatuo di Vol'ars è blu. Ho avuto grandissime difficoltà a trovarne uno e a raccoglierne l'essenza...}{}{}{}{qu1082 1}
+{119}{Capisco. Forse potrei essere d'aiuto?}{}{5}{}{70}{}
+{120}{Cosa intendevate per essenza...?}{}{5}{}{110}{}
+{122}{Forse io aiuta te, Sorella?}{}{-4}{}{70}{}
+{123}{Che cos'è l'-e-e-ss-e-n-zza?}{}{-4}{}{110}{}
+{124}{E:}{}{1}{}{0}{}
+{125}{Siete uno studioso e un vero gentiluomo, signore! Vi ringrazio immensamente per il vostro aiuto...!}{Il vostro contributo alla scienza è stato inestimabile, signora! Vi ringrazio immensamente per il vostro aiuto...!}{}{}{}{}
+{126}{[Rimane in silenzio per un momento.] Dunque, tutte le vostre avventure sono iniziate quando siete emersi dai resti di quel... come lo chiamavate... uh, dirigibile?}{[Rimane in silenzio per un momento.] Dunque, tutte le vostre avventure sono iniziate quando siete emersi dai resti di quel... come lo chiamavate... uh, dirigibile?}{}{}{}{}
+{127}{Sì.}{}{5}{}{130}{}
+{128}{No... stavo parlando di qualcun altro...}{}{5}{}{39}{}
+{130}{[Sorride calorosamente, prendendovi la mano nella sua.] È davvero una bella storia, e vi ringrazio per averla condivisa con me. Vorrei darvi anch'io qualcosa, forse per aiutarvi nei giorni a venire. [Vi porge una piccola gemma.] Vi aiuterà a... beh... diventare un po' meno visibili...}{[Sorride calorosamente, prendendovi la mano nella sua.] È davvero una bella storia, e vi ringrazio per averla condivisa con me. Vorrei darvi anch'io qualcosa, forse per aiutarvi nei giorni a venire. [Vi porge una piccola gemma.] Vi aiuterà a... beh... diventare un po' meno visibili...}{}{}{}{in -5644}
+{131}{Grazie. Potrei farle alcune domande?}{}{5}{}{80}{}

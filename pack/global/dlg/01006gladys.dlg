@@ -1,0 +1,88 @@
+{1}{G: 9 160}{G: 9 160}{}{}{}{ }
+{2}{C'è qualcosa in cui posso aiutarvi?}{}{5}{qu1003 0}{10}{ }
+{3}{Ho riflettuto riguardo al vostro anello.}{}{5}{qu1003 1}{50}{ }
+{4}{Sto ancora cercando il vostro anello, signora.}{}{5}{qu1003 2, ni2801}{70}{ }
+{5}{Mi dispiace per il vostro anello, signora.}{}{5}{qu1003 6}{0}{fl 211}
+{6}{Ho trovato il vostro anello.}{}{5}{qa1003 1, in2801}{100}{ }
+{7}{Archibald ti ha dato della vecchia megera e ha detto che non ti restituirà mai l'anello.}{}{5}{gf2622 1}{215}{ }
+{8}{Ho parlato con Archibald. Ha il vostro anello.}{}{5}{gf2618 1, qa1003 1, ni2801, gf2619 0}{290}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Non vorrei mai sovrintendere un estraneo con i miei problemi.}{Non vorrei mai sovrintendere un estraneo con i miei problemi.}{}{}{}{ }
+{11}{Vi prego, ditemi tutto. Forse potrei aiutarvi.}{}{5}{}{20}{ }
+{12}{Meglio così, perché già parlare con voi è un peso sufficiente.}{}{5}{}{0}{lf2 1, re-15, fl 210}
+{19}{E:}{}{1}{}{0}{ }
+{20}{Un cimelio di famiglia è stato rubato. Un anello d'argento appartenuto a mia nonna.}{Un cimelio di famiglia è stato rubato. Un anello d'argento appartenuto a mia nonna.}{}{}{}{qu1003 1 }
+{21}{Hai idea di chi possa averlo rubato?}{}{5}{}{30}{ }
+{22}{Quando avete visto l'anello l'ultima volta?}{}{5}{lf0 0}{80}{lf0 1 }
+{30}{No. Risulta disperso da anni. Temo che tirerò le cuoia prima di rivederlo.}{No. Risulta disperso da anni. Temo che tirerò le cuoia prima di rivederlo.}{}{}{}{ }
+{31}{Quando l'avete visto l'ultima volta?}{}{5}{lf0 0}{80}{lf0 1 }
+{32}{Quanto mi pagherete per trovare questo anello?}{}{5}{}{60}{ }
+{39}{È davvero desolante. Oh, beh. Buona giornata.}{}{5}{}{0}{re-5 }
+{40}{Grazie, gentile signore!}{Grazie, gentile signora!}{}{}{}{qu1003 2 }
+{41}{Quando avete visto l'anello l'ultima volta?}{}{5}{lf0 0}{80}{lf0 1 }
+{49}{Tornerò a breve.}{}{5}{lf0 1}{0}{ }
+{50}{Allora mi aiuterete? Potete ritrovare il mio anello? Vi prego!}{Allora mi aiuterete? Potete ritrovare il mio anello? Vi prego!}{}{}{}{ }
+{51}{È prevista una ricompensa?}{}{5}{}{60}{ }
+{52}{Naturalmente, come potrei non farlo?}{}{5}{}{40}{re+5 }
+{53}{Mi rattristate perché siete una creatura così patetica e miserabile.}{}{5}{}{0}{lf2 1, re-15, fl 210}
+{59}{Non credo proprio. Buona giornata.}{}{5}{}{0}{re-5 }
+{60}{Sono solo una povera vecchia. Non ho nulla da offrirti.}{Sono solo una povera vecchia. Non ho nulla da offrirti.}{}{}{}{ }
+{61}{Allora non otterrete proprio nulla.}{}{5}{}{0}{lf2 1, re-10, fl 210}
+{62}{Vi aiuterò comunque.}{}{5}{}{40}{re+5 }
+{63}{Non preoccupatevi affatto. Quando avete visto l'anello l'ultima volta?}{}{5}{lf0 0}{80}{lf0 1 }
+{70}{Capisco. Ho aspettato 20 anni, posso aspettare ancora un po'.}{Capisco. Ho aspettato 20 anni, posso aspettare ancora un po'.}{}{}{}{ }
+{71}{Quando avete visto l'anello l'ultima volta?}{}{5}{lf0 0}{80}{lf0 1 }
+{79}{E:}{}{1}{lf0 1}{0}{ }
+{80}{L'avevo affidato a mio figlio prima che morisse.}{L'avevo affidato a mio figlio prima che morisse.}{}{}{}{ }
+{81}{Quando è morto?}{}{5}{}{90}{ }
+{90}{Vent'anni fa. Ho perso sia lui che mio marito per la peste. Da allora sono rimasta sola.}{Vent'anni fa. Ho perso sia lui che mio marito per la peste. Da allora sono rimasta sola.}{}{}{}{ }
+{92}{Con chi altro potrei parlare di vostro figlio?}{}{5}{}{180}{ }
+{100}{Davvero? Come l'avete trovato?}{Oh, Dio vi benedica. Posso averlo, vi prego?}{}{}{}{ }
+{101}{Ehm, me l'ha dato... Archibald.}{}{5}{in2801, gf1001 0}{250}{ }
+{102}{Archibald me l'ha dato, insieme ai suoi saluti.}{}{5}{in2801, gf1001 1}{130}{in 2801 }
+{103}{Ho ucciso quel bastardo che ve lo aveva rubato!}{}{5}{in2801, gf1001 0, gf2621 1}{0}{lf5 1, qu1003 6, re-20, fl 270}
+{110}{Grazie per il disturbo...}{Grazie per il disturbo...}{}{}{}{qu1003 4, re+10, al+50 }
+{111}{È un piacere, signora.}{}{5}{}{0}{ }
+{130}{Davvero? Che premuroso da parte sua essersi ricordato di me.}{Davvero? Che premuroso da parte sua essersi ricordato di me.}{}{}{}{qu1003 4, re+25, al+50 }
+{131}{Dovreste rendergli omaggio.}{}{5}{}{200}{xp1 }
+{140}{Sono solo una povera vecchia, non possiedo nulla di valore. Ti prego, fammi avere l'anello.}{Sono solo una povera vecchia, non possiedo nulla di valore. Ti prego, fammi avere l'anello.}{}{}{}{ }
+{141}{Certamente, eccolo qui.}{}{5}{in2801}{110}{in 2801 }
+{142}{Me lo terrò finché non riuscirete a trovare 50 monete.}{}{5}{}{0}{qu1003 6, lf2 1, re-20, al-50, fl 212}
+{150}{Grazie per avermi riportato il mio anello.}{Grazie per avermi riportato il mio anello.}{}{}{}{ }
+{160}{[Questa anziana donna sta singhiozzando sommessamente.]...Salve...}{[Questa anziana donna sta singhiozzando sommessamente.]...Salve...}{}{}{}{ }
+{161}{C'è qualcosa in cui posso aiutarvi?}{}{5}{qu1003 0}{10}{ }
+{162}{Ho riflettuto riguardo al vostro anello.}{}{5}{qu1003 1}{50}{ }
+{163}{Sto ancora cercando il vostro anello, signora.}{}{5}{qu1003 2, ni2801}{70}{ }
+{164}{Mi dispiace per il vostro anello, signora.}{}{5}{qu1003 6}{0}{fl 211}
+{165}{Ho trovato il vostro anello.}{}{5}{qa1003 1, in2801}{100}{ }
+{166}{Ho parlato con Archibald. Ha il vostro anello.}{}{5}{gf2618 1, qa1003 1, ni2801, gf2619 0}{290}{ }
+{167}{So tutto del pianetto che state macchinando tu e Archibald.}{}{5}{gf2619 1, ni2801, lf15 0}{300}{lf15 1 }
+{169}{E:}{}{1}{}{0}{ }
+{170}{Oh, che tristezza, un idiota balbettante.}{Oh, che tristezza, un idiota balbettante.}{}{}{}{ }
+{171}{Urgh.}{}{1}{}{0}{ }
+{180}{Un uomo di nome Archibald era amico di mio figlio prima che morisse.}{Un uomo di nome Archibald era amico di mio figlio prima che morisse.}{}{}{}{gf2620 1, ru2212 }
+{181}{Come posso trovare questo Archibald?}{}{5}{}{190}{ }
+{190}{Ultimamente viveva giù al porto, da quello che so.}{Ultimamente viveva giù al porto, da quello che so.}{}{}{}{ }
+{191}{Parlerò con lui. Forse sa qualcosa.}{}{5}{}{40}{re+5 }
+{199}{Capisco. Beh, ora devo proprio andare.}{}{5}{}{0}{ }
+{200}{Che splendida idea! Farò proprio così. Grazie ancora, giovanotto.}{Che splendida idea! Farò proprio così. Grazie ancora, signorina.}{}{}{}{gf1002 1 }
+{209}{Buona fortuna.}{}{5}{}{0}{ }
+{210}{Siete un giovanotto orribile!}{Che signorina maleducata che siete!}{}{}{}{ }
+{211}{[Scoppia a piangere incontrollabilmente.]}{[Scoppia a piangere incontrollabilmente.]}{}{}{}{ }
+{212}{Fuori di qui! Non ti pagherò mai un bel niente!}{Fuori di qui! Non ti pagherò mai un bel niente!}{}{}{}{ }
+{213}{Lasciami in pace, miserabile disgraziato!}{Lasciami in pace, miserabile disgraziato!}{}{}{}{ }
+{215}{È proprio quello che mi aspetterei da quel cane!}{È proprio quello che mi aspetterei da quel cane!}{}{}{}{ }
+{216}{Vi viene in mente qualcosa che possa aiutarmi a recuperare l'anello?}{}{5}{}{0}{fl 240}
+{239}{E:}{}{1}{}{0}{ }
+{240}{No, non mi viene in mente nulla.}{No, non mi viene in mente nulla.}{}{}{}{ }
+{250}{Davvero? [Assume un'espressione triste.] Capisco. Beh... vi ringrazio, naturalmente. Posso avere l'anello, per favore?}{Davvero? [Assume un'espressione triste.] Capisco. Beh... vi ringrazio, naturalmente. Posso avere l'anello, per favore?}{}{}{}{ }
+{260}{Non posso privarmene per meno di 50 monete.}{}{5}{}{140}{ }
+{261}{Certamente, eccolo qui.}{}{5}{}{110}{in 2801 }
+{270}{Cosa?!!!! Come osate uccidere quel caro uomo! Fuori di qui, non voglio mai più vedere né voi né quell'anello!}{Cosa?!!!! Come osate uccidere quel caro uomo! Fuori di qui, non voglio mai più vedere né voi né quell'anello!}{}{}{}{ }
+{280}{Sparisci dalla mia vista, cane!}{Sparisci dalla mia vista, sgualdrina!}{}{}{}{ }
+{290}{Davvero?! Sono sconvolta! Che mascalzone!}{Davvero?! Sono sconvolta! Che mascalzone!}{}{}{}{ }
+{291}{Vi viene in mente qualcosa che possa aiutarmi a recuperare l'anello?}{}{5}{}{0}{fl 240}
+{299}{E:}{}{1}{}{0}{ }
+{300}{Cosa... ehm, di che cosa mai stareste parlando?}{Cosa... ehm, di che cosa mai stareste parlando?}{}{}{}{ }
+{301}{Sapevate fin dall'inizio che l'anello ce l'ha Archibald! Vi siete servita di me.}{}{5}{}{0}{fl 310}
+{310}{Io... ehm, non ho assolutamente idea di cosa stiate parlando. Per favore, ridatemi il mio anello...}{Io... ehm, non ho assolutamente idea di cosa stiate parlando. Per favore, ridatemi il mio anello...}{}{}{}{ }

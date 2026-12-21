@@ -1,0 +1,107 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Cosa ne sai tu, amico?}{}{5}{}{-5}{}
+{3}{Uh... che succede?}{}{-4}{}{-5}{}
+{5}{Oh, niente di che. Davvero un peccato per lo schianto della IFS Zephyr, non trovi? Ne sai qualcosa, amico?}{Oh, niente di che. Davvero un peccato per lo schianto della IFS Zephyr, non trovi? Ne sai qualcosa, amico?}{}{}{}{}
+{6}{Certo. Sono sopravvissuto solo io... [Racconti la storia.]}{}{5}{gf2476 0}{}{co, fl 49}
+{7}{No. Non direi...}{}{5}{gf2476 0}{22}{}
+{8}{Uh, sì! Io era su dirigibile! [Racconti la storia.]}{}{-4}{gf2476 0}{}{co, fl 49}
+{9}{No... io non sa niente di quello...}{}{-4}{gf2476 0}{22}{}
+{10}{Certo. Sono sopravvissuto solo io... [Racconti la storia.]}{}{5}{gf2476 1}{167}{}
+{11}{No. Non direi...}{}{5}{gf2476 1}{165}{}
+{12}{Uh, sì! Io era su dirigibile! [Racconti la storia.]}{}{-4}{gf2476 1}{167}{}
+{13}{No... io non sa niente di quello...}{}{-4}{gf2476 1}{165}{}
+{22}{Davvero? Ne siete proprio sicuro, signore? Credo che ne sappiate molto più di quanto vogliate far credere...}{Davvero? Ne siete proprio sicura, signorina? Credo che ne sappiate molto più di quanto vogliate far credere...}{}{}{}{}
+{23}{Te l'ho detto, non ne so niente, amico...}{}{5}{ps 15}{39}{}
+{24}{Te l'ho detto, non ne so niente, amico...}{}{5}{ps -14}{}{co, fl 49}
+{25}{Io detto a te... io non sa niente...}{}{-4}{ps 15}{39}{}
+{26}{Io detto a te... io non sa niente...}{}{-4}{ps -14}{}{co, fl 49}
+{28}{Ehi! Siete quel tizio che è sopravvissuto allo schianto del dirigibile! Ho letto di voi sul Tarantian!}{Ehi! Siete quel tizio che è sopravvissuto allo schianto del dirigibile! Ho letto di voi sul Tarantian!}{}{}{}{}
+{29}{Sì... ero io.}{}{5}{gf2476 0}{}{co, fl 49}
+{30}{Mi spiace... dovete avermi scambiato per qualcun altro...}{}{5}{ps 19, gf2476 0}{39}{}
+{31}{Mi spiace... dovete avermi scambiato per qualcun altro...}{}{5}{ps -18, gf2476 0}{41}{}
+{32}{Uh, sì! Quello è io!}{}{-4}{gf2476 0}{}{co, fl 49}
+{33}{Quello non è io. È qualcun altro...}{}{-4}{ps 19, gf2476 0}{39}{}
+{34}{Quello non è io. È qualcun altro...}{}{-4}{ps -18, gf2476 0}{41}{}
+{35}{Sì... ero io.}{}{5}{gf2476 1}{167}{}
+{36}{Mi spiace... dovete avermi scambiato per qualcun altro...}{}{5}{gf2476 1}{165}{}
+{37}{Uh, sì! Quello è io!}{}{-4}{gf2476 1}{167}{}
+{38}{Quello non è io. È qualcun altro...}{}{-4}{gf2476 1}{165}{}
+{39}{Capisco. Mmmh. Devo aver preso la persona sbagliata. Ebbene, buona giornata, signore...}{Capisco. Mmmh. Devo aver preso la persona sbagliata. Ebbene, buona giornata, signora...}{}{}{}{}
+{40}{E:}{}{1}{}{0}{lf1 1}
+{41}{No, ne sono certo. E non sopporto affatto che mi si menta, signore. Proprio per niente...}{No, ne sono certo. E non sopporto affatto che mi si menta, signorina. Proprio per niente...}{}{}{}{}
+{42}{Te l'ho detto, non sono quella persona...}{}{5}{}{}{co, fl 49}
+{43}{No! Io non sa di cosa tu parla!}{}{-4}{}{}{co, fl 49}
+{49}{Non puoi nasconderti da noi, stolto! Noi siamo la Mano Molochea! Muori!}{Non puoi nasconderti da noi, stolto! Noi siamo la Mano Molochea! Muori!}{}{}{}{}
+{61}{Avete sentito di Mr. Gilbert Bates? È una vergogna quello che gli è successo... il suo nome trascinato nel fango dai giornali e tutto il resto. Non è vero, amico?}{Avete sentito di Mr. Gilbert Bates? È una vergogna quello che gli è successo... il suo nome trascinato nel fango dai giornali e tutto il resto. Non è vero, amico?}{}{}{}{}
+{62}{Non so nulla di tutto ciò...}{}{5}{ps 19}{69}{}
+{63}{Non so nulla di tutto ciò...}{}{5}{ps -18}{78}{}
+{64}{Sì, un vero peccato...}{}{5}{}{69}{}
+{65}{Io sa gnente di che tu parli...}{}{-4}{ps 19}{69}{}
+{66}{Io sa gnente di che tu parli...}{}{-4}{ps -18}{78}{}
+{67}{Uh, sì, quello triste...}{}{-4}{}{69}{}
+{69}{Capisco. Avrei giurato di sì... ma vedo che mi sbagliavo. È una fortuna per voi. Buona giornata, signore.}{Capisco. Avrei giurato che lo foste... ma vedo di essermi sbagliato. Tanto meglio per voi. Buona giornata, signora.}{}{}{}{}
+{70}{E:}{}{1}{}{0}{lf1 1}
+{75}{Sì. È un vero peccato. Specialmente per te...}{Sì. È un vero peccato. Specialmente per te...}{}{}{}{}
+{76}{Cosa...?}{}{1}{}{}{co, fl 82}
+{78}{Davvero, amico? Perché a guardarti avrei giurato che tu ne sapessi parecchio su questa faccenda. PARECCHIO...}{Davvero, amico? Perché a guardarti avrei giurato che tu ne sapessi parecchio su questa faccenda. PARECCHIO...}{}{}{}{}
+{79}{Come vi ho detto, non so di cosa stiate parlando...}{}{5}{}{}{co, fl 82}
+{80}{Uh... io non sa...}{}{-4}{}{}{co, fl 82}
+{82}{Bastardo traditore! Il signor Bates ti manda i suoi ossequi!}{Bastardo traditore! Il signor Bates ti manda i suoi ossequi!}{}{}{}{}
+{84}{Bevo qualcosa. Magari ti interessa una sfida d'ingegno? Scommetto 20 monete che non sai rispondere a una domanda che ho in mente. Che ne dici?}{Bevo qualcosa. Magari ti interessa una sfida d'ingegno? Scommetto 20 monete che non sai rispondere a una domanda che ho in mente. Che ne dici?}{}{}{}{}
+{85}{Certo...}{}{5}{}{97}{}
+{86}{Non ho 20 monete. Forse preferite giocare a dadi?}{}{5}{}{93}{}
+{87}{Preferirei di gran lunga giocare a dadi...}{}{5}{}{93}{}
+{88}{Uh... certo!}{}{-4}{}{97}{}
+{89}{Io no soldi... gioca a dadi forse?}{}{-4}{}{93}{}
+{90}{A me piace dadi più meglio...}{}{-4}{}{93}{}
+{91}{E:}{}{1}{}{93}{}
+{93}{No, penso proprio che dovresti provare a rispondere a questa domanda. Gratis, ovviamente...}{No, penso proprio che dovresti provare a rispondere a questa domanda. Gratis, ovviamente...}{}{}{}{}
+{94}{Va bene...}{}{5}{}{97}{}
+{95}{Ehm... va bene!}{}{-4}{}{97}{}
+{97}{Chi è quel bastardo bugiardo, codardo e senza onore che ha tradito Gilbert Bates?}{Chi è quella donnaccia bugiarda, codarda e senza onore che ha tradito Gilbert Bates?}{}{}{}{}
+{98}{Edward Willoughsby}{}{1}{}{}{co, fl 105}
+{99}{Cedric Appleby}{}{1}{}{}{co, fl 105}
+{100}{Franklin Payne}{}{1}{}{}{co, fl 105}
+{101}{Nasrudin}{}{1}{}{}{co, fl 105}
+{102}{Io, lurido maiale!}{}{5}{}{}{co, fl 107}
+{103}{Fatto io, scemo!}{}{-4}{}{}{co, fl 107}
+{105}{Sbagliato! Sei tu, cretino! Il signor Bates ti manda i suoi saluti!}{Sbagliato! Sei tu, cretino! Il signor Bates ti manda i suoi saluti!}{}{}{}{}
+{107}{Bastardo! Mr. Bates manda i suoi saluti!}{Sgualdrina! Il signor Bates ti manda i suoi saluti!}{}{}{}{}
+{110}{Nulla. E vi consiglio di tenere le domande per voi. Buona giornata, signore...}{Non succede nulla. E vi consiglio di tenere le domande per voi. Buona giornata, signora...}{}{}{}{}
+{111}{E:}{}{1}{}{0}{lf1 1}
+{115}{Sto cercando di godermi il mio bicchiere, e tu vieni qui a darmi fastidio. Lo trovo molto maleducato da parte tua. Toccherà darti una lezione...}{Sto cercando di godermi il mio bicchiere, e tu vieni qui a darmi fastidio. Lo trovo molto maleducato da parte tua. Toccherà darti una lezione...}{}{}{}{}
+{116}{Vi prego, signore. Non fatemi del male. Sono debole e non valgo nulla.}{}{5}{}{147}{}
+{117}{[Con aria docile.] Ci deve pur essere QUALCOSA che possiamo fare al riguardo...}{0}{5}{}{140}{}
+{118}{Vi consiglio SERIAMENTE di scusarmi, signore...}{}{5}{}{-25}{}
+{119}{Forse dovreste riconsiderare la vostra opinione su di me, signore...}{}{5}{ch 13}{137}{}
+{120}{Nessuno mi parla in questo modo. Fino alla morte!}{}{5}{}{}{co, fl 126}
+{121}{Ti prego! Lascia solo me!}{}{-4}{}{147}{}
+{122}{Tu non parla a me così. Chiedi scusa!}{}{-4}{}{-25}{}
+{123}{Uh... io pensa che spacca tua testa...}{}{-4}{}{}{}
+{126}{Hai pestato i piedi all'uomo sbagliato!}{Hai pestato i piedi all'uomo sbagliato!}{}{}{}{}
+{128}{[Ti squadra da capo a piedi, valutando la tua evidente forza.] Mmm. Forse hai ragione. Tornerò semplicemente ai fatti miei...}{[Ti squadra da capo a piedi, valutando la tua evidente forza.] Mmm. Forse hai ragione. Tornerò semplicemente ai fatti miei...}{}{}{}{}
+{129}{E:}{}{1}{}{0}{lf1 1}
+{131}{[Ti squadra, valutando la tua forza.] Chiedere scusa? A uno smidollato come te? Neanche per sogno, signore. No, credo proprio che questa te la sia cercata...}{[Ti squadra, valutando la tua forza.] Chiedere scusa? A una smidollata come te? Neanche per sogno, signorina. No, credo proprio che questa te la sia cercata...}{}{}{}{}
+{132}{Aspetta...!}{}{5}{}{}{co, fl 126}
+{133}{Bene. È la vostra fine, sciocco...!}{}{5}{}{}{co, fl 126}
+{134}{Uh... aspetta...!}{}{-4}{}{}{co, fl 126}
+{135}{Io ammazza te...}{}{-4}{}{}{co, fl 126}
+{137}{[Ti osserva, poi annuisce convinto.] Già, forse hai ragione. In fondo non sembri un cattivo soggetto. Buona giornata, allora...}{[Ti osserva, poi annuisce convinto.] Già, forse hai ragione. In fondo non sembri una cattiva ragazza. Buona giornata, allora...}{}{}{}{}
+{138}{E:}{}{5}{}{0}{lf1 1}
+{140}{[Ti squadra con sguardo famelico.] Certo, ragazza... puoi darmi un bacio, e non ti farai male. Che ne dici?}{[Ti squadra con sguardo famelico.] Certo, ragazza... puoi darmi un bacio, e non ti farai male. Che ne dici?}{}{}{}{}
+{141}{Certamente. [Lo baci.]}{}{5}{}{144}{}
+{142}{Come se baciassi un insetto patetico e disgustoso come voi...}{}{5}{}{}{co, fl 126}
+{144}{Brava ragazza. [Ti dà una pacca sul sedere.] Ora fila via e stammi alla larga...}{Brava ragazza. [Ti dà una pacca sul sedere.] Ora fila via e stammi alla larga...}{}{}{}{}
+{145}{E:}{}{5}{}{0}{}
+{147}{[L'uomo ridacchia.] Certo. Ti lascerò in pace, codardo. Subito dopo che mi avrai baciato i piedi. Avanti...}{[L'uomo ridacchia.] Certo. Ti lascerò in pace, sgualdrina. Subito dopo che mi avrai baciato i piedi. Avanti...}{}{}{}{}
+{148}{Certamente, signore. [Gli baci i piedi.]}{}{5}{}{153}{}
+{149}{Stupido zoticone. Morirai solo per averlo proposto...}{}{5}{}{}{co, fl 126}
+{150}{Va bene! [Gli baci i piedi.]}{}{-4}{}{153}{}
+{151}{Uh... forse io uccide te invece...}{}{-4}{}{}{co, fl 126}
+{153}{Bravo ragazzo. Fai come ti si dice e andrà tutto bene. [Ti dà una pacca sulla testa.] Ora fila via...}{Brava ragazza. Fai come ti si dice e andrà tutto bene. [Ti dà una pacca sulla testa.] Ora fila via...}{}{}{}{}
+{154}{E:}{}{5}{}{0}{lf1 1}
+{160}{Lasciatemi in pace, signore...}{Lasciami in pace, ragazza...}{}{}{}{}
+{165}{Non serve mentirmi, amico. (Ti rivolge un cenno grave del capo.) La Mano non ti disturberà più...}{Non serve mentirmi, amico. (Ti rivolge un cenno grave del capo.) La Mano non ti disturberà più...}{}{}{}{}
+{166}{E:}{}{1}{}{0}{lf1 1}
+{167}{Dovreste fare più attenzione a chi raccontate certe cose, signore. (L'uomo abbassa il bavero, mostrandoti l'amuleto della Mano Molochea.) Noi non vi disturberemo più, ma altri potrebbero non essere altrettanto comprensivi.}{Dovreste fare più attenzione a chi raccontate certe cose, signora. (L'uomo abbassa il bavero, mostrandoti l'amuleto della Mano Molochea.) Noi non vi disturberemo più, ma altri potrebbero non essere altrettanto comprensivi.}{}{}{}{}
+{168}{E:}{}{1}{}{0}{lf1 1}

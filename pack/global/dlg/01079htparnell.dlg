@@ -1,0 +1,472 @@
+{1}{G:1 20, 2 20, 3 20, 4 fl 30, 5 20, 6 20, 7 31, 8 31}{G:1 20, 2 20, 3 20, 4 fl 30, 5 20, 6 20, 7 31, 8 31}{}{}{}{ }
+{2}{W:}{}{5}{lf1 0, re 41}{40}{lf1 1 }
+{3}{Posso farti alcune domande?}{}{5}{re 41, lf1 1}{60}{ }
+{4}{Mi perdoni, signore, posso farle qualche domanda?}{}{5}{re -40}{268}{ }
+{5}{W:}{}{-4}{lf1 0}{40}{lf1 1 }
+{6}{Io fa domande?}{}{-4}{lf1 1}{60}{ }
+{19}{E:}{}{1}{}{0}{ }
+{20}{Per favore, portate altrove la vostra palese stregoneria. Le mie esposizioni non hanno bisogno di concorrenza all'interno della mia stessa sala.}{Per favore, portate altrove la vostra palese stregoneria. Le mie esposizioni non hanno bisogno di concorrenza all'interno della mia stessa sala.}{}{}{}{ }
+{21}{W:}{}{5}{lf1 0, re 41}{40}{lf1 1 }
+{22}{Posso farti alcune domande?}{}{5}{re 41, lf1 1}{60}{ }
+{23}{Mi perdoni, signore, posso farle qualche domanda?}{}{5}{re -40}{268}{ }
+{24}{W:}{}{-4}{lf1 0}{40}{lf1 1 }
+{25}{Io fa domande?}{}{-4}{lf1 1}{60}{ }
+{29}{E:}{}{1}{}{0}{ }
+{30}{Chi ha fatto entrare questa maledetta pecora qui dentro?}{Chi ha fatto entrare questa maledetta pecora qui dentro?}{}{}{}{ }
+{31}{La sua mancanza di un abbigliamento adeguato, per quanto divertente, tende a sminuire le mie esposizioni. Potrebbe per favore indossare degli abiti consoni in futuro?}{La sua mancanza di un abbigliamento adeguato, per quanto divertente, tende a sminuire le mie esposizioni. Potrebbe per favore indossare degli abiti consoni in futuro?}{}{}{}{ }
+{32}{W:}{}{5}{lf1 0, re 41}{40}{lf1 1 }
+{33}{Posso farti alcune domande?}{}{5}{re 41}{60}{ }
+{34}{Mi perdoni, signore, posso farle qualche domanda?}{}{5}{re -40}{268}{ }
+{35}{W:}{}{-4}{lf1 0}{40}{lf1 1 }
+{36}{Io fa domande?}{}{-4}{lf1 1}{60}{ }
+{39}{E:}{}{1}{}{0}{ }
+{40}{[Questo individuo dall'aspetto bizzarro gonfia il petto e allarga le braccia come se si rivolgesse a una grande folla.] Sono H.T. Parnell, impresario di fama mondiale e collezionista di tutto ciò che è strano e prodigioso!}{[Questo individuo dall'aspetto bizzarro gonfia il petto e allarga le braccia come se si rivolgesse a una grande folla.] Sono H.T. Parnell, impresario di fama mondiale e collezionista di tutto ciò che è strano e prodigioso!}{}{}{}{ }
+{41}{Cos'è questo posto?}{}{5}{lf2 0}{50}{lf2 1 }
+{42}{K:}{}{1}{}{60}{ }
+{43}{Cos'è 'sto posto?}{}{-4}{}{50}{ }
+{49}{E:}{}{1}{}{0}{ }
+{50}{Questo è il mio Emporio delle Meraviglie, dimora di alcune delle esposizioni più affascinanti del mondo!}{Questo è il mio Emporio delle Meraviglie, dimora di alcune delle esposizioni più affascinanti del mondo!}{}{}{}{ }
+{52}{K:}{}{1}{}{60}{ }
+{59}{E:}{}{1}{}{0}{ }
+{60}{Certamente.}{Certamente.}{}{}{}{ }
+{61}{Vorrei chiederle qualcosa sulle sue creature.}{}{5}{gf2013 1}{511}{ }
+{62}{Vorrei chiederle qualcosa sui suoi oggetti.}{}{5}{gf2012 1}{539}{ }
+{63}{Forse è meglio se mi guardo intorno così so cosa chiedere, eh?}{}{5}{gf2012 0, gf2013 0}{0}{ }
+{64}{Io guarda in giro prima.}{}{-4}{gf2012 0, gf2013 0}{0}{ }
+{66}{Vorrei acquistare la pelle del Gigante di Acquachiara.}{}{5}{qa1043 1, ni 5613, lf3 0, gf1092 0, gf1093 0}{235}{ }
+{67}{Sarebbe interessato alla vera pelliccia del Gigante di Acquachiara?}{}{5}{in 5613, lf5 0, lf25 0}{396}{ }
+{69}{Vorrei negoziare l'acquisto di Gar, il cosiddetto Orco.}{}{5}{gf1090 1, lf4 0, gf1094 1, lf8 0, lf7 0}{342}{ }
+{70}{Sono di ritorno per concludere il nostro affare.}{}{5}{lf7 1}{80}{ }
+{71}{Vorrei parlarle di Gar, l'UMANO.}{}{5}{gf1090 1, gf1095 0, ps8, lf8 0}{185}{ }
+{72}{Vorrei parlarle di Gar, l'UMANO.}{}{5}{gf1090 1, gf1095 0, ps-7, lf8 0}{172}{re -5 }
+{73}{Kiedere di criature?}{}{-4}{gf2013 1}{511}{ }
+{74}{Tu c'hai oggetti belli.}{}{-4}{gf2012 1}{539}{ }
+{75}{Io compra Gigante.}{}{-4}{qa1043 1, ni 5613, lf3 0, gf1092 0, gf1093 0}{235}{ }
+{76}{Io ha vera pelle di gigante.}{}{-4}{in 5613, lf5 0, lf25 0}{396}{ }
+{78}{E:}{}{1}{gf2013 1}{0}{ }
+{79}{E:}{}{1}{gf2012 1, gf2013 0}{0}{ }
+{80}{E sarebbe a dire?}{E sarebbe a dire?}{}{}{}{ }
+{81}{Ho deciso di acquistare la pelle per 2000 monete.}{}{5}{$$2000, lf3 1, gf1093 0}{297}{$$-2000 }
+{82}{Sono di ritorno per acquistare Gar per 3000 monete.}{}{5}{$$3000, lf4 1, gf1095 0}{370}{$$-3000 }
+{83}{Sono di ritorno per acquistare Gar per 2750 monete.}{}{5}{lf15 1, gf1095 0, $2750}{377}{ }
+{84}{Sono di ritorno per acquistare Gar per 2500 monete.}{}{5}{lf16 1, gf1095 0, $2500}{383}{ }
+{85}{Sono di ritorno per acquistare Gar per 2250 monete.}{}{5}{lf17 1, gf1095 0, $2250}{389}{ }
+{90}{Ho deciso di acquistare la pelle per 1750 monete.}{}{5}{$$1750, lf11 1, gf1093 0}{322}{ }
+{91}{Ho deciso di acquistare la pelle per 1500 monete.}{}{5}{$$1500, lf12 1, gf1093 0}{331}{ }
+{92}{Ho deciso di acquistare la pelle per 1250 monete.}{}{5}{$$1250, lf13 1, gf1093 0}{337}{ }
+{93}{Ho deciso di accettare la sua offerta per la pelle del Gigante di Acquachiara.}{}{5}{in 5613, lf5 1, lf25 0}{446}{ }
+{94}{Io vende pelle di gigante a te.}{}{-4}{in 5613, lf5 1, lf25 0}{446}{ }
+{98}{E:}{}{5}{}{0}{ }
+{99}{Questa è una delle mie esposizioni più famose. Suscita un senso di timore reverenziale solo a contemplare una creatura feroce di tale grandezza, un reperto del lontano passato di Arcanum! Cosa dev'essere stato vedere mandrie di quelle creature che cacciavano le loro prede?}{Questa è una delle mie esposizioni più famose. Suscita un senso di timore reverenziale solo a contemplare una creatura feroce di tale grandezza, un reperto del lontano passato di Arcanum! Cosa dev'essere stato vedere mandrie di quelle creature che cacciavano le loro prede?}{}{}{}{ }
+{100}{A me sembra un falso.}{}{5}{gf1048 1, ch -11}{153}{re -5 }
+{101}{A me sembra un falso.}{}{5}{gf1048 1, ch 12}{158}{ }
+{102}{Doveva sembrare un branco di conigli blu. Terrificante, eh?}{}{5}{gf1091 1, ch -11}{172}{re -5 }
+{103}{Doveva sembrare un branco di conigli blu. Terrificante, eh?}{}{5}{gf1091 1, ch12}{135}{re +10 }
+{104}{Come è riuscito a entrare in possesso della pelle?}{}{5}{}{162}{ }
+{105}{Posso chiedervi informazioni su alcune delle vostre altre esposizioni?}{}{5}{}{109}{ }
+{106}{oooh. Io chiede di esposisioni?}{}{-4}{}{109}{ }
+{107}{K:}{}{1}{}{60}{ }
+{108}{E:}{}{1}{}{0}{ }
+{109}{Certamente, poiché sono qui unicamente per soddisfare le esigenze dei miei visitatori. Su quale dei miei strabilianti reperti desidera avere informazioni?}{Certamente, poiché sono qui unicamente per soddisfare le esigenze dei miei visitatori. Su quale dei miei strabilianti reperti desidera avere informazioni?}{}{}{}{ }
+{110}{Vorrei chiederle qualcosa sulle sue creature.}{}{5}{gf2013 1}{511}{ }
+{111}{Vorrei chiederle qualcosa sui suoi oggetti.}{}{5}{gf2012 1}{539}{ }
+{112}{Io deve sapere di criature.}{}{-4}{gf2013 1}{511}{ }
+{113}{E la tua roba di oggetti?}{}{-4}{gf2012 1}{539}{ }
+{133}{K:}{}{1}{}{60}{ }
+{134}{E:}{}{1}{}{0}{ }
+{135}{[Scoppia in una risata fragorosa e le dà una pacca sulla spalla.] Oh, questa è bella! È così raro incontrare una persona di vero spirito. Un pizzico di esagerazione non guasta mai quando si vende la propria merce ai bifolchi locali, eh?}{[Scoppia in una risata fragorosa e le dà una pacca sulla spalla.] Oh, questa è bella! È così raro incontrare una persona di vero spirito. Un pizzico di esagerazione non guasta mai quando si vende la propria merce ai bifolchi locali, eh?}{}{}{}{ }
+{136}{Davvero. Posso chiedervi informazioni su alcune delle vostre altre esposizioni?}{}{5}{}{109}{ }
+{137}{Vorrei acquistare la pelle da lei. Qual è il suo prezzo?}{}{5}{qa1043 1, lf3 0, gf1093 0, gf1092 0}{235}{ }
+{138}{È un po' meno di quanto mi aspettassi. Sembra incompleto, in qualche modo.}{}{5}{ch12}{465}{ }
+{139}{E:}{}{5}{}{0}{ }
+{140}{Purtroppo è stato trafugato da qualche ignobile intruso! Era una delle mie esposizioni più famose. Avreste dovuto vederla, era una meraviglia da ammirare!}{Purtroppo è stato trafugato da qualche ignobile intruso! Era una delle mie esposizioni più famose. Avreste dovuto vederla, era una meraviglia da ammirare!}{}{}{}{lf23 1 }
+{141}{Trafugato? Intende dire che è stato rubato?}{}{5}{}{146}{ }
+{142}{Trafugato? Ke?}{}{-4}{}{146}{ }
+{143}{Posso chiedervi informazioni su alcune delle vostre altre esposizioni?}{}{5}{}{109}{ }
+{144}{E:}{}{-4}{}{0}{ }
+{145}{È una terribile tragedia. Devo andare, buon signore.}{}{5}{}{0}{ }
+{146}{Naturalmente. [Ti guarda come se fossi un idiota.] È quello che ho appena detto, no?}{Naturalmente. [Ti guarda come se fossi un idiota.] È quello che ho appena detto, no?}{}{}{}{ }
+{147}{Posso chiedervi informazioni su alcune delle vostre altre esposizioni?}{}{5}{}{109}{ }
+{148}{Farebbe bene a moderare i toni con me, ciccione.}{}{5}{}{287}{re -10 }
+{149}{Altre belle mostre?}{}{-4}{}{109}{ }
+{150}{Io non stupido. Tu stupido uomo testa di grasso!}{}{-4}{}{287}{re -10 }
+{151}{K:}{}{1}{}{60}{ }
+{152}{E:}{}{1}{}{0}{ }
+{153}{Cosa state insinuando, signore?}{Cosa state insinuando, signora?}{}{}{}{ }
+{154}{Uhm... niente. Posso chiedere informazioni su un'altra delle vostre esposizioni?}{}{5}{}{109}{ }
+{155}{Non sto insinuando proprio nulla. HO DETTO che sembra un falso. È forse ottuso?}{}{5}{}{287}{re -10 }
+{156}{E:}{}{5}{}{0}{ }
+{158}{Ah, lei possiede un occhio fino, buon signore! Le assicuro che è autentica. È stata rammendata più volte nel corso degli anni, oltre a essere stata danneggiata nell'epica lotta che portò alla sua morte.}{Ah, lei possiede un occhio fino, mia buona signora! Le assicuro che è autentica. È stata rammendata più volte nel corso degli anni, oltre a essere stata danneggiata nell'epica lotta che portò alla sua morte.}{}{}{}{ }
+{159}{Epica lotta?}{}{5}{}{162}{ }
+{160}{Affascinante. Posso chiederle qualcosa su alcuni dei suoi altri reperti?}{}{5}{}{109}{ }
+{161}{E:}{}{5}{}{0}{ }
+{162}{Franklin Payne, avventuriero di fama mondiale (sotto contratto con me, naturalmente), aveva seguito le tracce dell'elusiva creatura fino alla sua tana, ma i venti mutevoli tradirono la sua presenza! Prima ancora che potesse sollevare l'arma, la terribile bestia attaccò!}{Franklin Payne, avventuriero di fama mondiale (sotto contratto con me, naturalmente), aveva seguito le tracce dell'elusiva creatura fino alla sua tana, ma i venti mutevoli tradirono la sua presenza! Prima ancora che potesse sollevare l'arma, la terribile bestia attaccò!}{}{}{}{ }
+{163}{E poi cos'è successo?}{}{5}{}{167}{ }
+{164}{Affascinante. Posso chiederle qualcosa su alcuni dei suoi altri reperti?}{}{5}{}{109}{ }
+{165}{L'eccitazione del vostro racconto mi ha sfinito. Buona giornata, signore.}{}{5}{}{0}{ }
+{167}{Armato soltanto di un piccolo pugnale, Payne balzò sulla creatura! Molto sangue fu versato sia dall'uomo che dalla bestia, ma Payne ne uscì vittorioso dopo aver impalato la creatura su uno dei suoi stessi artigli!}{Armato soltanto di un piccolo pugnale, Payne balzò sulla creatura! Molto sangue fu versato sia dall'uomo che dalla bestia, ma Payne ne uscì vittorioso dopo aver impalato la creatura su uno dei suoi stessi artigli!}{}{}{}{ }
+{168}{Affascinante. Posso chiederle qualcosa su alcuni dei suoi altri reperti?}{}{5}{}{109}{ }
+{169}{Uno dei suoi stessi artigli? Mi sembra un po' inverosimile.}{}{5}{ch -11}{172}{re -5 }
+{170}{È sicuro che Payne non gli abbia strappato il cuore a mani nude?}{}{5}{ch 12}{135}{lf18 1 }
+{171}{L'eccitazione del vostro racconto mi ha sfinito. Buona giornata, signore.}{}{5}{}{0}{ }
+{172}{Cosa state insinuando, signore?}{Cosa state insinuando, signora?}{}{}{}{ }
+{173}{Uhm... niente. Posso chiedere informazioni sulle vostre altre esposizioni?}{}{5}{}{109}{ }
+{174}{Che siete un pomposo e bugiardo sacco di vento.}{}{5}{}{287}{re -10 }
+{176}{E:}{}{5}{}{0}{ }
+{177}{Ah, sì, Gar l'Orco! L'ho salvato da alcuni schiavisti orchi durante una delle mie numerose spedizioni alla ricerca di stranezze in terre esotiche. L'avevano catturato da poco e stavano per giustiziarlo quando sono intervenuto! Avevano scambiato la sua intelligenza per una possessione soprannaturale, capisce.}{Ah, sì, Gar l'Orco! L'ho salvato da alcuni schiavisti orchi durante una delle mie numerose spedizioni alla ricerca di stranezze in terre esotiche. L'avevano catturato da poco e stavano per giustiziarlo quando sono intervenuto! Avevano scambiato la sua intelligenza per una possessione soprannaturale, capisce.}{}{}{}{ }
+{178}{Vorrei acquistare Gar da lei. Qual è il suo prezzo?}{}{5}{gf1094 1}{342}{ }
+{179}{Quindi Radice Nera è una terra esotica, piena di schiavisti orchi superstiziosi?}{}{5}{gf1090 1, ps -7}{172}{ }
+{180}{Quindi Radice Nera è una terra esotica, piena di schiavisti orchi superstiziosi?}{}{5}{gf1090 1, lf4 0, gf1094 1, ps 8}{185}{ }
+{181}{Cosa può dirmi delle altre sue attrazioni?}{}{5}{}{109}{ }
+{182}{ooh. Chiede di altre esposisioni?}{}{-4}{}{109}{ }
+{183}{K:}{}{1}{}{60}{ }
+{184}{E:}{}{1}{}{0}{ }
+{185}{[Gli casca la mascella, e la muove freneticamente per un minuto o due prima di iniziare a parlare.] Cosa... cosa sta dicendo, signore?}{[Gli casca la mascella, e la muove freneticamente per un minuto o due prima di iniziare a parlare.] Cosa... cosa sta dicendo, signora?}{}{}{}{ }
+{186}{Sto dicendo che la legge di Tarant non vede affatto di buon occhio la schiavitù umana.}{}{5}{}{190}{ }
+{187}{La informo soltanto che è facile farsi raccontare la verità da Gar.}{}{5}{}{201}{ }
+{188}{Mi dia 1000 monete e non ne farò mai più parola.}{}{5}{}{206}{re -5 }
+{189}{Nulla, vi stavo semplicemente prendendo in giro. Buona giornata.}{}{5}{}{0}{ }
+{190}{Gar sarà anche umano, ma non è uno schiavo! Ho un contratto legalmente vincolante! L'ho trattato bene in tutti gli anni in cui è stato alle mie dipendenze!}{Gar sarà anche umano, ma non è uno schiavo! Ho un contratto legalmente vincolante! L'ho trattato bene in tutti gli anni in cui è stato alle mie dipendenze!}{}{}{}{ }
+{191}{Dice che lei lo ha picchiato senza pietà.}{}{5}{}{212}{re -5 }
+{193}{La verità non ha mai intralciato una buona storia di giornale.}{}{5}{}{196}{ }
+{194}{Ho frainteso la situazione, la prego di perdonare il mio errore.}{}{5}{}{60}{ }
+{195}{Perdonate la mia offesa, signore. Buona giornata.}{}{5}{}{0}{ }
+{196}{[Suda copiosamente e gli schizza saliva dalla bocca.] Non oserebbe!}{[Suda copiosamente e gli schizza saliva dalla bocca.] Non oserebbe!}{}{}{}{ }
+{197}{Capirà bene quanto sarebbe facile per qualcuno rovinare la sua reputazione.}{}{5}{}{225}{ }
+{198}{Naturalmente, avete ragione signore. Avete visto attraverso il mio stratagemma.}{}{5}{}{219}{ }
+{201}{Grazie per avermi informato dell'indiscrezione di Gar. Devo dire due parole a quel ragazzo.}{Grazie per avermi informato dell'indiscrezione di Gar. Devo dire due parole a quel ragazzo.}{}{}{}{lf8 1 }
+{202}{K:}{}{5}{}{60}{ }
+{203}{Posso farle qualche domanda su alcuni dei suoi altri reperti?}{}{5}{}{109}{ }
+{204}{E:}{}{5}{}{0}{ }
+{206}{Oh, mi avevi quasi convinto per un momento. Solo un totale imbecille cercherebbe davvero di estorcere denaro a H.T. Parnell! Odio pensare alle conseguenze per la tua salute se fossi stato serio.}{Oh, mi avevi quasi convinto per un momento. Solo un totale imbecille cercherebbe davvero di estorcere denaro a H.T. Parnell! Odio pensare alle conseguenze per la tua salute se fossi stato serio.}{}{}{}{lf8 1 }
+{207}{Oh, facevo sul serio, ciccione. Tir fuori la moneta o perisci violentemente.}{}{5}{}{0}{fl 550 ,co}
+{208}{È stato divertente, vero? Posso chiedervi informazioni sulle vostre altre esposizioni?}{}{5}{}{109}{ }
+{209}{K:}{}{5}{}{60}{ }
+{210}{Di certo questa storia interesserebbe molto ai giornali.}{}{5}{}{190}{ }
+{211}{E:}{}{5}{}{0}{ }
+{212}{Sta chiaramente mentendo. Gar non direbbe mai una cosa del genere sul mio conto. È scrupolosamente onesto.}{Sta chiaramente mentendo. Gar non direbbe mai una cosa del genere sul mio conto. È scrupolosamente onesto.}{}{}{}{lf8 1 }
+{213}{Beh, signore, mi congratulo con voi per aver scoperto il mio stratagemma.}{}{5}{lf9 1}{219}{ }
+{214}{A chi crederà la gente? A me o a un orco bugiardo, picchiato dal suo padrone?}{}{5}{lf9 0}{196}{lf9 1 }
+{215}{Ha ragione, dimentichi che l'abbia mai menzionato. Buona giornata.}{}{5}{}{0}{ }
+{219}{Uh... sì, sapevo che vi stavvate solo divertendo un po' alle spalle del vecchio H.T. [Si asciuga la fronte.] Ho solo, uh, trovato divertente lasciarvi fare tanto.}{Uh... sì, sapevo che vi stavvate solo divertendo un po' alle spalle del vecchio H.T. [Si asciuga la fronte.] Ho solo, uh, trovato divertente lasciarvi fare tanto.}{}{}{}{ }
+{220}{K:}{}{5}{}{60}{ }
+{221}{Posso chiedervi informazioni su alcune delle vostre altre esposizioni?}{}{5}{}{109}{ }
+{222}{E:}{}{5}{}{0}{ }
+{225}{Quindi non mi stai ricattando? Ma... cosa si può fare per proteggersi da questo tipo di attacco calunnioso? Potresti portarlo con te? È un peso troppo grande per me.}{Quindi non mi stai ricattando? Ma... cosa si può fare per proteggersi da questo tipo di attacco calunnioso? Potresti portarlo con te? È un peso troppo grande per me.}{}{}{}{lf8 1, gf1095 1 }
+{226}{Le darò volentieri una mano.}{}{5}{}{710}{re+10 }
+{230}{Molte grazie, buon signore.}{Molte grazie, signora.}{}{}{}{ }
+{231}{K:}{}{5}{}{60}{ }
+{232}{Avrei alcune domande su alcuni degli altri reperti.}{}{5}{}{109}{ }
+{233}{E:}{}{5}{}{0}{ }
+{235}{Ora, un momento, buon uomo. Il Gigante di Acquachiara è la prima grande esposizione che abbia mai mostrato. È ancora uno dei miei beni più preziosi. Non potrei separarmente per meno di 2000 monete.}{Ora, un momento, mia buona donna. Il Gigante di Acquachiara è la prima grande esposizione che abbia mai mostrato. È ancora uno dei miei beni più preziosi. Non potrei separarmente per meno di 2000 monete.}{}{}{}{ }
+{237}{Accetto le sue condizioni.}{}{5}{$$2000, ha-13}{297}{$$-2000 }
+{238}{2000 monete! È una cifra assurdamente alta, signore.}{}{5}{}{307}{ }
+{239}{va bene.}{}{-4}{$$2000, ha-13}{297}{$$ -2000 }
+{240}{2000 troppo tanto!}{}{-4}{}{307}{ }
+{241}{Pagherò 1750 per averla.}{}{5}{ha 14, ha-14}{322}{ }
+{242}{Pagherò 1500 per averla.}{}{5}{ha 15, ha-15}{331}{ }
+{243}{Pagherò 1250 per averla.}{}{5}{ha 16}{337}{ }
+{244}{Io paga 1750.}{}{-4}{ha 14, ha-14}{322}{ }
+{245}{Io paga 1500.}{}{-4}{ha 15, ha-15}{331}{ }
+{246}{Io paga 1250.}{}{-4}{ha 16}{337}{ }
+{247}{Dovrò pensarci su. Buona giornata.}{}{5}{}{0}{lf3 1, lf7 1 }
+{248}{E:}{}{-4}{}{0}{ }
+{268}{Preferirei di no. Non gradisco che quelli del suo tipo frequentino il mio locale, anche se ha denaro da spendere.}{Preferirei di no. Non gradisco che quelli del suo tipo frequentino il mio locale, anche se ha denaro da spendere.}{}{}{}{ }
+{269}{Da cos'altro, se non dal suo borsellino, si può giudicare un uomo?}{1}{5}{ch 12}{274}{re +10 }
+{270}{Da cos'altro, se non dal suo borsellino, si può giudicare una donna?}{0}{5}{ch 13}{274}{re +10 }
+{271}{Vi prego, lasciatemi crogiuolare nell'ombra del vostro genio, caro signore.}{}{5}{ch -11}{278}{re +5 }
+{272}{Non ho portato monete da spendere, bensì da ricacciarle giù per la gola.}{}{5}{}{0}{fl  550 , co}
+{273}{Me ne vado, allora. Buona giornata.}{}{5}{}{0}{ }
+{274}{Ben fatto, signore! Il vostro sarcasmo tagliente mi ha ferito! Sembra che vi abbia giudicato male. Qual è il vostro desiderio?}{Ben fatto, signora! Il vostro sarcasmo tagliente mi ha ferito! Sembra che vi abbia giudicata male. Qual è il vostro desiderio?}{}{}{}{ }
+{275}{W:}{}{5}{lf1 0}{40}{lf1 1 }
+{276}{K:}{}{5}{lf1 1}{60}{ }
+{277}{E:}{}{5}{}{0}{ }
+{278}{Forse sono stato un po' aspro con voi. Ho sempre avuto un debole per i piagnucoloni patetici.}{Forse sono stato un po' aspro con voi. Ho sempre avuto un debole per i piagnucoloni patetici.}{}{}{}{ }
+{279}{Grazie, signore. Posso farvi qualche domanda, adesso?}{}{5}{lf1 1}{60}{re +5 }
+{280}{Posso chiedere a chi ho il grande onore di rivolgermi?}{}{5}{lf1 0}{40}{re +5, lf1 1 }
+{281}{Presto il suo cuore farà spazio alla mia lama!}{}{5}{}{0}{fl  550 ,co}
+{282}{Credo di aver concluso questa conversazione. Addio.}{}{5}{}{0}{ }
+{287}{Guardatevi le spalle, o sarò costretto a mostrarvi abilità di combattimento affinate in innumerevoli lotte di vita o di morte!}{Guardatevi le spalle, o sarò costretto a mostrarvi abilità di combattimento affinate in innumerevoli lotte di vita o di morte!}{}{}{}{ }
+{288}{Le mie scuse. Posso farvi un'altra domanda?}{}{5}{}{60}{ }
+{289}{Scusa, uomo grasso. Domanda?}{}{-4}{}{60}{ }
+{290}{Vi prego di perdonarmi. Che mi dite delle vostre altre esposizioni?}{}{5}{}{109}{ }
+{291}{Mi spiace. Kiede di altri re-perti?}{}{-4}{}{109}{ }
+{292}{Più probabilmente affinato rubando soldi a vecchie signore e bambini.}{}{5}{}{0}{fl  550 , co}
+{293}{Ah! Testa grossa stupida non sa combattere! Io picchia te adesso.}{}{-4}{}{0}{fl  550 , co}
+{294}{E:}{}{1}{}{0}{ }
+{297}{Splendido! Ecco la chiave della teca del Gigante di Acquachiara, signore. C'è altro?}{Splendido! Ecco la chiave della teca del Gigante di Acquachiara, signora. C'è altro?}{}{}{}{gf1093 1, in -4406, xp 6 }
+{298}{K:}{}{1}{}{60}{ }
+{299}{Davvero. Posso chiedervi informazioni su alcune delle vostre altre esposizioni?}{}{5}{}{109}{ }
+{300}{Altre mostre?}{}{-4}{}{109}{ }
+{301}{E:}{}{1}{}{0}{ }
+{307}{Questo è il prezzo corrente. Un oggetto così raro è praticamente inestimabile! 2000 monete sono un affare.}{Questo è il prezzo corrente. Un oggetto così raro è praticamente inestimabile! 2000 monete sono un affare.}{}{}{}{ }
+{308}{Accetto le sue condizioni.}{}{5}{$$2000, ha-13}{297}{$$-2000 }
+{309}{va bene.}{}{-4}{$$2000, ha-13}{297}{$$-2000 }
+{310}{Pagherò 1750 per averla.}{}{5}{ha 14, ha-14}{322}{ }
+{311}{Pagherò 1500 per averla.}{}{5}{ha 15, ha-15}{331}{ }
+{312}{Pagherò 1250 per averla.}{}{5}{ha 16}{337}{ }
+{313}{Io paga 1750.}{}{-4}{ha 14, ha-14}{322}{ }
+{314}{Io paga 1500.}{}{-4}{ha 15, ha-15}{331}{ }
+{315}{Io paga 1250.}{}{-4}{ha 16}{337}{ }
+{316}{È troppo. Posso comunque chiedere informazioni sulle vostre altre esposizioni?}{}{5}{}{109}{ }
+{317}{Troppo. Posso chiedere altre mostre?}{}{-4}{}{109}{ }
+{318}{K:}{}{1}{}{60}{ }
+{320}{Dovrò pensarci su. Buona giornata.}{}{5}{}{0}{lf3 1, lf7 1 }
+{321}{E:}{}{-4}{}{0}{ }
+{322}{Normalmente, non mi separerei da un esemplare raro come questo per una cifra così misera, ma nel vostro caso farò un'eccezione.}{Normalmente, non mi separerei da un esemplare raro come questo per una cifra così misera, ma nel vostro caso farò un'eccezione.}{}{}{}{ }
+{323}{Tornerò presto con il denaro.}{}{5}{$$ -1750}{327}{lf11 1 }
+{324}{È stato un piacere fare affari. [Gli dai i soldi.]}{}{5}{$$1750}{297}{$$-1750 }
+{325}{Io torna con soldi.}{}{-4}{$$ -1750}{327}{lf11 1 }
+{326}{Ekko soldi. Da' pelle.}{}{-4}{$$1750}{297}{$$-1750 }
+{327}{Attenderò con piacere di concludere il nostro affare in quel momento, allora.}{Attenderò con piacere di concludere il nostro affare in quel momento, allora.}{}{}{}{ }
+{328}{K:}{}{1}{}{60}{ }
+{329}{E:}{}{1}{}{0}{ }
+{331}{Normalmente, non mi separerei da un esemplare raro come questo per una cifra così misera, ma nel vostro caso farò un'eccezione.}{Normalmente, non mi separerei da un esemplare raro come questo per una cifra così misera, ma nel vostro caso farò un'eccezione.}{}{}{}{ }
+{332}{Tornerò presto con il denaro.}{}{5}{$$ -1500}{327}{lf12 1, lf7 1 }
+{333}{È stato un piacere fare affari. [Gli dai i soldi.]}{}{5}{$$1500}{297}{$$-1500 }
+{334}{Io torna con soldi.}{}{-4}{$$ -1500}{327}{lf12 1, lf7 1 }
+{335}{Ekko soldi. Da' pelle.}{}{-4}{$$1500}{297}{$$-1500 }
+{337}{Normalmente, non mi separerei da uno specimen così squisito per una cifra così misera, ma nel vostro caso farò un'eccezione.}{Normalmente, non mi separerei da uno specimen così squisito per una cifra così misera, ma nel vostro caso farò un'eccezione.}{}{}{}{ }
+{338}{Tornerò presto con il denaro.}{}{5}{$$ -1250}{327}{lf13 1, lf7 1 }
+{339}{È stato un piacere fare affari. [Gli dai i soldi.]}{}{5}{$$1250}{297}{$$1250 }
+{340}{Io torna con soldi.}{}{-4}{$$ -1250}{327}{lf13 1, lf7 1 }
+{341}{Ekko soldi. Da' pelle.}{}{-4}{$$1250}{297}{$$1250 }
+{342}{Capisco. È stato come un figlio per me, comprende. Sarebbe davvero doloroso separarmi da qualcuno così vicino. [Si asciuga una lacrima immaginaria dall'occhio.] Non potrei mai lasciarlo andare per meno di 3000 monete.}{Capisco. È stato come un figlio per me, comprende. Sarebbe davvero doloroso separarmi da qualcuno così vicino. [Si asciuga una lacrima immaginaria dall'occhio.] Non potrei mai lasciarlo andare per meno di 3000 monete.}{}{}{}{ }
+{343}{Affare fatto. [Gli dai i soldi]}{}{5}{$$3000, ha-13}{370}{$$-3000 }
+{345}{3000 monete! È una cifra assurdamente alta, signore.}{}{5}{}{355}{ }
+{347}{Pagherò 2750 per lui.}{}{5}{ha 14, ha-14}{377}{ }
+{348}{Pagherò 2500 per lui.}{}{5}{ha 15, ha-15}{383}{ }
+{349}{Pagherò 2250 per lui.}{}{5}{ha 16}{389}{ }
+{353}{Dovrò pensarci su. Buona giornata.}{}{5}{}{0}{ }
+{355}{Non mi separerò dal mio caro amico Gar per un solo soldo di meno.}{Non mi separerò dal mio caro amico Gar per un solo soldo di meno.}{}{}{}{ }
+{356}{Okay, ecco i tuoi soldi.}{}{5}{$$3000, gf1095 0, ha-13}{370}{$$-3000 }
+{358}{Pagherò 2750 per lui.}{}{5}{ha 14, ha-14}{377}{ }
+{359}{Pagherò 2500 per lui.}{}{5}{ha 15, ha-15}{383}{ }
+{360}{Pagherò 2250 per lui.}{}{5}{ha 16}{389}{ }
+{364}{È troppo. Posso comunque chiedere informazioni sulle vostre altre esposizioni?}{}{5}{}{109}{ }
+{366}{K:}{}{5}{}{60}{ }
+{368}{Dovrò pensarci su. Buona giornata.}{}{5}{}{0}{lf4 1, lf7 1 }
+{370}{Meraviglioso! Gar sarà un perfetto ragazzo di casa per lei.}{Meraviglioso! Gar sarà un perfetto "ragazzo di casa" per lei. [Le fa un occhiolino malizioso.]}{}{}{}{gf1095 1 }
+{371}{Cosa state deducendo, signore?}{}{5}{}{451}{ }
+{375}{E:}{}{5}{}{0}{ }
+{377}{Normalmente, non accetterei una cifra così misera per la vita di qualcuno, specialmente qualcuno a cui tengo quanto Gar. Ma nel tuo caso, potrei chiudere un un occhio e fare un'eccezione. Affare fatto, signore!}{Normalmente, non accetterei una cifra così misera per la vita di qualcuno, specialmente qualcuno a cui tengo quanto Gar. Ma nel tuo caso, potrei chiudere un un occhio e fare un'eccezione. Affare fatto, signora!}{}{}{}{ }
+{378}{Tornerò presto con il denaro.}{}{5}{$$ -2750}{327}{lf15 1, lf7 1 }
+{379}{È stato un piacere fare affari. [Gli dai i soldi.]}{}{5}{$$2750}{370}{$$-2750 }
+{383}{Normalmente, non accetterei una cifra così misera per la vita di qualcuno, specialmente qualcuno a cui tengo quanto Gar. Ma nel tuo caso, potrei chiudere un un occhio e fare un'eccezione. Affare fatto, signore!}{Normalmente, non accetterei una cifra così misera per la vita di qualcuno, specialmente qualcuno a cui tengo quanto Gar. Ma nel tuo caso, potrei chiudere un un occhio e fare un'eccezione. Affare fatto, signora!}{}{}{}{ }
+{384}{Tornerò presto con il denaro.}{}{5}{$$ -2500}{327}{lf16 1, lf7 1 }
+{385}{È stato un piacere fare affari. [Gli dai i soldi.]}{}{5}{$$2500}{370}{$$-2500 }
+{389}{Normalmente, non accetterei una cifra così misera per la vita di qualcuno, specialmente qualcuno a cui tengo quanto Gar. Ma nel tuo caso, potrei chiudere un un occhio e fare un'eccezione. Affare fatto, signore!}{Normalmente, non accetterei una cifra così misera per la vita di qualcuno, specialmente qualcuno a cui tengo quanto Gar. Ma nel tuo caso, potrei chiudere un un occhio e fare un'eccezione. Affare fatto, signora!}{}{}{}{ }
+{390}{Tornerò presto con il denaro.}{}{5}{$$ -2250}{327}{lf17 1, lf7 1 }
+{391}{È stato un piacere fare affari. [Gli dai i soldi.]}{}{5}{$$2250}{370}{$$-2250 }
+{396}{Il vero gigante! È maledettamente divertente! Non è consigliabile cercare di battermi al mio stesso gioco. Riconosco un frodatore a un miglio di distanza.}{Il vero gigante! È maledettamente divertente! Non è consigliabile cercare di battermi al mio stesso gioco. Riconosco un frodatore a un miglio di distanza.}{}{}{}{ }
+{397}{Le assicuro che è autentica. [Gli mostra la pelle.]}{}{5}{}{401}{ }
+{398}{Vero. Visto?}{}{-4}{}{401}{ }
+{401}{Fammi vedere. [Ispeziona attentamente la pelliccia.] Per gli dèi! Questa è vera! Ti darò 2000 monete per questo!}{Fammi vedere. [Ispeziona attentamente la pelliccia.] Per gli dèi! Questa è vera! Ti darò 2000 monete per questo!}{}{}{}{ }
+{402}{Affare fatto.}{}{5}{ha-13}{414}{$$2000, in 5613, lf25 1}
+{403}{va bene.}{}{-4}{ha-13}{414}{$$2000, in 5613, lf25 1}
+{404}{Non basta. Vi costerà 2500 monete.}{}{5}{ha 14, ha-14}{431}{ }
+{405}{Non basta. Vi costerà 2750 monete.}{}{5}{ha15, ha-15}{436}{ }
+{406}{Non basta. Vi costerà 3000 monete.}{}{5}{ha16}{441}{ }
+{407}{Non basta. 2500 monete!}{}{5}{ha 14, ha-14}{431}{ }
+{408}{Non basta. 2750 monete!}{}{5}{ha15, ha-15}{436}{ }
+{409}{Non basta. 3000 monete!}{}{5}{ha16}{441}{ }
+{410}{Vale molto più di così.}{}{5}{ha-13}{421}{ }
+{411}{Vale di più!}{}{-4}{ha-13}{421}{ }
+{414}{Stupefacente! Sarà un grande vantaggio per la mia attività museale. C'è qualcos'altro con cui posso aiutarvi?}{Stupefacente! Sarà un grande vantaggio per la mia attività museale. C'è qualcos'altro con cui posso aiutarvi?}{}{}{}{ }
+{415}{K:}{}{1}{}{60}{ }
+{416}{Davvero. Posso chiedervi informazioni su alcune delle vostre altre esposizioni?}{}{5}{}{109}{ }
+{417}{Altre mostre?}{}{-4}{}{109}{ }
+{418}{E:}{}{1}{}{0}{ }
+{421}{Non sono d'accordo, benché sia una questione puramente accademica. Potrei arrivare al massimo a 2000 monete, è la mia ultima offerta.}{Non sono d'accordo, benché sia una questione puramente accademica. Potrei arrivare al massimo a 2000 monete, è la mia ultima offerta.}{}{}{}{ }
+{422}{Affare fatto.}{}{5}{}{414}{$$2000, in 5613, lf25 1}
+{423}{va bene.}{}{-4}{}{414}{$$2000, in 5613, lf25 1}
+{424}{È un vero peccato. Posso farvi altre domande?}{}{5}{}{60}{ }
+{425}{No. Io faccio domanda però, ok?}{}{-4}{}{60}{ }
+{426}{Non credo di poter accettare la sua offerta. Buona giornata.}{}{5}{}{0}{lf5 1, lf7 1 }
+{427}{Non piace offerta. Addio.}{}{-4}{}{0}{lf5 1, lf7 1 }
+{431}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{}{}{}{$$2500, in 5613, lf25 1}
+{432}{Grazie. Vorrei farvi altre domande, se posso.}{}{5}{}{60}{ }
+{433}{Grazie. Altre domande?}{}{-4}{}{60}{ }
+{434}{E:}{}{1}{}{0}{ }
+{436}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{}{}{}{$$2750, in 5613, lf25 1}
+{437}{Grazie. Vorrei farvi altre domande, se posso.}{}{5}{}{60}{ }
+{438}{Grazie. Altre domande?}{}{-4}{}{60}{ }
+{439}{E:}{}{1}{}{0}{ }
+{441}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{}{}{}{$$3000, in 5613, lf25 1}
+{442}{Grazie. Vorrei farvi altre domande, se posso.}{}{5}{}{60}{ }
+{443}{Grazie. Altre domande?}{}{-4}{}{60}{ }
+{444}{E:}{}{1}{}{0}{ }
+{446}{Affare fatto, allora, buon signore.}{Affare fatto, allora, mia buona donna.}{}{}{}{$$2000, in 5613, lf25 1}
+{447}{Grazie. Vorrei farvi altre domande, se posso.}{}{5}{}{60}{ }
+{448}{Grazie. Altre domande?}{}{-4}{}{60}{ }
+{449}{E:}{}{1}{}{0}{ }
+{451}{Ma niente. Ciò che fa nell'intimità di casa sua non è affar mio.}{Ma niente. Ciò che fa nell'intimità di casa sua non è affar mio.}{}{}{}{ }
+{453}{Cane! Preparati a pagare per aver infangato la mia reputazione!}{}{5}{}{0}{fl 550 , co}
+{454}{E:}{}{5}{}{0}{ }
+{455}{Certamente! Ciascuno dei miei reperti ha una storia straordinaria tutta sua. Di quale le interessa sentir parlare?}{Certamente! Ciascuno dei miei reperti ha una storia straordinaria tutta sua. Di quale le interessa sentir parlare?}{}{}{}{ }
+{464}{E:}{}{1}{}{0}{ }
+{465}{Ah, sì. Purtroppo credo che il suo tempo sia passato. Ha un aspetto un po' logoro ai bordi, vero.}{Ah, sì. Purtroppo credo che il suo tempo sia passato. Ha un aspetto un po' logoro ai bordi, vero.}{}{}{}{ }
+{466}{Non posso credere che la gente accorra ancora a vederla.}{}{5}{ps8, lf21 0}{471}{ }
+{467}{Si vede persino dove è stata cucita insieme.}{}{5}{}{491}{lf21 1 }
+{469}{K:}{}{5}{}{60}{ }
+{470}{E:}{}{5}{}{0}{ }
+{471}{Magari fosse così. Di certo non ha più il richiamo di un tempo.}{Magari fosse così. Di certo non ha più il richiamo di un tempo.}{}{}{}{ }
+{472}{Non sembrerebbe così brutto se lo sistemaste.}{}{5}{ lf21 0}{504}{lf21 1 }
+{473}{Non sembrerebbe così brutto se lo sistemaste.}{}{5}{lf21 1}{504}{ }
+{474}{K:}{}{5}{}{60}{ }
+{475}{Ci deve essere qualche altro modo per guadagnarci dei soldi.}{}{5}{}{477}{ }
+{476}{E:}{}{5}{}{0}{ }
+{477}{Temo di no. È piuttosto buffo, a dire il vero. Ci fu un tale clamore pubblicitario quando la assicurai per una cifra astronomica. La gente che giurava fosse un falso veniva apposta per vedere qualcosa assicurato per così tanto. Le ha conferito un'aria di autenticità, davvero.}{Temo di no. È piuttosto buffo, a dire il vero. Ci fu un tale clamore pubblicitario quando la assicurai per una cifra astronomica. La gente che giurava fosse un falso veniva apposta per vedere qualcosa assicurato per così tanto. Le ha conferito un'aria di autenticità, davvero.}{}{}{}{ }
+{478}{La porterò fuori di nascosto e lei potrà denunciarne il furto.}{}{5}{}{482}{ }
+{479}{Non posso credere che le abbiano permesso di assicurare qualcosa di così palesemente falso.}{}{5}{lf 2 1}{497}{re -5 }
+{482}{Che idea geniale! Mi piace il vostro modo di pensare, signore. Ecco la chiave della sua teca. Fatela uscire quando nessuno guarda, mhm?}{Che idea geniale! Mi piace il vostro modo di pensare, signora. Ecco la chiave della sua teca. Fatela uscire quando nessuno guarda, mhm?}{}{}{}{in -4406, gf1092 1, lf20 1, xp 6 }
+{483}{A:}{}{5}{}{0}{ }
+{486}{Purtroppo è stato rubato da qualche ignobile intruso! Era una delle mie esposizioni più famose. Avreste dovuto vederla, era una meraviglia da ammirare! [Ti fa l'occhiolino, con complicità.]}{Purtroppo è stato rubato da qualche ignobile intruso! Era una delle mie esposizioni più famose. Avreste dovuto vederla, era una meraviglia da ammirare! [Ti fa l'occhiolino, con complicità.]}{}{}{}{lf23 1 }
+{487}{Posso chiedervi informazioni su alcune delle vostre altre esposizioni?}{}{5}{}{109}{ }
+{488}{È una terribile tragedia. Devo andare, buon signore.}{}{5}{}{0}{ }
+{491}{Sta forse dicendo che è un falso? Non apprezzo la sua insinuazione, signore.}{Sta forse dicendo che è un falso? Non apprezzo la sua insinuazione, signora.}{}{}{}{ }
+{492}{No, stavo solo dicendo che si vede quanto spesso è stato rattoppato.}{}{5}{}{495}{ }
+{493}{Non starà ancora cercando di far credere che sia vera, vero?}{}{5}{}{497}{lf22 1, re -5 }
+{494}{Chiedo scusa. Posso farle altre domande?}{}{5}{}{60}{ }
+{495}{Oh, capisco. Beh, ne ha viste di cose in questo mondo, tra mostre e quant'altro.}{Oh, capisco. Beh, ne ha viste di cose in questo mondo, tra mostre e quant'altro.}{}{}{}{ }
+{496}{Beh, almeno attira ancora clienti.}{}{5}{}{471}{ }
+{497}{Falso?! Non direi proprio! Come osa accusarmi di un simile imbroglio!}{Falso?! Non direi proprio! Come osa accusarmi di un simile imbroglio!}{}{}{}{ }
+{498}{Le mie scuse. Non volevo accusarvi di disonestà.}{}{5}{}{501}{ }
+{501}{Vedi che non accada di nuovo.}{Vedi che non accada di nuovo.}{}{}{}{ }
+{502}{K:}{}{5}{}{60}{ }
+{503}{E:}{}{5}{}{0}{ }
+{504}{No, penso che sarebbe troppo costoso. Inoltre, ha ancora una certa fama ed è ancora prezioso come raro reperto archeologico.}{No, penso che sarebbe troppo costoso. Inoltre, ha ancora una certa fama ed è ancora prezioso come raro reperto archeologico.}{}{}{}{ }
+{505}{K:}{}{5}{}{60}{ }
+{506}{E:}{}{5}{}{0}{ }
+{511}{Di quale delle nostre fantastiche creature vorrebbe saperne di più?}{Di quale delle nostre fantastiche creature vorrebbe saperne di più?}{}{}{}{ }
+{512}{Cosa può dirmi della pelliccia del Gigante di Acquachiara?}{}{5}{gf1048 1, gf1092 0, gf1093 0}{99}{ }
+{513}{Cosa può dirmi di Gar l'Orco?}{}{5}{gf1089 1, lf8 0}{177}{ }
+{514}{Cosa può dirmi della pelliccia del Gigante di Acquachiara?}{}{5}{gf1092 1, lf20 0, gf1093 0, lf23 0}{140}{ }
+{515}{Cosa può dirmi della pelliccia del Gigante di Acquachiara?}{}{5}{gf1092 1, lf20 1, gf1093 0, lf23 0}{486}{ }
+{516}{Tizio gigante?}{}{-4}{gf1048 1, gf1092 0, gf1093 0}{99}{ }
+{517}{Orco intelligente?}{}{-4}{gf1089 1, lf8 0}{177}{ }
+{518}{Tizio gigante?}{}{-4}{gf1092 1, gf1093 0}{140}{ }
+{533}{Mucca sciocca ha due teste!}{}{-4}{gf2258 1}{610}{ }
+{534}{E quel drago lì?}{}{-4}{gf2259 1}{630}{ }
+{535}{Cosa può dirmi della mucca a due teste?}{}{5}{gf2258 1}{610}{ }
+{536}{Qual è la storia del drago pietrificato?}{}{5}{gf2259 1}{630}{ }
+{537}{E:}{}{1}{}{0}{ }
+{539}{Di quale dei nostri oggetti esotici e intriganti vorrebbe saperne di più?}{Di quale dei nostri oggetti esotici e intriganti vorrebbe saperne di più?}{}{}{}{ }
+{540}{Cosa dovrebbe essere quella roccia dalla forma bizzarra?}{}{5}{gf2260 1}{650}{ }
+{541}{Cos'è quella piccola testa?}{}{5}{gf2261 1}{690}{ }
+{542}{Mi ha incuriosito quel motore in miniatura.}{}{5}{gf2262 1}{700}{ }
+{543}{Sarebbe interessato ad acquistare da me un oggetto esotico?}{}{5}{in 5606, lf26 0}{551}{ }
+{544}{Che è quella roccia?}{}{-4}{gf2260 1}{650}{ }
+{545}{Piccola testa di bambola?}{}{-4}{gf2261 1}{690}{ }
+{546}{Ooooh. Piccolo motore?}{}{-4}{gf2262 1}{700}{ }
+{547}{Io ho oggeto ezzotiko.}{}{-4}{in5606, lf26 0}{551}{ }
+{548}{E:}{}{1}{}{0}{ }
+{550}{Il pugno ghigliottina volante degli antichi maestri elfici vi chiuderà la bocca!}{Il pugno ghigliottina volante degli antichi maestri elfici vi chiuderà la bocca!}{}{}{}{ }
+{551}{Sono sempre alla ricerca di qualcosa di bizzarro o insolito! Cos'ha per me?}{Sono sempre alla ricerca di qualcosa di bizzarro o insolito! Cos'ha per me?}{}{}{}{ }
+{552}{Lo stivale di Bessie Toone. [Gli mostra lo stivale.]}{}{5}{in5606, lf26 0}{561}{ }
+{556}{Io ho stivale di bessi tun.}{}{-4}{in5606, lf26 0}{561}{ }
+{560}{E:}{}{1}{}{0}{ }
+{561}{Eccellente! Le darò 250 monete per il celebre stivale di Bessie!}{Eccellente! Le darò 250 monete per il celebre stivale di Bessie!}{}{}{}{ }
+{562}{Non credo proprio. Posso farle altre domande?}{}{1}{}{60}{ }
+{569}{Affare fatto.}{}{5}{ha-11}{414}{$$250, in 5606, lf26 1 }
+{570}{va bene.}{}{-4}{ha-11}{414}{$$250, in 5606, lf26 1 }
+{571}{Non basta. Vi costerà 300 monete.}{}{5}{ha 12, ha-12}{590}{ }
+{572}{Non basta. Vi costerà 350 monete.}{}{5}{ha13, ha-13}{595}{ }
+{573}{Non basta. Vi costerà 400 monete.}{}{5}{ha14}{600}{ }
+{574}{Non basta. 300 monete!}{}{5}{ha 12, ha-12}{590}{ }
+{575}{Non basta. 350 monete!}{}{5}{ha13, ha-13}{595}{ }
+{576}{Non basta. 400 monete!}{}{5}{ha14}{600}{ }
+{577}{Vale molto più di così.}{}{5}{ha-11}{580}{ }
+{578}{Vale di più!}{}{-4}{ha-11}{580}{ }
+{579}{E:}{}{1}{}{0}{ }
+{580}{Non sono d'accordo, benché sia una questione puramente accademica. Potrei arrivare al massimo a 250 monete, è la mia ultima offerta.}{Non sono d'accordo, benché sia una questione puramente accademica. Potrei arrivare al massimo a 250 monete, è la mia ultima offerta.}{}{}{}{ }
+{581}{Affare fatto.}{}{5}{}{414}{$$250, in 5606, lf26 1 }
+{582}{va bene.}{}{-4}{}{414}{$$250, in 5606, lf26 1 }
+{583}{È un vero peccato. Posso farvi altre domande?}{}{5}{}{60}{ }
+{584}{No. Io faccio domanda però, ok?}{}{-4}{}{60}{ }
+{585}{Non credo di poter accettare la sua offerta. Buona giornata.}{}{5}{}{0}{ }
+{586}{Non piace offerta. Addio.}{}{-4}{}{0}{ }
+{590}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{}{}{}{$$300, in 5606, lf26 1 }
+{591}{Grazie. Vorrei farvi altre domande, se posso.}{}{5}{}{60}{ }
+{592}{Grazie. Altre domande?}{}{-4}{}{60}{ }
+{593}{E:}{}{1}{}{0}{ }
+{595}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{}{}{}{$$350, in 5606, lf26 1 }
+{596}{Grazie. Vorrei farvi altre domande, se posso.}{}{5}{}{60}{ }
+{597}{Grazie. Altre domande?}{}{-4}{}{60}{ }
+{598}{E:}{}{1}{}{0}{ }
+{600}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{Lei è un avversario davvero scaltro al tavolo delle trattative. Di norma non accetterei un simile furto sfacciato, ma mi ha convinto. Ecco il suo denaro.}{}{}{}{$$400, in 5606, lf26 1 }
+{601}{Grazie. Vorrei farvi altre domande, se posso.}{}{5}{}{60}{ }
+{602}{Grazie. Altre domande?}{}{-4}{}{60}{ }
+{603}{E:}{}{1}{}{0}{ }
+{610}{Ahhhh! Quell'enigmatico ruminante fu abbattuto durante un safari nelle lande desolate di Vendigroth! Chi può dire quali stregonerie o scienze proibite siano state invocate per creare una tale bestia! A guardarlo non si direbbe, ma era un mangiatore d'uomini, eccome.}{Ahhhh! Quell'enigmatico ruminante fu abbattuto durante un safari nelle lande desolate di Vendigroth! Chi può dire quali stregonerie o scienze proibite siano state invocate per creare una tale bestia! A guardarlo non si direbbe, ma era un mangiatore d'uomini, eccome.}{}{}{}{ }
+{611}{Un mangiatore d'uomini? Signore, lei spinge al limite la credibilità.}{}{5}{}{620}{re-5 }
+{612}{Oooh. Spaventoso. Posso chiedere di altre creature?}{}{-4}{}{511}{ }
+{613}{Che mi dite di alcune di queste altre creature?}{}{5}{}{511}{ }
+{614}{Vorrei chiederle qualcosa sui suoi oggetti.}{}{5}{}{539}{ }
+{615}{Oooh. Spaventoso. E per quanto riguarda gli oggetti?}{}{-4}{}{539}{ }
+{616}{Mmm. Credo di aver già visto una mucca a due teste da qualche parte...}{}{5}{}{640}{ }
+{619}{E:}{}{1}{}{0}{ }
+{620}{[Si comporta come se fosse ferito dal suo commento.] Signore, non indorerei mai la verità! Sono un uomo onesto!}{[Si comporta come se fosse ferito dal suo commento.] Signora, non indorerei mai la verità! Sono un uomo onesto!}{}{}{}{ }
+{621}{Che mi dite di alcune di queste altre creature?}{}{5}{}{511}{ }
+{622}{Vorrei chiederle qualcosa sui suoi oggetti.}{}{5}{}{539}{ }
+{629}{E:}{}{5}{}{0}{ }
+{630}{Magnifico, non è vero? Lo considero una delle mie esposizioni più tristi, un residuo di un mondo passato. Il giovane drago, separato da sua madre per tutta l'eternità!}{Magnifico, non è vero? Lo considero una delle mie esposizioni più tristi, un residuo di un mondo passato. Il giovane drago, separato da sua madre per tutta l'eternità!}{}{}{}{ }
+{631}{Sembra un pezzo di roccia scolpito. E pure male.}{}{5}{}{172}{ }
+{632}{Posso kiedere di altre criature?}{}{-4}{}{511}{ }
+{633}{Che mi dite di alcune di queste altre creature?}{}{5}{}{511}{ }
+{634}{Vorrei chiederle qualcosa sui suoi oggetti.}{}{5}{}{539}{ }
+{635}{E i oggeti?}{}{-4}{}{539}{ }
+{636}{E:}{}{1}{}{0}{ }
+{640}{Non a meno che tu non sia stato in quelle lande desolate di Vendigroth, signore.}{Non a meno che tu non sia stata in quelle lande desolate di Vendigroth, signora.}{}{}{}{ }
+{641}{Che mi dite di alcune di queste altre creature?}{}{5}{}{511}{ }
+{642}{Vorrei chiederle qualcosa sui suoi oggetti.}{}{5}{}{539}{ }
+{649}{E:}{}{5}{}{0}{ }
+{650}{Quella è la faccia nientemeno che di Arronax, misteriosamente bruciata nella roccia da forze mistiche durante il suo esilio nei regni infernali!}{Quella è la faccia nientemeno che di Arronax, misteriosamente bruciata nella roccia da forze mistiche durante il suo esilio nei regni infernali!}{}{}{}{ }
+{653}{Arronax? Chi sarebbe?}{}{5}{}{670}{ }
+{654}{Chi Ajax?}{}{-4}{}{670}{ }
+{655}{Che mi dite di alcune di queste creature?}{}{5}{}{511}{ }
+{656}{Vorrei chiederle dei suoi altri oggetti.}{}{5}{}{539}{ }
+{657}{E i oggeti?}{}{-4}{}{539}{ }
+{658}{Kiedere di criature?}{}{-4}{}{511}{ }
+{659}{E:}{}{1}{}{0}{ }
+{660}{Perché non lo chiede al suo amico Panarii laggiù? [Fa un cenno verso Virgil.] Lui può dirle tutto su di lui.}{Perché non lo chiede al suo amico Panarii laggiù? [Fa un cenno verso Virgil.] Lui può dirle tutto su di lui.}{}{}{}{ }
+{661}{Non è molto ferrato nella religione Panarii. Cosa può dirmi lei?}{}{5}{}{670}{ }
+{662}{va bene. Io chiede di altra roba?}{}{-4}{}{539}{ }
+{663}{Che mi dite di alcune di queste creature?}{}{5}{}{511}{ }
+{664}{Vorrei chiederle dei suoi altri oggetti.}{}{5}{}{539}{ }
+{665}{E le altre crature?}{}{-4}{}{511}{ }
+{666}{Lui sa gnente. Tu dici a me.}{}{-4}{}{670}{ }
+{669}{E:}{}{1}{}{0}{ }
+{670}{Arronax era il male incarnato: tentò di conquistare il mondo e di imporre gli elfi come sovrani assoluti di tutte le razze! Per fortuna, Nasrudin lo schiacciò come il verme che era.}{Arronax era il male incarnato: tentò di conquistare il mondo e di imporre gli elfi come sovrani assoluti di tutte le razze! Per fortuna, Nasrudin lo schiacciò come il verme che era.}{}{}{}{ }
+{671}{va bene. Io chiede di altra roba?}{}{-4}{}{511}{ }
+{672}{Che mi dite di alcune di queste creature?}{}{5}{}{511}{ }
+{673}{Vorrei chiederle dei suoi altri oggetti.}{}{5}{}{539}{ }
+{674}{E le altre crature?}{}{-4}{}{539}{ }
+{675}{Cos'altro può dirmi di Arronax e Nasrudin?}{}{5}{}{680}{ }
+{676}{Tu racconta altro su nuttr dan e ajax?}{}{-4}{}{680}{ }
+{679}{E:}{}{1}{}{0}{ }
+{680}{Non molto, a dire il vero. La teologia e l'antico sapere non sono il mio forte. Forse dovreste parlare con un sacerdote dei Panarii. Credo che abbiano un tempio qui intorno da qualche parte.}{Non molto, a dire il vero. La teologia e l'antico sapere non sono il mio forte. Forse dovreste parlare con un sacerdote dei Panarii. Credo che abbiano un tempio qui intorno da qualche parte.}{}{}{}{gf2263 1 }
+{681}{va bene. Io chiede di altra roba?}{}{-4}{}{539}{ }
+{682}{Che mi dite di alcune di queste creature?}{}{5}{}{511}{ }
+{683}{Vorrei chiederle dei suoi altri oggetti.}{}{5}{}{539}{ }
+{684}{E le altre crature?}{}{-4}{}{511}{ }
+{689}{E:}{}{1}{}{0}{ }
+{690}{La testa rimpicciolita dei Barbari di Kree! [Abbassa la voce con finta serietà.] Si narra che vi siano ancora tribù di barbari nomadi che vagano nel sudest, ritenuti i discendenti delle stesse tribù che seguirono la Rovina di Kree nella sua sanguinosa furia attraverso Arcanum! Questa testa è tutto ciò che è rimasto di un avventuriero che è andato a cercarli...}{La testa rimpicciolita dei Barbari di Kree! [Abbassa la voce con finta serietà.] Si narra che vi siano ancora tribù di barbari nomadi che vagano nel sudest, ritenuti i discendenti delle stesse tribù che seguirono la Rovina di Kree nella sua sanguinosa furia attraverso Arcanum! Questa testa è tutto ciò che è rimasto di un avventuriero che è andato a cercarli...}{}{}{}{ }
+{691}{va bene. Io chiede di altra roba?}{}{-4}{}{539}{ }
+{692}{Che mi dite di alcune di queste creature?}{}{5}{}{511}{ }
+{693}{Vorrei chiederle dei suoi altri oggetti.}{}{5}{}{539}{ }
+{694}{E le altre crature?}{}{-4}{}{511}{ }
+{699}{E:}{}{1}{}{0}{ }
+{700}{Questa è una replica in scala esatta del primo motore a vapore di Bates, fatta esclusivamente con stuzzicadenti e spago! E funziona anche!}{Questa è una replica in scala esatta del primo motore a vapore di Bates, fatta esclusivamente con stuzzicadenti e spago! E funziona anche!}{}{}{}{ }
+{701}{va bene. Io chiede di altra roba?}{}{-4}{}{539}{ }
+{702}{Che mi dite di alcune di queste creature?}{}{5}{}{511}{ }
+{703}{Vorrei chiederle dei suoi altri oggetti.}{}{5}{}{539}{ }
+{704}{E le altre crature?}{}{-4}{}{511}{ }
+{709}{E:}{}{1}{}{0}{ }
+{710}{Oh, grazie! Grazie!}{Oh, grazie! Grazie!}{}{}{}{ }
+{711}{Vorrei chiederle delle sue altre creature, se posso.}{}{5}{}{511}{ }
+{712}{Che mi dite di alcuni di questi oggetti?}{}{5}{}{539}{ }
+{713}{E le altre crature?}{}{-4}{}{511}{ }
+{714}{va bene. Io chiede di altra roba?}{}{-4}{}{539}{ }
+{718}{Vi prego, non era niente. Addio, signore.}{}{5}{}{0}{ }
+{719}{E:}{}{1}{}{0}{ }

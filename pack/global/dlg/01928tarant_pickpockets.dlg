@@ -1,0 +1,650 @@
+{1}{G:}{}{}{}{}{}
+{2}{Posso farvi una domanda?}{}{5}{ me 0, re41, ss3}{21}{}
+{3}{Mi dispiace molto disturbarvi, ma non ho cattive intenzioni...}{}{5}{re-40, ch-10}{558}{}
+{4}{Posso farvi una domanda?}{}{5}{ me0, re41, ss-2}{47}{}
+{5}{Se mi parlate di nuovo così, vi strapperò la lingua di bocca.}{}{5}{re-40, sk2 12}{583}{re45}
+{6}{Non credo ci sia alcun bisogno di tanta scortesia.}{}{5}{re-40, ch11}{583}{re50}
+{7}{Salve. Posso farvi una domanda?}{}{5}{ me 1, re41, ss3}{37}{}
+{8}{Non credo ci sia alcun bisogno di tanta scortesia.}{}{5}{re-40, ch-10, sk2 8, sk13 -7}{650}{re41}
+{9}{Posso farvi una domanda?}{}{5}{ me1, re41, ss-2}{71}{}
+{10}{Non credo ci sia alcun bisogno di tanta scortesia.}{}{5}{re-40, ch-10,  sk13 8}{650}{re41}
+{11}{Io chiedere cosa?}{}{-4}{ me 0, re41, ss3}{21}{}
+{12}{Uh... Io chiede cosa?}{}{-4}{me 0, re -40, ss3}{27}{re41}
+{13}{Uh... Io chiede cosa?}{}{-4}{me0, re41,  ss-2}{47}{}
+{14}{Uh... Io chiede cosa?}{}{-4}{ me0, re-40, ss-2}{55}{re41}
+{15}{Uh... Io vole Isola di Disperasione.}{}{-4}{ss5, ss-6}{}{fl 615}
+{16}{Uh... Io chiede cosa?}{}{-4}{me 1, re41, ss3}{37}{}
+{17}{Uh... Io chiede cosa?}{}{-4}{me 1, re-40, ss3}{42}{re41}
+{18}{Uh... Posso chiedere qualcosa?}{}{-4}{me1, re41, ss-2}{71}{}
+{19}{Uh... Io chiede cosa?}{}{-4}{me1, re-40, ss-2}{63}{re41}
+{20}{E:}{}{1}{}{0}{}
+{21}{Cosa posso fare per voi, signore?}{Cosa posso fare per voi, signora?}{}{}{}{}
+{22}{R:$0,1040-1049}{}{1}{}{33}{}
+{23}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{616}{}
+{24}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{616}{}
+{25}{C:}{}{1}{}{33}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{Che c'è?}{Che c'è?}{}{}{}{}
+{28}{R:$0,1040-1049}{}{1}{}{33}{}
+{29}{C:}{}{1}{}{33}{}
+{30}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{616}{}
+{31}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{616}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{}
+{34}{R:$0,1040-1049}{}{1}{}{33}{}
+{35}{C:}{}{1}{}{33}{}
+{36}{E:}{}{1}{}{0}{}
+{37}{Di cosa hai bisogno?}{Di cosa hai bisogno?}{}{}{}{}
+{38}{R:$0,1040-1049}{}{1}{}{33}{}
+{40}{C:}{}{1}{}{33}{}
+{41}{E:}{}{1}{}{0}{}
+{42}{Che c'è?}{Che c'è?}{}{}{}{}
+{43}{R:$0,1040-1049}{}{1}{}{33}{}
+{45}{C:}{}{1}{}{33}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Cosa posso fare per voi, signore?}{Cosa posso fare per voi, signora?}{}{}{}{}
+{48}{R:$0,1040-1049}{}{1}{}{82}{}
+{49}{Come faccio ad arrivare all'Isola della Disperazione?}{}{5}{ss5, ss-6}{}{fl 615}
+{50}{Potete indicarmi la tenuta di Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{51}{Io cerca casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{52}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{616}{}
+{53}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{616}{}
+{54}{E:}{}{1}{}{0}{}
+{55}{Che c'è?}{Che c'è?}{}{}{}{}
+{56}{R:$0,1040-1049}{}{1}{}{82}{}
+{57}{Come faccio ad arrivare all'Isola della Disperazione?}{}{5}{ss5, ss-6}{}{fl 615}
+{58}{Potete indicarmi la tenuta di Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{59}{Io cerca casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{60}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{616}{}
+{61}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{616}{}
+{62}{E:}{}{1}{}{0}{}
+{63}{Che c'è?}{Che c'è?}{}{}{}{}
+{64}{R:$0,1040-1049}{}{1}{}{82}{}
+{65}{Come faccio ad arrivare all'Isola della Disperazione?}{}{5}{ss5, ss-6}{}{fl 615}
+{66}{Potete indicarmi la tenuta di Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{67}{Io cerca casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{68}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{616}{}
+{69}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{616}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Di cosa hai bisogno?}{Di cosa hai bisogno?}{}{}{}{}
+{72}{R:$0,1040-1049}{}{1}{}{33}{}
+{73}{Come faccio ad arrivare all'Isola della Disperazione?}{}{5}{ss5, ss-6}{}{fl 615}
+{74}{Potete indicarmi la tenuta di Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{75}{Io cerca casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{Oh sì. Abita nella zona est superiore. Non è lontano. 50 East End Avenue, alla fine di Kensington Broadway. Ma se cercate di entrare a vederlo, non perderei nemmeno tempo, signore.}{Oh sì. Abita nella zona est superiore. Non è lontano. 50 East End Avenue, alla fine di Kensington Broadway. Ma se cercate di entrare a vederlo, non perderei nemmeno tempo, signora.}{}{}{}{ru2199}
+{78}{Oh, perché mai?}{}{5}{}{594}{}
+{79}{Perché quello essere?}{}{-4}{}{594}{}
+{81}{E:}{}{1}{}{0}{}
+{82}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{}
+{83}{R:$0,1040-1049}{}{1}{}{82}{}
+{84}{Potete indicarmi la tenuta di Gilbert Bates?}{}{5}{ss2, ss-2}{77}{}
+{85}{Io cerca casa Bates?}{}{-4}{ss2, ss-2}{77}{}
+{86}{E:}{}{1}{}{0}{}
+{87}{Ma... voi siete quell'uomo... del giornale! Siete sopravvissuto a quell'orribile schianto!}{Ma... Voi siete quella donna... del giornale! Siete sopravvissuta a quell'orribile schianto!}{}{}{}{lf10 1}
+{88}{Uh... No. Vi state sicuramente sbagliando.}{}{5}{}{93}{}
+{89}{Sì... Sì, sono io.}{}{5}{}{97}{}
+{90}{Uh... No.}{}{-4}{}{93}{}
+{91}{Uh... Sì. Quello io.}{}{-4}{}{97}{}
+{92}{E:}{}{1}{}{0}{}
+{93}{Oh... chiedo scusa, signore. Somigliate in modo notevole alla foto sul giornale... Cosa volevate?}{Oh... chiedo scusa, signora. Somigliate in modo notevole alla foto sul giornale... Cosa volevate?}{}{}{}{}
+{94}{R:$0,1040-1049}{}{1}{}{33}{}
+{95}{C:}{}{1}{}{33}{}
+{96}{E:}{}{1}{}{0}{}
+{97}{È un vero piacere incontrarvi signore! Ecco! Ecco qualche moneta per aiutarvi nel vostro cammino. C'è nient'altro che possa fare per voi?}{Oh povera cara! Dev'essere stata così traumatizzata! Una signora non avrebbe mai dovuto essere sottoposta a una simile tragedia! Ecco! Ecco qualche moneta per aiutarvi nel vostro cammino. C'è nient'altro che possa fare per voi?}{}{}{}{re+10, $$25}
+{98}{R:$0,1040-1049}{}{1}{}{33}{}
+{99}{Come faccio ad arrivare all'Isola della Disperazione?}{}{5}{ss5, ss-6}{}{fl 615}
+{100}{Come faccio ad arrivare a Qintarra?}{}{5}{ss8, ss-8}{616}{}
+{101}{Io vo' a Kin Tara.}{}{-4}{ss8, ss-8}{616}{}
+{102}{Potete indicarmi la tenuta di Gilbert Bates?}{}{5}{ ss2, ss-2}{77}{}
+{103}{Io cerca casa Bates?}{}{-4}{ ss2, ss-2}{77}{}
+{104}{C:}{}{1}{}{33}{}
+{105}{E:}{}{1}{}{0}{}
+{106}{}{}{}{}{}{}
+{107}{}{}{}{}{}{}
+{108}{}{}{}{}{}{}
+{109}{}{}{}{}{}{}
+{110}{}{}{}{}{}{}
+{111}{}{}{}{}{}{}
+{112}{}{}{}{}{}{}
+{113}{}{}{}{}{}{}
+{114}{}{}{}{}{}{}
+{115}{}{}{}{}{}{}
+{116}{}{}{}{}{}{}
+{117}{}{}{}{}{}{}
+{118}{}{}{}{}{}{}
+{119}{}{}{}{}{}{}
+{120}{}{}{}{}{}{}
+{121}{}{}{}{}{}{}
+{122}{}{}{}{}{}{}
+{123}{}{}{}{}{}{}
+{124}{}{}{}{}{}{}
+{125}{}{}{}{}{}{}
+{126}{}{}{}{}{}{}
+{127}{}{}{}{}{}{}
+{128}{}{}{}{}{}{}
+{129}{}{}{}{}{}{}
+{130}{}{}{}{}{}{}
+{131}{}{}{}{}{}{}
+{132}{}{}{}{}{}{}
+{133}{}{}{}{}{}{}
+{134}{}{}{}{}{}{}
+{135}{}{}{}{}{}{}
+{136}{}{}{}{}{}{}
+{137}{}{}{}{}{}{}
+{138}{}{}{}{}{}{}
+{139}{}{}{}{}{}{}
+{140}{}{}{}{}{}{}
+{141}{}{}{}{}{}{}
+{142}{}{}{}{}{}{}
+{143}{}{}{}{}{}{}
+{144}{}{}{}{}{}{}
+{145}{}{}{}{}{}{}
+{146}{}{}{}{}{}{}
+{147}{}{}{}{}{}{}
+{148}{}{}{}{}{}{}
+{149}{}{}{}{}{}{}
+{150}{}{}{}{}{}{}
+{151}{}{}{}{}{}{}
+{152}{}{}{}{}{}{}
+{153}{}{}{}{}{}{}
+{154}{}{}{}{}{}{}
+{155}{}{}{}{}{}{}
+{156}{}{}{}{}{}{}
+{157}{}{}{}{}{}{}
+{158}{}{}{}{}{}{}
+{159}{}{}{}{}{}{}
+{160}{}{}{}{}{}{}
+{161}{}{}{}{}{}{}
+{162}{}{}{}{}{}{}
+{163}{}{}{}{}{}{}
+{164}{}{}{}{}{}{}
+{165}{}{}{}{}{}{}
+{166}{}{}{}{}{}{}
+{167}{}{}{}{}{}{}
+{168}{}{}{}{}{}{}
+{169}{}{}{}{}{}{}
+{170}{}{}{}{}{}{}
+{171}{}{}{}{}{}{}
+{172}{}{}{}{}{}{}
+{173}{}{}{}{}{}{}
+{174}{}{}{}{}{}{}
+{175}{}{}{}{}{}{}
+{176}{}{}{}{}{}{}
+{177}{}{}{}{}{}{}
+{178}{}{}{}{}{}{}
+{179}{}{}{}{}{}{}
+{180}{}{}{}{}{}{}
+{181}{}{}{}{}{}{}
+{182}{}{}{}{}{}{}
+{183}{}{}{}{}{}{}
+{184}{}{}{}{}{}{}
+{185}{}{}{}{}{}{}
+{186}{}{}{}{}{}{}
+{187}{}{}{}{}{}{}
+{188}{}{}{}{}{}{}
+{189}{}{}{}{}{}{}
+{190}{}{}{}{}{}{}
+{191}{}{}{}{}{}{}
+{192}{}{}{}{}{}{}
+{193}{}{}{}{}{}{}
+{194}{}{}{}{}{}{}
+{195}{}{}{}{}{}{}
+{196}{}{}{}{}{}{}
+{197}{}{}{}{}{}{}
+{198}{}{}{}{}{}{}
+{199}{}{}{}{}{}{}
+{200}{}{}{}{}{}{}
+{201}{}{}{}{}{}{}
+{202}{}{}{}{}{}{}
+{203}{}{}{}{}{}{}
+{204}{}{}{}{}{}{}
+{205}{}{}{}{}{}{}
+{206}{}{}{}{}{}{}
+{207}{}{}{}{}{}{}
+{208}{}{}{}{}{}{}
+{209}{}{}{}{}{}{}
+{210}{}{}{}{}{}{}
+{211}{}{}{}{}{}{}
+{212}{}{}{}{}{}{}
+{213}{}{}{}{}{}{}
+{214}{}{}{}{}{}{}
+{215}{}{}{}{}{}{}
+{216}{}{}{}{}{}{}
+{217}{}{}{}{}{}{}
+{218}{}{}{}{}{}{}
+{219}{}{}{}{}{}{}
+{220}{}{}{}{}{}{}
+{221}{}{}{}{}{}{}
+{222}{}{}{}{}{}{}
+{223}{}{}{}{}{}{}
+{224}{}{}{}{}{}{}
+{225}{}{}{}{}{}{}
+{226}{}{}{}{}{}{}
+{227}{}{}{}{}{}{}
+{228}{}{}{}{}{}{}
+{229}{}{}{}{}{}{}
+{230}{}{}{}{}{}{}
+{231}{}{}{}{}{}{}
+{232}{}{}{}{}{}{}
+{233}{}{}{}{}{}{}
+{234}{}{}{}{}{}{}
+{235}{È un piacere rivedervi, @pcname@.}{È un piacere rivedervi, @pcname@.}{}{}{}{lf 14 1 , lf 15 1}
+{236}{T: 4, 5, 6, 7}{}{1}{}{243}{}
+{237}{R:$0, 1131-1144}{}{1}{}{-7}{}
+{238}{E:}{}{1}{}{0}{}
+{239}{}{}{}{}{}{}
+{240}{Dove si trova il mercato nero?}{}{5}{gf2389 0}{253}{}
+{241}{Dove io trovo mercato nero?}{}{-4}{gf2389 0}{253}{}
+{242}{E:}{}{1}{}{0}{}
+{243}{Cos'altro ti serve?}{Cos'altro ti serve?}{}{}{}{lf 15 1}
+{244}{T: 4, 5, 6, 7}{}{1}{}{243}{}
+{245}{R:$0, 1131-1144}{}{1}{}{-7}{}
+{246}{E:}{}{1}{}{0}{}
+{247}{}{}{}{}{}{}
+{248}{Dove si trova il mercato nero?}{}{5}{gf2389 0}{253}{}
+{249}{Dove io trovo mercato nero?}{}{-4}{gf2389 0}{253}{}
+{250}{Dove posso trovare un addestratore esperto nell'individuazione delle trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{298}{}
+{251}{Dove esperto per trovare trappola sta?}{}{-4}{tr7 1, tr7 -1, ru-2181}{298}{}
+{252}{E:}{}{1}{}{0}{}
+{253}{Si trova vicino a Villa di Madame Lil, su Low Dervish Row. Vorrete parlare con il signor Black.}{Si trova vicino a Villa di Madame Lil, su Low Dervish Row. Vorrete parlare con il signor Black.}{}{}{}{}
+{254}{K:}{}{1}{}{243}{}
+{255}{E:}{}{1}{}{0}{}
+{256}{Cosa posso fare per voi, @pcname@?}{Cosa posso fare per voi, @pcname@?}{}{}{}{lf 14 1, lf 15 1}
+{257}{T: 4, 5, 6, 7}{}{1}{}{263}{}
+{258}{Ci sono novità?}{}{5}{}{274}{}
+{259}{Altre notizie?}{}{-4}{}{274}{}
+{260}{Dove si trova il mercato nero?}{}{5}{gf2389 0}{272}{}
+{261}{Dove io trovo mercato nero?}{}{-4}{gf2389 0}{272}{}
+{262}{E:}{}{1}{}{0}{}
+{263}{Cos'altro ti serve?}{Cos'altro ti serve?}{}{}{}{lf 15 1}
+{264}{T: 4, 5, 6, 7}{}{1}{}{263}{}
+{265}{Ci sono nuovi "lavoretti"?}{}{5}{}{274}{}
+{266}{Ci so' altri "lavoretti"?}{}{-4}{}{274}{}
+{267}{Dove si trova il mercato nero?}{}{5}{gf2389 0}{272}{}
+{268}{Dove io trovo mercato nero?}{}{-4}{gf2389 0}{272}{}
+{269}{Dove posso trovare un addestratore esperto nell'individuazione delle trappole?}{}{5}{tr7 1, tr7 -1, ru-2181}{298}{}
+{270}{Dove esperto per trovare trappola sta?}{}{-4}{tr7 1, tr7 -1, ru-2181}{298}{}
+{271}{E:}{}{1}{}{0}{}
+{272}{Si trova vicino a Villa di Madame Lil, su Low Dervish Row. Vorrete parlare con il signor Black.}{Si trova vicino a Villa di Madame Lil, su Low Dervish Row. Vorrete parlare con il signor Black.}{}{}{}{}
+{273}{E:}{}{1}{}{0}{}
+{274}{Mi dispiace @pcname@... Il capo ritiene che abbiate già troppo lavoro al momento. ...Sembra che abbiate diversi "incarichi" in sospeso. Forse dovreste sbrigare le vostre faccende prima... poi potremo parlare di altre opportunità.}{Mi dispiace @pcname@... Il capo ritiene che abbiate già troppo lavoro al momento. ...Sembra che abbiate diversi "incarichi" in sospeso. Forse dovreste sbrigare le vostre faccende prima... poi potremo parlare di altre opportunità.}{}{}{}{}
+{275}{K:}{}{1}{}{263}{}
+{276}{F:}{}{1}{}{0}{}
+{277}{Dove si trova il mercato nero?}{}{5}{gf2389 0}{272}{}
+{278}{Dove io trovo mercato nero?}{}{-4}{gf2389 0}{272}{}
+{279}{E:}{}{1}{}{0}{}
+{280}{Statemi lontano! Sappiamo tutto del signor Black... La Sovrintendenza non ha bisogno di traditori assassini!}{Statemi lontano! Sappiamo tutto del signor Black... La Sovrintendenza non ha bisogno di traditori assassini!}{}{}{}{}
+{281}{Assassino! Credevi forse che nessuno avrebbe fatto caso alla morte del signor Razzia? Statemi lontano, traditore!}{Assassina! Credevi forse che nessuno avrebbe fatto caso alla morte del signor Razzia? Statemi lontano, traditrice!}{}{}{}{}
+{282}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{}{}{}{lf 14 1, lf 15 1}
+{283}{T: 4, 5, 6, 7}{}{1}{}{243}{}
+{284}{R:$0, 1131-1144}{}{1}{}{-7}{}
+{285}{E:}{}{1}{}{0}{}
+{286}{}{}{}{}{}{}
+{287}{Dove si trova il mercato nero?}{}{5}{gf2389 0}{253}{}
+{288}{Dove io trovo mercato nero?}{}{-4}{gf2389 0}{253}{}
+{289}{E:}{}{1}{}{0}{}
+{290}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{È un piacere vedervi, @pcname@. Le persone che contano all'interno della Sovrintendenza parlano molto bene di voi. ...Cosa posso fare per voi?}{}{}{}{lf 14 1, lf 15 1}
+{291}{T: 4, 5, 6, 7}{}{1}{}{243}{}
+{292}{Ci sono novità?}{}{5}{}{274}{}
+{293}{Ci so' altri "lavoretti"?}{}{-4}{}{274}{}
+{294}{E:}{}{1}{}{0}{}
+{295}{Dove si trova il mercato nero?}{}{5}{gf2389 0}{253}{}
+{296}{Dove io trovo mercato nero?}{}{-4}{gf2389 0}{253}{}
+{297}{E:}{}{1}{}{0}{}
+{298}{Un addestratore Esperto per individuare trappole? Hmm... Prova a Radice Nera... o magari al Clan della Ruota. Potresti dover cercare in un paio di posti per trovare qualcuno abbastanza abile.}{Un addestratore Esperto per individuare trappole? Hmm... Prova a Radice Nera... o magari al Clan della Ruota. Potresti dover cercare in un paio di posti per trovare qualcuno abbastanza abile.}{}{}{}{ru2181}
+{299}{}{}{}{}{}{}
+{300}{}{}{}{}{}{}
+{301}{}{}{}{}{}{}
+{302}{}{}{}{}{}{}
+{303}{}{}{}{}{}{}
+{304}{}{}{}{}{}{}
+{305}{}{}{}{}{}{}
+{306}{}{}{}{}{}{}
+{307}{}{}{}{}{}{}
+{308}{}{}{}{}{}{}
+{309}{}{}{}{}{}{}
+{310}{}{}{}{}{}{}
+{311}{}{}{}{}{}{}
+{312}{}{}{}{}{}{}
+{313}{}{}{}{}{}{}
+{314}{}{}{}{}{}{}
+{315}{}{}{}{}{}{}
+{316}{}{}{}{}{}{}
+{317}{}{}{}{}{}{}
+{318}{}{}{}{}{}{}
+{319}{}{}{}{}{}{}
+{320}{G:}{}{}{}{}{}
+{321}{Che diavolo state cercando di combinare?}{}{5}{}{324}{}
+{322}{Ehi! Che tu credi fare?}{}{-4}{}{324}{}
+{323}{E:}{}{1}{}{0}{}
+{324}{Chiedo scusa, signore!}{Chiedo scusa, signora!}{}{}{}{}
+{325}{Non prendermi in giro!}{}{5}{}{328}{}
+{326}{Ehi! Tu no sa quel che io parlo!}{}{-4}{}{328}{}
+{327}{E:}{}{1}{}{0}{}
+{328}{Non so di cosa stiate parlando e gradirei non essere affrontato in questo modo!}{Non so di cosa stiate parlando e gradirei non essere affrontato in questo modo!}{}{}{}{}
+{329}{Avete appena cercato di sgraffignarmi la borsa! Vi ho visto!}{}{5}{}{332}{}
+{330}{Tu solo prova a prendere mia roba! Io vedo te!}{}{-4}{}{332}{}
+{331}{E:}{}{1}{}{0}{}
+{332}{Non ho fatto nulla del genere! Davvero! Accusare proprio "me" di una simile barbarie! È scandaloso!}{Non ho fatto nulla del genere! Davvero! Accusare proprio "me" di una simile barbarie! È scandaloso!}{}{}{}{}
+{333}{Non mentirmi, ladro!}{}{5}{}{}{lf12 0, fl 336}
+{334}{Tu non menti! Tu sei ladro!}{}{-4}{}{}{lf12 0, fl 336}
+{335}{E:}{}{1}{}{0}{}
+{336}{[Con un sussurro minaccioso] Volete davvero attaccare briga, compare? Chi credete che crederanno le guardie... un cittadino perbene o un qualche "straniero"? Fossi in voi lascerei perdere.}{[Con un sussurro minaccioso] Volete davvero attaccare briga, signora? Chi credete che crederanno le guardie... un cittadino perbene o un qualche "straniero"? Fossi in voi lascerei perdere.}{}{}{}{}
+{337}{}{}{}{}{}{}
+{338}{}{}{}{}{}{}
+{339}{}{}{}{}{}{}
+{340}{}{}{}{}{}{}
+{341}{}{}{}{}{}{}
+{342}{}{}{}{}{}{}
+{343}{}{}{}{}{}{}
+{344}{}{}{}{}{}{}
+{345}{}{}{}{}{}{}
+{346}{}{}{}{}{}{}
+{347}{}{}{}{}{}{}
+{348}{}{}{}{}{}{}
+{349}{}{}{}{}{}{}
+{350}{}{}{}{}{}{}
+{351}{}{}{}{}{}{}
+{352}{}{}{}{}{}{}
+{353}{}{}{}{}{}{}
+{354}{}{}{}{}{}{}
+{355}{}{}{}{}{}{}
+{356}{}{}{}{}{}{}
+{357}{}{}{}{}{}{}
+{358}{}{}{}{}{}{}
+{359}{}{}{}{}{}{}
+{360}{}{}{}{}{}{}
+{361}{}{}{}{}{}{}
+{362}{}{}{}{}{}{}
+{363}{}{}{}{}{}{}
+{364}{}{}{}{}{}{}
+{365}{}{}{}{}{}{}
+{366}{}{}{}{}{}{}
+{367}{}{}{}{}{}{}
+{368}{}{}{}{}{}{}
+{369}{}{}{}{}{}{}
+{370}{}{}{}{}{}{}
+{371}{}{}{}{}{}{}
+{372}{}{}{}{}{}{}
+{373}{}{}{}{}{}{}
+{374}{}{}{}{}{}{}
+{375}{}{}{}{}{}{}
+{376}{}{}{}{}{}{}
+{377}{}{}{}{}{}{}
+{378}{}{}{}{}{}{}
+{379}{}{}{}{}{}{}
+{380}{}{}{}{}{}{}
+{381}{}{}{}{}{}{}
+{382}{}{}{}{}{}{}
+{383}{}{}{}{}{}{}
+{384}{}{}{}{}{}{}
+{385}{}{}{}{}{}{}
+{386}{}{}{}{}{}{}
+{387}{}{}{}{}{}{}
+{388}{}{}{}{}{}{}
+{389}{}{}{}{}{}{}
+{390}{}{}{}{}{}{}
+{391}{}{}{}{}{}{}
+{392}{}{}{}{}{}{}
+{393}{}{}{}{}{}{}
+{394}{}{}{}{}{}{}
+{395}{}{}{}{}{}{}
+{396}{}{}{}{}{}{}
+{397}{}{}{}{}{}{}
+{398}{}{}{}{}{}{}
+{399}{}{}{}{}{}{}
+{400}{}{}{}{}{}{}
+{401}{}{}{}{}{}{}
+{402}{}{}{}{}{}{}
+{403}{}{}{}{}{}{}
+{404}{}{}{}{}{}{}
+{405}{}{}{}{}{}{}
+{406}{}{}{}{}{}{}
+{407}{}{}{}{}{}{}
+{408}{}{}{}{}{}{}
+{409}{}{}{}{}{}{}
+{410}{}{}{}{}{}{}
+{411}{}{}{}{}{}{}
+{412}{}{}{}{}{}{}
+{413}{}{}{}{}{}{}
+{414}{}{}{}{}{}{}
+{415}{}{}{}{}{}{}
+{416}{}{}{}{}{}{}
+{417}{}{}{}{}{}{}
+{418}{}{}{}{}{}{}
+{419}{}{}{}{}{}{}
+{420}{}{}{}{}{}{}
+{421}{}{}{}{}{}{}
+{422}{}{}{}{}{}{}
+{423}{}{}{}{}{}{}
+{424}{}{}{}{}{}{}
+{425}{}{}{}{}{}{}
+{426}{}{}{}{}{}{}
+{427}{}{}{}{}{}{}
+{428}{}{}{}{}{}{}
+{429}{}{}{}{}{}{}
+{430}{}{}{}{}{}{}
+{431}{}{}{}{}{}{}
+{432}{}{}{}{}{}{}
+{433}{}{}{}{}{}{}
+{434}{}{}{}{}{}{}
+{435}{}{}{}{}{}{}
+{436}{}{}{}{}{}{}
+{437}{}{}{}{}{}{}
+{438}{}{}{}{}{}{}
+{439}{}{}{}{}{}{}
+{440}{}{}{}{}{}{}
+{441}{}{}{}{}{}{}
+{442}{}{}{}{}{}{}
+{443}{}{}{}{}{}{}
+{444}{}{}{}{}{}{}
+{445}{}{}{}{}{}{}
+{446}{}{}{}{}{}{}
+{447}{}{}{}{}{}{}
+{448}{}{}{}{}{}{}
+{449}{}{}{}{}{}{}
+{450}{}{}{}{}{}{}
+{451}{}{}{}{}{}{}
+{452}{}{}{}{}{}{}
+{453}{}{}{}{}{}{}
+{454}{}{}{}{}{}{}
+{455}{}{}{}{}{}{}
+{456}{}{}{}{}{}{}
+{457}{}{}{}{}{}{}
+{458}{}{}{}{}{}{}
+{459}{}{}{}{}{}{}
+{460}{}{}{}{}{}{}
+{461}{}{}{}{}{}{}
+{462}{}{}{}{}{}{}
+{463}{}{}{}{}{}{}
+{464}{}{}{}{}{}{}
+{465}{}{}{}{}{}{}
+{466}{}{}{}{}{}{}
+{467}{}{}{}{}{}{}
+{468}{}{}{}{}{}{}
+{469}{}{}{}{}{}{}
+{470}{}{}{}{}{}{}
+{471}{}{}{}{}{}{}
+{472}{}{}{}{}{}{}
+{473}{}{}{}{}{}{}
+{474}{}{}{}{}{}{}
+{475}{}{}{}{}{}{}
+{476}{}{}{}{}{}{}
+{477}{}{}{}{}{}{}
+{478}{}{}{}{}{}{}
+{479}{}{}{}{}{}{}
+{480}{}{}{}{}{}{}
+{481}{}{}{}{}{}{}
+{482}{}{}{}{}{}{}
+{483}{}{}{}{}{}{}
+{484}{}{}{}{}{}{}
+{485}{}{}{}{}{}{}
+{486}{}{}{}{}{}{}
+{487}{}{}{}{}{}{}
+{488}{}{}{}{}{}{}
+{489}{}{}{}{}{}{}
+{490}{}{}{}{}{}{}
+{491}{}{}{}{}{}{}
+{492}{}{}{}{}{}{}
+{493}{}{}{}{}{}{}
+{494}{}{}{}{}{}{}
+{495}{}{}{}{}{}{}
+{496}{}{}{}{}{}{}
+{497}{}{}{}{}{}{}
+{498}{}{}{}{}{}{}
+{499}{}{}{}{}{}{}
+{500}{}{}{}{}{}{}
+{501}{}{}{}{}{}{}
+{502}{}{}{}{}{}{}
+{503}{}{}{}{}{}{}
+{504}{}{}{}{}{}{}
+{505}{}{}{}{}{}{}
+{506}{}{}{}{}{}{}
+{507}{}{}{}{}{}{}
+{508}{}{}{}{}{}{}
+{509}{}{}{}{}{}{}
+{510}{}{}{}{}{}{}
+{511}{}{}{}{}{}{}
+{512}{}{}{}{}{}{}
+{513}{}{}{}{}{}{}
+{514}{}{}{}{}{}{}
+{515}{}{}{}{}{}{}
+{516}{}{}{}{}{}{}
+{517}{}{}{}{}{}{}
+{518}{}{}{}{}{}{}
+{519}{}{}{}{}{}{}
+{520}{}{}{}{}{}{}
+{521}{}{}{}{}{}{}
+{522}{}{}{}{}{}{}
+{523}{}{}{}{}{}{}
+{524}{}{}{}{}{}{}
+{525}{}{}{}{}{}{}
+{526}{}{}{}{}{}{}
+{527}{}{}{}{}{}{}
+{528}{}{}{}{}{}{}
+{529}{}{}{}{}{}{}
+{530}{}{}{}{}{}{}
+{531}{}{}{}{}{}{}
+{532}{}{}{}{}{}{}
+{533}{}{}{}{}{}{}
+{534}{}{}{}{}{}{}
+{535}{}{}{}{}{}{}
+{536}{}{}{}{}{}{}
+{537}{}{}{}{}{}{}
+{538}{}{}{}{}{}{}
+{539}{}{}{}{}{}{}
+{540}{}{}{}{}{}{}
+{541}{}{}{}{}{}{}
+{542}{}{}{}{}{}{}
+{543}{}{}{}{}{}{}
+{544}{}{}{}{}{}{}
+{545}{}{}{}{}{}{}
+{546}{}{}{}{}{}{}
+{547}{}{}{}{}{}{}
+{548}{}{}{}{}{}{}
+{549}{}{}{}{}{}{}
+{550}{}{}{}{}{}{}
+{551}{}{}{}{}{}{}
+{552}{}{}{}{}{}{}
+{553}{}{}{}{}{}{}
+{554}{}{}{}{}{}{}
+{555}{}{}{}{}{}{}
+{556}{}{}{}{}{}{}
+{557}{}{}{}{}{}{}
+{558}{Trovo la vostra stessa presenza sgradevole, per usare un eufemismo.}{Trovo la vostra stessa presenza sgradevole, per usare un eufemismo.}{}{}{}{}
+{559}{Se solo potessi avere un solo momento del vostro tempo...}{}{5}{}{568}{re45}
+{560}{Il sentimento è reciproco... Ma avrei bisogno di alcune informazioni.}{}{5}{}{568}{}
+{567}{Se la pensate così, allora me ne andrò.}{}{5}{}{0}{}
+{568}{Beh... finché terrete a freno la lingua, potrei degnarmi di parlarvi per un istante o due. Cosa volete?}{Beh... finché terrete a freno la lingua, potrei degnarmi di parlarvi per un istante o due. Cosa volete?}{}{}{}{}
+{569}{Posso farvi una domanda?}{}{5}{ss3}{27}{}
+{570}{Posso farvi una domanda?}{}{5}{ ss-2}{55}{}
+{571}{Posso farvi una domanda?}{}{5}{GF2030 1, lf10 0}{87}{}
+{572}{Educazione? Che ne dite del mio ginocchio nella vostra faccia?}{}{5}{}{0}{lf1 1, re-10, fl 578}
+{573}{Ripensandoci bene, devo proprio andare.}{}{5}{}{0}{}
+{574}{}{}{}{}{}{}
+{575}{}{}{}{}{}{}
+{576}{}{}{}{}{}{}
+{577}{}{}{}{}{}{}
+{578}{Se non ve ne andate immediatamente dalla mia presenza sarò costretto a chiamare un ufficiale per spedire la vostra pelle senza valore!}{Se non ve ne andate immediatamente dalla mia presenza sarò costretto a chiamare un ufficiale per spedire la vostra pelle senza valore!}{}{}{}{}
+{579}{}{}{}{}{}{}
+{580}{}{}{}{}{}{}
+{581}{}{}{}{}{}{}
+{582}{}{}{}{}{}{}
+{583}{Oh, sì, signore... mi dispiace signore, non so cosa potessi pensare. Vi prego, in cosa posso aiutarvi?}{Oh, sì, signora... mi dispiace signora, non so cosa potessi pensare. Vi prego, in cosa posso aiutarvi?}{}{}{}{}
+{584}{Ho bisogno di informazioni.}{}{5}{ss3}{27}{}
+{585}{Ho bisogno di informazioni.}{}{5}{ ss-2}{55}{}
+{586}{Ho bisogno di informazioni.}{}{5}{GF2030 1, lf10 0}{87}{}
+{587}{È troppo tardi per questo. Procurarvi un grande dolore è il mio unico rimedio.}{}{5}{}{0}{lf1 1, re-10, fl 578}
+{588}{Ripensandoci bene, devo proprio andare.}{}{5}{}{0}{}
+{589}{}{}{}{}{}{}
+{590}{}{}{}{}{}{}
+{591}{}{}{}{}{}{}
+{592}{}{}{}{}{}{}
+{593}{}{}{}{}{}{}
+{594}{È un tipo piuttosto solitario, lui. Nessuno riesce a farsi ricevere, da quel che ho sentito. Se vuoi farti due risate, però, vai a trovare il vecchio Cedric Appleby, il suo principale rivale. Abita al 29 di Low Dervish Row.}{È un tipo piuttosto solitario, lui. Nessuno riesce a farsi ricevere, da quel che ho sentito. Se vuoi farti due risate, però, vai a trovare il vecchio Cedric Appleby, il suo principale rivale. Abita al 29 di Low Dervish Row.}{}{}{}{ru2198}
+{595}{Perché vi fa ridere?}{}{5}{}{604}{}
+{596}{Perché? Lui tipo buffo scemo?}{}{-4}{}{604}{}
+{597}{}{}{}{}{}{}
+{598}{}{}{}{}{}{}
+{599}{}{}{}{}{}{}
+{600}{}{}{}{}{}{}
+{601}{}{}{}{}{}{}
+{602}{}{}{}{}{}{}
+{603}{}{}{}{}{}{}
+{604}{Odia il vecchio Gilbert, proprio. Va in completo delirio se gli menzionate il nome di Bates. Cerca sempre di screditare Bates in un modo o nell'altro.}{Odia il vecchio Gilbert, proprio. Va in completo delirio se gli menzionate il nome di Bates. Cerca sempre di screditare Bates in un modo o nell'altro.}{}{}{}{}
+{605}{Perché?}{}{1}{}{612}{}
+{606}{Grazie per le informazioni.}{}{5}{}{82}{}
+{607}{Grazie.}{}{-4}{}{82}{}
+{608}{}{}{}{}{}{}
+{609}{}{}{}{}{}{}
+{610}{}{}{}{}{}{}
+{611}{}{}{}{}{}{}
+{612}{Gelosia. Bates è un genio, e Appleby non saprebbe costruire un motore a vapore decente neanche a salvar la vita.}{Gelosia. Bates è un genio, e Appleby non saprebbe costruire un motore a vapore decente neanche a salvar la vita.}{}{}{}{}
+{613}{Capisco. Grazie per il vostro tempo.}{}{5}{}{82}{}
+{614}{Grazie.}{}{-4}{}{82}{}
+{615}{L'Isola della Disperazione! [con sguardo completamente sbalordito] ...Beh, immagino che potreste provare a cercare ad Ashbury. Ma nessun individuo sano di mente "vorrebbe" mai mettere piede su quell'isola depravata!}{L'Isola della Disperazione! [con sguardo completamente sbalordito] ...Beh, immagino che potreste provare a cercare ad Ashbury. Ma nessuna signora perbene "vorrebbe" mai mettere piede su quell'isola depravata!}{}{}{}{re-3}
+{616}{Mhm... non ne sono certo. Forse dovreste chiedere ai buoni cittadini di Acquachiara.}{Mhm... non ne sono certo. Forse dovreste chiedere ai buoni cittadini di Acquachiara.}{}{}{}{}
+{617}{Vi ringrazio per le informazioni.}{}{5}{}{0}{}
+{618}{Grazie.}{}{-4}{}{0}{}
+{619}{Posso chiedervi dove si trova Acquachiara?}{}{5}{}{621}{}
+{620}{Dove sta Acqua Kiara?}{}{-4}{}{621}{}
+{621}{Ma certo. È proprio lì. [Indicano un punto sulla vostra mappa.]}{Ma certo. È proprio lì. [Indicano un punto sulla vostra mappa.]}{}{}{}{mm10}
+{622}{Vi ringrazio per le informazioni.}{}{5}{}{0}{}
+{623}{Grazie.}{}{-4}{}{0}{}
+{624}{Mhm... non sono sicuro esattamente. Se ricordo bene, si trova da qualche parte vicino ad Acquachiara.}{Mhm... non sono sicuro esattamente. Se ricordo bene, si trova da qualche parte vicino ad Acquachiara.}{}{}{}{}
+{625}{Vi ringrazio per le informazioni.}{}{5}{}{0}{}
+{626}{Grazie.}{}{-4}{}{0}{}
+{627}{Posso chiedervi dove si trova Acquachiara?}{}{5}{}{629}{}
+{628}{Dove sta Acqua Kiara?}{}{-4}{}{629}{}
+{629}{Certo. È proprio lì. [Indicano un punto sulla vostra mappa.]}{Certo. È proprio lì. [Indicano un punto sulla vostra mappa.]}{}{}{}{mm10}
+{630}{Vi ringrazio per le informazioni.}{}{5}{}{0}{}
+{631}{Grazie.}{}{-4}{}{0}{}
+{640}{Naturalmente. Ecco, lasciate che vi indichi sulla mappa.}{Naturalmente. Ecco, lasciate che vi indichi sulla mappa.}{}{}{}{mm5}
+{641}{Vi ringrazio per le informazioni.}{}{5}{}{0}{}
+{642}{Si dice che ci siano le rovine di un vecchio tempio, proprio a est di qui. La gente dice che potrebbe custodire tesori inestimabili!}{Si dice che ci siano le rovine di un vecchio tempio, proprio a est di qui. La gente dice che potrebbe custodire tesori inestimabili!}{}{}{}{mm56}
+{643}{K:}{}{1}{}{130}{}
+{644}{E:}{}{1}{}{0}{}
+{645}{}{}{}{}{}{}
+{646}{}{}{}{}{}{}
+{647}{}{}{}{}{}{}
+{648}{}{}{}{}{}{}
+{649}{}{}{}{}{}{}
+{650}{Immagino di no... cosa volete da me?}{Immagino di no... cosa volete da me?}{}{}{}{}
+{651}{Ho bisogno di informazioni.}{}{5}{ss3}{27}{}
+{652}{Ho bisogno di informazioni.}{}{5}{ ss-2}{55}{}
+{653}{Ho bisogno di informazioni.}{}{5}{GF2030 1, lf10 0}{87}{}
+{654}{Voglio che urliate dal dolore, maiale incolto!}{}{5}{}{0}{lf1 1, re-10, fl 578}
+{655}{Ripensandoci bene, devo proprio andare.}{}{5}{}{0}{}
+{656}{}{}{}{}{}{}
+{657}{}{}{}{}{}{}
+{658}{}{}{}{}{}{}
+{659}{}{}{}{}{}{}
+{660}{Mhm. Immagino che abbiate ragione, signore. Cosa volete da me?}{Mhm. Immagino che abbiate ragione, signora. Cosa volete da me?}{}{}{}{}
+{661}{Ho bisogno di informazioni.}{}{5}{ gf2342 1, gf11 1, lf12 1}{177}{}
+{662}{Ho bisogno di informazioni.}{}{5}{ GF2342 0, lf11 0}{187}{}
+{663}{Ho bisogno di informazioni.}{}{5}{GF2342 1,  lf11 0, ar-21}{238}{}
+{664}{Ho bisogno di informazioni.}{}{5}{gf2342 0, lf11 1}{187}{}
+{665}{C'è stato un orribile incidente con un dirigibile sulle colline.}{}{5}{gf2342 0, lf11 0}{226}{}
+{666}{Ho bisogno di informazioni.}{}{5}{ GF2342 1,  lf11 0, ar21}{172}{}
+{669}{Forse più tardi. Devo andare.}{}{5}{}{0}{}

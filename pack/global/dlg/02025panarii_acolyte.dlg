@@ -1,0 +1,21 @@
+{1}{Salute a voi. Nel nome di Nasrudin, vi do il benvenuto al Primo Tempio Panarii qui a Caladon. Come posso esservi utile?}{Salute a voi. Nel nome di Nasrudin, vi do il benvenuto al Primo Tempio Panarii qui a Caladon. Come posso esservi utile?}{}{}{}{}
+{2}{Salve. E voi chi sareste?}{}{5}{me 0}{8}{}
+{3}{Salute. Stavo solo dando un'occhiata in giro...}{}{5}{me 1}{}{fl 21}
+{4}{Uh... chi tu?}{}{-4}{me 0}{-8}{}
+{5}{Ciao! Io solo guarda in giro...}{}{-4}{me 1}{}{fl 21}
+{6}{E:}{}{1}{}{0}{}
+{7}{}{}{}{}{}{}
+{8}{Sono un Accolito della Chiesa Panarii... studio per diventare un giorno un anziano. Al momento sorveglio il tempio mentre il Primo Accolito Alexander è via...}{Sono un Accolito della Chiesa Panarii... studio per diventare un giorno un anziano. Al momento sorveglio il tempio mentre il Primo Accolito Alexander è via...}{}{}{}{}
+{9}{Dov'è il Primo Accolito?}{}{5}{}{14}{}
+{10}{Che mi sai dire del tempio?}{}{5}{}{18}{}
+{11}{Eh... dove sta?}{}{-4}{}{14}{}
+{12}{E:}{}{1}{}{0}{}
+{13}{}{}{}{}{}{}
+{14}{Non spetta a un umile servitore come me sapere dove il Primo Accolito trascorra il suo tempo. Non devo fare domande, ma solo servire la Chiesa nel miglior modo possibile. Sono certo che tornerà presto. Alexander non ci lascia mai soli a lungo. [Leggete ammirazione negli occhi del ragazzo.]}{Non spetta a un umile servitore come me sapere dove il Primo Accolito trascorra il suo tempo. Non devo fare domande, ma solo servire la Chiesa nel miglior modo possibile. Sono certo che tornerà presto. Alexander non ci lascia mai soli a lungo. [Leggete ammirazione negli occhi del ragazzo.]}{}{}{}{}
+{15}{Capisco. Potete dirmi qualcosa sul tempio?}{}{5}{}{18}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{}{}{}{}{}{}
+{18}{Temo che abbiate chiesto alla persona sbagliata. Guardatevi pure intorno, ma vi consiglio di tornare più tardi, quando ci sarà Alexander. Sarà lieto di rispondere a ogni vostra domanda. Che lo spirito di Nasrudin sia con voi...}{Temo che abbiate chiesto alla persona sbagliata. Guardatevi pure intorno, ma vi consiglio di tornare più tardi, quando ci sarà Alexander. Sarà lieto di rispondere a ogni vostra domanda. Che lo spirito di Nasrudin sia con voi...}{}{}{}{}
+{19}{E:}{}{1}{}{0}{}
+{20}{}{}{}{}{}{}
+{21}{Restate pure quanto desiderate...}{Restate pure quanto desiderate...}{}{}{}{}

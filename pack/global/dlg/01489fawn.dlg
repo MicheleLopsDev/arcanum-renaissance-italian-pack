@@ -1,0 +1,103 @@
+{1}{G:}{G:}{}{}{}{lf 15 0, lf 14 0}
+{2}{Salute a voi, fanciulla. Potrei chiedervi il vostro nome?}{}{5}{lf1 0, re 41}{38}{}
+{3}{Salute a voi, Fawn. Posso chiedervi un momento del vostro tempo?}{}{5}{lf1 1, re 41}{48}{}
+{4}{Signora! Ho forse fatto qualcosa per offendervi?!}{}{5}{lf1 0, re -40}{14}{}
+{5}{Perdonatemi, Fawn. Potrei rubarvi un momento del vostro tempo?}{}{5}{lf1 1, re -40}{48}{}
+{6}{Grazie per avermi concesso l'addestramento da Maestro Guaritore.}{}{5}{tr10 3, re -80}{0}{re +5}
+{7}{Oh, bella... Come ti chiami?}{1}{-4}{lf1 0, re 41}{38}{}
+{8}{Oh, bella, bella elfa... Come ti chiami tu?}{0}{-4}{lf1 0, re 41}{38}{}
+{9}{Oh, bella... Come ti chiami?}{1}{-4}{lf1 0, re -40}{14}{}
+{10}{Oh, bella, bella elfa... Come ti chiami tu?}{0}{-4}{lf1 0, re -40}{14}{}
+{11}{Parla con Faw'?}{}{-4}{lf1 1, re 41}{48}{}
+{12}{Parla con Faw', peffavore?}{}{-4}{lf1 1, re -40}{48}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{La vostra stessa aura offende gli spiriti. Dovete andarvene... immediatamente!}{La vostra stessa aura offende gli spiriti. Dovete andarvene... immediatamente!}{}{}{}{}
+{15}{Vi prego, buona fanciulla, ho bisogno del vostro aiuto.}{}{5}{}{56}{re +10}
+{16}{In qualche modo vi ho recato dispiacere. Vi prego di perdonarmi.}{}{5}{}{56}{re +10}
+{17}{Vedo che la razza elfica non impara le buone maniere se non in tarda età.}{}{5}{}{21}{re -10}
+{18}{Uh oh... Io cattivo? No! Tu cattiva... 'tupida elfa!}{}{-4}{}{21}{re -10}
+{19}{Io cattivo? Non piaccio a te?}{}{-4}{}{56}{}
+{20}{E:}{}{1}{}{0}{}
+{21}{Mi avete appena insultata, signore?}{Mi avete appena insultata, madama?}{}{}{}{}
+{22}{Non intendevo offendervi. Le mie scuse per il malinteso.}{}{5}{}{56}{re +10}
+{23}{Forse... Forse no... Dipende dal vostro punto di vista.}{}{5}{ch -11}{29}{re -10}
+{24}{Forse... Forse no... Dipende dal vostro punto di vista.}{}{5}{ch 12}{56}{}
+{25}{Vedo che anche la loro saggezza attende l'età avanzata per manifestarsi.}{}{5}{}{29}{re -10}
+{26}{Cattiva, cattiva signora. Non gentile.}{}{-4}{}{29}{re -10}
+{27}{Oh! Scusa me. Non fa più cattivo.}{}{-4}{}{56}{re +10}
+{28}{E:}{}{1}{}{0}{}
+{29}{Se non la smettete con la vostra sgarbatezza, signore, sarò costretta a farvi cacciare!}{Se non la smettete con la vostra sgarbatezza, signora, sarò costretta a farvi cacciare!}{}{}{}{}
+{30}{Perdonatemi. Ho usato modi davvero scortesi. Permettetemi di porgervi le mie scuse.}{}{5}{}{56}{re +10}
+{31}{Trattate sempre così i vostri ospiti?}{}{5}{ch 12}{56}{re +10}
+{32}{Credo sia ora che ti insegni un po' di educazione, ragazzaccia!}{1}{5}{}{}{co, fl 37}
+{33}{Credo sia ora che ti insegni un po' di educazione, ragazzino!}{0}{5}{}{}{co, fl 37}
+{34}{Oh, fatto arrabbiare bella signora. Non bene... Scusa me.}{}{-4}{}{56}{re +10}
+{35}{Io 'mette? Tu 'mette, signora!}{}{-4}{}{}{co, fl 37}
+{36}{E:}{}{1}{}{0}{}
+{37}{Guardie! Guardie! Aiuto! Allontanate subito questo furfante! Guardie!!!}{Guardie! Guardie! Aiuto! Allontanate subito questa selvaggia! Guardie!!!}{}{}{}{}
+{38}{Ma certamente. Nella lingua elfica sono conosciuta come Kal-N'driel. Tuttavia, potete chiamarmi Fawn.}{Ma certamente. Nella lingua elfica sono conosciuta come Kal-N'driel. Tuttavia, potete chiamarmi Fawn.}{}{}{}{lf1 1}
+{39}{Un piacere, Fawn. Di cosa vi occupate qui?}{}{5}{ra -3}{43}{re +5}
+{40}{Vi porgo i miei saluti, Kal-N'driel. Posso chiedervi quale sia il vostro incarico?}{}{5}{ra 3}{43}{re +10}
+{41}{Oh, Faw'... Cosa fa Faw'?}{}{-4}{}{43}{}
+{42}{E:}{}{1}{}{0}{}
+{43}{Oh! [ridacchia nervosamente] Perdonatemi se non ve l'ho detto prima, sono abituata al fatto che tutti conoscano il mio ruolo. Sono la Maestra Guaritrice. Sono qui per aiutare tutti coloro che hanno bisogno di cure.}{Oh! [ridacchia nervosamente] Perdonatemi se non ve l'ho detto prima, sono abituata al fatto che tutti conoscano il mio ruolo. Sono la Maestra Guaritrice. Sono qui per aiutare tutti coloro che hanno bisogno di cure.}{}{}{}{}
+{44}{Oh, che piacere incontrarvi, illustre signora! Potrei chiedervi un favore?}{}{5}{}{48}{re +5}
+{45}{È una grande fortuna avervi incontrata. Potrei chiedervi un altro favore?}{}{5}{}{48}{}
+{46}{Oh! 'uaritrice! Io chiede n'altra cosa?}{}{-4}{}{48}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{Oh, sì. Di cosa avete bisogno, @pcname@?}{Oh, sì. Di cosa avete bisogno, @pcname@?}{}{}{}{}
+{49}{H:}{}{1}{}{48}{}
+{50}{B:}{}{1}{}{48}{}
+{51}{Vorrei ricevere l'addestramento da Maestro Guaritore.}{}{5}{sk10 18, tr10 2, tr10 -2, al 400, lf 14 0}{62}{re +10, lf 14 1}
+{52}{Vorrei ricevere l'addestramento da Maestro Guaritore.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399, lf 14 0}{68}{re +10, lf 14 1}
+{53}{Vorrei ricevere l'addestramento da Maestro Guaritore.}{}{5}{tr10 1, tr10 -1, al 400, lf 14 0}{73}{re +10, lf 14 1}
+{54}{Vorrei ricevere l'addestramento da Maestro Guaritore.}{}{5}{tr10 1, tr10 -1, al -399, lf 14 0}{76}{re +10, lf 14 1}
+{55}{E:}{}{1}{}{0}{}
+{56}{Hmmm. Il nostro incontro non sta andando molto bene. Forse dovremmo fare ammenda e ricominciare da capo. Vi prego, proviamoci.}{Hmmm. Il nostro incontro non sta andando molto bene. Forse dovremmo fare ammenda e ricominciare da capo. Vi prego, proviamoci.}{}{}{}{}
+{57}{Mi farebbe piacere. Grazie, signora. Posso chiedervi il vostro nome?}{}{5}{}{38}{re +5}
+{58}{Siete molto gentile. Posso chiedervi il vostro nome e il vostro ruolo?}{}{5}{}{38}{re +5}
+{59}{Uh, oh. Sì. Vuole sapere tuo nome.}{}{-4}{}{38}{re +5}
+{60}{Grazie gentile signora. Chi sei tu? Cosa fai?}{}{-4}{}{38}{re +5}
+{61}{F:}{}{1}{}{0}{re -2}
+{62}{Possedete sia saggezza che bontà. Sarebbe un onore addestrarvi come Maestro nell'arte della guarigione. Come dono per celebrare questo traguardo, permettetemi di offrirvi l'amuleto di K'an-el. È colmo di potente magia e vi ristabilirà quando sarete allo stremo. Andate e fate dono generoso delle vostre nuove abilità, @pcname@.}{Possedete sia saggezza che bontà. Sarebbe un onore addestrarvi come Maestro nell'arte della guarigione. Come dono per celebrare questo traguardo, permettetemi di offrirvi l'amuleto di K'an-el. È colmo di potente magia e vi ristabilirà quando sarete allo stremo. Andate e fate dono generoso delle vostre nuove abilità, @pcname@.}{}{}{}{tr10 3, in -2816, rq2170, rp1005}
+{63}{Grazie, Fawn.}{}{5}{}{0}{}
+{64}{Grazie, Fawn. Continuerò ad aiutare gli altri con il vostro dono.}{}{5}{ra -3}{0}{}
+{65}{I miei ringraziamenti, Kal-N'driel. Condividerò il vostro dono con chi è nel bisogno.}{}{5}{ra 3}{0}{}
+{66}{Vi ringrazio per la vostra saggezza. Posso chiedervi un favore?}{}{5}{}{48}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{Vedo che siete molto esperto nell'arte della guarigione, @pcname@. Ma i veri guaritori devono essere puri di cuore, e temo che il vostro sia alquanto offuscato. Per ora non vi addestrerò. Andate ad aiutare la gente. Fate del bene a chi vi circonda. Forse allora ci ripenserò.}{Vedo che siete molto esperta nell'arte della guarigione, @pcname@. Ma i veri guaritori devono essere puri di cuore, e temo che il vostro sia tutt'altro che puro. Per ora non vi addestrerò. Andate ad aiutare la gente. Fate del bene a chi vi circonda. Forse allora ci ripenserò.}{}{}{}{}
+{69}{Andrò a migliorarmi. Grazie per la vostra saggezza.}{}{5}{}{0}{lf3 1}
+{70}{Grazie per il vostro consiglio. Potrei farvi una domanda?}{}{5}{}{48}{lf3 1}
+{71}{Maledetta voi e tutto ciò che rappresentate!}{}{5}{}{}{lf3 1, co, fl 37}
+{72}{E:}{}{1}{}{0}{}
+{73}{Sembra che abbiate un cuore puro, @pcname@, condizione necessaria per diventare Maestro Guaritore. Tuttavia vi manca l'addestramento. Prima che io possa nominarvi Maestro, dovete studiare sodo e diventare Esperto nell'arte della guarigione. Tornate da me quando avrete completato i vostri studi.}{Sembra che abbiate un cuore puro, @pcname@, condizione necessaria per diventare Maestro Guaritore. Tuttavia vi manca l'addestramento. Prima che io possa nominarvi Maestro, dovete studiare sodo e diventare Esperto nell'arte della guarigione. Tornate da me quando avrete completato i vostri studi.}{}{}{}{}
+{74}{Grazie per il vostro consiglio. Potrei farvi una domanda?}{}{5}{}{48}{lf3 1}
+{75}{E:}{}{1}{}{0}{}
+{76}{Prima che io possa condividere con voi la conoscenza di un Maestro Guaritore, dovete aver ricevuto l'addestramento da esperto. Ma cosa ancor più importante, @pcname@, il vostro cuore appare offuscato dal male. Solo chi ha il cuore puro può davvero raggiungere il grado di Maestro Guaritore.}{Prima che io possa condividere con voi la conoscenza di una Maestra Guaritrice, dovete aver ricevuto l'addestramento da esperta. Ma cosa ancor più importante, @pcname@, il vostro cuore appare offuscato dal male. Solo coloro che hanno il cuore puro possono davvero raggiungere il grado di Maestra Guaritrice.}{}{}{}{}
+{77}{Grazie per il vostro consiglio. Avrei un'altra domanda...}{}{5}{}{48}{lf3 1}
+{78}{Vi farò vedere cosa penso della vostra misera "conoscenza"!}{}{5}{}{}{lf3 1, co, fl 37}
+{79}{E:}{}{1}{}{0}{}
+{80}{Salute a voi, @pcname@. Avete l'animo pronto per ricevere l'Addestramento da Maestro nell'arte della guarigione?}{Salute a voi, @pcname@. Avete l'animo pronto per ricevere l'Addestramento da Maestro nell'arte della guarigione?}{}{}{}{}
+{81}{Sì, saggia signora. Vi chiedo di condividere la vostra conoscenza con me.}{}{5}{sk10 18, tr10 2, tr10 -2, al 400}{62}{}
+{82}{Devo ancora completare il mio addestramento da Esperto.}{}{5}{tr10 1, tr10 -1}{88}{}
+{83}{Non ho ancora raggiunto la purezza di cuore che richiedete.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399}{88}{}
+{84}{Sì, saggia signora. Vi chiedo di condividere la vostra conoscenza con me.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399, ps -15}{92}{}
+{85}{Sì, saggia signora. Vi chiedo di condividere la vostra conoscenza con me.}{}{5}{sk10 18, tr10 2, tr10 -2, al -399, ps 16}{62}{}
+{86}{Siete pronta a morire?}{}{5}{na -200}{}{co, fl 37}
+{87}{E:}{}{1}{}{0}{}
+{88}{Tornate quando avrete raggiunto la preparazione per ricevere l'addestramento. Il mondo ha un disperato bisogno delle arti che posso insegnarvi, @pcname@.}{Tornate quando avrete raggiunto la preparazione per ricevere l'addestramento. Il mondo ha un disperato bisogno delle arti che posso insegnarvi, @pcname@.}{}{}{}{}
+{89}{Tornerò.}{}{5}{}{0}{}
+{90}{Credo che il mondo sia stanco della vostra arroganza e superbia!}{}{5}{}{}{co, fl 37}
+{91}{E:}{}{1}{}{0}{}
+{92}{Non vi rendete conto che posso leggere nel vostro cuore? Rimane corrotto e macchiato dal male. Purificatelo a fondo e potreste ancora diventare un Maestro Guaritore.}{Non vi rendete conto che posso leggere nel vostro cuore? Rimane corrotto e macchiato dal male. Purificatelo a fondo e potreste ancora diventare un Maestro Guaritore.}{}{}{}{}
+{93}{Perdonate il mio errore. Tornerò quando avrò l'animo puro.}{}{5}{}{0}{re +10}
+{94}{Beh, non si può biasimare un ragazzo per averci provato, vero?}{1}{5}{}{0}{}
+{95}{Beh, non si può biasimare una ragazza per averci provato, vero?}{0}{5}{}{0}{}
+{96}{Basta con questi discorsi sulla purezza! È ora di morire...}{}{5}{na -200}{}{co, fl 37}
+{97}{Ma Fawn!?! Ho fatto dei progressi! Che livello di purezza pretendete?}{}{5}{ra -3}{100}{}
+{98}{Ho fatto progressi, Kal-N'driel. Quanto puro dev'essere il mio cuore?}{}{5}{ra 3}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Un vero guaritore deve avere il cuore puro ed essere colmo di bontà, così da poter assistere al meglio chi è nel bisogno. Esigo che i miei allievi non siano né malvagi né neutrali, poiché costoro pensano solo a sé stessi. Addestro soltanto coloro che sono ricolmi di bontà e compassione e che si avvicinano a metà strada verso la santità.}{Un vero guaritore deve avere il cuore puro ed essere colmo di bontà, così da poter assistere al meglio chi è nel bisogno. Esigo che i miei allievi non siano né malvagi né neutrali, poiché costoro pensano solo a sé stessi. Addestro soltanto coloro che sono ricolmi di bontà e compassione e che si avvicinano a metà strada verso la santità.}{}{}{}{}
+{101}{Tornerò quando avrò soddisfatto il vostro requisito.}{}{5}{}{0}{}
+{102}{Santità?!? Credo sia giunto il momento di assistere a un po' di martirio!}{}{5}{na -200}{}{co, fl 37}
+{103}{E:}{}{1}{}{0}{}

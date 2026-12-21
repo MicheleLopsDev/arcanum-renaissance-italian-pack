@@ -1,0 +1,98 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Mille scuse, signore. Posso farvi una domanda?}{}{5}{re-40, ch-14}{17}{re+10 }
+{3}{Sto cercando il Clan della Montagna Nera. Potete aiutarmi?}{}{5}{re41, gf1036 0, lf2 0}{27}{lf2 1 }
+{4}{Ascoltate, galeotto, non apprezzo il vostro atteggiamento.}{}{5}{re-40, gf1036 0, ch-14}{132}{re -10 }
+{5}{Mi scuso, state parlando con me?}{}{5}{re-40, gf1036 0, ch15}{112}{re +15 }
+{6}{C'è qualche avventura da vivere da queste parti?}{}{5}{gf1036 1, re 41, qb1071 1, gf2134 0}{102}{ }
+{7}{Dove i nani?}{}{-4}{gf1036 0, lf2 0}{151}{lf2 1 }
+{8}{Tu avere lavoro per soldi?}{}{-4}{gf1036 1, re 41, qb1071 1, gf2134 0}{102}{ }
+{9}{Cosa sai dirmi delle donne nomadi?}{}{5}{gf2135 1}{122}{lf3 1 }
+{10}{Posso entrare per chiedere udienza a Thorvald?}{0}{5}{re41, gf1058 1, gf2133 0}{42}{gf2133 1 }
+{11}{Posso entrare per chiedere udienza a Thorvald?}{1}{5}{re41, gf1058 1, gf2133 0}{72}{gf2133 1}
+{12}{Posso entrare per chiedere udienza a Thorvald?}{}{5}{re-40, gf1058 1, gf2133 0}{92}{ }
+{13}{Io entra?}{}{-4}{gf1058 1, gf2133 0}{92}{ }
+{14}{Ho sgombrato la bestia stregata per voi.}{}{5}{qa1071 1, qb1071 3, gf2134 1}{170}{re +10 }
+{15}{Io ammazzato brutto mostro.}{}{-4}{qa1071 1, qb1071 3, gf2134 1}{170}{re +10 }
+{16}{E:}{}{1}{}{0}{ }
+{17}{Non mi siete simpatico, ma finché non fate gli sboroni, immagino di potervi rispondere a una o due domande.}{Non mi siete simpatico, ma finché non fate gli sboroni, immagino di potervi rispondere a una o due domande.}{}{}{}{ }
+{18}{Sto cercando il Clan della Montagna Nera. Potete aiutarmi?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
+{19}{C'è qualche avventura da vivere da queste parti?}{}{5}{gf1036 1, qb1071 1, gf2134 0}{102}{ }
+{20}{Riterresti spocchioso un manrovescio in piena faccia, zotico?}{}{5}{}{132}{re-10 }
+{25}{Non ho bisogno di star qui ad ascoltare questo. Buongiorno.}{}{5}{}{0}{ }
+{27}{Un clan? Non conosco alcun clan da queste parti. Dovreste parlare con Thorvald di questo.}{Un clan? Non conosco alcun clan da queste parti. Dovreste parlare con Thorvald di questo.}{}{}{}{ }
+{28}{Thorvald? Chi è?}{}{5}{}{32}{ }
+{32}{Thorvald è il capo di questa enclave. Risolve tutte le controversie all'interno delle sue mura. Ma per arrivare a vederlo dovrete prima parlare con Ogdin, la sua guardia.}{Thorvald è il capo di questa enclave. Risolve tutte le controversie all'interno delle sue mura. Ma per arrivare a vederlo dovrete prima parlare con Ogdin, la sua guardia.}{}{}{}{gf1058 1 }
+{33}{Posso entrare adesso?}{0}{5}{re41}{42}{gf2133 1 }
+{34}{Posso entrare adesso?}{1}{5}{re41}{72}{gf2133 1 }
+{35}{Posso entrare adesso?}{}{5}{re-40}{92}{ }
+{36}{Io andare dentro ora?}{}{-4}{}{72}{ }
+{41}{E:}{}{1}{}{0}{ }
+{42}{Le donne sono sempre benvenute qui. Potete entrare, ma prima dovete ascoltare le regole. Ce ne sono solo due: potete fare tutto ciò che volete purché non interferisca con nessun altro, e in caso di qualsiasi controversia, Thorvald ha l'ultima parola.}{Le donne sono sempre benvenute qui. Potete entrare, ma prima dovete ascoltare le regole. Ce ne sono solo due: potete fare tutto ciò che volete purché non interferisca con nessun altro, e in caso di qualsiasi controversia, Thorvald ha l'ultima parola.}{}{}{}{in-4410, gf2133 1 }
+{43}{A:}{}{5}{}{52}{ }
+{52}{Un'altra cosa. Devo mettervi in guardia riguardo all'andare a girovagare fuori dall'accampamento qui.}{Un'altra cosa. Devo mettervi in guardia riguardo all'andare a girovagare fuori dall'accampamento qui.}{}{}{}{ }
+{53}{E perché mai?}{}{5}{}{62}{ }
+{54}{Perché quello?}{}{-4}{}{62}{ }
+{62}{Abbiamo perso parecchia gente per colpa di una bestia stregata che resiste alle nostre armi da fuoco. Io stesso ho visto un uomo divorato vivo da quella bestia quando la sua arma ha fatto cilecca.}{Abbiamo perso parecchia gente per colpa di una bestia stregata che resiste alle nostre armi da fuoco. Io stesso ho visto un uomo divorato vivo da quella bestia quando la sua arma ha fatto cilecca.}{}{}{}{qu1071 1 }
+{63}{Grazie dell'avvertimento.}{}{5}{gf2134 0}{0}{ }
+{64}{Dov'è questa bestia? La ucciderò per voi, al giusto prezzo.}{}{5}{gf2134 0}{82}{ }
+{65}{Ho già fatto piazza pulita di quella bestia, signore.}{}{5}{gf2134 1}{170}{re+10 }
+{66}{Io ammazzato brutto mostro.}{}{-4}{gf2134 1}{170}{re+10 }
+{67}{Dov'è bestia cattiva? Io uccido lei. Lavoro per soldi.}{}{-4}{gf2134 0}{82}{ }
+{72}{Naturalmente, ma prima dovete ascoltare le regole. Ce ne sono solo due: potete fare tutto ciò che volete purché non interferisca con nessun altro, e in caso di qualsiasi controversia, Thorvald ha l'ultima parola.}{Naturalmente, ma prima dovete ascoltare le regole. Ce ne sono solo due: potete fare tutto ciò che volete purché non interferisca con nessun altro, e in caso di qualsiasi controversia, Thorvald ha l'ultima parola.}{}{}{}{in-4410, gf2133 1 }
+{73}{A:}{}{5}{}{52}{ }
+{82}{Pensiamo che viva a nord di qui. È tutto quello che sappiamo, dovrai seguirne le tracce per trovarne la tana. Abbiamo un potente amuleto magico che ti daremo per ucciderla, ma non posso dirti quale potere racchiuda. Non è mai stato identificato.}{Pensiamo che viva a nord di qui. È tutto quello che sappiamo, dovrai seguirne le tracce per trovarne la tana. Abbiamo un potente amuleto magico che ti daremo per ucciderla, ma non posso dirti quale potere racchiuda. Non è mai stato identificato.}{}{}{}{ }
+{83}{Affare fatto, signore.}{}{5}{gf2133 1}{0}{qu1071 2 }
+{84}{Dovrò riflettere ulteriormente su questo.}{}{5}{gf2133 1}{0}{lf1 1 }
+{85}{Va bene. Io fa.}{}{-4}{gf2133 1}{0}{qu1071 2 }
+{86}{Uh... Io pensare.}{}{-4}{gf2133 1}{0}{lf1 1 }
+{92}{Immagino che possiamo farvi entrare, ma state attento. Se uscite dai ranghi, sarò costretto a malmenarvi. Capito?}{Immagino che possiamo farvi entrare, ma state attento. Se uscite dai ranghi, sarò costretto a malmenarvi. Capito?}{}{}{}{ }
+{93}{Sarò prudente. Grazie.}{}{5}{}{0}{in-4410 }
+{94}{Farò come mi pare. Nessun galeotto detterà il mio comportamento.}{}{5}{}{132}{re-10 }
+{95}{Capito!}{}{-4}{}{0}{in-4410 }
+{102}{Solo se non tenete alla vostra vita. C'è una bestia stregata che si aggira là fuori, da qualche parte. Ho visto personalmente divorare un uomo mentre la sua arma si inceppava. La sua magia rende le nostre armi inutili.}{Solo se non tenete alla vostra vita. C'è una bestia stregata che si aggira là fuori, da qualche parte. Ho visto personalmente divorare un uomo mentre la sua arma si inceppava. La sua magia rende le nostre armi inutili.}{}{}{}{qu1071 1 }
+{103}{Dov'è questa bestia? La ucciderò per voi, al giusto prezzo.}{}{5}{}{82}{ }
+{104}{Sembra troppo rischioso per me. Buongiorno.}{}{5}{}{0}{ }
+{105}{Ho già fatto piazza pulita di quella bestia, signore.}{}{5}{gf2134 1}{170}{re+10 }
+{106}{Io ammazzato brutto mostro.}{}{-4}{gf2134 1}{170}{re+10 }
+{107}{Dov'è bestia cattiva? Io uccido lei. Lavoro per soldi.}{}{-4}{}{82}{ }
+{108}{E:}{}{-4}{}{0}{ }
+{112}{Le mie scuse, signore. Non mi ero reso conto che foste di nobile stirpe. Pensavo foste una della solita feccia che arriva qui trascinata dalla spiaggia. Vi prego di perdonarmi.}{Le mie scuse, signora. Non mi ero reso conto che foste di nobile stirpe. Pensavo foste una della solita feccia che arriva qui trascinata dalla spiaggia. Vi prego di perdonarmi.}{}{}{}{ }
+{113}{Sento spesso questa frase. Potete indicarmi la via per il Clan della Montagna Nera?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
+{114}{C'è qualche avventura da vivere da queste parti?}{}{5}{gf1036 1, qb1071 1, gf2134 0}{102}{ }
+{115}{Cosa sai dirmi delle donne nomadi?}{}{5}{gf2135 1, lf3 0}{122}{lf3 1 }
+{116}{Non posso perdonare tanta insolenza, cane! Difenditi!}{}{5}{}{0}{fl 210 ,co}
+{121}{E:}{}{1}{}{0}{ }
+{122}{Quelle donnacce spocchiose non vogliono avere nulla a che fare con questo briciolo di civiltà che abbiamo costruito qui. Si credevano troppo raffinate per servirci. Ingrate!}{Quelle sguattere snob non vogliono avere nulla a che fare con il pezzetto di civiltà che abbiamo costruito qui. Si credono troppo superiori per servirci, ecco cosa pensavano. Spero che voi non abbiate parentela con loro, signora.}{}{}{}{ }
+{123}{Come hanno potuto rinunciare a tutto questo?}{}{5}{}{190}{re-5 }
+{124}{Non avrei nulla a che fare con sguattere così zotiche!}{0}{5}{}{200}{re+5 }
+{125}{Preferirei essere loro parente che vostra, maiale!}{0}{5}{}{132}{re-10 }
+{126}{K:}{}{5}{}{180}{ }
+{127}{E:}{}{1}{}{0}{ }
+{132}{Ti farebbe piacere se ti squarciassi le budella, porco?}{Ti farebbe piacere se ti squarciassi le budella, sgualdrina?}{}{}{}{ }
+{133}{Accomodati pure, uomo morto.}{}{5}{}{0}{fl 210 ,co}
+{134}{Ripensandoci bene, forse ho parlato a sproposito.}{}{5}{}{141}{ }
+{141}{È meglio che non accada di nuovo, malvivente.}{È meglio che non accada di nuovo, donna.}{}{}{}{ }
+{142}{Cercherò di controllarmi. Posso farvi una domanda?}{}{5}{}{17}{ }
+{146}{E:}{}{1}{}{0}{ }
+{151}{Che stai chiedendo, mezzo scemo?}{Che stai chiedendo, mezzo scemo?}{}{}{}{ }
+{152}{Nani! Nani! Dove i nani?}{}{-4}{}{160}{ }
+{153}{gnente.}{}{-4}{}{0}{ }
+{160}{Nani? Intendete i nani, sciocco? Dovrete parlare con Thorvald riguardo ai nani.}{Nani? Intendete i nani, sciocco? Dovrete parlare con Thorvald riguardo ai nani.}{}{}{}{ }
+{161}{Chi Toro Calvo?}{}{-4}{}{32}{ }
+{162}{Urgh.}{}{-4}{}{0}{ }
+{170}{Spettacolare. La nostra piccola comunità vi ringrazia. Ecco un pegno del nostro apprezzamento.}{Spettacolare. La nostra piccola comunità vi ringrazia. Ecco un pegno del nostro apprezzamento.}{}{}{}{in -2810, qu1071 4 }
+{171}{Grazie. Posso entrare?}{}{5}{gf2133 0}{72}{ }
+{172}{K:}{}{5}{}{180}{ }
+{173}{E:}{}{1}{}{0}{ }
+{180}{Quali sono le tue domande?}{Quali sono le tue domande?}{}{}{}{ }
+{181}{C'è qualche avventura da vivere da queste parti?}{}{5}{qb1071 1}{102}{ }
+{182}{Sto cercando il Clan della Montagna Nera. Potete aiutarmi?}{}{5}{gf1036 0, lf2 0}{27}{lf2 1 }
+{183}{Cosa sai dirmi delle donne nomadi?}{}{5}{lf3 0, gf2135 1}{122}{lf3 1 }
+{190}{Non apprezzo il vostro tono sarcastico, straniero.}{Non apprezzo il vostro tono sarcastico, straniero.}{}{}{}{ }
+{191}{Non era mia intenzione offendere. Posso farvi una domanda?}{}{5}{}{180}{ }
+{192}{Non apprezzo che voi respiriate aria così vicina a me, cane.}{}{5}{}{132}{re-10 }
+{193}{E:}{}{1}{}{0}{ }
+{200}{È questo il tipo di atteggiamento che apprezziamo da queste parti.}{È questo il tipo di atteggiamento che apprezziamo da queste parti.}{}{}{}{ }
+{201}{K:}{}{5}{}{180}{ }
+{202}{E:}{}{1}{}{0}{ }
+{210}{Te la sei cercata questa batosta, ragazzo!}{Te la sei cercata questa batosta, donna!}{}{}{}{ }

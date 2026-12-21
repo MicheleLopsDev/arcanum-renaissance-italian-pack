@@ -1,0 +1,279 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. Posso farti qualche domanda...?}{}{5}{lf1 0, re 41}{46}{}
+{3}{Signore! Ci siamo appena incontrati e dite simili cose!}{}{5}{lf1 0, re -40}{22}{}
+{4}{Saluti, Vollinger. Hai un momento?}{}{5}{lf1 1, re 41}{46}{}
+{5}{Vollinger! Perché questo trattamento così aspro?}{}{5}{lf1 1, re -40}{22}{}
+{7}{Ciao! Io faccio qualche domanda a te?}{}{-4}{}{46}{}
+{19}{Ehm... non mi piacciono tue parole. Credo che spacco tuo cranio...!}{}{-4}{}{}{co, fl 34}
+{20}{E:}{}{1}{}{0}{}
+{22}{Uhm. Levati dai piedi, giovanotto. Non ho tempo per uno come te...}{Uhm. Levati dai piedi, ragazzina. Non ho tempo per una come te...}{}{}{}{}
+{23}{Signore, siete così sicuro della vostra valutazione su di me...?}{}{5}{ch 15}{41}{re +15}
+{24}{Signore! Di certo possiamo superare le nostre divergenze...!}{}{5}{lf1 0}{36}{re +15}
+{25}{Vollinger! Non ci siamo già lasciati alle spalle simili cose...?}{}{5}{lf1 1}{36}{re +15}
+{26}{Gnomo, metti a repentaglio la tua vita parlandomi in questo modo...}{}{5}{}{29}{re -5}
+{27}{E:}{}{5}{lf1 1}{0}{}
+{29}{[Lo gnomo sorride cupamente.] Lo credi davvero? Credo che mi divertirei molto a vederti sostenere quelle parole con i fatti. Un momento vale l'altro...}{[Lo gnomo sorride cupamente.] Lo credi davvero? Credo che mi divertirei molto a vederti sostenere quelle parole con i fatti. Un momento vale l'altro...}{}{}{}{}
+{30}{Senti, non cerco grane. Accetta le mie scuse...}{}{5}{}{36}{re +15}
+{31}{Le minacce gnomiche sono sempre così divertenti...}{}{5}{}{}{co, fl 34}
+{32}{E:}{}{5}{lf1 1}{0}{}
+{34}{Sciocco, ragazzo. Stai per morire, nessun dubbio su questo...}{Sciocca, ragazza. Stai per morire, nessun dubbio su questo...}{}{}{}{}
+{36}{[Lo gnomo ti rivolge uno sguardo strano.] Mmm. Forse io e te dovremmo parlare...}{[Lo gnomo ti rivolge uno sguardo strano.] Mmm. Forse io e te dovremmo parlare...}{}{}{}{}
+{37}{Molte grazie davvero? Posso farti qualche domanda?}{}{5}{lf1 0}{46}{re +5}
+{38}{Grazie, Vollinger. Hai un momento?}{}{5}{lf1 1}{46}{}
+{39}{E:}{}{5}{lf1 1}{0}{}
+{41}{[Lo gnomo ti guarda, poi scrolla le spalle.] Forse non sei così insopportabile come pensavo. Potremmo perfino avere qualche parola da scambiare...}{[Lo gnomo ti guarda, poi scrolla le spalle.] Forse non sei così insopportabile come pensavo. Potremmo perfino avere qualche parola da scambiare...}{}{}{}{}
+{42}{Ne sono molto felice. Posso farti qualche domanda?}{}{5}{lf1 0}{46}{}
+{43}{Bene, Vollinger. Posso farti qualche domanda?}{}{5}{lf1 1}{46}{}
+{44}{E:}{}{5}{lf1 1}{0}{}
+{46}{Suppongo di sì...}{Suppongo di sì...}{}{}{}{}
+{47}{Che cosa sai di questo posto?}{}{5}{lf2 0}{66}{}
+{48}{Che tu sai di questo posto?}{}{-4}{lf2 0}{66}{}
+{49}{Ti andrebbe di unirti a me, Vollinger?}{}{5}{lf2 1}{137}{jo 0 129}
+{50}{Ehm... tu unisci a me, Vollinjer?}{}{-4}{lf2 1}{137}{jo 0 129}
+{51}{C:}{}{1}{}{56}{}
+{52}{T: 4,5,6,7}{}{1}{}{56}{}
+{53}{R: ($10, 1110-1116)}{}{1}{}{56}{}
+{54}{E:}{}{1}{}{0}{}
+{56}{Vuoi qualcos'altro, straniero...?}{Vuoi qualcos'altro, straniero...?}{}{}{}{}
+{57}{Che cosa sai di questo posto?}{}{5}{lf2 0}{66}{}
+{58}{Che tu sai di questo posto?}{}{-4}{lf2 0}{66}{}
+{59}{Ti andrebbe di unirti a me, Vollinger?}{}{5}{lf2 1}{137}{jo 0 129}
+{60}{Ehm... tu unisci a me, Vollinjer?}{}{-4}{lf2 1}{137}{jo 0 129}
+{61}{C:}{}{1}{}{56}{}
+{62}{T: 4,5,6,7}{}{1}{}{56}{}
+{63}{R: ($10, 1110-1116)}{}{1}{}{56}{}
+{64}{E:}{}{1}{}{0}{}
+{66}{Non sei forse pieno di domande? Non puoi lasciare che un pover'uomo si goda la sua birra...?}{Non sei forse pieno di domande? Non puoi lasciare che un pover'uomo si goda la sua birra...?}{}{}{}{}
+{67}{Non volevo disturbarti. Stavo solo facendo una semplice domanda...}{}{5}{}{80}{}
+{68}{Ehm... non voglio disturbarti. Faccio solo domanda...}{}{-4}{}{80}{}
+{69}{Non so se mi piace il tuo tono, gnomo...}{}{5}{}{74}{re -5}
+{70}{Tue parole fa venire voglia di uccidere te, stupido gnomo...}{}{-4}{}{74}{re -5}
+{71}{Vi lascio alla vostra bevuta, signore. Buona giornata...}{}{5}{}{0}{}
+{72}{Va bene. Ti lascio solo...}{}{-4}{}{0}{}
+{74}{[Ti lancia un'occhiata dura.] Vuoi davvero scontrarti con me, ragazzo? Perché sono più che disposto ad accontentarti, se è questo che vuoi...}{[Ti lancia un'occhiata dura.] Vuoi davvero scontrarti con me, ragazza? Perché sono più che disposto ad accontentarti, se è questo che vuoi...}{}{}{}{}
+{75}{No... stavo solo facendo una semplice domanda, amico...}{}{5}{}{80}{}
+{76}{No... io stavo fa' domanda...}{}{-4}{}{80}{}
+{77}{Questa è l'idea generale, feccia gnomica...}{}{5}{}{}{co,fl 34}
+{78}{Sì! Io picchia te subito!}{}{-4}{}{}{co fl 34}
+{79}{E:}{}{1}{}{0}{}
+{80}{Ah sì? Beh, ecco una semplice domanda per TE. Che ci fa uno come te fin qui, nel bel mezzo di questo regno malfamato? Non è esattamente il genere di posto dove si va in vacanza...}{Ah sì? Beh, ecco una semplice domanda per TE. Che ci fa uno come te fin qui, nel bel mezzo di questo regno malfamato? Non è esattamente il genere di posto dove si va in vacanza...}{}{}{}{}
+{81}{È una storia LUNGA...[Raccontagli la tua storia.]}{}{5}{}{88}{}
+{82}{Sto solo visitando la campagna...}{}{5}{}{96}{}
+{83}{Questo non sono affari tuoi...}{}{5}{}{96}{re -5}
+{84}{È iniziato MOLTO tempo fa...[Raccontagli la tua storia.]}{}{-4}{}{88}{}
+{85}{Uh... niente...}{}{-4}{}{96}{}
+{86}{E:}{}{1}{}{0}{}
+{88}{[Lo gnomo ti osserva, soppesando la tua storia.] Dunque, stai dicendo che sei proprio tu ad aver scampato lo schianto dell'IFS Zephyr?}{[Lo gnomo ti osserva, soppesando la tua storia.] Dunque, stai dicendo che sei proprio tu ad aver scampato lo schianto dell'IFS Zephyr?}{}{}{}{}
+{89}{Sì.}{}{5}{}{103}{}
+{90}{No. Stavo parlando del mio amico. Non sembra essere qui...}{}{5}{}{96}{}
+{92}{Uh... sì!}{}{-4}{}{103}{}
+{93}{No... io, eh... so gnente de che parlo...}{}{-4}{}{96}{}
+{94}{E:}{}{1}{}{0}{}
+{96}{[Lo gnomo sembra aver perso interesse nei tuoi confronti.] Beh, buona giornata. Torno alla mia birra...}{[Lo gnomo sembra aver perso interesse nei tuoi confronti.] Beh, buona giornata. Torno alla mia birra...}{}{}{}{}
+{97}{E:}{}{1}{}{0}{}
+{103}{[Rimane in silenzio a lungo. Poi...] Beh, a me sembra che tu possa aver bisogno di una mano. Sembra che ti serva qualcuno che ti guardi le spalle. [Distoglie lo sguardo, tornando a fissare la sua birra.] Mi chiamo Vollinger...}{[Rimane in silenzio a lungo. Poi...] Beh, a me sembra che tu possa aver bisogno di una mano. Sembra che ti serva qualcuno che ti guardi le spalle. [Distoglie lo sguardo, tornando a fissare la sua birra.] Mi chiamo Vollinger...}{}{}{}{lf1 1}
+{104}{Offri il tuo aiuto, Vollinger? E perché mai dovresti farlo?}{}{5}{}{109}{}
+{105}{Non credo proprio, ma grazie per l'offerta. Buona giornata...}{}{5}{}{0}{}
+{106}{Ehm... perché tu vuoi aiutare me, Vollinjer?}{}{-4}{}{109}{}
+{107}{Boh. Io non credo. Ciao ciao...}{}{-4}{}{0}{}
+{109}{[Non ti guarda.] Ognuno ha le proprie ragioni, e a volte quelle ragioni spettano soltanto a lui. [Poi ti guarda, voltando leggermente il capo.] E comunque, non ti ho offerto il mio aiuto. Ho solo detto che sembrava ne avessi bisogno.}{[Non ti guarda.] Ognuno ha le proprie ragioni, e a volte quelle ragioni spettano soltanto a lui. [Poi ti guarda, voltando leggermente il capo.] E comunque, non ti ho offerto il mio aiuto. Ho solo detto che sembrava ne avessi bisogno.}{}{}{}{}
+{110}{Capisco. Beh, potrei avere proprio bisogno di aiuto. Ti uniresti a noi?}{}{5}{pa 6409}{-11}{}
+{111}{Capisco. Beh, potrei avere proprio bisogno di aiuto. Ti uniresti a noi?}{}{5}{pa -6409}{137}{jo 0 129}
+{114}{Ehm... forse tu vuoi unirti a noi?}{}{-4}{pa 6409}{-11}{}
+{115}{Ehm... forse tu vuoi unirti a noi?}{}{-4}{pa -6409}{137}{}
+{116}{E:}{}{1}{}{0}{}
+{121}{C'è qualche problema? Avevi intenzione di chiedermi qualcosa?}{C'è qualche problema? Avevi intenzione di chiedermi qualcosa?}{}{}{}{}
+{122}{Sì... ti unirai a noi oppure no?}{}{5}{}{137}{jo 0 129}
+{123}{Credo di aver cambiato idea. Buona giornata...}{}{5}{}{}{lf2 1, fl 127}
+{124}{Comcomando io! Ti unisci a noi o no?}{}{-4}{}{137}{jo 0 129}
+{125}{Ehm... non voglio te con noi. Ciao ciao...}{}{-4}{}{}{lf2 1, fl 127}
+{127}{Fa' a modo tuo allora. Ma non sai mai quando avrai bisogno di uno gnomo come me nei paraggi...}{Fa' a modo tuo allora. Ma non sai mai quando avrai bisogno di uno gnomo come me nei paraggi...}{}{}{}{}
+{129}{[Tace, poi posa il boccale di birra.] Certamente, straniero. Mi unirò a te. Come ti chiami?}{[Tace, poi posa il boccale di birra.] Certamente, straniero. Mi unirò a te. Come ti chiami?}{}{}{}{}
+{130}{Io sono @PCNAME@...}{}{5}{}{133}{}
+{131}{Ho chiamato @PCNAME@...!}{}{-4}{}{133}{}
+{133}{Capisco. Beh, @PCNAME@, sembra proprio una giornata interessante. Chissà cosa vedremo domani? [Ti fissa a lungo.] Allora, andiamo?}{Capisco. Beh, @PCNAME@, sembra proprio una giornata interessante. Chissà cosa vedremo domani? [Ti fissa a lungo.] Allora, andiamo?}{}{}{}{}
+{134}{E:}{}{1}{}{0}{}
+{137}{C'è altro?}{C'è altro?}{}{}{}{lf2 1}
+{138}{K:}{}{1}{}{46}{}
+{139}{E:}{}{1}{}{0}{}
+{143}{Di cosa hai bisogno?}{Di cosa hai bisogno?}{}{}{}{}
+{144}{B:}{}{1}{wa 0}{}{}
+{145}{K:}{}{5}{wa 0}{160}{}
+{146}{Vorrei che tu facessi una cosa per me, Vollinger...}{}{5}{wa 0}{260}{}
+{147}{Devi fa' na cosa, Vollinjer...!}{}{-4}{wa 0}{260}{}
+{148}{Che genere di cose sai fabbricare, Vollinger?}{}{5}{wa 0}{}{su}
+{149}{Che cose tu fare, Vollinjer...?}{}{-4}{wa 0}{}{su}
+{150}{Ora puoi smettere di aspettare, Vollinger...}{}{5}{wa 1}{287}{uw 0 272}
+{151}{Tu può smettere di aspettare, Vollinjer!}{}{-4}{wa 1}{287}{uw 0 272}
+{152}{E:}{}{1}{}{0}{}
+{160}{Che cosa vuoi sapere?}{Che cosa vuoi sapere?}{}{}{}{}
+{161}{Mi piacerebbe sapere alcune cose su di te, Vollinger...}{}{5}{}{}{ce}
+{162}{Vojo sape' cose su de te, Vollinjer...}{}{-4}{}{}{ce}
+{163}{Cosa sai di questo posto?}{}{5}{ia 1, gf2467 0}{305}{}
+{164}{Che tu sa de sto posto?}{}{-4}{ia 1, gf2467 0}{305}{}
+{165}{Cosa sai di questo posto?}{}{5}{ia 21, gf2467 0}{309}{}
+{166}{Che tu sa de sto posto?}{}{-4}{ia 21, gf2467 0}{309}{}
+{167}{Cosa sai di questo posto?}{}{5}{ia 3, gf2467 0}{313}{}
+{168}{Cosa sai di questo posto?}{}{5}{ia 4, pa 6409, gf2467 0}{317}{}
+{169}{Cosa sai di questo posto?}{}{5}{ia 5, gf2467 0}{321}{}
+{170}{Cosa sai di questo posto?}{}{5}{ia 6, gf2467 0}{325}{}
+{171}{Cosa sai di questo posto?}{}{5}{ia 8, gf2467 0}{329}{}
+{172}{Cosa sai di questo posto?}{}{5}{ia 9, gf2467 0}{333}{}
+{173}{Cosa sai di questo posto?}{}{5}{ia 10, gf2467 0}{337}{}
+{174}{Cosa sai di questo posto?}{}{5}{ia 11, gf2467 0}{341}{}
+{175}{Cosa sai di questo posto?}{}{5}{ia 13, gf2467 0}{345}{}
+{176}{Cosa sai di questo posto?}{}{5}{ia 16, gf2467 0}{349}{}
+{177}{Cosa sai di questo posto?}{}{5}{ia 19, gf2467 0}{353}{}
+{178}{Cosa sai di questo posto?}{}{5}{ia 22, gf2467 0}{357}{}
+{179}{Cosa sai di questo posto?}{}{5}{ia 23, gf2467 0}{361}{}
+{180}{Che tu sa de sto posto?}{}{-4}{ia 3, gf2467 0}{313}{}
+{181}{Che tu sa de sto posto?}{}{-4}{ia 4, pa 6409, gf2467 0}{317}{}
+{182}{Che tu sa de sto posto?}{}{-4}{ia 5, gf2467 0}{321}{}
+{183}{Che tu sa de sto posto?}{}{-4}{ia 6, gf2467 0}{325}{}
+{184}{Che tu sa de sto posto?}{}{-4}{ia 8, gf2467 0}{329}{}
+{185}{Che tu sa de sto posto?}{}{-4}{ia 9, gf2467 0}{333}{}
+{186}{Che tu sa de sto posto?}{}{-4}{ia 10, gf2467 0}{337}{}
+{187}{Che tu sa de sto posto?}{}{-4}{ia 11, gf2467 0}{341}{}
+{188}{Che tu sa de sto posto?}{}{-4}{ia 13, gf2467 0}{345}{}
+{189}{Che tu sa de sto posto?}{}{-4}{ia 16, gf2467 0}{349}{}
+{190}{Che tu sa de sto posto?}{}{-4}{ia 19, gf2467 0}{353}{}
+{191}{Che tu sa de sto posto?}{}{-4}{ia 22, gf2467 0}{357}{}
+{192}{Che tu sa de sto posto?}{}{-4}{ia 23, gf2467 0}{361}{}
+{193}{Mi sembri in collera con me, Vollinger. C'è qualcosa che possa fare?}{}{5}{re -20}{230}{}
+{194}{Ehm... tu arrabbiato con me, Vollinjer? Io fatto qualcosa per te?}{}{-4}{re -20}{230}{}
+{195}{E:}{}{1}{}{0}{}
+{230}{Non posso dire di essere molto felice delle cose che sono successe da queste parti. Per niente felice. [Ti rivolge uno sguardo di sottecchi.] Non è che hai dell'assenzio con te, vero? Potrebbe aiutarmi molto a dimenticare certe cose...}{Non posso dire di essere molto felice delle cose che sono successe da queste parti. Per niente felice. [Ti rivolge uno sguardo di sottecchi.] Non è che hai dell'assenzio con te, vero? Potrebbe aiutarmi molto a dimenticare certe cose...}{}{}{}{}
+{231}{Vollinger, seriamente. È davvero necessario?}{}{5}{ch 20}{240}{re +20}
+{232}{Beh, per fortuna ne ho un po' proprio qui...}{}{5}{in 3617, ch -19}{-31}{re +20}
+{233}{Vedrò di procurartene un po', Vollinger...}{}{5}{ni 3617, ch -19}{248}{}
+{234}{Come se incoraggiassi una simile abitudine! Andiamo, che ne dici?}{}{5}{}{}{re -5, fl 246}
+{235}{Ne ho un po' proprio qui, Vollinger!}{}{-4}{in 3617, ch -19}{-31}{re +20}
+{236}{Ehm... forse trovo un po' per te, Vollinjer!}{}{-4}{ni 3617, ch -19}{248}{}
+{237}{Peccato tu non prendi niente. Andiamo ora...}{}{-4}{}{}{re -5, fl 246}
+{240}{[Vollinger aggrotta la fronte, ma sembra non poter resistere al tuo ascendente.] Mmm. Forse hai ragione.}{[Vollinger aggrotta la fronte, ma sembra non poter resistere al tuo ascendente.] Mmm. Forse hai ragione.}{}{}{}{}
+{241}{Bene. Allora ti unirai di nuovo a me?}{}{5}{pa -6614}{287}{jo 0 298}
+{242}{Allora vieni con me, Vollinjer?}{}{-4}{pa -6614}{287}{jo 0 298}
+{243}{E:}{}{1}{}{0}{}
+{244}{[Stappa la bottiglia e la scola tutta.] Mmmm. Davvero ottima. [Lancia un'occhiata di sbieco.] Suppongo che dovremmo andare...}{[Stappa la bottiglia e la scola tutta.] Mmmm. Davvero ottima. [Lancia un'occhiata di sbieco.] Suppongo che dovremmo andare...}{}{}{}{}
+{245}{Bene. Allora ti unirai di nuovo a me?}{}{5}{pa -6614}{287}{jo 0 298}
+{246}{Allora vieni con me, Vollinjer?}{}{-4}{pa -6614}{287}{jo 0 298}
+{247}{E:}{}{1}{}{0}{}
+{248}{Ti consiglio di farlo, e alla svelta...}{Ti consiglio di farlo, e alla svelta...}{}{}{}{}
+{249}{E:}{}{1}{}{0}{}
+{252}{[Con tono cupo.] Non tirerei troppo la corda, @PCNAME@...}{[Con tono cupo.] Non tirerei troppo la corda, @PCNAME@...}{}{}{}{}
+{260}{Sì? Che c'è?}{Sì? Che c'è?}{}{}{}{}
+{261}{Allontanati, Vollinger.}{}{5}{}{0}{so}
+{262}{Vattene via, Vollinjer!}{}{-4}{}{0}{so}
+{263}{Avvicinati un po', Vollinjer.}{}{5}{}{0}{sc}
+{264}{Ehm... vieni vicino, Vollinjer!}{}{-4}{}{0}{sc}
+{265}{Aspetta qui per un po'...}{}{5}{wa 0}{275}{wa}
+{266}{Aspetta qui!}{}{-4}{wa 0}{275}{wa}
+{267}{Ora puoi smettere di aspettare, Vollinger...}{}{5}{wa 1}{287}{uw 0 272}
+{268}{Ehm... tu vieni adesso, Vollinjer...}{}{-4}{wa 1}{287}{uw 0 272}
+{269}{Credo sia meglio che tu lasci il gruppo.}{}{5}{}{278}{lv}
+{270}{Vojo che tu lasci gruppo!}{}{-4}{}{278}{lv}
+{271}{[Indietro]}{}{5}{}{143}{}
+{272}{Sono pronto a partire. Lo sono già da un bel pezzo. Mettiamoci in cammino...}{Sono pronto a partire. Lo sono già da un bel pezzo. Mettiamoci in cammino...}{}{}{}{}
+{273}{E:}{}{1}{}{0}{}
+{275}{[Vollinger ti squadra con sospetto.] Sì, aspetterò qui. Non metterci troppo, ora...}{[Vollinger ti squadra con sospetto.] Sì, aspetterò qui. Non metterci troppo, ora...}{}{}{}{}
+{276}{E:}{}{1}{}{0}{}
+{278}{Davvero. [Vollinger sembra un po' turbato.] Suppongo che tu debba fare le tue scelte. [Evita il tuo sguardo.] Sono sicuro che ci rivedremo, @PCNAME@. Presto...}{Davvero. [Vollinger sembra un po' turbato.] Suppongo che tu debba fare le tue scelte. [Evita il tuo sguardo.] Sono sicuro che ci rivedremo, @PCNAME@. Presto...}{}{}{}{lf31 1}
+{279}{E:}{}{1}{}{0}{}
+{281}{Ah, @PCNAME@. Sembra proprio che avessi ragione... ci saremmo rivisti prima o poi. Cosa ti porta qui?}{Ah, @PCNAME@. Sembra proprio che avessi ragione... ci saremmo rivisti prima o poi. Cosa ti porta qui?}{}{}{}{}
+{282}{Mi chiedevo se volessi unirti di nuovo a me, Vollinger?}{}{5}{}{287}{jo 0 289}
+{283}{Tu vuole venire ancora con me, Vollinjer?}{}{-4}{}{287}{jo 0 298}
+{284}{Mi sembri in collera con me, Vollinger. C'è qualcosa che possa fare?}{}{5}{re -20}{230}{}
+{285}{Ehm... tu arrabbiato con me, Vollinjer? Io fatto qualcosa per te?}{}{-4}{re -20}{230}{}
+{286}{E:}{}{1}{}{0}{}
+{287}{C'è altro?}{C'è altro?}{}{}{}{}
+{288}{E:}{}{1}{}{0}{}
+{289}{Sì, credo sia la cosa migliore. [Ti guarda in modo strano.] Hai tutto pronto per andare?}{Sì, credo sia la cosa migliore. [Ti guarda in modo strano.] Hai tutto pronto per andare?}{}{}{}{lf31 0}
+{290}{E:}{}{1}{}{0}{}
+{292}{Mi hai fatto aspettare troppo tempo, @PCNAME@. [Vollinger abbassa lo sguardo, poi torna a guardarti.] Immaginavo che saresti venuto a prenderci quando eri pronto. Cosa posso fare per te?}{Mi hai fatto aspettare troppo tempo, @PCNAME@. [Vollinger abbassa lo sguardo, poi torna a guardarti.] Immaginavo che saresti venuto a prenderci quando eri pronto. Cosa posso fare per te?}{}{}{}{}
+{293}{Ti andrebbe di unirti di nuovo a me, Vollinger?}{}{5}{}{287}{jo 0 298}
+{294}{Tu vuole venire ancora con me, Vollinjer?}{}{-4}{}{287}{jo 0 298}
+{295}{Mi sembri in collera con me, Vollinger. C'è qualcosa che possa fare?}{}{5}{re -20}{230}{}
+{296}{Ehm... tu arrabbiato con me, Vollinjer? Io fatto qualcosa per te?}{}{-4}{re -20}{230}{}
+{297}{E:}{}{1}{}{0}{}
+{298}{[Ci pensa un momento, riflettendo.] Sì, suppongo che verrò con te. Penso sia meglio restare insieme...}{[Ci pensa un momento, riflettendo.] Sì, suppongo che verrò con te. Penso sia meglio restare insieme...}{}{}{}{}
+{299}{E:}{}{1}{}{0}{}
+{305}{[Vollinger si guarda intorno.] Sembrano le Tristi Colline. Una piccola cittadina mineraria. [Punta lo sguardo su di te.] Immaginavo che TU ne sapessi più di chiunque altro su questo posto...}{[Vollinger si guarda intorno.] Sembrano le Tristi Colline. Una piccola cittadina mineraria. [Punta lo sguardo su di te.] Immaginavo che TU ne sapessi più di chiunque altro su questo posto...}{}{}{}{}
+{306}{K:}{}{1}{}{143}{}
+{307}{E:}{}{1}{}{0}{}
+{309}{Direi che siamo a Tarant. Un sacco di tecnologia e cose simili. Ti terrai alla larga dal Budello, se sai quel che ti conviene...}{Direi che siamo a Tarant. Un sacco di tecnologia e cose simili. Ti terrai alla larga dal Budello, se sai quel che ti conviene...}{}{}{}{}
+{310}{K:}{}{1}{}{143}{}
+{311}{E:}{}{1}{}{0}{}
+{313}{Sembra Radice Nera. Un sacco di marinai e simili. C'è un tizio da queste parti... risponde al nome di Grunwalde. Non c'è uomo migliore in città se hai bisogno di un po' di veleno. [Ti lancia un'occhiata di traverso.] Capisci cosa intendo?}{Sembra Radice Nera. Un sacco di marinai e simili. C'è un tizio da queste parti... risponde al nome di Grunwalde. Non c'è uomo migliore in città se hai bisogno di un po' di veleno. [Ti lancia un'occhiata di traverso.] Capisci cosa intendo?}{}{}{}{}
+{314}{K:}{}{1}{}{143}{}
+{315}{E:}{}{1}{}{0}{}
+{317}{Questa è Caladon. [Vollinger guarda Virgil, socchiudendo gli occhi.] Penso che il tuo amico lì ne sappia molto più di me...}{Questa è Caladon. [Vollinger guarda Virgil, socchiudendo gli occhi.] Penso che il tuo amico lì ne sappia molto più di me...}{}{}{}{}
+{318}{K:}{}{1}{}{143}{}
+{319}{E:}{}{1}{}{0}{}
+{321}{Questo posto? Dernholm, amico. Un regno decrepito con un re idiota. Non c'è proprio molto da fare da queste parti...}{Questo posto? Dernholm, amico. Un regno decrepito con un re idiota. Non c'è proprio molto da fare da queste parti...}{}{}{}{}
+{322}{K:}{}{1}{}{143}{}
+{323}{E:}{}{1}{}{0}{}
+{325}{Direi che questa è la città elfica di Qintarra, amico. Devo dire che sono più che sorpreso che tu sia riuscito ad arrivare fin qui. [Si volta altrove.] Sorpreso davvero...}{Direi che questa è la città elfica di Qintarra, amico. Devo dire che sono più che sorpreso che tu sia riuscito ad arrivare fin qui. [Si volta altrove.] Sorpreso davvero...}{}{}{}{}
+{326}{K:}{}{1}{}{143}{}
+{327}{E:}{}{1}{}{0}{}
+{329}{Questo è Ashbury. Non c'è molto, anche se c'è un vecchio castello sul lato nord della città che potrebbe valere la pena di visitare...}{Questo è Ashbury. Non c'è molto, anche se c'è un vecchio castello sul lato nord della città che potrebbe valere la pena di visitare...}{}{}{}{}
+{330}{K:}{}{1}{}{143}{}
+{331}{E:}{}{1}{}{0}{}
+{333}{Sembra il Clan della Ruota. Il clan nanico più potente di tutto l'Arcanum. [Ti rivolge uno sguardo di stima.] Frequenti compagnie interessanti, amico. Molto interessanti...}{Sembra il Clan della Ruota. Il clan nanico più potente di tutto l'Arcanum. [Ti rivolge uno sguardo di stima.] Frequenti compagnie interessanti, amico. Molto interessanti...}{}{}{}{}
+{334}{K:}{}{1}{}{143}{}
+{335}{E:}{}{1}{}{0}{}
+{337}{Questa è Acquachiara, una piccola cittadina mineraria. [Ti lancia un'occhiata di traverso.] Ora, cosa vorresti fare qui?}{Questa è Acquachiara, una piccola cittadina mineraria. [Ti lancia un'occhiata di traverso.] Ora, cosa vorresti fare qui?}{}{}{}{}
+{338}{K:}{}{1}{}{143}{}
+{339}{E:}{}{1}{}{0}{}
+{341}{Tulla. Città dei Maghi. Non posso dire di aver mai pensato di vedere questo posto. [Volge lo sguardo altrove.] O che TU possa mai trovarlo...}{Tulla. Città dei Maghi. Non posso dire di aver mai pensato di vedere questo posto. [Volge lo sguardo altrove.] O che TU possa mai trovarlo...}{}{}{}{}
+{342}{K:}{}{1}{}{143}{}
+{343}{E:}{}{1}{}{0}{}
+{345}{Roseborough? Non c'è molto da dire, straniero. So che c'è una locanda da queste parti. [Ti rivolge uno sguardo diretto.] Conosco qualcuno che ci ha soggiornato una volta.}{Roseborough? Non c'è molto da dire, straniero. So che c'è una locanda da queste parti. [Ti rivolge uno sguardo diretto.] Conosco qualcuno che ci ha soggiornato una volta.}{}{}{}{}
+{346}{K:}{}{1}{}{143}{}
+{347}{E:}{}{1}{}{0}{}
+{349}{[Vollinger appare nervoso, guardandosi intorno di qua e di là.] Che ne so io di T'sen-Ang? Niente. Proprio niente...}{[Vollinger appare nervoso, guardandosi intorno di qua e di là.] Che ne so io di T'sen-Ang? Niente. Proprio niente...}{}{}{}{}
+{350}{K:}{}{1}{}{143}{}
+{351}{E:}{}{1}{}{0}{}
+{353}{Questa è l'Isola della Disperazione. [Vollinger sembra sulle sue.] Piena di ladri, assassini e gente del genere. Ti consiglio di guardarti le spalle.}{Questa è l'Isola della Disperazione. [Vollinger sembra sulle sue.] Piena di ladri, assassini e gente del genere. Ti consiglio di guardarti le spalle.}{}{}{}{}
+{354}{K:}{}{1}{}{143}{}
+{355}{E:}{}{1}{}{0}{}
+{357}{Queste sono le Rovine di Vendigroth. [Vollinger sembra sinceramente preoccupato.] Ho, eh, ho sentito cose su questo posto. Cose brutte. Andiamocene il prima possibile...}{Queste sono le Rovine di Vendigroth. [Vollinger sembra sinceramente preoccupato.] Ho, eh, ho sentito cose su questo posto. Cose brutte. Andiamocene il prima possibile...}{}{}{}{}
+{358}{K:}{}{1}{}{143}{}
+{359}{E:}{}{1}{}{0}{}
+{361}{Questa è l'Isola di Thanatos. Non il genere di posto in cui vogliamo passare molto tempo...}{Questa è l'Isola di Thanatos. Non il genere di posto in cui vogliamo passare molto tempo...}{}{}{}{}
+{362}{K:}{}{1}{}{143}{}
+{363}{E:}{}{1}{}{0}{}
+{365}{Aspetta. Devo parlarti prima che tu ti metta a correre dietro al tuo amico...}{Aspetta. Devo parlarti prima che tu ti metta a correre dietro al tuo amico...}{}{}{}{}
+{366}{Che c'è, Vollinger?}{}{5}{}{381}{}
+{367}{Che tu vuoi, Vollinjer?}{}{-4}{}{381}{}
+{369}{Aspetta. Devo parlarti, amico...}{Aspetta. Devo parlarti, amico...}{}{}{}{}
+{370}{Che c'è, Vollinger?}{}{5}{}{373}{}
+{371}{Che tu vuoi, Vollinjer?}{}{-4}{}{373}{}
+{373}{Non qui. Incontrami qui [Indica un punto sulla tua mappa.] Ci sono alcune cose che devo dirti prima di continuare questo viaggio. E vieni da solo... se non lo fai, non ci sarò. Capito?}{Non qui. Incontrami qui [Indica un punto sulla tua mappa.] Ci sono alcune cose che devo dirti prima di continuare questo viaggio. E vieni da solo... se non lo fai, non ci sarò. Capito?}{}{}{}{mm 47}
+{374}{Forse...}{}{5}{}{377}{}
+{375}{Ehm... forse...}{}{-4}{}{377}{}
+{377}{Prima arrivi, prima possiamo sbrigarci questa faccenda. [Si guarda intorno con cautela.] Te l'ho detto, vorrai sapere cosa ho da dirmi. Non farmi aspettare.}{Prima arrivi, prima possiamo sbrigarci questa faccenda. [Si guarda intorno con cautela.] Te l'ho detto, vorrai sapere cosa ho da dirmi. Non farmi aspettare.}{}{}{}{}
+{378}{Che c'è, Vollinger?}{}{5}{}{-22}{}
+{379}{Di che tu parli, Vollinjer?}{}{-4}{}{-22}{}
+{381}{Non qui. Incontrami qui [Indica un punto sulla tua mappa.] Ci sono alcune cose che devo dirti prima di continuare questo viaggio. E vieni da solo... se non lo fai, non ci sarò. Capito?}{Non qui. Prendi questa mappa e incontrami dove ti dice di andare. Ci sono alcune cose che devo dirti prima di continuare questo viaggio. E vieni da sola... se non lo fai, non ci sarò. Capito?}{}{}{}{mm 47}
+{382}{Forse...}{}{5}{}{385}{}
+{383}{Ehm... forse...}{}{-4}{}{385}{}
+{385}{Prima arrivi, prima possiamo sbrigarci questa faccenda. [Lancia un'occhiata verso dove Virgil è scappato.] Te l'ho detto, vorrai sapere cosa ho da dirmi. Non farmi aspettare.}{Prima arrivi, prima possiamo sbrigarci questa faccenda. [Lancia un'occhiata verso dove Virgil è scappato.] Te l'ho detto, vorrai sapere cosa ho da dirmi. Non farmi aspettare.}{}{}{}{}
+{386}{Che c'è, Vollinger?}{}{5}{}{-22}{}
+{387}{Di che tu parli, Vollinjer?}{}{-4}{}{-22}{}
+{389}{Incontrami lì. E vieni da solo...}{Incontrami lì. E vieni da solo...}{}{}{}{}
+{392}{Ah. Alla fine sei arrivato.}{Ah. Alla fine sei arrivato.}{}{}{}{gf2714 1}
+{393}{Sì, e senza nessuno con me. Che c'è, Vollinger?}{}{5}{}{396}{}
+{394}{Sì, e io porta nessuno. Che tu vuoi, Vollinjer?}{}{-4}{}{396}{}
+{396}{[Vollinger accenna un sorriso sottile.] Non so esattamente cosa pensare di te, @PCNAME@. Non sei affatto quello che mi aspettavo quando ti ho incontrato la prima volta. Proprio per niente...}{Non so esattamente cosa pensare di te, @PCNAME@. Non sei affatto ciò che mi aspettavo quando ti ho incontrato la prima volta. Proprio per niente...}{}{}{}{}
+{397}{Non ho tempo per i ricordi. Cosa vuoi?}{}{5}{}{400}{}
+{398}{Ehm... perché tu vuoi me qui?}{}{-4}{}{400}{}
+{400}{Beh, ho qualcosa da dirti. Vedi, nulla di tutto questo è ciò che sembra. Ti hanno ingannato fin dall'inizio. Sei in grave pericolo, @PCNAME@. Grave pericolo a causa della Mano Molochea...}{Beh, ho qualcosa da dirti. Vedi, nulla di tutto questo è ciò che sembra. Ti hanno ingannato fin dall'inizio. Sei in grave pericolo, @PCNAME@. Grave pericolo a causa della Mano Molochea...}{}{}{}{}
+{401}{Lo so già...}{}{5}{}{404}{}
+{402}{Ehm... lo so...}{}{-4}{}{404}{}
+{404}{Sì, ma non sai tutto. Qualcuno molto vicino a te è uno di loro. Sta aspettando l'occasione buona per ucciderti. È un miracolo che tu sia ancora in vita...}{Sì, ma non sai tutto. Qualcuno molto vicino a te è uno di loro. Sta aspettando l'occasione buona per ucciderti. È un miracolo che tu sia ancora in vita...}{}{}{}{}
+{405}{Chi? Chi è?}{}{5}{}{408}{}
+{406}{Chi vuole uccidere me?}{}{-4}{}{408}{}
+{408}{Mi dispiace... è difficile da dire... tu... beh, sei semplicemente un contratto @PCNAME@... semplicemente un contratto. Non riesco a vederti in altro modo...}{Mi dispiace... è difficile da dire... tu... beh, sei semplicemente un contratto @PCNAME@... semplicemente un contratto. Non riesco a vederti in altro modo...}{}{}{}{}
+{409}{Cosa? No...!}{}{5}{}{}{gf2595 1, co, fl 412}
+{410}{Che? No...!}{}{-4}{}{}{gf2595 1, co, fl 412}
+{412}{Addio, @PCNAME@...}{Addio, @PCNAME@...}{}{}{}{}

@@ -1,0 +1,54 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{25}{}
+{3}{T:12, 14, 15}{}{1}{}{25}{}
+{4}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{5}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{6}{E:}{}{1}{}{0}{}
+{7}{}{}{}{}{}{}
+{8}{Ehilà! Siete un mago, non è vero? Non se ne vedono molti del vostro calibro da queste parti. Cosa posso fare per voi?}{Ehilà! Siete un mago, non è vero? Non se ne vedono molti del vostro calibro da queste parti. Cosa posso fare per voi?}{}{}{}{re +5}
+{9}{T:12, 14, 15}{}{1}{}{25}{}
+{10}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{11}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{12}{B:}{}{1}{}{25}{}
+{13}{E:}{}{1}{}{0}{}
+{14}{È un piacere rivederti @pcname@. In cosa posso aiutarti?}{È un piacere rivederti @pcname@. In cosa posso aiutarti?}{}{}{}{}
+{15}{T:12, 14, 15}{}{1}{}{25}{}
+{16}{B:}{}{1}{}{25}{}
+{17}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{18}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{19}{Ehilà! Siete uno di quei tipi tecnologici! Non se ne vedono molti del vostro calibro da queste parti. Cosa posso fare per voi?}{Ehilà! Siete una di quelle persone tecnologiche! Non se ne vedono molti del vostro calibro da queste parti. Cosa posso fare per voi?}{}{}{}{re +5}
+{20}{T:12, 14, 15}{}{1}{}{25}{}
+{21}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{22}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{23}{B:}{}{1}{}{25}{}
+{24}{E:}{}{1}{}{0}{}
+{25}{C'è qualcos'altro?}{C'è qualcos'altro?}{}{}{}{}
+{26}{T:12, 14, 15}{}{1}{}{25}{}
+{27}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{28}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{29}{B:}{}{1}{}{25}{}
+{30}{Dove posso trovare un addestratore Esperto in scasso?}{}{5}{tr14 1, tr14 -1}{47}{}
+{31}{Dove posso trovare un addestratore Esperto per armare e disarmare le trappole?}{}{5}{tr15 1, tr15 -1}{51}{}
+{32}{Doè stà addestratore experto scassinatori?}{}{-4}{tr14 1, tr14 -1}{47}{}
+{33}{Doè stà addestratore experto trappole armare?}{}{-4}{tr15 1, tr15 -1}{51}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Datti pure un'occhiata in giro, signore... Ho buoni prezzi su un sacco di roba comune. Un po' di tutto, si può dire. ...Fammi sapere se posso aiutarti in qualcosa.}{Datti pure un'occhiata in giro, signorina... Ho buoni prezzi su un sacco di roba comune. Un po' di tutto, si può dire. ...Fammi sapere se posso aiutarti in qualcosa.}{}{}{}{}
+{36}{T:12, 14, 15}{}{1}{}{25}{}
+{37}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{38}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{39}{B:}{}{1}{}{25}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Cosa vuoi @pcname@?}{Cosa vuoi @pcname@?}{}{}{}{}
+{42}{T:12, 14, 15}{}{1}{}{25}{}
+{43}{B:}{}{1}{}{25}{}
+{44}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
+{45}{Uh... tu aggiusta cose?}{}{-4}{}{0}{ri}
+{46}{E:}{}{1}{}{0}{}
+{47}{Provate a Caladon o Radice Nera. Sono sicuro che ne troverete uno se vi impegnate.}{Provate a Caladon o Radice Nera. Sono sicuro che ne troverete uno se vi impegnate.}{}{}{}{ru2183}
+{48}{Grazie.}{}{5}{}{25}{}
+{49}{Grazie.}{}{-4}{}{25}{}
+{50}{E:}{}{1}{}{0}{}
+{51}{Cercate a Caladon, Roseborough o al Clan della Ruota... Scommetto che troverete un Esperto da quelle parti.}{Cercate a Caladon, Roseborough o al Clan della Ruota... Scommetto che troverete un Esperto da quelle parti.}{}{}{}{ru2184}
+{52}{Grazie.}{}{5}{}{25}{}
+{53}{Grazie.}{}{-4}{}{25}{}
+{54}{E:}{}{1}{}{0}{}

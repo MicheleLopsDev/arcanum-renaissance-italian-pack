@@ -1,0 +1,93 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Saluti, signore. Posso chiedervi chi siete?}{}{5}{me 0, re 41, gf2283 0}{34}{}
+{3}{Salve, Professor Buxington. Posso disturbarvi per un momento?}{}{5}{me 1, re 41}{38}{}
+{4}{Signore! Ci siamo incontrati appena adesso! Dove sono le vostre buone maniere?}{}{5}{me 0, re -40}{11}{}
+{5}{Professor Buxington! Ho forse fatto qualcosa per offendervi?}{}{5}{me 1, re -40}{11}{}
+{6}{Ciao! Chi essere tu?}{}{-4}{me 0, gf2283 0}{34}{}
+{7}{Perry! Bello vedere te!}{}{-4}{gf2283 1, me 0}{38}{}
+{8}{E:}{}{1}{}{0}{}
+{11}{Sono davvero spiacente, ma state avendo un effetto alquanto sgradevole sul mio umore generale, signore. Vi prego, preferirei che mi lasciaste in pace...}{Sono davvero spiacente, ma state avendo un effetto alquanto sgradevole sul mio umore generale, signora. Vi prego, preferirei che mi lasciaste in pace...}{}{}{}{}
+{12}{Come prego? Forse fareste meglio a riconsiderare le vostre parole, signore...}{}{5}{ch 15}{30}{re +15}
+{13}{Signore! Ci deve pur essere qualcosa che possiamo fare per superare questo contrasto...}{}{5}{me 0}{25}{re +10}
+{14}{Professor Buxington! Sicuramente possiamo superare le nostre divergenze...}{}{5}{me 1}{25}{re +10}
+{15}{Non mi piace il vostro tono, signore...}{}{5}{}{18}{re -5}
+{16}{E:}{}{1}{}{0}{}
+{18}{Temo che non me ne importi affatto, signore. E se non ve ne andate all'istante, potrei essere costretto a ricorrere alle mie doti pugilistiche!}{Temo che non me ne importi affatto, signora. E se non ve ne andate all'istante, potrei essere costretto a ricorrere alle mie doti pugilistiche! Non sono un uomo che alza le mani su una donna, ma lo farò se provocato!}{}{}{}{}
+{19}{Non occorre arrivare a tanto, signore. Vi prego, accettate le mie scuse...}{}{5}{}{25}{re +15}
+{20}{A quanto pare, con tutta la vostra erudizione, restate pur sempre un perfetto imbecille...}{}{5}{}{}{co, fl 23}
+{21}{E:}{}{1}{}{0}{}
+{23}{Bene! Allora sarà a suon di pugni, signore!}{Bene! Allora sarà a suon di pugni, signora!}{}{}{}{}
+{25}{Bene, suppongo di poter passare sopra ai tuoi enormi difetti per adesso. Dunque. Di cosa hai esattamente bisogno, signore?}{Bene, suppongo di poter passare sopra ai tuoi enormi difetti per adesso. Dunque. Di cosa hai esattamente bisogno, signora?}{}{}{}{}
+{26}{Posso chiedere chi siete?}{}{5}{me 0}{34}{re +5}
+{27}{Lo apprezzo molto, Professore. Avete un momento?}{}{5}{me 1}{38}{}
+{28}{E:}{}{1}{}{0}{}
+{30}{[L'uomo sembra colto alla sprovvista, poi sorride ampiamente.] Beh! Chiamatemi pure brontolone! Molto dispiaciuto, signore! Sembra che mi fossi sbagliato di grosso sul vostro conto! Vi prego, accettate le mie più umili scuse!}{[L'uomo sembra colto alla sprovvista, poi sorride ampiamente.] Beh! Chiamatemi pure brontolone! Molto dispiaciuto, signora! Sembra che mi fossi sbagliato di grosso sul vostro conto! Vi prego, accettate le mie più umili scuse!}{}{}{}{}
+{31}{Tutto dimenticato. Posso chiederle il suo nome?}{}{5}{me 0}{34}{}
+{32}{Tutto dimenticato. Posso farle qualche domanda?}{}{5}{me 1}{38}{}
+{33}{E:}{}{1}{}{0}{}
+{34}{Sono il Professor Aldous Buxington, preside del dipartimento di Religione qui all'Università di Tarant. E voi siete?}{Sono il Professor Aldous Buxington, preside del dipartimento di Religione qui all'Università di Tarant. E voi siete?}{}{}{}{}
+{35}{Sono @PCNAME@. Potrei farvi qualche domanda?}{}{5}{}{38}{}
+{36}{Io @PCNAME@! Io fare domande?}{}{-4}{}{38}{}
+{37}{E:}{}{1}{}{0}{}
+{38}{Certamente...}{Certamente...}{}{}{}{}
+{39}{Parlatemi di ciò che fate qui...}{}{5}{}{46}{}
+{40}{Potrei farvi qualche domanda sulle religioni pagane?}{}{5}{lf1 1}{57}{}
+{41}{Cos'è esattamente quel diagramma sul muro?}{}{5}{lf4 1}{105}{}
+{42}{Che tu fa qui, Aldust?}{}{-4}{}{46}{}
+{43}{Uh... parla a me di cose pagane!}{}{-4}{lf5 1}{128}{}
+{44}{E:}{}{1}{}{0}{}
+{46}{Io? Oh, sono qui all'Università di Tarant da molti anni. Per lo più tengo lezioni, ma svolgo ancora parecchie ricerche quando riesco a trovare il tempo...}{Io? Oh, sono qui all'Università di Tarant da molti anni. Per lo più tengo lezioni, ma svolgo ancora parecchie ricerche quando riesco a trovare il tempo...}{}{}{}{}
+{47}{Che genere di ricerche stai conducendo in questo momento?}{}{5}{}{51}{}
+{48}{Uh... eh?}{}{-4}{}{54}{}
+{49}{E:}{}{1}{}{0}{}
+{51}{Attualmente sto studiando le più antiche religioni pagane di Arcanum. Come certamente saprete, il credo dei Panarii è stato la religione prediletta di Arcanum negli ultimi 1500 anni, ma nei tempi precedenti all'Era delle Leggende esistevano molte religioni e molti dèi. Ciascuna delle razze aveva determinate divinità a cui pregava, e sono proprio quegli dèi che sto studiando...}{Attualmente sto studiando le più antiche religioni pagane di Arcanum. Come certamente saprete, il credo dei Panarii è stato la religione prediletta di Arcanum negli ultimi 1500 anni, ma nei tempi precedenti all'Era delle Leggende esistevano molte religioni e molti dèi. Ciascuna delle razze aveva determinate divinità a cui pregava, e sono proprio quegli dèi che sto studiando...}{}{}{}{lf1 1}
+{52}{Capisco. Potrei farvi qualche domanda sulle religioni pagane?}{}{5}{}{57}{}
+{53}{E:}{}{1}{}{0}{}
+{54}{[Ti rivolge uno sguardo strano, come se si fosse accorto solo ora della tua deficienza mentale.] Vediamo. Come posso dirlo? STUDIO LE VECCHIE RELIGIONI! DEI PAGANI. COMPRENDI?}{[Ti rivolge uno sguardo strano, come se si fosse accorto solo ora della tua deficienza mentale.] Vediamo. Come posso dirlo? STUDIO LE VECCHIE RELIGIONI! DEI PAGANI. COMPRENDI?}{}{}{}{}
+{55}{Uh... sì! Parlami di cose pagane!}{}{1}{}{125}{}
+{57}{Naturalmente...}{Naturalmente...}{}{}{}{}
+{58}{Parlatemi degli dèi pagani...}{}{5}{}{65}{}
+{59}{Esistono ancora templi pagani?}{}{5}{}{85}{}
+{60}{Credete negli dèi pagani, Professore?}{}{5}{}{95}{}
+{61}{Cos'è quel diagramma sul muro?}{}{5}{}{105}{}
+{62}{E:}{}{1}{}{0}{}
+{65}{Vi erano dodici dèi pagani in tutto. Otto dèi minori, uno per ciascuna delle otto razze, tre dèi maggiori e il Padre di Tutti. Si facevano offerte agli dèi nella speranza di ottenere la loro benedizione, e ogni dio richiedeva un'offerta diversa. Ho compiuto molte ricerche su di loro... ho scritto un libro a riguardo... ne vorreste una copia?}{Vi erano dodici dèi pagani in tutto. Otto dèi minori, uno per ciascuna delle otto razze, tre dèi maggiori e il Padre di Tutti. Si facevano offerte agli dèi nella speranza di ottenere la loro benedizione, e ogni dio richiedeva un'offerta diversa. Ho compiuto molte ricerche su di loro... ho scritto un libro a riguardo... ne vorreste una copia?}{}{}{}{}
+{66}{Certo.}{}{5}{lf6 0}{75}{lf2 1}
+{67}{No, grazie. Potrei farvi qualche altra domanda sugli dèi pagani?}{}{5}{lf6 0}{57}{}
+{68}{Me ne hai già dato uno. Qualche altra domanda...}{}{5}{lf6 1}{57}{}
+{69}{E:}{}{1}{}{0}{}
+{75}{Ecco a voi. [Vi porge il libro.] C'è qualcos'altro in cui possa esservi utile?}{Ecco a voi. [Ve ne porge una copia.] C'è qualcos'altro in cui possa esservi utile?}{}{}{}{in -5249, lf6 1}
+{76}{Ho qualche altra domanda sulle religioni pagane...}{}{5}{}{57}{}
+{77}{Ancora qualche domanda generale...}{}{5}{}{38}{}
+{78}{E:}{}{1}{}{0}{}
+{85}{Sì. Ci sono ancora individui che li adorano... sia l'Ordine di Halcyon che il culto di Geshtianna ne sono esempi. La maggior parte degli antichi templi pagani è in rovine ora. Ma puoi ancora trovarli, sparsi in tutto Arcanum, e alcuni hanno ancora i loro altari intatti...}{Sì. Ci sono ancora individui che li adorano... sia l'Ordine di Halcyon che il culto di Geshtianna ne sono esempi. La maggior parte degli antichi templi pagani è in rovine ora. Ma puoi ancora trovarli, sparsi in tutto Arcanum, e alcuni hanno ancora i loro altari intatti...}{}{}{}{}
+{86}{Ho qualche altra domanda sulle religioni pagane...}{}{5}{}{57}{}
+{87}{Ancora qualche domanda generale...}{}{5}{}{38}{}
+{88}{E:}{}{1}{}{0}{}
+{95}{[Ti rivolge un'occhiata astuta.] Credo in essi? Questa è una domanda interessante. Ho studiato quasi tutto ciò che c'è da sapere sugli dei pagani... ho visitato alcuni templi, fatto persino un'offerta o due. Tutto ciò che dirò è questo... ho visto abbastanza per sapere che queste antiche credenze non vanno prese alla leggera. Procedi con cautela tra gli antichi dei, amico mio.}{[Ti rivolge un'occhiata astuta.] Credo in essi? Questa è una domanda interessante. Ho studiato quasi tutto ciò che c'è da sapere sugli dei pagani... ho visitato alcuni templi, fatto persino un'offerta o due. Tutto ciò che dirò è questo... ho visto abbastanza per sapere che queste antiche credenze non vanno prese alla leggera. Procedi con cautela tra gli antichi dei, amico mio.}{}{}{}{}
+{96}{Ho qualche altra domanda sulle religioni pagane...}{}{5}{}{57}{}
+{97}{Ancora qualche domanda generale...}{}{5}{}{38}{}
+{98}{E:}{}{1}{}{0}{}
+{105}{Ah, sì. Lo chiamiamo il Mistero di Mazzerin.}{Ah, sì. Lo chiamiamo il Mistero di Mazzerin.}{}{}{}{lf4 1}
+{106}{Chi era Mazzerin?}{}{5}{}{109}{}
+{107}{Qualche altra domanda sulle religioni pagane...}{}{5}{lf3 1}{57}{}
+{108}{E:}{}{5}{lf3 1}{0}{}
+{109}{Mazzerin era un mistico elfico che condusse approfondite ricerche sulle antiche religioni. Circa 3000 anni fa scrisse "Il Libro dei Dodici Poteri", un'analisi piuttosto criptica delle religioni pagane. Secondo Mazzerin, esisteva una sorta di legame più profondo tra tutte quante...}{Mazzerin era un mistico elfico che condusse approfondite ricerche sulle antiche religioni. Circa 3000 anni fa scrisse "Il Libro dei Dodici Poteri", un'analisi piuttosto criptica delle religioni pagane. Secondo Mazzerin, esisteva una sorta di legame più profondo tra tutte quante...}{}{}{}{}
+{110}{Cosa intendi con connessione più profonda?}{}{5}{}{113}{}
+{111}{Qualche altra domanda sulle religioni pagane...}{}{5}{lf3 1}{57}{}
+{112}{E:}{}{5}{lf3 1}{0}{}
+{113}{Bene, Mazzerin credeva che gli dei e i loro poteri fossero in qualche modo intrecciati, e questo diagramma dovrebbe spiegare come sono correlati. Certi dei non vanno d'accordo con altri dei, tizio ha generato caio, ricevi la benedizione di questo tipo e quest'altro ti maledice. Quel genere di cose...}{Bene, Mazzerin credeva che gli dei e i loro poteri fossero in qualche modo intrecciati, e questo diagramma dovrebbe spiegare come sono correlati. Certi dei non vanno d'accordo con altri dei, tizio ha generato caio, ricevi la benedizione di questo tipo e quest'altro ti maledice. Quel genere di cose...}{}{}{}{}
+{114}{Capisco. Potete spiegarmi il diagramma?}{}{5}{}{117}{}
+{115}{Qualche altra domanda sulle religioni pagane...}{}{5}{lf3 1}{57}{}
+{116}{E:}{}{5}{lf3 1}{0}{}
+{117}{Esiste un estratto dal "Libro dei Dodici Poteri" che potrebbe aiutare a spiegarne il significato, ma nessuno è mai riuscito a risolvere il Mistero di Mazzerin. Quell'estratto si trova nel libro che ho scritto...}{Esiste un estratto dal "Libro dei Dodici Poteri" che potrebbe aiutare a spiegarne il significato, ma nessuno è mai riuscito a risolvere il Mistero di Mazzerin. Quell'estratto si trova nel libro che ho scritto...}{}{}{}{lf3 1}
+{118}{Capisco. Potrei avere il libro, per favore?}{}{5}{lf2 0, lf6 0}{75}{}
+{119}{Ne ho già una copia. Qualche altra domanda sulle religioni pagane...}{}{5}{lf6 1}{57}{}
+{120}{E:}{}{1}{}{0}{}
+{125}{[Il professore lancia uno sguardo pietoso.] Sì, sì certo, mio semplice amico. Uh... forse gradiresti questo opuscolo! Sono sicuro che saprà parlartene molto meglio di me! [Ti porge un opuscolo.]}{[Il professore lancia uno sguardo pietoso.] Sì, sì certo, mio semplice amico. Uh... forse gradiresti questo opuscolo! Sono sicuro che saprà parlartene molto meglio di me! [Ti porge un opuscolo.]}{}{}{}{in -5249, lf6 1}
+{126}{Ehm... va bene!}{}{5}{}{128}{lf5 1}
+{128}{Spiacente, ma devo proprio tornare al lavoro. Faccende da sbrigare e tutto il resto. [Ti dà un buffetto sulla testa.] Ora fila via! Passa pure a trovarmi quando vuoi!}{Spiacente, ma devo proprio tornare al lavoro. Faccende da sbrigare e tutto il resto. [Ti dà un buffetto sulla testa.] Ora fila via! Passa pure a trovarmi quando vuoi!}{}{}{}{}
+{129}{E:}{}{5}{}{0}{}
+{130}{}{}{}{}{}{}
+{131}{}{}{}{}{}{}
+{132}{}{}{}{}{}{}

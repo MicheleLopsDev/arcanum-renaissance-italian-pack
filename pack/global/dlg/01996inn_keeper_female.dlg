@@ -1,0 +1,123 @@
+{1}{G:}{}{}{}{}{lf 11 0, lf 12 0 , lf 13 0, lf 14 0}
+{2}{Salute, buona signora.}{}{5}{lf1 0, re 41}{25}{lf1 1}
+{3}{Accoglie sempre in questo modo i nuovi clienti?!}{}{5}{lf1 0, ch-10, re -40}{19}{lf1 1}
+{4}{Salve, locandiere. Posso disturbarla un momento?}{}{5}{lf1 1, re 41}{25}{}
+{5}{Posso farle una domanda, locandiere?}{}{5}{lf1 1, ch-10, re -40}{19}{}
+{6}{Non c'è alcun bisogno di maleducazione, signora.}{}{5}{lf1 1, ch11, re -40}{83}{}
+{7}{Accoglie sempre in questo modo i nuovi clienti?!}{}{5}{lf1 0, ch11, re -40}{83}{lf1 1}
+{14}{Ehilààà.}{}{-4}{lf1 0, re 41}{25}{lf1 1}
+{15}{Tu stupida cattiva ragazza.}{}{-4}{lf1 0, re -40}{19}{lf1 1}
+{16}{Parla con locand'ere?}{}{-4}{lf1 1, re 41}{25}{}
+{17}{Io chiedere cosa a signorina locandiera?}{}{-4}{lf1 1, re -40}{140}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Non serviamo la vostra specie qui. Allontanatevi dai locali o sarò costretto a chiamare le guardie.}{Non serviamo la vostra specie qui. Allontanatevi dai locali o sarò costretto a chiamare le guardie.}{}{}{}{}
+{20}{La prego, signora, desidero solo affittare una stanza.}{}{5}{lf 10 0}{100}{}
+{21}{No, sarà costretto a chiamare il becchino.}{}{5}{}{0}{re -10, fl 130}
+{22}{Ma io vuole affittare stanza.}{}{-4}{lf 10 0}{100}{}
+{23}{K:}{}{1}{lf 10 1}{25}{}
+{24}{F:}{}{1}{}{0}{}
+{25}{In cosa posso esserle utile?}{In cosa posso esserle utile?}{}{}{}{}
+{26}{Vorrei una stanza per la notte.}{}{5}{lf 10 0}{45}{}
+{27}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha7, lf 10 0}{52}{}
+{28}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha-6, lf 10 0}{57}{}
+{29}{Io sta qui stanotte?}{}{-4}{lf 10 0}{45}{}
+{30}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha7, lf 10 0}{52}{}
+{31}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{32}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{33}{E:}{}{1}{}{0}{}
+{34}{}{}{}{}{}{}
+{35}{C'è qualcos'altro?}{C'è qualcos'altro?}{}{}{}{}
+{36}{Vorrei una stanza per la notte.}{}{5}{lf 10 0}{45}{}
+{37}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha7, lf 10 0}{52}{}
+{38}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha-6, lf 10 0}{57}{}
+{39}{Io sta qui di notte?}{}{-4}{lf 10 0}{45}{}
+{40}{Io prende stanza per settimana?}{}{-4}{ha7, lf 10 0}{52}{}
+{41}{Io prende stanza per settimana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{42}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{43}{E:}{}{1}{}{0}{}
+{44}{}{}{}{}{}{}
+{45}{Oh, ma certo, signore. Saranno 25 monete, prego.}{Oh, ma certo, signora. Saranno 25 monete, prego.}{}{}{}{}
+{46}{Ecco a lei. [Dalle le monete]}{}{5}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{47}{È un po' caro... [sospira] Ecco. [Dalle le monete.]}{}{5}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{48}{Uh... ecco. [Dalle le monete.]}{}{-4}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{49}{Tanti soldi! Va bene, ecco. [Dalle le monete.]}{}{-4}{$$ 25}{-2}{$$-25, lf 13 0, lf 10 1}
+{50}{K:}{}{1}{}{35}{}
+{51}{F:}{}{1}{}{0}{re-2}
+{52}{Oh, sì signore! Sarei oltremodo lieto se volesse onorare il mio locale della sua presenza per un soggiorno prolungato. Hmm... [riflette un momento] Per ringraziarla di tanta preferenza, ridurrò la tariffa a 130 monete per l'intera settimana.}{Oh, sì signora! Sarei oltremodo lieto se volesse onorare il mio locale della sua presenza per un soggiorno prolungato. Hmm... [riflette un momento] Per ringraziarla di tanta preferenza, ridurrò la tariffa a 130 monete per l'intera settimana.}{}{}{}{}
+{53}{Grazie. Ecco. [Dalle le monete.]}{}{5}{$$ 130}{-5}{$$-130, lf 13 1, lf 10 1}
+{54}{Uh... Grazie. Ecco. [Dalle le monete.]}{}{-4}{$$ 130}{-5}{$$-130, lf 13 1, lf 10 1}
+{55}{K:}{}{1}{}{35}{}
+{56}{F:}{}{1}{}{0}{re -2}
+{57}{Oh! Ma certamente... La tariffa per una settimana è di 175 monete, signore.}{Oh! Ma certamente... La tariffa per una settimana è di 175 monete, signora.}{}{}{}{}
+{58}{Grazie. Ecco. [Dalle le monete.]}{}{5}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
+{59}{Non offre una tariffa ridotta per il pagamento anticipato?}{}{5}{}{78}{}
+{60}{Uh... Grazie. Ecco. [Dalle le monete.]}{}{-4}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
+{61}{Che'! Non costa meno stare tanto?}{}{-4}{}{78}{}
+{62}{K:}{}{1}{}{35}{}
+{63}{F:}{}{1}{}{0}{re -2}
+{64}{Grazie, signore! Troverà la sua stanza proprio in fondo al corridoio. Potrà usufruirne solo per stanotte. La porta sarà aperta. Spero vivamente che gradisca il soggiorno.}{Grazie, mia signora! Troverà la sua stanza proprio in fondo al corridoio. Potrà usufruirne solo per stanotte. La porta sarà aperta. Spero vivamente che gradisca il soggiorno.}{}{}{}{}
+{65}{Grazie.}{}{5}{}{0}{}
+{66}{Uh... Grassie.}{}{-4}{}{0}{}
+{67}{K:}{}{1}{}{35}{}
+{68}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{69}{E:}{}{1}{}{0}{}
+{70}{}{}{}{}{}{}
+{71}{Grazie, signore! Troverà la sua stanza proprio in fondo al corridoio. Potrà usufruirne per le prossime sette notti. La porta sarà aperta. Spero vivamente che gradisca il soggiorno.}{Grazie, mia signora! Troverà la sua stanza proprio in fondo al corridoio. Potrà usufruirne per le prossime sette notti. La porta sarà aperta. Spero vivamente che gradisca il soggiorno.}{}{}{}{}
+{72}{Grazie.}{}{5}{}{0}{}
+{73}{Uh... Grassie.}{}{-4}{}{0}{}
+{74}{K:}{}{1}{}{35}{}
+{75}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{76}{E:}{}{1}{}{0}{}
+{77}{}{}{}{}{}{}
+{78}{Mi spiace, signore. Le prenotazioni sono state estremamente fitte ultimamente. Sono piuttosto sorpreso che abbiamo persino una stanza disponibile. Sono certo che non resterà libera a lungo, qualora decidesse di rifiutarla.}{Mi spiace, signora. Le prenotazioni sono state estremamente fitte ultimamente. Sono piuttosto sorpreso che abbiamo persino una stanza disponibile. Sono certo che non resterà libera a lungo, qualora decidesse di rifiutarla.}{}{}{}{}
+{79}{[sospira] Ecco. [Dalle le monete.]}{}{5}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
+{80}{[sospira] Ecco. [Dalle le monete.]}{}{-4}{$$ 175}{-5}{$$-175, lf 13 1, lf 10 1}
+{81}{K:}{}{1}{}{35}{}
+{82}{F:}{}{1}{}{0}{re -2}
+{83}{Oh!... Io, uh non ho, uh, cioè, vi prego di accettare le mie scuse signore! Vi avevo scambiato per qualcun altro. Come posso esservi utile?}{Oh!... Io, uh non ho, uh, cioè, vi prego di accettare le mie scuse signora! Vi avevo scambiata per qualcun altro. Come posso esservi utile?}{}{}{}{}
+{84}{Vorrei una stanza per la notte.}{}{5}{lf 10 0}{45}{}
+{85}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha7, lf 10 0}{52}{}
+{86}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha-6, lf 10 0}{57}{}
+{87}{Io sta qui stanotte?}{}{-4}{lf 10 0}{45}{}
+{88}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha7, lf 10 0}{52}{}
+{89}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{90}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{91}{E:}{}{1}{}{0}{}
+{100}{[Ti misura con sguardo di disapprovazione.] Beh, vi costerà 30 monete per una notte, cinque monete in più del solito, poiché dovrò ripulire il letto per liberarvi dei pidocchi di cui sono certa siate infestato.}{[Ti misura con sguardo di disapprovazione.] Beh, vi costerà 30 monete, cinque monete in più del solito, poiché dovrò ripulire il letto per liberarvi dei pidocchi di cui sono certa siate infestata. Ma probabilmente non potete permettervi 30 monete, vero?}{}{}{}{}
+{101}{Prenderò una stanza per la notte. [Dalle le monete.]}{}{5}{$$30, lf 10 0}{-2}{$$-30, re +5, lf 12 1, lf 10 1}
+{102}{Quanto per una settimana?}{}{5}{lf 10 0}{120}{}
+{103}{Non ti pagherei per restare qui, sgualdrina!}{}{5}{}{0}{re -10, fl 130}
+{104}{Non credo che valga 30 monete soggiornare qui. Buona giornata.}{}{5}{}{0}{re -5}
+{105}{Ha ragione, non ho il denaro. Buona giornata.}{}{5}{}{0}{}
+{106}{Io avere soldi. Io volere stanza. [Dalle le monete.]}{}{-4}{$$30, lf 10 0}{-2}{$$-30, re +5, lf 12 1, lf 10 1}
+{107}{Io vuole stanza per settimana! Quanto costa?}{}{-4}{lf 10 0}{120}{}
+{109}{Io avere soldi, ma non do a sgarbata ragazzina!}{}{-4}{}{0}{re-5}
+{110}{Uh, io dovere andare via ora.}{}{-4}{}{0}{}
+{120}{210 monete per te, ma dubito che uno della tua risma possa permettersele.}{210 monete per te, ma dubito che uno della tua risma possa permettersele.}{}{}{}{}
+{121}{Posso, e prenderò la stanza. [Dalle le monete.]}{}{5}{$$210}{-5}{$$-210, re 45, lf 11 1, lf 10 1}
+{122}{Io avere soldi! Io prendere stanza! [Dalle le monete.]}{}{-4}{$$210}{-5}{$$-210, re 45, lf 11 1, lf 10 1}
+{123}{Non vale nemmeno la metà. Buongiorno, signora.}{}{5}{}{0}{re-5}
+{124}{Io c'ho soldi, ma non piace tua locanda. Ciao.}{}{-4}{}{0}{re-5}
+{127}{Ne ho abbastanza di lei e della sua locanda piena di pulci! Buona giornata!}{}{5}{}{0}{re-10}
+{128}{Uh, io va via.}{}{-4}{}{0}{}
+{129}{Capisco. Forse tornerò più tardi.}{}{5}{}{0}{}
+{130}{Non mi diverte affatto, signore. La prego di trascinare la sua pellaccia piena di pulci fuori dal mio locale, prima che sia costretto a chiamare le guardie.}{Non mi diverte affatto, signora. La prego di trascinare la sua pellaccia piena di pulci fuori dal mio locale, prima che sia costretto a chiamare le guardie.}{}{}{}{}
+{140}{Sì, che c'è, imbecille?}{Sì, che c'è, imbecille?}{}{}{}{}
+{141}{Io sta qui stanotte?}{}{-4}{lf 10 0}{45}{}
+{142}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha7, lf 10 0}{52}{}
+{143}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{144}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{145}{E:}{}{1}{}{0}{}
+{150}{[Accetta avidamente le tue monete.] Oh, perdonate, signore! Non sapevo foste una persona abbiente. La vostra stanza si trova infondo al corridoio. Potrete disporre di essa per le prossime sette notti. La porta sarà aperta. Spero vivamente che il vostro soggiorno sia di vostro gradimento e, vi prego, scusate qualsiasi offesa possa aver recato.}{[Accetta avidamente le tue monete.] Oh, perdonate, signora! Non sapevo foste una persona abbiente. La vostra stanza si trova infondo al corridoio. Potrete disporre di essa per le prossime sette notti. La porta sarà aperta. Spero vivamente che il vostro soggiorno sia di vostro gradimento e, vi prego, scusate qualsiasi offesa possa aver recato.}{}{}{}{}
+{151}{Grazie.}{}{5}{}{0}{}
+{152}{Uh... Grassie.}{}{-4}{}{0}{}
+{153}{K:}{}{1}{}{35}{}
+{154}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{155}{E:}{}{1}{}{0}{}
+{160}{D'accordo, allora. Troverà la sua stanza proprio in fondo al corridoio, ma potrà usufruirne solo per stanotte. Non causi guai, o non esiterò a farla sbattere fuori. E non si fanno rimborsi.}{D'accordo, allora. Troverà la sua stanza proprio in fondo al corridoio, ma potrà usufruirne solo per stanotte. Non causi guai, o non esiterò a farla sbattere fuori. E non si fanno rimborsi.}{}{}{}{}
+{161}{Grazie.}{}{5}{}{0}{}
+{162}{Uh... Grassie.}{}{-4}{}{0}{}
+{163}{K:}{}{1}{}{35}{}
+{164}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{165}{E:}{}{1}{}{0}{}
+{166}{}{}{}{}{}{}

@@ -1,0 +1,30 @@
+{1}{Sia lodato Alberich che ci avete trovato! Lì dentro rischiavamo di morire di fame. Maledetti zombi. Però ve ne siete sbarazzato in fretta, eh?}{Sia lodato Alberich che ci avete trovato! Lì dentro rischiavamo di morire di fame. Maledetti zombi. Però ve ne siete sbarazzato in fretta, eh?}{}{}{}{}
+{2}{Cos'è successo qui?}{}{5}{}{50}{lf5 1}
+{3}{Sto cercando Erland Iron Heart. Lo conoscete?}{}{5}{qa1091 1}{10}{lf1 1}
+{10}{Certo che lo conosco. Sono io.}{Certo che lo conosco. Sono io.}{}{}{}{}
+{11}{Vostro fratello mi ha mandato a chiedervi di tornare a casa.}{}{5}{}{20}{}
+{20}{[Scuote la testa.] Thrayne, povero Thrayne. È diventato così iperprotettivo nei miei confronti da quando è morto nostro padre. Si dà la colpa dell'accaduto, sapete.}{[Scuote la testa.] Thrayne, povero Thrayne. È diventato così iperprotettivo nei miei confronti da quando è morto nostro padre. Si dà la colpa dell'accaduto, sapete.}{}{}{}{gf2195 1}
+{21}{Cos'è successo a vostro padre?}{}{5}{}{30}{}
+{22}{Quindi avete intenzione di tornare a casa?}{}{5}{}{40}{}
+{23}{Cos'è successo qui?}{}{5}{lf5 0}{50}{lf5 1}
+{30}{Preferirei non parlarne più. Sarà meglio che mi metta in viaggio verso casa, così che il mio caro fratello non muoia di preoccupazione.}{Preferirei non parlarne più. Sarà meglio che mi metta in viaggio verso casa, così che il mio caro fratello non muoia di preoccupazione.}{}{}{}{qu1091 4}
+{31}{Cos'è successo qui?}{}{5}{lf5 0}{50}{lf5 1}
+{40}{Suppongo che farei meglio a farlo. Avevo comunque intenzione di tornare a casa presto, prima che succedesse tutto questo. [Si guarda intorno.] E non credo di essere più il benvenuto da queste parti.}{Suppongo che farei meglio a farlo. Avevo comunque intenzione di tornare a casa presto, prima che succedesse tutto questo. [Si guarda intorno.] E non credo di essere più il benvenuto da queste parti.}{}{}{}{qu1091 4}
+{41}{Cos'è successo qui?}{}{5}{lf5 0}{50}{lf5 1}
+{49}{Sarà meglio che vada.}{}{5}{}{0}{lf2 1}
+{50}{[Ridacchia piano e si guarda le scarpe con aria un po' imbarazzata.] Sarei, ecco, responsabile di tutto questo. Ho trovato un antico laboratorio di un negromante vicino a una vecchia caverna d'accesso abbandonata. Studiando i suoi diari, ho dedotto un modo per riprodurre ciò che lui aveva fatto tramite la magia usando invece principi scientifici.}{[Ridacchia piano e si guarda le scarpe con aria un po' imbarazzata.] Sarei, ecco, responsabile di tutto questo. Ho trovato un antico laboratorio di un negromante vicino a una vecchia caverna d'accesso abbandonata. Studiando i suoi diari, ho dedotto un modo per riprodurre ciò che lui aveva fatto tramite la magia usando invece principi scientifici.}{}{}{}{ru2137}
+{51}{Quindi avete creato voi tutti questi zombi? È stato piuttosto irresponsabile.}{}{5}{}{60}{}
+{52}{Dov'è questo laboratorio?}{}{5}{}{70}{lf3 1}
+{60}{Vi assicuro che è stato un incidente. Il primo che ho creato ha iniziato a emettere uno stridio terribile e orrendo, agitandosi all'impazzata. Ha rovesciato i miei composti chimici e, prima che me ne rendessi conto, stavano sbucando dal pavimento. Erano ovunque! Per fortuna sono riuscito a tornare qui per avvertire tutti.}{Vi assicuro che è stato un incidente. Il primo che ho creato ha iniziato a emettere uno stridio terribile e orrendo, agitandosi all'impazzata. Ha rovesciato i miei composti chimici e, prima che me ne rendessi conto, stavano sbucando dal pavimento. Erano ovunque! Per fortuna sono riuscito a tornare qui per avvertire tutti.}{}{}{}{}
+{61}{Dov'è questo laboratorio?}{}{5}{lf3 0}{70}{lf3 1}
+{62}{Sto cercando Erland Iron Heart. Lo conoscete?}{}{5}{lf1 0, qa1091 1}{10}{lf1 1}
+{70}{Dovete passare attraverso la porta sul retro del magazzino, fuori dal salone principale, per raggiungere il vecchio tunnel che vi conduce, ma starei molto attento se avete intenzione di andarci. [Vi porge una chiave.]}{Dovete passare attraverso la porta sul retro del magazzino, fuori dal salone principale, per raggiungere il vecchio tunnel che vi conduce, ma starei molto attento se avete intenzione di andarci. [Vi porge una chiave.]}{}{}{}{lf3 1, in-4421}
+{71}{Sto cercando Erland Iron Heart. Lo conoscete?}{}{5}{lf1 0, qa1091 1}{10}{lf1 1}
+{72}{Fare attenzione? Come hanno fatto a scappare tutti quegli zombi?}{}{5}{lf3 0}{60}{lf3 1}
+{80}{Viandante. Grazie ancora per avermi salvato la pelle.}{Viandante. Grazie ancora per avermi salvato la pelle.}{}{}{}{}
+{81}{Cos'è successo davvero qui?}{}{5}{lf2 1, ru-2137, lf5 0}{50}{lf5 1}
+{82}{Siete voi Erland Iron Heart?}{}{5}{lf1 0, qa1091 1}{90}{lf1 1}
+{83}{Dov'è il laboratorio di cui mi stavate parlando?}{}{5}{lf4 0, ru2137}{70}{lf3 1}
+{89}{E:}{}{1}{}{0}{}
+{90}{Sì, sono io.}{Sì, sono io.}{}{}{}{}
+{91}{Vostro fratello mi ha mandato a chiedervi di tornare a casa.}{}{5}{}{20}{}

@@ -1,0 +1,244 @@
+{1}{G: 1 23, 2 43, 3 43, 5 43, 6 43}{G: 1 23, 2 43, 3 43, 5 43, 6 43}{}{}{}{ }
+{2}{W:}{}{1}{me 0, re 41}{63}{ }
+{3}{Mi hanno detto che siete voi la persona con cui parlare riguardo al Gigante di Acquachiara.}{}{5}{qa1043 1, re 41, lf1 0, me 0}{103}{lf1 1 }
+{4}{Ho deciso di dare la caccia al Gigante di Acquachiara.}{}{5}{re 41 qa1043 1, me 1, lf1 1, lf3 0, ni 5610, lf5 0}{143}{lf3 1 }
+{5}{Come posso avvicinarmi abbastanza al gigante da intrappolarlo?}{}{5}{lf6 1, lf4 0, re 41}{243}{ }
+{6}{Dove posso trovare il covo del Gigante di Acquachiara?}{}{5}{lf4 1, lf5 0, re 41}{263}{ }
+{7}{Non ho ancora trovato il Gigante.}{}{5}{re 41, lf5 1, ni 5610, lf8 0}{266}{ }
+{8}{Cosa potete dirmi sul Gigante di Acquachiara?}{}{5}{re 41, lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{9}{Ho catturato il Gigante, signore! [Mostragli il gigante intrappolato.]}{}{5}{in 5610, lf8 0, re 41}{268}{ }
+{10}{Ho portato il... gigante al mio socio, il quale sostiene che sia un coniglio.}{}{5}{re 41, gf1053 1, gf1054 0}{286}{ }
+{11}{Ho visto la pelle del Gigante di Acquachiara in un museo a Tarant.}{}{5}{gf1048 1, lf1 1, re 41, lf11 0}{153}{lf11 1 }
+{12}{Il Dr. Fenwick ha detto che era un coniglio, e che il gigante stesso è una bufala.}{}{5}{re 41, gf1054 1, lf9 0}{301}{lf9 1 }
+{13}{Scusate, vi stavate rivolgendo a me?}{}{5}{re -40, ch 15}{313}{re50 }
+{14}{Vi prego, signore, desidero solo farvi qualche domanda, se posso.}{}{5}{re -40, ch -14}{326}{re41 }
+{15}{Cos'è che avete appena avuto l'audacia di dirmi?}{}{5}{re -40}{346}{re -10 }
+{16}{Ho ucciso il coniglio blu, ma non si è trasformato nel gigante.}{}{5}{gf2532 1, lf1 1}{415}{re-10 }
+{17}{Io trovato gigante?}{}{-4}{qa1043 1, lf3 0}{359}{ }
+{18}{Io trovato gigante?}{}{-4}{in 5610}{365}{ }
+{19}{Elfo dice quello coniglio.}{}{-4}{gf1053 1,gf1054 0}{367}{ }
+{20}{Dottore intelligente dice che è finto.}{}{-4}{gf1054 1}{301}{ }
+{21}{Io ammazzato coniglio!}{}{-4}{gf2532 1, lf1 1}{415}{re-10 }
+{22}{E:}{}{1}{}{0}{ }
+{23}{Davvero molto interessante. Vi dispiacerebbe se esaminassi il frutto del vostro operato un po' più da vicino? Ho così poche occasioni di studiare le creature del reame magico, capite.}{Davvero molto interessante. Vi dispiacerebbe se esaminassi il frutto del vostro operato un po' più da vicino? Ho così poche occasioni di studiare le creature del reame magico, capite.}{}{}{}{ }
+{24}{Niente affatto. Posso chiedervi chi siete?}{}{5}{me 0}{63}{ }
+{25}{Niente affatto. Mi dicono che siete voi la persona da consultare sul Gigante di Acquachiara.}{}{5}{qa1043 1, lf1 0, me 0}{103}{ }
+{26}{Niente affatto. Sono qui perché ho deciso di dare la caccia al Gigante.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
+{27}{Niente affatto. Non ho ancora localizzato il Gigante.}{}{5}{ lf5 1, ni 5610, lf8 0}{266}{ }
+{28}{Niente affatto. Cosa potete dirmi sul Gigante di Acquachiara?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{29}{Ho catturato il Gigante, signore! [Mostragli il gigante intrappolato.]}{}{5}{in 5610, lf8 0}{268}{ }
+{30}{Ho portato il "gigante" al mio socio. Dice che è solo un coniglio.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
+{31}{Ho visto la pelle del Gigante di Acquachiara in un museo a Tarant.}{}{5}{gf1048 1, lf1 1, lf11 0}{153}{lf11 1 }
+{32}{Il Dr. Fenwick ha detto che era un coniglio, e che il gigante stesso è una bufala.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
+{33}{Come posso avvicinarmi abbastanza al gigante da intrappolarlo?}{}{5}{lf6 1, lf4 0}{243}{ }
+{34}{Dove posso trovare il covo del Gigante di Acquachiara?}{}{5}{lf4 1, lf5 0}{263}{ }
+{42}{E:}{}{5}{}{0}{ }
+{43}{Bravo, signore! È così raro imbattersi in un mago disposto a fare sfoggio delle proprie arti, per così dire.}{Brava, signora! È così raro imbattersi in una maga disposta a fare sfoggio delle proprie arti, per così dire.}{}{}{}{ }
+{44}{Posso chiedervi chi siete?}{}{5}{me 0}{63}{ }
+{45}{Mi dicono che siete voi l'esperto del Gigante di Acquachiara.}{}{5}{qa1043 1, lf1 0, me 0}{103}{ }
+{46}{Ho deciso di dare la caccia al Gigante di Acquachiara.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
+{47}{Non ho ancora trovato il Gigante.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
+{48}{Cosa potete dirmi sul Gigante di Acquachiara?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{49}{Ho catturato il Gigante, signore! [Mostragli il gigante intrappolato.]}{}{5}{in 5610, lf8 0}{268}{ }
+{50}{Ho portato il... gigante al mio socio, il quale sostiene che sia un coniglio.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
+{51}{Ho visto la pelle del Gigante di Acquachiara in un museo a Tarant.}{}{5}{gf1048 1, lf1 1, lf11 0}{153}{lf11 1 }
+{52}{Il Dr. Fenwick ha detto che era un coniglio, e che il gigante stesso è una bufala.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
+{53}{Come posso avvicinarmi abbastanza al gigante da intrappolarlo?}{}{5}{lf6 1, lf4 0}{243}{ }
+{54}{Dove posso trovare il covo del Gigante di Acquachiara?}{}{5}{lf4 1, lf5 0}{263}{ }
+{62}{E:}{}{5}{}{0}{ }
+{63}{Stanley Xavier Hippington, rinomato criptozoologo, al vostro servizio.}{Stanley Xavier Hippington, rinomato criptozoologo, al vostro servizio.}{}{}{}{ }
+{64}{Criptozoologo? E che cos'è?}{}{5}{}{73}{ }
+{65}{Criptozoologo? Qualcuno che studia bestie immaginarie?}{}{15}{}{83}{ }
+{66}{Mi hanno detto che siete voi la persona con cui parlare riguardo al Gigante di Acquachiara.}{}{5}{qa1043 1}{103}{ }
+{67}{Cripto-che zoologo?}{}{-4}{}{351}{ }
+{71}{adìo.}{}{-4}{}{0}{ }
+{72}{E:}{}{5}{}{0}{ }
+{73}{Un criptozoologo è colui che studia creature troppo sfuggenti per essere catturate o perfino per vederne confermata l'esistenza. Nel mio caso, sono un esperto di Gigantopithecus Arcanus, più comunemente noto come il Gigante di Acquachiara.}{Un criptozoologo è colui che studia creature troppo sfuggenti per essere catturate o perfino per vederne confermata l'esistenza. Nel mio caso, sono un esperto di Gigantopithecus Arcanus, più comunemente noto come il Gigante di Acquachiara.}{}{}{}{ }
+{74}{Troppo elusivo? Il Gigante di Acquachiara non è forse una bufala?}{}{10}{}{83}{ }
+{75}{Il Gigante di Acquachiara?}{}{5}{lf1 0}{93}{lf1 1 }
+{77}{Ho visto la pelle del Gigante di Acquachiara in un museo a Tarant.}{}{5}{gf1048 1, lf11 0}{153}{lf11 1 }
+{81}{Pensavo fosse qualcuno troppo tonto per essere un vero zoologo.}{}{8}{ch10}{83}{re -5 }
+{82}{Piacere di avervi conosciuto, ma devo rimettermi in cammino.}{}{5}{}{0}{ }
+{83}{La maggior parte della gente non riesce a comprendere la diligenza e la pazienza necessarie per studiare creature di questo tipo. Non capiscono i lunghi anni necessari a raccogliere prove autentiche e verificabili. Ma come potete vedere tutto intorno a me, ho una notevole collezione di prove.}{La maggior parte della gente non riesce a comprendere la diligenza e la pazienza necessarie per studiare creature di questo tipo. Non capiscono i lunghi anni necessari a raccogliere prove autentiche e verificabili. Ma come potete vedere tutto intorno a me, ho una notevole collezione di prove.}{}{}{}{ }
+{84}{A quali prove vi riferite?}{}{5}{}{123}{ }
+{85}{Devo catturare il Gigante di Acquachiara.}{}{5}{qa1043 1}{133}{ }
+{86}{Cosa potete dirmi a riguardo?}{}{5}{}{93}{ }
+{92}{E:}{}{5}{}{0}{ }
+{93}{Il Gigante di Acquachiara, Gigantopithecus Arcanus, è una specie di gigante estremamente primitiva ritenuta estinta da oltre 25.000 anni. Era una strana propaggine del genere Gigantopithecus.}{Il Gigante di Acquachiara, Gigantopithecus Arcanus, è una specie di gigante estremamente primitiva ritenuta estinta da oltre 25.000 anni. Era una strana propaggine del genere Gigantopithecus.}{}{}{}{lf1 1 }
+{94}{Strano? In che senso?}{}{5}{}{113}{ }
+{96}{Ho sentito dire che c'è dibattito sul fatto che siano mai esistiti.}{}{13}{}{163}{ }
+{97}{Ho visto la pelle del Gigante di Acquachiara in un museo a Tarant.}{}{5}{gf1048 1}{153}{ }
+{103}{Esatto. Sono la massima autorità sul Gigante di Acquachiara. Ho fatto dell'inseguimento della bestia l'opera della mia vita.}{Esatto. Sono la massima autorità sul Gigante di Acquachiara. Ho fatto dell'inseguimento della bestia l'opera della mia vita.}{}{}{}{ }
+{104}{Che cos'è, in realtà?}{}{5}{}{93}{ }
+{112}{E:}{}{5}{}{0}{ }
+{113}{Beh, oltre al fatto che era estremamente peloso per essere un gigante, aveva grandi corna. Ma l'aspetto più affascinante del Gigantopithecus Arcanus era la sua capacità di mutare forma.}{Beh, oltre al fatto che era estremamente peloso per essere un gigante, aveva grandi corna. Ma l'aspetto più affascinante del Gigantopithecus Arcanus era la sua capacità di mutare forma.}{}{}{}{lf2 1 }
+{114}{Devo catturarlo.}{}{5}{qa 1043 1}{143}{ }
+{115}{Irsuto? Che cosa significa?}{}{5}{lf12 0}{378}{lf12 1 }
+{122}{Grazie per le informazioni. Devo andare.}{}{5}{}{0}{ }
+{123}{Ho raccolto una quantità notevole di campioni di pelliccia, escrementi e calchi di impronte, intere e parziali. Per non parlare dei miei numerosi fascicoli su persone che hanno visto la bestia con i propri occhi!}{Ho raccolto una quantità notevole di campioni di pelliccia, escrementi e calchi di impronte, intere e parziali. Per non parlare dei miei numerosi fascicoli su persone che hanno visto la bestia con i propri occhi!}{}{}{}{ }
+{124}{Cosa potete dirmi a riguardo?}{}{5}{}{93}{ }
+{133}{Catturarlo? Ne sapete almeno qualcosa?}{Catturarlo? Ne sapete almeno qualcosa?}{}{}{}{ }
+{134}{In verità, no. Cosa potete dirmi al riguardo?}{}{5}{}{93}{ }
+{135}{Non è forse una specie primitiva di gigante? Cos'altro c'è da sapere?}{}{12}{}{113}{ }
+{136}{Tutto ciò che mi serve sapere è come catturarlo.}{}{5}{lf2 1}{143}{ }
+{143}{Beh, allora è una fortuna per entrambi che mi abbiate cercato. Molti pensano che la cattura del Gigante di Acquachiara sia impossibile, ma io ho ideato un metodo. Ho tracciato le sue tracce fino al suo covo e cercavo un cacciatore di taglie per attuare il mio piano.}{Beh, allora è una fortuna per entrambi che mi abbiate cercato. Molti pensano che la cattura del Gigante di Acquachiara sia impossibile, ma io ho ideato un metodo. Ho tracciato le sue tracce fino al suo covo e cercavo un cacciatore di taglie per attuare il mio piano.}{}{}{}{ }
+{144}{Perché la necessità di un cacciatore di grosso calibro? Non potevate farlo voi stesso?}{}{5}{}{173}{ }
+{145}{Ditemi cosa devo fare.}{}{5}{}{193}{ }
+{153}{Sì, l'ho visto anch'io. Davvero divertente, in effetti. È palesemente un falso, cucito insieme con vecchie pelli d'orso tarate e con delle finte corna incollate in testa per buona misura.}{Sì, l'ho visto anch'io. Davvero divertente, in effetti. È palesemente un falso, cucito insieme con vecchie pelli d'orso tarate e con delle finte corna incollate in testa per buona misura.}{}{}{}{ }
+{154}{Lo sospettavo. Cosa potete dirmi del vero Gigante?}{}{5}{lf1 0, lf2 0}{93}{ }
+{155}{Capisco. Cosa rende così unico il Gigante di Acquachiara?}{}{5}{lf1 1, lf2 0}{113}{ }
+{156}{Ho deciso di dare la caccia al vero Gigante di Acquachiara.}{}{5}{lf2 1}{143}{ }
+{162}{Interessante. Bene, devo congedarmi.}{}{5}{}{0}{ }
+{163}{Alcuni dei miei colleghi più disinformati possono ancora mantenere quella posizione, ma coloro che sono all'avanguardia in questo campo non hanno dubbi sul fatto che il Gigantopithecus Arcanus sia una specie autentica. Il dibattito ora è se ce ne sia ancora qualcuno in vita.}{Alcuni dei miei colleghi più disinformati possono ancora mantenere quella posizione, ma coloro che sono all'avanguardia in questo campo non hanno dubbi sul fatto che il Gigantopithecus Arcanus sia una specie autentica. Il dibattito ora è se ce ne sia ancora qualcuno in vita.}{}{}{}{ }
+{164}{Cosa lo rende così unico rispetto a tutte le altre specie di giganti?}{}{5}{}{113}{ }
+{173}{Vorrei avere le qualità necessarie per effettuare la cattura della bestia, ma sono solo uno scienziato. Il Gigante è un animale pericoloso, e solo i cacciatori più duri ed esperti avrebbero qualche possibilità contro il suo feroce attacco.}{Vorrei avere le qualità necessarie per effettuare la cattura della bestia, ma sono solo uno scienziato. Il Gigante è un animale pericoloso, e solo i cacciatori più duri ed esperti avrebbero qualche possibilità contro il suo feroce attacco.}{}{}{}{ }
+{174}{Temo che questo mi escluda. Non possiamo incaricare qualcun altro?}{}{5}{}{183}{ }
+{175}{Ditemi cosa devo fare per catturarlo.}{}{5}{}{193}{ }
+{176}{Sembra emozionante, ma devo partire. Buona giornata.}{}{5}{}{0}{ }
+{183}{Cerco da tempo una persona adatta a cui affidare questo compito, ma senza successo.}{Cerco da tempo una persona adatta a cui affidare questo compito, ma senza successo.}{}{}{}{ }
+{184}{Beh, suppongo di non avere altra scelta. Lo farò.}{}{5}{}{193}{ }
+{185}{Vi auguro buona fortuna per le vostre ricerche. Buona giornata.}{}{5}{}{0}{ }
+{193}{Eccellente! Ho costruito una trappola speciale qui, da qualche parte... Ah! Eccola! Usatela per catturare il gigante. [Vi porge una piccola trappola.]}{Eccellente! Ho costruito una trappola speciale qui, da qualche parte... Ah! Eccola! Usatela per catturare il gigante. [Vi porge una piccola trappola.]}{}{}{}{in -5609, lf6 1 }
+{194}{Questa trappola è ridicolmente piccola. Come posso catturare un gigante con questa?}{}{5}{}{203}{ }
+{203}{Questa è la bellezza del piano. Sfruttiamo le uniche capacità di mutaforma del gigante. Occorre una quantità enorme di cibo per sfamare una creatura di tale mole, perciò si rimpicciolisce notevolmente per conservare le energie ogni volta che si trova nella sicurezza del suo covo.}{Questa è la bellezza del piano. Sfruttiamo le uniche capacità di mutaforma del gigante. Occorre una quantità enorme di cibo per sfamare una creatura di tale mole, perciò si rimpicciolisce notevolmente per conservare le energie ogni volta che si trova nella sicurezza del suo covo.}{}{}{}{ }
+{204}{Quindi devo solo avvicinargliemi di zitta e usare questa trappola su di lui? Sembra facile.}{}{5}{}{213}{ }
+{205}{Come farò a sapere che si tratta della creatura se è nella sua forma ridotta?}{}{5}{lf7 0}{223}{ }
+{213}{Sarà facile, a patto che la creatura non si accorga della vostra presenza. Ecco perché per questo compito serve un cacciatore esperto. Perché se vi annusa, vi sente o percepisce anche solo la vostra presenza, si trasformerà immediatamente alla sua dimensione intera e vi attaccherà ferocemente.}{Sarà facile, a patto che la creatura non si accorga della vostra presenza. Ecco perché per questo compito serve un cacciatore esperto. Perché se vi annusa, vi sente o percepisce anche solo la vostra presenza, si trasformerà immediatamente alla sua dimensione intera e vi attaccherà ferocemente.}{}{}{}{ }
+{214}{E come dovrei riuscire ad avvicinarmi abbastanza da catturarlo, allora?}{}{5}{lf4 0}{243}{ }
+{215}{Come farò a sapere che si tratta della creatura se è nella sua forma ridotta?}{}{5}{lf7 0}{223}{ }
+{222}{È tutto così travolgente. Devo rifletterci ancora. Buona giornata.}{}{5}{}{0}{ }
+{223}{Somiglia moltissimo a un coniglio, figurarsi! La sua unica caratteristica distintiva che lo differenzia da un comune coniglio è il colore blu.}{Somiglia moltissimo a un coniglio, figurarsi! La sua unica caratteristica distintiva che lo differenzia da un comune coniglio è il colore blu.}{}{}{}{lf7 1, gf1091 1 }
+{224}{Un coniglio? State scherzando! È uno scherzo, vero?}{}{5}{}{233}{ }
+{225}{Come posso avvicinarmi abbastanza da catturarlo senza spaventarlo?}{}{5}{lf4 0}{243}{ }
+{226}{Cosa gli impedirà di tornare alle sue dimensioni intere dopo essere stato catturato?}{}{5}{lf4 0}{271}{ }
+{227}{L'ho già ucciso, ma non si è trasformato nel gigante.}{}{5}{gf2532 1}{415}{ }
+{232}{È tutto così travolgente. Devo rifletterci ancora. Buona giornata.}{}{5}{}{0}{ }
+{233}{Non è uno scherzo, e non dovreste trattarlo come tale. Oltre al risparmio energetico, le sue ridotte dimensioni servono anche ad attirare prede ignare, poiché il gigante non è la più veloce delle creature nella sua forma imponente. Quindi, se lo spaventate, vi suggerisco di correre, dato che è probabile che riusciate a seminarlo.}{Non è uno scherzo, e non dovreste trattarlo come tale. Oltre al risparmio energetico, le sue ridotte dimensioni servono anche ad attirare prede ignare, poiché il gigante non è la più veloce delle creature nella sua forma imponente. Quindi, se lo spaventate, vi suggerisco di correre, dato che è probabile che riusciate a seminarlo.}{}{}{}{ }
+{234}{Come posso avvicinarmi abbastanza da catturarlo senza spaventarlo?}{}{5}{lf4 0}{243}{ }
+{235}{Dove vado per trovarlo?}{}{5}{lf4 1}{263}{ }
+{236}{Cosa gli impedirà di tornare alle sue dimensioni intere dopo essere stato catturato?}{}{5}{lf4 0}{271}{ }
+{243}{Ecco un'essenza che potete usare per mascherare il vostro odore. Vi suggerisco di togliere qualsiasi armatura indossiate e di applicarla prima di avvicinarvi. Farete meno rumore senza armatura e, qualora doveste spaventarlo, c'è una lieve probabilità che non vi consideri una minaccia.}{Ecco un'essenza che potete usare per mascherare il vostro odore. Vi suggerisco di togliere qualsiasi armatura indossiate e di applicarla prima di avvicinarvi. Farete meno rumore senza armatura e, qualora doveste spaventarlo, c'è una lieve probabilità che non vi consideri una minaccia.}{}{}{}{in -3610, lf4 1, ru2028 }
+{244}{Dove vado per trovarlo?}{}{5}{lf7 1}{263}{ }
+{245}{Non mi spoglierò certo per affrontare questo mostro senza armatura.}{}{5}{}{253}{ }
+{246}{Come farò a sapere che si tratta della creatura se è nella sua forma ridotta?}{}{5}{lf7 0}{223}{ }
+{253}{Allora molto probabilmente morirete. Se intendete combattere il gigante faccia a faccia, vi elogi per il vostro coraggio, sebbene non possa dire altrettanto della vostra intelligenza.}{Allora molto probabilmente morirete. Se intendete combattere il gigante faccia a faccia, vi elogi per il vostro coraggio, sebbene non possa dire altrettanto della vostra intelligenza.}{}{}{}{ }
+{254}{Dove vado per trovarlo?}{}{5}{}{263}{ }
+{255}{Questa sembra un vero suicidio. Devo declinare. Buona giornata.}{}{5}{}{0}{ }
+{263}{Ahhh, questa è la parte facile del vostro compito. Ho costruito questa casa più vicino alla sua tana di quanto osassi. Seguite semplicemente il sentiero sul retro finché non termina all'imbocco di una caverna. Il gigante dimora da qualche parte nelle profondità del labirinto di gallerie al suo interno.}{Ahhh, questa è la parte facile del vostro compito. Ho costruito questa casa più vicino alla sua tana di quanto osassi. Seguite semplicemente il sentiero sul retro finché non termina all'imbocco di una caverna. Il gigante dimora da qualche parte nelle profondità del labirinto di gallerie al suo interno.}{}{}{}{lf5 1 }
+{264}{A:}{}{5}{}{0}{ }
+{266}{Non c'è da stupirsi. Alcuni hanno passato l'intera vita a cercarlo.}{Non c'è da stupirsi. Alcuni hanno passato l'intera vita a cercarlo.}{}{}{}{ }
+{267}{E:}{}{5}{}{0}{ }
+{268}{Sì, sì, capisco. [Esamina il gigante.] Eccellente. Ora ci serve un'autenticazione.}{Sì, sì, capisco. [Esamina il gigante.] Eccellente. Ora ci serve un'autenticazione.}{}{}{}{ }
+{269}{Autenticare? Credevo aveste detto che fosse proprio lui.}{}{5}{}{276}{ }
+{271}{All'interno della trappola vi è un leggero campo magico che ritarderà la capacità della creatura di trasformarsi.}{All'interno della trappola vi è un leggero campo magico che ritarderà la capacità della creatura di trasformarsi.}{}{}{}{ }
+{272}{Come posso avvicinarmi abbastanza da catturarlo senza spaventarlo?}{}{5}{}{243}{ }
+{276}{Ecco fatto. Ci serve semplicemente l'approvazione dell'establishment scientifico di Tarant per legittimarlo. Non potremmo neppure sperare di pubblicare le nostre scoperte senza il loro appoggio. Portatelo al dottor Tristan Fenwick della società zoologica di Tarant, è un genio. Sono certo che ci aiuterà.}{Ecco fatto. Ci serve semplicemente l'approvazione dell'establishment scientifico di Tarant per legittimarlo. Non potremmo neppure sperare di pubblicare le nostre scoperte senza il loro appoggio. Portatelo al dottor Tristan Fenwick della società zoologica di Tarant, è un genio. Sono certo che ci aiuterà.}{}{}{}{lf8 1, gf2125 1, ru2029 }
+{277}{Non me ne importa nulla delle pubblicazioni, voglio vedere questa cosa trasformarsi!}{}{5}{}{281}{ }
+{278}{Vado a cercare il dottor Fenwick, allora.}{}{5}{}{0}{ }
+{281}{Avete perso il senno? Quella cosa ci farebbe a pezzi entrambi non appena la liberassimo! Portatela dal Dr. Fenwick, troverà un habitat adatto dove potremo osservarne la trasformazione a distanza di sicurezza.}{Avete perso il senno? Quella cosa ci farebbe a pezzi entrambi non appena la liberassimo! Portatela dal Dr. Fenwick, troverà un habitat adatto dove potremo osservarne la trasformazione a distanza di sicurezza.}{}{}{}{ }
+{282}{Vado a cercare il dottor Fenwick, allora.}{}{5}{}{0}{ }
+{286}{Presumo che il vostro collega non sia uno zoologo. Vi sono diverse caratteristiche sottili che ci dimostrano che questo è il gigante e non un coniglio. Per esempio, la testa è molto più lunga e stretta rispetto a un vero coniglio, il manto è blu ed è assai più pesante di quanto dovrebbe.}{Presumo che il vostro collega non sia uno zoologo. Vi sono diverse caratteristiche sottili che ci dimostrano che questo è il gigante e non un coniglio. Per esempio, la testa è molto più lunga e stretta rispetto a un vero coniglio, il manto è blu ed è assai più pesante di quanto dovrebbe.}{}{}{}{ }
+{287}{Credo che vi stiate prendendo gioco di me, signore.}{}{5}{}{291}{ }
+{288}{Quindi state dicendo che questo è tutto?}{}{5}{lf8 0}{276}{ }
+{291}{Credete pure a ciò che volete, io dico la verità. Il Dr. Fenwick confermerà inoltre che si tratta della creatura e non di un semplice coniglio.}{Credete pure a ciò che volete, io dico la verità. Il Dr. Fenwick confermerà inoltre che si tratta della creatura e non di un semplice coniglio.}{}{}{}{ }
+{292}{Il Dr. Fenwick?}{}{5}{lf8 0}{296}{ }
+{293}{Vado a cercare il dottor Fenwick, allora.}{}{5}{lf 8 1}{0}{ }
+{296}{Il Dr. Tristan Fenwick della Società Zoologica di Tarant, è un genio. Sono certo che ci aiuterà. Abbiamo bisogno dell'autenticazione dell'ambiente scientifico di Tarant per legittimare la nostra scoperta. Senza il loro sostegno non avremmo alcuna speranza di pubblicare i nostri studi.}{Il Dr. Tristan Fenwick della Società Zoologica di Tarant, è un genio. Sono certo che ci aiuterà. Abbiamo bisogno dell'autenticazione dell'ambiente scientifico di Tarant per legittimare la nostra scoperta. Senza il loro sostegno non avremmo alcuna speranza di pubblicare i nostri studi.}{}{}{}{lf8 1, gf2125 1 }
+{297}{Vado a cercare il dottor Fenwick, allora.}{}{5}{}{0}{ }
+{301}{Co... non poteva, io, cioè, voglio dire, è un genio scientifico. Non ci capisco proprio nulla.}{Co... non poteva, io, cioè, voglio dire, è un genio scientifico. Non ci capisco proprio nulla.}{}{}{}{lf10 1 }
+{302}{Dice che il coniglio è stato dipinto di blu e che voi siete pazzo.}{}{5}{}{307}{ }
+{303}{Quel coniglio era dipinto! Mi avete preso in giro!}{}{5}{}{307}{ }
+{304}{Lui dice tu stupido. Coniglio dipinto blu.}{}{-4}{}{307}{ }
+{305}{Cosa c'è da non capire? Siete pazzo. Buona giornata.}{}{5}{}{0}{re -10 }
+{306}{Buona giornata, signore.}{}{5}{}{0}{ }
+{307}{Bugie! Tutte bugie! Sono stato raggirato in qualche modo. Forse avete scambiato la creatura con un coniglio, eh? No, aspettate, lo so, il dottor Fenwick è stato posseduto da demoni oltremondani intenzionati alla mia distruzione! Deve essere così, a meno che lui, ah...}{Bugie! Tutte bugie! Sono stato raggirato in qualche modo. Forse avete scambiato la creatura con un coniglio, eh? No, aspettate, lo so, il dottor Fenwick è stato posseduto da demoni oltremondani intenzionati alla mia distruzione! Deve essere così, a meno che lui, ah...}{}{}{}{ }
+{308}{Me ne vado da solo.}{}{5}{}{0}{fl 312}
+{309}{Io ora vado.}{}{-4}{}{0}{fl 312}
+{312}{No, niente demoni, vuole rubarmi la scoperta... per qualche motivo, sento che ci sono demoni di mezzo... il gigante ha capacità di controllo mentale! Ecco cos'è! ... o, beh...}{No, niente demoni, vuole rubarmi la scoperta... per qualche motivo, sento che ci sono demoni di mezzo... il gigante ha capacità di controllo mentale! Ecco cos'è! ... o, beh...}{}{}{}{ }
+{313}{[All'improvviso sembra terrorizzato.] Oh, mi scusi tanto. Io, ehm, io... non intendevo parlare a sproposito. Non mi ero reso conto che, ehm... voglio dire, beh, in cosa posso esserle utile?}{[All'improvviso sembra terrorizzato.] Oh, mi scusi tanto. Io, ehm, io... non intendevo parlare a sproposito. Non mi ero reso conto che, ehm... voglio dire, beh, in cosa posso esserle utile?}{}{}{}{re +10 }
+{314}{Chi sei?}{}{5}{me 0}{63}{ }
+{315}{Mi hanno detto che siete voi la persona con cui parlare riguardo al Gigante di Acquachiara.}{}{5}{qa1043 1, lf1 0, me 0}{103}{lf1 1 }
+{316}{Ho deciso di dare la caccia al Gigante di Acquachiara.}{}{5}{qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
+{317}{Come posso avvicinarmi abbastanza al gigante da intrappolarlo?}{}{5}{lf6 1, lf4 0}{243}{ }
+{318}{Dove posso trovare il covo del Gigante di Acquachiara?}{}{5}{lf4 1, lf5 0}{263}{ }
+{319}{Non ho ancora trovato il Gigante.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
+{320}{Cosa potete dirmi sul Gigante di Acquachiara?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{321}{Ho catturato il Gigante, signore! [Mostragli il gigante intrappolato.]}{}{5}{in 5610, lf8 0}{268}{ }
+{322}{Ho portato il... gigante al mio socio, il quale sostiene che sia un coniglio.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
+{323}{Ho visto la pelle del Gigante di Acquachiara in un museo a Tarant.}{}{5}{gf1048 1, lf1 1, lf11 0}{153}{lf11 1 }
+{324}{Il Dr. Fenwick ha detto che era un coniglio, e che il gigante stesso è una bufala.}{}{5}{gf1054 1, lf9 0}{301}{lf9 1 }
+{325}{E:}{}{5}{}{0}{ }
+{326}{Non ho tempo da perdere con pezzenti come voi. Sono un uomo occupato e sto conducendo osservazioni sul campo assai rigorose che qualcuno come voi non capirebbe.}{Non ho tempo da perdere con pezzenti come voi. Sono un uomo occupato e sto conducendo osservazioni sul campo assai rigorose che qualcuno come voi non capirebbe.}{}{}{}{ }
+{327}{Cerco solo la guida della vostra saggezza, onorevole signore.}{}{5}{}{332}{ }
+{328}{Vorrei che faceste conoscenza tra il mio ginocchio e la vostra faccia.}{}{5}{}{0}{fl 330 ,co}
+{330}{Morte alle masse ignoranti!}{Morte alle masse ignoranti!}{}{}{}{ }
+{332}{Suppongo di poter concedere un momento o due, visto che sembrate una persona molto perspicace, nonostante le apparenze contrarie.}{Suppongo di poter concedere un momento o due, visto che sembrate una persona molto perspicace, nonostante le apparenze contrarie.}{}{}{}{ }
+{333}{Chi sei?}{}{5}{me 0}{63}{ }
+{334}{Mi hanno detto che siete voi la persona con cui parlare riguardo al Gigante di Acquachiara.}{}{5}{qa1043 1,  lf1 0, me 0}{103}{lf1 1 }
+{335}{Ho deciso di dare la caccia al Gigante di Acquachiara.}{}{5}{ qa1043 1, me 1, lf1 1, lf3 0, ni 5610}{143}{lf3 1 }
+{336}{Come posso avvicinarmi abbastanza al gigante da intrappolarlo?}{}{5}{lf6 1, lf4 0}{243}{ }
+{337}{Dove posso trovare il covo del Gigante di Acquachiara?}{}{5}{lf4 1, lf5 0}{263}{ }
+{338}{Non ho ancora trovato il Gigante.}{}{5}{lf5 1, ni 5610, lf8 0}{266}{ }
+{339}{Cosa potete dirmi sul Gigante di Acquachiara?}{}{5}{ lf1 0, qa1043 1, me 1}{93}{lf1 1 }
+{340}{Ho catturato il Gigante, signore! [Mostragli il gigante intrappolato.]}{}{5}{in 5610, lf8 0}{268}{ }
+{341}{Ho portato il... gigante al mio socio, il quale sostiene che sia un coniglio.}{}{5}{ gf1053 1, gf1054 0}{286}{ }
+{342}{Ho visto la pelle del Gigante di Acquachiara in un museo a Tarant.}{}{5}{gf1048 1, lf1 1,  lf11 0}{153}{lf11 1 }
+{343}{Il Dr. Fenwick ha detto che era un coniglio, e che il gigante stesso è una bufala.}{}{5}{ gf1054 1, lf9 0}{301}{lf9 1 }
+{344}{Hai l'aria di chi sta per morire!}{}{5}{}{0}{fl 330, co}
+{345}{E:}{}{5}{}{0}{ }
+{346}{Credo di essermi spiegato, signore. A meno che non siate sordo oltre che rimbambito.}{Credo di essermi spiegato, signore. A meno che non siate sordo oltre che rimbambito.}{}{}{}{ }
+{347}{Nessuna delle due, anche se sono pronto a rimbambirvi io, sciocco.}{}{5}{sk2 8}{313}{re45 }
+{348}{Perdonate la mia impertinenza. Devo farvi qualche domanda.}{}{5}{}{326}{re41 }
+{349}{Nessuna delle due, anche se sono pronto a rimbambirvi io, sciocco.}{}{5}{sk2 -7}{0}{fl 330, co}
+{350}{E:}{}{5}{}{0}{ }
+{351}{Oh, capisco, un idiota. Che triste. Beh, io sono Sci - en - ziato. Io cerca Gigante di Acquachiara.}{Oh, capisco, un idiota. Che triste. Beh, io sono Sci - en - ziato. Io cerca Gigante di Acquachiara.}{}{}{}{ }
+{352}{Gigante?}{}{-4}{}{355}{ }
+{353}{Io cerca gigante pure.}{}{-4}{qa1043, 1lf3 0}{359}{ }
+{354}{bongiono.}{}{-4}{}{0}{ }
+{355}{Sì, il Gigantopiteco... ehm, non importa. È un grosso gigante peloso con le corna.}{Sì, il Gigantopiteco... ehm, non importa. È un grosso gigante peloso con le corna.}{}{}{}{ }
+{356}{io prende gigante?}{}{-4}{}{359}{ }
+{357}{ciao.}{}{-4}{}{0}{ }
+{359}{Suppongo che potreste essere abbastanza stupido da provarci. Ecco dell'odore animale e una trappola per catturare il gigante. Toglietevi l'armatura, spalmatevi l'odore addosso, così il gigante non potrà udirvi o notarvi. Avvicinatevi di zitta e usate la trappola sul gigante.}{Suppongo che potreste essere abbastanza stupido da provarci. Ecco dell'odore animale e una trappola per catturare il gigante. Toglietevi l'armatura, spalmatevi l'odore addosso, così il gigante non potrà udirvi o notarvi. Avvicinatevi di zitta e usate la trappola sul gigante.}{}{}{}{in -3610, in -5609, lf3 1, ru2028 }
+{360}{Trappola troppo piccola per gigante.}{}{-4}{}{361}{ }
+{361}{Gigante può farsi piccolo, cambiare forma. Se non sente o annusa te, resta piccolo, come un coniglio blu.}{Gigante può farsi piccolo, cambiare forma. Se non sente o annusa te, resta piccolo, come un coniglio blu.}{}{}{}{ }
+{362}{Gigante sembra coniglio scemo? Ahahah.}{}{-4}{}{363}{ }
+{363}{Prendete il sentiero dietro casa mia fino alla fine, finché non trovate l'ingresso delle Caverne di... alcune grotte. Il gigante vive lì. Capite?}{Prendete il sentiero dietro casa mia fino alla fine, finché non trovate l'ingresso delle Caverne di... alcune grotte. Il gigante vive lì. Capite?}{}{}{}{ }
+{364}{Sì.}{}{-4}{}{0}{ }
+{365}{Eccellente. Dovete portarlo dal Dr. Fenwick della società zoologica, ehm, il posto dove studiano gli animali, a Tarant. Lui verificherà che si tratta del gigante.}{Eccellente. Dovete portarlo dal Dr. Fenwick della società zoologica, ehm, il posto dove studiano gli animali, a Tarant. Lui verificherà che si tratta del gigante.}{}{}{}{gf2125 1, ru2029 }
+{366}{o chei.}{}{-4}{}{0}{ }
+{367}{Questo elfo di cui parlate si sta palesemente prendendo gioco di voi a causa delle vostre limitate risorse mentali. Sta ridendo di voi perché siete stupido, capito?}{Questo elfo di cui parlate si sta palesemente prendendo gioco di voi a causa delle vostre limitate risorse mentali. Sta ridendo di voi perché siete stupido, capito?}{}{}{}{ }
+{368}{stupido elfo.}{}{-4}{}{0}{ }
+{375}{... è tutto così ovvio: il Dr. Fenwick ha dipinto il coniglio di blu, poi mi ha detto... no, un momento, lo ha fatto mutare forma e lo ha mandato ad attaccarmi o ad accoppiarsi con me... Hmmm... e gli elfi cosa c'entrano con tutto questo... dev'essere una prova del mio ingegno architettata da Fenwick...}{... è tutto così ovvio: il Dr. Fenwick ha dipinto il coniglio di blu, poi mi ha detto... no, un momento, lo ha fatto mutare forma e lo ha mandato ad attaccarmi o ad accoppiarsi con me... Hmmm... e gli elfi cosa c'entrano con tutto questo... dev'essere una prova del mio ingegno architettata da Fenwick...}{}{}{}{ }
+{378}{Chiedo scusa, avevo dimenticato di star parlando a un profano. Irsuto significa semplicemente che possiede una quantità smodata di pelo. Ora vi è chiaro?}{Chiedo scusa, avevo dimenticato di star parlando a un profano. Irsuto significa semplicemente che possiede una quantità smodata di pelo. Ora vi è chiaro?}{}{}{}{ }
+{379}{Sì, grazie per la spiegazione. Devo catturarlo.}{}{5}{qa 1043 1}{143}{ }
+{380}{Il vostro tono mi offende, signore.}{}{5}{}{384}{ }
+{381}{Grazie per le informazioni. Devo andare.}{}{5}{}{0}{ }
+{384}{Nessuna offesa, signore. Non tutti possono essere intellettualmente dotati come il sottoscritto.}{Nessuna offesa, signora. Non tutti possono essere intellettualmente dotati come il sottoscritto.}{}{}{}{ }
+{385}{Scuse accettate. Ho bisogno del vostro aiuto per catturare la creatura.}{}{5}{qa 1043 1}{143}{ }
+{386}{Spero che non vi offendiate per la lezione di botte che sto per darvi.}{}{5}{}{0}{fl 330 , co}
+{389}{Devo riflettere su tutto questo. Buona giornata.}{}{5}{}{0}{ }
+{390}{Mi hai strappato la vita e ora mi trascini di nuovo su questo piano dell'esistenza? Perché devi tormentarmi così?}{Mi hai strappato la vita e ora mi trascini di nuovo su questo piano dell'esistenza? Perché devi tormentarmi così?}{}{}{}{ }
+{391}{Devo catturare il Gigante di Acquachiara.}{}{5}{qa1043 1, gf1057 0, ni 5609}{397}{ }
+{392}{Devo fare in modo che il Gigante si trasformi.}{}{5}{gf1057 1}{430}{ }
+{393}{Volevo solo informarvi che l'opera della vostra vita è stata una farsa.}{}{5}{gf1054 1, lf9 0}{435}{ }
+{394}{Allora può tornare a essere morto. Addio.}{}{5}{}{0}{ }
+{397}{Prendete il sentiero dietro casa mia fino alla fine, finché non trovate l'ingresso delle caverne. Il gigante vive lì. Capite? Usate questa trappola per catturarlo.}{Prendete il sentiero dietro casa mia fino alla fine, finché non trovate l'ingresso delle caverne. Il gigante vive lì. Capite? Usate questa trappola per catturarlo.}{}{}{}{in -5609 }
+{398}{Questa trappola è piuttosto piccola.}{}{5}{}{400}{ }
+{400}{Il gigante è un mutaforma. Quando viene lasciato in pace assomigli a un coniglio blu. Toglietevi l'armatura prima di avvicinarvi e usate questo odore. [Vi porge una boccetta dall'odore sgradevole.]}{Il gigante è un mutaforma. Quando viene lasciato in pace assomigli a un coniglio blu. Toglietevi l'armatura prima di avvicinarvi e usate questo odore. [Vi porge una boccetta dall'odore sgradevole.]}{}{}{}{in -3610, ru2028 }
+{401}{Perché dovrei togliermi l'armatura e usare quel profumo maleodorante?}{}{5}{}{405}{ }
+{402}{Vi libero da questo mondo. Addio.}{}{5}{}{0}{ }
+{405}{L'odore maschererà la vostra presenza e la mancanza di armatura vi permetterà di essere più silenzioso. Se la bestia dovesse vedervi, potrebbe non considerarvi ostili senza armatura. Se dovesse notarvi, correte prima che abbia la possibilità di trasformarsi, o morirete.}{L'odore maschererà la vostra presenza e la mancanza di armatura vi permetterà di essere più silenzioso. Se la bestia dovesse vedervi, potrebbe non considerarvi ostili senza armatura. Se dovesse notarvi, correte prima che abbia la possibilità di trasformarsi, o morirete.}{}{}{}{ }
+{406}{Ora può andare. Addio.}{}{5}{}{0}{ }
+{415}{Hai fatto cosa?! Il lavoro di tutta la mia vita, distrutto!}{Hai fatto cosa?! Il lavoro di tutta la mia vita, distrutto!}{}{}{}{ }
+{416}{E adesso che faccio? Devo ancora procurarmi una pelliccia.}{}{5}{}{0}{lf20 1, fl 420}
+{417}{Ma a me serve gigante.}{}{-4}{}{0}{lf20 1, fl 420}
+{420}{Non è affar mio. Lasciatemi in pace.}{Non è affar mio. Lasciatemi in pace.}{}{}{}{ }
+{421}{Vi prego, lasciatemi in pace.}{Vi prego, lasciatemi in pace.}{}{}{}{ }
+{422}{Il gigante non era morto. L'ho catturato.}{}{5}{in 5610, lf8 0, re 41}{268}{lf20 0 }
+{423}{Gigante no morto. Io preso lui.}{}{-4}{in 5610}{365}{lf20 0 }
+{429}{E:}{}{1}{}{0}{ }
+{430}{Avete perso il senno? Quella cosa ci farebbe a pezzi entrambi non appena la liberassimo! Portatela dal Dr. Fenwick della Società Zoologica di Tarant, troverà un habitat adatto dove potremo osservarne la trasformazione a distanza di sicurezza. Il Dr. Fenwick è un genio, potrà anche autenticare la creatura per noi.}{Avete perso il senno? Quella cosa ci farebbe a pezzi entrambi non appena la liberassimo! Portatela dal Dr. Fenwick della Società Zoologica di Tarant, troverà un habitat adatto dove potremo osservarne la trasformazione a distanza di sicurezza. Il Dr. Fenwick è un genio, potrà anche autenticare la creatura per noi.}{}{}{}{lf8 1, gf2125 1, ru2029 }
+{431}{Vado a cercare il dottor Fenwick, allora.}{}{5}{}{0}{ }
+{435}{Cosa? Di cosa state parlando?}{Cosa? Di cosa state parlando?}{}{}{}{ }
+{436}{Il Dr. Fenwick ha detto che era un coniglio, e che il gigante stesso è una bufala.}{}{5}{}{301}{lf9 1 }
+{440}{Sono occupato al momento, potreste tornare più tardi?}{Sono occupato al momento, potreste tornare più tardi?}{}{}{}{ }

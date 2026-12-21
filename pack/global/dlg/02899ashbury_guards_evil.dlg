@@ -1,0 +1,21 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{La prego, signore. Posso farle una domanda?}{}{5}{re-40}{10}{ }
+{3}{Posso farle una domanda, signore?}{}{5}{re41}{28}{ }
+{4}{Uh... Posso chiedere qualcosa per favore?}{}{-4}{re-40}{10}{ }
+{5}{Uh... Posso chiedere una cosa?}{}{-4}{re41}{28}{ }
+{9}{E:}{}{1}{}{0}{ }
+{10}{Immagino di sì... Basta che non combiniate guai da queste parti. Cosa volete?}{Immagino di sì... Basta che non combiniate guai da queste parti. Cosa volete?}{}{}{}{ }
+{11}{R:$0,1070-1080}{}{1}{}{39}{ }
+{12}{C:}{}{1}{}{39}{ }
+{13}{T:0, 1, 2, 4}{}{1}{}{39}{ }
+{15}{F:}{}{1}{}{0}{ }
+{28}{Potete... Cosa volete?}{Potete... Cosa volete?}{}{}{}{ }
+{29}{R:$0,1070-1080}{}{1}{}{39}{ }
+{30}{C:}{}{1}{}{39}{ }
+{31}{T:0, 1, 2, 4}{}{1}{}{39}{ }
+{33}{F:}{}{1}{}{0}{ }
+{39}{[Sembra alquanto infastidito.] C'è qualcos'altro?}{[Sembra alquanto infastidito.] C'è qualcos'altro?}{}{}{}{ }
+{40}{R:$0,1070-1080}{}{1}{}{39}{ }
+{41}{C:}{}{1}{}{39}{ }
+{42}{T:0, 1, 2, 4}{}{1}{}{39}{ }
+{44}{No, grazie. Buongiorno.}{}{1}{}{0}{ }

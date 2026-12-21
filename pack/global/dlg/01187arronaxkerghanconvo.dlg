@@ -1,0 +1,27 @@
+{1}{Sei forse pazzo, amico? Non stai ascoltando ciò che questo folle sta proponendo? Ucciderà ogni essere vivente in entrambi i reami, incluso te.}{Sei forse pazza, donna? Non stai ascoltando ciò che questo folle sta proponendo? Ucciderà ogni essere vivente in entrambi i reami, incluso te.}{}{1}{}{}
+{2}{[Sussurro] Credo di poterlo convincere che si sbaglia.}{}{5}{ch20, ps 20}{7}{}
+{3}{Credo che ciò che dice abbia senso.}{}{5}{}{9}{}
+{4}{Non credo proprio, penso sia giunto il momento di ucciderti.}{}{5}{}{-15}{rp 1068, fp}
+{5}{Hai ragione. Mettiamo fine a questo folle e ai suoi deliri.}{}{5}{}{-4}{}
+{6}{Okay?}{}{-4}{}{9}{}
+{7}{Credo che tu abbia perso il senno. Ti concederò questo tentativo di una risoluzione pacifica, anche se dubito abbia molte speranze di successo.}{Credo che tu abbia perso il senno. Ti concederò questo tentativo di una risoluzione pacifica, anche se dubito abbia molte speranze di successo.}{}{3}{}{}
+{8}{(Vedremo.) Ora, Kerghan, ho due parole da dire a riguardo...}{}{5}{}{-10}{gf2668 1}
+{9}{Non posso credere a quello che sto ascoltando. Vorresti buttare via volontariamente la vita di chiunque tu abbia mai conosciuto?}{Non posso credere a quello che sto ascoltando. Vorresti buttare via volontariamente la vita di chiunque tu abbia mai conosciuto?}{}{4}{}{}
+{10}{Guarda la tua vita: dolore, angonia, sofferenza. Lui sta offrendo la pace.}{}{5}{}{15}{}
+{11}{Hai ragione. Mandiamo questo stolto al suo eterno riposo.}{}{5}{}{-4}{}
+{12}{Se ti metterai sulla nostra strada, dovrò ucciderti.}{}{5}{}{-15}{rp 1068, fp}
+{13}{Sì! Ammazzo te per primo!!}{}{-4}{}{-15}{rp 1068, fp}
+{14}{Uh... no?! Ammazziamo il tizio Koorigan!!!}{}{-4}{}{-4}{}
+{15}{Potrei scegliere una via diversa se dovessi rivivere la mia vita, ma non baratterei la vita che ho avuto in cambio del nulla. È il modo in cui affrontiamo il nostro dolore che definisce chi siamo. La vita è un privilegio, e non va buttata via alla leggera!}{Potrei scegliere una via diversa se dovessi rivivere la mia vita, ma non baratterei la vita che ho avuto in cambio del nulla. È il modo in cui affrontiamo il nostro dolore che definisce chi siamo. La vita è un privilegio, e non va buttata via alla leggera!}{}{5}{}{}
+{16}{Ma alla fine finiamo tutti morti. Perché soffrire inutilmente?}{}{5}{}{20}{}
+{17}{Penso che ora butterò via la tua vita alla leggera.}{}{5}{}{-15}{rp 1068, fp}
+{18}{Hai ragione. Mettiamo fine a questo folle e ai suoi deliri.}{}{5}{}{-4}{}
+{20}{Come puoi essere così certo che la nostra sofferenza sia priva di senso? Hai forse una conoscenza intima del disegno supremo della creazione di cui il resto di noi è all'oscuro? E hai ragione: alla fine finiamo tutti morti. Ma la vita che abbiamo è così breve rispetto all'eternità in cui siamo morti, perché vorresti precipitarti a capofitto nell'oblio? Se c'è una cosa certa al di sopra di tutto, è l'inevitabilità della morte.}{Come puoi essere così certo che la nostra sofferenza sia priva di senso? Hai forse una conoscenza intima del disegno supremo della creazione di cui il resto di noi è all'oscuro? E hai ragione: alla fine finiamo tutti morti. Ma la vita che abbiamo è così breve rispetto all'eternità in cui siamo morti, perché vorresti precipitarti a capofitto nell'oblio? Se c'è una cosa certa al di sopra di tutto, è l'inevitabilità della morte.}{}{6}{}{}
+{21}{Non vuoi nemmeno prendere in considerazione l'idea che possa avere ragione?}{}{5}{}{26}{}
+{22}{Il tuo punto è ben colto. È ora che Kerghan muoia.}{}{5}{}{-4}{}
+{23}{La tua morte è assicurata, almeno... adesso!}{}{5}{}{-15}{rp 1068, fp}
+{26}{Non ne ho bisogno. So che ha torto, e ne ho abbastanza di questa discussione. È ora che tu prenda la tua decisione: da che parte stai?}{Non ne ho bisogno. So che ha torto, e ne ho abbastanza di questa discussione. È ora che tu prenda la tua decisione: da che parte stai?}{}{7}{}{}
+{27}{Mettiamo fine all'esistenza di questo folle.}{}{5}{}{-4}{}
+{28}{È giunta l'ora della tua fine inevitabile, allora. Devo schierarmi con Kerghan.}{}{5}{}{-15}{rp 1068, fp}
+{29}{Traditore! Vi distruggerò entrambi!}{Traditore! Vi distruggerò entrambi!}{}{8}{}{}
+{30}{Allora morirete entrambi!}{Allora morirete entrambi!}{}{2}{}{}

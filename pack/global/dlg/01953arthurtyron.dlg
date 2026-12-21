@@ -1,0 +1,113 @@
+{1}{Cosa volete? Cosa ci fate qui? Lavorate per loro, non è vero?}{Cosa volete? Cosa ci fate qui? Lavorate per loro, non è vero?}{}{}{}{ }
+{2}{Lavorare per chi?}{}{5}{}{10}{lf3 1 }
+{3}{Ehm, sì, esatto.}{}{5}{}{100}{lf3 1 }
+{4}{Urgh?}{}{-4}{}{10}{lf3 1 }
+{9}{E:}{}{1}{}{0}{ }
+{10}{[Rimane in silenzio per un attimo, lanciando occhiate rapide da una parte all'altra, forse in cerca della migliore via di fuga.] Sapete bene chi. È finalmente giunto il giorno, eh? Arthur Tyron è diventato troppo pericoloso per essere lasciato in vita?}{[Rimane in silenzio per un attimo, lanciando occhiate rapide da una parte all'altra, forse in cerca della migliore via di fuga.] Sapete bene chi. È finalmente giunto il giorno, eh? Arthur Tyron è diventato troppo pericoloso per essere lasciato in vita?}{}{}{}{gf2605 1 }
+{11}{Siete Arthur Tyron? Mi manda de Cesare.}{}{5}{qa1155 1}{225}{ }
+{12}{Di cosa state parlando? Non riesco proprio a seguirvi.}{}{5}{qu1155 0}{20}{lf3 0 }
+{13}{Ufa. Gurg.}{}{-4}{}{20}{ }
+{14}{Esattamente. Spero che abbiate fatto pace con i vostri dèi.}{}{5}{}{130}{ }
+{20}{Non lo sapete davvero, vero? Se non siete uno di loro, cosa ci fate qui?}{Non lo sapete davvero, vero? Se non siete uno di loro, cosa ci fate qui?}{}{}{}{ }
+{21}{Sto semplicemente viaggiando, in cerca d'avventura.}{}{5}{}{0}{fl 221}
+{22}{Io cerca allentura... dentiera!}{}{-4}{}{30}{ }
+{28}{Io va via.}{}{-4}{}{0}{ }
+{29}{Nulla, sono solo di passaggio. Buongiorno.}{}{5}{}{0}{ }
+{30}{In cerca d'avventura, dite? [Abbassa la voce.] Se fate sul serio, ho un'avventura le cui ramificazioni potrebbero far cadere il governo di Tarant!}{In cerca d'avventura, dite? [Abbassa la voce.] Se fate sul serio, ho un'avventura le cui ramificazioni potrebbero far cadere il governo di Tarant!}{}{}{}{ }
+{34}{Urgh?}{}{-4}{ra-8}{40}{ }
+{35}{Urgh?}{}{-4}{ra8}{150}{ }
+{39}{E:}{}{-4}{}{0}{lf1 1 }
+{40}{[I suoi occhi guizzano di nuovo intorno, sospettosi.] Non vi siete mai chiesto da dove saltino fuori tutti questi mezzogre? Cento anni fa un mezzogre era una rarità, di solito il frutto di stupri e saccheggi. Ma le donne umane non sono... conformate per partorire un neonato delle dimensioni di un mezzogre.}{[I suoi occhi guizzano di nuovo intorno, sospettosi.] Non vi siete mai chiesto da dove saltino fuori tutti questi mezzogre? Cento anni fa un mezzogre era una rarità, di solito il frutto di stupri e saccheggi. Ma le donne umane non sono... conformate per partorire un neonato delle dimensioni di un mezzogre.}{}{}{}{ }
+{41}{È piuttosto strano, non ci avevo mai pensato prima.}{}{5}{}{50}{ }
+{42}{Cosa dire partorire?}{}{-4}{}{50}{ }
+{50}{[Si sporge verso di voi, con il volto teso dall'angoscia.] Li stanno allevando! Hanno ridotto in schiavitù delle donne e le costringono ad accoppiarsi con gli Ogre, ve lo giuro!}{[Si sporge verso di voi, con il volto teso dall'angoscia.] Li stanno allevando! Hanno ridotto in schiavitù delle donne e le costringono ad accoppiarsi con gli Ogre, ve lo giuro!}{}{}{}{ }
+{52}{Chi è? Chi sta facendo questo?}{}{5}{}{60}{ }
+{53}{Chi stare su cosa ora?}{}{-4}{}{60}{ }
+{60}{Gli gnomi! Gli gnomi del consiglio industriale di Tarant! Non avete mai notato che ogni gnomo sembra avere sempre almeno uno o due mezzogre al seguito? Li stanno allevando per farsi proteggere.}{Gli gnomi! Gli gnomi del consiglio industriale di Tarant! Non avete mai notato che ogni gnomo sembra avere sempre almeno uno o due mezzogre al seguito? Li stanno allevando per farsi proteggere.}{}{}{}{ }
+{61}{Come avete fatto a scoprire tutto questo?}{}{5}{}{70}{ }
+{62}{Cosa c'entra tutto questo con i teschi?}{}{5}{}{245}{ }
+{63}{[gorgoglio]}{}{-4}{}{80}{ }
+{70}{Oh, sono su questa pista da molto tempo, davvero. E ora che mi avete portato i teschi, sono pronto a stringere il cerchio e procurarmi le prove necessarie per smascherarli. È solo che... beh, non brillo certo per prestanza fisica. Ho bisogno di qualcuno di fidato che raccolga le prove al posto mio, perché non credo che sopravvivrei. Sarà senz'altro un'impresa piena di insidie!}{Oh, sono su questa pista da molto tempo, davvero. E ora che mi avete portato i teschi, sono pronto a stringere il cerchio e procurarmi le prove necessarie per smascherarli. È solo che... beh, non brillo certo per prestanza fisica. Ho bisogno di qualcuno di fidato che raccolga le prove al posto mio, perché non credo che sopravvivrei. Sarà senz'altro un'impresa piena di insidie!}{}{}{}{ }
+{71}{Cosa c'entra tutto questo con i teschi?}{}{5}{}{245}{ }
+{72}{Allora non mi interessa. Buona giornata.}{}{5}{}{0}{lf2 1 }
+{80}{Attraverso le mie ricerche, ho scoperto che il luogo più probabile per questo centro di allevamento è una piccola isola che ho battezzato "Isola dei Mezzogre", vicino a Thanatos. Dovreste trovare un modo per entrare nei loro laboratori e portarmi qualche prova che io possa usare per smascherarli davanti al mondo intero!}{Attraverso le mie ricerche, ho scoperto che il luogo più probabile per questo centro di allevamento è una piccola isola che ho battezzato "Isola dei Mezzogre", vicino a Thanatos. Dovreste trovare un modo per entrare nei loro laboratori e portarmi qualche prova che io possa usare per smascherarli davanti al mondo intero!}{}{}{}{qu1143 1 }
+{81}{Avete destato il mio interesse, lo farò.}{}{5}{}{90}{qu1143 2 }
+{82}{Quanto pagherete per il mio aiuto?}{}{5}{}{170}{ }
+{83}{già?}{}{-4}{}{90}{qu1143 2 }
+{84}{no.}{}{-4}{}{0}{ }
+{85}{Perché non lo fate fare a de Cesare?}{}{5}{}{275}{ }
+{89}{Tutta questa faccenda mi sembra un po' losca. Buongiorno, signore.}{}{5}{}{0}{ }
+{90}{Eccellente! Ecco, lasciate che segni sulla vostra mappa la posizione dell'isola. E non parlatene con nessuno, potrebbe essere... poco salutare, per voi e per me.}{Eccellente! Ecco, lasciate che segni sulla vostra mappa la posizione dell'isola. E non parlatene con nessuno, potrebbe essere... poco salutare, per voi e per me.}{}{}{}{mm45 }
+{91}{D'accordo. Tornerò con le prove.}{}{5}{}{0}{ }
+{100}{[Rimane in silenzio per un attimo, lanciando occhiate rapide da una parte all'altra, forse in cerca della migliore via di fuga.] Dunque è finalmente giunto il giorno, eh? Arthur Tyron è diventato troppo pericoloso per essere lasciato in vita?}{[Rimane in silenzio per un attimo, lanciando occhiate rapide da una parte all'altra, forse in cerca della migliore via di fuga.] Dunque è finalmente giunto il giorno, eh? Arthur Tyron è diventato troppo pericoloso per essere lasciato in vita?}{}{}{}{gf2605 1 }
+{101}{Cosa? No, io ehm, lavoro per i... i Panarii?}{}{5}{qu1155 0}{110}{ }
+{102}{Siete Arthur Tyron? Mi manda de Cesare.}{}{5}{qa1155 1}{225}{ }
+{103}{Esattamente.}{}{5}{}{130}{ }
+{110}{[Si rilassa un po'.] Cosa volete?}{[Si rilassa un po'.] Cosa volete?}{}{}{}{lf3 0 }
+{111}{Nulla, sono solo un monaco errante, in cerca d'avventura.}{}{5}{}{0}{fl 221}
+{112}{Sto, ehm, raccogliendo donazioni.}{}{5}{}{0}{fl 221}
+{120}{Ho scoperto un complotto le cui ramificazioni potrebbero far cadere il governo di Tarant! Ma avrò bisogno del vostro aiuto per portare a termine il mio lavoro...}{Ho scoperto un complotto le cui ramificazioni potrebbero far cadere il governo di Tarant! Ma avrò bisogno del vostro aiuto per portare a termine il mio lavoro...}{}{}{}{ }
+{121}{Davvero?}{}{5}{ra-8}{40}{ }
+{122}{Davvero?}{}{5}{ra8}{150}{ }
+{123}{Perché dovrebbe interessarmi?}{}{5}{}{180}{ }
+{130}{Se questo dev'essere il mio destino, così sia. Non sarò un gran guerriero, ma vi combatterò fino all'ultimo respiro!}{Se questo dev'essere il mio destino, così sia. Non sarò un gran guerriero, ma vi combatterò fino all'ultimo respiro!}{}{}{}{ }
+{131}{Mettiamo fine alle vostre pene, allora. È ora di morire.}{}{5}{}{0}{  co}
+{132}{Stavo solo scherzando con voi. Non sono qui per uccidervi, signore.}{}{5}{}{140}{ }
+{140}{[Vi fissa torvo per un istante, ma è visibilmente sollevato.] Non è affatto divertente. Cosa volete, se non siete qui per uccidermi?}{[Vi fissa torvo per un istante, ma è visibilmente sollevato.] Non è affatto divertente. Cosa volete, se non siete qui per uccidermi?}{}{}{}{ }
+{141}{Sto semplicemente viaggiando, in cerca d'avventura.}{}{5}{qu1155 0}{0}{lf3 0, fl 221}
+{142}{Vi stavo cercando, per portarvi questi teschi.}{}{5}{qa1155 1, in5629}{235}{ }
+{143}{Dovevo consegnarvi dei teschi.}{}{5}{}{0}{lf10 1, fl 222}
+{148}{}{}{}{}{}{ }
+{149}{Nulla, sono solo di passaggio. Buongiorno.}{}{5}{}{0}{lf3 0 }
+{150}{[I suoi occhi guizzano di nuovo intorno, sospettosi.] Voi siete un mezzogre, non vi siete mai chiesto perché non avete mai conosciuto i vostri genitori? Cento anni fa un mezzogre era una rarità, di solito il frutto di stupri e saccheggi. Ma le donne umane non sono... conformate per partorire un neonato delle dimensioni di un mezzogre.}{[I suoi occhi guizzano di nuovo intorno, sospettosi.] Voi siete un mezzogre, non vi siete mai chiesto perché non avete mai conosciuto i vostri genitori? Cento anni fa un mezzogre era una rarità, di solito il frutto di stupri e saccheggi. Ma le donne umane non sono... conformate per partorire un neonato delle dimensioni di un mezzogre.}{}{}{}{ }
+{151}{Ho conosciuto i miei genitori, e non sono frutto di uno stupro, signore!}{}{5}{gf2353 1}{160}{ }
+{152}{Sì, mi è sempre sembrato strano.}{}{5}{gf2353 0}{50}{ }
+{153}{Ma io conosce mamma e pappà.}{}{-4}{gf2353 1}{160}{ }
+{154}{Cosa dire partorire?}{}{-4}{gf2353 0}{50}{ }
+{160}{Oh... beh, la maggior parte della vostra gente non li ha conosciuti. [Si sporge verso di voi, con il volto teso dall'angoscia.] Stanno allevando la vostra razza, signore! Hanno ridotto in schiavitù donne umane e le costringono ad accoppiarsi con gli Ogre, ve lo giuro!}{Oh... beh, la maggior parte della vostra gente non li ha conosciuti. [Si sporge verso di voi, con il volto teso dall'angoscia.] Stanno allevando la vostra razza, signora! Hanno ridotto in schiavitù donne umane e le costringono ad accoppiarsi con gli Ogre, ve lo giuro!}{}{}{}{ }
+{162}{Chi è? Chi sta facendo questo?}{}{5}{}{60}{ }
+{163}{Chi stare su cosa ora?}{}{-4}{}{60}{ }
+{170}{La ricompensa per un incarico di questa portata non ha prezzo! Sapere di aver sventato le malvagie macchinazioni di un governo corrotto basta a dare un senso alla propria vita! Pensate all'ebbrezza di tutto ciò!}{La ricompensa per un incarico di questa portata non ha prezzo! Sapere di aver sventato le malvagie macchinazioni di un governo corrotto basta a dare un senso alla propria vita! Pensate all'ebbrezza di tutto ciò!}{}{}{}{ }
+{171}{Avete destato il mio interesse, lo farò.}{}{5}{}{90}{qu1143 2 }
+{172}{Perché non lo fate fare a de Cesare?}{}{5}{}{275}{ }
+{179}{La mia vita vale molto più di così. Buongiorno.}{}{5}{}{0}{ }
+{180}{Non vi importa nulla della libertà personale della gente? Dello stato di diritto? Della responsabilità di un governo verso il proprio popolo?}{Non vi importa nulla della libertà personale della gente? Dello stato di diritto? Della responsabilità di un governo verso il proprio popolo?}{}{}{}{ }
+{181}{Quindi state compiendo l'opera dei giusti, eh?}{}{5}{ra-8}{40}{ }
+{182}{Non particolarmente. Scelgo i miei incarichi in base al denaro che mi fruttano.}{}{5}{}{190}{ }
+{183}{Quindi state compiendo l'opera dei giusti, eh?}{}{5}{ra8}{150}{ }
+{189}{No, affatto. Buona giornata.}{}{5}{}{0}{lf1 1 }
+{190}{Oh, capisco, un mercenario. Ebbene, questo non vi porterà una ricompensa tangibile, ma potrebbe darvi la fama. La fama di chi ha rovesciato un governo! Questo dovrebbe valere qualche moneta sul libero mercato.}{Oh, capisco, un mercenario. Ebbene, questo non vi porterà una ricompensa tangibile, ma potrebbe darvi la fama. La fama di chi ha rovesciato un governo! Questo dovrebbe valere qualche moneta sul libero mercato.}{}{}{}{ }
+{192}{Va bene, ditemi cosa avete scoperto.}{}{5}{ra-8}{40}{ }
+{193}{Va bene, ditemi cosa avete scoperto.}{}{5}{ra8}{150}{ }
+{199}{Preferisco avere garanzie di pagamento per il mio lavoro. Buongiorno.}{}{5}{}{0}{lf1 1 }
+{200}{Ch... che c'è? Perché siete qui di nuovo?}{Ch... che c'è? Perché siete qui di nuovo?}{}{}{}{ }
+{201}{Eccomi di ritorno per saperne di più su questa vostra impresa.}{}{5}{lf1 1, ra-8}{40}{ }
+{202}{Cosa dovrei fare se decidessi di aiutarvi?}{}{5}{lf2 1}{80}{ }
+{203}{Ho deciso di accettare la vostra "offerta di lavoro".}{}{5}{qu1143 1}{90}{qu1143 2 }
+{204}{Non sono ancora riuscito a raggiungere l'Isola dei Mezzogre.}{}{5}{qu1143 2}{0}{fl 211}
+{205}{Eccomi di ritorno per saperne di più su questa vostra impresa.}{}{5}{lf1 1, ra8}{150}{ }
+{206}{Uga.}{}{-4}{qu1143 0}{30}{ }
+{207}{Io vuole avventuura.}{}{-4}{qu1143 1}{90}{qu1143 2 }
+{208}{Uga.}{}{-4}{qu1143 2}{0}{fl 211}
+{210}{E:}{}{1}{}{0}{ }
+{211}{Cosa state aspettando? Proprio ora si stanno avvicinando sempre di più al mio nascondiglio! Siamo in pericolo imminente di essere scoperti! Dovete fare in fretta!}{Cosa state aspettando? Proprio ora si stanno avvicinando sempre di più al mio nascondiglio! Siamo in pericolo imminente di essere scoperti! Dovete fare in fretta!}{}{}{}{ }
+{221}{Beh, qui non ne troverete. Preferisco, ehm, restare per conto mio. Buongiorno.}{Beh, qui non ne troverete. Preferisco, ehm, restare per conto mio. Buongiorno.}{}{}{}{ }
+{222}{Cosa? Avevate i teschi e ve li siete lasciati sfuggire? Vi prego, recuperateli e portateli qui il più in fretta possibile!}{Cosa? Avevate i teschi e ve li siete lasciati sfuggire? Vi prego, recuperateli e portateli qui il più in fretta possibile!}{}{}{}{ }
+{225}{[Vi afferra.] I teschi! Avete portato i teschi?}{[Vi afferra.] I teschi! Avete portato i teschi?}{}{}{}{ }
+{226}{Sì, eccoli qui.}{}{5}{in5629}{235}{ }
+{227}{Non li ho con me.}{}{5}{ni5629}{0}{lf10 1, fl 222}
+{235}{[Li esamina con un'eccitazione a stento contenuta.] Sì, sì! Ora ogni tassello va al suo posto.}{[Li esamina con un'eccitazione a stento contenuta.] Sì, sì! Ora ogni tassello va al suo posto.}{}{}{}{in-5629, qu1155 4 }
+{236}{Cosa lo è?}{}{5}{}{120}{ }
+{245}{I gemelli siamesi erano il risultato dei loro primi perversi esperimenti di incrocio! Cercarono di incrociare elfi e orchi per creare una stirpe di maghi estremamente forti e resistenti da poter poi controllare. Questo accadeva prima che fosse chiaro che la tecnologia avrebbe un giorno dominato Arcanum, ovviamente.}{I gemelli siamesi erano il risultato dei loro primi perversi esperimenti di incrocio! Cercarono di incrociare elfi e orchi per creare una stirpe di maghi estremamente forti e resistenti da poter poi controllare. Questo accadeva prima che fosse chiaro che la tecnologia avrebbe un giorno dominato Arcanum, ovviamente.}{}{}{}{ }
+{246}{E dunque, cos'è successo?}{}{5}{}{255}{ }
+{255}{I gemelli furono l'unica prole vitale nata da quegli esperimenti. Avrebbero dovuto essere soppressi, ma scomparvero dal laboratorio prima che l'esecuzione potesse aver luogo. Ricomparvero nell'alta società circa vent'anni dopo. Crediamo che debbano essere stati sotto la protezione di un nostro potente alleato nel consiglio per essere sopravvissuti tanto a lungo.}{I gemelli furono l'unica prole vitale nata da quegli esperimenti. Avrebbero dovuto essere soppressi, ma scomparvero dal laboratorio prima che l'esecuzione potesse aver luogo. Ricomparvero nell'alta società circa vent'anni dopo. Crediamo che debbano essere stati sotto la protezione di un nostro potente alleato nel consiglio per essere sopravvissuti tanto a lungo.}{}{}{}{ }
+{256}{Potrei forse aiutarvi. Cosa dovrei fare?}{}{5}{}{80}{ }
+{257}{Chi è questo vostro alleato nel consiglio?}{}{5}{}{265}{ }
+{265}{Nessuno lo sa. In passato ho comunicato con lui tramite messaggi in codice sui giornali e altri mezzi clandestini.}{Nessuno lo sa. In passato ho comunicato con lui tramite messaggi in codice sui giornali e altri mezzi clandestini.}{}{}{}{ }
+{266}{Potrei forse aiutarvi. Cosa dovrei fare?}{}{5}{}{80}{ }
+{275}{Sir M. de Cesare è morto.}{Sir M. de Cesare è morto.}{}{}{}{gf2601 1 }
+{276}{Beh, allora immagino di non avere scelta, vero?}{}{5}{}{90}{qu1143 2 }
+{289}{Beh, io preferisco restare vivo. Arrivederci.}{}{5}{}{0}{ }
+{295}{Allora, avete portato i teschi?}{Allora, avete portato i teschi?}{}{}{}{ }
+{296}{Sì, eccoli qui.}{}{5}{in5629}{235}{lf10 0, gf2601 1 }
+{297}{Non li ho con me.}{}{5}{ni5629}{0}{fl 292}

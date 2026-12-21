@@ -1,0 +1,33 @@
+{1}{Psst... Ehi... vieni qui... ho una cosina per te.}{Psst... Ehi signora... vieni qui... ho una cosina per te.}{}{}{}{}
+{2}{Sì? Che c'è?}{}{5}{}{5}{}
+{3}{E:}{}{1}{}{-4}{lf 15 1}
+{4}{Che tu voi?}{}{-4}{}{5}{}
+{5}{L'Underground ha un lavoro per te. Sei disponibile?}{L'Underground ha un lavoro per te. Sei disponibile?}{}{}{}{}
+{6}{Lo sono. Cosa vuoi che faccia?}{}{5}{}{18}{}
+{7}{Underground?}{}{5}{}{12}{}
+{8}{No. Non lo sono.}{}{5}{}{-4}{lf 15 1, fl 23}
+{9}{No. Io non posso fa' adesso.}{}{-4}{}{-4}{lf 15 1, fl 23}
+{10}{Sì. Io sono. Che vuoi che faccio?}{}{-4}{}{18}{}
+{11}{Un'erground?}{}{-4}{}{12}{}
+{12}{..."Ladri"...}{..."Ladri"...}{}{}{}{}
+{13}{Oh! Scusa... Non stavo pensando. Cosa vuoi che faccia?}{}{5}{}{18}{}
+{14}{Non sono sicuro di seguirti...}{}{5}{}{-4}{lf 15 1, fl 17}
+{15}{Oh sì! ...Che voi che io faccio?}{}{-4}{}{18}{}
+{16}{Uh... Cosa?}{}{-4}{}{-4}{lf 15 1, fl 17}
+{17}{Uh... Non importa. Addio.}{Uh... Non importa. Addio.}{}{}{}{}
+{18}{L'Underground ha messo le mani su un mucchio di gioielli. Sono davvero speciali. Tagliati in un modo che fa impazzire i tecnologi. Il colpo è andato un po' a monte... e sono una merce "scottante". Chiediamo il tuo aiuto affinché non passino attraverso i canali ufficiali... Vuoi consegnarli tu?}{L'Underground ha messo le mani su un mucchio di gioielli. Sono davvero speciali. Tagliati in un modo che fa impazzire i tecnologi. Il colpo è andato un po' a monte... e sono una merce "scottante". Chiediamo il tuo aiuto affinché non passino attraverso i canali ufficiali... Vuoi consegnarli tu?}{}{}{}{qu1124 1}
+{19}{Sì.}{}{5}{}{24}{}
+{20}{Mi dispiace, devo rifiutare.}{}{5}{}{-4}{lf 15 1, fl 23}
+{21}{Sì. Lo faccio.}{}{-4}{}{24}{}
+{22}{No. Io non posso fa' adesso.}{}{-4}{}{-4}{lf 15 1, fl 23}
+{23}{La tua mancanza di lealtà è stata notata. [si guarda intorno con sospetto] Addio.}{La tua mancanza di lealtà è stata notata. [si guarda intorno con sospetto] Addio.}{}{}{}{}
+{24}{Ecco. Porta questa borsa ad Adam Maxwell. Vive a Caladon.}{Ecco. Porta questa borsa ad Adam Maxwell. Vive a Caladon.}{}{}{}{in -5666, qu1124 2}
+{25}{Puoi contare su di me.}{}{5}{}{-4}{lf 15 1, fl 29}
+{26}{Uh... A Caladon?}{}{5}{}{-4}{lf 15 1, fl 29}
+{27}{Va bene. Lo prendo.}{}{-4}{}{-4}{lf 15 1, fl 29}
+{28}{Uh... Come la trovo?}{}{-4}{}{-4}{lf 15 1, fl 29}
+{29}{Vattene a Caladon. Lo troverai. Devo filarmela. Non vorrai farti vedere con me. Addio.}{Vattene a Caladon. Lo troverai. Devo filarmela. Non vorrai farti vedere con me. Addio.}{}{}{}{}
+{30}{Mantieni la calma, compare! Comportati normalmente! Smetti di darmi fastidio!}{Mantieni la calma, compare! Comportati normalmente! Smetti di darmi fastidio!}{}{}{}{}
+{31}{}{}{}{}{}{}
+{32}{}{}{}{}{}{}
+{33}{}{}{}{}{}{}

@@ -1,0 +1,149 @@
+{1}{G:}{G:}{}{}{}{lf 15 0 , lf 14 0}
+{2}{Salve, signore.  Posso chiederle il suo nome e la sua carica?}{}{5}{lf1 0, re 41}{48}{}
+{3}{Posso disturbarla per un istante, Daniel?}{}{5}{lf1 1, re 41}{97}{}
+{4}{Signore!  Ritengo che tale insulto sia stato proferito senza alcuna provocazione da parte mia.}{}{5}{lf1 0, re -40}{17}{}
+{5}{Le chiedo perdono se in qualche modo l'ho offesa, Daniel.}{}{5}{lf1 1, re -40}{17}{}
+{6}{Tenterò di attraversare il suo labirinto di trappole.}{}{5}{qu1099 1}{89}{}
+{7}{Non ho ancora completato il labirinto nel suo seminterrato come da lei richiesto.}{}{5}{qu1099 2}{110}{}
+{8}{Sono sopravvissuto al suo labirinto di trappole e desidero il mio rango di Maestro!}{}{5}{qu1099 3}{133}{}
+{9}{Tu chi sei?}{}{-4}{lf1 0, re 41}{17}{}
+{10}{Uh, oh, @pcname@ fatto male?}{}{-4}{lf1 0, re -40}{17}{}
+{11}{Io kiede koza, Danyell?}{}{-4}{lf1 1, re 41}{97}{}
+{12}{Io zpiaciuto, Danyell.  Io no voleva fare arrabbiare.}{}{-4}{lf1 1, re -40}{17}{}
+{13}{Io vuole andare dentro labirinto.}{}{-4}{qu1099 1}{89}{}
+{14}{Io ancora no pazzato labirinto, Danyell.}{}{-4}{qu1099 2}{110}{}
+{15}{Io pazzato labirinto, Danyell!}{}{-4}{qu1099 3}{133}{}
+{16}{E:}{}{1}{}{0}{}
+{17}{Sono un uomo molto impegnato.  Non ho tempo per futili interruzioni!}{Sono un uomo molto impegnato.  Non ho tempo per futili interruzioni!}{}{}{}{}
+{18}{Ma ho solo una o due domande da porle.  Farò in fretta.}{}{5}{lf1 0}{42}{re +5}
+{19}{La prego, buon signore, le chiedo soltanto un attimo del suo tempo.}{}{5}{lf1 0}{42}{re+15}
+{20}{Mi rendo conto di quanto sia impegnato, e sarò breve, Daniel.}{}{5}{lf1 1}{42}{re +5}
+{21}{Capisco come il tempo possa avere importanza con un'esistenza tanto breve e insignificante.}{}{5}{ra -1, ra -7, ra -8, ra -11}{28}{re -5}
+{22}{A me sembra che lei sia qui fermo senza fare assolutamente nulla!}{}{5}{ra 1, ra 7, ra 8, ra 11}{28}{re-10}
+{23}{Uh... koza?}{}{-4}{}{38}{re +2}
+{24}{Zì!  Tempo!  Tu rizponde a me!}{}{-4}{}{28}{re -2}
+{25}{Io fatto male?  Io zpiaciuto.  Uh...  Io kiede koza?}{}{-4}{lf1 0}{42}{}
+{26}{Io za tu okupato, Danyell.  Io kiede koza veloce?}{}{-4}{lf1 1}{42}{}
+{27}{E:}{}{1}{}{0}{}
+{28}{Farebbe bene a tenere a freno la lingua quando si rivolge a me!  La sua salute futura potrebbe dipenderne.}{Farebbe bene a tenere a freno la lingua quando si rivolge a me!  La sua salute futura potrebbe dipenderne.}{}{}{}{}
+{29}{Non intendevo offendervi. Le mie scuse per il malinteso.}{}{5}{lf1 0}{42}{re +5}
+{30}{Chiedo scusa per la mia mancanza di maniere, Daniel.  Vuole rispondermi?}{}{5}{lf1 1}{42}{re +10}
+{31}{Una minaccia!?!  Ne ho abbastanza del tuo atteggiamento, feccia umana!}{}{5}{ra -1}{}{co, fl 41}
+{32}{La tua mancanza di buone maniere ti è appena costata la vita, "sciocco".}{}{5}{ra 1}{}{co, fl 41}
+{33}{Io zpiaciuto.  Io no voleva fare arrabbiare.  Uh... Io kiede koza?}{}{-4}{lf1 0}{42}{re +5}
+{34}{Io zpiaciuto, Danyell.  Io no voleva fare arrabbiare.}{}{-4}{lf1 1}{42}{re +10}
+{35}{Tu no fa male mia lingua....  Io fa male a te!}{}{-4}{}{}{co, fl 41}
+{36}{Uh... koza?}{}{-4}{}{38}{re -5}
+{37}{E:}{}{1}{}{0}{}
+{38}{E io sono assolutamente certo di non avere tempo da perdere con un povero scemo.  Sparisca dalla mia vista!}{E io sono assolutamente certo di non avere tempo da perdere con un povero scemo.  Sparisca dalla mia vista!}{}{}{}{}
+{39}{Uomo molto kattivo.  Ora di dolore...}{}{-4}{}{}{co, fl 41}
+{40}{E:}{}{1}{}{0}{}
+{41}{[sospiro...]  Certi individui devono proprio imparare con le cattive...}{[sospiro...]  Certi individui devono proprio imparare con le cattive...}{}{}{}{}
+{42}{Ebbene, è certamente tenace, questo glielo concedo.  Perché insiste a interrompermi?}{Ebbene, è certamente tenace, questo glielo concedo.  Perché insiste a interrompermi?}{}{}{}{}
+{43}{Ho soltanto una o due domande.  Innanzitutto, posso chiederle il suo nome?}{}{5}{lf1 0}{48}{re +2}
+{44}{La ringrazio, Daniel.  Avrei una o due domande, se permette.}{}{5}{lf1 1}{97}{}
+{45}{Uh... kome tu kiama?}{}{-4}{lf1 0}{48}{re +2}
+{46}{Grazzie Danyell.  Io zolo vuole kiedere koza.}{}{-4}{lf1 1}{97}{}
+{47}{E:}{}{1}{}{0}{}
+{48}{È abbastanza semplice.  Sono Daniel McPherson, Maestro nell'innescare e disinnescare trappole.  Forse ha sentito parlare della mia leggendaria reputazione?}{È abbastanza semplice.  Sono Daniel McPherson, Maestro nell'innescare e disinnescare trappole.  Forse ha sentito parlare della mia leggendaria reputazione?}{}{}{}{lf1 1}
+{49}{Ehm..... ma certo...  Di cosa si occupa qui?}{}{5}{}{56}{re -2}
+{50}{Ah, sì.  La sua abilità è leggendaria.  Di cosa si occupa qui a Caladon?}{}{5}{}{56}{re +5}
+{51}{È un piacere conoscerla, Maestro Daniel.  Posso chiederle altro?}{}{5}{}{97}{}
+{52}{Vediamo se la tua abilità con un'arma vale qualcosa!}{}{5}{}{}{re -10, co, fl 41}
+{53}{Uh...  già.  Uh... Ke tu fa kui, Danyell?}{}{-4}{}{56}{}
+{54}{Oh.  Kuesto buona koza.  Io kiede ancora?}{}{-4}{}{97}{}
+{55}{E:}{}{1}{}{0}{}
+{56}{Possiedo e dirigo la più grande agenzia di sicurezza del regno.  Persino il palazzo reale ha un contratto con me.  Forse ha sentito parlare del famigerato J.T. Morgan, la cui maestria consiste nello scassinare serrature?  Ebbene, fu proprio una delle mie trappole a permetterne la cattura quando tentò di introdursi illegalmente a palazzo diversi mesi fa.  Sono il migliore nel settore.}{Possiedo e dirigo la più grande agenzia di sicurezza del regno.  Persino il palazzo reale ha un contratto con me.  Forse ha sentito parlare del famigerato J.T. Morgan, la cui maestria consiste nello scassinare serrature?  Ebbene, fu proprio una delle mie trappole a permetterne la cattura quando tentò di introdursi illegalmente a palazzo diversi mesi fa.  Sono il migliore nel settore.}{}{}{}{lf2 1}
+{57}{Notevole.  Deve essere un grande onore essere così richiesto.}{}{5}{}{64}{re +2}
+{58}{Come ha acquisito una tale maestria con le trappole?}{}{5}{}{68}{}
+{59}{Il suo talento è davvero impressionante.  Avrei un'altra domanda...}{}{5}{}{97}{}
+{60}{Difenditi..... pomposo oppressore di ladri!}{}{5}{}{}{co, fl 41}
+{61}{Uau.  Kome tu diventato kozì bravo?}{}{-4}{}{68}{}
+{62}{Buona coza.  Io kiede altro?}{}{-4}{}{97}{}
+{63}{E:}{}{1}{}{0}{}
+{64}{Sì, ed è mia responsabilità garantire che restiamo i migliori.  Essendo Maestro nell'innesco e nel disinnesco delle trappole, sono in grado di addestrare il nostro personale a tecniche di cui la concorrenza non ha alcuna nozione.}{Sì, ed è mia responsabilità garantire che restiamo i migliori.  Essendo Maestro nell'innesco e nel disinnesco delle trappole, sono in grado di addestrare il nostro personale a tecniche di cui la concorrenza non ha alcuna nozione.}{}{}{}{}
+{65}{Immagino.  Come ha raggiunto una simile specializzazione?}{}{5}{}{68}{}
+{66}{K:}{}{5}{}{97}{}
+{67}{E:}{}{1}{}{0}{}
+{68}{In gioventù ero un vero birbante.  Sgattaiolavo sempre in giro, intrufolandomi in luoghi dove non sarei dovuto andare.  Non rubavo mai nulla, in verità: mi godevo il brivido di accedere a una zona proibita.  È così che ho acquisito le conoscenze per aggirare ogni genere di trappola.  Conosco segreti che la maggior parte degli esperti non ha mai nemmeno sognato.}{In gioventù ero un vero birbante.  Sgattaiolavo sempre in giro, intrufolandomi in luoghi dove non sarei dovuto andare.  Non rubavo mai nulla, in verità: mi godevo il brivido di accedere a una zona proibita.  È così che ho acquisito le conoscenze per aggirare ogni genere di trappola.  Conosco segreti che la maggior parte degli esperti non ha mai nemmeno sognato.}{}{}{}{}
+{69}{Come fa a mantenersi in perfetta forma, ora che non è più giovanissimo?}{}{5}{}{73}{}
+{70}{Come si tiene aggiornato sulle nuove invenzioni?}{}{5}{}{73}{}
+{71}{Come tu fa reztare il migliore, Danyell?}{}{-4}{}{73}{}
+{72}{E:}{}{1}{}{0}{}
+{73}{Per mantenermi in condizioni ottimali e assicurarmi che i miei servigi restino richiesti, ho costruito un labirinto di trappole nel seminterrato proprio sotto casa mia.  È davvero ingegnoso, a dire il vero.  Per renderlo eccezionalmente impegnativo, l'ho riempito di ogni trappola tecnologica disponibile sul mercato, più alcune mie diaboliche invenzioni.}{Per mantenermi in condizioni ottimali e assicurarmi che i miei servigi restino richiesti, ho costruito un labirinto di trappole nel seminterrato proprio sotto casa mia.  È davvero ingegnoso, a dire il vero.  Per renderlo eccezionalmente impegnativo, l'ho riempito di ogni trappola tecnologica disponibile sul mercato, più alcune mie diaboliche invenzioni.}{}{}{}{lf3 1}
+{74}{Sono certo che il suo labirinto sia di grande aiuto per addestrare il suo personale.}{}{5}{}{79}{}
+{75}{Sembra alquanto pericoloso.  Lo utilizza per l'addestramento?}{}{5}{}{79}{}
+{76}{Oh.  Zembra pericoloso.  Tu addetra gente lì?}{}{-4}{}{79}{}
+{77}{K:}{}{1}{}{97}{}
+{78}{E:}{}{1}{}{0}{}
+{79}{Di solito non lo uso per l'addestramento perché non vi ho installato alcun meccanismo di sicurezza.  È un esercizio davvero mortale.  Anche se devo ammettere che mi ha certamente mantenuto in forma smagliante.}{Di solito non lo uso per l'addestramento perché non vi ho installato alcun meccanismo di sicurezza.  È un esercizio davvero mortale.  Anche se devo ammettere che mi ha certamente mantenuto in forma smagliante.}{}{}{}{}
+{80}{Capisco.  Che cosa richiederebbe per addestrarmi come Maestro?}{}{5}{tr15 2, tr15 -2}{84}{re +2}
+{81}{Tu addetra me a ezere Maetro?}{}{-4}{tr15 2, tr15 -2}{84}{re +2}
+{82}{K:}{}{1}{}{97}{}
+{83}{E:}{}{1}{}{0}{}
+{84}{Ebbene, vedo che ha già raggiunto il grado di Esperto.  Se desidera diventare Maestro nell'innescare e disinnescare trappole, la addestrerò.  Tuttavia, come ho già detto, al momento sono incredibilmente occupato con il palazzo e i suoi nuovi requisiti di sicurezza.  Di norma la metterei alla prova di persona, ma per via dei miei impegni sono costretto a proporle un'alternativa.}{Ebbene, vedo che ha già raggiunto il grado di Esperto.  Se desidera diventare Maestro nell'innescare e disinnescare trappole, la addestrerò.  Tuttavia, come ho già detto, al momento sono incredibilmente occupato con il palazzo e i suoi nuovi requisiti di sicurezza.  Di norma la metterei alla prova di persona, ma per via dei miei impegni sono costretto a proporle un'alternativa.}{}{}{}{}
+{85}{Rispetto i suoi impegni.  Qual è la sua alternativa?}{}{5}{}{89}{re +2}
+{86}{In quanto Maestro, credo che la sua priorità dovrebbe essere assistere gli allievi!}{}{5}{}{89}{re -5}
+{87}{Koza io fatto?}{}{-4}{}{89}{}
+{88}{E:}{}{1}{}{0}{}
+{89}{Se riuscirà ad attraversare con successo l'intero labirinto di trappole che ho creato nel mio seminterrato, le concederò il rango di Maestro.  Ma sia consapevole dei pericoli di questa impresa e del rischio per la sua vita, qualora decidesse di accettarla.}{Se riuscirà ad attraversare con successo l'intero labirinto di trappole che ho creato nel mio seminterrato, le concederò il rango di Maestro.  Ma sia consapevole dei pericoli di questa impresa e del rischio per la sua vita, qualora decidesse di accettarla.}{}{}{}{qu1099 1}
+{90}{Vi prego di lasciarmi riflettere ancora un po'...}{}{5}{}{0}{}
+{91}{Voglio accettare la sfida.}{}{5}{sk15 -17, tr15 2, tr15 -2}{145}{}
+{92}{Mi sento all'altezza della sfida; procediamo pure.}{}{5}{sk15 18, tr15 2, tr15 -2}{140}{qu1099 2}
+{93}{Io ci penza prima, Danyell.}{}{-4}{}{0}{}
+{94}{Va bene.  Io fa.}{}{-4}{sk15 -17, tr15 2, tr15 -2}{145}{}
+{95}{Va bene.  Io fa.}{}{-4}{sk15 18, tr15 2, tr15 -2}{140}{qu1099 2}
+{96}{E:}{}{1}{}{0}{}
+{97}{[sospiro]  Di cosa ha bisogno?  E per favore, faccia in fretta.}{[sospiro]  Di cosa ha bisogno?  E per favore, faccia in fretta.}{}{}{}{}
+{98}{C:}{}{1}{}{97}{}
+{99}{Qual è la vostra posizione qui?}{}{5}{qb 1099 2, lf 14 0}{56}{lf 14 1}
+{100}{Vorrei diventare Maestro nell'innescare e disinnescare trappole.}{}{5}{sk15 -17, tr15 2, tr15 -2, lf 15 0, qb 1099 1,lf1 1}{113}{re +5, lf 15 1}
+{101}{Vorrei diventare Maestro nell'innescare e disinnescare trappole.}{}{5}{ tr15 1, tr 15 -1, lf 15 0, qb 1099 1, lf 1 1}{128}{lf 15 1}
+{102}{Vorrei diventare Maestro nell'innescare e disinnescare trappole.}{}{5}{sk15 18, tr15 2, tr15 -2, lf 15 0, qb 1099 1, lf 1 1}{84}{lf 15 1}
+{103}{Volevo semplicemente ringraziarla ancora per avermi addestrato.}{}{5}{tr15 3, re -80, lf 1 1}{0}{re +2}
+{104}{Ke tu fa kui?}{}{-4}{qb 1099 2, lf 14 0}{56}{lf 14 1}
+{105}{Io vuole ezere Maetro metti e togli trappole.}{}{-4}{sk15 -17, tr15 2, tr15 -2, lf 15 0, qb 1099 1,lf1 1}{113}{re +5, lf 15 1}
+{106}{Io vuole ezere Maetro metti e togli trappole.}{}{-4}{ tr15 1, tr 15 -1, lf 15 0, qb 1099 1, lf 1 1}{128}{lf 15 1}
+{107}{Io vuole ezere Maetro metti e togli trappole.}{}{-4}{sk15 18, tr15 2, tr15 -2, lf 15 0, qb 1099 1, lf 1 1}{84}{lf 15 1}
+{108}{Io vuole dire grazzie ankora per addetramento, Danyell.}{}{-4}{tr15 3, re -80, lf 1 1}{0}{re +2}
+{109}{E:}{}{1}{}{0}{}
+{110}{La prego di non disturbarmi finché non avrà completato il labirinto.  Come le ho già detto, il palazzo richiede tutta la mia attenzione!}{La prego di non disturbarmi finché non avrà completato il labirinto.  Come le ho già detto, il palazzo richiede tutta la mia attenzione!}{}{}{}{}
+{111}{K:}{}{1}{}{97}{}
+{112}{E:}{}{1}{}{0}{}
+{113}{Sono, naturalmente, del tutto in grado di addestrarla.  Tuttavia, al momento sono assai impegnato a portare a termine il mio incarico per il palazzo.}{Sono, naturalmente, del tutto in grado di addestrarla.  Tuttavia, al momento sono assai impegnato a portare a termine il mio incarico per il palazzo.}{}{}{}{}
+{114}{Lei è l'unico a possedere una tale abilità.  Vuole per favore addestrarmi?}{}{5}{}{145}{re +2}
+{115}{Niente tempo per addestrarmi?!  Temo che le sue priorità siano mal riposte!}{}{5}{}{121}{re -5}
+{116}{Peffavore?  Zolo tu può addetrare me, Danyell...}{}{-4}{}{145}{re +2}
+{117}{Niente tempo?  Kuesto no buono!  Tu addetra me adezzo, Danyell!}{}{-4}{}{121}{re -5}
+{118}{K:}{}{1}{}{97}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Se è la morte che desiderate, sia così.... Stolto.}{Se è la morte che desiderate, sia così.... Stolto.}{}{}{}{}
+{121}{Il suo atteggiamento lascia molto a desiderare.  Farebbe meglio a ripensare alle sue parole, o ne affronterà le conseguenze!}{Il suo atteggiamento lascia molto a desiderare.  Farebbe meglio a ripensare alle sue parole, o ne affronterà le conseguenze!}{}{}{}{}
+{122}{Chiedo scusa.  Ho oltrepassato il segno.  La prego di perdonarmi.}{}{5}{}{89}{re +5}
+{123}{K:}{}{1}{}{97}{}
+{124}{Affronta queste conseguenze!}{}{5}{}{}{co, fl 120}
+{125}{Io zpiaciuto...  io zolo arrabbiato un po'.  Io buono adezzo...}{}{-4}{}{89}{re +5}
+{126}{Bekkati kuesto, kattivone!}{}{-4}{}{}{co, fl 120}
+{127}{E:}{}{1}{}{0}{re -2}
+{128}{Ammiro il suo desiderio di apprendere.  Tuttavia, prima che io possa insegnarle alcunché, deve innanzitutto diventare Esperto nel nostro campo, @pcname@.}{Ammiro il suo desiderio di apprendere.  Tuttavia, prima che io possa insegnarle alcunché, deve innanzitutto diventare Esperto nel nostro campo, @pcname@.}{}{}{}{}
+{129}{K:}{}{1}{}{97}{}
+{130}{Cercherò addestramento e poi tornerò.  Arrivederci, Daniel.}{}{5}{}{0}{}
+{131}{Io fa addetramento poi torna.  Ciao-ciao Danyell.}{}{-4}{}{0}{}
+{132}{E:}{}{1}{}{0}{}
+{133}{Un lavoro ammirevole!  Sono lieto di constatare che fosse all'altezza della sfida.  Oltre a conferirle il rango di Maestro nell'innescare e disinnescare trappole, mi consenta di donarle questi rari occhiali da fabbricante di trappole.  Un piccolo omaggio per il suo duro lavoro.  È stato un piacere, ma ora devo tornare ai miei doveri, @pcname@.}{Un lavoro ammirevole!  Sono lieto di constatare che fosse all'altezza della sfida.  Oltre a conferirle il rango di Maestro nell'innescare e disinnescare trappole, mi consenta di donarle questi rari occhiali da fabbricante di trappole.  Un piccolo omaggio per il suo duro lavoro.  È stato un piacere, ma ora devo tornare ai miei doveri, @pcname@.}{}{}{}{qu1099 4, tr15 3, in -2815, rq2174}
+{134}{La ringrazio, Daniel.}{}{5}{}{0}{}
+{135}{Il suo labirinto è stato davvero una bella sfida.  La ringrazio.}{}{5}{}{0}{re +5}
+{136}{Credo che debba esserci un solo Maestro...    IO!}{}{5}{}{}{co, fl 120}
+{137}{Grazzie Danyell.}{}{-4}{}{0}{}
+{138}{Io penza zolo uno Maetro... IO!}{}{-4}{}{}{co, fl 120}
+{139}{E:}{}{1}{}{0}{}
+{140}{Si accede al labirinto attraverso la botola vicino alla mia libreria; ecco la chiave.  Quando avrà completato il labirinto, la porta d'uscita la ricondurrà proprio in questa stanza, e allora le conferirò il rango di Maestro.  Le auguro buona fortuna, @pcname@.}{Si accede al labirinto attraverso la botola vicino alla mia libreria.  Quando avrà completato il labirinto, la porta d'uscita la ricondurrà proprio in questa stanza, e allora le conferirò il rango di Maestro.  Le auguro buona fortuna, @pcname@.}{}{}{}{lf 5 1, in -4426}
+{141}{Tornerò al più presto.}{}{5}{}{0}{}
+{142}{Io tornato.}{}{-4}{}{0}{}
+{143}{K:}{}{1}{}{97}{}
+{144}{E:}{}{1}{}{0}{}
+{145}{Ammiro il suo desiderio di apprendere. Ha già raggiunto il grado di Esperto, il che è davvero encomiabile. Tuttavia, prima di poter iniziare l'addestramento da Maestro trappolatore, deve affinare ulteriormente le sue abilità. Torni pure a trovarmi allora.}{Ammiro il suo desiderio di apprendere. Ha già raggiunto il grado di Esperto, il che è davvero encomiabile. Tuttavia, prima di poter iniziare l'addestramento da Maestro trappolatore, deve affinare ulteriormente le sue abilità. Torni pure a trovarmi allora.}{}{}{}{}
+{146}{K:}{}{1}{}{97}{}
+{147}{Migliorerò le mie capacità e tornerò al più presto, Daniel.}{}{5}{}{0}{}
+{148}{Io diventa più bravo poi torna.  Grazzie Danyell.}{}{-4}{}{0}{}
+{149}{E:}{}{1}{}{0}{}

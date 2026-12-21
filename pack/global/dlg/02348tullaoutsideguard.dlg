@@ -1,0 +1,33 @@
+{1}{Salve, viandante.}{Salve, viandante.}{}{}{}{}
+{2}{Salve. Posso entrare?}{}{5}{gf2527 1}{0}{fl 16}
+{3}{Io vuole andare lì dentro.}{}{-4}{gf2527 1}{0}{fl 16}
+{4}{Cos'è questo posto?}{}{5}{gf2527 0, qu1051 0, lf1 0}{17}{lf1 1}
+{5}{Che posto è questo qui?}{}{-4}{gf2527 0, qu1051 0, lf1 0}{17}{lf1 1}
+{9}{Cos'è questo posto?}{}{5}{gf2527 0, qa1051 1, lf1 0}{33}{lf1 1}
+{10}{Che posto è questo qui?}{}{-4}{gf2527 0, qa1051 1, lf1 0}{33}{lf1 1}
+{11}{Salve. Posso entrare?}{}{5}{lf1 1, qu1051 0, gf2527 0}{42}{}
+{12}{Io vuole andare lì dentro.}{}{-4}{lf1 1, qu1051 0, gf2527 0}{42}{}
+{13}{Salve. Posso entrare?}{}{5}{lf1 1, qa1051 1, gf2527 0}{33}{}
+{14}{Io vuole andare lì dentro.}{}{-4}{lf1 1, qa1051 1, gf2527 0}{33}{}
+{15}{E:}{}{1}{}{0}{}
+{16}{Certamente. Che gli dei guidino il vostro cammino.}{Certamente. Che gli dei guidino il vostro cammino.}{}{}{}{}
+{17}{Questo luogo è riservato a coloro che sono destinati a trovarsi qui. Voi non lo siete. Proseguite per la vostra strada, se non vi dispiace.}{Questo luogo è riservato a coloro che sono destinati a trovarsi qui. Voi non lo siete. Proseguite per la vostra strada, se non vi dispiace.}{}{}{}{}
+{18}{Come fate a sapere se sono destinato o meno a trovarmi qui?}{}{5}{lf2 0}{0}{lf2 1, fl 31}
+{19}{Come fai sapere se io devo stare qui o no?}{}{-4}{lf2 0}{0}{lf2 1, fl 31}
+{20}{L'unica cosa che lascerò qui sarà il vostro cadavere, a marcire sotto il sole!}{}{5}{}{0}{fl 32}
+{21}{Io uccide te.}{}{-4}{}{0}{fl 32}
+{29}{Capisco. Addio.}{}{5}{}{0}{}
+{30}{E:}{}{-4}{}{0}{}
+{31}{Sono la guardia di questo luogo. È il mio compito saperlo. Addio, signore.}{Sono la guardia di questo luogo. È il mio compito saperlo. Addio, signora.}{}{}{}{}
+{32}{[Vi sorride.] Molto divertente. Se avete intenzione di battervi con me, procediamo pure. Altrimenti, vi porgo i miei più cordiali saluti.}{[Vi sorride.] Molto divertente. Se avete intenzione di battervi con me, procediamo pure. Altrimenti, vi porgo i miei più cordiali saluti.}{}{}{}{}
+{33}{[Vi osserva per un istante prima di rispondere.] Ah, siete voi. Jorian ci ha detto di attendervi. Potete entrare.}{[Vi osserva per un istante prima di rispondere.] Ah, siete voi. Jorian ci ha detto di attendervi. Potete entrare.}{}{}{}{gf2527 1}
+{34}{Vi ringrazio. Ma chi è Jorian? E che luogo è questo?}{}{5}{}{0}{fl 41}
+{35}{Grazzie. Ma chi è Jorian? Cosa è questo posto?}{}{-4}{}{0}{fl 41}
+{41}{Jorian il divinatore. È all'interno, in attesa del vostro arrivo... e questo luogo, questo luogo è Tulla, la città dei maghi. Per entrare, vi basterà attraversare i pilastri.}{Jorian il divinatore. È all'interno, in attesa del vostro arrivo... e questo luogo, questo luogo è Tulla, la città dei maghi. Per entrare, vi basterà attraversare i pilastri.}{}{}{}{}
+{42}{Come vi ho già detto, questo luogo è riservato a coloro che sono destinati a trovarsi qui. Vi prego di proseguire per la vostra strada.}{Come vi ho già detto, questo luogo è riservato a coloro che sono destinati a trovarsi qui. Vi prego di proseguire per la vostra strada.}{}{}{}{}
+{43}{Come fate a sapere se sono destinato o meno a trovarmi qui?}{}{5}{lf2 0}{0}{lf2 1, fl 31}
+{44}{Come fai sapere se io devo stare qui o no?}{}{-4}{lf2 0}{0}{lf2 1, fl 31}
+{45}{L'unica cosa che lascerò qui sarà il vostro cadavere, a marcire sotto il sole!}{}{5}{}{0}{fl 32}
+{46}{Io uccide te.}{}{-4}{}{0}{fl 32}
+{54}{Capisco. Addio.}{}{5}{}{0}{}
+{55}{E:}{}{-4}{}{0}{}

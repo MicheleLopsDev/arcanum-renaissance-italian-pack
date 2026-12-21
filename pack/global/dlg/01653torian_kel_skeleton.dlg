@@ -1,0 +1,23 @@
+{1}{Chi ... sei ... tu...? [La voce che proviene dallo scheletro è come il vento tra foglie morte e fragili. Echeggia stranamente nella tua mente, come se ti stesse parlando da dentro.] Chi ... giunge ... qui ... dopo ... tutto ... questo ... tempo?}{Chi ... sei ... tu...? [La voce che proviene dallo scheletro è come il vento tra foglie morte e fragili. Echeggia stranamente nella tua mente, come se ti stesse parlando da dentro.] Chi ... giunge ... qui ... dopo ... tutto ... questo ... tempo?}{}{1}{}{}
+{2}{Cosa? Chi sei TU? Sei vivo? Uno spirito...?}{}{5}{}{5}{}
+{3}{Uh... chi quello?}{}{-4}{}{5}{}
+{5}{Ahhhh ... la ... voce ... dei ... vivi ... [Sospira, un suono simile alle pagine sgretolate di un antico tomo.] Tanto ... tempo ... è ... passaaatoooo....}{Ahhhh ... la ... voce ... dei ... vivi ... [Sospira, un suono simile alle pagine sgretolate di un antico tomo.] Tanto ... tempo ... è ... passaaatoooo....}{}{2}{}{}
+{6}{Di nuovo... che cosa sei?}{}{5}{}{9}{}
+{7}{Eh...}{}{-4}{}{9}{}
+{9}{Guerriero ... nell'... esercito ... dei ... morti. Maledetttaaa .... morte ... senza ... libeeeraaazzziiiooonnneee .... [Lame arrugginite trascinate su un filo teso.] Vita ... oltre ... questa ... carne ... consunta ....}{Guerriero ... nell'... esercito ... dei ... morti. Maledetttaaa .... morte ... senza ... libeeeraaazzziiiooonnneee .... [Lame arrugginite trascinate su un filo teso.] Vita ... oltre ... questa ... carne ... consunta ....}{}{3}{}{}
+{10}{Che cosa ti è successo? Di quale maledizione parli?}{}{5}{}{13}{}
+{11}{Cosa successo a te? Quale maledizione?}{}{-4}{}{13}{}
+{13}{Questo ... tempio ... dimora ... dell'... Ordine. Gli Oratori ... comunicano ... danzando ... con ... i ... morti. Ci ... riportarono ... indietro ... per ... recidere ... la ... Mano... [Urla soffocate come di un esercito sepolto vivo. Una picca strisciata su una lastra di vetro infranto.] Tanto ... tanto ... tempo ... fa ...}{Questo ... tempio ... dimora ... dell'... Ordine. Gli Oratori ... comunicano ... danzando ... con ... i ... morti. Ci ... riportarono ... indietro ... per ... recidere ... la ... Mano... [Urla soffocate come di un esercito sepolto vivo. Una picca strisciata su una lastra di vetro infranto.] Tanto ... tanto ... tempo ... fa ...}{}{4}{}{}
+{14}{Non capisco...}{}{5}{}{17}{}
+{15}{Uh... io non sa di cosa tu parla...}{}{-4}{}{17}{}
+{17}{Assscccooollltttaaa .... [La voce si fa sempre più flebile.] Viaggia ... a nord ... fino ... alla ... caverna ... il ... Drago. Trova ... la ... Pozza ... riportami ... il ... saaannnggguuueee .... [Indica un punto sulla tua mappa. Un sussurro appena percettibile.] Tiii ... preeegggooo ... voglio ... viiivvveeerrreee....}{Assscccooollltttaaa .... [La voce si fa sempre più flebile.] Viaggia ... a nord ... fino ... alla ... caverna ... il ... Drago. Trova ... la ... Pozza ... riportami ... il ... saaannnggguuueee .... [Indica un punto sulla tua mappa. Un sussurro appena percettibile.] Tiii ... preeegggooo ... voglio ... viiivvveeerrreee....}{}{5}{}{lf1 1, mm 55}
+{18}{Quale pozza? Quale sangue? Non so di cosa tu stia parlando...!}{}{5}{}{}{fl 21}
+{19}{Uh... dove? Io non sa cosa fare...}{}{-4}{}{}{fl 21}
+{21}{[Odi un lievissimo sussurro, ma non riesci a distinguerne le parole...]}{[Odi un lievissimo sussurro, ma non riesci a distinguerne le parole...]}{}{6}{}{}
+{22}{}{}{}{}{}{}
+{24}{Sei ... tornato ... con ... il ... saaannnggguuueee? [C'è un desiderio struggente nella voce dello scheletro. Una disperazione...] Ti prego ... versa ... il ... sangue ... su ... di me...}{Sei ... tornato ... con ... il ... saaannnggguuueee? [C'è un desiderio struggente nella voce dello scheletro. Una disperazione...] Ti prego ... versa ... il ... sangue ... su ... di me...}{}{7}{}{}
+{25}{Che cosa accadrà? Che cosa sta succedendo esattamente qui...}{}{5}{}{}{lf2 1, fl 30}
+{26}{D'accordo, lo farò...}{}{5}{}{}{lf2 1, fl 30}
+{27}{Uh... perché? Che sta per succede?}{}{-4}{}{}{lf2 1, fl 30}
+{28}{Va bene... io lo fa!}{}{-4}{}{}{lf2 1, fl 30}
+{30}{[Lo senti appena.] Usa ... il ... saaannnggguuueee ... su ... di me ....}{[Lo senti appena.] Usa ... il ... saaannnggguuueee ... su ... di me ....}{}{8}{}{}

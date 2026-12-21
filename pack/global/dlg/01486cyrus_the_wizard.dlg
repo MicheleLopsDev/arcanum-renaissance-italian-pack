@@ -1,0 +1,20 @@
+{1}{Aiuto! Fatemi uscire di qui! Quel vecchio orco si è messo in testa di mangiarmi!}{Aiuto! Fatemi uscire di qui! Quel vecchio orco si è messo in testa di mangiarmi!}{}{}{}{}
+{2}{Di che state parlando? Quale orco? Voi chi siete?}{}{5}{qu1096 0}{11}{}
+{3}{Siete Cyrus il mago? Richard Leeks mi ha mandato a cercarvi...}{}{5}{qa1096 1}{19}{}
+{5}{Uh... chi tu?}{}{-4}{qu1096 0}{11}{}
+{6}{Tu essere mago? Leeks dire me di trovare te...}{}{-4}{qa1096 1}{19}{}
+{9}{Vi prego! Fatemi uscire di qui! L'orco tornerà da un momento all'altro!}{Vi prego! Fatemi uscire di qui! L'orco tornerà da un momento all'altro!}{}{}{}{}
+{11}{Non c'è tempo! Non c'è tempo! Sono solo un vecchio mago... il mio nome è Cyrus e vivo qui ad Acquachiara da anni! Sono stato catturato da Drog Dente Nero l'orco, e ora ha intenzione di cibarsi delle mie ossa! Vi prego! Fatemi uscire di qui...}{Non c'è tempo! Non c'è tempo! Sono solo un vecchio mago... il mio nome è Cyrus e vivo qui ad Acquachiara da anni! Sono stato catturato da Drog Dente Nero l'orco, e ora ha intenzione di cibarsi delle mie ossa! Vi prego! Fatemi uscire di qui...}{}{}{}{}
+{12}{Farò del mio meglio... datemi un momento per esaminare la situazione...}{}{5}{}{-9}{}
+{13}{Mi dispiace, Cyrus. Ho cose migliori da fare. Buona giornata a voi...}{}{5}{}{}{lf1 1, fl 9}
+{14}{Uh... ok. Io provare a fare uscire te...}{}{-4}{}{-9}{}
+{15}{Io non credere. Ciao ciao...}{}{-4}{}{}{lf1 1, fl 9}
+{17}{Vi prego! Sbrigatevi! Il vecchio Drog tornerà da un momento all'altro!}{Vi prego! Sbrigatevi! Il vecchio Drog tornerà da un momento all'altro!}{}{}{}{}
+{19}{Richard! Benedetto quell'uomo... Incanterò qualsiasi cosa appartenga a quell'uomo se mi fate uscire di qui! Sono stato catturato da Drog Dente Nero, un vecchio orco che vive da queste parti da anni. Non mi ha mai dato fastidio prima, ma immagino che gli sia venuta fame. Ha detto che usciva a cercare qualcosa per insaporire la zuppa! Vi prego! Fatemi uscire di qui!}{Richard! Benedetto quell'uomo... Incanterò qualsiasi cosa appartenga a quell'uomo se mi fate uscire di qui! Sono stato catturato da Drog Dente Nero, un vecchio orco che vive da queste parti da anni. Non mi ha mai dato fastidio prima, ma immagino che gli sia venuta fame. Ha detto che usciva a cercare qualcosa per insaporire la zuppa! Vi prego! Fatemi uscire di qui!}{}{}{}{}
+{20}{Farò del mio meglio... datemi un momento per esaminare la situazione...}{}{5}{}{-9}{}
+{21}{Mi dispiace, Cyrus. Ho cose migliori da fare. Buona giornata a voi...}{}{5}{}{}{lf1 1, fl 9}
+{22}{Uh... ok. Io provare a fare uscire te...}{}{-4}{}{-9}{}
+{23}{Io non credere. Ciao ciao...}{}{-4}{}{}{lf1 1, fl 9}
+{26}{Ringraziate le stelle! Sarei diventato uno stufato di mago per il vecchio Drog se non foste arrivato! Torno di corsa in città! Buona giornata a voi, signore!}{Ringraziate le stelle! Sarei diventato uno stufato di mago per il vecchio Drog se non foste arrivato! Torno di corsa in città! Buona giornata a voi, signora!}{}{}{}{}
+{27}{Va bene. Buona giornata a voi, Cyrus...}{}{5}{}{-13}{lf2 1}
+{28}{E:}{}{-4}{}{-13}{lf2 1}

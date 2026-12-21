@@ -1,0 +1,18 @@
+{1}{Era ora che ti decidessi a resuscitarmi. Suppongo che tu stia aspettando i miei ringraziamenti?}{Era ora che ti decidessi a resuscitarmi. Suppongo che tu stia aspettando i miei ringraziamenti?}{}{1}{}{}
+{2}{Ti uniresti di nuovo a me?}{}{5}{}{15}{jo 0 10 lf30 1}
+{3}{Tu unire.}{}{-4}{}{15}{jo 0 10 lf30 1}
+{4}{Potrei facilmente rimandarti indietro, sciocco.}{}{5}{}{0}{fl 25 ,co}
+{9}{E:}{}{1}{}{0}{}
+{10}{Per ora, suppongo. Non ho niente di meglio da fare.}{Per ora, suppongo. Non ho niente di meglio da fare.}{}{2}{}{}
+{11}{Mi fa piacere che la vediamo allo stesso modo. Andiamo.}{}{5}{}{-10}{}
+{12}{Noi va adesso sciocco Virgil.}{}{-4}{}{-10}{}
+{15}{Stammi lontano.}{Stammi lontano.}{}{3}{}{}
+{16}{E:}{}{1}{}{0}{}
+{20}{Ti prego, liberami! Non sopporto questo dolore! Fa male!}{Ti prego, liberami! Non sopporto questo dolore! Fa male!}{}{4}{}{}
+{25}{Stavo aspettando questo momento, pallone gonfiato!}{Stavo aspettando questo momento, pallone gonfiato!}{}{5}{}{}
+{26}{Immagino che tu sia qui di nuovo in cerca dei miei ringraziamenti?}{Immagino che tu sia qui di nuovo in cerca dei miei ringraziamenti?}{}{6}{}{}
+{27}{Ti uniresti di nuovo a me?}{}{5}{}{15}{jo 0 10}
+{28}{Tu unire.}{}{-4}{}{15}{jo 0 10}
+{29}{Potrei facilmente rimandarti indietro, sciocco.}{}{5}{}{0}{fl 25 ,co}
+{34}{E:}{}{1}{}{0}{}
+{35}{Suppongo che tu voglia che ti ringrazi per avermi resuscitato?}{Suppongo che tu voglia che ti ringrazi per avermi resuscitato?}{}{7}{}{}

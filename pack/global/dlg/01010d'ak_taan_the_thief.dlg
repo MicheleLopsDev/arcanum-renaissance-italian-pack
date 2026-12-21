@@ -1,0 +1,165 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Mi è stato detto che avrei potuto trovare D'ak Taan qui fuori.}{}{5}{ qu1005 1}{6}{}
+{3}{Mi è stato detto che avrei potuto trovare D'ak Taan qui fuori.}{}{5}{qu1005 2}{6}{}
+{4}{Cerco solo un po' di compagnia amichevole.}{}{5}{}{10}{}
+{5}{E:}{}{5}{}{0}{}
+{6}{E che affari avreste con D'ak Taan, se fosse qui?}{E che affari avreste con D'ak Taan, se fosse qui?}{}{}{}{}
+{7}{Speravo in una conferenza tra ladri.}{}{5}{}{15}{}
+{8}{Sembra che abbia qualcosa che mi serve.}{}{5}{}{20}{}
+{9}{Sono stato mandato dal sindaco di Radice Nera.}{}{5}{}{23}{}
+{10}{Qui non troverai conversazioni cortesi, amico mio. Siamo ladri, e pochi parlano la nostra lingua.}{Qui non troverai conversazioni cortesi, amico mio. Siamo ladri, e pochi parlano la nostra lingua.}{}{}{}{}
+{11}{Scusa, vi avevo scambiati per degli idioti farneticanti.}{}{5}{}{117}{re -10}
+{12}{Sì, so chi siete. Cerco D'ak Taan.}{}{5}{qu1005 2}{6}{}
+{13}{Sì, so chi siete. Cerco D'ak Taan.}{}{5}{qu1005 1}{6}{}
+{14}{E:}{}{5}{}{0}{}
+{15}{Capisco. Quindi vi considerate un ladro, eh?}{Capisco. Quindi vi considerate un ladro, eh?}{}{}{}{}
+{16}{È già tanto che ti sia rimasto qualcosa in tasca.}{}{5}{ch 15}{26}{}
+{17}{È già tanto che ti sia rimasto qualcosa in tasca.}{}{5}{ch-14}{30}{re -5}
+{18}{Sì, ma potrei imparare molto da D'ak Taan.}{}{5}{}{34}{}
+{19}{Abbastanza da considerare questa banda per i ubriaconi che sono.}{}{5}{}{117}{re -10}
+{20}{Davvero. Ebbene, io sono D'ak Taan, e ho molte cose. Cosa cerchi esattamente?}{Davvero. Ebbene, io sono D'ak Taan, e ho molte cose. Cosa cerchi esattamente?}{}{}{}{}
+{21}{Un pugnale molto speciale.}{}{5}{}{38}{}
+{22}{Che cosa sarebbe disponibile?}{}{5}{}{41}{}
+{23}{Il sindaco? Ah! Un mio carissimo amico personale. Sono D'ak Taan, e spero per il tuo bene, amico mio, che tu non sia qui per difendere l'onore del sindaco.}{Il sindaco? Ah! Un mio carissimo amico personale. Sono D'ak Taan, e spero per il tuo bene, amico mio, che tu non sia qui per difendere l'onore del sindaco.}{}{}{}{}
+{24}{Manco per sogno. Sono qui unicamente per sbarazzarmi di voi.}{}{5}{}{}{co, fl 126}
+{25}{Sono qui solo per recuperare la sua proprietà.}{}{5}{}{45}{}
+{26}{Bravura! Una nobile qualità per gente come noi. Piacere di conoscervi! Io sono D'ak Taan. Come posso esservi utile?}{Bravura! Una nobile qualità per gente come noi. Piacere di conoscervi! Io sono D'ak Taan. Come posso esservi utile?}{}{}{}{}
+{27}{Sto cercando un pugnale molto speciale.}{}{5}{}{38}{}
+{28}{Sono sempre in cerca di lavoro.}{}{5}{}{49}{}
+{29}{Come vanno i furti da queste parti?}{}{5}{}{52}{}
+{30}{Hmm. Dubito che abbiate le capacità per sostenere la vostra lingua.}{Hmm. Dubito che abbiate le capacità per sostenere la vostra lingua.}{}{}{}{}
+{31}{Una prova, dunque?}{}{5}{}{56}{}
+{32}{Mi accerterò di esaminare il vostro quando ve lo estrarrò dal petto.}{}{5}{}{}{co, fl 126}
+{33}{E:}{}{5}{}{0}{}
+{34}{Io sono D'ak Taan, e ho poco tempo per i sicofanti. I veri ladri non pagano tributi a nessuno.}{Io sono D'ak Taan, e ho poco tempo per i sicofanti. I veri ladri non pagano tributi a nessuno.}{}{}{}{}
+{35}{Forse vorresti mettere alla prova le mie abilità?}{}{5}{}{56}{}
+{36}{Divertente. Come se ne aveste la minima idea.}{}{5}{}{117}{re -10}
+{37}{E:}{}{5}{}{0}{}
+{38}{Un pugnale? D'ak Taan ha molti pugnali, ma forse non tutti in vendita. Parlamene.}{Un pugnale? D'ak Taan ha molti pugnali, ma forse non tutti in vendita. Parlamene.}{}{}{}{}
+{39}{Apparteneva al sindaco di Radice Nera. Mi serve.}{}{5}{}{45}{}
+{40}{E:}{}{5}{}{0}{}
+{41}{Di recente abbiamo, uhm, "visitato" Radice Nera. Il sindaco stesso si è dimostrato oltremodo "ospitale". Abbiamo ottenuto un bel bottino per le nostre fatiche.}{Di recente abbiamo, uhm, "visitato" Radice Nera. Il sindaco stesso si è dimostrato oltremodo "ospitale". Abbiamo ottenuto un bel bottino per le nostre fatiche.}{}{}{}{}
+{42}{Sono interessato a ottenere il pugnale del sindaco.}{}{5}{}{45}{}
+{43}{È rimasto qualcosa da rubare da queste parti?}{}{5}{}{49}{}
+{44}{E:}{}{5}{}{0}{}
+{45}{E se lo possiedo, come intendete ottenerlo?}{E se lo possiedo, come intendete ottenerlo?}{}{}{}{}
+{46}{Lo comprerò. Fate il vostro prezzo.}{}{5}{}{71}{}
+{47}{Lo prenderò depredando il vostro cadavere.}{}{5}{}{}{co, fl 126}
+{48}{Forse c'è qualcosa che potrei fare per voi?}{}{5}{}{78}{}
+{49}{A dire il vero, c'è un'opportunità disponibile, se siete all'altezza del compito.}{A dire il vero, c'è un'opportunità disponibile, se siete all'altezza del compito.}{}{}{}{}
+{50}{Raccontamelo.}{}{5}{}{78}{}
+{51}{E:}{}{5}{}{0}{}
+{52}{Magnifico! Di recente abbiamo concluso un'impresa estremamente proficua a Radice Nera.}{Magnifico! Di recente abbiamo concluso un'impresa estremamente proficua a Radice Nera.}{}{}{}{}
+{53}{Interessante. Sto cercando un pugnale proveniente da lì.}{}{5}{qa1005 1, qb1005 4}{38}{}
+{54}{È rimasto qualcosa da rubare?}{}{5}{}{49}{}
+{55}{E:}{}{5}{}{0}{}
+{56}{Sono sempre interessato a un po' di svago. Ci sono certi compiti che ho bisogno di sbrigare...}{Sono sempre interessato a un po' di svago. Ci sono certi compiti che ho bisogno di sbrigare...}{}{}{}{}
+{57}{Non ho dubbi di essere all'altezza della sfida.}{}{5}{}{78}{}
+{58}{Ho cambiato idea. Addio.}{}{5}{}{0}{}
+{61}{A ovest della città vera e propria c'è una piccola fattoria abitata da un vecchio stregone di campagna. Dentro la sua casa c'è un forziere. Portamene il contenuto. Certo, lo faremmo noi stessi, ma di questi tempi le Guardie di Tarant a Radice Nera ci sorvegliano molto da vicino.}{A ovest della città vera e propria c'è una piccola fattoria abitata da un vecchio stregone di campagna. Dentro la sua casa c'è un forziere. Portamene il contenuto. Certo, lo faremmo noi stessi, ma di questi tempi le Guardie di Tarant a Radice Nera ci sorvegliano molto da vicino.}{}{}{}{qu1006 1}
+{62}{Che cosa ci guadagno io?}{}{5}{}{65}{}
+{63}{Lasciate stare. Me ne vado.}{}{5}{}{0}{}
+{65}{Se ci riesci, ti darò tutto ciò che ci siamo recentemente "procurati" a Radice Nera, inclusi alcuni oggetti personali del sindaco.}{Se ci riesci, ti darò tutto ciò che ci siamo recentemente "procurati" a Radice Nera, inclusi alcuni oggetti personali del sindaco.}{}{}{}{}
+{66}{Fatto. Tornerò quando avrò finito il lavoro.}{}{5}{}{0}{qu1006 2, lf5 1}
+{67}{In verità, ce l'ho proprio qui...}{}{5}{in 5604}{170}{lf9 1}
+{68}{Non mi interessa. Addio.}{}{5}{}{0}{}
+{71}{Potrei anche convincermi a vendere, ma dovreste comprare tutto ciò che abbiamo preso da Radice Nera, non solo il pugnale...}{Potrei anche convincermi a vendere, ma dovreste comprare tutto ciò che abbiamo preso da Radice Nera, non solo il pugnale...}{}{}{}{}
+{72}{Continua a parlare.}{}{5}{}{74}{}
+{73}{E:}{}{5}{}{0}{}
+{74}{Dovrei anche ottenere la vostra solenne promessa che non venderete gli oggetti a Radice Nera. Se dovessero essere ricondotti a me, sarei costretto a uccidervi.}{Dovrei anche ottenere la vostra solenne promessa che non venderete gli oggetti a Radice Nera. Se dovessero essere ricondotti a me, sarei costretto a uccidervi.}{}{}{}{}
+{75}{Capito. Quanto per tutto il lotto?}{}{5}{}{94}{}
+{76}{Le tue minacce sono ridicole.}{}{5}{}{}{co, fl 126}
+{77}{Un po' troppo complicato per i miei gusti. Addio}{}{5}{}{0}{}
+{78}{Ci sono due incarichi, ma puoi sceglierne uno solo, quindi scegli con attenzione. Un incarico è per un buon ladro, l'altro per un maestro del commercio. E in fin dei conti, c'è forse differenza tra i due?}{Ci sono due incarichi, ma puoi sceglierne uno solo, quindi scegli con attenzione. Un incarico è per un buon ladro, l'altro per un maestro del commercio. E in fin dei conti, c'è forse differenza tra i due?}{}{}{}{}
+{79}{Non c'è ladro migliore di me.}{}{5}{}{61}{}
+{80}{Il prezzo di nessun mercante è al sicuro con me.}{}{5}{}{82}{}
+{81}{E:}{}{5}{}{0}{}
+{82}{Come ladri, abbiamo un grande bisogno di veleni. Sfortunatamente, Grunwalde è l'unico uomo a Radice Nera che produce veleni, e non ce ne vuole vendere. Fateglivene vendere un po' e portatelo da me.}{Come ladri, abbiamo un grande bisogno di veleni. Sfortunatamente, Grunwalde è l'unico uomo a Radice Nera che produce veleni, e non ce ne vuole vendere. Fateglivene vendere un po' e portatelo da me.}{}{}{}{qu1007 1}
+{83}{Che cosa ci guadagno io?}{}{5}{}{88}{}
+{84}{Non mi interessa. Addio.}{}{5}{}{0}{}
+{88}{Se ci riesci, ti darò tutto ciò che ci siamo recentemente "procurati" a Radice Nera, inclusi alcuni oggetti personali del sindaco.}{Se ci riesci, ti darò tutto ciò che ci siamo recentemente "procurati" a Radice Nera, inclusi alcuni oggetti personali del sindaco.}{}{}{}{}
+{89}{Fatto.}{}{5}{}{0}{qu1007 2, lf6 1}
+{90}{In verità, ho già il veleno...}{}{5}{in 3611}{170}{lf10 1}
+{91}{Non mi interessa. Addio.}{}{5}{}{0}{}
+{94}{Il prezzo è di 300 monete}{Il prezzo è di 300 monete}{}{}{}{}
+{95}{Mi sembra una buona idea.}{}{5}{$$300}{101}{lf3 1}
+{96}{Mi sembra una buona idea.}{}{5}{$$-299}{113}{}
+{97}{Pensavo a duecento.}{}{5}{ ha -9}{101}{}
+{98}{Pensavo a duecento.}{}{5}{ha 10}{105}{lf1 1}
+{99}{Non potrei pagare più di 150.}{}{5}{ha -14}{101}{}
+{100}{Non potrei pagare più di 150.}{}{5}{ha 15}{105}{lf2 1}
+{101}{Il prezzo è fissato a 300, e non di meno. D'accordo?}{Il prezzo è fissato a 300, e non di meno. D'accordo?}{}{}{}{}
+{102}{Affare fatto. 300 monete siano.}{}{5}{$$300}{111}{$$-300, lf3 1}
+{103}{Affare fatto. 300 monete siano.}{}{5}{$$-299}{113}{lf3 1}
+{104}{Non mi piace quel prezzo. È ora di andare.}{}{5}{}{0}{}
+{105}{Certamente! Il prezzo è stabilito. Ci stringiamo la mano?}{Certamente! Il prezzo è stabilito. Ci stringiamo la mano?}{}{}{}{}
+{106}{Affare fatto. 200 monete siano.}{}{5}{lf1 1, $$200}{111}{$$-200}
+{107}{Affare fatto. 200 monete siano.}{}{5}{lf1 1, $$-199}{113}{}
+{108}{Affare fatto. 150 monete siano.}{}{5}{lf2 1, $$150}{111}{$$-150}
+{109}{Affare fatto. 150 monete siano.}{}{5}{lf2 1, $$-149}{113}{}
+{110}{E:}{}{5}{}{0}{}
+{111}{Molto bene. Gli oggetti sono tuoi.}{Molto bene. Gli oggetti sono tuoi.}{}{}{}{in -5602, in -5602, in -5602, in -2002, qu1005 3}
+{112}{È stato un piacere fare affari con te. Addio.}{}{5}{}{0}{lf11 1}
+{113}{Spiacente. Sembra che tu non abbia abbastanza denaro. Torna quando sarai in grado di concludere la transazione.}{Spiacente. Sembra che tu non abbia abbastanza denaro. Torna quando sarai in grado di concludere la transazione.}{}{}{}{}
+{114}{Parliamo di altre opzioni. Quel pugnale mi serve davvero.}{}{5}{lf7 0, lf8 0}{45}{}
+{115}{E:}{}{5}{}{0}{}
+{116}{}{}{}{}{}{}
+{117}{Una lingua svelta vi farà tagliare la gola qui fuori, straniero. La prossima volta sarà la vostra vita.}{Una lingua svelta vi farà tagliare la gola qui fuori, straniero. La prossima volta sarà la vostra vita.}{}{}{}{}
+{118}{Ti prego di perdonare la mia sfacciataggine.}{}{5}{}{121}{}
+{119}{Di certo avresti bisogno di più amici per aiutarti.}{}{5}{}{}{co, fl 126}
+{120}{E:}{}{5}{}{0}{}
+{121}{Solo una volta. Dichiara i tuoi affari e tieni le mani bene in vista.}{Solo una volta. Dichiara i tuoi affari e tieni le mani bene in vista.}{}{}{}{}
+{122}{Ho bisogno di un pugnale.}{}{5}{qa1005 1, qb1005 3}{38}{}
+{123}{Cerco solo un po' di lavoro.}{}{5}{}{49}{}
+{124}{A quanto pare non riesco proprio a prenderti sul serio, spaccone.}{}{5}{}{}{co, fl 126}
+{125}{E:}{}{5}{}{0}{}
+{126}{Sciocco. D'ak Taan è l'uomo sbagliato da mettere alla prova. Vi siete assicurato la morte da solo.}{Sciocco. D'ak Taan è l'uomo sbagliato da mettere alla prova. Vi siete assicurato la morte da solo.}{}{}{}{}
+{127}{}{}{}{}{}{}
+{128}{Ah... siete tornato. Che cosa avete per me?}{Ah... siete tornato. Che cosa avete per me?}{}{}{}{}
+{129}{Ecco la bottiglia di veleno. Vorrei il mio compenso.}{}{5}{in 3611, lf6 1}{147}{in 3611, qu1007 4}
+{130}{Ecco la statua del mago da strapazzo. Pagatemi.}{}{5}{in 5604, lf5 1}{147}{in 5604, qu1006 4}
+{131}{Ho fallito nella mia impresa. Il veleno non è più disponibile.}{}{5}{qu1007 6}{}{fl 180}
+{132}{Ho fallito nella mia impresa. La statua non è più disponibile.}{}{5}{qu1006 6}{}{fl 180}
+{133}{Ancora nulla, purtroppo.}{}{5}{}{149}{}
+{134}{Sono qui per uccidervi tutti. Addio.}{}{5}{in 4001}{}{fl 126, re -20, co}
+{135}{Ho cambiato idea. Posso comprare il pugnale invece?}{}{5}{lf1 0, lf2 0, lf3 0, lf5 1, qa1005 1}{94}{lf7 1}
+{136}{Ho cambiato idea. Posso comprare il pugnale invece?}{}{5}{lf1 0, lf2 0, lf3 0, lf6 1, qa1005 1}{94}{lf8 1}
+{137}{Sono qui per acquistare gli oggetti di cui abbiamo parlato.}{}{5}{lf1 1, lf7 1}{105}{}
+{138}{Sono qui per acquistare gli oggetti di cui abbiamo parlato.}{}{5}{lf2 1, lf7 1}{105}{}
+{139}{Sono qui per acquistare gli oggetti di cui abbiamo parlato.}{}{5}{lf3 1, lf7 1}{101}{}
+{140}{Sono qui per acquistare gli oggetti di cui abbiamo parlato.}{}{5}{lf1 1, lf8 1}{105}{}
+{141}{Sono qui per acquistare gli oggetti di cui abbiamo parlato.}{}{5}{lf2 1, lf8 1}{105}{}
+{142}{Sono qui per acquistare gli oggetti di cui abbiamo parlato.}{}{5}{lf3 1, lf8 1}{101}{}
+{143}{E:}{}{5}{}{0}{}
+{147}{Lavoro eseguito magistralmente. Hai meritato questi oggetti...}{Lavoro eseguito magistralmente. Hai meritato questi oggetti...}{}{}{}{in -5602, in -5602, in-5602, in -2002, qu1005 3}
+{148}{Grazie. Tolgo il disturbo.}{}{5}{}{0}{}
+{149}{Allora perché mi fai perdere tempo? Torna quando il lavoro sarà finito.}{Allora perché mi fai perdere tempo? Torna quando il lavoro sarà finito.}{}{}{}{}
+{150}{E:}{}{5}{}{0}{}
+{151}{Ci fate visita di nuovo. Vi suggirisco di dirci perché. Rapidamente.}{Ci fate visita di nuovo. Vi suggirisco di dirci perché. Rapidamente.}{}{}{}{}
+{152}{Sto cercando un pugnale in particolare.}{}{5}{lf1 0, lf2 0, lf3 0, qu 1005 2}{38}{}
+{153}{Mi chiedevo se aveste qualche lavoretto da sbrigare.}{}{5}{qu 1005 2}{49}{}
+{154}{Sono tornato per sbarazzarmi di voi e della vostra patetica ciurma.}{}{5}{}{}{co, fl 126}
+{155}{Sono qui per acquistare gli oggetti di cui abbiamo parlato.}{}{5}{lf1 1}{105}{}
+{156}{Sono qui per acquistare gli oggetti di cui abbiamo parlato.}{}{5}{lf2 1}{105}{}
+{157}{Sono qui per acquistare gli oggetti di cui abbiamo parlato.}{}{5}{lf3 1}{101}{}
+{158}{E:}{}{5}{}{0}{}
+{161}{I ladri accorti non fanno mai affari con la stessa persona due volte. Buona giornata.}{I ladri accorti non fanno mai affari con la stessa persona due volte. Buona giornata.}{}{}{}{}
+{162}{Saluti, straniero. Io sono D'ak Taan. È giunto alla mia attenzione che potreste essere in possesso di alcuni oggetti di cui ho bisogno... una bottiglia di veleno o una statua?}{Saluti, straniera. Io sono D'ak Taan. È giunto alla mia attenzione che avete alcuni oggetti di cui ho bisogno. Potrei avere anch'io qualcosa che vi serve. Possiamo fare affari?}{}{}{}{}
+{163}{Certamente. Ho il veleno.}{}{5}{in 3611, ni 5604}{170}{}
+{164}{Certamente. Ho la statua.}{}{5}{in 5604, ni 3611}{170}{}
+{165}{Certamente. Li ho entrambi.}{}{5}{in 3611, in 5604}{170}{}
+{166}{E:}{}{5}{}{0}{}
+{170}{Splendido. La cosa mi interessa molto. Scambierò con te alcuni oggetti che ci siamo recentemente "procurati" a Radice Nera, compresi alcuni effetti personali del sindaco. D'accordo?}{Splendido. La cosa mi interessa molto. Scambierò con te alcuni oggetti che ci siamo recentemente "procurati" a Radice Nera, compresi alcuni effetti personali del sindaco. D'accordo?}{}{}{}{}
+{171}{Vi scambierò gli oggetti in cambio del veleno...}{}{5}{in 3611, lf10 1}{147}{in 3611}
+{172}{Vi scambierò gli oggetti in cambio della statua...}{}{5}{in 5604, l9 1}{147}{in 5604}
+{173}{Magari un'altra volta.}{}{5}{}{0}{}
+{178}{Vi avevo avvertito di non vendere quegli oggetti a Radice Nera! Ora morite!}{Vi avevo avvertito di non vendere quegli oggetti a Radice Nera! Ora morite!}{}{}{}{}
+{180}{Non hai alcun motivo di trovarti qui. Vattene subito.}{Non hai alcun motivo di trovarti qui. Vattene subito.}{}{}{}{}
+{185}{Salve di nuovo. È giunto alla mia attenzione che potreste essere in possesso di alcuni oggetti di cui ho bisogno... una bottiglia di veleno o una statua?}{Salve di nuovo. È giunto alla mia attenzione che potreste essere in possesso di alcuni oggetti di cui ho bisogno... una bottiglia di veleno o una statua?}{}{}{}{}
+{186}{Certamente. Ho il veleno.}{}{5}{in 3611, ni 5604}{170}{}
+{187}{Certamente. Ho la statua.}{}{5}{in 5604, ni 3611}{170}{}
+{188}{Certamente. Li ho entrambi.}{}{5}{in 3611, in 5604}{170}{}
+{191}{E:}{}{5}{}{0}{}
+{200}{[Il ladro davanti a te sembra disgustato dalle tue condizioni mentali.] Bleah. Un idiota. D'ak Taan non prova piacere a spargere il sangue di un idiota come te, ma lo farà. Ti consiglio di andartene subito...}{[Il ladro davanti a te sembra disgustato dalle tue condizioni mentali.] Bleah. Un idiota. D'ak Taan non prova piacere a spargere il sangue di un idiota come te, ma lo farà. Ti consiglio di andartene subito...}{}{}{}{}
+{201}{Non prima che io spacca tuo cranio!}{}{-4}{}{}{co, fl 126}
+{202}{E:}{}{-4}{}{0}{}

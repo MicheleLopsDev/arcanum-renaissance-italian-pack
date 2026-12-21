@@ -1,0 +1,9 @@
+{1}{Alt! Quali affari avete nelle caverne del Clan della Ruota? Parlate!}{Alt! Quali affari avete nelle caverne del Clan della Ruota? Parlate!}{}{}{}{}
+{2}{Arrivo con gravi notizie... [Racconta la tua storia alla guardia.]}{}{5}{}{7}{}
+{4}{Brutte notizie! [Racconta la tua storia alla guardia.]}{}{-4}{}{7}{}
+{7}{Capisco. Queste sono notizie davvero gravi. Dovete parlare con Re Pietratono. La sua casa si trova esattamente a nord-est di qui, appena oltre il passaggio centrale. Parlate con lui e saprà cosa fare...}{Capisco. Queste sono notizie davvero gravi. Dovete parlare con Re Pietratono. La sua casa si trova esattamente a nord-est di qui, appena oltre il passaggio centrale. Parlate con lui e saprà cosa fare...}{}{}{}{}
+{8}{Grazie... lo farò.}{}{5}{pa 6410}{-5}{lf1 1}
+{9}{Grazie... lo farò.}{}{5}{pa -6410}{0}{lf1 1}
+{10}{D'accordo!}{}{-4}{pa 6410}{-5}{lf1 1}
+{11}{D'accordo!}{}{-4}{pa -6410}{0}{lf1 1}
+{13}{Sentitevi libero di aggirarvi per le caverne. Siete il benvenuto qui tra i nani del Clan della Ruota.}{Sentitevi libero di aggirarvi per le caverne. Siete il benvenuto qui tra i nani del Clan della Ruota.}{}{}{}{}

@@ -1,0 +1,183 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. Posso chiedervi chi siete?}{}{5}{lf1 0, re 41}{27}{lf1 1}
+{3}{È un piacere vedervi, Benjamin. Posso parlarvi un momento?}{}{5}{lf1 1, re 41}{63}{}
+{4}{Mi scusi! Non è certo questo il modo di parlare prima ancora di esserci presentati!}{}{5}{lf1 0, re -40}{11}{lf1 1}
+{5}{Chiedo scusa se la mia presenza vi turba...}{}{5}{lf1 1, re -40}{11}{}
+{6}{Se mi parlate di nuovo in questo modo, vi staccherò la testa dal collo!}{}{5}{sk2 4, re-40}{135}{re41}
+{7}{Ehm... tu chi essere?}{}{-4}{lf1 0}{27}{lf1 1}
+{8}{Benji! Io avere domande!}{}{-4}{lf1 1}{63}{}
+{9}{Le sarei grato se si rivolgesse a me con rispetto, signore.}{}{5}{sk2 4, re-40}{135}{re45}
+{10}{E:}{}{1}{}{0}{}
+{11}{Mi avete messo di cattivo umore... forse fareste meglio ad andarvene...}{Mi avete messo di cattivo umore... forse fareste meglio ad andarvene...}{}{}{}{}
+{12}{Mi dispiace... ma forse dovreste guardare più da vicino, signore...}{}{5}{ch 10}{20}{re50}
+{13}{Signore... cerchiamo di trovare un punto d'incontro...}{}{5}{}{24}{re41}
+{14}{Vi irriterete ancora di più se continuate a cianciare...}{}{5}{}{16}{re -5}
+{15}{E:}{}{5}{}{0}{}
+{16}{Ah, davvero? Non sono sicuro di apprezzare le vostre minacce, straniero. Non sono certo un giovanotto, ma so ancora difendermi quando se ne presenta il bisogno...}{Ah, davvero? Non sono sicuro di apprezzare le vostre minacce, straniero. Non sono certo un giovanotto, ma so ancora difendermi quando se ne presenta il bisogno...}{}{}{}{}
+{17}{Non sono qui per creare problemi. Forse possiamo fare pace...?}{}{5}{}{24}{re +15}
+{18}{Scopriamolo, vecchio mio...}{}{5}{}{}{co, fl 23}
+{19}{E:}{}{5}{}{0}{}
+{20}{Mh? Oh, certo! Lungi da me non ammettere quando sbaglio! Siete evidentemente una persona dal carattere eccezionale! Chiedo scusa!}{Mh? Oh, certo! Lungi da me non ammettere quando sbaglio! Siete evidentemente una persona dal carattere eccezionale! Chiedo scusa!}{}{}{}{}
+{21}{Acqua in bocca. Posso chiedere chi siete, signore?}{}{5}{}{27}{}
+{22}{Ormai è acqua passata, Benjamin. Posso rubarvi un momento?}{}{5}{}{63}{}
+{23}{Bene! E per voi, una lezione che vi servirà da imparare!}{Bene! E per voi, una lezione che vi servirà da imparare!}{}{}{}{}
+{24}{Certo, certo... perdonatemi, signore. Si direbbe che fare lo scienziato debba dare a un uomo il controllo della propria lingua e della propria ragione. Piacere di conoscervi! Sono Benjamin Gershwin, dottore in Frenologia. Come posso esservi utile?}{Certo, certo... perdonatemi, signora. Si direbbe che fare lo scienziato debba dare a un uomo il controllo della propria lingua e della propria ragione. Piacere di conoscervi! Sono Benjamin Gershwin, dottore in Frenologia. Come posso esservi utile?}{}{}{}{}
+{25}{Piacere di conoscervi, Benjamin. Avete detto frenologia?}{}{5}{}{33}{re +5}
+{26}{E:}{}{5}{}{0}{}
+{27}{Sono Benjamin Gershwin, dottore in Frenologia. Come posso esservi utile?}{Sono Benjamin Gershwin, dottore in Frenologia. Come posso esservi utile?}{}{}{}{}
+{28}{Piacere di conoscervi, Benjamin. Avete detto frenologia?}{}{5}{}{33}{}
+{29}{E:}{}{5}{}{0}{}
+{30}{Ciao! Cos'è frenologia?}{}{-4}{}{33}{}
+{31}{E:}{}{-4}{}{0}{}
+{33}{Frenologia? È la scienza della testa! Vedete, la testa di ogni uomo e di ogni donna è caratterizzata da diverse protuberanze e bernoccoli. Studiandole, cerco di estrapolare la personalità dell'individuo in questione. È tremendamente interessante e straordinariamente accurata...}{Frenologia? È la scienza della testa! Vedete, la testa di ogni uomo e di ogni donna è caratterizzata da diverse protuberanze e bernoccoli. Studiandole, cerco di estrapolare la personalità dell'individuo in questione. È tremendamente interessante e straordinariamente accurata...}{}{}{}{}
+{34}{Mh. Mi leggerai la testa?}{}{5}{}{86}{}
+{35}{A cosa state lavorando attualmente?}{}{5}{qu1154 0}{39}{}
+{36}{Ehm... tocca MIA testa!}{}{-4}{}{86}{}
+{37}{Su cosa tu lavorare adesso?}{}{-4}{qu1154 0}{39}{}
+{39}{È interessante che me lo chiediate... sto cercando di procurarmi i teschi di Jin e Xin, i famosi gemelli siamesi Ren'ar, per i miei studi. Erano debuttanti elfe unite per i fianchi per tutta la vita! Personaggi anche piuttosto scandalosi... le storie delle loro imprese circolano ancora tra gli aristocratici circoli sociali tarantiani...}{È interessante che me lo chiediate... sto cercando di procurarmi i teschi di Jin e Xin, i famosi gemelli siamesi Ren'ar, per i miei studi. Erano debuttanti elfe unite per i fianchi per tutta la vita! Personaggi anche piuttosto scandalosi... le storie delle loro imprese circolano ancora tra gli aristocratici circoli sociali tarantiani...}{}{}{}{}
+{40}{Procurarseli? Dove si possono trovare questi teschi?}{}{5}{}{45}{re +5}
+{41}{Beh. A ciascuno i suoi passatempi. Vi lascio ai vostri...}{}{5}{}{0}{}
+{42}{Voglio vedere teschi!}{}{-4}{}{45}{re +5}
+{43}{Quello noioso. Ciao ciao!}{}{-4}{}{0}{re -5}
+{45}{Beh, questo rappresenterà un piccolo problema... forse potreste aiutarmi? Sono tumulati in un mausoleo nel cimitero di Tarant. Vi pagherò 100 monete d'oro per il disturbo...}{Beh, questo rappresenterà un piccolo problema... forse potreste aiutarmi? Sono tumulati in un mausoleo nel cimitero di Tarant. Vi pagherò 100 monete d'oro per il disturbo...}{}{}{}{qu1069 1, ru2209}
+{46}{Aspettate. Volete che profani una tomba per voi?}{}{5}{}{140}{}
+{47}{Certamente. Lo farò e tornerò...}{}{5}{}{53}{qu1069 2}
+{48}{Li ho già recuperati. [Glieli consegni.]}{}{5}{in 5629}{80}{in5629}
+{49}{Sì! Io prende teschi!}{}{-4}{}{53}{qu1069 2}
+{50}{Io già preso quelli!}{}{-4}{in 5629}{80}{in5629}
+{51}{Boh. Forse ritorno dopo.}{}{-4}{}{0}{}
+{52}{Ci rifletterò su. Buona giornata...}{}{5}{}{0}{}
+{53}{Grazie mille. Le informazioni racchiuse in questi teschi potrebbero benissimo svelare gli ultimi segreti della frenologia... aiutarci a comprendere i meccanismi della mente umana!}{Grazie mille. Le informazioni racchiuse in questi teschi potrebbero benissimo svelare gli ultimi segreti della frenologia... aiutarci a comprendere i meccanismi della mente umana!}{}{}{}{}
+{54}{Certamente lo faranno. Addio...}{}{5}{}{0}{}
+{55}{E:}{}{-4}{}{0}{}
+{63}{Naturalmente...}{Naturalmente...}{}{}{}{}
+{64}{Cosa fai qui?}{}{5}{qu1069 0, ni 5629}{33}{}
+{65}{Forse riuscirei a trovare quei teschi per voi...}{}{5}{qu1069 1, ni 5629}{53}{qu1069 2}
+{66}{Non ho ancora trovato i teschi...}{}{5}{qu1069 2, ni 5629}{76}{}
+{67}{Ho trovato i teschi... [Glieli consegni.]}{}{5}{qa1069 1, in 5629, qu1154 0}{80}{in 5629}
+{68}{Devo parlarvi di quei teschi...}{}{5}{qu1069 4, qa1154 1}{150}{}
+{69}{Cosa tu fare qui?}{}{-4}{qu1069 0, ni 5629}{33}{}
+{70}{Forse io trova teschi per te?}{}{-4}{qu1069 1, ni 5629}{53}{qu1069 2}
+{71}{Io non trova teschi!}{}{-4}{qu1069 2, ni 5629}{76}{}
+{72}{Io trovato teschi... [Glieli dai.]}{}{-4}{qu1069 2, in 5629}{80}{in 5629}
+{73}{Ho trovato i teschi, ma devo parlarvi di una questione...}{}{5}{qa1069 1, in 5629, qa1154 1}{195}{}
+{74}{Devo parlarvi di quei teschi...}{}{5}{qu1069 2, ni 5629, qa1154 1}{235}{}
+{75}{E:}{}{1}{}{0}{}
+{76}{Sbrigatevi! Prima li vedrò, prima potremo scoprire quali segreti celano!}{Sbrigatevi! Prima li vedrò, prima potremo scoprire quali segreti celano!}{}{}{}{}
+{77}{E:}{}{5}{}{0}{}
+{78}{E:}{}{-4}{}{0}{}
+{80}{Splendido! Ecco il vostro compenso. Inizierò subito le mie ricerche! Grazie infinite per il vostro aiuto...}{Splendido! Ecco il vostro compenso. Inizierò subito le mie ricerche! Grazie infinite per il vostro aiuto...}{}{}{}{$$100, qu1069 4}
+{82}{E:}{}{1}{}{0}{}
+{86}{Certamente! Ecco, se voleste semplicemente abbassare il capo e voltarvi verso destra...}{Certamente! Ecco, se voleste semplicemente abbassare il capo e voltarvi verso destra...}{}{}{}{}
+{87}{[Fallo.]}{}{1}{ra 1}{96}{}
+{88}{[Fallo.]}{}{1}{ra 2}{100}{}
+{89}{[Fallo.]}{}{1}{ra 3}{104}{}
+{90}{[Fallo.]}{}{1}{ra 4}{108}{}
+{91}{[Fallo.]}{}{1}{ra 5}{112}{}
+{92}{[Fallo.]}{}{1}{ra 6}{116}{}
+{93}{[Fallo.]}{}{1}{ra 7}{120}{}
+{94}{[Fallo.]}{}{1}{ra 8}{124}{}
+{96}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un umano!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un umano!}{}{}{}{}
+{97}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
+{98}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
+{100}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un nano!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un nano!}{}{}{}{}
+{101}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
+{102}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
+{104}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un elfo!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un elfo!}{}{}{}{}
+{105}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
+{106}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
+{108}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzelfo!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzelfo!}{}{}{}{}
+{109}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
+{110}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
+{112}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero uno gnomo!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero uno gnomo!}{}{}{}{}
+{113}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
+{114}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
+{116}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un halfling!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un halfling!}{}{}{}{}
+{117}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
+{118}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
+{120}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzorco!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzorco!}{}{}{}{}
+{121}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
+{122}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
+{124}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzorco!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzorco!}{}{}{}{}
+{125}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
+{126}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
+{128}{Sì, sì, lo so. Ma ricordate, non sono io, è la scienza! E la frenologia è la scienza del futuro...!}{Sì, sì, lo so. Ma ricordate, non sono io, è la scienza! E la frenologia è la scienza del futuro...!}{}{}{}{}
+{129}{Certamente. A cosa state lavorando attualmente?}{}{5}{qu1154 0}{39}{}
+{130}{Ho una domanda per voi, riguardo ad alcuni teschi...}{}{5}{qa1154 1}{350}{}
+{131}{Va bene! A cosa stai lavorando adesso?}{}{-4}{qu1154 0}{39}{}
+{132}{E:}{}{1}{}{0}{}
+{135}{S... sì... s... signore. Io, ehm, vi prego di perdonare la mia scortesia.}{S... sì... s... signora. Io, ehm, vi prego di perdonare la mia scortesia.}{}{}{}{}
+{136}{Non è davvero degno di menzione. Avete un momento?}{}{5}{}{63}{}
+{137}{Non credo proprio. Avete bisogno di imparare un po' di buone maniere.}{}{5}{}{16}{re-10}
+{140}{Tutto per amore della scienza, giovanotto, tutto per amore della scienza. Pensate soltanto ai progressi che si potrebbero fare grazie a questa sola piccola... "indiscrezione".}{Tutto per amore della scienza, signorina, tutto per amore della scienza. Pensate soltanto ai progressi che si potrebbero fare grazie a questa sola piccola... "indiscrezione".}{}{}{}{}
+{141}{Beh, visto che la mettete giù con tanta eloquenza... lo farò.}{}{5}{}{53}{qu1069 2}
+{149}{Dovrò rifletterci ancora sopra. Addio.}{}{5}{}{0}{}
+{150}{Sì, che c'è a riguardo?}{Sì, che c'è a riguardo?}{}{}{}{}
+{151}{Fanno parte di qualcosa di cui non sono autorizzato a parlare...}{}{5}{}{160}{}
+{160}{[Un'espressione sospettosa gli attraversa il volto.] Che storia è questa? Che state dicendo?}{[Un'espressione sospettosa gli attraversa il volto.] Che storia è questa? Che state dicendo?}{}{}{}{}
+{161}{Dico che devo riprendermi quei teschi da voi. Non posso dirvi il perché.}{}{5}{}{170}{}
+{170}{Cosa? Mai! Ho atteso anni per questa opportunità! Non permetterò che mi vengano strappati proprio alla vigilia della mia consacrazione come il più illustre frenologo del mondo! Perbacco, anche solo uno sguardo fugace ha già sollevato moltissime questioni affascinanti da dipanare!}{Cosa? Mai! Ho atteso anni per questa opportunità! Non permetterò che mi vengano strappati proprio alla vigilia della mia consacrazione come il più illustre frenologo del mondo! Perbacco, anche solo uno sguardo fugace ha già sollevato moltissime questioni affascinanti da dipanare!}{}{}{}{}
+{171}{Forse c'è un modo in cui potrei convincervi...}{}{5}{ps4}{180}{}
+{172}{Ascoltate, vecchio mio, consegnateli o vi storcerò il collo!}{}{5}{sk2 12}{0}{re-10, in-5629, lf2 1, fl 179}
+{173}{È pericoloso averli con sé. Non sapete in cosa vi siete cacciato.}{}{5}{ps-3}{0}{gf2602 1, lf4 1, fl 190}
+{179}{Eccoli qua! Vi prego, non fatemi del male! Sono un uomo di scienza, non un barbaro!}{Eccoli qua! Vi prego, non fatemi del male! Sono un uomo di scienza, non un barbaro!}{}{}{}{}
+{180}{[Esita per un istante.] No... no. È della mia vita che stiamo parlando. Non ve li lascerò prendere, non lo farò!}{[Esita per un istante.] No... no. È della mia vita che stiamo parlando. Non ve li lascerò prendere, non lo farò!}{}{}{}{}
+{181}{Posso darvi tutte le risposte che cercate...}{}{5}{}{250}{lf3 1}
+{182}{È molto pericoloso possedere quei teschi.}{}{5}{}{260}{}
+{190}{Rischierò in proprio, grazie mille. Buona giornata a voi, signore.}{Rischierò in proprio, grazie mille. Buona giornata a voi, signora.}{}{}{}{}
+{191}{Non potete riavere indietro i teschi, quindi tanto vale che ve ne andiate.}{Non potete riavere indietro i teschi, quindi tanto vale che ve ne andiate.}{}{}{}{}
+{195}{A proposito di cosa? Vi prego, datemi i teschi, devo averli. La mia reputazione potrebbe essere consacrata studiandoli!}{A proposito di cosa? Vi prego, datemi i teschi, devo averli. La mia reputazione potrebbe essere consacrata studiandoli!}{}{}{}{}
+{196}{Non capite. È pericoloso tenere quei teschi.}{}{5}{}{200}{}
+{200}{Non mi importa! Vi pagherò il doppio della mia offerta iniziale! 200 monete!}{Non mi importa! Vi pagherò il doppio della mia offerta iniziale! 200 monete!}{}{}{}{}
+{201}{Non posso, in buona coscienza, darteli.}{}{5}{}{210}{}
+{202}{Beh, in tal caso, eccovi servito.}{}{5}{}{80}{$$100, lf4 1, in 5629}
+{210}{300 monete! Devo averli!}{300 monete! Devo averli!}{}{}{}{}
+{211}{Affare fatto! [Dagli i teschi.]}{}{5}{}{80}{$$200, lf4 1, in 5629}
+{212}{Mi dispiace, ma no. Buona giornata.}{}{5}{}{0}{lf5 1}
+{220}{Siete tornato per vendermi i teschi?}{Siete tornato per vendermi i teschi?}{}{}{}{}
+{221}{Sì, li ho. Il prezzo è di 400 monete.}{}{5}{in 5629}{230}{}
+{222}{No, non l'ho fatto.}{}{5}{}{0}{fl 229}
+{229}{Ebbene, allora vi prego di non continuare a venire qui a tormentarmi.}{Ebbene, allora vi prego di non continuare a venire qui a tormentarmi.}{}{}{}{}
+{230}{400 monete! [Si mangia le unghie nervosamente per un istante.] D'accordo! Li prendo!}{400 monete! [Si mangia le unghie nervosamente per un istante.] D'accordo! Li prendo!}{}{}{}{}
+{231}{Eccoli. [Gli dai i teschi.]}{}{5}{}{80}{$$300, lf4 1, in 5629}
+{235}{Sì, che ne è? Li avete trovati?}{Sì, che ne è? Li avete trovati?}{}{}{}{}
+{236}{No... ma ho scoperto qualcosa sul loro conto.}{}{5}{}{240}{}
+{240}{Cosa? Che c'è?}{Cosa? Che c'è?}{}{}{}{}
+{241}{Fanno parte di un'enorme cospirazione, e sono pericolosi.}{}{5}{}{0}{fl 249}
+{249}{[Fa un gesto sprezzante con la mano.] Sciocchezze! Non ne voglio sentir parlare! Non sono un uomo di politica, non mi curo di simili faccende. Tutto ciò che mi interessa è entrare in possesso di quei teschi!}{[Fa un gesto sprezzante con la mano.] Sciocchezze! Non ne voglio sentir parlare! Non sono un uomo di politica, non mi curo di simili faccende. Tutto ciò che mi interessa è entrare in possesso di quei teschi!}{}{}{}{}
+{250}{Quali risposte potreste mai darmi voi? Io sono un'autorità, e voi non siete che un profano!}{Quali risposte potreste mai darmi voi? Io sono un'autorità!}{}{}{}{}
+{251}{Tanto per cominciare, i gemelli erano il frutto di esperimenti di incrocio...}{}{5}{}{0}{gf2602 1, lf4 1, fl 259}
+{252}{Qui è in gioco la vostra stessa reputazione.}{}{5}{}{335}{}
+{259}{Oho! Questa è grossa! Riconosco un teschio di razza pura al solo tatto, e posso dirvi che nelle loro vene scorreva solo sangue elfico! Non so perché mi stiate importunando con questa farsa, ma me ne sono stancato. Buona giornata.}{Oho! Questa è grossa! Riconosco un teschio di razza pura al solo tatto, e posso dirvi che nelle loro vene scorreva solo sangue elfico! Non so perché mi stiate importunando con questa farsa, ma me ne sono stancato. Buona giornata.}{}{}{}{}
+{260}{C... cosa i-intendete dire con pericolosi??}{C... cosa i-intendete dire con pericolosi??}{}{}{}{}
+{261}{Ci sono uomini armati che li stanno cercando proprio in questo momento!}{}{5}{}{270}{lf3 1}
+{262}{Sono intrisi di magia oscura che vi risucchierà l'essenza stessa!}{}{5}{}{325}{}
+{270}{Ti sembro forse un imbecille? Non mi spaventerai con le tue teorie del complotto.}{Ti sembro forse un imbecille? Non mi spaventerai con le tue teorie del complotto.}{}{}{}{}
+{271}{È solo che non pensavo avreste creduto alla verità...}{}{5}{}{280}{}
+{280}{Oh, e quale sarebbe questa verità?}{Oh, e quale sarebbe questa verità?}{}{}{}{}
+{281}{Tanto per cominciare, i gemelli erano il frutto di esperimenti di incrocio...}{}{5}{}{0}{gf2602 1, lf4 1, fl 259}
+{283}{Sono dei falsi, e sono stati sostituiti per farvi fare la figura dello sciocco.}{}{5}{}{290}{}
+{290}{Cosa? È il dottor von Felden, vero? Non è così? Quel bastardo cerca sempre di sminuirmi! È geloso del mio genio, ecco cos'è!}{Cosa? È il dottor von Felden, vero? Non è così? Quel bastardo cerca sempre di sminuirmi! È geloso del mio genio, ecco cos'è!}{}{}{}{}
+{291}{Se mi date i teschi, troverò il modo di sventare i suoi piani subdoli...}{}{5}{}{315}{}
+{292}{Sì, me l'ha ammesso lui stesso...}{}{5}{}{300}{}
+{300}{Un momento, quando avete parlato con lui?}{Un momento, quando avete parlato con lui?}{}{}{}{}
+{301}{Ehm... proprio prima che venissi a trovarvi?}{}{5}{}{0}{gf2602 1, lf4 1, fl 310}
+{310}{Non credo proprio. È via nel lontano continente da oltre sei mesi ormai, a cercare di dimostrare la sua ultima teoria strampalata. Non so se lavoriate per lui in qualche modo o quale sia il vostro gioco, ma non desidero più parlarvi. Buona giornata.}{Non credo proprio. È via nel lontano continente da oltre sei mesi ormai, a cercare di dimostrare la sua ultima teoria strampalata. Non so se lavoriate per lui in qualche modo o quale sia il vostro gioco, ma non desidero più parlarvi. Buona giornata.}{}{}{}{}
+{315}{Sì, sì, certamente. Eccoli qui. Grazie per tutto il vostro aiuto, figliolo.}{Sì, sì, certamente. Eccoli qui. Grazie per tutto il vostro aiuto, signorina.}{}{}{}{in-5629, xp2, lf6 1}
+{316}{Non è davvero degno di menzione.}{}{5}{}{0}{}
+{325}{Per gli dèi! Di chi era questo infame complotto... aspetta, è stato il dottor von Felden, vero?! Quel bastardo cerca sempre di superarmi! È geloso del mio genio, ecco cos'è!}{Per gli dèi! Di chi era questo infame complotto... aspetta, è stato il dottor von Felden, vero?! Quel bastardo cerca sempre di superarmi! È geloso del mio genio, ecco cos'è!}{}{}{}{}
+{326}{Se mi date i teschi, troverò il modo di sventare i suoi piani subdoli...}{}{5}{}{315}{}
+{327}{Sì, me l'ha ammesso lui stesso...}{}{5}{}{300}{}
+{335}{La mia reputazione? Che cosa diavolo intendete dire?}{La mia reputazione? Che cosa diavolo intendete dire?}{}{}{}{}
+{336}{Sono dei falsi, e sono stati sostituiti per farvi fare la figura dello sciocco.}{}{5}{}{290}{}
+{337}{Forze oscure sono all'opera per impedirti di rivelare la verità...}{}{5}{}{0}{gf2602 1, lf4 1, fl 344}
+{344}{Ti sembro forse un imbecille? Non mi spaventerai con le tue teorie del complotto. Non so perché tu sia qui a cercare di riprenderti i teschi, ma non me ne separerò per nessuna ragione al mondo. Buona giornata.}{Ti sembro forse un imbecille? Non mi spaventerai con le tue teorie del complotto. Non so perché tu sia qui a cercare di riprenderti i teschi, ma non me ne separerò per nessuna ragione al mondo. Buona giornata.}{}{}{}{}
+{345}{Per favore, lasciatemi in pace. Non voglio guai.}{Per favore, lasciatemi in pace. Non voglio guai.}{}{}{}{}
+{346}{Grazie ancora per tutto il vostro aiuto.}{Grazie ancora per tutto il vostro aiuto.}{}{}{}{}
+{350}{Sì, che c'è?}{Sì, che c'è?}{}{}{}{}
+{351}{Mi interessano i teschi dei gemelli siamesi Ren'ar.}{}{5}{}{360}{}
+{360}{Ah, sì... che caso interessante. Erano debuttanti elfe unite per i fianchi per tutta la vita! Personaggi anche piuttosto scandalosi... le storie delle loro imprese circolano ancora tra gli aristocratici circoli sociali tarantiani...}{Ah, sì... che caso interessante. Erano debuttanti elfe unite per i fianchi per tutta la vita! Personaggi anche piuttosto scandalosi... le storie delle loro imprese circolano ancora tra gli aristocratici circoli sociali tarantiani...}{}{}{}{}
+{361}{C'è nient'altro che potete dirmi su di loro?}{}{5}{}{370}{}
+{369}{E:}{}{1}{}{0}{}
+{370}{Beh, circolano parecchie voci interessanti sul fatto che il loro retaggio non sia completamente elfico, oltre a bizzarre teorie cospirative che in qualche modo ruotano attorno a loro. Ho avuto modo di esaminare i teschi prima che fossero sepolti, però, e posso dirvi senza ombra di dubbio che erano elfi di razza pura. Tutti i pettegolezzi sono decisamente falsi.}{Beh, circolano parecchie voci interessanti sul fatto che il loro retaggio non sia completamente elfico, oltre a bizzarre teorie cospirative che in qualche modo ruotano attorno a loro. Ho avuto modo di esaminare i teschi prima che fossero sepolti, però, e posso dirvi senza ombra di dubbio che erano elfi di razza pura. Tutti i pettegolezzi sono decisamente falsi.}{}{}{}{}
+{371}{Grazie per il vostro tempo.}{}{5}{}{0}{lf7 1}

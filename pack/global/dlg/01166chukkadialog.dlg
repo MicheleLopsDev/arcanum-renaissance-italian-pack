@@ -1,0 +1,32 @@
+{1}{[Questo ogre estremamente grande grugnisce verso di voi senza distogliere lo sguardo dalle palpebre pesanti.] Hurgh.}{[Questo ogre estremamente grande grugnisce verso di voi senza distogliere lo sguardo dalle palpebre pesanti.] Hurgh.}{}{}{}{ }
+{2}{Chukka ammazza!}{Chukka ammazza!}{}{}{}{ }
+{3}{Nessuno fa del male a Bates!}{Nessuno fa del male a Bates!}{}{}{}{ }
+{4}{Si, padrone?}{Si, padrone?}{}{}{}{ }
+{5}{B:}{}{1}{wa 0}{0}{ }
+{6}{Vorrei sapere una o due cose su di te, Chukka...}{}{1}{wa 0}{0}{ce }
+{7}{Vorrei che tu facessi una cosa per me, Chukka...}{}{1}{wa 0}{50}{ }
+{8}{Sembri un po' turbato, Chukka.}{}{1}{re-20}{60}{ }
+{10}{Puoi smettere di aspettare adesso, Chukka...}{}{1}{wa 1}{21}{uw 0 15}
+{11}{E:}{}{1}{}{0}{ }
+{15}{Si. Chukka si unisce. Altro per Chukka da fare?}{Si. Chukka si unisce. Altro per Chukka da fare?}{}{}{}{ }
+{16}{Sì.}{}{1}{}{4}{ }
+{17}{No.}{}{1}{}{0}{ }
+{20}{Si, padrone.}{Si, padrone.}{}{}{}{ }
+{21}{Urgh.}{Urgh.}{}{}{}{ }
+{22}{E:}{}{1}{}{0}{ }
+{30}{[Questo ogre estremamente grande grugnisce verso di voi.] Hurgh.}{[Questo ogre estremamente grande grugnisce verso di voi.] Hurgh.}{}{}{}{ }
+{31}{Che ne dici, vecchio mio? Ti va di unirti a me?}{}{5}{}{40}{jo 0 15}
+{40}{No. Chukka non si unisce.}{No. Chukka non si unisce.}{}{}{}{ }
+{41}{E:}{}{5}{}{0}{ }
+{50}{Cosa fa Chukka per il padrone?}{Cosa fa Chukka per il padrone?}{}{}{}{ }
+{51}{Spostati.}{}{1}{}{0}{so }
+{52}{Avvicinati.}{}{1}{}{0}{sc }
+{53}{Chukka, aspetta qui.}{}{1}{wa 0}{0}{wa, fl  20}
+{54}{Chukka, puoi smettere di aspettare.}{}{1}{wa 1}{21}{uw 0 15}
+{55}{Chukka, credo sia meglio che tu torni dal signor Bates.}{}{1}{}{0}{ lv, fl  20}
+{56}{Niente al momento.}{}{1}{}{0}{ }
+{60}{A Chukka non piace quello che state facendo.}{A Chukka non piace quello che state facendo.}{}{}{}{ }
+{61}{Sicuramente ci sarà qualcosa che posso fare...}{}{1}{ch-16}{0}{70 }
+{62}{Oh, via, non siete poi così arrabbiato, vero?}{}{1}{ch17}{}{re+10, fl 65}
+{65}{No. Chukka non molto arrabbiato. Va bene.}{No. Chukka non molto arrabbiato. Va bene.}{}{}{}{ }
+{70}{No. Chukka non vi apprezza molto. Se ne andrà presto se non cambiate.}{No. Chukka non vi apprezza molto. Se ne andrà presto se non cambiate.}{}{}{}{ }

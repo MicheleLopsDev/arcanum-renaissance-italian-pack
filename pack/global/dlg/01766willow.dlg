@@ -1,0 +1,198 @@
+{1}{[con aria timida] Ciao.}{[con aria timida] Ciao.}{}{}{}{re 65}
+{2}{Salve. Come ti chiami?}{}{5}{ra 1, lf1 0}{29}{}
+{3}{Salve. Come ti chiami?}{}{5}{ra 2, lf1 0}{35}{}
+{4}{Salve. Come ti chiami?}{}{5}{ra 3, lf1 0}{41}{}
+{5}{Salve. Come ti chiami?}{}{5}{ra 4, lf1 0}{47}{}
+{6}{Salve. Come ti chiami?}{}{5}{ra 5, lf1 0}{53}{}
+{7}{Salve. Come ti chiami?}{}{5}{ra 6, lf1 0}{59}{}
+{8}{Salve. Come ti chiami?}{}{5}{ra 7, lf1 0}{65}{}
+{9}{Salve. Come ti chiami?}{}{5}{ra 8, lf1 0}{71}{}
+{10}{Uh... Salve. Come ti chiami?}{}{-4}{ra 1, lf1 0}{29}{}
+{11}{Uh... Salve. Come ti chiami?}{}{-4}{ra 2, lf1 0}{35}{}
+{12}{Uh... Salve. Come ti chiami?}{}{-4}{ra 3, lf1 0}{41}{}
+{13}{Uh... Salve. Come ti chiami?}{}{-4}{ra 4, lf1 0}{47}{}
+{14}{Uh... Salve. Come ti chiami?}{}{-4}{ra 5, lf1 0}{53}{}
+{15}{Uh... Salve. Come ti chiami?}{}{-4}{ra 6, lf1 0}{59}{}
+{16}{Uh... Salve. Come ti chiami?}{}{-4}{ra 7, lf1 0}{65}{}
+{17}{Uh... Salve. Come ti chiami?}{}{-4}{ra 8, lf1 0}{71}{}
+{18}{Penso che tu debba venire con me, Willow...}{}{5}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{91}{}
+{19}{Vieni co' me, Willo...}{}{-4}{lf1 1,lf 2 0, lf 3 0, lf 4 0, lf 5 0}{91}{}
+{20}{Penso che tu debba venire con me, Willow...}{}{5}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{105}{}
+{21}{Vieni co' me, Willo...}{}{-4}{lf1 1,lf 2 1, lf 3 0, lf 4 0, lf 5 0}{105}{}
+{22}{Penso che tu debba venire con me, Willow...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{119}{}
+{23}{Vieni co' me, Willo...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 0, lf 5 0}{119}{}
+{24}{Penso che tu debba venire con me, Willow...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{131}{}
+{25}{Vieni co' me, Willo...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 0}{131}{}
+{26}{Penso che tu debba venire con me, Willow...}{}{5}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{143}{}
+{27}{Vieni co' me, Willo...}{}{-4}{lf1 1,lf 2 1, lf 3 1, lf 4 1, lf 5 1}{143}{}
+{28}{E:}{}{1}{}{0}{}
+{29}{Sono Willow. Ti piacerebbe che facessi qualcosa per te, signore?}{Sono Willow. Ti piacerebbe che facessi qualcosa per te, signorina?}{}{}{}{}
+{30}{Ehm... uhm... parlami un po' di te, Willow.}{}{5}{}{77}{}
+{31}{Cosa puoi fare per me, Willow?}{}{5}{}{77}{}
+{32}{Ehm... Uhm... Che fai tu, Willo?}{}{-4}{}{77}{}
+{33}{Ehm... Che fai tu co' me, Willo?}{}{-4}{}{77}{}
+{34}{E:}{}{1}{}{0}{}
+{35}{Sono Willow... Ti piacerebbe che facessi qualcosa per te? Oh! La tua barba è così affascinante... posso toccarla?}{Sono Willow... Ti piacerebbe che facessi qualcosa per te? Oh! La tua barba è così bella... posso toccarla?}{}{}{}{}
+{36}{Ehm... uhm... parlami un po' di te, Willow.}{}{5}{}{77}{}
+{37}{Cosa puoi fare per me, Willow?}{}{5}{}{77}{}
+{38}{Ehm... Uhm... Che fai tu, Willo?}{}{-4}{}{77}{}
+{39}{Ehm... Che fai tu co' me, Willo?}{}{-4}{}{77}{}
+{40}{E:}{}{1}{}{0}{}
+{41}{Sono Willow. Ti piacerebbe che facessi qualcosa per te, padron elfo?}{Sono Willow. Ti piacerebbe che facessi qualcosa per te, padrona elfa?}{}{}{}{}
+{42}{Ehm... uhm... parlami un po' di te, Willow.}{}{5}{}{77}{}
+{43}{Cosa puoi fare per me, Willow?}{}{5}{}{77}{}
+{44}{Ehm... Uhm... Che fai tu, Willo?}{}{-4}{}{77}{}
+{45}{Ehm... Che fai tu co' me, Willo?}{}{-4}{}{77}{}
+{46}{E:}{}{1}{}{0}{}
+{47}{Sono Willow. Ti piacerebbe che facessi qualcosa per te? ...Non sono mai stata con un mezzelfo prima d'ora...}{Sono Willow. Ti piacerebbe che facessi qualcosa per te? ...Non sono mai stata con un mezzelfo prima d'ora...}{}{}{}{}
+{48}{Ehm... uhm... parlami un po' di te, Willow.}{}{5}{}{77}{}
+{49}{Cosa puoi fare per me, Willow?}{}{5}{}{77}{}
+{50}{Ehm... Uhm... Che fai tu, Willo?}{}{-4}{}{77}{}
+{51}{Ehm... Che fai tu co' me, Willo?}{}{-4}{}{77}{}
+{52}{E:}{}{1}{}{0}{}
+{53}{Sono Willow. Ti piacerebbe che facessi qualcosa per te, signor gnomo?}{Sono Willow. Ti piacerebbe che facessi qualcosa per te, signora gnoma?}{}{}{}{}
+{54}{Ehm... uhm... parlami un po' di te, Willow.}{}{5}{}{77}{}
+{55}{Cosa puoi fare per me, Willow?}{}{5}{}{77}{}
+{56}{Ehm... Uhm... Che fai tu, Willo?}{}{-4}{}{77}{}
+{57}{Ehm... Che fai tu co' me, Willo?}{}{-4}{}{77}{}
+{58}{E:}{}{1}{}{0}{}
+{59}{Sono Willow. Ti piacerebbe che facessi qualcosa per te? Oh! Hai dei piedi davvero grandi...}{Sono Willow. Ti piacerebbe che facessi qualcosa per te? Oh! Hai dei piedi davvero grandi...}{}{}{}{}
+{60}{Ehm... uhm... parlami un po' di te, Willow.}{}{5}{}{77}{}
+{61}{Cosa puoi fare per me, Willow?}{}{5}{}{77}{}
+{62}{Ehm... Uhm... Che fai tu, Willo?}{}{-4}{}{77}{}
+{63}{Ehm... Che fai tu co' me, Willo?}{}{-4}{}{77}{}
+{64}{E:}{}{1}{}{0}{}
+{65}{Sono Willow. Ti piacerebbe che facessi qualcosa per te? Non ho mai visto un mezzorco prima d'ora...}{Sono Willow. Ti piacerebbe che facessi qualcosa per te? Non ho mai visto un mezzorco prima d'ora...}{}{}{}{}
+{66}{Ehm... uhm... parlami un po' di te, Willow.}{}{5}{}{77}{}
+{67}{Cosa puoi fare per me, Willow?}{}{5}{}{77}{}
+{68}{Ehm... Uhm... Che fai tu, Willo?}{}{-4}{}{77}{}
+{69}{Ehm... Che fai tu co' me, Willo?}{}{-4}{}{77}{}
+{70}{E:}{}{1}{}{0}{}
+{71}{Sono Willow. Oh cielo! Sei davvero enorme, vero?... [ti fissa con grandi occhi luminosi] Ehm... Ti piacerebbe che facessi qualcosa per te?}{Sono Willow. Oh cielo! Sei davvero enorme, vero?... [ti fissa con grandi occhi luminosi] Ehm... Ti piacerebbe che facessi qualcosa per te?}{}{}{}{}
+{72}{Ehm... uhm... parlami un po' di te, Willow.}{}{5}{}{77}{}
+{73}{Cosa puoi fare per me, Willow?}{}{5}{}{77}{}
+{74}{Ehm... Uhm... Che fai tu, Willo?}{}{-4}{}{77}{}
+{75}{Ehm... Che fai tu co' me, Willo?}{}{-4}{}{77}{}
+{76}{E:}{}{1}{}{0}{}
+{77}{[arrossisce e si guarda i piedi] Be'... non ho molta esperienza... sono solo una novizia. Ho bisogno che mi dica tu cosa vuoi che faccia... [ti guarda all'improvviso con i suoi grandi occhi espressivi] Però mi hanno detto che sono un'ottima allieva.}{[arrossisce e si guarda i piedi] Be'... non ho molta esperienza... sono solo una novizia. Ho bisogno che mi dica tu cosa vuoi che faccia... [ti guarda all'improvviso con i suoi grandi occhi espressivi] Però mi hanno detto che sono un'ottima allieva.}{}{}{}{lf1 1}
+{78}{Avanti, Willow... Ho qualcosa da insegnarti...}{}{5}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{79}{Avanti, Willow... Ho qualcosa da insegnarti...}{}{5}{gf2335 1}{170}{}
+{80}{Avanti, Willow... Ho qualcosa da insegnarti...}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{81}{Avanti, Willow... Ho qualcosa da insegnarti...}{}{5}{gf2336 1}{172}{}
+{82}{Sarai una donna selvaggia per me, Willow?}{}{5}{}{155}{}
+{83}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{84}{Vieni... Io insegna a te qualcosa...}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{85}{Vieni... Io insegna a te qualcosa...}{}{-4}{gf2335 1}{170}{}
+{86}{Vieni... Io insegna a te qualcosa...}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{87}{Vieni... Io insegna a te qualcosa...}{}{-4}{gf2336 1}{172}{}
+{88}{Tu fai selvaggia pe' me, Willo?}{}{-4}{}{155}{}
+{89}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{90}{T:11}{}{1}{}{91}{}
+{91}{Ciao @pcname@ [arrossisce vistosamente] Hai bisogno di qualcosa?}{Ciao @pcname@ [arrossisce vistosamente] Hai bisogno di qualcosa?}{}{}{}{lf2 1}
+{92}{Avanti, Willow... Ho qualcosa da insegnarti...}{}{5}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{93}{Avanti, Willow... Ho qualcosa da insegnarti...}{}{5}{gf2335 1}{170}{}
+{94}{Avanti, Willow... Ho qualcosa da insegnarti...}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{95}{Avanti, Willow... Ho qualcosa da insegnarti...}{}{5}{gf2336 1}{172}{}
+{96}{Sarai una donna selvaggia per me, Willow?}{}{5}{}{155}{}
+{97}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{98}{Vieni... Io insegna a te qualcosa...}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{99}{Vieni... Io insegna a te qualcosa...}{}{-4}{gf2335 1}{170}{}
+{100}{Vieni... Io insegna a te qualcosa...}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{101}{Vieni... Io insegna a te qualcosa...}{}{-4}{gf2336 1}{172}{}
+{102}{Tu fai selvaggia pe' me, Willo?}{}{-4}{}{155}{}
+{103}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{104}{T:11}{}{1}{}{91}{}
+{105}{Ehm... Ciao, @pcname@...}{Ehm... Ciao, @pcname@...}{}{}{}{lf3 1}
+{106}{Avanti, Willow... È ora di un'altra lezione...}{}{5}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{107}{Avanti, Willow... È ora di un'altra lezione...}{}{5}{gf2335 1}{170}{}
+{108}{Avanti, Willow... È ora di un'altra lezione...}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{109}{Avanti, Willow... È ora di un'altra lezione...}{}{5}{gf2336 1}{172}{}
+{110}{Sarai una donna selvaggia per me, Willow?}{}{5}{}{155}{}
+{111}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{112}{Vieni... Io insegna ancora a te...}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{113}{Vieni... Io insegna ancora a te...}{}{-4}{gf2335 1}{170}{}
+{114}{Vieni... Io insegna ancora a te...}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{115}{Vieni... Io insegna ancora a te...}{}{-4}{gf2336 1}{172}{}
+{116}{Tu fai selvaggia pe' me, Willo?}{}{-4}{}{155}{}
+{117}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{118}{T:11}{}{1}{}{91}{}
+{119}{Di nuovo qui, @pcname@?}{Di nuovo qui, @pcname@?}{}{}{}{lf4 1}
+{120}{Vieni, Willow... Ho qualcos'altro da mostrarti...}{}{5}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{121}{Vieni, Willow... Ho qualcos'altro da mostrarti...}{}{5}{gf2335 1}{170}{}
+{122}{Vieni, Willow... Ho qualcos'altro da mostrarti...}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{123}{Vieni, Willow... Ho qualcos'altro da mostrarti...}{}{5}{gf2336 1}{172}{}
+{124}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{125}{Vieni... Io insegna a te qualcos'altro...}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{126}{Vieni... Io insegna a te qualcos'altro...}{}{-4}{gf2335 1}{170}{}
+{127}{Vieni... Io insegna a te qualcos'altro...}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{128}{Vieni... Io insegna a te qualcos'altro...}{}{-4}{gf2336 1}{172}{}
+{129}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{130}{T:11}{}{1}{}{91}{}
+{131}{[con aria maliziosa] Sono pronta per la mia prossima lezione...}{[con aria maliziosa] Sono pronta per la mia prossima lezione...}{}{}{}{lf5 1}
+{132}{Ho proprio qualcosa da insegnarti, eccome...}{}{5}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{133}{Ho proprio qualcosa da insegnarti, eccome...}{}{5}{gf2335 1}{170}{}
+{134}{Ho proprio qualcosa da insegnarti, eccome...}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{135}{Ho proprio qualcosa da insegnarti, eccome...}{}{5}{gf2336 1}{172}{}
+{136}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{137}{Io insegna a te, sì...}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{138}{Io insegna a te, sì...}{}{-4}{gf2335 1}{170}{}
+{139}{Io insegna a te, sì...}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{140}{Io insegna a te, sì...}{}{-4}{gf2336 1}{172}{}
+{141}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{142}{T:11}{}{1}{}{91}{}
+{143}{Oh, @pcname@... Quello che mi hai insegnato l'ultima volta è stato incredibile! Possiamo farlo di nuovo?}{Oh, @pcname@... Quello che mi hai insegnato l'ultima volta è stato incredibile! Possiamo farlo di nuovo?}{}{}{}{lf2 0, lf3 0, lf4 0, lf5 0}
+{144}{Oh sì, piccola... Possiamo farlo tutte le volte che vuoi...}{}{5}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{145}{Oh sì, piccola... Possiamo farlo tutte le volte che vuoi...}{}{5}{gf2335 1}{170}{}
+{146}{Oh sì, piccola... Possiamo farlo tutte le volte che vuoi...}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{147}{Oh sì, piccola... Possiamo farlo tutte le volte che vuoi...}{}{5}{gf2336 1}{172}{}
+{148}{Uh... Forse più tardi...}{}{5}{}{0}{}
+{149}{Sì! Noi fa questo tanto!}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{150}{Sì! Noi fa questo tanto!}{}{-4}{gf2335 1}{170}{}
+{151}{Sì! Noi fa questo tanto!}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{152}{Sì! Noi fa questo tanto!}{}{-4}{gf2336 1}{172}{}
+{153}{Uh... Forse più tardi...}{}{-4}{}{0}{}
+{154}{T:11}{}{1}{}{91}{}
+{155}{Be'... [sembra molto a disagio] Posso provare... Se è questo ciò che vuoi davvero, dovresti andare a parlare con Bunny...}{Be'... [sembra molto a disagio] Posso provare... Se è questo ciò che vuoi davvero, dovresti andare a parlare con Bunny...}{}{}{}{}
+{156}{Grazie. Lo farò.}{}{5}{}{0}{}
+{157}{No... preferirei che lo facessi tu.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{158}{No... preferirei che lo facessi tu.}{}{5}{gf2335 1}{170}{}
+{159}{No... preferirei che lo facessi tu.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{160}{No... preferirei che lo facessi tu.}{}{5}{gf2336 1}{172}{}
+{161}{Uh... Va bene. Io va vedere lei.}{}{-4}{}{0}{}
+{162}{Ehm... Io vuole Willo.}{}{-4}{gf2334 0, gf2336 0, gf2335 0}{166}{}
+{163}{Ehm... Io vuole Willo.}{}{-4}{gf2335 1}{170}{}
+{164}{Ehm... Io vuole Willo.}{}{-4}{gf2334 1}{-2}{lf2 1, lf13 1,gf 2445 1}
+{165}{Ehm... Io vuole Willo.}{}{-4}{gf2336 1}{172}{}
+{166}{Ehm... Va bene. Però prima devi andare a pagare Madame Lil.}{Ehm... Va bene. Però prima devi andare a pagare Madame Lil.}{}{}{}{}
+{167}{Oh... va bene. Torno molto presto.}{}{5}{}{0}{}
+{168}{Uh... Va bene. Io torna.}{}{-4}{}{0}{}
+{169}{Aspettami proprio qui, ragazza... Torno subito!}{}{5}{}{0}{}
+{170}{Ehm... Hai pagato per Belle... [arrossisce vistosamente] è la pecora nell'altra stanza...}{Ehm... Hai pagato per Belle... [arrossisce vistosamente] è la pecora nell'altra stanza...}{}{}{}{}
+{171}{E:}{}{1}{}{0}{}
+{172}{Oh cielo! [sembra arrossita e un po' nervosa] Hai pagato per due di noi? Ehm... Credo che dovrai scegliere un'altra ragazza. Bunny continua a dirmi che ha certe... ehm... cose che vuole farmi...}{Oh cielo! [sembra arrossita e un po' nervosa] Hai pagato per due di noi? Ehm... Credo che dovrai scegliere un'altra ragazza. Bunny continua a dirmi che ha certe... ehm... cose che vuole farmi...}{}{}{}{gf 2445 1}
+{173}{Voglio davvero vedere Bunny che ti fa certe cose. Avanti!}{}{5}{}{-25}{}
+{174}{Oh sì! Andiamo!}{}{5}{}{-25}{}
+{175}{Magari una delle altre ragazze?}{}{5}{}{181}{}
+{176}{No... Non Bunny...}{}{5}{}{181}{}
+{177}{Sì! Lei fa cose a te! Dai!}{}{-4}{}{-25}{}
+{178}{Uh... Va bene!}{}{-4}{}{-25}{}
+{179}{Uh... No... Forse l'altra...}{}{-4}{}{181}{}
+{180}{No... No Bunnee...}{}{-4}{}{181}{}
+{181}{Chi altro vuoi?}{Chi altro vuoi?}{}{}{}{}
+{182}{Coniglietto}{}{5}{}{-25}{}
+{183}{Cassie}{}{5}{}{-28}{}
+{184}{Alice}{}{5}{}{-31}{}
+{185}{Laura}{}{5}{gf2337 1}{-34}{}
+{186}{Coniglietto}{}{-4}{}{-25}{}
+{187}{Kassee}{}{-4}{}{-28}{}
+{188}{Aliss}{}{-4}{}{-31}{}
+{189}{Lara}{}{-4}{gf2337 1}{-34}{}
+{190}{}{}{}{}{}{}
+{191}{Ehm... Va bene. Possiamo cominciare?}{Ehm... Va bene. Possiamo cominciare?}{}{}{}{}
+{192}{Oh sì! Andiamo!}{}{5}{}{-2}{lf2 1, lf13 1,gf 2445 1}
+{193}{Uh... Va bene!}{}{-4}{}{-2}{lf2 1, lf13 1,gf 2445 1}
+{194}{}{}{}{}{}{}
+{195}{Sono pronta a imparare.}{Sono pronta a imparare.}{}{}{}{lf13 0, gf2347 0, gv1040 0, gf2445 0, gf 2338 0}
+{196}{Sembra che l'insegnante abbia avuto una giornata difficile.}{Sembra che l'insegnante abbia avuto una giornata difficile.}{}{}{}{lf13 0}
+{197}{Aspetta! Non possiamo farlo qui!}{Aspetta! Non possiamo farlo qui!}{}{}{}{}
+{198}{Faresti meglio a tornare là dietro... ti perderai la festa.}{Faresti meglio a tornare là dietro... ti perderai la festa.}{}{}{}{}

@@ -1,0 +1,44 @@
+{1}{G:}{}{}{}{}{}
+{2}{B:}{}{1}{}{27}{}
+{3}{T:6}{}{1}{}{27}{}
+{4}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{5}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{6}{Che cosa avete in vendita?}{}{5}{lf1 0}{39}{}
+{7}{Cosa tu vendi?}{}{-4}{lf1 0}{39}{}
+{8}{E:}{}{1}{}{0}{}
+{9}{Percepisco il vostro grande potere, o potente mago, e vi do il benvenuto.}{Percepisco il vostro grande potere, o potente mago, e vi do il benvenuto.}{}{}{}{re +5}
+{10}{T:6}{}{1}{}{27}{}
+{11}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{12}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{13}{B:}{}{1}{}{27}{}
+{14}{E:}{}{1}{}{0}{}
+{15}{Ci rincontriamo, @pcname@. Perché siete venuto a cercarmi questa volta?}{Ci rincontriamo, @pcname@. Perché siete venuto a cercarmi questa volta?}{}{}{}{}
+{16}{T:6}{}{1}{}{27}{}
+{17}{B:}{}{1}{}{27}{}
+{18}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{19}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{20}{E:}{}{1}{}{0}{}
+{21}{Hai una strana aura attorno a te... Una sorta di turbamento, se vogliamo. Lo trovo molto strano...}{Hai una strana aura attorno a te... Una sorta di turbamento, se vogliamo. Lo trovo molto strano...}{}{}{}{}
+{22}{T:6}{}{1}{}{27}{}
+{23}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{24}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{25}{B:}{}{1}{}{27}{}
+{26}{E:}{}{1}{}{0}{}
+{27}{Hai bisogno di qualcos'altro?}{Hai bisogno di qualcos'altro?}{}{}{}{}
+{28}{T:6}{}{1}{}{27}{}
+{29}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{30}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{31}{B:}{}{1}{}{27}{}
+{32}{E:}{}{1}{}{0}{}
+{33}{Perché mi cercate, @pcname@?}{Perché mi cercate, @pcname@?}{}{}{}{}
+{34}{T:6}{}{1}{}{27}{}
+{35}{B:}{}{1}{}{27}{}
+{36}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{37}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{38}{E:}{}{1}{}{0}{}
+{39}{Le mie merci sono di natura magica. Ho anche il talento di identificare ogni cosa magica, se ne avessi bisogno. [Ti osserva attentamente.] Hai l'aria di chi viaggia... Se mai ti trovassi nel bisogno, ho delle sorelle che potrai cercare. Anche loro possiedono il talento di identificare gli oggetti magici. Vivono fuori dalle grandi città, preferendo la compagnia della terra a quella delle persone.}{Le mie merci sono di natura magica. Ho anche il talento di identificare ogni cosa magica, se ne avessi bisogno. [Ti osserva attentamente.] Hai l'aria di chi viaggia... Se mai ti trovassi nel bisogno, ho delle sorelle che potrai cercare. Anche loro possiedono il talento di identificare gli oggetti magici. Vivono fuori dalle grandi città, preferendo la compagnia della terra a quella delle persone.}{}{}{}{lf1 1}
+{40}{T:6}{}{1}{}{27}{}
+{41}{B:}{}{1}{}{27}{}
+{42}{Potete identificarmi un oggetto?}{}{5}{}{0}{ii}
+{43}{Uh... mi dici che roba è questa che tengo?}{}{-4}{}{0}{ii}
+{44}{E:}{}{1}{}{0}{}

@@ -1,0 +1,64 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. Posso chiedervi chi siete?}{}{5}{me 0, re 41}{27}{}
+{3}{Salve, Norian. Avete un momento?}{}{5}{me 1, re 41}{67}{}
+{4}{Signore! Perché parole così aspre? Ci siamo appena incontrati!}{}{5}{me 0, re -40}{11}{}
+{5}{Norian! Ho fatto qualcosa per offendervi?}{}{5}{me 1, re -40}{11}{}
+{7}{Ciao! Chi essere tu?}{}{-4}{me 0}{27}{}
+{8}{Ehi Norian! Tu parla con me...?}{}{-4}{me 1}{67}{}
+{9}{E:}{}{1}{}{0}{}
+{11}{Ne vedo di tutti i tipi in questa prigione, ragazzo... ma tu mi stai davvero dando ai nervi...}{Ne vedo di tutti i tipi in questa prigione, ragazza... ma tu mi stai davvero dando ai nervi...}{}{}{}{}
+{12}{Norian... so che c'è un modo per lasciarci tutto questo alle spalle...}{}{5}{}{23}{re +10}
+{13}{Parole come queste accorceranno la vostra permanenza qui...}{}{5}{}{16}{re -5}
+{14}{E:}{}{5}{}{0}{}
+{16}{Come? [Si fa avanti verso di te, con lo sguardo torvo] Sull'Isola, uno fa meglio a esser pronto a sostenere ciò che dice. Vuoi attaccare briga con me, ragazzo...?}{Come? [Si fa avanti verso di te, con lo sguardo torvo] Sull'Isola, una fa meglio a esser pronta a sostenere ciò che dice. Vuoi attaccare briga con me, ragazza...?}{}{}{}{}
+{17}{Sentite, non voglio creare guai...}{}{5}{}{23}{re +10}
+{18}{Queste sono le ultime parole che VOI pronuncerete mai...}{}{5}{}{}{co, fl 21}
+{19}{E:}{}{5}{}{0}{}
+{21}{E sia, ragazzo. L'Isola è un posto spietato...}{E sia, ragazza. L'Isola è un posto spietato...}{}{}{}{}
+{23}{[La fronte di Norian si corruga, poi ci ripensa] Già... non c'è motivo di far degenerare le cose. E poi al capo qui non piace che la gente si azzuffi fuori dalla fossa... forse possiamo parlare, dopotutto...}{[La fronte di Norian si corruga, poi ci ripensa] Già... non c'è motivo di far degenerare le cose. E poi al capo qui non piace che la gente si azzuffi fuori dalla fossa... forse possiamo parlare, dopotutto...}{}{}{}{}
+{24}{Mi fa piacere. Che cosa fate da queste parti, Norian?}{}{5}{}{33}{re +5}
+{25}{E:}{}{5}{}{0}{}
+{27}{Qui sull'Isola mi chiamano Norian. Niente di più, niente di meno...}{Qui sull'Isola mi chiamano Norian. Niente di più, niente di meno...}{}{}{}{}
+{28}{Salve. Che cosa fate da queste parti, Norian?}{}{5}{}{33}{}
+{30}{Ciao! Cosa tu fa qui su isola?}{}{-4}{}{33}{}
+{31}{E:}{}{1}{}{0}{}
+{33}{Cerco di stare per conto mio, perlopiù. Quando non lo faccio, distillo un po' di acquavite di patate. Le patate sono praticamente l'unica cosa che cresce su quest'isola dimenticata da Dio...}{Cerco di stare per conto mio, perlopiù. Quando non lo faccio, distillo un po' di acquavite di patate. Le patate sono praticamente l'unica cosa che cresce su quest'isola dimenticata da Dio...}{}{}{}{}
+{34}{Capisco. Deve esserci una bella richiesta di liquori forti, da queste parti...}{}{5}{}{37}{}
+{35}{Uh... gente beve tanto qui, eh?}{}{-4}{}{37}{}
+{37}{Puoi dirlo forte, ragazzo. Non c'è molto altro per distrarsi da queste parti. E questo mi rende pure piuttosto popolare qui... quasi tutti gli uomini vengono da me quando hanno qualcosa da barattare. A proposito... [Ti squadra, soppesandoti]... potrei avere un lavoretto per te, se cerchi lavoro...}{Puoi dirlo forte, ragazza. Non c'è molto altro per distrarsi da queste parti. E questo mi rende pure piuttosto popolare qui... quasi tutti gli uomini vengono da me quando hanno qualcosa da barattare. A proposito... [Ti squadra, soppesandoti]... potrei avere un lavoretto per te, se cerchi lavoro...}{}{}{}{}
+{38}{Di che genere di lavoro state parlando, Norian?}{}{5}{}{43}{}
+{39}{Uh... quale lavoro?}{}{-4}{}{43}{}
+{43}{Non è un lavoretto difficile. Commercio con un vecchio di nome Maximillian che vive là fuori nelle terre selvagge, oltre il muro del villaggio. Il vecchio Max non è un cattivo tipo, ma è pericoloso... capisci cosa intendo? Gli devo una brocca di acquavite da due settimane, ma con tutti gli uomini che stanno scomparendo avevo paura di uscire a portargliela...}{Non è un lavoretto difficile. Commercio con un vecchio di nome Maximillian che vive là fuori nelle terre selvagge, oltre il muro del villaggio. Il vecchio Max non è un cattivo tipo, ma è pericoloso... capisci cosa intendo? Gli devo una brocca di acquavite da due settimane, ma con tutti gli uomini che stanno scomparendo avevo paura di uscire a portargliela...}{}{}{}{}
+{44}{Forse potrei esservi d'aiuto?}{}{5}{}{57}{re +5}
+{45}{Che intendete dire? Chi sta scomparendo?}{}{5}{}{51}{}
+{46}{Non credo che la cosa mi interessi. Buona giornata...}{}{5}{}{0}{re -5}
+{47}{Forse io aiuta, Norian!}{}{-4}{}{57}{re +5}
+{48}{Uh... chi scompare?}{}{-4}{}{51}{}
+{49}{Uh... a me non piace questo. Cia-ciao!}{}{-4}{}{0}{re -5}
+{51}{Dovresti parlare con la guardia al cancello... ci sono uomini che escono ogni giorno a raccogliere provviste per il campo, e ultimamente alcuni di loro sono scomparsi... non se n'è trovata nemmeno una traccia. Perciò avevo paura di portare l'acquavite al vecchio Maximillian...}{Dovresti parlare con la guardia al cancello... ci sono uomini che escono ogni giorno a raccogliere provviste per il campo, e ultimamente alcuni di loro sono scomparsi... non se n'è trovata nemmeno una traccia. Perciò avevo paura di portare l'acquavite al vecchio Maximillian...}{}{}{}{}
+{52}{Forse potrei esservi d'aiuto?}{}{5}{}{57}{}
+{53}{Non credo che la cosa mi interessi. Buona giornata...}{}{5}{}{0}{}
+{54}{Forse io aiuta, Norian!}{}{-4}{}{57}{}
+{55}{Uh... a me non piace questo. Cia-ciao!}{}{-4}{}{0}{}
+{57}{Hai più fegato di me, se sei disposto ad affrontare qualunque cosa ci sia là fuori. Magari il vecchio Max non è nemmeno più vivo, ma se lo è non voglio farlo arrabbiare. Se gli porti questa brocca, te ne darò una tutta tua... non si sa mai quanto possa valere l'acquavite del vecchio Norian...}{Hai più fegato di me, se sei disposto ad affrontare qualunque cosa ci sia là fuori. Magari il vecchio Max non è nemmeno più vivo, ma se lo è non voglio farlo arrabbiare. Se gli porti questa brocca, te ne darò una tutta tua... non si sa mai quanto possa valere l'acquavite del vecchio Norian...}{}{}{}{qu1070 1}
+{58}{Lo farò e tornerò...}{}{5}{}{63}{qu1070 2}
+{59}{Forse. Ti auguro una buona giornata...}{}{5}{}{0}{}
+{60}{Uh... va bene! Io fa!}{}{-4}{}{63}{qu1070 2}
+{61}{Uh... noi parla dopo...}{}{-4}{}{0}{}
+{63}{Magnifico. Ecco l'acquavite [Ti porge una brocca], ed ecco dove viveva il vecchio Maximillian l'ultima volta che l'ho visto. [Indica un punto sulla tua mappa] Di' a Maximillian di darti un biglietto che confermi la consegna. Riportamelo indietro e ti darò una brocca tutta per te...}{Magnifico. Ecco l'acquavite [Ti porge una brocca], ed ecco dove viveva il vecchio Maximillian l'ultima volta che l'ho visto. [Indica un punto sulla tua mappa] Di' a Maximillian di darti un biglietto che confermi la consegna. Riportamelo indietro e ti darò una brocca tutta per te...}{}{}{}{in -3602, mm31}
+{64}{E:}{}{1}{}{0}{}
+{67}{Certo. Di cosa hai bisogno...?}{Certo. Di cosa hai bisogno...?}{}{}{}{}
+{68}{Che cosa fate da queste parti, Norian...?}{}{5}{qu1070 0, ni 5223}{33}{}
+{69}{Potrei riuscire a consegnare quella brocca di acquavite per voi...}{}{5}{qu1070 1, ni 5223}{57}{}
+{70}{Devo ancora consegnare l'acquavite e riportare indietro il biglietto...}{}{5}{qu1070 2, ni 5223}{79}{}
+{71}{Ho consegnato l'acquavite... ecco il biglietto...}{}{5}{qu1070 2, in 5223}{83}{in 5223}
+{73}{Cosa tu fa su isola, Norian?}{}{-4}{qu1070 0, ni 5223}{33}{}
+{74}{Forse io porta a-c-q-u-a-v-i-i-t-e, Norian?}{}{-4}{qu1070 1, ni 5223}{57}{}
+{75}{Io ancora non portato a-c-q-u-a-v-i-i-t-e né preso biglietto...}{}{-4}{qu1070 2, ni 5223}{79}{}
+{76}{Io portato a-c-q-u-a-v-i-i-t-e! Ecco biglietto!}{}{-4}{qu1070 2, in 5223}{83}{in 5223}
+{77}{E:}{}{1}{}{0}{}
+{79}{Mmmm. Ti conviene consegnargliela presto. Non voglio che il vecchio Max mi prenda in antipatia...}{Mmmm. Ti conviene consegnargliela presto. Non voglio che il vecchio Max mi prenda in antipatia...}{}{}{}{}
+{80}{E:}{}{1}{}{0}{}
+{83}{Ce l'hai fatta! Ne sono felice... apprezzo il tuo aiuto, amico. Ecco la tua brocca di acquavite. [Te la porge] Buona fortuna...}{Ce l'hai fatta! Ne sono felice... apprezzo il tuo aiuto, amico. Ecco la tua brocca di acquavite. [Te la porge] Buona fortuna...}{}{}{}{qu1070 4, in -3602}
+{84}{E:}{}{1}{}{0}{lf2 1}
+{87}{Per quanto riguarda Norian, sei a posto. Grazie ancora per l'aiuto...}{Per quanto riguarda Norian, sei a posto. Grazie ancora per l'aiuto...}{}{}{}{}

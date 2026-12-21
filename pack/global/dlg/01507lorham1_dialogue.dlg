@@ -1,0 +1,26 @@
+{1}{Salve, signore. Posso esservi d'aiuto?}{Salve, signora. Posso esservi d'aiuto?}{}{}{}{}
+{2}{Potrei chiedere chi siete, buon ogre?}{}{5}{me 0}{9}{}
+{3}{Salve, Lorham. Potrei rubarvi un momento?}{}{5}{me 1}{21}{}
+{5}{Uh... chi tu?}{}{-4}{me 0}{9}{}
+{6}{Ciao Lorrum! Io fa domande a te?}{}{-4}{me 1}{21}{}
+{7}{E:}{}{1}{}{0}{}
+{8}{}{}{}{}{}{}
+{9}{Sì, certamente. Io sono Lorham. Sono alle dipendenze del signor Edward Willoughsby, nella cui dimora vi trovate attualmente.}{Sì, certamente. Io sono Lorham. Sono alle dipendenze del signor Edward Willoughsby, nella cui dimora vi trovate attualmente.}{}{}{}{}
+{10}{Capisco. Il signor Willoughsby è in casa?}{}{5}{}{13}{}
+{11}{Ehm... dove Willuby?}{}{-4}{}{13}{}
+{12}{}{}{}{}{}{}
+{13}{No... temo che il signor Willoughsby si trovi attualmente a Caladon per importanti affari del Consiglio Industriale di Tarant. Sono certo che avrà tempo di parlarvi al suo ritorno.}{No... temo che il signor Willoughsby si trovi attualmente a Caladon per importanti affari del Consiglio Industriale di Tarant. Sono certo che avrà tempo di parlarvi al suo ritorno.}{}{}{}{}
+{14}{Quando tornerà?}{}{5}{}{17}{}
+{15}{Quando lui torna?}{}{-4}{}{17}{}
+{16}{}{}{}{}{}{}
+{17}{Non ne sono sicuro, ma sentitevi libero di passare quando volete. Sono sempre qui a vegliare sulla casa.}{Non ne sono sicuro, ma sentitevi libero di passare quando volete. Sono sempre qui a vegliare sulla casa.}{}{}{}{}
+{18}{E:}{}{1}{}{0}{}
+{20}{}{}{}{}{}{}
+{21}{Come posso esservi utile?}{Come posso esservi utile?}{}{}{}{}
+{22}{Il signor Willoughsby è tornato?}{}{5}{}{27}{}
+{24}{Ehm... Willuby tornato adesso?}{}{-4}{}{27}{}
+{25}{E:}{}{1}{}{0}{}
+{26}{}{}{}{}{}{}
+{27}{No... temo di no.}{No... temo di no.}{}{}{}{}
+{28}{K:}{}{1}{}{21}{}
+{29}{E:}{}{1}{}{0}{}

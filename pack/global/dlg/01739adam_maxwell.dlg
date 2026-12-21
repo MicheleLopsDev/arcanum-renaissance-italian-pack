@@ -1,0 +1,216 @@
+{1}{G:}{G:}{}{}{}{}
+{2}{Salve, signore. Posso chiedervi il vostro nome?}{}{5}{lf1 0, re 41}{34}{}
+{3}{Questo è stato molto maleducato.}{}{5}{lf1 0, re -40}{47}{}
+{4}{Vi ho offeso, Adam?}{}{5}{lf1 1, lf2 0}{58}{}
+{5}{Salve di nuovo, Adam. Posso farvi una domanda?}{}{5}{lf1 1, lf2 1,re 41}{64}{}
+{6}{Vi ho offeso, Adam?}{}{5}{lf1 1, lf2 1, re -40}{54}{}
+{7}{Penso che recupererò quel libro per voi, Adam. Qual è la paga?}{}{5}{qu1122 1}{102}{}
+{8}{Sto ancora cercando di recuperare il libro...}{}{5}{qu1122 2, ni 5241}{118}{}
+{9}{Ho il libro. Ecco qui.}{}{5}{lf3 0,  in 5241}{121}{re +10, in5241}
+{10}{Ho il libro. Ecco qui.}{}{5}{lf3 1,  in 5241}{126}{re +10, in5241}
+{11}{Forse la prenderò, quella collana... Quanto mi pagherete?}{}{5}{qu1123 1}{136}{}
+{12}{Sto avendo qualche difficoltà a recuperare la collana.}{}{5}{qu1123 2, ni 2825}{144}{}
+{13}{Ho la collana. Ecco... prendetela.}{}{5}{lf4 0,   in 2825}{155}{re +10, in2825}
+{14}{Ho la collana. Ecco... prendetela.}{}{5}{lf4 1,   in 2825}{160}{re +10, in2825}
+{15}{Ho un pacco per voi...}{}{5}{qu1124 2, in 5666}{168}{lf1 1, lf2 1}
+{16}{Io ha borsa per te...}{}{-4}{qu1124 2, in 5666}{168}{lf1 1, lf2 1}
+{17}{Ehilà, signore. Come vi chiamate?}{}{-4}{lf1 0, re 41}{34}{}
+{18}{Non è stato molto gentile...}{}{-4}{lf1 0, re -40}{47}{}
+{19}{Ciao Adam. Io chiede cosa?}{}{-4}{lf1 1, lf2 0}{58}{}
+{20}{Ciao Adam. Io chiede cosa?}{}{-4}{lf1 1, lf2 1}{64}{}
+{21}{Io prende libro per te. Quanto tu paga?}{}{-4}{qu1122 1}{102}{}
+{22}{Io non ha ancora libro...}{}{-4}{qu1122 2, ni 5241}{118}{}
+{23}{Io ha preso libro! Ecco. È per te.}{}{-4}{lf3 0,  in 5241}{121}{re +10, in5241}
+{24}{Io ha preso libro! Ecco. È per te.}{}{-4}{lf3 1,  in 5241}{126}{re +10, in5241}
+{25}{Forse io prende collana. Quanto tu paga me?}{}{-4}{qu1123 1}{136}{}
+{26}{Quella collana difficile da prendere!}{}{-4}{qu1123 2, ni 2825}{144}{}
+{27}{Io ha preso collana! Ecco. Prendi.}{}{-4}{lf4 0,   in 2825}{155}{re +10, in2825}
+{28}{Io ha preso collana! Ecco. Prendi.}{}{-4}{lf4 1,   in 2825}{160}{re +10, in2825}
+{29}{Potete addestrarmi come Esperto scassinatore?}{}{5}{tr14 -1}{0}{et14 174}
+{30}{Potete addestrarmi come Esperto nella disattivazione delle trappole?}{}{5}{tr15 -1}{0}{et15 197}
+{31}{Uh... io vuole impara diventa Esperto con serrature...}{}{-4}{tr14 -1}{0}{et14 174}
+{32}{Uh... io vuole impara diventa Esperto con cose disinnesca trappole.}{}{-4}{tr15 -1}{0}{et15 197}
+{33}{E:}{}{1}{}{0}{}
+{34}{Il mio nome è Adam Maxwell. ...E voi chi siete?}{Il mio nome è Adam Maxwell. ...E voi chi siete?}{}{}{}{lf1 1}
+{35}{Mi chiamo @pcname@.}{}{5}{}{64}{lf2 1}
+{36}{La cosa non vi riguarda.}{}{5}{}{41}{re-10}
+{37}{Non amo particolarmente conversare con razze inferiori...}{}{5}{ra-1}{41}{re-15}
+{38}{Io chiama @pcname@.}{}{-4}{}{64}{lf2 1}
+{39}{No.}{}{-4}{ra-8}{41}{re-10}
+{40}{Io non piacere tu, ometto.}{}{-4}{ra 8}{41}{re-15}
+{41}{Non so che farmene di qualcuno così privo di maniere... addio.}{Non so che farmene di qualcuno così privo di maniere... addio.}{}{}{}{}
+{42}{È stato molto scortese da parte mia. Chiedo scusa. Il mio nome è @pcname@.}{}{5}{}{64}{re+5, lf2 1}
+{43}{Penso che non abbiate più bisogno di vivere. Credo di poter risolvere questo problema...}{}{5}{}{}{co, fl 53}
+{44}{Scusa. Io stato cattivo. Io chiama @pcname@.}{}{-4}{}{64}{re+5, lf2 1}
+{45}{Io pensa che tu diventa morto...}{}{-4}{}{}{co, fl 53}
+{46}{E:}{}{1}{}{0}{}
+{47}{I:}{I:}{}{}{}{}
+{48}{Bene... Immagino che toccherà a me usare le buone maniere. Potrei chiedervi il vostro nome, signore?}{}{5}{}{34}{}
+{49}{Ora basta! Difendetevi!}{}{5}{}{}{co, fl 53}
+{50}{Hmm... Uh, okay. Uh... Come tu chiama?}{}{-4}{}{34}{}
+{51}{Tu solo cattivo! Io prende te!}{}{-4}{}{}{co, fl 53}
+{52}{E:}{}{1}{}{0}{}
+{53}{La morte giunge così facilmente per gli stolti...}{La morte giunge così facilmente per gli stolti...}{}{}{}{}
+{54}{Vedo che non digerite il sarcasmo. Molto bene. Vi chiedo scusa. Continuate pure...}{Vedo che non digerite il sarcasmo. Molto bene. Vi chiedo scusa. Continuate pure...}{}{}{}{}
+{55}{Ehm... Ho una domanda.}{}{5}{}{64}{}
+{56}{Vedo che siete un idiota. ...Avrei una domanda.}{}{5}{}{64}{}
+{57}{E:}{}{5}{}{0}{}
+{58}{Vi ho detto volentieri il mio nome. Se non intendete ricambiare la cortesia, allora non intendo parlarvi.}{Vi ho detto volentieri il mio nome. Se non intendete ricambiare la cortesia, allora non intendo parlarvi.}{}{}{}{}
+{59}{Chiedo scusa. Il mio nome è @pcname@.}{}{5}{}{64}{lf2 1}
+{60}{Allora battetevi con me!}{}{5}{}{}{co, fl, re -10 53}
+{61}{Io dispiace. Io chiama @pcname@.}{}{-4}{}{64}{lf2 1}
+{62}{Allora io deve uccidere te!}{}{-4}{}{}{co, fl, re -10 53}
+{63}{E:}{}{1}{}{0}{}
+{64}{Beh... Cosa vuoi, @pcname@?}{Beh... Cosa vuoi, @pcname@?}{}{}{}{}
+{65}{C:}{}{1}{}{75}{}
+{66}{T:4, 5, 6}{}{1}{}{75}{}
+{67}{Hai un lavoro che potrei svolgere?}{}{5}{rp 1001, qu1122 0}{86}{}
+{68}{Tu avere lavoro io fare?}{}{-4}{rp 1001, qu1122 0}{86}{}
+{69}{C'è qualcos'altro che potrei fare per voi?}{}{5}{rp1001, qu1122 4, qu1123 0}{131}{}
+{70}{Altro lavoro per me?}{}{-4}{rp1001, qu1122 4, qu1123 0}{131}{}
+{71}{Ditemi, perché mi avete fatto recuperare un libro dalle pagine bianche?}{}{5}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{72}{Perché non ci sono parole dentro libro?}{}{-4}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{74}{F:}{}{1}{}{0}{}
+{75}{Cos'altro ti serve, @pcname@?}{Cos'altro ti serve, @pcname@?}{}{}{}{}
+{76}{C:}{}{1}{}{75}{}
+{77}{T:4, 5, 6}{}{1}{}{75}{}
+{78}{Hai un lavoro che potrei svolgere?}{}{5}{rp 1001, qu1122 0}{86}{}
+{79}{Tu avere lavoro io fare?}{}{-4}{rp 1001, qu1122 0}{86}{}
+{80}{C'è qualcos'altro che potrei fare per voi?}{}{5}{rp1001, qu1122 4, qu1123 0}{131}{}
+{81}{Altro lavoro per me?}{}{-4}{rp1001, qu1122 4, qu1123 0}{131}{}
+{82}{Ditemi, perché mi avete fatto recuperare un libro dalle pagine bianche?}{}{5}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{83}{Perché non ci sono parole dentro libro?}{}{-4}{qa1122 3, qb 1122 4, lf0 0}{165}{}
+{84}{I:}{}{1}{re -40}{75}{re -5}
+{85}{F:}{}{1}{}{0}{}
+{86}{Ahh... Un membro del Sottobosco. Mi pareva di riconoscere il vostro nome. In effetti, abbiamo una commissione da sbrigare. Siete disponibile?}{Ahh... Un membro del Sottobosco. Mi pareva di riconoscere il vostro nome. In effetti, abbiamo una commissione da sbrigare. Siete disponibile?}{}{}{}{}
+{87}{Dipende dall'incarico...}{}{5}{}{90}{}
+{88}{Cosa tu volere io faccia?}{}{-4}{}{90}{}
+{89}{E:}{}{1}{}{0}{}
+{90}{La dimora della vedova Misk, situata qui a Caladon, ospita una vasta biblioteca di libri rari e insoliti appartenuti al marito recentemente scomparso. Uno dei nostri clienti desidera ottenere un volume che suscita in lui un interesse particolare. È un tomo molto antico intitolato Divinazioni e Magie per il Mago Esperto. Potete recuperarlo per me?}{La dimora della vedova Misk, situata qui a Caladon, ospita una vasta biblioteca di libri rari e insoliti appartenuti al marito recentemente scomparso. Uno dei nostri clienti desidera ottenere un volume che suscita in lui un interesse particolare. È un tomo molto antico intitolato Divinazioni e Magie per il Mago Esperto. Potete recuperarlo per me?}{}{}{}{qu1122 1}
+{91}{Sì, posso farlo. Qual è il compenso?}{}{5}{}{102}{}
+{92}{Al momento non mi interessa. Forse più tardi...}{}{5}{}{96}{}
+{93}{Sì. Io fa. Quanto tu paga me?}{}{-4}{}{102}{}
+{94}{Io non sa. Forse io fa dopo.}{}{-4}{}{96}{}
+{95}{E:}{}{1}{}{0}{}
+{96}{Beh... Vedo che la vostra dedizione al Sottobosco è alquanto scarsa. Non importa... Troverò qualcuno più devoto alla causa.}{Beh... Vedo che la vostra dedizione al Sottobosco è alquanto scarsa. Non importa... Troverò qualcuno più devoto alla causa.}{}{}{}{}
+{97}{Posso chiedervi qualcos'altro?}{}{5}{}{75}{}
+{98}{Ripensandoci... Lo farò. Qual è la paga?}{}{5}{}{102}{}
+{99}{Io chiede altra cosa?}{}{-4}{}{75}{}
+{100}{Hmmm... Io prende! Quanto tu paga?}{}{-4}{}{102}{}
+{101}{E:}{}{1}{}{0}{}
+{102}{Non è un grosso incarico. Tuttavia, il cliente paga profumatamente. 250 monete vi vanno bene?}{Non è un grosso incarico. Tuttavia, il cliente paga profumatamente. 250 monete vi vanno bene?}{}{}{}{}
+{103}{Affare fatto. Tornerò presto a portarvelo.}{}{5}{}{0}{qu1122 2}
+{104}{Lo farò per 350. Siamo d'accordo?}{}{5}{ch -11}{110}{re -5}
+{105}{Lo farò per 350. Siamo d'accordo?}{}{5}{ch 12}{114}{re +5}
+{106}{Va bene. Io prende. Torna presto.}{}{-4}{}{0}{qu1122 2}
+{107}{Io in gamba. Io vuole 350 monete. Va bene?}{}{-4}{ch -11}{110}{re -5}
+{108}{Io in gamba. Io vuole 350 monete. Va bene?}{}{-4}{ch 12}{114}{re +5}
+{109}{E:}{}{1}{}{0}{}
+{110}{Recuperare un libro non vale certo tanto! Le 250 monete non erano trattabili. O accettate, o andate per la vostra strada.}{Recuperare un libro non vale certo tanto! Le 250 monete non erano trattabili. O accettate, o andate per la vostra strada.}{}{}{}{}
+{111}{Accetto. Tornerò presto con il libro.}{}{5}{}{0}{qu1122 2}
+{112}{Va bene. Io prende per 250. Io torna.}{}{-4}{}{0}{qu1122 2}
+{113}{E:}{}{1}{}{0}{}
+{114}{Beh... Potrebbe essere difficile da recuperare. D'accordo. Che siano 350. Accettate l'incarico?}{Beh... Potrebbe essere difficile da recuperare. D'accordo. Che siano 350. Accettate l'incarico?}{}{}{}{lf3 1}
+{115}{Affare fatto. Tornerò presto a portarvelo.}{}{5}{}{0}{qu1122 2}
+{116}{Va bene. Io prende. Torna presto.}{}{-4}{}{0}{qu1122 2}
+{117}{E:}{}{1}{}{0}{}
+{118}{Vi prego di recuperare il tomo al più presto. Il nostro cliente sta iniziando a stancarsi dell'attesa.}{Vi prego di recuperare il tomo al più presto. Il nostro cliente sta iniziando a stancarsi dell'attesa.}{}{}{}{}
+{119}{K:}{}{1}{}{75}{}
+{120}{E:}{}{1}{}{0}{}
+{121}{Ben fatto! Ecco le 250 monete che avevamo concordato. Grazie per l'aiuto. La vostra dedizione verrà segnalata al Sottobosco.}{Ben fatto! Ecco le 250 monete che avevamo concordato. Grazie per l'aiuto. La vostra dedizione verrà segnalata al Sottobosco.}{}{}{}{$$ 250,  qu1122 4}
+{122}{Grazie @npcname@. Addio.}{}{5}{}{0}{}
+{123}{Grazie @npcname@. Posso chiedervi una cosa?}{}{5}{}{75}{}
+{124}{Grazie @npcname@. Ciao ciao.}{}{-4}{}{0}{}
+{125}{Grazie @npcname@. Io chiedere altra cosa?}{}{-4}{}{75}{}
+{126}{Ben fatto! Ecco le 350 monete che avevamo concordato. Grazie per l'aiuto. La vostra dedizione verrà segnalata al Sottobosco.}{Ben fatto! Ecco le 350 monete che avevamo concordato. Grazie per l'aiuto. La vostra dedizione verrà segnalata al Sottobosco.}{}{}{}{$$ 350, qu1122 4}
+{127}{Grazie @npcname@. Addio.}{}{5}{}{0}{}
+{128}{Grazie @npcname@. Posso chiedervi una cosa?}{}{5}{}{75}{}
+{129}{Grazie @npcname@. Ciao ciao.}{}{-4}{}{0}{}
+{130}{Grazie @npcname@. Io chiedere altra cosa?}{}{-4}{}{75}{}
+{131}{Molto bene. La vostra dedizione è ammirevole. Sì, c'è un altro incarico. Sarà più difficile. C'è una collana dal valore inestimabile, la Collana della Regina K'na S'ea, custodita in una cassaforte al Museo di Caladon. Abbiamo un cliente molto interessato a entrare in possesso del monile. Vi interessa?}{Molto bene. La vostra dedizione è ammirevole. Sì, c'è un altro incarico. Sarà più difficile. C'è una collana dal valore inestimabile, la Collana della Regina K'na S'ea, custodita in una cassaforte al Museo di Caladon. Abbiamo un cliente molto interessato a entrare in possesso del monile. Vi interessa?}{}{}{}{qu1123 1}
+{132}{Credo di poterci riuscire. Qual è la paga?}{}{5}{}{136}{}
+{133}{Non saprei. Sembra una sfida ben più ardua...}{}{5}{}{144}{}
+{134}{Io può fare quello! Quanto tu paga me?}{}{-4}{}{136}{}
+{135}{Io non sa. Quella forse troppo difficile da prende...}{}{-4}{}{144}{}
+{136}{Devo avvertirvi. Il museo ha adottato una sorta di nuovo sistema di sicurezza tecnologico. Non ne conosco i dettagli, ma potrebbe esservi utile ispezionare a fondo il museo prima di sottrarre la collana. ...È una missione pericolosa, perciò la paga è di 550 monete. Accettate?}{Devo avvertirvi. Il museo ha adottato una sorta di nuovo sistema di sicurezza tecnologico. Non ne conosco i dettagli, ma potrebbe esservi utile ispezionare a fondo il museo prima di sottrarre la collana. ...È una missione pericolosa, perciò la paga è di 550 monete. Accettate?}{}{}{}{}
+{137}{Sì. Lo farò per 550. Grazie per l'avvertimento.}{}{5}{}{0}{qu1123 2}
+{138}{Sembra davvero pericoloso. Vorrei 750 monete per rubare il gioiello.}{}{5}{ch -11}{151}{re -5}
+{139}{Sembra davvero pericoloso. Vorrei 750 monete per rubare il gioiello.}{}{5}{ch 12}{148}{}
+{140}{Va bene. Io fare. Io tornare.}{}{-4}{}{0}{qu1123 2}
+{141}{Brutta faccenda. Io vuole 750 monete.}{}{-4}{ch -11}{151}{re -5}
+{142}{Brutta faccenda. Io vuole 750 monete.}{}{-4}{ch 12}{148}{}
+{143}{E:}{}{1}{}{0}{}
+{144}{Capisco. Il rischio che comporta ha dissuaso molti della nostra gilda dal tentare il furto della collana. Grazie per il vostro aiuto con il libro. Addio.}{Capisco. Il rischio che comporta ha dissuaso molti della nostra gilda dal tentare il furto della collana. Grazie per il vostro aiuto con il libro. Addio.}{}{}{}{}
+{145}{Aspettate! Ci proverò. Quanto mi pagherete?}{}{5}{}{136}{}
+{146}{Aspetta! Io prova a prende! Quanto tu paga me?}{}{-4}{}{136}{}
+{147}{E:}{}{1}{}{0}{}
+{148}{Hmm... Siete l'unico membro che ho trovato disposto a correre il rischio. Quindi sì, 750 monete è una cifra accettabile.}{Hmm... Siete l'unico membro che ho trovato disposto a correre il rischio. Quindi sì, 750 monete è una cifra accettabile.}{}{}{}{lf4 1}
+{149}{Li farò spostare in un batter d'occhio!}{}{5}{}{0}{qu1123 2}
+{150}{Va bene. Io fare. Io tornare.}{}{-4}{}{0}{qu1123 2}
+{151}{È una pretesa irragionevole. Ritengo che 550 monete sia un'offerta molto generosa. Se non vi basta, troverò qualcun altro per questo compito.}{È una pretesa irragionevole. Ritengo che 550 monete sia un'offerta molto generosa. Se non vi basta, troverò qualcun altro per questo compito.}{}{}{}{}
+{152}{Va bene. Lo farò per 550.}{}{5}{}{0}{qu1123 2}
+{153}{Va bene. Io fa.}{}{-4}{}{0}{qu1123 2}
+{154}{F:}{}{1}{}{0}{}
+{155}{Perbacco! Avete un talento straordinario. Ottimo lavoro. Ecco le 550 monete promesse. Il Sottobosco vi ringrazia.}{Perbacco! Avete un talento straordinario. Ottimo lavoro. Ecco le 550 monete promesse. Il Sottobosco vi ringrazia.}{}{}{}{$$ 550, qu1123 4}
+{156}{Grazie @npcname@. Addio.}{}{5}{}{0}{}
+{157}{Grazie @npcname@. Posso chiedervi una cosa?}{}{5}{}{75}{}
+{158}{Grazie @npcname@. Ciao ciao.}{}{-4}{}{0}{}
+{159}{Grazie @npcname@. Io chiedere altra cosa?}{}{-4}{}{75}{}
+{160}{Perbacco! Avete un talento straordinario. Ottimo lavoro. Ecco le 750 monete promesse. Il Sottobosco vi ringrazia.}{Perbacco! Avete un talento straordinario. Ottimo lavoro. Ecco le 750 monete promesse. Il Sottobosco vi ringrazia.}{}{}{}{$$ 750, qu1123 4}
+{161}{Grazie @npcname@. Addio.}{}{5}{}{0}{}
+{162}{Grazie @npcname@. Posso chiedervi una cosa?}{}{5}{}{75}{}
+{163}{Grazie @npcname@. Ciao ciao.}{}{-4}{}{0}{}
+{164}{Grazie @npcname@. Io chiedere altra cosa?}{}{-4}{}{75}{}
+{165}{Ahh... Molto perspicace da parte vostra. Il testo è stato celato, affinché non possa essere scorto da chi non possiede le conoscenze adatte. Non preoccupatevi, però: il nostro cliente ne padroneggia bene l'uso. Sarà estremamente soddisfatto che l'abbiate recuperato. Grazie.}{Ahh... Molto perspicace da parte vostra. Il testo è stato celato, affinché non possa essere scorto da chi non possiede le conoscenze adatte. Non preoccupatevi, però: il nostro cliente ne padroneggia bene l'uso. Sarà estremamente soddisfatto che l'abbiate recuperato. Grazie.}{}{}{}{lf0 1}
+{166}{K:}{}{1}{}{75}{}
+{167}{E:}{}{1}{}{0}{}
+{168}{Ahh... I gioielli. Sì. Li stavo aspettando... Qua. Fatemeli vedere. [prende la borsa dalle vostre mani e ci guarda dentro] ...Sì. Sembra tutto in ordine. Ci avete reso un grande servigio, trasportandoli attraverso canali alternativi.}{Ahh... I gioielli. Sì. Li stavo aspettando... Qua. Fatemeli vedere. [prende la borsa dalle vostre mani e ci guarda dentro] ...Sì. Sembra tutto in ordine. Ci avete reso un grande servigio, trasportandoli attraverso canali alternativi.}{}{}{}{qu1124 4, in 5666}
+{169}{È stato un piacere aiutare. Mi è stato detto che avrei ricevuto un compenso?}{}{5}{}{171}{}
+{170}{Io felice di aiuta. Lui detto io prende qualcosa?}{}{-4}{}{171}{}
+{171}{Sì... Sì. Il compenso. Mi è stato detto di offrirvi un piccolo extra, visto che il carico che avete consegnato era di tale importanza. Ecco 350 monete per il disturbo. Il Sottobosco vi ringrazia.}{Sì... Sì. Il compenso. Mi è stato detto di offrirvi un piccolo extra, visto che il carico che avete consegnato era di tale importanza. Ecco 350 monete per il disturbo. Il Sottobosco vi ringrazia.}{}{}{}{$$ 350}
+{172}{K:}{}{1}{}{75}{}
+{173}{E:}{}{1}{}{0}{}
+{174}{Sì... posso farlo. Però voglio 500 monete in anticipo come compenso per l'addestramento.}{Sì... posso farlo. Però voglio 500 monete in anticipo come compenso per l'addestramento.}{}{}{}{}
+{175}{Accetto. Sono pronto per l'addestramento.}{}{5}{$$500, sk14 9}{188}{}
+{176}{Va bene. Facciamola finita.}{}{5}{$$500, sk14 9}{188}{}
+{177}{Accetto. Sono pronto per l'addestramento.}{}{5}{$$500, sk14 -8}{184}{}
+{178}{Va bene. Facciamola finita.}{}{5}{$$500, sk14 -8}{184}{}
+{179}{Dovrò tornare più tardi con più monete. Arrivederci.}{}{5}{$$-499}{0}{}
+{180}{Uh... Va bene. Io pronto.}{}{-4}{$$500, sk14 9}{188}{}
+{181}{Uh... Va bene. Io pronto.}{}{-4}{$$500, sk14 -8}{184}{}
+{182}{Uh... Io andare a prendere altra moneta. Tornare dopo.}{}{-4}{$$-499}{0}{}
+{183}{F:}{}{1}{}{0}{}
+{184}{[Dopo aver lavorato con voi per qualche istante, si ferma.] Un momento... Avete indubbiamente una certa dimestichezza con le serrature, ma non credo abbiate ancora la preparazione necessaria per avanzare al grado di Esperto. Andate a migliorare ancora un po' la vostra abilità, poi ne riparleremo.}{[Dopo aver lavorato con voi per qualche istante, si ferma.] Un momento... Avete indubbiamente una certa dimestichezza con le serrature, ma non credo abbiate ancora la preparazione necessaria per avanzare al grado di Esperto. Andate a migliorare ancora un po' la vostra abilità, poi ne riparleremo.}{}{}{}{}
+{185}{D'accordo. Tornerò presto.}{}{5}{}{0}{}
+{186}{Va bene. Io tornare.}{}{-4}{}{0}{}
+{187}{F:}{}{1}{}{0}{}
+{188}{Grazie. [Prende le monete dalle vostre mani] Ecco, lasciate che vi mostri qualche trucco. [Procede ad ampliare nel dettaglio la vostra conoscenza sulle varianti dei meccanismi di serratura.] ...Molto bene, @pcname@. Avete raggiunto il grado di Esperto Scassinatore.}{Grazie. [Prende le monete dalle vostre mani] Ecco, lasciate che vi mostri qualche trucco. [Procede ad ampliare nel dettaglio la vostra conoscenza sulle varianti dei meccanismi di serratura.] ...Molto bene, @pcname@. Avete raggiunto il grado di Esperto Scassinatore.}{}{}{}{tr14 2, $$-500, rq2183}
+{189}{Grazie. Adesso, dove posso trovare il Maestro Scassinatore?}{}{5}{}{191}{}
+{190}{Grazie. Dove Maestro Scasso addestrare uomo trovarsi?}{}{-4}{}{191}{}
+{191}{[con aria leggermente divertita] So esattamente dove si trova! J.T. Morgan è l'uomo che fa per voi. È facilissimo da trovare in questo momento, dato che sta scontando l'ergastolo proprio qui nelle prigioni di Caladon. Buona fortuna nel tentativo di diventare Maestro Scassinatore! ...Ne avrete davvero bisogno!}{[con aria leggermente divertita] So esattamente dove si trova! J.T. Morgan è l'uomo che fa per voi. È facilissimo da trovare in questo momento, dato che sta scontando l'ergastolo proprio qui nelle prigioni di Caladon. Buona fortuna nel tentativo di diventare Maestro Scassinatore! ...Ne avrete davvero bisogno!}{}{}{}{ru2173}
+{192}{Beh... la cosa potrebbe essere problematica. Grazie comunque. Arrivederci.}{}{5}{}{0}{}
+{193}{Pare proprio che mi servirà! Grazie per l'addestramento. Arrivederci.}{}{5}{}{0}{}
+{194}{Oh! Questo non buono. Uh... Grazie per addestrare me. Ciao ciao.}{}{-4}{}{0}{}
+{195}{Uh!... A me servire fortuna forse! Grazie per addestramento. Io andare adesso. Ciao ciao.}{}{-4}{}{0}{}
+{196}{E:}{}{1}{}{0}{}
+{197}{Sì... posso farlo. Però voglio 500 monete in anticipo come compenso per l'addestramento.}{Sì... posso farlo. Però voglio 500 monete in anticipo come compenso per l'addestramento.}{}{}{}{}
+{198}{Accetto. Sono pronto per l'addestramento.}{}{5}{$$500, sk15 9}{211}{}
+{199}{Va bene. Facciamola finita.}{}{5}{$$500, sk15 9}{211}{}
+{200}{Accetto. Sono pronto per l'addestramento.}{}{5}{$$500, sk15 -8}{207}{}
+{201}{Va bene. Facciamola finita.}{}{5}{$$500, sk15 -8}{207}{}
+{202}{Dovrò tornare più tardi con più monete. Arrivederci.}{}{5}{$$-499}{0}{}
+{203}{Uh... Va bene. Io pronto.}{}{-4}{$$500, sk15 9}{211}{}
+{204}{Uh... Va bene. Io pronto.}{}{-4}{$$500, sk15 -8}{207}{}
+{205}{Uh... Io andare a prendere altra moneta. Tornare dopo.}{}{-4}{$$-499}{0}{}
+{206}{F:}{}{1}{}{0}{}
+{207}{[Dopo aver lavorato con voi per qualche istante, si ferma.] Un momento... Avete indubbiamente una certa dimestichezza nel disattivare le trappole, ma non credo abbiate ancora la preparazione necessaria per avanzare al grado di Esperto. Andate a migliorare ancora un po' la vostra abilità, poi ne riparleremo.}{[Dopo aver lavorato con voi per qualche istante, si ferma.] Un momento... Avete indubbiamente una certa dimestichezza nel disattivare le trappole, ma non credo abbiate ancora la preparazione necessaria per avanzare al grado di Esperto. Andate a migliorare ancora un po' la vostra abilità, poi ne riparleremo.}{}{}{}{}
+{208}{D'accordo. Tornerò presto.}{}{5}{}{0}{}
+{209}{Va bene. Io tornare.}{}{-4}{}{0}{}
+{210}{F:}{}{1}{}{0}{}
+{211}{Grazie. [Prende le monete dalle vostre mani] Ecco, lasciate che vi mostri qualche trucco. [Procede ad ampliare la vostra conoscenza sulla disattivazione delle trappole, dimostrandovi diversi nuovi metodi.] ...Molto bene, @pcname@. Avete raggiunto il grado di Esperto nella disattivazione di trappole.}{Grazie. [Prende le monete dalle vostre mani] Ecco, lasciate che vi mostri qualche trucco. [Procede ad ampliare la vostra conoscenza sulla disattivazione delle trappole, dimostrandovi diversi nuovi metodi.] ...Molto bene, @pcname@. Avete raggiunto il grado di Esperto nella disattivazione di trappole.}{}{}{}{tr15 2, $$-500, rq2184}
+{212}{Vi ringrazio. Ora, dove potrei trovare il Maestro?}{}{5}{}{214}{}
+{213}{Grazie. Dove sta uomo Maestro che addestra?}{}{-4}{}{214}{}
+{214}{[con aria leggermente divertita] So esattamente dove si trova! Daniel McPherson è l'uomo che cercate. La sua casa è proprio di fronte alla mia, qui a Caladon, ma è sempre impegnato. Il re lo convoca continuamente per migliorare le difese del castello. Mi sorprenderebbe se trovasse ancora il tempo di insegnare.}{[con aria leggermente divertita] So esattamente dove si trova! Daniel McPherson è l'uomo che cercate. La sua casa è proprio di fronte alla mia, qui a Caladon, ma è sempre impegnato. Il re lo convoca continuamente per migliorare le difese del castello. Mi sorprenderebbe se trovasse ancora il tempo di insegnare.}{}{}{}{ru2174}
+{215}{Beh... la cosa potrebbe essere problematica. Grazie comunque. Arrivederci.}{}{5}{}{0}{}
+{216}{Oh! Questo non buono. Uh... Grazie per addestrare me. Ciao ciao.}{}{-4}{}{0}{}
+{217}{E:}{}{1}{}{0}{}

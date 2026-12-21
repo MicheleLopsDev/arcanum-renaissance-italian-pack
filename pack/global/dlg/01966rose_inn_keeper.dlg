@@ -1,0 +1,112 @@
+{1}{G:}{}{}{}{}{lf 13 0, lf 14 0}
+{2}{Salve.}{}{5}{lf1 0, re 41}{25}{}
+{3}{Accoglie sempre in questo modo i nuovi clienti?!}{}{5}{lf1 0, re -40}{19}{}
+{4}{Salve, locandiere. Posso disturbarla un momento?}{}{5}{lf1 1, re 41}{25}{}
+{5}{Ehm... Posso farvi una domanda, locandiere?}{}{5}{lf1 1, re -40}{25}{}
+{13}{Potreste rispondermi ad alcune domande su questi fiammiferi?}{}{5}{in5671}{93}{}
+{14}{Tu chi sei?}{}{-4}{lf1 0, re 41}{25}{}
+{15}{Chi sei tu, cattivone?}{}{-4}{lf1 0, re -40}{19}{}
+{16}{Parla con locand'ere?}{}{-4}{lf1 1, re 41}{25}{}
+{17}{Ehm... Io chiede cosa a Locandiere?}{}{-4}{lf1 1, re -40}{25}{}
+{18}{E:}{}{1}{}{0}{}
+{19}{Non serviamo la vostra specie qui. Allontanatevi dai locali o sarò costretto a chiamare le guardie.}{Non serviamo la vostra specie qui. Allontanatevi dai locali o sarò costretto a chiamare le guardie.}{}{}{}{}
+{20}{Ehm... io "ho" i soldi...}{}{5}{}{83}{}
+{21}{Humph! Porterò i miei soldi altrove allora!}{}{5}{}{83}{}
+{22}{Uh... io c'ha soldi...}{}{-4}{}{83}{}
+{23}{Bah! Io prendere moneta posto meglio allora!}{}{-4}{}{83}{}
+{24}{F:}{}{1}{}{0}{}
+{25}{In cosa posso esserle utile?}{In cosa posso esserle utile?}{}{}{}{}
+{26}{Vorrei una stanza per la notte.}{}{5}{lf 10 0}{45}{}
+{27}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha7, lf 10 0}{52}{}
+{28}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha-6, lf 10 0}{57}{}
+{29}{Io sta qui stanotte?}{}{-4}{lf 10 0}{45}{}
+{30}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha7, lf 10 0}{52}{}
+{31}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{32}{C:}{}{1}{}{35}{}
+{33}{E:}{}{1}{}{0}{}
+{34}{}{}{}{}{}{}
+{35}{C'è qualcos'altro?}{C'è qualcos'altro?}{}{}{}{}
+{36}{Vorrei una stanza per la notte.}{}{5}{lf 10 0}{45}{}
+{37}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha7, lf 10 0}{52}{}
+{38}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha-6, lf 10 0}{57}{}
+{39}{Io sta qui stanotte?}{}{-4}{lf 10 0}{45}{}
+{40}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha7, lf 10 0}{52}{}
+{41}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{42}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{43}{E:}{}{1}{}{0}{}
+{44}{}{}{}{}{}{}
+{45}{Oh, ma certo, signore. Saranno 25 monete, prego.}{Oh, ma certo, signora. Saranno 25 monete, prego.}{}{}{}{}
+{46}{Ecco a voi.}{}{5}{$$ 25}{-2}{$$-25, lf 10 1}
+{47}{Oh! È un po' caro... [sospiro] Ecco.}{}{5}{$$ 25}{-2}{$$-25, lf 10 1}
+{48}{Ehm... ecco.}{}{-4}{$$ 25}{-2}{$$-25, lf 10 1}
+{49}{Oh! Quello tanti... [sospiro] Ecco.}{}{-4}{$$ 25}{-2}{$$-25, lf 10 1}
+{50}{Va bene, ma ora avrei altre domande.}{}{5}{}{35}{}
+{51}{Ehm... Io avere altre domande.}{}{-4}{}{35}{}
+{52}{Oh, sì signore! Sarei oltremodo lieto se volesse onorare il mio locale della sua presenza per un soggiorno prolungato. Hmm... [riflette un momento] Per ringraziarla di tanta preferenza, ridurrò la tariffa a 130 monete per l'intera settimana.}{Oh, sì signora! Sarei oltremodo lieto se volesse onorare il mio locale della sua presenza per un soggiorno prolungato. Hmm... [riflette un momento] Per ringraziarla di tanta preferenza, ridurrò la tariffa a 130 monete per l'intera settimana.}{}{}{}{}
+{53}{Grazie. Ecco.}{}{5}{$$ 130}{-5}{$$-130, lf 10 1}
+{54}{Ehm... Grassie. Ecco.}{}{-4}{$$ 130}{-5}{$$-130, lf 10 1}
+{55}{Va bene, ma ora avrei altre domande.}{}{5}{}{35}{}
+{56}{Ehm... Io avere altre domande.}{}{-4}{}{35}{}
+{57}{Oh! Ma certamente... La tariffa per una settimana è di 175 monete, signore.}{Oh! Ma certamente... La tariffa per una settimana è di 175 monete, signora.}{}{}{}{}
+{58}{Grazie. Ecco.}{}{5}{$$ 175}{-5}{$$-175, lf 10 1}
+{59}{Cosa?! Non offrite uno sconto per il pagamento anticipato?}{}{5}{}{78}{}
+{60}{Ehm... Grassie. Ecco.}{}{-4}{$$ 175}{-5}{$$-175, lf 10 1}
+{61}{Che'! Non costa meno stare tanto?}{}{-4}{}{78}{}
+{62}{Va bene, ma ora avrei altre domande.}{}{5}{}{35}{}
+{63}{Ehm... Io avere altre domande.}{}{-4}{}{35}{}
+{64}{Grazie signore! Troverete la vostra stanza in fondo al corridoio. La porta sarà aperta. Spero proprio che il vostro soggiorno sia di vostro gradimento.}{Grazie signora! Troverete la vostra stanza in fondo al corridoio. La porta sarà aperta. Spero proprio che il vostro soggiorno sia di vostro gradimento.}{}{}{}{}
+{65}{Grazie.}{}{5}{}{0}{}
+{66}{Uh... Grassie.}{}{-4}{}{0}{}
+{67}{K:}{}{1}{}{35}{}
+{68}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{69}{E:}{}{1}{}{0}{}
+{71}{Grazie signore! Troverete la vostra stanza in fondo al corridoio. La porta sarà aperta. Spero proprio che il vostro soggiorno sia di vostro gradimento.}{Grazie signora! Troverete la vostra stanza in fondo al corridoio. La porta sarà aperta. Spero proprio che il vostro soggiorno sia di vostro gradimento.}{}{}{}{}
+{72}{Grazie.}{}{5}{}{0}{}
+{73}{Uh... Grassie.}{}{-4}{}{0}{}
+{74}{K:}{}{1}{}{35}{}
+{75}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{76}{E:}{}{1}{}{0}{}
+{78}{Mi spiace, signore. Le prenotazioni sono state estremamente fitte ultimamente. Sono piuttosto sorpreso che abbiamo persino una stanza disponibile. Sono certo che non resterà libera a lungo, qualora decidesse di rifiutarla.}{Mi spiace, signora. Le prenotazioni sono state estremamente fitte ultimamente. Sono piuttosto sorpreso che abbiamo persino una stanza disponibile. Sono certo che non resterà libera a lungo, qualora decidesse di rifiutarla.}{}{}{}{}
+{79}{[sospira] Ecco.}{}{5}{$$ 175}{-5}{$$-175, lf 10 1}
+{80}{[sospira] Ecco.}{}{-4}{$$ 175}{-5}{$$-175, lf 10 1}
+{81}{Va bene, ma ora avrei altre domande.}{}{5}{}{35}{}
+{82}{Ehm... Io avere altre domande.}{}{-4}{}{35}{}
+{83}{Oh!... Vi prego di scusarmi signore! Vi avevo scambiato per qualcun altro. Come posso esservi utile?}{Oh!... Vi prego di scusarmi signora! Vi avevo scambiata per qualcun altro. Come posso esservi utile?}{}{}{}{}
+{84}{Vorrei una stanza per la notte.}{}{5}{lf 10 0}{45}{}
+{85}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha7, lf 10 0}{52}{}
+{86}{Mi fermerò in città per un po'. Vorrei una stanza per una settimana.}{}{5}{ha-6, lf 10 0}{57}{}
+{87}{Io sta qui stanotte?}{}{-4}{lf 10 0}{45}{}
+{88}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha7, lf 10 0}{52}{}
+{89}{Io sta qui tanto. Io prende stanza per settimana?}{}{-4}{ha-6, lf 10 0}{57}{}
+{90}{C:}{}{1}{lf 14 0}{35}{lf 14 1}
+{91}{E:}{}{1}{}{0}{}
+{93}{Fiammiferi? [li guarda] Sì... Questi sono i nostri fiammiferi. Che domanda avete a proposito, signore?}{Fiammiferi? [li guarda] Sì... Questi sono i nostri fiammiferi. Che domanda avete a proposito, signora?}{}{}{}{}
+{94}{L'ho trovato su un uomo morto allo schianto dello Zephyr della IFS. Lo conoscevate?}{}{5}{}{97}{}
+{95}{E:}{}{1}{}{0}{}
+{97}{No... Non conoscevo nessuno... Aspetta! Sì... Sì. C'era una persona che avrebbe potuto essere...}{No... Non conoscevo nessuno... Aspetta! Sì... Sì. C'era una persona che avrebbe potuto essere...}{}{}{}{}
+{98}{Chi?}{}{5}{}{100}{}
+{99}{E:}{}{1}{}{0}{}
+{100}{Be'... è davvero una storia stranissima. Una notte, sul tardi, notai ogni sorta di luci e suoni bizzarri provenire dal Cerchio. Non molto tempo dopo che quel baccano fu cessato, arrivò qui un uomo emaciato e scarmigliato, chiedendo una stanza per la notte. Il poveretto aveva un aspetto davvero spaventoso.}{Be'... è davvero una storia stranissima. Una notte, sul tardi, notai ogni sorta di luci e suoni bizzarri provenire dal Cerchio. Non molto tempo dopo che quel baccano fu cessato, arrivò qui un uomo emaciato e scarmigliato, chiedendo una stanza per la notte. Il poveretto aveva un aspetto davvero spaventoso.}{}{}{}{}
+{101}{Davvero? Cosa c'era di così strano in lui?}{}{5}{}{104}{}
+{102}{Che aspetto aveva?}{}{5}{}{104}{}
+{103}{E:}{}{1}{}{0}{}
+{104}{Aveva un aspetto alquanto bizzarro, scarno, sbarbato, ma con i tratti e gli abiti di un nano... Eppure, non poteva assolutamente essere un nano! "Nessun" nano di cui abbia mai sentito parlare sacrificherebbe la propria barba al coltello... Ancora oggi non posso dire di aver conosciuto veramente la sua razza.}{Aveva un aspetto alquanto bizzarro, scarno, sbarbato, ma con i tratti e gli abiti di un nano... Eppure, non poteva assolutamente essere un nano! "Nessun" nano di cui abbia mai sentito parlare sacrificherebbe la propria barba al coltello... Ancora oggi non posso dire di aver conosciuto veramente la sua razza.}{}{}{}{}
+{105}{Che bizzarria...}{}{5}{}{108}{}
+{106}{C'è altro?}{}{5}{}{108}{}
+{107}{E:}{}{1}{}{0}{}
+{108}{Non aveva monete con sé. ...Stavo per cacciarlo via, quando mi offrì una lama nanica eccezionalmente fine come compenso. Era un pezzo bellissimo, inciso con le iniziali B.M.C. Ha spuntato un gran prezzo quando l'ho venduta...}{Non aveva monete con sé. ...Stavo per cacciarlo via, quando mi offrì una lama nanica eccezionalmente fine come compenso. Era un pezzo bellissimo, inciso con le iniziali B.M.C. Ha spuntato un gran prezzo quando l'ho venduta...}{}{}{}{}
+{109}{Doveva assolutamente essere un nano! C'era qualcos'altro?}{}{5}{}{112}{}
+{110}{Ti ha detto qualcosa?}{}{5}{}{112}{}
+{111}{E:}{}{1}{}{0}{}
+{112}{L'unica altra informazione che mi chiese riguardava la rotta più rapida per Tarant. Gli dissi che di norma era un viaggio lungo, ma che era fortunato! Il viaggio inaugurale dell'IFS Zephyr sarebbe salpato da Caladon di lì a poco. Era certamente il modo più rapido per raggiungere Tarant.}{L'unica altra informazione che mi chiese riguardava la rotta più rapida per Tarant. Gli dissi che di norma era un viaggio lungo, ma che era fortunato! Il viaggio inaugurale dell'IFS Zephyr sarebbe salpato da Caladon di lì a poco. Era certamente il modo più rapido per raggiungere Tarant.}{}{}{}{}
+{113}{Non fu il caso a portare la gente a bordo di quella nave maledetta...}{}{5}{}{116}{}
+{114}{...o il modo più rapido per morire.}{}{5}{}{116}{}
+{115}{E:}{}{1}{}{0}{}
+{116}{Sì... lo Zephyr è stato una tragedia incredibile. Oh sì... Gli feci presente che gli sarebbero serviti dei documenti in regola per imbarcarsi. Aveva tutta l'aria di esserne sprovvisto, così lo indirizzai da un uomo di cui avevo sentito parlare a Caladon, il signor Razzia: un tipo piuttosto losco, ma utile quando si tratta di passaporti...}{Sì... lo Zephyr è stato una tragedia incredibile. Oh sì... Gli feci presente che gli sarebbero serviti dei documenti in regola per imbarcarsi. Aveva tutta l'aria di esserne sprovvisto, così lo indirizzai da un uomo di cui avevo sentito parlare a Caladon, il signor Razzia: un tipo piuttosto losco, ma utile quando si tratta di passaporti...}{}{}{}{gf2410 1}
+{117}{Quindi ha detto che stava per salire sullo Zephyr? Ne siete assolutamente certo?}{}{5}{}{120}{}
+{118}{Quindi è partito per lo Zephyr... Ne siete sicuro?}{}{5}{}{120}{}
+{119}{E:}{}{1}{}{0}{}
+{120}{Mi ringraziò e andò nella sua stanza. Quando mi svegliai la mattina dopo, se n'era andato. Non disse una parola... se ne andò e basta. Beh, vi avevo detto che era un tipo strano. Comunque, è l'unica persona che conosco che potesse trovarsi su quel volo maledetto.}{Mi ringraziò e andò nella sua stanza. Quando mi svegliai la mattina dopo, se n'era andato. Non disse una parola... se ne andò e basta. Beh, vi avevo detto che era un tipo strano. Comunque, è l'unica persona che conosco che potesse trovarsi su quel volo maledetto.}{}{}{}{}
+{121}{Vi ringrazio per le informazioni.}{}{5}{}{0}{}
+{122}{K:}{}{5}{}{35}{}
+{123}{E:}{}{1}{}{0}{}

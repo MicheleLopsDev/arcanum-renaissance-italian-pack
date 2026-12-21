@@ -1,0 +1,16 @@
+{1}{E dove proponete di trovare i soldi? Come può la gente di Ashbury permettersi un simile lusso? Vi chiedo la vostra proposta.}{E dove proponete di trovare i soldi? Come può la gente di Ashbury permettersi un simile lusso? Vi chiedo la vostra proposta.}{}{}{}{}
+{2}{Un aumento temporaneo dell'imposta sulle vendite coprirebbe i vostri costi.}{}{13}{}{-2}{gv1014 2}
+{3}{Un'emissione di obbligazioni comunali raccoglierebbe facilmente i fondi.}{}{14}{}{-2}{gv1014 3}
+{4}{Certamente, ad Ashbury si potrebbe trovare un generoso benefattore.}{}{10}{Ch 13}{-2}{gv1014 3}
+{5}{Ogni cittadino dovrebbe dare ciò che può.}{}{5}{}{-2}{gv1014 1}
+{6}{Il comitato femminile potrebbe organizzare una vendita di prodotti da forno!}{}{5}{}{-2}{gv1014 0}
+{7}{E:}{}{-4}{}{-27}{}
+{8}{}{}{}{}{}{}
+{9}{}{}{}{}{}{}
+{10}{Non abbiamo artisti locali abbastanza talentuosi da realizzare una bella statua, quindi c'è disaccordo su chi dovrebbe ricevere la nostra commissione. Se non riusciamo a concordare sugli scultori, il progetto non può procedere. Chi consigliereste?}{Non abbiamo artisti locali abbastanza talentuosi da realizzare una bella statua, quindi c'è disaccordo su chi dovrebbe ricevere la nostra commissione. Se non riusciamo a concordare sugli scultori, il progetto non può procedere. Chi consigliereste?}{}{}{}{}
+{11}{Metteremo il progetto all'asta competitiva e prenderemo il offerente più basso.}{}{11}{}{-10}{gv1014 2}
+{12}{Possiamo far addestrare la manodopera locale per fare il lavoro.}{}{10}{}{-10}{gv1014 1}
+{13}{Useremmo manodopera orchesca a basso costo, con supervisione, naturalmente.}{}{5}{}{-10}{gv1014 0}
+{14}{Se dipendesse da me, assumeremmo i migliori artigiani di Tarant!}{}{12}{ch 13}{-10}{gv1014 3}
+{15}{Gli artigiani nanici ci daranno la massima qualità.}{}{10}{ra 1}{-10}{gv1014 3}
+{16}{E:}{}{-4}{}{-27}{}

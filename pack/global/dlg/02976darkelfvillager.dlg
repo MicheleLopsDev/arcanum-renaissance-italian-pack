@@ -1,0 +1,23 @@
+{1}{G:}{G:}{}{}{}{ }
+{2}{Dove sono tutti? Il vostro villaggio sembra un po'... vuoto.}{}{5}{ re41}{20}{ }
+{3}{Devo averti sentito male...}{}{5}{re-40, ch10}{40}{re41 }
+{4}{La prego, perdoni la mia presenza, signore. Non intendo offenderla.}{}{5}{re-40, ch-9}{50}{ }
+{5}{Parlami di nuovo in quel modo e te ne pentirai amaramente.}{}{5}{re-40, sk2 12}{60}{re41 }
+{19}{E:}{}{1}{}{}{ }
+{20}{[Ti guarda con sospetto.] Che te ne importa di quell'informazione? E tu chi sei esattamente?}{[Ti guarda con sospetto.] Che te ne importa di quell'informazione? E tu chi sei esattamente?}{}{}{}{ }
+{21}{Appartengo alla Mano Molocheana. Suppongo fossi semplicemente curioso...}{}{5}{qb1025 3}{30}{ }
+{22}{Sono uno di voi, amico. Sapevo solo essere curioso...}{}{5}{qu1025 4}{30}{ }
+{30}{Allora dovresti sapere cosa stiamo cercando di compiere. Sarebbe molto difficile raggiungere i nostri obiettivi se restassimo nel nostro villaggio, non credi? Inoltre, se la posizione del nostro villaggio venisse mai scoperta dai nostri nemici, non esiterebbero ad attaccare. È meglio non radunarsi più del necessario, non solo per la nostra sicurezza, ma per garantire che il nostro compito giunga a compimento.}{Allora dovresti sapere cosa stiamo cercando di compiere. Sarebbe molto difficile raggiungere i nostri obiettivi se restassimo nel nostro villaggio, non credi? Inoltre, se la posizione del nostro villaggio venisse mai scoperta dai nostri nemici, non esiterebbero ad attaccare. È meglio non radunarsi più del necessario, non solo per la nostra sicurezza, ma per garantire che il nostro compito giunga a compimento.}{}{}{}{ }
+{31}{Vi ringrazio per le informazioni.}{}{5}{}{0}{ }
+{40}{Mi hai sentito. Cosa vuoi? Non ho tutto il giorno...}{Mi hai sentito. Cosa vuoi? Non ho tutto il giorno...}{}{}{}{ }
+{41}{Dove sono tutti? Il vostro villaggio sembra un po'... vuoto.}{}{5}{}{20}{ }
+{42}{Voglio che tu muoia...}{}{5}{}{0}{co }
+{49}{Ti lascerò proseguire per la tua strada, allora. Addio.}{}{5}{}{0}{ }
+{50}{La tua stessa presenza è un'offesa. Cosa vuoi da me, rospo?}{La tua stessa presenza è un'offesa. Cosa vuoi da me, sgualdrina?}{}{}{}{ }
+{51}{Dove sono tutti? Il vostro villaggio sembra un po'... vuoto.}{}{5}{}{20}{ }
+{52}{Voglio che tu muoia...}{}{5}{}{0}{co }
+{59}{Ti lascerò proseguire per la tua strada, allora. Addio.}{}{5}{}{0}{ }
+{60}{Bah! Beh, almeno non sei codardo come sembri. Cosa vuoi da me?}{Bah! Beh, almeno non sei codardo come sembri. Cosa vuoi da me?}{}{}{}{ }
+{61}{Dove sono tutti? Il vostro villaggio sembra un po'... vuoto.}{}{5}{}{20}{ }
+{62}{Voglio che tu muoia...}{}{5}{}{0}{co }
+{69}{Ti lascerò proseguire per la tua strada, allora. Addio.}{}{5}{}{0}{ }
