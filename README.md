@@ -16,7 +16,7 @@ Altri crediti:
 - Arcanum Renaissance è sviluppato da adraenor e collaboratori, a partire da Arcanum Community Edition di Alex Batalov.
 - La Unofficial Arcanum Patch (UAP) è di Drog Black Tooth, gli hotfix successivi sono di Dergash.
 - Arcanum Improved Descriptions (AID) è di SCARaw e collaboratori, con licenza MIT.
-- Durante l'adattamento, 25 testi mancanti sono stati aggiunti partendo dal [pack spagnolo](https://github.com/adraenor/arcanum-renaissance-spanish-pack) (Clan DLAN).
+- Durante l'adattamento, 25 testi mancanti sono stati aggiunti partendo dal [pack spagnolo](https://github.com/adraenor/arcanum-renaissance-spanish-pack) (Clan DLAN), poi corretti sui testi inglesi del gioco.
 
 ## Requisiti
 
