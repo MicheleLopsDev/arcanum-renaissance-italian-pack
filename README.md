@@ -6,9 +6,9 @@ Traduzione italiana amatoriale di *Arcanum: Of Steamworks and Magick Obscura* pe
 
 ## Crediti
 
-La traduzione italiana è opera di **Tommaso ([Sololuminoso](https://github.com/Sololuminoso))** e nasce dal suo progetto [**arcanum-traduzione**](https://github.com/Sololuminoso/arcanum-traduzione). Questo repository la adatta al formato dei language pack di Arcanum Renaissance.
+La traduzione italiana è opera di **Tommaso ([Sololuminoso](https://github.com/Sololuminoso))** e nasce dal suo progetto [**arcanum-traduzione**](https://github.com/Sololuminoso/arcanum-traduzione). Tommaso ha tradotto i testi inglesi originali, presi dai vecchi CD del gioco. Questo repository la adatta al formato dei language pack di Arcanum Renaissance.
 
-*The Italian translation is by Tommaso (Sololuminoso), from his project [arcanum-traduzione](https://github.com/Sololuminoso/arcanum-traduzione).*
+*The Italian translation is by Tommaso (Sololuminoso), from his project [arcanum-traduzione](https://github.com/Sololuminoso/arcanum-traduzione), translated from the original English CD release.*
 
 Altri crediti:
 
@@ -16,7 +16,7 @@ Altri crediti:
 - Arcanum Renaissance è sviluppato da adraenor e collaboratori, a partire da Arcanum Community Edition di Alex Batalov.
 - La Unofficial Arcanum Patch (UAP) è di Drog Black Tooth, gli hotfix successivi sono di Dergash.
 - Arcanum Improved Descriptions (AID) è di SCARaw e collaboratori, con licenza MIT.
-- Alcuni testi mancanti sono stati tradotti confrontando il [pack spagnolo](https://github.com/adraenor/arcanum-renaissance-spanish-pack) (Clan DLAN).
+- Durante l'adattamento, 25 testi mancanti sono stati aggiunti partendo dal [pack spagnolo](https://github.com/adraenor/arcanum-renaissance-spanish-pack) (Clan DLAN).
 
 ## Requisiti
 
