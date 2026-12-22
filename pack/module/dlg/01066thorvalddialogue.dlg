@@ -174,7 +174,7 @@
 {335}{Era un po' rimbambito, ma ha detto di chiamarsi Gudmund.}{}{5}{}{109}{re 45}
 {336}{Sono l'unico nano che abbia mai messo piede su quest'isola, punto e basta.}{Sono l'unico nano che abbia mai messo piede su quest'isola, punto e basta.}{}{}{}{ru2026}
 {337}{Ma dov'è il resto del Clan della Montagna Nera?}{}{5}{}{338}{}
-{338}{Sei un idiota? Che c'entra tutto questo con il Clan della Montagna Nera? Io non faccio parte di loro.}{Sei un idiota? Che c'entra tutto questo con il Clan della Montagna Nera? Io non faccio parte di loro.}{}{}{}{lf0 1}
+{338}{Sei un idiota? Che c'entra tutto questo con il Clan della Montagna Nera? Io non faccio parte di loro.}{Sei un'idiota? Che c'entra tutto questo con il Clan della Montagna Nera? Io non faccio parte di loro.}{}{}{}{lf0 1}
 {339}{Allora dov'è il Clan della Montagna Nera?}{}{5}{}{347}{}
 {340}{Vi prego di perdonarmi, non intendevo offendervi.}{}{5}{ps 5}{68}{re 41}
 {341}{Vi prego di perdonarmi, non intendevo offendervi.}{}{5}{ps -4}{347}{}
@@ -307,9 +307,9 @@
 {562}{E:}{}{5}{}{0}{}
 {563}{Che intendete, tipetto come me? I nani?}{Che intendete, tipetto come me? I nani?}{}{}{}{}
 {564}{Oh sì! Sì! Dove sono?}{}{-4}{}{573}{}
-{573}{Sono l'unico nano qui, amico.}{Sono l'unico nano qui, amico.}{}{}{}{ru2026}
+{573}{Sono l'unico nano qui, amico.}{Sono l'unico nano qui, amica.}{}{}{}{ru2026}
 {574}{Noooo... Clan Montagna qui. Io sa.}{}{-4}{}{583}{}
-{583}{Il Clan della Montagna Nera? Vi siete terribilmente persi. Si trovano nelle propaggini più settentrionali dei monti della Muraglia di Pietra.}{Il Clan della Montagna Nera? Vi siete terribilmente persi. Si trovano nelle propaggini più settentrionali dei monti della Muraglia di Pietra.}{}{}{}{}
+{583}{Il Clan della Montagna Nera? Vi siete terribilmente persi. Si trovano nelle propaggini più settentrionali dei monti della Muraglia di Pietra.}{Il Clan della Montagna Nera? Vi siete terribilmente persa. Si trovano nelle propaggini più settentrionali dei monti della Muraglia di Pietra.}{}{}{}{}
 {584}{Uno piccolo ometto là. Io cerca altri.}{}{-4}{}{593}{}
 {593}{Facciamo così. Andate al mio clan, il Clan della Ruota, e dite loro che Thorvald Due Pietre è intrappolato sull'Isola della Disperazione, e vi aiuteranno a trovare il Clan della Montagna Nera.}{Facciamo così. Andate al mio clan, il Clan della Ruota, e dite loro che Thorvald Due Pietre è intrappolato sull'Isola della Disperazione, e vi aiuteranno a trovare il Clan della Montagna Nera.}{}{}{}{}
 {594}{OOkaay. Io fa quello.}{}{-4}{}{603}{qu1042 2}
@@ -335,7 +335,7 @@
 {680}{Io prende i miei. Ciao.}{}{-4}{}{0}{}
 {681}{Tieni, prendili. Non voglio guai.}{Tieni, prendili. Non voglio guai.}{}{}{}{}
 {682}{Ooooo cosiiii per occhiiii...}{}{-4}{}{0}{}
-{683}{Salve, mio semplice amico.}{Salve, mio semplice amico.}{}{}{}{}
+{683}{Salve, mio semplice amico.}{Salve, mia semplice amica.}{}{}{}{}
 {684}{Ciao!}{}{-4}{re 21}{686}{}
 {685}{Ciao!}{}{-4}{re -20}{689}{}
 {686}{Salve.}{Salve.}{}{}{}{}

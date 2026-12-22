@@ -43,7 +43,7 @@
 {52}{Immaginavo. Sapreste dirmi l'identità del proprietario?}{}{5}{}{56}{}
 {53}{Ne ho abbastanza dei vostri spocchiosi vaneggiamenti.}{}{5}{lc2 0}{223}{lc2 1}
 {54}{Ne ho abbastanza dei vostri spocchiosi vaneggiamenti.}{}{5}{lc2 1}{}{co, fl 238}
-{56}{Beh, sembra che siamo a un bivio, amico mio. Noi, la famiglia Schuyler, siamo in affari da oltre 400 anni. Mai una volta in tutto questo tempo abbiamo tradito la fiducia di un cliente. Eppure eccovi qui, e avete visto così tanto!}{Beh, sembra che siamo a un bivio, amico mio. Noi, la famiglia Schuyler, siamo in affari da oltre 400 anni. Mai una volta in tutto questo tempo abbiamo tradito la fiducia di un cliente. Eppure eccovi qui, e avete visto così tanto!}{}{}{}{lc1 3}
+{56}{Beh, sembra che siamo a un bivio, amico mio. Noi, la famiglia Schuyler, siamo in affari da oltre 400 anni. Mai una volta in tutto questo tempo abbiamo tradito la fiducia di un cliente. Eppure eccovi qui, e avete visto così tanto!}{Beh, sembra che siamo a un bivio, amica mia. Noi, la famiglia Schuyler, siamo in affari da oltre 400 anni. Mai una volta in tutto questo tempo abbiamo tradito la fiducia di un cliente. Eppure eccovi qui, e avete visto così tanto!}{}{}{}{lc1 3}
 {57}{Ma COSA ho visto esattamente? Che sta succedendo qui sotto?}{}{5}{}{65}{}
 {58}{Sarebbe nel vostro interesse darmi ciò che voglio.}{}{5}{lf3 0}{163}{lf3 1}
 {59}{Ho una soluzione definitiva per la vostra perversione, Schuyler.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
@@ -58,7 +58,7 @@
 {69}{Le antiche stirpi devono pur finire da qualche parte, Winston.}{}{5}{lc2 1, pa -6411}{}{co, fl 238}
 {70}{Io e Magnus metteremo fine alla stirpe degli Schuyler, proprio qui.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
 {71}{Forse è meglio che me ne vada.}{}{5}{}{146}{}
-{74}{Negromanzia, mio curioso amico. Evocazioni di spiriti, colloqui fantasmatici, animazione degli incurabilmente morti. Gli Schuyler sono una famiglia che trascorre il proprio tempo nelle terre del crepuscolo, ammantata di morte e ombra...}{Negromanzia, mio curioso amico. Evocazioni di spiriti, colloqui fantasmatici, animazione degli incurabilmente morti. Gli Schuyler sono una famiglia che trascorre il proprio tempo nelle terre del crepuscolo, ammantata di morte e ombra...}{}{}{}{lc1 5, lf8 1}
+{74}{Negromanzia, mio curioso amico. Evocazioni di spiriti, colloqui fantasmatici, animazione degli incurabilmente morti. Gli Schuyler sono una famiglia che trascorre il proprio tempo nelle terre del crepuscolo, ammantata di morte e ombra...}{Negromanzia, mia curiosa amica. Evocazioni di spiriti, colloqui fantasmatici, animazione degli incurabilmente morti. Gli Schuyler sono una famiglia che trascorre il proprio tempo nelle terre del crepuscolo, ammantata di morte e ombra...}{}{}{}{lc1 5, lf8 1}
 {75}{Capisco. Questo spiega gli zombie nanici. Sono opera vostra.}{}{5}{}{83}{}
 {76}{Negromanzia? È sempre stato questo l'affare di famiglia?}{}{5}{lf6 0}{173}{}
 {77}{Ah! Che ne dite se vi spedisco direttamente nelle terre del crepuscolo?}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
@@ -92,7 +92,7 @@
 {112}{D'accordo.}{}{5}{pa 6411}{-10}{}
 {113}{Mi spiace, ma non posso permettere che questa farsa continui.}{}{5}{ pa -6411}{}{co, fl 238}
 {114}{Uomo sciocco! Come se potessi tradire Magnus e la sua gente nanica!}{}{5}{pa 6411}{}{co, fl 238}
-{118}{Vi introducete in casa mia, e poi avete la sfrontatezza di insultarmi? Avete idea dei poteri che posso scatenare contro di voi, straniero? Fiumi oscuri di immagini contorte e sogni, frammenti di terrore notturno, le urla logore e straziate dei disperati e dei dannati...!}{Vi introducete in casa mia, e poi avete la sfrontatezza di insultarmi? Avete idea dei poteri che posso scatenare contro di voi, straniero? Fiumi oscuri di immagini contorte e sogni, frammenti di terrore notturno, le urla logore e straziate dei disperati e dei dannati...!}{}{}{}{}
+{118}{Vi introducete in casa mia, e poi avete la sfrontatezza di insultarmi? Avete idea dei poteri che posso scatenare contro di voi, straniero? Fiumi oscuri di immagini contorte e sogni, frammenti di terrore notturno, le urla logore e straziate dei disperati e dei dannati...!}{Vi introducete in casa mia, e poi avete la sfrontatezza di insultarmi? Avete idea dei poteri che posso scatenare contro di voi, straniera? Fiumi oscuri di immagini contorte e sogni, frammenti di terrore notturno, le urla logore e straziate dei disperati e dei dannati...!}{}{}{}{}
 {119}{Vi porgo le mie scuse. Ho solo bisogno del nome di uno dei vostri clienti...}{}{5}{}{28}{}
 {120}{Minacciatemi ancora, mago, e siete finito.}{}{5}{lc2 0, pa -6411}{223}{lc2 1}
 {121}{Io e Magnus non ci preoccupiamo troppo delle tue minacce, mago.}{}{5}{lc2 0, pa 6411}{223}{lc2 1}
@@ -100,7 +100,7 @@
 {123}{Io e Magnus non ci preoccupiamo troppo delle tue minacce, mago.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
 {124}{Capisco. Forse dovreste dirmi chi siete...}{}{5}{}{127}{}
 {125}{Credo sia ora che faccia fagotto...}{}{5}{}{146}{}
-{127}{Sarò io a pretendere risposte qui intorno. È ovvio che tu non abbia LA PIÙ PALLIDA IDEA di in cosa ti sia cacciato... e la tua situazione sta solo peggiorando. Non lo chiederò un'altra volta. PERCHÉ SEI QUI?}{Sarò io a pretendere risposte qui intorno. È ovvio che tu non abbia LA PIÙ PALLIDA IDEA di in cosa ti sia cacciato... e la tua situazione sta solo peggiorando. Non lo chiederò un'altra volta. PERCHÉ SEI QUI?}{}{}{}{}
+{127}{Sarò io a pretendere risposte qui intorno. È ovvio che tu non abbia LA PIÙ PALLIDA IDEA di in cosa ti sia cacciato... e la tua situazione sta solo peggiorando. Non lo chiederò un'altra volta. PERCHÉ SEI QUI?}{Sarò io a pretendere risposte qui intorno. È ovvio che tu non abbia LA PIÙ PALLIDA IDEA di in cosa ti sia cacciata... e la tua situazione sta solo peggiorando. Non lo chiederò un'altra volta. PERCHÉ SEI QUI?}{}{}{}{}
 {128}{Va bene, va bene. Ho un disperato bisogno di alcune informazioni...}{}{5}{lf7 0}{10}{lf7 1}
 {129}{Va bene. Date un'occhiata a questo anello, vi prego... [Mostragli l'anello.]}{}{5}{in 2804, lc1 1}{50}{}
 {130}{Va bene. Avevo questo anello, vedete... [Descrivi l'anello.]}{}{5}{ni 2804, lc1 1}{50}{}
@@ -116,7 +116,7 @@
 {140}{Comodo trovarsi in una tomba. Ne avrete presto bisogno una anche voi.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
 {141}{Io e Magnus vi seppelliremo qui, buffone.}{}{5}{lc2 1, pa 6411}{}{co, fl 238}
 {142}{Non la vediamo allo stesso modo. Forse è meglio che vada...}{}{5}{}{146}{}
-{146}{Qui vi sbagliate, straniero. Non andrete DA NESSUNA PARTE finché non mi avrete detto esattamente perché siete qui. Qualsiasi vostro tentativo di andarvene prima di allora incontrerà la più ESTREMA resistenza.}{Qui vi sbagliate, straniero. Non andrete DA NESSUNA PARTE finché non mi avrete detto esattamente perché siete qui. Qualsiasi vostro tentativo di andarvene prima di allora incontrerà la più ESTREMA resistenza.}{}{}{}{}
+{146}{Qui vi sbagliate, straniero. Non andrete DA NESSUNA PARTE finché non mi avrete detto esattamente perché siete qui. Qualsiasi vostro tentativo di andarvene prima di allora incontrerà la più ESTREMA resistenza.}{Qui vi sbagliate, straniera. Non andrete DA NESSUNA PARTE finché non mi avrete detto esattamente perché siete qui. Qualsiasi vostro tentativo di andarvene prima di allora incontrerà la più ESTREMA resistenza.}{}{}{}{}
 {147}{Va bene, va bene. Ho un disperato bisogno di alcune informazioni...}{}{5}{lf7 0}{10}{lf7 1}
 {148}{Va bene. Date un'occhiata a questo anello, vi prego... [Mostragli l'anello.]}{}{5}{in 2804, lc1 1}{50}{}
 {149}{Va bene. Avevo questo anello, vedete... [Descrivi l'anello.]}{}{5}{ni 2804, lc1 1}{50}{}
@@ -136,7 +136,7 @@
 {164}{Sto solo cercando di ottenere delle risposte...}{}{5}{}{127}{}
 {165}{Direi che quel momento è ampiamente scaduto. Anche il VOSTRO.}{}{5}{lc2 0}{223}{}
 {166}{Direi che quel momento è ampiamente scaduto. Anche il VOSTRO.}{}{5}{lc2 1}{}{co, fl 238}
-{168}{Non siete nella posizione di avanzare pretese, sciocco. Calmatevi, o sarò costretto a farlo io.}{Non siete nella posizione di avanzare pretese, sciocco. Calmatevi, o sarò costretto a farlo io.}{}{}{}{}
+{168}{Non siete nella posizione di avanzare pretese, sciocco. Calmatevi, o sarò costretto a farlo io.}{Non siete nella posizione di avanzare pretese, sciocca. Calmatevi, o sarò costretto a farlo io.}{}{}{}{}
 {169}{Perdonate la mia avventatezza. Ho molta premura di risolvere la questione...}{}{5}{}{56}{}
 {170}{È inutile. Non prenderò ordini da gente come voi...}{}{5}{lc2 0}{223}{}
 {171}{È inutile. Non prenderò ordini da gente come voi...}{}{5}{lc2 1}{}{co, fl 238}
@@ -174,7 +174,7 @@
 {219}{Mi avete convinto. Possiamo raggiungere un'intesa?}{}{5}{}{110}{}
 {220}{Santo cielo, buon uomo! Non voglio sentire altro! Preparatevi a morire!}{}{5}{pa -6411}{}{co, fl 207}
 {221}{Cosa?! Io e Magnus vendicheremo questi nani! All'attacco!}{}{5}{pa 6411}{}{co, fl 207}
-{223}{Non mettermi alla prova, straniero. C'è un limite alla mia sopportazione. Se osi insultarmi o minacciarmi di nuovo, ti distruggerò...}{Non mettermi alla prova, straniero. C'è un limite alla mia sopportazione. Se osi insultarmi o minacciarmi di nuovo, ti distruggerò...}{}{}{}{}
+{223}{Non mettermi alla prova, straniero. C'è un limite alla mia sopportazione. Se osi insultarmi o minacciarmi di nuovo, ti distruggerò...}{Non mettermi alla prova, straniera. C'è un limite alla mia sopportazione. Se osi insultarmi o minacciarmi di nuovo, ti distruggerò...}{}{}{}{}
 {224}{Va bene, va bene. Ho un disperato bisogno di alcune informazioni...}{}{5}{lf7 0}{10}{lf7 1}
 {225}{Va bene. Date un'occhiata a questo anello, vi prego... [Mostragli l'anello.]}{}{5}{lc1 1, in 2804}{50}{}
 {226}{Va bene. Avevo questo anello, vedete... [Descrivi l'anello.]}{}{5}{lc1 1, ni 2804}{50}{}
@@ -203,5 +203,5 @@
 {273}{Per gli dèi! Un completo imbecille ha violato il nostro santuario interno, miei fratelli! Non possiamo permetterlo! Uccidetelo all'istante!}{Per gli dèi! Un completo imbecille ha violato il nostro santuario interno, miei fratelli! Non possiamo permetterlo! Uccidetela all'istante!}{}{}{}{}
 {274}{Molto bene! Ora, riguardo alle vostre informazioni. I nostri registri quaggiù sono molto vasti, ma potrebbe volerci ore per trovare ciò che cerchiamo. Ho un metodo migliore. Lo chiederemo a mio padre, Pelonious Schuyler.}{Molto bene! Ora, riguardo alle vostre informazioni. I nostri registri quaggiù sono molto vasti, ma potrebbe volerci ore per trovare ciò che cerchiamo. Ho un metodo migliore. Lo chiederemo a mio padre, Pelonious Schuyler.}{}{}{}{}
 {275}{Vostro padre? E dov'è?}{}{5}{}{247}{}
-{276}{Temo che dovrai occuparti del tuo amico Magnus prima che possiamo parlare ulteriormente, amico...}{Temo che dovrai occuparti del tuo amico Magnus prima che possiamo parlare ulteriormente, amico...}{}{}{}{}
+{276}{Temo che dovrai occuparti del tuo amico Magnus prima che possiamo parlare ulteriormente, amico...}{Temo che dovrai occuparti del tuo amico Magnus prima che possiamo parlare ulteriormente, amica...}{}{}{}{}
 {277}{Vi prego, parlate con mio padre... vi attende...}{Vi prego, parlate con mio padre... vi attende...}{}{}{}{}

@@ -1,4 +1,4 @@
-{1}{Alt! Non sai che riesco a fiutare la tua presenza, stolto?!}{Alt! Non sai che riesco a fiutare la tua presenza, stolto?!}{}{}{}{re 30 }
+{1}{Alt! Non sai che riesco a fiutare la tua presenza, stolto?!}{Alt! Non sai che riesco a fiutare la tua presenza, stolta?!}{}{}{}{re 30 }
 {2}{Ehm, saluti, signore. Posso chiedere chi siete?}{}{5}{lf1 0}{16}{re 30 }
 {3}{Salute, Adkin. Potrei parlarle un momento?}{}{5}{lf1 1}{154}{re 30 }
 {4}{Le ho portato un dono da parte di Lady Druella.}{}{5}{in 3603, lf 14 0, qa 1115 1, qb 1115 2}{198}{re +50, lf 14 1 }
@@ -21,7 +21,7 @@
 {23}{Il mio nome è tanto insignificante quanto il tuo.}{}{5}{}{0}{ }
 {24}{Urgh?}{}{-4}{}{103}{ }
 {25}{E:}{}{1}{}{0}{ }
-{26}{Perché sei venuto a disturbare un vecchio cieco, @pcname@? Ti ha mandato lui a finire il lavoro? Ti ha mandato?!}{Perché sei venuto a disturbare un vecchio cieco, @pcname@? Ti ha mandato lui a finire il lavoro? Ti ha mandato?!}{}{}{}{ }
+{26}{Perché sei venuto a disturbare un vecchio cieco, @pcname@? Ti ha mandato lui a finire il lavoro? Ti ha mandato?!}{Perché sei venuta a disturbare un vecchio cieco, @pcname@? Ti ha mandato lui a finire il lavoro? Ti ha mandato?!}{}{}{}{ }
 {27}{Non so di cosa stia parlando. Nessuno mi ha mandato.}{}{5}{}{46}{ }
 {29}{Senta, tutto ciò che le ho chiesto è il suo nome! Mi sta mettendo alla prova...}{}{5}{}{33}{ }
 {30}{Io no capisce.}{}{-4}{}{46}{ }
@@ -45,7 +45,7 @@
 {50}{Tu Maestro doge? A'ken Chabers? Io cercare te!}{}{-4}{tr1 2, tr1 -2}{64}{lf1 1 }
 {53}{Ah ah ah... Uomo cieco fa ridere! Chi essere tu davveeero?}{}{-4}{tr1 -1}{55}{ }
 {54}{E:}{}{1}{}{0}{ }
-{55}{Non sai con chi stai parlando, stolto? Sono Adkin Chambers... Maestro della Schivata!}{Non sai con chi stai parlando, stolto? Sono Adkin Chambers... Maestro della Schivata!}{}{}{}{lf1 1, gf2280 1 }
+{55}{Non sai con chi stai parlando, stolto? Sono Adkin Chambers... Maestro della Schivata!}{Non sai con chi stai parlando, stolta? Sono Adkin Chambers... Maestro della Schivata!}{}{}{}{lf1 1, gf2280 1 }
 {56}{Se lei è il "Maestro"... perché non mi addestra?}{}{5}{}{81}{ }
 {57}{Il Maestro della schivata è un vecchio cieco pazzo... Dimostralo!}{}{5}{}{}{co, fl 32}
 {58}{Posso farle una domanda, signor Chambers?}{}{5}{}{139}{ }
@@ -53,7 +53,7 @@
 {61}{Ok buffo uomo schivatore... tu tanto bravo... schiva QUESTO!}{}{-4}{}{}{co, fl 32}
 {62}{Io chiede qualcosa?}{}{-4}{}{139}{ }
 {63}{E:}{}{1}{}{0}{ }
-{64}{Chi te lo ha detto?! Cosa ne sai? Pensavo che non sapessi nulla... e ora hai il mio nome... Bugiardo! Sono ancora il migliore... non mi ucciderai!}{Chi te lo ha detto?! Cosa ne sai? Pensavo che non sapessi nulla... e ora hai il mio nome... Bugiardo! Sono ancora il migliore... non mi ucciderai!}{}{}{}{ }
+{64}{Chi te lo ha detto?! Cosa ne sai? Pensavo che non sapessi nulla... e ora hai il mio nome... Bugiardo! Sono ancora il migliore... non mi ucciderai!}{Chi te lo ha detto?! Cosa ne sai? Pensavo che non sapessi nulla... e ora hai il mio nome... Bugiarda! Sono ancora il migliore... non mi ucciderai!}{}{}{}{ }
 {65}{La sto cercando, ma solo per l'addestramento, per nessun altro scopo.}{}{5}{tr1 2, tr1 -2}{69}{ }
 {67}{Io no mente! Io vuole solo addestrare. Tu fai?}{}{-4}{tr1 2, tr1 -2}{69}{ }
 {68}{E:}{}{1}{}{0}{ }
@@ -65,7 +65,7 @@
 {76}{È la verità, signore. Non c'è altra ragione, a parte l'addestramento.}{}{5}{}{81}{ }
 {79}{Uomo cieco ancora addestrare? O troppo difficile?}{}{-4}{}{81}{ }
 {80}{E:}{}{1}{}{0}{ }
-{81}{[Sarcasticamente] Come farò a verificare il tuo livello di saggezza nell'arte della schivata? Se sei veramente esperto, sarai in grado di anticipare QUESTO... [allunga improvvisamente il braccio per colpirti...]}{[Sarcasticamente] Come farò a verificare il tuo livello di saggezza nell'arte della schivata? Se sei veramente esperto, sarai in grado di anticipare QUESTO... [allunga improvvisamente il braccio per colpirti...]}{}{}{}{ }
+{81}{[Sarcasticamente] Come farò a verificare il tuo livello di saggezza nell'arte della schivata? Se sei veramente esperto, sarai in grado di anticipare QUESTO... [allunga improvvisamente il braccio per colpirti...]}{[Sarcasticamente] Come farò a verificare il tuo livello di saggezza nell'arte della schivata? Se sei veramente esperta, sarai in grado di anticipare QUESTO... [allunga improvvisamente il braccio per colpirti...]}{}{}{}{ }
 {82}{Cosa diavolo? [Schiva]}{}{5}{tr1 2, tr1 -2, sk1 20}{179}{ }
 {83}{Cosa diavolo? [Schiva]}{}{5}{tr1 2, tr1 -2, sk1 -19}{191}{ }
 {84}{Cosa diavolo? [Schiva]}{}{5}{tr1 1, tr1 -1}{186}{ }
@@ -86,11 +86,11 @@
 {100}{Perché io uccidere Mastru maylay?}{}{-4}{gf2291 0}{107}{ }
 {101}{Cosa lui fatto a te?}{}{-4}{gf2291 0}{107}{ }
 {102}{Io già ucciso uomo cattivo.}{}{-4}{gf2291  1}{336}{ }
-{103}{Ah! Vedo che ha mandato un idiota a portare a termine il suo incarico. Non poteva trovare di meglio?! Ti ho chiesto il tuo nome, stolto!}{Ah! Vedo che ha mandato un idiota a portare a termine il suo incarico. Non poteva trovare di meglio?! Ti ho chiesto il tuo nome, stolto!}{}{}{}{ }
+{103}{Ah! Vedo che ha mandato un idiota a portare a termine il suo incarico. Non poteva trovare di meglio?! Ti ho chiesto il tuo nome, stolto!}{Ah! Vedo che ha mandato un idiota a portare a termine il suo incarico. Non poteva trovare di meglio?! Ti ho chiesto il tuo nome, stolta!}{}{}{}{ }
 {104}{Oh... @pcname@. Quello mio nome.}{}{-4}{}{26}{ }
 {105}{Io no idiota! Cuello fa me arrabbiare! Ora io prende te!}{}{-4}{}{}{co, fl 32}
 {106}{E:}{}{-4}{}{0}{ }
-{107}{Perché dovrebbe morire? PERCHÉ DOVREBBE MORIRE?!? Per aver distrutto la mia vita e avermi accecato, sciocco! Druella era mia! Mia, dico io! Lui lo sapeva, sapeva che mi amava... Ecco perché la voleva per sé!}{Perché dovrebbe morire? PERCHÉ DOVREBBE MORIRE?!? Per aver distrutto la mia vita e avermi accecato, sciocco! Druella era mia! Mia, dico io! Lui lo sapeva, sapeva che mi amava... Ecco perché la voleva per sé!}{}{}{}{ }
+{107}{Perché dovrebbe morire? PERCHÉ DOVREBBE MORIRE?!? Per aver distrutto la mia vita e avermi accecato, sciocco! Druella era mia! Mia, dico io! Lui lo sapeva, sapeva che mi amava... Ecco perché la voleva per sé!}{Perché dovrebbe morire? PERCHÉ DOVREBBE MORIRE?!? Per aver distrutto la mia vita e avermi accecato, sciocca! Druella era mia! Mia, dico io! Lui lo sapeva, sapeva che mi amava... Ecco perché la voleva per sé!}{}{}{}{ }
 {108}{L'ha accecata per una donna?}{}{5}{}{112}{ }
 {110}{Tu lottare per ragazza?}{}{-4}{}{112}{ }
 {111}{E:}{}{1}{}{0}{ }
@@ -157,12 +157,12 @@
 {183}{Ehi! Uomo pazzo, io vuole solo addestramento!}{}{-4}{}{90}{ }
 {184}{Tu provare a fare male a me! Io prendere te!}{}{-4}{}{}{co, fl 32}
 {185}{E:}{}{1}{}{0}{ }
-{186}{[Vieni colpito dal colpo sorprendentemente potente del cieco.] Ha! Sapevo che stavi mentendo! Non hai neanche lontanamente l'abilità richiesta per addestrarti come Maestro, devi sicuramente essere una spia! Vattene, o affronta le conseguenze!}{[Vieni colpito dal colpo sorprendentemente potente del cieco.] Ha! Sapevo che stavi mentendo! Non hai neanche lontanamente l'abilità richiesta per addestrarti come Maestro, devi sicuramente essere una spia! Vattene, o affronta le conseguenze!}{}{}{}{ }
+{186}{[Vieni colpito dal colpo sorprendentemente potente del cieco.] Ha! Sapevo che stavi mentendo! Non hai neanche lontanamente l'abilità richiesta per addestrarti come Maestro, devi sicuramente essere una spia! Vattene, o affronta le conseguenze!}{[Vieni colpita dal colpo sorprendentemente potente del cieco.] Ha! Sapevo che stavi mentendo! Non hai neanche lontanamente l'abilità richiesta per addestrarti come Maestro, devi sicuramente essere una spia! Vattene, o affronta le conseguenze!}{}{}{}{ }
 {187}{Basta, sei pazzo! Me ne vado!}{}{5}{}{40}{ }
 {188}{Me la pagherai per questo, cieco...}{}{5}{}{}{co, fl 32}
 {189}{Tu matto! Io andare via!}{}{-4}{}{40}{ }
 {190}{Ehi! Tu colpito me! Ora io colpisce te!}{}{-4}{}{}{co, fl 32}
-{191}{[Cerchi di schivare il colpo, ma vieni sfiorato dalla sorprendente rapidità del cieco.] Hmmm... Vedo che hai raggiunto il livello di Esperto nell'arte della schivata. Eppure la tua abilità non è ancora adeguata per diventare un Maestro. Migliorati - allora, forse ti addestrerò.}{[Cerchi di schivare il colpo, ma vieni sfiorato dalla sorprendente rapidità del cieco.] Hmmm... Vedo che hai raggiunto il livello di Esperto nell'arte della schivata. Eppure la tua abilità non è ancora adeguata per diventare un Maestro. Migliorati - allora, forse ti addestrerò.}{}{}{}{ }
+{191}{[Cerchi di schivare il colpo, ma vieni sfiorato dalla sorprendente rapidità del cieco.] Hmmm... Vedo che hai raggiunto il livello di Esperto nell'arte della schivata. Eppure la tua abilità non è ancora adeguata per diventare un Maestro. Migliorati - allora, forse ti addestrerò.}{[Cerchi di schivare il colpo, ma vieni sfiorata dalla sorprendente rapidità del cieco.] Hmmm... Vedo che hai raggiunto il livello di Esperto nell'arte della schivata. Eppure la tua abilità non è ancora adeguata per diventare un Maestro. Migliorati - allora, forse ti addestrerò.}{}{}{}{ }
 {192}{Migliorerò le mie capacità e tornerò.}{}{5}{}{0}{ }
 {193}{Basta, cieco! Difenditi!}{}{5}{}{}{co, fl 32}
 {195}{Io diventa più bravo. Poi torna.}{}{-4}{}{0}{ }
@@ -188,7 +188,7 @@
 {217}{Lei a Dernholm, sposare Sir Gareek, così tu potere vedere.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
 {218}{Io dispiacere. Lei amare te finché morire...}{}{-4}{gf2290 1}{229}{ }
 {219}{Lei seccatura. Io uccidere lei, proprio come volere uccidere te!}{}{-4}{gf2290 1}{}{co, fl 234}
-{220}{Il mio amore per lei non è mai venuto meno. Parto ssubito! Grazie di tutto ciò che hai fatto per noi. Sei un guerriero onorevole. Che gli dei ti benedicano nel tuo cammino! Addio!}{Il mio amore per lei non è mai venuto meno. Parto ssubito! Grazie di tutto ciò che hai fatto per noi. Sei un guerriero onorevole. Che gli dei ti benedicano nel tuo cammino! Addio!}{}{}{}{ }
+{220}{Il mio amore per lei non è mai venuto meno. Parto ssubito! Grazie di tutto ciò che hai fatto per noi. Sei un guerriero onorevole. Che gli dei ti benedicano nel tuo cammino! Addio!}{Il mio amore per lei non è mai venuto meno. Parto ssubito! Grazie di tutto ciò che hai fatto per noi. Sei una guerriera onorevole. Che gli dei ti benedicano nel tuo cammino! Addio!}{}{}{}{ }
 {221}{Addio.}{}{5}{}{-15}{ }
 {222}{C'è una cosa che potreste fare per me... Maestro della schivata...}{}{5}{sk1 18, tr 1 2, tr 1 -2, gf2291 1, qu 1105 0}{350}{ }
 {223}{Devo dirle che Sir Garrick è morto. Ho i suoi occhi.}{}{5}{lf 15 0, in 5660, qu 1105 3}{162}{ }
@@ -243,11 +243,11 @@
 {277}{Lei a Dernholm, sposare Sir Gareek, così tu potere vedere.}{}{-4}{qu1114 4, gf2290 0, gf2291 0}{400}{ }
 {278}{Io dispiacere. Lei amare te finché morire...}{}{-4}{gf2290 1}{229}{ }
 {279}{Lei seccatura. Io uccidere lei, proprio come volere uccidere te!}{}{-4}{gf2290 1}{}{co, fl 234}
-{280}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Ma questo è tutto ciò che ho da offrire...}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Ma questo è tutto ciò che ho da offrire...}{}{}{}{ }
+{280}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Ma questo è tutto ciò che ho da offrire...}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitata abbastanza da meritare l'addestramento da Maestro. Mi spiace. Ma questo è tutto ciò che ho da offrire...}{}{}{}{ }
 {281}{Svilupperò le mie abilità. Quale sarà la prova della sua morte?}{}{5}{}{252}{qu1116 2 }
 {283}{Io diventa più bravo. Io uccide lui. Cosa vuoi prova che lui morto?}{}{-4}{}{252}{qu1116 2 }
 {284}{E:}{}{1}{}{0}{ }
-{285}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Torna da me quando avrai sviluppato la tua abilità. Ti addestrerò.}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Torna da me quando avrai sviluppato la tua abilità. Ti addestrerò.}{}{}{}{ }
+{285}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitato abbastanza da meritare l'addestramento da Maestro. Mi spiace. Torna da me quando avrai sviluppato la tua abilità. Ti addestrerò.}{Sono molto specializzato. Non posso addestrarti finché non avrai completato sia l'addestramento da Apprendista che quello da Esperto, e non ti sarai esercitata abbastanza da meritare l'addestramento da Maestro. Mi spiace. Torna da me quando avrai sviluppato la tua abilità. Ti addestrerò.}{}{}{}{ }
 {286}{Migliorerò le mie capacità e tornerò.}{}{5}{}{0}{ }
 {288}{Io diventa più bravo. Poi torna.}{}{-4}{}{0}{ }
 {289}{E:}{}{1}{}{0}{ }

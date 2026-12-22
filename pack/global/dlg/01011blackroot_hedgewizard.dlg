@@ -1,4 +1,4 @@
-{1}{Ahhh! Un ladro in casa mia! Che cosa volete?}{Ahhh! Un ladro in casa mia! Che cosa volete?}{}{}{}{}
+{1}{Ahhh! Un ladro in casa mia! Che cosa volete?}{Ahhh! Una ladra in casa mia! Che cosa volete?}{}{}{}{}
 {2}{Voglio il contenuto del vostro forziere. Non mettetemi i bastoni fra le ruote.}{}{5}{qu1006 2}{5}{}
 {3}{Solo di passaggio. Scusate se vi ho disturbato.}{}{5}{}{0}{}
 {4}{Chi sei?}{}{5}{}{24}{}
@@ -14,14 +14,14 @@
 {14}{Un giuramento tra ladri resta pur sempre un giuramento. Mi dispiace...}{}{5}{}{}{co, fl 22}
 {15}{Sembra affascinante. Affare fatto.}{}{5}{}{}{lf2 1, in -4001, fl 18}
 {16}{E:}{}{5}{}{0}{}
-{18}{Mille grazie, buon signore! Non vi pentirete della vostra decisione!}{Mille grazie, buon signore! Non vi pentirete della vostra decisione!}{}{}{}{}
+{18}{Mille grazie, buon signore! Non vi pentirete della vostra decisione!}{Mille grazie, buona signora! Non vi pentirete della vostra decisione!}{}{}{}{}
 {22}{No! Sono solo un vecchio! Lasciatemi in pace!}{No! Sono solo un vecchio! Lasciatemi in pace!}{}{}{}{}
 {24}{Sono solo un vecchio mago da siepe, che si fa i fatti propri! Vi prego, non molestatemi...}{Sono solo un vecchio mago da siepe, che si fa i fatti propri! Vi prego, non molestatemi...}{}{}{}{}
 {25}{Sono qui per il contenuto del forziere, vecchio.}{}{5}{qu1006 2}{5}{}
 {26}{Scusate, buon signore. Vi lascio in pace.}{}{5}{}{0}{}
-{30}{Ahhh! Un ladro in casa mia! Che cosa volete?}{Ahhh! Un ladro in casa mia! Che cosa volete?}{}{}{}{}
+{30}{Ahhh! Un ladro in casa mia! Che cosa volete?}{Ahhh! Una ladra in casa mia! Che cosa volete?}{}{}{}{}
 {31}{Duh...}{}{-4}{}{35}{lf1 1}
-{35}{Oh... siete semplicemente un idiota. A quanto pare non ho nulla da temere da voi. Buona giornata...}{Oh... siete semplicemente un idiota. A quanto pare non ho nulla da temere da voi. Buona giornata...}{}{}{}{}
+{35}{Oh... siete semplicemente un idiota. A quanto pare non ho nulla da temere da voi. Buona giornata...}{Oh... siete semplicemente un'idiota. A quanto pare non ho nulla da temere da voi. Buona giornata...}{}{}{}{}
 {36}{Che? Io no idiota! Io ammazzo te adesso!}{}{-4}{}{}{co, fl 22}
 {37}{E:}{}{-4}{}{0}{}
-{40}{Vi prego, signore. Non ho tempo per le vostre buffonate...}{Vi prego, signore. Non ho tempo per le vostre buffonate...}{}{}{}{}
+{40}{Vi prego, signore. Non ho tempo per le vostre buffonate...}{Vi prego, signora. Non ho tempo per le vostre buffonate...}{}{}{}{}

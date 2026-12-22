@@ -10,7 +10,7 @@
 {12}{Mi sarei aspettato qualcuno del vostro calibro un po' più di vedute aperte...}{}{5}{}{23}{re +10}
 {13}{Il vostro viso mostrerà qualità simili quando avrò finito con voi...}{}{5}{}{16}{re -5}
 {14}{E:}{}{5}{}{0}{}
-{16}{[Sorride lentamente.] Vuoi mettere alla prova il mio potere, straniero? Te lo sconsiglierei...}{[Sorride lentamente.] Vuoi mettere alla prova il mio potere, straniero? Te lo sconsiglierei...}{}{3}{}{}
+{16}{[Sorride lentamente.] Vuoi mettere alla prova il mio potere, straniero? Te lo sconsiglierei...}{[Sorride lentamente.] Vuoi mettere alla prova il mio potere, straniera? Te lo sconsiglierei...}{}{3}{}{}
 {17}{Forse c'è un compromesso accettabile qui...}{}{5}{}{23}{re +10}
 {18}{Ho già messo alla prova la vostra viltà, e l'avete superata brillantemente...}{}{5}{}{}{co, fl 21}
 {19}{E:}{}{5}{}{0}{}
@@ -34,7 +34,7 @@
 {40}{[Si volta direttamente verso di te.] Credo che tu mi abbia sentito benissimo, mio buon uomo. Ora, a meno che tu non intenda diventare meno fastidioso, ti suggerisco di andartene. Davvero, ho ben poco tempo per le tue insignificanti sciocchezze...}{[Si volta direttamente verso di te.] Credo che tu mi abbia sentito benissimo, signora. Ora, a meno che tu non intenda diventare meno fastidiosa, ti suggerisco di andartene. Davvero, ho ben poco tempo per le tue insignificanti sciocchezze...}{}{8}{}{}
 {41}{È un modo eloquente per dire che non avete alcuno scopo qui...?}{}{5}{}{46}{re +5}
 {42}{Credo di averne abbastanza delle vostre arie, sciocco. Ora la pagherete.}{}{5}{}{}{co, fl 21}
-{46}{[Ride di cuore.] Forse non sei così ignorante e insipido come sembri, straniero. Hai quantomeno l'acume necessario per concepire una risposta divertente. Ben fatto... non hai l'educazione barbarica che mi aspettavo.}{[Ride di cuore.] Forse non sei così ignorante e insipido come sembri, straniero. Hai quantomeno l'acume necessario per concepire una risposta divertente. Ben fatto... non hai l'educazione barbarica che mi aspettavo.}{}{9}{}{}
+{46}{[Ride di cuore.] Forse non sei così ignorante e insipido come sembri, straniero. Hai quantomeno l'acume necessario per concepire una risposta divertente. Ben fatto... non hai l'educazione barbarica che mi aspettavo.}{[Ride di cuore.] Forse non sei così ignorante e insipido come sembri, straniera. Hai quantomeno l'acume necessario per concepire una risposta divertente. Ben fatto... non hai l'educazione barbarica che mi aspettavo.}{}{9}{}{}
 {47}{E qual è la VOSTRA storia, Geoffrey...?}{}{5}{}{50}{}
 {48}{E:}{}{5}{}{0}{}
 {50}{Il mio? Oh, il solito... cresciuto a Caladon, istruito a Tarant, estati al largo della costa di Cattan. Vengo dai Tarrelond-Ashe di Falsburg, se conoscete il genere. Ho trascorso qualche anno a Tulla, tra i vecchi maghi... una maledetta noiosa genia di vecchi tromboni...}{Il mio? Oh, il solito... cresciuto a Caladon, istruito a Tarant, estati al largo della costa di Cattan. Vengo dai Tarrelond-Ashe di Falsburg, se conoscete il genere. Ho trascorso qualche anno a Tulla, tra i vecchi maghi... una maledetta noiosa genia di vecchi tromboni...}{}{10}{}{}
@@ -84,7 +84,7 @@
 {114}{[Una leggera luce comincia a formarsi intorno a lui. Le sue mani iniziano a tremare.] È l'ultima volta che lo chiedo con le buone. Come andrà a finire?}{[Una leggera luce comincia a formarsi intorno a lui. Le sue mani iniziano a tremare.] È l'ultima volta che lo chiedo con le buone. Come andrà a finire?}{}{25}{}{}
 {115}{E va bene. Prendete questa maledetta cosa...}{}{5}{}{99}{in 5637, $$500, qu1075 4, gf2142 1}
 {116}{Me lo tengo, e con questo ho detto tutto...}{}{5}{}{}{lv, co, fl 118}
-{118}{Prenderò quella gemma... in un modo o nell'altro. Addio, amico...}{Prenderò quella gemma... in un modo o nell'altro. Addio, amico...}{}{26}{}{}
+{118}{Prenderò quella gemma... in un modo o nell'altro. Addio, amico...}{Prenderò quella gemma... in un modo o nell'altro. Addio, amica...}{}{26}{}{}
 {120}{Immagino che questo sia un addio, allora. Non posso dire di essere poi così sconvolto nel vedervi andare...}{Immagino che questo sia un addio, allora. Non posso dire di essere poi così sconvolto nel vedervi andare...}{}{27}{}{}
 {121}{E:}{}{5}{}{0}{}
 {123}{Davvero? [Sembra un po' agitato da questo.] Sono MOLTO interessato a ottenere quell'oggetto. Vi pagherò 500 pezzi d'oro adesso stesso per averlo...}{Davvero? [Sembra un po' agitato da questo.] Sono MOLTO interessato a ottenere quell'oggetto. Vi pagherò 500 pezzi d'oro adesso stesso per averlo...}{}{28}{}{}
@@ -101,7 +101,7 @@
 {139}{Ehi dico... sembra che stiamo andando nella direzione sbagliata. Avete davvero intenzione di scoprire cosa stia succedendo qui al cimitero oppure no?}{Ehi dico... sembra che stiamo andando nella direzione sbagliata. Avete davvero intenzione di scoprire cosa stia succedendo qui al cimitero oppure no?}{}{33}{}{}
 {140}{Certamente, Geoffrey... torniamo indietro...}{}{5}{}{0}{}
 {141}{Non proprio. Forse dovremmo farlo più tardi...}{}{5}{}{}{lf5 1, lv, fl 143}
-{143}{Capisco. Ebbene, aspetterò vicino all'ingresso una volta che sarete pronto...}{Capisco. Ebbene, aspetterò vicino all'ingresso una volta che sarete pronto...}{}{34}{}{}
+{143}{Capisco. Ebbene, aspetterò vicino all'ingresso una volta che sarete pronto...}{Capisco. Ebbene, aspetterò vicino all'ingresso una volta che sarete pronta...}{}{34}{}{}
 {145}{Vedo che non fate affatto sul serio riguardo alla risoluzione del mistero del cimitero. Quando lo farete, raggiungetemi all'ingresso...}{Vedo che non fate affatto sul serio riguardo alla risoluzione del mistero del cimitero. Quando lo farete, raggiungetemi all'ingresso...}{}{35}{}{}
 {147}{È tutto pronto per andare a trovare ciò che sta creando questi zombi?}{È tutto pronto per andare a trovare ciò che sta creando questi zombi?}{}{36}{}{}
 {148}{Sì... andiamo...}{}{5}{ni 5637}{78}{jo 0 81}
@@ -141,20 +141,20 @@
 {204}{Cosa sai di questo posto?}{}{1}{ia 23}{357}{}
 {205}{Geoffrey, sembrate adirato con me. C'è qualcosa che posso fare per voi?}{}{1}{re -20}{250}{}
 {206}{E:}{}{1}{}{0}{}
-{250}{Oh! Sono così felice che alla fine ve ne siate accorto! Che cortesia immensa da parte vostra pensare a qualcun altro oltre che alla vostra benedetta persona. Non so se riuscirò a passarci sopra, ma... beh... se mi trovasse una bottiglia di brandy Chateau de Be'ron, forse potrei anche perdonare la vostra distrazione...}{Oh! Sono così felice che alla fine ve ne siate accorto! Che cortesia immensa da parte vostra pensare a qualcun altro oltre che alla vostra benedetta persona. Non so se riuscirò a passarci sopra, ma... beh... se mi trovasse una bottiglia di brandy Chateau de Be'ron, forse potrei anche perdonare la vostra distrazione...}{}{69}{}{}
+{250}{Oh! Sono così felice che alla fine ve ne siate accorto! Che cortesia immensa da parte vostra pensare a qualcun altro oltre che alla vostra benedetta persona. Non so se riuscirò a passarci sopra, ma... beh... se mi trovasse una bottiglia di brandy Chateau de Be'ron, forse potrei anche perdonare la vostra distrazione...}{Oh! Sono così felice che alla fine ve ne siate accorta! Che cortesia immensa da parte vostra pensare a qualcun altro oltre che alla vostra benedetta persona. Non so se riuscirò a passarci sopra, ma... beh... se mi trovasse una bottiglia di brandy Chateau de Be'ron, forse potrei anche perdonare la vostra distrazione...}{}{69}{}{}
 {251}{Geoffrey, ne siete davvero così sicuro?}{}{1}{ch 20}{257}{re +20}
 {252}{Proprio quello che avrei scelto! E capita proprio che ne abbia un po' qui con me!}{}{1}{in 3613, ch -19}{-52}{re +20}
 {253}{Lo prenderò in considerazione, Geoffrey...}{}{1}{ni 3613, ch -19}{264}{}
 {254}{Non siete degno di un brandy così pregiato, Geoffrey. Andiamo...}{}{1}{}{}{re -5, fl 266}
 {257}{[Geoffrey vi guarda in cagnesco, poi finalmente si apre in un sorriso.] Oh, siete di un fascino imperdonabile, non è vero? Suppongo che possiamo dimenticarcene. Per ora, badate bene...}{[Geoffrey vi guarda in cagnesco, poi finalmente si apre in un sorriso.] Oh, siete di un fascino imperdonabile, non è vero? Suppongo che possiamo dimenticarcene. Per ora, badate bene...}{}{70}{}{}
 {258}{Sì, sì, lo so. Andiamo, Geoffrey...}{}{1}{}{0}{}
-{260}{[Prende il brandy, lo annusa, poi ne beve un sorso.] Ah! Squisito, amico mio! Devo ammettere che faccio fatica a ricordare perché mai fossi arrabbiato con te!}{[Prende il brandy, lo annusa, poi ne beve un sorso.] Ah! Squisito, amico mio! Devo ammettere che faccio fatica a ricordare perché mai fossi arrabbiato con te!}{}{71}{}{}
+{260}{[Prende il brandy, lo annusa, poi ne beve un sorso.] Ah! Squisito, amico mio! Devo ammettere che faccio fatica a ricordare perché mai fossi arrabbiato con te!}{[Prende il brandy, lo annusa, poi ne beve un sorso.] Ah! Squisito, amica mia! Devo ammettere che faccio fatica a ricordare perché mai fossi arrabbiato con te!}{}{71}{}{}
 {261}{Quindi vi unirete di nuovo a me, Geoffrey?}{}{1}{pa -6591, gf2142 1, pa -6577}{303}{jo 0 306}
 {262}{Quindi vi unirete di nuovo a me, Geoffrey?}{}{1}{pa 6591, gf2142 1, pa -6577}{-18}{}
 {263}{Ne sono davvero felice, Geoffrey.}{}{1}{}{0}{}
-{264}{Beh, non fatemi aspettare troppo, amico. Un uomo ha una certa dose di pazienza, sapete...}{Beh, non fatemi aspettare troppo, amico. Un uomo ha una certa dose di pazienza, sapete...}{}{72}{}{}
+{264}{Beh, non fatemi aspettare troppo, amico. Un uomo ha una certa dose di pazienza, sapete...}{Beh, non fatemi aspettare troppo, amica. Un uomo ha una certa dose di pazienza, sapete...}{}{72}{}{}
 {265}{Comprendo, Geoffrey. Andiamo...}{}{1}{}{0}{}
-{266}{Beh, dico io! Non merito un tale trattamento da parte di uno come voi! Vedremo cosa ne deriverà!}{Beh, dico io! Non merito un tale trattamento da parte di uno come voi! Vedremo cosa ne deriverà!}{}{73}{}{}
+{266}{Beh, dico io! Non merito un tale trattamento da parte di uno come voi! Vedremo cosa ne deriverà!}{Beh, dico io! Non merito un tale trattamento da parte di una come voi! Vedremo cosa ne deriverà!}{}{73}{}{}
 {271}{Purché non sia troppo fastidioso...}{Purché non sia troppo fastidioso...}{}{39}{}{}
 {272}{Allontanatevi, Geoffrey.}{}{5}{}{0}{so}
 {273}{Avvicinatevi un po', Geoffrey.}{}{5}{}{0}{sc}
@@ -171,14 +171,14 @@
 {288}{E:}{}{1}{}{0}{}
 {290}{Bene, allora. Non è che non riesca a trovare compagni di viaggio. Molto probabilmente avranno maniere migliori, oltre a un po' più di sale in zucca sotto il cappello. Buona giornata...}{Bene, allora. Non è che non riesca a trovare compagni di viaggio. Molto probabilmente avranno maniere migliori, oltre a un po' più di sale in zucca sotto il cappello. Buona giornata...}{}{42}{}{lf31 1}
 {291}{E:}{}{1}{}{0}{}
-{292}{Oh... siete voi. Non posso dire di essere sorpreso che siate tornato. Forse vi è venuto un leggero attacco di civiltà... è così? Cosa volete?}{Oh... siete voi. Non posso dire di essere sorpreso che siate tornato. Forse vi è venuto un leggero attacco di civiltà... è così? Cosa volete?}{}{43}{}{}
+{292}{Oh... siete voi. Non posso dire di essere sorpreso che siate tornato. Forse vi è venuto un leggero attacco di civiltà... è così? Cosa volete?}{Oh... siete voi. Non posso dire di essere sorpreso che siate tornata. Forse vi è venuto un leggero attacco di civiltà... è così? Cosa volete?}{}{43}{}{}
 {293}{Mi chiedevo se potreste unirvi di nuovo a me, Geoffrey?}{}{5}{ni 5637, gf2142 0}{303}{jo 0 306}
 {294}{Mi chiedevo se potreste unirvi di nuovo a me, Geoffrey?}{}{5}{in 5637, gf2142 0}{93}{}
 {295}{Mi chiedevo se potreste unirvi di nuovo a me, Geoffrey?}{}{5}{pa -6591, gf2142 1}{303}{jo 0 306}
 {296}{Mi chiedevo se potreste unirvi di nuovo a me, Geoffrey?}{}{5}{pa 6591, gf2142 1}{-18}{}
 {297}{Geoffrey, sembrate adirato con me. C'è qualcosa che posso fare per voi?}{}{5}{re -20}{250}{}
 {298}{Duh...}{}{-4}{}{}{fl 530}
-{299}{Oh, andate al diavolo, Smythe! Siete sempre stato un dannato bacchettone! È ovvio che il nostro amico qui ha gusti migliori che scegliere una vecchia zitella come voi al posto mio. Ho ragione o no, AMICO?}{Oh, andate al diavolo, Smythe! Siete sempre stato un dannato bacchettone! È ovvio che il nostro amico qui ha gusti migliori che scegliere una vecchia zitella come voi al posto mio. Ho ragione o no, AMICO?}{}{44}{}{}
+{299}{Oh, andate al diavolo, Smythe! Siete sempre stato un dannato bacchettone! È ovvio che il nostro amico qui ha gusti migliori che scegliere una vecchia zitella come voi al posto mio. Ho ragione o no, AMICO?}{Oh, andate al diavolo, Smythe! Siete sempre stato un dannato bacchettone! È ovvio che la nostra amica qui ha gusti migliori che scegliere una vecchia zitella come voi al posto mio. Ho ragione o no, AMICA?}{}{44}{}{}
 {300}{Sono sicuro che Perriman si renderà conto che questo suo atteggiamento è infantile...}{}{1}{ch 20}{-24}{}
 {301}{Mi dispiace, Geoffrey. Temo che mi schiererò con Perriman...}{}{1}{}{290}{lv}
 {302}{Naturalmente, Geoffrey. Lasciate che mi sbarazzi di Perriman...}{}{1}{}{0}{}
@@ -225,7 +225,7 @@
 {349}{L'Isola della Disperazione? Piena di criminali e gentaglia malvagia... in verità quel posto non mi dispiace poi così tanto.}{L'Isola della Disperazione? Piena di criminali e gentaglia malvagia... in verità quel posto non mi dispiace poi così tanto.}{}{57}{}{}
 {350}{K:}{}{1}{}{152}{}
 {351}{E:}{}{1}{}{0}{}
-{357}{Questo? Oh, è solo l'Isola di Thanatos. L'isola dei mostri, credo la chiamino. Non posso dire di essere estremamente felice di trovarmi qui, considerando che è molto probabilmente il luogo più pericoloso di tutto l'Arcanum. Vi ho già ringraziato per la meravigliosa vacanza, amico mio?}{Questo? Oh, è solo l'Isola di Thanatos. L'isola dei mostri, credo la chiamino. Non posso dire di essere estremamente felice di trovarmi qui, considerando che è molto probabilmente il luogo più pericoloso di tutto l'Arcanum. Vi ho già ringraziato per la meravigliosa vacanza, amico mio?}{}{59}{}{}
+{357}{Questo? Oh, è solo l'Isola di Thanatos. L'isola dei mostri, credo la chiamino. Non posso dire di essere estremamente felice di trovarmi qui, considerando che è molto probabilmente il luogo più pericoloso di tutto l'Arcanum. Vi ho già ringraziato per la meravigliosa vacanza, amico mio?}{Questo? Oh, è solo l'Isola di Thanatos. L'isola dei mostri, credo la chiamino. Non posso dire di essere estremamente felice di trovarmi qui, considerando che è molto probabilmente il luogo più pericoloso di tutto l'Arcanum. Vi ho già ringraziato per la meravigliosa vacanza, amica mia?}{}{59}{}{}
 {358}{K:}{}{1}{}{152}{}
 {359}{E:}{}{1}{}{0}{}
 {494}{L'Isola della Disperazione? Beh, naturalmente, chi non la conosce? Si trova appena al largo della costa orientale... ecco, la segnerò sulla vostra mappa. [Lo fa.] Non che vi servirà a molto... non c'è modo di arrivarci, visto che è una colonia penale. Non esattamente il tipo di posto in cui si va in vacanza...}{L'Isola della Disperazione? Beh, naturalmente, chi non la conosce? Si trova appena al largo della costa orientale... ecco, la segnerò sulla vostra mappa. [Lo fa.] Non che vi servirà a molto... non c'è modo di arrivarci, visto che è una colonia penale. Non esattamente il tipo di posto in cui si va in vacanza...}{}{60}{}{mm 19}
@@ -249,10 +249,10 @@
 {518}{L'Anello di Brodgar? È tutto legato a Nasrudin e Arronax... oh, al diavolo! Ho dormito per la maggior parte delle mie lezioni di storia elfica. Mi sembra di ricordare qualcosa su interdizioni magiche o sciocchezze simili...}{L'Anello di Brodgar? È tutto legato a Nasrudin e Arronax... oh, al diavolo! Ho dormito per la maggior parte delle mie lezioni di storia elfica. Mi sembra di ricordare qualcosa su interdizioni magiche o sciocchezze simili...}{}{66}{}{}
 {519}{Ancora una o due cose...}{}{1}{}{152}{}
 {520}{E:}{}{1}{}{0}{}
-{522}{Kerghan? È stato il primo dei Negromanti, mio ignorante amico! Ha dato inizio a tutta questa maledetta faccenda... evocare anime, risuscitare i morti... se era malvagio o proibito, Kerghan era colui che lo faceva! Personaggio interessante... devo dire che non vedo l'ora di incontrarlo...}{Kerghan? È stato il primo dei Negromanti, mio ignorante amico! Ha dato inizio a tutta questa maledetta faccenda... evocare anime, risuscitare i morti... se era malvagio o proibito, Kerghan era colui che lo faceva! Personaggio interessante... devo dire che non vedo l'ora di incontrarlo...}{}{67}{}{}
+{522}{Kerghan? È stato il primo dei Negromanti, mio ignorante amico! Ha dato inizio a tutta questa maledetta faccenda... evocare anime, risuscitare i morti... se era malvagio o proibito, Kerghan era colui che lo faceva! Personaggio interessante... devo dire che non vedo l'ora di incontrarlo...}{Kerghan? È stato il primo dei Negromanti, mia ignorante amica! Ha dato inizio a tutta questa maledetta faccenda... evocare anime, risuscitare i morti... se era malvagio o proibito, Kerghan era colui che lo faceva! Personaggio interessante... devo dire che non vedo l'ora di incontrarlo...}{}{67}{}{}
 {523}{Ancora una o due cose...}{}{1}{}{152}{}
 {524}{E:}{}{1}{}{0}{}
-{526}{Che cosa faremo adesso? State scherzando, spero? Smettiamo di giocare a questo gioco, perché avete già vinto, maledetto idiota! Andate a dormire... avete idea di che ora sia? Vi giuro... proprio non riesco a capire certe persone...}{Che cosa faremo adesso? State scherzando, spero? Smettiamo di giocare a questo gioco, perché avete già vinto, maledetto idiota! Andate a dormire... avete idea di che ora sia? Vi giuro... proprio non riesco a capire certe persone...}{}{68}{}{}
+{526}{Che cosa faremo adesso? State scherzando, spero? Smettiamo di giocare a questo gioco, perché avete già vinto, maledetto idiota! Andate a dormire... avete idea di che ora sia? Vi giuro... proprio non riesco a capire certe persone...}{Che cosa faremo adesso? State scherzando, spero? Smettiamo di giocare a questo gioco, perché avete già vinto, maledetta idiota! Andate a dormire... avete idea di che ora sia? Vi giuro... proprio non riesco a capire certe persone...}{}{68}{}{}
 {527}{Ancora una o due cose...}{}{1}{}{152}{}
 {528}{E:}{}{1}{}{0}{}
 {530}{[Geoffrey vi lancia uno sguardo altezzoso. È evidente che non parlerà con voi nel vostro attuale stato mentale.]}{[Geoffrey vi lancia uno sguardo altezzoso. È evidente che non parlerà con voi nel vostro attuale stato mentale.]}{}{}{}{}

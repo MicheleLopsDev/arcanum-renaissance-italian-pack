@@ -1,4 +1,4 @@
-{1}{Saluti, amico mio... sembra... beh, sembra che entrambi abbiamo fatto molta strada. [Virgil sembra cambiato. C'ha uno sguardo strano negli occhi... di pace, ma anche di vuoto. Ti guarda con calma.] Grazie. Grazie per avermi riportato indietro...}{Saluti, amico mio... sembra... beh, sembra che entrambi abbiamo fatto molta strada. [Virgil sembra cambiato. C'ha uno sguardo strano negli occhi... di pace, ma anche di vuoto. Ti guarda con calma.] Grazie. Grazie per avermi riportato indietro...}{}{1}{}{gf2388 1}
+{1}{Saluti, amico mio... sembra... beh, sembra che entrambi abbiamo fatto molta strada. [Virgil sembra cambiato. C'ha uno sguardo strano negli occhi... di pace, ma anche di vuoto. Ti guarda con calma.] Grazie. Grazie per avermi riportato indietro...}{Saluti, amica mia... sembra... beh, sembra che entrambi abbiamo fatto molta strada. [Virgil sembra cambiato. C'ha uno sguardo strano negli occhi... di pace, ma anche di vuoto. Ti guarda con calma.] Grazie. Grazie per avermi riportato indietro...}{}{1}{}{gf2388 1}
 {2}{Virgil, cosa è successo qui?}{}{5}{}{5}{}
 {3}{Cosa successo qui?}{}{-4}{}{5}{}
 {5}{Questi uomini... erano gli uomini che hanno ucciso mio fratello, Lawrence. [Si guarda intorno osservandoli, quasi con pietà.] Ero venuto qui stanotte per affrontare il mio passato, una volta per tutte. Sapevo che ciò mi avrebbe quasi certamente condotto alla morte, ma non potevo proprio più fuggire...}{Questi uomini... erano gli uomini che hanno ucciso mio fratello, Lawrence. [Si guarda intorno osservandoli, quasi con pietà.] Ero venuto qui stanotte per affrontare il mio passato, una volta per tutte. Sapevo che ciò mi avrebbe quasi certamente condotto alla morte, ma non potevo proprio più fuggire...}{}{2}{}{}
@@ -40,7 +40,7 @@
 {52}{Ancora qualche domanda...}{}{5}{}{34}{}
 {54}{So che lo avresti fatto, ma questo era un viaggio che dovevo compiere da solo. [Ride.] Sembra tutto così maledettamente serio, vero? Questo farfugliare saggio e intimo non mi si addice molto. Farò del mio meglio per darci un taglio. Ma mi ha cambiato in meglio, e ti ringrazio ancora una volta...}{So che lo avresti fatto, ma questo era un viaggio che dovevo compiere da solo. [Ride.] Sembra tutto così maledettamente serio, vero? Questo farfugliare saggio e intimo non mi si addice molto. Farò del mio meglio per darci un taglio. Ma mi ha cambiato in meglio, e ti ringrazio ancora una volta...}{}{14}{}{}
 {55}{Ancora qualche domanda...}{}{5}{}{34}{}
-{57}{C'era qualcos'altro, amico mio?}{C'era qualcos'altro, amico mio?}{}{15}{}{}
+{57}{C'era qualcos'altro, amico mio?}{C'era qualcos'altro, amica mia?}{}{15}{}{}
 {58}{Ancora qualche domanda...}{}{5}{lf1 0}{34}{}
 {59}{E:}{}{1}{}{}{lf1 1, fl 73}
 {61}{Sì, certo che viaggerò con te... come tuo protettore e come tuo amico. Come se avessi una dannata scelta! Non siamo forse tutti mere pedine della profezia? [Ride.] E c'è dell'altro... non ne sono sicuro, ma credo che mi sia accaduto qualcosa in seguito a tutto questo... potrei essere più preparato ad affrontare Arronax quando giungerà il momento...}{Sì, certo che viaggerò con te... come tuo protettore e come tuo amico. Come se avessi una dannata scelta! Non siamo forse tutti mere pedine della profezia? [Ride.] E c'è dell'altro... non ne sono sicuro, ma credo che mi sia accaduto qualcosa in seguito a tutto questo... potrei essere più preparato ad affrontare Arronax quando giungerà il momento...}{}{16}{}{}
@@ -53,7 +53,7 @@
 {70}{Stavo scherzando! Vieni con me?}{}{-4}{}{57}{jo 0 61}
 {71}{Ciao ciao, Virolopis!}{}{-4}{}{}{lf1 1, fl 73}
 {73}{Se hai bisogno di me, starò a meditare fuori dal Tempio dei Panarii qui a Caladon...}{Se hai bisogno di me, starò a meditare fuori dal Tempio dei Panarii qui a Caladon...}{}{19}{}{gf2738 1}
-{75}{Salve, amico mio. È bello vederti. Di cosa hai bisogno?}{Salve, amico mio. È bello vederti. Di cosa hai bisogno?}{}{20}{}{}
+{75}{Salve, amico mio. È bello vederti. Di cosa hai bisogno?}{Salve, amica mia. È bello vederti. Di cosa hai bisogno?}{}{20}{}{}
 {76}{Mi chiedevo se ti andasse di unirti di nuovo a me, Virgil...}{}{5}{}{57}{jo 0 61}
 {77}{Tu viene con me?}{}{-4}{}{57}{jo 0 61}
 {78}{E:}{}{1}{}{0}{}
@@ -110,9 +110,9 @@
 {214}{E:}{}{1}{}{0}{}
 {216}{[Ti squadra con sospetto, ma sorride.] Sai, per essere una creatura divina, a volte non ti comporti in modo molto sveglio. Non mi piace lasciarti senza compagnia, ma aspetterò qui finché non tornerai.}{[Ti squadra con sospetto, ma sorride.] Sai, per essere una creatura divina, a volte non ti comporti in modo molto sveglio. Non mi piace lasciarti senza compagnia, ma aspetterò qui finché non tornerai.}{}{25}{}{}
 {217}{E:}{}{1}{}{0}{}
-{219}{[Virgil sembra un po' sorpreso.] Beh, suppongo che tu ne sappia più di me, per ciò che sei. [Ride.] Non te lo consiglio, ma immagino che non spetti ai mortali conoscere il volere degli dei. Ti auguro buona fortuna, amico mio...}{[Virgil sembra un po' sorpreso.] Beh, suppongo che tu ne sappia più di me, per ciò che sei. [Ride.] Non te lo consiglio, ma immagino che non spetti ai mortali conoscere il volere degli dei. Ti auguro buona fortuna, amico mio...}{}{26}{}{lf31 1}
+{219}{[Virgil sembra un po' sorpreso.] Beh, suppongo che tu ne sappia più di me, per ciò che sei. [Ride.] Non te lo consiglio, ma immagino che non spetti ai mortali conoscere il volere degli dei. Ti auguro buona fortuna, amico mio...}{[Virgil sembra un po' sorpreso.] Beh, suppongo che tu ne sappia più di me, per ciò che sei. [Ride.] Non te lo consiglio, ma immagino che non spetti ai mortali conoscere il volere degli dei. Ti auguro buona fortuna, amica mia...}{}{26}{}{lf31 1}
 {220}{E:}{}{1}{}{0}{}
-{222}{Vedo che non sei andato a farti ammazzare senza di me.}{Vedo che non sei andato a farti ammazzare senza di me.}{}{27}{}{}
+{222}{Vedo che non sei andato a farti ammazzare senza di me.}{Vedo che non sei andata a farti ammazzare senza di me.}{}{27}{}{}
 {223}{Mi chiedevo se potessi unirti di nuovo a me, Virgil?}{}{5}{}{227}{jo 0 230}
 {224}{Tu vieni con me ancora?}{}{-4}{}{227}{jo 0 230}
 {225}{Sei turbato?}{}{5}{re-20}{410}{}
@@ -121,12 +121,12 @@
 {228}{E:}{}{1}{}{0}{}
 {230}{Ah, gli dèi sono saggi. [Ride.] Ci hai messo un bel po' a rinsavire. Certo che vengo con te! Sono pronto quando lo sei tu...}{Ah, gli dèi sono saggi. [Ride.] Ci hai messo un bel po' a rinsavire. Certo che vengo con te! Sono pronto quando lo sei tu...}{}{29}{}{lf31 0}
 {231}{E:}{}{1}{}{0}{}
-{233}{Ah, ecco! Ti sei ricordato di aver lasciato Virgil ad aspettare, eh? Direi che sei arrivato giusto un po' in ritardo, amico mio. [Scuote la testa, ridacchiando.] Lungi da me mettere in dubbio il supremo intelletto di Nasrudin! Sono certo che avessi un'ottima ragione per fare l'idiota sconsiderato.}{Ah, ecco! Ti sei ricordato di aver lasciato Virgil ad aspettare, eh? Direi che sei arrivato giusto un po' in ritardo, amico mio. [Scuote la testa, ridacchiando.] Lungi da me mettere in dubbio il supremo intelletto di Nasrudin! Sono certo che avessi un'ottima ragione per fare l'idiota sconsiderato.}{}{30}{}{}
+{233}{Ah, ecco! Ti sei ricordato di aver lasciato Virgil ad aspettare, eh? Direi che sei arrivato giusto un po' in ritardo, amico mio. [Scuote la testa, ridacchiando.] Lungi da me mettere in dubbio il supremo intelletto di Nasrudin! Sono certo che avessi un'ottima ragione per fare l'idiota sconsiderato.}{Ah, ecco! Ti sei ricordata di aver lasciato Virgil ad aspettare, eh? Direi che sei arrivata giusto un po' in ritardo, amica mia. [Scuote la testa, ridacchiando.] Lungi da me mettere in dubbio il supremo intelletto di Nasrudin! Sono certo che avessi un'ottima ragione per fare l'idiota sconsiderato.}{}{30}{}{}
 {234}{Ti piacerebbe unirti di nuovo a me, Virgil?}{}{5}{}{227}{jo 0 238}
 {235}{Vuoi unirti di nuovo a me, Virgil?}{}{-4}{}{227}{jo 0 238}
 {236}{Sei turbato?}{}{1}{re-20}{410}{}
 {237}{E:}{}{1}{}{0}{}
-{238}{Vivo solo per servirti. [Ride.] Ma se mi fai aspettare così a lungo un'altra volta, non andrà bene per te. Quando sei pronto...}{Vivo solo per servirti. [Ride.] Ma se mi fai aspettare così a lungo un'altra volta, non andrà bene per te. Quando sei pronto...}{}{31}{}{}
+{238}{Vivo solo per servirti. [Ride.] Ma se mi fai aspettare così a lungo un'altra volta, non andrà bene per te. Quando sei pronto...}{Vivo solo per servirti. [Ride.] Ma se mi fai aspettare così a lungo un'altra volta, non andrà bene per te. Quando sei pronta...}{}{31}{}{}
 {239}{E:}{}{1}{}{0}{}
 {242}{Caladon... questa è davvero casa mia. Ho sempre voluto tornare qui, ma la paura mi ha tenuto lontano. Ora sono veramente libero.}{Caladon... questa è davvero casa mia. Ho sempre voluto tornare qui, ma la paura mi ha tenuto lontano. Ora sono veramente libero.}{}{32}{}{}
 {243}{K:}{}{1}{}{100}{}

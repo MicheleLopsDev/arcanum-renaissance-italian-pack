@@ -1,4 +1,4 @@
-{1}{[Questa donna di una bellezza devastante sembra divorarvi con gli occhi.] Che meraviglia! Un viaggiatore! Benvenuto ad Acquachiara, è una giornata stupenda, non è vero?}{[Questa donna di una bellezza devastante sembra divorarvi con gli occhi.] Che meraviglia! Un viaggiatore! Benvenuto ad Acquachiara, è una giornata stupenda, non è vero?}{}{}{}{ }
+{1}{[Questa donna di una bellezza devastante sembra divorarvi con gli occhi.] Che meraviglia! Un viaggiatore! Benvenuto ad Acquachiara, è una giornata stupenda, non è vero?}{[Questa donna di una bellezza devastante sembra divorarvi con gli occhi.] Che meraviglia! Una viaggiatrice! Benvenuta ad Acquachiara, è una giornata stupenda, non è vero?}{}{}{}{ }
 {2}{Siete di piuttosto buon umore, vero?}{}{5}{ra-7}{10}{lf6 1, lf0 0 }
 {3}{Perché siete così gentile con me?}{}{5}{ra7, ch-13}{80}{lf6 1, lf0 0 }
 {4}{Cosa potete dirmi di Acquachiara?}{}{5}{}{70}{lf2 1, lf0 0 }
@@ -51,7 +51,7 @@
 {112}{Mi fate vomitare. Ho cambiato idea, dovete morire!}{}{5}{}{0}{fl 109 ,co}
 {113}{Ho portato il vostro idolo. [Glielo date.]}{}{5}{in5657, qa1095 1}{190}{gf2478 1 }
 {119}{Grazie. Devo andare.}{}{5}{}{0}{ }
-{120}{È così piacevole rivedervi, viaggiatore.}{È così piacevole rivedervi, viaggiatore.}{}{}{}{ }
+{120}{È così piacevole rivedervi, viaggiatore.}{È così piacevole rivedervi, viaggiatrice.}{}{}{}{ }
 {122}{So dove si trova il vostro idolo.}{}{5}{gf2200 1, gf2201 0, lf9 0}{140}{ }
 {123}{Cosa potete dirmi di Acquachiara?}{}{5}{lf2 0}{130}{lf2 1 }
 {124}{Ho deciso di recuperare il vostro idolo.}{}{5}{qu1095 1, gf2201 0, gf2200 0}{160}{qu1095 2 }
@@ -88,7 +88,7 @@
 {200}{Per favore, unitevi ai festeggiamenti del nostro festival. Bevete un po di vin brulé per festeggiare.}{Per favore, unitevi ai festeggiamenti del nostro festival. Bevete un po di vin brulé per festeggiare.}{}{}{}{ }
 {201}{Non mi dispiace affatto.}{}{5}{}{-39}{ }
 {202}{Forse un altra volta. Devo andare.}{}{5}{}{0}{ }
-{210}{[Vi guarda con lusinghiero desiderio negli occhi.] Oh, viaggiatore, siete voi. Siete diverso, in qualche modo. Forse potreste concedermi un momento per... ehm... istruirvi sulle vie della nostra dea?}{[Vi guarda con lusinghiero desiderio negli occhi.] Oh, viaggiatore, siete voi. Siete diverso, in qualche modo. Forse potreste concedermi un momento per... ehm... istruirvi sulle vie della nostra dea?}{}{}{}{ }
+{210}{[Vi guarda con lusinghiero desiderio negli occhi.] Oh, viaggiatore, siete voi. Siete diverso, in qualche modo. Forse potreste concedermi un momento per... ehm... istruirvi sulle vie della nostra dea?}{[Vi guarda con lusinghiero desiderio negli occhi.] Oh, viaggiatrice, siete voi. Siete diversa, in qualche modo. Forse potreste concedermi un momento per... ehm... istruirvi sulle vie della nostra dea?}{}{}{}{ }
 {211}{Certamente.}{}{5}{}{-34}{ }
 {212}{No grazie. Vi ho portato l idolo. [Le date l idolo.]}{}{5}{in5657}{190}{gf2478 1 }
 {219}{Non in questo momento, devo partire. Buona giornata.}{}{5}{}{0}{ }
@@ -96,7 +96,7 @@
 {221}{Esatto. Vi ho portato l idolo. [Le date l idolo.]}{}{5}{in5657}{190}{gf2478 1 }
 {222}{Sì. Devo mettermi in cammino.}{}{5}{}{0}{ }
 {223}{A dire il vero, è stata piuttosto una delusione.}{}{5}{}{100}{re-20 }
-{230}{Oh, è lo straniero dallo spirito tormentato. Cosa volete da me?}{Oh, è lo straniero dallo spirito tormentato. Cosa volete da me?}{}{}{}{ }
+{230}{Oh, è lo straniero dallo spirito tormentato. Cosa volete da me?}{Oh, è la straniera dallo spirito tormentato. Cosa volete da me?}{}{}{}{ }
 {231}{Mi dispiace. Sto cercando di diventare una persona amorevole.}{}{5}{}{240}{ }
 {232}{Per morire di una morte dolorosa.}{}{5}{}{0}{fl 109 ,co}
 {239}{E:}{}{5}{}{0}{ }
@@ -110,7 +110,7 @@
 {247}{So chi ha il vostro idolo.}{}{5}{gf2201 1, ni 5657, gf2202 0}{170}{ }
 {248}{So dove si trova il vostro idolo.}{}{5}{gf2200 1, gf2201 0, lf9 0}{140}{ }
 {249}{Grazie. Devo andare.}{}{5}{}{0}{ }
-{250}{Viaggiatore, è bello vedere di nuovo qualcuno benedetto dalla dea.}{Viaggiatore, è bello vedere di nuovo qualcuno benedetto dalla dea.}{}{}{}{ }
+{250}{Viaggiatore, è bello vedere di nuovo qualcuno benedetto dalla dea.}{Viaggiatrice, è bello vedere di nuovo qualcuno benedetto dalla dea.}{}{}{}{ }
 {251}{[Vi interrompe rapidamente.] Per favore, non ditelo, non voglio saperlo. Non voglio pensare male di nessuno dei nostri cittadini. Se poteste semplicemente restituirlo, tutto sarebbe meraviglioso.}{[Vi interrompe rapidamente.] Per favore, non ditelo, non voglio saperlo. Non voglio pensare male di nessuno dei nostri cittadini. Se poteste semplicemente restituirlo, tutto sarebbe meraviglioso.}{}{}{}{lf9 1 }
 {252}{Come desiderate.}{}{5}{}{0}{qu1095 2 }
 {253}{Quale sarebbe la ricompensa?}{}{5}{lf10 0, lf3 0}{30}{lf3 1 }
@@ -128,5 +128,5 @@
 {289}{Dovrò riflettere ancora un po' su questa faccenda.}{}{5}{}{0}{ }
 {290}{Oh, che idea eccellente! Vorrei averci pensato prima. Sarà fatto.}{Oh, che idea eccellente! Vorrei averci pensato prima. Sarà fatto.}{}{}{}{gf2204 1 }
 {291}{Allora vado per la mia strada.}{}{5}{}{200}{ }
-{300}{Oh cielo, un imbecille. [Vi accarezza delicatamente il viso.] Sono la sacerdotessa Brigitte, della dea Geshtianna. È un piacere fare la vostra conoscenza.}{Oh cielo, un imbecille. [Vi accarezza delicatamente il viso.] Sono la sacerdotessa Brigitte, della dea Geshtianna. È un piacere fare la vostra conoscenza.}{}{}{}{ }
+{300}{Oh cielo, un imbecille. [Vi accarezza delicatamente il viso.] Sono la sacerdotessa Brigitte, della dea Geshtianna. È un piacere fare la vostra conoscenza.}{Oh cielo, un'imbecille. [Vi accarezza delicatamente il viso.] Sono la sacerdotessa Brigitte, della dea Geshtianna. È un piacere fare la vostra conoscenza.}{}{}{}{ }
 {301}{E:}{}{1}{}{0}{ }

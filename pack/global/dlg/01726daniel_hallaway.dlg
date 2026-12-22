@@ -59,7 +59,7 @@
 {65}{Io volere stanza per notte.}{}{-4}{$$25, lf 10 0, gf 2400 0}{118}{}
 {66}{K:}{}{1}{}{74}{}
 {67}{E:}{}{1}{}{0}{}
-{68}{Bah! Cosa ne "sapete" voi della qualità? Vi dirò una cosa... Non alloggerete in questo nobile stabilimento per meno di 35 monete a notte. Questo è certo! ...A giudicare dall'aspetto dubito che abbiate persino una cifra così misera. Sparite dai miei locali, vagabondo!}{Bah! Cosa ne "sapete" voi della qualità? Vi dirò una cosa... Non alloggerete in questo nobile stabilimento per meno di 35 monete a notte. Questo è certo! ...A giudicare dall'aspetto dubito che abbiate persino una cifra così misera. Sparite dai miei locali, vagabondo!}{}{}{}{lf3 1}
+{68}{Bah! Cosa ne "sapete" voi della qualità? Vi dirò una cosa... Non alloggerete in questo nobile stabilimento per meno di 35 monete a notte. Questo è certo! ...A giudicare dall'aspetto dubito che abbiate persino una cifra così misera. Sparite dai miei locali, vagabondo!}{Bah! Cosa ne "sapete" voi della qualità? Vi dirò una cosa... Non alloggerete in questo nobile stabilimento per meno di 35 monete a notte. Questo è certo! ...A giudicare dall'aspetto dubito che abbiate persino una cifra così misera. Sparite dai miei locali, vagabonda!}{}{}{}{lf3 1}
 {69}{Forse un'altra volta. Addio.}{}{5}{lf 10 0, gf 2400 0}{0}{}
 {70}{Ho le monete! Ecco!}{}{5}{$$35, lf 10 0, gf 2400 0}{-2}{$$-35, lf 11 1 , lf 10 1, gf 2326 0}
 {71}{Uh... troppe monete. Io vado via.}{}{-4}{lf 10 0, gf 2400 0}{0}{}
@@ -104,7 +104,7 @@
 {110}{Apprezzerei se poteste recuperarlo il prima possibile...}{Apprezzerei se poteste recuperarlo il prima possibile...}{}{}{}{}
 {111}{K:}{}{1}{}{74}{}
 {112}{E:}{}{1}{}{0}{}
-{113}{Siete in possesso del mio forziere?  ...Cosa?  ...Come?  [sul suo volto affiora la consapevolezza]   Ladro!  [vi strappa il forziere di mano]  Siete un ladro!  Guardie!}{Siete in possesso del mio forziere?  ...Cosa?  ...Come?  [sul suo volto affiora la consapevolezza]   Ladro!  [vi strappa il forziere di mano]  Siete un ladro!  Guardie!}{}{}{}{qu1083 6, in 5645 }
+{113}{Siete in possesso del mio forziere?  ...Cosa?  ...Come?  [sul suo volto affiora la consapevolezza]   Ladro!  [vi strappa il forziere di mano]  Siete un ladro!  Guardie!}{Siete in possesso del mio forziere?  ...Cosa?  ...Come?  [sul suo volto affiora la consapevolezza]   Ladro!  [vi strappa il forziere di mano]  Siete una ladra!  Guardie!}{}{}{}{qu1083 6, in 5645 }
 {114}{Pensavo sareste stato felici di riavere il vostro scrigno...}{}{5}{}{}{co, fl 44}
 {115}{Uh oh..... Non contento di riavere scatola?}{}{-4}{}{}{co, fl 44}
 {116}{Non ce n'era alcun bisogno.}{}{5}{}{}{co, fl 44}

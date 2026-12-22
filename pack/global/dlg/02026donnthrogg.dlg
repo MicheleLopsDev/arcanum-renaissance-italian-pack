@@ -12,7 +12,7 @@
 {35}{Wheeler! Certo che lo farebbe. E i giornali si congratulerebbero con lui per aver eliminato una minaccia per la società. Adorano costruire cattivi ed eroi, indipendentemente da quale sia la verità.}{Wheeler! Certo che lo farebbe. E i giornali si congratulerebbero con lui per aver eliminato una minaccia per la società. Adorano costruire cattivi ed eroi, indipendentemente da quale sia la verità.}{}{}{}{ }
 {36}{No, è stato Wheeler a suggerire di parlare con la stampa.}{}{5}{}{45}{ }
 {37}{Fatelo passare per un povero sciocco agli occhi della stampa, allora.}{}{5}{}{65}{ }
-{45}{Sei davvero così ingenuo? Questa è tutta una messinscena per attirarmi allo scoperto e, stampa o non stampa, Wheeler ha intenzione di uccidermi. [Avanza verso di te con aria minacciosa.] L'unica domanda che mi pongo è se tu sia entrato qui consapevolmente per tendermi una trappola.}{Sei davvero così ingenuo? Questa è tutta una messinscena per attirarmi allo scoperto e, stampa o non stampa, Wheeler ha intenzione di uccidermi. [Avanza verso di te con aria minacciosa.] L'unica domanda che mi pongo è se tu sia entrato qui consapevolmente per tendermi una trappola.}{}{}{}{ }
+{45}{Sei davvero così ingenuo? Questa è tutta una messinscena per attirarmi allo scoperto e, stampa o non stampa, Wheeler ha intenzione di uccidermi. [Avanza verso di te con aria minacciosa.] L'unica domanda che mi pongo è se tu sia entrato qui consapevolmente per tendermi una trappola.}{Sei davvero così ingenua? Questa è tutta una messinscena per attirarmi allo scoperto e, stampa o non stampa, Wheeler ha intenzione di uccidermi. [Avanza verso di te con aria minacciosa.] L'unica domanda che mi pongo è se tu sia entrata qui consapevolmente per tendermi una trappola.}{}{}{}{ }
 {46}{Lo giuro, non ne avevo idea. Stavo solo cercando di aiutare.}{}{5}{}{95}{ }
 {47}{Oh, ero entrato con l'intenzione di uccidervi. Stavo solo giocando con voi.}{}{5}{}{0}{fl 405 ,co}
 {55}{Non sostengono alcuna causa! Non hanno alcun punto di vista, se non quello che venderà giornali quel giorno. Preferirebbero riferire di me crivellato di colpi per strada piuttosto che stampare ciò che ho da dire. Anzi, credo che mi preferirebbero morto per strada, è più drammatico.}{Non sostengono alcuna causa! Non hanno alcun punto di vista, se non quello che venderà giornali quel giorno. Preferirebbero riferire di me crivellato di colpi per strada piuttosto che stampare ciò che ho da dire. Anzi, credo che mi preferirebbero morto per strada, è più drammatico.}{}{}{}{ }
@@ -28,7 +28,7 @@
 {95}{Allora filate via. Dite a Wheeler che non intendo uscire, dovrà venire qui a prendermi. E morirà nel tentativo.}{Allora filate via. Dite a Wheeler che non intendo uscire, dovrà venire qui a prendermi. E morirà nel tentativo.}{}{}{}{gf2442 1}
 {96}{Ho un'idea migliore, uccidiamoli tutti!}{}{5}{}{105}{ }
 {104}{Capisco. Consegnerò il vostro messaggio. Buona giornata.}{}{5}{}{0}{ }
-{105}{Cosa? Siete pazzo?}{Cosa? Siete pazzo?}{}{}{}{ }
+{105}{Cosa? Siete pazzo?}{Cosa? Siete pazza?}{}{}{}{ }
 {106}{Sapete che vi uccideranno se ne avranno l'occasione.}{}{5}{}{115}{ }
 {107}{Questi stolti tronfi non ascolteranno mai la ragione. Dico che devono morire!}{}{5}{}{145}{ }
 {108}{Stavo solo scherzando.}{}{5}{lf2 1}{245}{ }
@@ -41,7 +41,7 @@
 {135}{[Un odio feroce comincia a divampare nei suoi occhi.] Venti dei miei uomini. Uccisi. Nessuna ritorsione, nessun rimorso... avete ragione, signore. Tarant muore stanotte!}{[Un odio feroce comincia a divampare nei suoi occhi.] Venti dei miei uomini. Uccisi. Nessuna ritorsione, nessun rimorso... avete ragione, signora. Tarant muore stanotte!}{}{}{}{gf2758 1, rp1043, gf2627 0, fp }
 {136}{Faremo pagare quei bastardi!}{}{5}{}{0}{gf2443 1, fl 450}
 {137}{Noi ammazzare gente!}{}{-4}{}{0}{gf2443 1, fl 450}
-{145}{Siete un pazzo furioso! Andatevene, non ho bisogno di gente come voi qui intorno che tenta di scatenare una sommossa. Addio.}{Siete un pazzo furioso! Andatevene, non ho bisogno di gente come voi qui intorno che tenta di scatenare una sommossa. Addio.}{}{}{}{lf1 1 }
+{145}{Siete un pazzo furioso! Andatevene, non ho bisogno di gente come voi qui intorno che tenta di scatenare una sommossa. Addio.}{Siete una pazza furiosa! Andatevene, non ho bisogno di gente come voi qui intorno che tenta di scatenare una sommossa. Addio.}{}{}{}{lf1 1 }
 {146}{Nessuno mi parla in questo modo! Muori, sciocco!}{}{5}{}{0}{fl 405 ,co}
 {154}{Addio, allora.}{}{5}{}{0}{ }
 {155}{È dimenticato. Vi prego, lasciatemi in pace, devo pianificare la mia prossima mossa.}{È dimenticato. Vi prego, lasciatemi in pace, devo pianificare la mia prossima mossa.}{}{}{}{ }
@@ -55,7 +55,7 @@
 {186}{Io no piace guaritore.}{}{-4}{}{195}{ }
 {187}{Meno male. Io uccidere prima te.}{}{-4}{}{0}{fl 405 ,co}
 {194}{Va bene. Io andare.}{}{-4}{}{0}{ }
-{195}{Neanch'io, amico, neanch'io. Lo ucciderei, se ne avessi l'occasione, a dire il vero. Ha ucciso venti dei miei, senza pietà, non molto tempo fa.}{Neanch'io, amico, neanch'io. Lo ucciderei, se ne avessi l'occasione, a dire il vero. Ha ucciso venti dei miei, senza pietà, non molto tempo fa.}{}{}{}{ }
+{195}{Neanch'io, amico, neanch'io. Lo ucciderei, se ne avessi l'occasione, a dire il vero. Ha ucciso venti dei miei, senza pietà, non molto tempo fa.}{Neanch'io, amica, neanch'io. Lo ucciderei, se ne avessi l'occasione, a dire il vero. Ha ucciso venti dei miei, senza pietà, non molto tempo fa.}{}{}{}{ }
 {196}{Noi andare ad ammazzarlo adesso?}{}{-4}{}{205}{ }
 {197}{Io va via.}{}{-4}{}{0}{ }
 {205}{Non vorrei altro, ma ci sono vite innocenti a cui pensare.}{Non vorrei altro, ma ci sono vite innocenti a cui pensare.}{}{}{}{ }

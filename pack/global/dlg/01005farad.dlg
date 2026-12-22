@@ -14,14 +14,14 @@
 {18}{Sembrate molto afflitto, sire. Posso esservi d'aiuto?}{}{5}{pe 13, qu 1001 2}{102}{}
 {19}{Ho trovato un amuleto che avete regalato alla Principessa Aria di Cumbria.}{}{5}{gf2696 1}{147}{}
 {21}{Devo andare.}{}{5}{}{0}{}
-{34}{Sì, certamente... il forestiero. Cosa vi riporta ad Arland? Come al solito, sono molto impegnato... ehm... nei preparativi.}{Sì, certamente... il forestiero. Cosa vi riporta ad Arland? Come al solito, sono molto impegnato... ehm... nei preparativi.}{}{}{}{}
+{34}{Sì, certamente... il forestiero. Cosa vi riporta ad Arland? Come al solito, sono molto impegnato... ehm... nei preparativi.}{Sì, certamente... la forestiera. Cosa vi riporta ad Arland? Come al solito, sono molto impegnato... ehm... nei preparativi.}{}{}{}{}
 {35}{A che cosa ti stai preparando?}{}{5}{lf1 0, qu1001 2}{90}{}
 {36}{Sembrate molto afflitto, sire. Posso esservi d'aiuto?}{}{5}{pe 13, lf1 0, qu1001 2}{102}{re +10}
 {37}{Sono venuto per continuare la nostra conversazione su Aria.}{}{5}{lf1 1, qu1001 2}{185}{}
 {38}{Porto notizie di Aria e di una nave, la Elizabeth Dane.}{}{5}{lf1 1, gf2696 1}{147}{}
 {40}{Ho trovato un amuleto che avete regalato alla Principessa Aria di Cumbria.}{}{5}{lf1 0, gf2696 1}{147}{}
 {42}{Capisco.  Scusate l'intrusione.}{}{5}{}{0}{}
-{44}{Ah... il viaggiatore dalla lingua biforcuta ritorna.  Hai imparato a controllare la lingua?}{Ah... il viaggiatore dalla lingua biforcuta ritorna.  Hai imparato a controllare la lingua?}{}{}{}{}
+{44}{Ah... il viaggiatore dalla lingua biforcuta ritorna.  Hai imparato a controllare la lingua?}{Ah... la viaggiatrice dalla lingua biforcuta ritorna.  Hai imparato a controllare la lingua?}{}{}{}{}
 {45}{No, sire, ho ritrovato l'umiltà dal nostro ultimo incontro.}{}{5}{}{49}{lf5 0, re +10}
 {46}{È bizzarro. Siete ancora più effeminato di prima.}{1}{5}{}{}{co, fl 136}
 {47}{Strano. Ora siete più effeminato di me.}{0}{5}{}{}{co, fl 136}
@@ -38,7 +38,7 @@
 {61}{Vedo che abbiamo iniziato con il piede sbagliato.  Scusatemi.}{}{5}{}{0}{}
 {70}{Insolente folle!  Ti farò trapassare!  Guardie!}{Sgualdrina insolente! Vi farò passare a fil di spada! Guardie!}{}{}{}{}
 {71}{Peccato. E dire che stavate iniziando a piacermi. Guardie!}{Peccato. E dire che stavate iniziando a piacermi. Guardie!}{}{}{}{}
-{72}{La tua lingua ha imparato la lezione?  Se è così, sparisci.  Non sarai risparmiato di nuovo.}{La tua lingua ha imparato la lezione?  Se è così, sparisci.  Non sarai risparmiato di nuovo.}{}{}{}{}
+{72}{La tua lingua ha imparato la lezione?  Se è così, sparisci.  Non sarai risparmiato di nuovo.}{La tua lingua ha imparato la lezione?  Se è così, sparisci.  Non sarai risparmiata di nuovo.}{}{}{}{}
 {73}{Le mie più umili scuse, sire. Buona giornata.}{}{5}{}{}{fl 75}
 {74}{Accettare la misericordia di un buffone dalla spina di gomma?  Mai!}{}{5}{}{}{co, fl 71}
 {75}{Andatevene, allora.}{Andatevene, allora.}{}{}{}{}
@@ -48,11 +48,11 @@
 {80}{Mmm.  Succede qualcosa di interessante da queste parti?}{}{5}{}{}{fl 83}
 {81}{Ho udito parole più sagge dalle labbra dei segugi di Cumbria.}{}{5}{}{}{co, fl 76}
 {83}{Mi dispiace molto, buon signore, ma oggi non ho tempo per i convenevoli.  Forse un altro giorno.}{Mi dispiace molto, gentile signorina, ma oggi non ho tempo per i convenevoli.  Forse un altro giorno.}{}{}{}{}
-{85}{Vedo che sei tornato.  Perdonami, ma di nuovo mi cogli nel bel mezzo di... preparativi.}{Vedo che sei tornato.  Perdonami, ma di nuovo mi cogli nel bel mezzo di... preparativi.}{}{}{}{}
+{85}{Vedo che sei tornato.  Perdonami, ma di nuovo mi cogli nel bel mezzo di... preparativi.}{Vedo che sei tornata.  Perdonami, ma di nuovo mi cogli nel bel mezzo di... preparativi.}{}{}{}{}
 {86}{Capisco.  Scusate l'intrusione.}{}{5}{}{0}{}
 {87}{A che cosa ti stai preparando?}{}{5}{}{90}{}
 {88}{Sembrate molto afflitto, sire. Posso esservi d'aiuto?}{}{5}{pe 13}{102}{re +10}
-{90}{Nulla che possa interessare a un forestiero come voi. Sto semplicemente studiando una soluzione a un... problema politico.}{Nulla che possa interessare a un forestiero come voi. Sto semplicemente studiando una soluzione a un... problema politico.}{}{}{}{}
+{90}{Nulla che possa interessare a un forestiero come voi. Sto semplicemente studiando una soluzione a un... problema politico.}{Nulla che possa interessare a una forestiera come voi. Sto semplicemente studiando una soluzione a un... problema politico.}{}{}{}{}
 {91}{Probabilmente no. Buona giornata.}{}{5}{}{}{}
 {92}{Le complessità della monarchia mi incuriosiscono sempre...}{}{5}{}{95}{}
 {93}{Un Principe ha pochi confidenti, ma sono qui per prestare ascolto.}{}{5}{ps 12}{113}{re +10}
@@ -67,10 +67,10 @@
 {104}{Si direbbe che un tipo come voi avrebbe ben altre gatte da pelare.}{}{5}{}{168}{re -5}
 {105}{Di certo sarà felice con chiunque sia fuggita.}{}{5}{}{138}{re -10}
 {106}{Di chi parlate?}{}{5}{}{113}{}
-{108}{Uno spirito affine!  Hai alleggerito il mio fardello, se non altro perché so che lo hai portato anche tu.  I miei ringraziamenti, amico mio...}{Uno spirito affine!  Hai alleggerito il mio fardello, se non altro perché so che lo hai portato anche tu.  I miei ringraziamenti, amico mio...}{}{}{}{}
+{108}{Uno spirito affine!  Hai alleggerito il mio fardello, se non altro perché so che lo hai portato anche tu.  I miei ringraziamenti, amico mio...}{Uno spirito affine!  Hai alleggerito il mio fardello, se non altro perché so che lo hai portato anche tu.  I miei ringraziamenti, amica mia...}{}{}{}{}
 {109}{Non c'è di che. Chi è questo amore di cui parlate?}{}{5}{}{113}{}
 {110}{Sempre lieto di essere utile.  Addio.}{}{5}{}{0}{}
-{113}{Ho parlato del mio dilemma a pochissimi, ma tu sembri molto fidato.  Vedi, sono innamorato di Aria, principessa di Cumbria.}{Ho parlato del mio dilemma a pochissimi, ma tu sembri molto fidato.  Vedi, sono innamorato di Aria, principessa di Cumbria.}{}{}{}{}
+{113}{Ho parlato del mio dilemma a pochissimi, ma tu sembri molto fidato.  Vedi, sono innamorato di Aria, principessa di Cumbria.}{Ho parlato del mio dilemma a pochissimi, ma tu sembri molto fidata.  Vedi, sono innamorato di Aria, principessa di Cumbria.}{}{}{}{}
 {114}{Sì, so di lei. Temo di avere delle brutte notizie.}{}{5}{gf2696 1}{147}{}
 {116}{Sì, ne ho sentito parlare. Mi manda suo padre a riprenderla.}{}{5}{}{213}{}
 {117}{Che cosa meravigliosa.  Vi prego, raccontatemi di più.}{}{5}{}{172}{re +10}
@@ -89,10 +89,10 @@
 {133}{Avreste difficoltà persino a buttare fuori con la forza i vostri stessi escrementi.}{}{5}{}{}{co, fl 136}
 {134}{Pare che la mia presenza non sia più gradita. Buona giornata.}{}{5}{}{0}{}
 {136}{Non siete affatto un gentiluomo. Temo che le vostre cattive maniere vi siano costate la vita.}{Non siete affatto una dama. Temo che le vostre cattive maniere vi siano costate la vita.}{}{}{}{}
-{138}{Sei pazzo?  Ti farò tagliare la testa se parli di lei in quel modo!}{Sei pazzo?  Ti farò tagliare la testa se parli di lei in quel modo!}{}{}{}{}
+{138}{Sei pazzo?  Ti farò tagliare la testa se parli di lei in quel modo!}{Sei pazza?  Ti farò tagliare la testa se parli di lei in quel modo!}{}{}{}{}
 {139}{Perdonate la mia goffaggine. Vi prego, continuate, sire.}{}{5}{}{172}{}
 {140}{Esiste forse un altro modo di parlare di una meretrice?}{}{5}{}{}{co, fl 136}
-{142}{Uno straniero che viene nel mio regno parlando di Cumbria è stolto o sgradito.  È d'uopo una pronta spiegazione, e non lo chiederò una seconda volta.}{Uno straniero che viene nel mio regno parlando di Cumbria è stolto o sgradito.  È d'uopo una pronta spiegazione, e non lo chiederò una seconda volta.}{}{}{}{}
+{142}{Uno straniero che viene nel mio regno parlando di Cumbria è stolto o sgradito.  È d'uopo una pronta spiegazione, e non lo chiederò una seconda volta.}{Una straniera che viene nel mio regno parlando di Cumbria è stolto o sgradito.  È d'uopo una pronta spiegazione, e non lo chiederò una seconda volta.}{}{}{}{}
 {143}{Sto solo facendo conversazione, sire.}{}{5}{}{283}{}
 {144}{Ho avuto udienza da Re Praetor di Cumbria.}{}{5}{}{213}{re -5}
 {145}{La vostra minaccia suona vuota, Principe fantoccio.}{}{5}{}{}{co, fl 136}
@@ -191,7 +191,7 @@
 {271}{Non pagherei un tale prezzo nella maggior parte dei casi, ma mi hai convinto.  Fatto!  Cosa hai da offrirmi?}{Non pagherei un tale prezzo nella maggior parte dei casi, ma mi hai convinto.  Fatto!  Cosa hai da offrirmi?}{}{}{}{}
 {272}{La sua nave si è schiantata al largo di Razors Pointe.  È morta.}{}{5}{}{152}{$$ 300, re +10}
 {273}{Ho cambiato idea.  E con ciò, tolgo il disturbo.}{}{5}{}{0}{}
-{275}{Ha!  Senza dubbio sei stato mandato a raccontarmi bugie!  Non sarò il cagnolino di Praetor!  Fuori dai piedi.}{Ha!  Senza dubbio sei stato mandato a raccontarmi bugie!  Non sarò il cagnolino di Praetor!  Fuori dai piedi.}{}{}{}{}
+{275}{Ha!  Senza dubbio sei stato mandato a raccontarmi bugie!  Non sarò il cagnolino di Praetor!  Fuori dai piedi.}{Ha!  Senza dubbio sei stata mandata a raccontarmi bugie!  Non sarò il cagnolino di Praetor!  Fuori dai piedi.}{}{}{}{}
 {276}{Una faccenda sfortunata.  Buona giornata.}{}{5}{}{0}{}
 {277}{Temo che vi manchi il fegato per sbarazzarvi di me.}{}{5}{}{279}{}
 {279}{Parlate persino come un cane di Cumbria. Vi avverto, non ve lo chiederò una seconda volta con le buone.}{Parlate persino come un cane di Cumbria. Vi avverto, non ve lo chiederò una seconda volta con le buone.}{}{}{}{}

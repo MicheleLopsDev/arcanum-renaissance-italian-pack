@@ -19,7 +19,7 @@
 {25}{Non credo di volermi immischiare in faccende di questo genere...}{}{5}{}{0}{lf1 1, fl 17}
 {26}{Sì!}{}{-4}{}{29}{}
 {27}{Uh... non mi piace. Credo che me ne vado ora...}{}{-4}{}{0}{lf1 1, fl 17}
-{29}{Bene. Perché quello che sto cercando di dirti è che non ti metti in affari con un tipo come Pollock se non sei pronto ad andare fino in fondo. Un sacco di tizi pensavano di voler entrare nella banda di Pollock, poi hanno visto troppo, si sono presi paura e hanno cercato di scappare. [Sorride perfidamente.] Ed è lì che entro in gioco io...}{Bene. Perché quello che sto cercando di dirti è che non ti metti in affari con un tipo come Pollock se non sei pronto ad andare fino in fondo. Un sacco di tizi pensavano di voler entrare nella banda di Pollock, poi hanno visto troppo, si sono presi paura e hanno cercato di scappare. [Sorride perfidamente.] Ed è lì che entro in gioco io...}{}{}{}{}
+{29}{Bene. Perché quello che sto cercando di dirti è che non ti metti in affari con un tipo come Pollock se non sei pronto ad andare fino in fondo. Un sacco di tizi pensavano di voler entrare nella banda di Pollock, poi hanno visto troppo, si sono presi paura e hanno cercato di scappare. [Sorride perfidamente.] Ed è lì che entro in gioco io...}{Bene. Perché quello che sto cercando di dirti è che non ti metti in affari con un tipo come Pollock se non sei pronta ad andare fino in fondo. Un sacco di tizi pensavano di voler entrare nella banda di Pollock, poi hanno visto troppo, si sono presi paura e hanno cercato di scappare. [Sorride perfidamente.] Ed è lì che entro in gioco io...}{}{}{}{}
 {30}{E voi chi sareste?}{}{5}{}{35}{}
 {31}{Non credo di volermi immischiare in faccende di questo genere...}{}{5}{}{0}{lf1 1, fl 17}
 {32}{Chi tu, signora?}{}{-4}{}{35}{}
@@ -44,7 +44,7 @@
 {56}{Scordatelo. Non farò da galoppino né per te né per Pollock.}{}{5}{}{60}{}
 {57}{Va bene! Io va a prendere birra...}{}{-4}{}{66}{qu1085 2, rp 1003}
 {58}{Uh... scusa. Non voglio fare il tuo lavoro stupido...}{}{-4}{}{60}{}
-{60}{Cosa? [Si sporge verso di te con gli occhi minacciosi.] Ti consiglio di cambiare idea, signore. È un po' tardi per avere ripensamenti. Come andrà a finire?}{Cosa? [Si sporge verso di te con gli occhi minacciosi.] Ti consiglio di cambiare idea, signore. È un po' tardi per avere ripensamenti. Come andrà a finire?}{}{}{}{}
+{60}{Cosa? [Si sporge verso di te con gli occhi minacciosi.] Ti consiglio di cambiare idea, signore. È un po' tardi per avere ripensamenti. Come andrà a finire?}{Cosa? [Si sporge verso di te con gli occhi minacciosi.] Ti consiglio di cambiare idea, signora. È un po' tardi per avere ripensamenti. Come andrà a finire?}{}{}{}{}
 {61}{Non te lo ripeterò. NON accetto l'incarico...}{}{5}{}{}{co, fl 15}
 {62}{Va bene. Lo farò...}{}{5}{}{66}{qu1085 2, rp 1003}
 {63}{Uh... tu stanchi me, signora. Spacco cranio ora...}{}{-4}{}{}{co, fl 15}
@@ -67,7 +67,7 @@
 {86}{Beh, che ci fai qui dentro invece di essere fuori a risolvere quel problema? [Ti spinge via.] Vattene da qui e non tornare se non hai un buon motivo...}{Beh, che ci fai qui dentro invece di essere fuori a risolvere quel problema? [Ti spinge via.] Vattene da qui e non tornare se non hai un buon motivo...}{}{}{}{}
 {87}{D'accordo. Tornerò quando ce l'avrò.}{}{5}{}{0}{lf2 1}
 {88}{E:}{}{-4}{}{0}{lf2 1}
-{90}{Davvero? Ottimo lavoro. Benvenuto nella Banda di Pollock. Gli ho parlato di te e vuole incontrarti al più presto. Se vai giù al Bollitore del Sud, troverai dove vive. Di' alla guardia che Miranda ti ha dato il permesso di entrare. Stai in guardia e non fare stupidaggini. Pollock ti starà aspettando...}{Davvero? Ottimo lavoro. Benvenuto nella Banda di Pollock. Gli ho parlato di te e vuole incontrarti al più presto. Se vai giù al Bollitore del Sud, troverai dove vive. Di' alla guardia che Miranda ti ha dato il permesso di entrare. Stai in guardia e non fare stupidaggini. Pollock ti starà aspettando...}{}{}{}{qu1085 4, gf2189 1}
+{90}{Davvero? Ottimo lavoro. Benvenuto nella Banda di Pollock. Gli ho parlato di te e vuole incontrarti al più presto. Se vai giù al Bollitore del Sud, troverai dove vive. Di' alla guardia che Miranda ti ha dato il permesso di entrare. Stai in guardia e non fare stupidaggini. Pollock ti starà aspettando...}{Davvero? Ottimo lavoro. Benvenuta nella Banda di Pollock. Gli ho parlato di te e vuole incontrarti al più presto. Se vai giù al Bollitore del Sud, troverai dove vive. Di' alla guardia che Miranda ti ha dato il permesso di entrare. Stai in guardia e non fare stupidaggini. Pollock ti starà aspettando...}{}{}{}{qu1085 4, gf2189 1}
 {91}{Farò così, Miranda. Buona giornata...}{}{5}{}{0}{lf3 1}
 {92}{E:}{}{-4}{}{0}{lf3 1}
 {94}{Va' a parlare con Pollock... digli che ti manda Miranda...}{Va' a parlare con Pollock... digli che ti manda Miranda...}{}{}{}{}

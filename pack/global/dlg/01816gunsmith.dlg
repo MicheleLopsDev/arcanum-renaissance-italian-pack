@@ -5,7 +5,7 @@
 {5}{Uh... Che c'hai 'qui?}{}{-4}{}{36}{}
 {6}{C:}{}{1}{}{25}{}
 {7}{E:}{}{1}{}{0}{}
-{8}{[Questo bottegaio sembra realizzare improvvisamente qualcosa.] No! Devo insistere affinché tu lasci immediatamente il mio negozio, mago! Non voglio che nessuno dei miei splendidi meccanismi subisca malfunzionamenti a causa della tua presenza!}{[Questo bottegaio sembra realizzare improvvisamente qualcosa.] No! Devo insistere affinché tu lasci immediatamente il mio negozio, mago! Non voglio che nessuno dei miei splendidi meccanismi subisca malfunzionamenti a causa della tua presenza!}{}{}{}{lf1 1}
+{8}{[Questo bottegaio sembra realizzare improvvisamente qualcosa.] No! Devo insistere affinché tu lasci immediatamente il mio negozio, mago! Non voglio che nessuno dei miei splendidi meccanismi subisca malfunzionamenti a causa della tua presenza!}{[Questo bottegaio sembra realizzare improvvisamente qualcosa.] No! Devo insistere affinché tu lasci immediatamente il mio negozio, maga! Non voglio che nessuno dei miei splendidi meccanismi subisca malfunzionamenti a causa della tua presenza!}{}{}{}{lf1 1}
 {9}{I:}{}{1}{}{0}{re -3}
 {10}{F:}{}{1}{}{0}{re -1}
 {11}{}{}{}{}{}{}
@@ -43,11 +43,11 @@
 {43}{B:}{}{1}{}{25}{}
 {44}{C:}{}{1}{}{25}{}
 {45}{E:}{}{1}{}{0}{}
-{46}{Te l'avevo detto di andartene prima, mago! Tu non appartieni a questo posto!}{Te l'avevo detto di andartene prima, mago! Tu non appartieni a questo posto!}{}{}{}{}
+{46}{Te l'avevo detto di andartene prima, mago! Tu non appartieni a questo posto!}{Te l'avevo detto di andartene prima, maga! Tu non appartieni a questo posto!}{}{}{}{}
 {47}{I:}{}{1}{}{0}{re -3}
 {48}{F:}{}{1}{}{0}{re -1}
 {49}{E:}{}{1}{}{0}{}
-{50}{Te l'ho già detto, non sei il benvenuto qui, mago! Hai problemi di udito? Fuori!}{Te l'ho già detto, non sei il benvenuto qui, mago! Hai problemi di udito? Fuori!}{}{}{}{}
+{50}{Te l'ho già detto, non sei il benvenuto qui, mago! Hai problemi di udito? Fuori!}{Te l'ho già detto, non sei la benvenuta qui, maga! Hai problemi di udito? Fuori!}{}{}{}{}
 {51}{I:}{}{1}{}{0}{re -3}
 {52}{F:}{}{1}{}{0}{re -1}
 {53}{E:}{}{1}{}{0}{}

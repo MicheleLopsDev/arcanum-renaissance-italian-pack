@@ -49,7 +49,7 @@
 {117}{Come fate a sapere tutte queste cose?}{0}{5}{}{85}{ }
 {118}{E:}{1}{5}{}{0}{in-2811 }
 {119}{E:}{0}{5}{}{0}{ }
-{125}{Spero che un giorno il vostro cuore si intenerisca e che vi importi di qualcosa che non sia solo voi stesso.}{Spero che un giorno il vostro cuore si intenerisca e che vi importi di qualcosa che non sia solo voi stesso.}{}{}{}{ }
+{125}{Spero che un giorno il vostro cuore si intenerisca e che vi importi di qualcosa che non sia solo voi stesso.}{Spero che un giorno il vostro cuore si intenerisca e che vi importi di qualcosa che non sia solo voi stessa.}{}{}{}{ }
 {126}{Avete ragione. Devo cambiare il mio modo di agire. Vi aiuterò.}{}{5}{}{75}{al+25, lf4 0, lf3 1, qu1074 2 }
 {127}{Molto probabilmente no. Buona giornata.}{}{5}{}{0}{ }
 {128}{Forse un giorno vi ammorbidirò la testa con un oggetto contundente.}{}{5}{}{155}{re-10 }
@@ -69,7 +69,7 @@
 {166}{Posso chiedere cosa ci fa una persona come voi qui?}{}{5}{}{15}{ }
 {167}{Sono tornato per aiutarvi a fuggire.}{}{5}{gf2136 1, qb1074 2}{220}{ }
 {168}{E:}{}{5}{}{0}{ }
-{175}{Oh, un imbecille sbavante! Che schifo! Lasciami in pace, troglodita!}{Oh, un imbecille sbavante! Che schifo! Lasciami in pace, troglodita!}{}{}{}{ }
+{175}{Oh, un imbecille sbavante! Che schifo! Lasciami in pace, troglodita!}{Oh, un'imbecille sbavante! Che schifo! Lasciami in pace, troglodita!}{}{}{}{ }
 {176}{Oogah.}{}{-4}{}{0}{ }
 {180}{Perché dovete insultarmi? Non avete alcuna decenza, signore?}{Perché dovete insultarmi? Non avete alcuna decenza, signora?}{}{}{}{ }
 {181}{Le mie scuse, signora. Mi stavate parlando della vostra vita?}{}{5}{}{25}{ }

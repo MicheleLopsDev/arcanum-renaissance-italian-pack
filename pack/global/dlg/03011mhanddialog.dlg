@@ -1,4 +1,4 @@
-{1}{Sembra che questa sia la fine per te... nessuno sfuggi alla Mano Molochea. Sarebbe stato meglio per te se non fossi sopravvissuto allo schianto dello Zephyr.}{Sembra che questa sia la fine per te... nessuno sfuggi alla Mano Molochea. Sarebbe stato meglio per te se non fossi sopravvissuto allo schianto dello Zephyr.}{}{}{}{}
+{1}{Sembra che questa sia la fine per te... nessuno sfuggi alla Mano Molochea. Sarebbe stato meglio per te se non fossi sopravvissuto allo schianto dello Zephyr.}{Sembra che questa sia la fine per te... nessuno sfuggi alla Mano Molochea. Sarebbe stato meglio per te se non fossi sopravvissuta allo schianto dello Zephyr.}{}{}{}{}
 {2}{Non so di cosa stiate parlando.}{}{5}{ps9, gf2030 0}{30}{}
 {3}{Cosa?! Io, ehm, non sono la persona che stai cercando.}{}{5}{ps-8, gf2030 0}{40}{}
 {4}{Mano Molochea? Temo di non avere idea di cosa tu stia parlando.}{}{5}{gf1085 0}{80}{gf1085 1}
@@ -12,7 +12,7 @@
 {20}{Come osi tentare di corrompere un agente della Mano! Muori, verme!}{Come osi tentare di corrompere un agente della Mano! Muori, verme!}{}{}{}{}
 {21}{Ti prego, no!}{}{5}{}{0}{fl 61, co}
 {22}{Credo sia giunto il momento per voi di strillare come un maiale sgozzato!}{}{5}{}{0}{fl 60, co}
-{30}{Davvero? [Si sporge molto vicino a te, come per studiare la tua reazione a ciò che sta per dire.] Ti immaginavo come qualcuno che avrebbe accettato il suo destino con coraggio, per qualche motivo, non che avrebbe tentato di fuggire mentendo come un codardo.}{Davvero? [Si sporge molto vicino a te, come per studiare la tua reazione a ciò che sta per dire.] Ti immaginavo come qualcuno che avrebbe accettato il suo destino con coraggio, per qualche motivo, non che avrebbe tentato di fuggire mentendo come un codardo.}{}{}{}{}
+{30}{Davvero? [Si sporge molto vicino a te, come per studiare la tua reazione a ciò che sta per dire.] Ti immaginavo come qualcuno che avrebbe accettato il suo destino con coraggio, per qualche motivo, non che avrebbe tentato di fuggire mentendo come un codardo.}{Davvero? [Si sporge molto vicino a te, come per studiare la tua reazione a ciò che sta per dire.] Ti immaginavo come qualcuno che avrebbe accettato il suo destino con coraggio, per qualche motivo, non che avrebbe tentato di fuggire mentendo come una codarda.}{}{}{}{}
 {31}{Combatterò contro di te, anche se non sono la persona che cerchi.}{}{5}{}{0}{fl 62, co}
 {32}{Se fossi la persona che cerchi, accetterei il mio destino. Ma non lo sono.}{}{5}{}{50}{}
 {33}{Io non tipo che tu vuoi, ma combatto lo stesso!}{}{-4}{}{0}{fl 62, co}
@@ -29,9 +29,9 @@
 {54}{Io ammazzo te lo stesso!}{}{-4}{}{0}{fl 60, co}
 {59}{Prosegui pure per la tua strada, allora, eh?}{Prosegui pure per la tua strada, allora, eh?}{}{}{}{}
 {60}{Morte a tutti coloro che sono marchiati dalla Mano Molochea!}{Morte a tutti coloro che sono marchiati dalla Mano Molochea!}{}{}{}{}
-{61}{Morirai come il codardo che sei!}{Morirai come il codardo che sei!}{}{}{}{}
+{61}{Morirai come il codardo che sei!}{Morirai come la codarda che sei!}{}{}{}{}
 {62}{Applaudo al tuo coraggio! Fino alla morte, dunque!}{Applaudo al tuo coraggio! Fino alla morte, dunque!}{}{}{}{}
-{70}{Se hai intenzione di svignartela come il codardo che sei, forse non avresti dovuto fare il bulbo con i giornali, eh, "sopravvissuto allo schianto del dirigibile"?}{Se hai intenzione di svignartela come il codardo che sei, forse non avresti dovuto fare il bulbo con i giornali, eh, "sopravvissuto allo schianto del dirigibile"?}{}{}{}{}
+{70}{Se hai intenzione di svignartela come il codardo che sei, forse non avresti dovuto fare il bulbo con i giornali, eh, "sopravvissuto allo schianto del dirigibile"?}{Se hai intenzione di svignartela come la codarda che sei, forse non avresti dovuto fare il bulbo con i giornali, eh, "sopravvissuta allo schianto del dirigibile"?}{}{}{}{}
 {71}{Per favor, non uccidermi!}{}{5}{}{0}{fl 61, co}
 {72}{Prego no uccidere me!}{}{-4}{}{0}{fl 61, co}
 {73}{Stavo cercando di risparmiarti una morte dolorosa per mano mia, idiota!}{}{5}{}{0}{fl 60, co}

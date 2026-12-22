@@ -7,7 +7,7 @@
 {7}{Archibald ti ha dato della vecchia megera e ha detto che non ti restituirà mai l'anello.}{}{5}{gf2622 1}{215}{ }
 {8}{Ho parlato con Archibald. Ha il vostro anello.}{}{5}{gf2618 1, qa1003 1, ni2801, gf2619 0}{290}{ }
 {9}{E:}{}{1}{}{0}{ }
-{10}{Non vorrei mai sovrintendere un estraneo con i miei problemi.}{Non vorrei mai sovrintendere un estraneo con i miei problemi.}{}{}{}{ }
+{10}{Non vorrei mai sovrintendere un estraneo con i miei problemi.}{Non vorrei mai sovrintendere un'estranea con i miei problemi.}{}{}{}{ }
 {11}{Vi prego, ditemi tutto. Forse potrei aiutarvi.}{}{5}{}{20}{ }
 {12}{Meglio così, perché già parlare con voi è un peso sufficiente.}{}{5}{}{0}{lf2 1, re-15, fl 210}
 {19}{E:}{}{1}{}{0}{ }
@@ -70,7 +70,7 @@
 {210}{Siete un giovanotto orribile!}{Che signorina maleducata che siete!}{}{}{}{ }
 {211}{[Scoppia a piangere incontrollabilmente.]}{[Scoppia a piangere incontrollabilmente.]}{}{}{}{ }
 {212}{Fuori di qui! Non ti pagherò mai un bel niente!}{Fuori di qui! Non ti pagherò mai un bel niente!}{}{}{}{ }
-{213}{Lasciami in pace, miserabile disgraziato!}{Lasciami in pace, miserabile disgraziato!}{}{}{}{ }
+{213}{Lasciami in pace, miserabile disgraziato!}{Lasciami in pace, miserabile disgraziata!}{}{}{}{ }
 {215}{È proprio quello che mi aspetterei da quel cane!}{È proprio quello che mi aspetterei da quel cane!}{}{}{}{ }
 {216}{Vi viene in mente qualcosa che possa aiutarmi a recuperare l'anello?}{}{5}{}{0}{fl 240}
 {239}{E:}{}{1}{}{0}{ }

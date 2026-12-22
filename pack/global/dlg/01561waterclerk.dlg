@@ -6,7 +6,7 @@
 {6}{Me serve mappa acida.}{}{-4}{qa1067 1, lf1 1}{20}{ }
 {7}{Devo procurarmi la pianta delle fognature sotto Tarant.}{}{5}{qa1067 1, re41, lf1 1}{50}{ }
 {9}{E:}{}{1}{}{0}{ }
-{10}{Questo è il Municipio, e io sono il Segretario del Dipartimento dell'Acqua e dell'Energia, sciocco. Perché mi stai infastidendo?}{Questo è il Municipio, e io sono il Segretario del Dipartimento dell'Acqua e dell'Energia, sciocco. Perché mi stai infastidendo?}{}{}{}{ }
+{10}{Questo è il Municipio, e io sono il Segretario del Dipartimento dell'Acqua e dell'Energia, sciocco. Perché mi stai infastidendo?}{Questo è il Municipio, e io sono il Segretario del Dipartimento dell'Acqua e dell'Energia, sciocca. Perché mi stai infastidendo?}{}{}{}{ }
 {11}{Devo procurarmi la pianta delle fognature sotto Tarant.}{}{5}{qa1067 1}{20}{ }
 {12}{Me serve mappa acida.}{}{-4}{qa1067 1}{20}{ }
 {13}{Cosa fai qui?}{}{5}{}{60}{ }
@@ -15,7 +15,7 @@
 {20}{Tu e ogni altro ladro di questa città. Fuori di qui prima che chiami un commissario.}{Tu e ogni altro ladro di questa città. Fuori di qui prima che chiami un commissario.}{}{}{}{ }
 {21}{E:}{}{1}{}{0}{lf2 1 }
 {22}{Tutto ciò che il commissario troverà sarà il tuo cadavere.}{}{5}{}{0}{lf3 1, re-10, fl 30}
-{30}{Ah, ah. Che noia. Non ho alcun bisogno di parlare con un ruffiano come te. Buona giornata.}{Ah, ah. Che noia. Non ho alcun bisogno di parlare con un ruffiano come te. Buona giornata.}{}{}{}{ }
+{30}{Ah, ah. Che noia. Non ho alcun bisogno di parlare con un ruffiano come te. Buona giornata.}{Ah, ah. Che noia. Non ho alcun bisogno di parlare con una ruffiana come te. Buona giornata.}{}{}{}{ }
 {40}{Questo è il Municipio, e io sono il Segretario del Dipartimento dell'Acqua e dell'Energia, buon signore.}{Questo è il Municipio, e io sono il Segretario del Dipartimento dell'Acqua e dell'Energia, signora.}{}{}{}{ }
 {41}{Devo procurarmi la pianta delle fognature sotto Tarant.}{}{5}{qa1067 1}{50}{ }
 {42}{Cosa fai qui?}{}{5}{qu1067 0}{70}{ }
@@ -23,7 +23,7 @@
 {50}{Mi dispiace, signore. Si tratta di informazioni confidenziali. Sono sicuro che abbiate una ragione legittima per richiederle, ma ci sono in giro altri di natura più senza scrupoli, diciamo così.}{Mi dispiace, signora. Si tratta di informazioni confidenziali. Sono sicuro che abbiate una ragione legittima per richiederle, ma ci sono in giro altri di natura più senza scrupoli, diciamo così.}{}{}{}{ }
 {51}{Capisco. Buona giornata.}{}{5}{}{0}{lf2 1 }
 {52}{Mettilo fuori o passerò sopra il tuo cadavere per prenderlo io stesso.}{}{5}{}{0}{lf3 1, re30, fl 30}
-{60}{Regoliamo l'acqua e l'energia, cos'altro pensi che faccia il Dipartimento dell'Acqua e dell'Energia, sciocco? Sei mentalmente incompetente?}{Regoliamo l'acqua e l'energia, cos'altro pensi che faccia il Dipartimento dell'Acqua e dell'Energia, sciocco? Sei mentalmente incompetente?}{}{}{}{ }
+{60}{Regoliamo l'acqua e l'energia, cos'altro pensi che faccia il Dipartimento dell'Acqua e dell'Energia, sciocco? Sei mentalmente incompetente?}{Regoliamo l'acqua e l'energia, cos'altro pensi che faccia il Dipartimento dell'Acqua e dell'Energia, sciocca? Sei mentalmente incompetente?}{}{}{}{ }
 {61}{No, sono il tuo carnefice.}{}{5}{}{0}{lf3 1, re-10, fl 30}
 {62}{No, signore.}{}{5}{}{0}{fl 80}
 {69}{}{}{}{}{}{ }

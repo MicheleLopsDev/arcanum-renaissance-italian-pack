@@ -39,7 +39,7 @@
 {63}{Stupido Pan-areeee pensa che tizio del dirigibile sia Natzrdeeen?}{}{-4}{lf9 0}{71}{ }
 {64}{E:}{}{-4}{}{0}{lf10 0 }
 {65}{Devo fare ulteriori ricerche al riguardo. Buona giornata.}{}{5}{}{0}{lf10 0 }
-{66}{Coinvolto? In che modo? [Sorride tra sé, come se tu avessi detto qualcosa di divertente. Non ne sei sicuro, ma pensi che stia giocando con te.]}{Coinvolto? In che modo? [Sorride tra sé, come se tu avessi detto qualcosa di divertente. Non ne sei sicuro, ma pensi che stia giocando con te.]}{}{7}{}{ }
+{66}{Coinvolto? In che modo? [Sorride tra sé, come se tu avessi detto qualcosa di divertente. Non ne sei sicuro, ma pensi che stia giocando con te.]}{Coinvolto? In che modo? [Sorride tra sé, come se tu avessi detto qualcosa di divertente. Non ne sei sicura, ma pensi che stia giocando con te.]}{}{7}{}{ }
 {67}{Credono che lui sia l'adempimento di qualche profezia.}{1}{5}{}{71}{ }
 {68}{Credono che lei sia l'adempimento di qualche profezia.}{0}{5}{}{71}{ }
 {71}{Non credo che dobbiamo preoccuparci dei Panarii. Sono innocui.}{Non credo che dobbiamo preoccuparci dei Panarii. Sono innocui.}{}{8}{}{lf9 1 }
@@ -81,7 +81,7 @@
 {131}{Non ho tempo per i piagnistei nanici. Credevo che, una volta entrati nella Mano Molocheana, si rinunciasse a ogni altra fedeltà. Ciò che ho fatto o non ho fatto a qualche tuo cugino degenerato non dovrebbe più riguardarti. [Fa una pausa e ti fissa dall'alto in basso, prima di sibilare l'ultima parola...] Nano.}{Non ho tempo per i piagnistei nanici. Credevo che, una volta entrati nella Mano Molocheana, si rinunciasse a ogni altra fedeltà. Ciò che ho fatto o non ho fatto a qualche tuo cugino degenerato non dovrebbe più riguardarti. [Fa una pausa e ti fissa dall'alto in basso, prima di sibilare l'ultima parola...] Nano.}{}{17}{}{ }
 {132}{Il CDM è direttamente collegato alla nostra ricerca del sopravvissuto del dirigibile.}{}{5}{}{78}{ }
 {141}{Cooosa? Io serve trovare nani sbanditi.}{}{-4}{}{328}{ }
-{146}{Che te ne importa di un branco di nani degenerati? Dovresti essere là fuori a dare la caccia a quel sopravvissuto del dirigibile invece di farmi perdere tempo, assassino.}{Che te ne importa di un branco di nani degenerati? Dovresti essere là fuori a dare la caccia a quel sopravvissuto del dirigibile invece di farmi perdere tempo, assassino.}{}{18}{}{ }
+{146}{Che te ne importa di un branco di nani degenerati? Dovresti essere là fuori a dare la caccia a quel sopravvissuto del dirigibile invece di farmi perdere tempo, assassino.}{Che te ne importa di un branco di nani degenerati? Dovresti essere là fuori a dare la caccia a quel sopravvissuto del dirigibile invece di farmi perdere tempo, assassina.}{}{18}{}{ }
 {147}{Il CDM è direttamente collegato alla nostra ricerca del sopravvissuto del dirigibile.}{}{5}{}{78}{ }
 {148}{Cooosa? Io serve trovare nani sbanditi.}{}{-4}{}{328}{ }
 {151}{Meraviglioso! Immagino che tu sia qui per riscuotere il compenso?}{Meraviglioso! Immagino che tu sia qui per riscuotere il compenso?}{}{19}{}{ }
@@ -112,7 +112,7 @@
 {194}{Usiamo le informazioni in modi che... non puoi nemmeno iniziare a comprendere.}{}{5}{lf3 1}{338}{lf4 1 }
 {196}{Questo sarebbe un compito impossibile per qualcuno con le sue... risorse limitate. Non imparerai nulla da questa linea d'indagine.}{Questo sarebbe un compito impossibile per qualcuno con le sue... risorse limitate. Non imparerai nulla da questa linea d'indagine.}{}{27}{}{ }
 {197}{Secondo te, cosa ha detto il nano al sopravvissuto?}{}{5}{}{107}{ }
-{200}{Dimmi, perché sei così ansioso di avere informazioni riguardanti il Clan della Montagna Nera? Ti ho già detto che non avevano avuto alcun contatto prima di imbarcarsi sul dirigibile. Mi sembra che tu stia cercando risposte che non dovrebbero riguardarti.}{Dimmi, perché sei così ansioso di avere informazioni riguardanti il Clan della Montagna Nera? Ti ho già detto che non avevano avuto alcun contatto prima di imbarcarsi sul dirigibile. Mi sembra che tu stia cercando risposte che non dovrebbero riguardarti.}{}{28}{}{ }
+{200}{Dimmi, perché sei così ansioso di avere informazioni riguardanti il Clan della Montagna Nera? Ti ho già detto che non avevano avuto alcun contatto prima di imbarcarsi sul dirigibile. Mi sembra che tu stia cercando risposte che non dovrebbero riguardarti.}{Dimmi, perché sei così ansiosa di avere informazioni riguardanti il Clan della Montagna Nera? Ti ho già detto che non avevano avuto alcun contatto prima di imbarcarsi sul dirigibile. Mi sembra che tu stia cercando risposte che non dovrebbero riguardarti.}{}{28}{}{ }
 {201}{Io, uh... mi è stato detto di raccogliere queste informazioni per i miei superiori.}{}{5}{}{206}{ }
 {202}{Non osare presumere di sapere ciò che interessa alla Mano Molocheana!}{}{5}{}{338}{re -10 }
 {205}{Manderò qualcun altro per queste risposte, allora. Buona giornata.}{}{5}{}{0}{ }
@@ -150,7 +150,7 @@
 {251}{Divertente? Imbecille! Immagino che tu consideri divertenti la violenza gratuita e l'omicidio.}{Divertente? Imbecille! Immagino che tu consideri divertenti la violenza gratuita e l'omicidio.}{}{38}{}{ }
 {252}{Uccidere divertente! Violini divertenti!}{}{-4}{}{255}{ }
 {253}{No. Uccidere male.}{}{-4}{}{356}{ }
-{255}{Mmm. Possiamo sempre servirci di un altro sicario senza cervello per le nostre imprese più sgradevoli. Accetti di compiere un'impresa per me, così da dimostrare il tuo valore?}{Mmm. Possiamo sempre servirci di un altro sicario senza cervello per le nostre imprese più sgradevoli. Accetti di compiere un'impresa per me, così da dimostrare il tuo valore?}{}{39}{}{ }
+{255}{Mmm. Possiamo sempre servirci di un altro sicario senza cervello per le nostre imprese più sgradevoli. Accetti di compiere un'impresa per me, così da dimostrare il tuo valore?}{Mmm. Possiamo sempre servirci di un'altra sicaria senza cervello per le nostre imprese più sgradevoli. Accetti di compiere un'impresa per me, così da dimostrare il tuo valore?}{}{39}{}{ }
 {256}{Degno! Degno! Io uccide ora!}{}{-4}{}{258}{ }
 {258}{Mi piace il tuo entusiasmo. Ora, quello che devi fare è andare ad Acquachiara... mi senti? ACQUACHIARA. E uccidere tutti quelli che ci sono. Capito?}{Mi piace il tuo entusiasmo. Ora, quello che devi fare è andare ad Acquachiara... mi senti? ACQUACHIARA. E uccidere tutti quelli che ci sono. Capito?}{}{40}{}{qu1025 1 }
 {259}{Uccidi tutti. Acquachiara. Io vado uccidere ora. Ciao.}{}{-4}{}{0}{qu1025 2, gf2003 1 }
@@ -209,7 +209,7 @@
 {331}{Vattene subito di qui, idiota. Questa informazione non ti riguarda.}{Vattene subito di qui, idiota. Questa informazione non ti riguarda.}{}{58}{}{ }
 {332}{Ma io dovere trovare Nani di Montagna.}{}{-4}{}{334}{ }
 {333}{E:}{}{1}{}{0}{ }
-{334}{Non te lo ripeterò di lasciare le mie stanze, stolto.}{Non te lo ripeterò di lasciare le mie stanze, stolto.}{}{59}{}{ }
+{334}{Non te lo ripeterò di lasciare le mie stanze, stolto.}{Non te lo ripeterò di lasciare le mie stanze, stolta.}{}{59}{}{ }
 {335}{Ma io dovere trovare Nani di Montagna.}{}{-4}{}{0}{co }
 {336}{Uh,... io no volevo essere molocheano. Io qui unisco con elfi.}{}{-4}{na -100, gf1096 0}{216}{ }
 {337}{E:}{}{1}{}{0}{ }
@@ -314,7 +314,7 @@
 {469}{Sciocca! Stennar non mi ha detto nulla!}{}{5}{}{472}{ }
 {470}{Perché Arronax non è tornato come ha fatto Stennar?}{}{5}{}{475}{ }
 {471}{Libero la tua anima patetica.}{}{5}{}{0}{ }
-{472}{Non può essere... sei venuto a sconfiggerci, eppure non sai nulla?}{Non può essere... sei venuto a sconfiggerci, eppure non sai nulla?}{}{85}{}{ }
+{472}{Non può essere... sei venuto a sconfiggerci, eppure non sai nulla?}{Non può essere... sei venuta a sconfiggerci, eppure non sai nulla?}{}{85}{}{ }
 {473}{Semplicemente non mi piaci. Perché Arronax non è tornato come ha fatto Stennar?}{}{5}{}{475}{ }
 {474}{Libero la tua anima patetica.}{}{5}{}{0}{ }
 {475}{Stennar non aveva assolutamente alcuna attitudine magica... era in grado di scivolare attraverso la più piccola apertura senza alcun pericolo per sé... se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe stata una morte atroce...}{Stennar non aveva assolutamente alcuna attitudine magica... era in grado di scivolare attraverso la più piccola apertura senza alcun pericolo per sé... se qualcuno con il potere magico di Arronax avesse tentato di passare prima che la fenditura fosse abbastanza grande, sarebbe stata una morte atroce...}{}{86}{}{ }
@@ -336,7 +336,7 @@
 {501}{Ora io uccido te, ok?}{}{-4}{}{0}{fl 473 ,co}
 {502}{E:}{}{-4}{}{0}{ }
 {503}{Ormai non puoi più fermarlo! Arronax...}{Ormai non puoi più fermarlo! Arronax...}{}{91}{}{ }
-{506}{Non così in fretta. Ora che ti sei unito a noi, devi recarti al tempio Panarii a Caladon e parlare con K'an Hua. Lì è conosciuto solo come l'alto sacerdote, ma potrai ottenere udienza da lui usando il suo vero nome. Avrà un incarico per te.}{Non così in fretta. Ora che ti sei unito a noi, devi recarti al tempio Panarii a Caladon e parlare con K'an Hua. Lì è conosciuto solo come l'alto sacerdote, ma potrai ottenere udienza da lui usando il suo vero nome. Avrà un incarico per te.}{}{92}{}{qu1026 2, gf2029 1, ru2106 }
+{506}{Non così in fretta. Ora che ti sei unito a noi, devi recarti al tempio Panarii a Caladon e parlare con K'an Hua. Lì è conosciuto solo come l'alto sacerdote, ma potrai ottenere udienza da lui usando il suo vero nome. Avrà un incarico per te.}{Non così in fretta. Ora che ti sei unita a noi, devi recarti al tempio Panarii a Caladon e parlare con K'an Hua. Lì è conosciuto solo come l'alto sacerdote, ma potrai ottenere udienza da lui usando il suo vero nome. Avrà un incarico per te.}{}{92}{}{qu1026 2, gf2029 1, ru2106 }
 {507}{I Panarii? Che cosa c'entrano con tutto questo?}{}{5}{}{496}{ }
 {508}{perani? Tipi religiosi?}{}{-4}{}{509}{ }
 {509}{Sì, i religiosi, idiota. Ora lasciami in pace.}{Sì, i religiosi, idiota. Ora lasciami in pace.}{}{93}{}{ }

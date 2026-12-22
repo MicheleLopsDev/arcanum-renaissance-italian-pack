@@ -101,7 +101,7 @@
 {105}{Ehm... sì. Ecco le monete. [gli porgi le monete]}{}{-4}{$$500}{108}{}
 {106}{Io no avere monete. Io tornare.}{}{-4}{$$-499}{0}{}
 {107}{F:}{}{1}{}{0}{}
-{108}{Grazie @pcname@. [Si prende qualche istante per esaminare le tue abilità e mostrarti alcune nuove tecniche] Ora sei un esperto nel Borseggio. Se desideri diventare un Maestro in quest'arte, dovrai cercare Sammie White. Vive a Tarant e di solito lo si trova vicino alla stazione della metropolitana. ...Possa la tua nuova abilità portarti molte monete.}{Grazie @pcname@. [Si prende qualche istante per esaminare le tue abilità e mostrarti alcune nuove tecniche] Ora sei un esperto nel Borseggio. Se desideri diventare un Maestro in quest'arte, dovrai cercare Sammie White. Vive a Tarant e di solito lo si trova vicino alla stazione della metropolitana. ...Possa la tua nuova abilità portarti molte monete.}{}{}{}{$$-500, tr5 2, ru2160}
+{108}{Grazie @pcname@. [Si prende qualche istante per esaminare le tue abilità e mostrarti alcune nuove tecniche] Ora sei un esperto nel Borseggio. Se desideri diventare un Maestro in quest'arte, dovrai cercare Sammie White. Vive a Tarant e di solito lo si trova vicino alla stazione della metropolitana. ...Possa la tua nuova abilità portarti molte monete.}{Grazie @pcname@. [Si prende qualche istante per esaminare le tue abilità e mostrarti alcune nuove tecniche] Ora sei un'esperta nel Borseggio. Se desideri diventare un Maestro in quest'arte, dovrai cercare Sammie White. Vive a Tarant e di solito lo si trova vicino alla stazione della metropolitana. ...Possa la tua nuova abilità portarti molte monete.}{}{}{}{$$-500, tr5 2, ru2160}
 {109}{Grazie. Arrivederci.}{}{5}{}{0}{}
 {110}{Grazie. Ho qualcosa che potrebbe interessarle.}{}{5}{}{43}{}
 {111}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
@@ -113,13 +113,13 @@
 {117}{Ehm... sì. Ecco le monete. [gli porgi le monete]}{}{-4}{$$500}{120}{}
 {118}{Io no avere monete. Io tornare.}{}{-4}{$$-499}{0}{}
 {119}{F:}{}{1}{}{0}{}
-{120}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{}{}{}{$$-500, tr6 2, ru2161, in-5233}
+{120}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un'Esperta di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{}{}{}{$$-500, tr6 2, ru2161, in-5233}
 {121}{Grazie. Arrivederci.}{}{5}{}{0}{}
 {122}{Grazie. Ho qualcosa che potrebbe interessarle.}{}{5}{}{43}{}
 {123}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
 {124}{Grazie. Io forse avere qualcosa tu volere.}{}{-4}{}{43}{}
 {125}{E:}{}{1}{}{0}{}
-{126}{Assassino! Morirai per quello che hai fatto a Mr. Black!}{Assassino! Morirai per quello che hai fatto a Mr. Black!}{}{}{}{}
+{126}{Assassino! Morirai per quello che hai fatto a Mr. Black!}{Assassina! Morirai per quello che hai fatto a Mr. Black!}{}{}{}{}
 {127}{Non so di cosa stia parlando. Io non "faccio" passaporti... è contro la legge.}{Non so di cosa stia parlando. Io non "faccio" passaporti... è contro la legge, signora.}{}{}{}{}
 {128}{Il signor Preston Radcliffe la pensa diversamente... [mostra il passaporto]}{}{5}{in5701}{132}{}
 {129}{Via, signor Razzia... Io "sono" uno di voi...}{}{5}{rp1001, ni5701}{136}{}
@@ -157,7 +157,7 @@
 {161}{Ehm... sì. Ecco le monete. [gli porgi le monete]}{}{-4}{$$500}{164}{}
 {162}{Io no avere monete. Io tornare.}{}{-4}{$$-499}{0}{}
 {163}{F:}{}{1}{}{0}{}
-{164}{Grazie @pcname@. [Si prende qualche istante per esaminare e commentare le tue abilità, poi ti mostra alcune nuove tecniche.] Ora sei un pugnalatore Esperto. Se mai vorrai diventare un Maestro, dovrai rintracciare il dottor Edmund Craig. Si nasconde da qualche parte dopo un recente incidente a Tarant. Non so dove...}{Grazie @pcname@. [Si prende qualche istante per esaminare e commentare le tue abilità, poi ti mostra alcune nuove tecniche.] Ora sei un pugnalatore Esperto. Se mai vorrai diventare un Maestro, dovrai rintracciare il dottor Edmund Craig. Si nasconde da qualche parte dopo un recente incidente a Tarant. Non so dove...}{}{}{}{$$-500, tr4 2, ru2166}
+{164}{Grazie @pcname@. [Si prende qualche istante per esaminare e commentare le tue abilità, poi ti mostra alcune nuove tecniche.] Ora sei un pugnalatore Esperto. Se mai vorrai diventare un Maestro, dovrai rintracciare il dottor Edmund Craig. Si nasconde da qualche parte dopo un recente incidente a Tarant. Non so dove...}{Grazie @pcname@. [Si prende qualche istante per esaminare e commentare le tue abilità, poi ti mostra alcune nuove tecniche.] Ora sei una pugnalatrice Esperta. Se mai vorrai diventare un Maestro, dovrai rintracciare il dottor Edmund Craig. Si nasconde da qualche parte dopo un recente incidente a Tarant. Non so dove...}{}{}{}{$$-500, tr4 2, ru2166}
 {165}{Grazie. Arrivederci.}{}{5}{}{0}{}
 {166}{Grazie. Ho qualcosa che potrebbe interessarle.}{}{5}{}{43}{}
 {167}{Grazie. Ciao ciao.}{}{-4}{}{0}{}

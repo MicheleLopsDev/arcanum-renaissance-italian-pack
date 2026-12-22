@@ -147,7 +147,7 @@
 {320}{Va bene, va bene. Lo farò. [Mentire]}{}{5}{}{310}{lf2 1 }
 {321}{Va bene, va bene. Lo farò. [Verità]}{}{5}{}{310}{qu1039 2, lf2 1 }
 {322}{Siete un uomo malato, malatissimo. Dovrò liberarvi dalle vostre sofferenze.}{}{5}{}{0}{fl 660 ,co}
-{330}{Oh, cielo. Mi sembrate un po' più ottusi del solito stupido con cui ho a che fare. Anche se non di molto.}{Oh, cielo. Mi sembrate un po' più ottusi del solito stupido con cui ho a che fare. Anche se non di molto.}{}{}{}{ }
+{330}{Oh, cielo. Mi sembrate un po' più ottusi del solito stupido con cui ho a che fare. Anche se non di molto.}{Oh, cielo. Mi sembrate un po' più ottusa della solita stupida con cui ho a che fare. Anche se non di molto.}{}{}{}{ }
 {331}{Io serve parlare Bates.}{}{-4}{gf1009 0}{340}{ }
 {332}{Eh?}{}{-4}{}{340}{ }
 {339}{Io vado?}{}{-4}{}{0}{ }
@@ -215,7 +215,7 @@
 {447}{Ora che ho fatto il vostro lavoro, potete farmi entrare a casa di Bates?}{0}{5}{lf3 0, ni -2818}{661}{ }
 {448}{Adesso mi farete entrare in casa di Bates?}{0}{5}{lf3 1, ni -2818}{661}{ }
 {449}{Grazie, buona giornata.}{}{5}{}{0}{ }
-{450}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore. Dite alle guardie all'ingresso che siete il nuovo sostituto.}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore. Dite alle guardie all'ingresso che siete il nuovo sostituto.}{}{}{}{lf4 1 }
+{450}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore. Dite alle guardie all'ingresso che siete il nuovo sostituto.}{Certamente, amica mia. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore. Dite alle guardie all'ingresso che siete la nuova sostituta.}{}{}{}{lf4 1 }
 {451}{tappeto?}{1}{-4}{ra-2, ra-5, ra-6 ra-8}{480}{ in -2805 }
 {452}{A:}{0}{5}{ra-2, ra-5, ra-6 ra-8}{470}{lf4 1, in -2818 }
 {453}{A:}{1}{5}{ra-2, ra-5, ra-6 ra-8}{470}{lf4 1, in -2805 }
@@ -230,7 +230,7 @@
 {471}{Consideratelo "trovato". [Verità]}{}{5}{}{0}{qu1039 2 }
 {472}{Consideratelo "trovato". [Menzogna]}{}{5}{}{0}{ }
 {479}{Il furto comune è al di sotto della mia dignità. Preferisco la distruzione. Addio.}{}{5}{}{0}{ }
-{480}{Preso dall'entusiasmo mi ero dimenticato di quanto foste ottuso. METTETEVI DEI VESTITI, ENTRATE DALLA PORTA PRINCIPALE.}{Preso dall'entusiasmo mi ero dimenticato di quanto foste ottuso. METTETEVI DEI VESTITI, ENTRATE DALLA PORTA PRINCIPALE.}{}{}{}{ }
+{480}{Preso dall'entusiasmo mi ero dimenticato di quanto foste ottuso. METTETEVI DEI VESTITI, ENTRATE DALLA PORTA PRINCIPALE.}{Preso dall'entusiasmo mi ero dimenticato di quanto foste ottusa. METTETEVI DEI VESTITI, ENTRATE DALLA PORTA PRINCIPALE.}{}{}{}{ }
 {481}{ciao.}{}{-4}{}{0}{qu1039 2 }
 {485}{Oh, la cosa si fa molto intrigante. Che cosa avete, di grazia, da suscitare il mio interesse?}{Oh, la cosa si fa molto intrigante. Che cosa avete, di grazia, da suscitare il mio interesse?}{}{}{}{ }
 {486}{Ho il diario di Bates. Racconta della sua vita tra i nani.}{}{5}{}{490}{ }
@@ -274,7 +274,7 @@
 {552}{E:}{}{5}{}{0}{ }
 {555}{VI STATE SBAGLIANDO SIGNORE. Salve, Chukka, porgete i miei saluti al signor Bates.}{VI STATE SBAGLIANDO SIGNORA. Salve, Chukka, porgete i miei saluti al signor Bates.}{}{}{}{ }
 {556}{E:}{}{5}{}{0}{ }
-{560}{Ah, che giornata gloriosa! Come state, amico mio?}{Ah, che giornata gloriosa! Come state, amico mio?}{}{}{}{ }
+{560}{Ah, che giornata gloriosa! Come state, amico mio?}{Ah, che giornata gloriosa! Come state, amica mia?}{}{}{}{ }
 {561}{Bates è morto.}{}{5}{gf1009 1}{565}{ }
 {564}{Sto bene, grazie.}{}{5}{}{0}{ }
 {565}{Non è meraviglioso? Non solo smascherato e umiliato, ma morto! Oh, fossi stato vivo per vedere questo giorno!}{Non è meraviglioso? Non solo smascherato e umiliato, ma morto! Oh, fossi stato vivo per vedere questo giorno!}{}{}{}{ }
@@ -330,14 +330,14 @@
 {640}{Questo e un punto eccellente. Ecco 200 monete per voi, signore.}{È un'ottima osservazione. Ecco 200 monete per voi, signora.}{}{}{}{$$200, lf10 1 }
 {641}{C'è altro che volete che faccia?}{}{5}{qu1039 0}{606}{ }
 {644}{A:}{}{5}{}{0}{ }
-{645}{Per voi, mio ottuso amico? Ebbene, se riusciste a trovare dei fogli di carta scritti nella casa di Bates, vi pagherei.}{Per voi, mio ottuso amico? Ebbene, se riusciste a trovare dei fogli di carta scritti nella casa di Bates, vi pagherei.}{}{}{}{ }
+{645}{Per voi, mio ottuso amico? Ebbene, se riusciste a trovare dei fogli di carta scritti nella casa di Bates, vi pagherei.}{Per voi, mia ottusa amica? Ebbene, se riusciste a trovare dei fogli di carta scritti nella casa di Bates, vi pagherei.}{}{}{}{ }
 {646}{vabene.}{}{-4}{}{0}{qu1039 2, lf2 1 }
 {647}{no.}{}{-4}{}{0}{ }
 {650}{Sembra piuttosto inutile, ora. Be', fa niente, ecco 50 monete per il disturbo.}{Sembra piuttosto inutile, ora. Be', fa niente, ecco 50 monete per il disturbo.}{}{}{}{$$50 }
 {651}{altro lavoro?}{}{-4}{}{645}{ }
 {652}{compro.}{}{-4}{}{0}{ }
 {660}{Porco ignorante! Pagherai il tuo affronto con la tua vita sfortunata!}{Megera ignorante! Pagherai il tuo affronto con la tua vita sfortunata!}{}{}{}{ }
-{661}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore... mhm, sono certo di aver messo dei vestiti da servitore qui da qualche parte...}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore... mhm, sono certo di aver messo dei vestiti da servitore qui da qualche parte...}{}{}{}{lf4 1 }
+{661}{Certamente, amico mio. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore... mhm, sono certo di aver messo dei vestiti da servitore qui da qualche parte...}{Certamente, amica mia. (Ehehheh. Potessi vedere la faccia di Gilbert.) Oh, perdonate. Ecco dei vestiti da servitore... mhm, sono certo di aver messo dei vestiti da servitore qui da qualche parte...}{}{}{}{lf4 1 }
 {662}{Abiti da domestico? A quale scopo?}{}{5}{}{665}{ }
 {663}{Abiti da domestico?}{}{-4}{}{665}{ }
 {665}{Avrete potuto usare gli abiti da servo per guadagnare l'ingresso a casa di Bates. Se mai doveste entrare nel domicilio di Bates, vi sarei eternamente grato se "trovaste" una qualche prova incriminante per aiutarmi a umiliare ed esporre Bates per il fraudolento che è.}{Avrete potuto usare gli abiti da servo per guadagnare l'ingresso a casa di Bates. Se mai doveste entrare nel domicilio di Bates, vi sarei eternamente grato se "trovaste" una qualche prova incriminante per aiutarmi a umiliare ed esporre Bates per il fraudolento che è.}{}{}{}{qu1039 1 }

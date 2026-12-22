@@ -23,7 +23,7 @@
 {25}{È davvero un peccato, signore. Temo che sia del tutto inaccettabile...}{È davvero un peccato, signora. Temo che sia del tutto inaccettabile...}{}{}{}{}
 {26}{Beh, non c'è nulla da fare. Devo proprio andare...}{}{5}{}{}{gf1045 1, co, fl 29}
 {27}{Ehm... va bene. Vado ora...}{}{-4}{}{}{gf1045 1, co, fl 29}
-{29}{Non te ne andrai vivo dalle Tristi Colline!}{Non te ne andrai vivo dalle Tristi Colline!}{}{}{}{}
+{29}{Non te ne andrai vivo dalle Tristi Colline!}{Non te ne andrai viva dalle Tristi Colline!}{}{}{}{}
 {31}{Ti ricordi di me? Ah, bene. Senti... sono stato sul luogo dello schianto. So che hai qualcosa di Preston... un anello. Ti prego... apprezzerei molto se me lo dessi...}{Ti ricordi di me? Ah, bene. Senti... sono stato sul luogo dello schianto. So che hai qualcosa di Preston... un anello. Ti prego... apprezzerei molto se me lo dessi...}{}{}{}{}
 {32}{Scusa... non ce l'ho più.}{}{5}{ni 2804}{25}{}
 {33}{Scusa, non ce l'ho più. [Mentina.]}{}{5}{in 2804}{25}{}
@@ -36,11 +36,11 @@
 {40}{Eccolo! [Dagli l'anello.]}{}{-4}{in 2804}{86}{in 2804}
 {41}{Togliti di mezzo, omuncolo...}{}{-4}{}{76}{}
 {42}{}{}{}{}{}{}
-{43}{Ti ricordi di me? Ah, bene. Senti... volevo solo ringraziarti per essere stato così aperto riguardo a Preston e all'anello. Era molto importante che sapessi tutto su ciò che è successo su quel dirigibile. Sei sicuro di non sapere nient'altro?}{Ti ricordi di me? Ah, bene. Senti... volevo solo ringraziarti per essere stato così aperto riguardo a Preston e all'anello. Era molto importante che sapessi tutto su ciò che è successo su quel dirigibile. Sei sicuro di non sapere nient'altro?}{}{}{}{}
+{43}{Ti ricordi di me? Ah, bene. Senti... volevo solo ringraziarti per essere stato così aperto riguardo a Preston e all'anello. Era molto importante che sapessi tutto su ciò che è successo su quel dirigibile. Sei sicuro di non sapere nient'altro?}{Ti ricordi di me? Ah, bene. Senti... volevo solo ringraziarti per essere stata così aperta riguardo a Preston e all'anello. Era molto importante che sapessi tutto su ciò che è successo su quel dirigibile. Sei sicura di non sapere nient'altro?}{}{}{}{}
 {44}{No, non che io ricordi...}{}{5}{}{}{gf1045 1, co, fl 47}
 {45}{Uh... no...}{}{-4}{}{}{gf1045 1, co, fl 47}
 {47}{Allora non resta che questo...}{Allora non resta che questo...}{}{}{}{}
-{49}{L'anello, forestiero. È mio, e non lo chiederò una seconda volta. Rifiutati, e le cose non andranno bene per te...}{L'anello, forestiero. È mio, e non lo chiederò una seconda volta. Rifiutati, e le cose non andranno bene per te...}{}{}{}{}
+{49}{L'anello, forestiero. È mio, e non lo chiederò una seconda volta. Rifiutati, e le cose non andranno bene per te...}{L'anello, forestiera. È mio, e non lo chiederò una seconda volta. Rifiutati, e le cose non andranno bene per te...}{}{}{}{}
 {50}{Scusa... non ce l'ho più.}{}{5}{ni 2804}{25}{}
 {51}{Scusa, non ce l'ho più. [Mentina.]}{}{5}{in 2804}{25}{}
 {52}{Che interesse ci avete?}{}{5}{in 2804}{62}{}

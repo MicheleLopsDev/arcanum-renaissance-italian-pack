@@ -4,11 +4,11 @@
 {4}{Che genere di merce trattate qui?}{}{5}{}{41}{}
 {5}{Uh... Che c'hai 'qui?}{}{-4}{}{41}{}
 {6}{E:}{}{1}{}{0}{}
-{9}{[L'inventore sembra improvvisamente realizzare qualcosa su di voi.] Oh cielo! Non potete entrare nella mia bottega, mago... Sicuramente saprete l'effetto che la vostra aura avrà sui miei delicati strumenti? Dovete andarvene immediatamente!}{[L'inventore sembra improvvisamente realizzare qualcosa su di voi.] Oh cielo! Non potete entrare nella mia bottega, mago... Sicuramente saprete l'effetto che la vostra aura avrà sui miei delicati strumenti? Dovete andarvene immediatamente!}{}{}{}{lf1 1}
+{9}{[L'inventore sembra improvvisamente realizzare qualcosa su di voi.] Oh cielo! Non potete entrare nella mia bottega, mago... Sicuramente saprete l'effetto che la vostra aura avrà sui miei delicati strumenti? Dovete andarvene immediatamente!}{[L'inventore sembra improvvisamente realizzare qualcosa su di voi.] Oh cielo! Non potete entrare nella mia bottega, maga... Sicuramente saprete l'effetto che la vostra aura avrà sui miei delicati strumenti? Dovete andarvene immediatamente!}{}{}{}{lf1 1}
 {10}{I:}{}{1}{}{0}{re -3}
 {11}{F:}{}{1}{}{0}{re -1}
 {12}{E:}{}{1}{}{0}{}
-{15}{Siete tornato nella mia umile bottega! È bello rivedervi, @pcname@. Cosa posso fare per voi?}{Siete tornato nella mia umile bottega! È bello rivedervi, @pcname@. Cosa posso fare per voi?}{}{}{}{}
+{15}{Siete tornato nella mia umile bottega! È bello rivedervi, @pcname@. Cosa posso fare per voi?}{Siete tornata nella mia umile bottega! È bello rivedervi, @pcname@. Cosa posso fare per voi?}{}{}{}{}
 {16}{T:12, 15, 13}{}{1}{}{29}{}
 {17}{B:}{}{1}{}{29}{}
 {18}{E:}{}{1}{}{0}{}
@@ -40,7 +40,7 @@
 {54}{I:}{}{1}{}{0}{re -3}
 {55}{F:}{}{1}{}{0}{re -1}
 {56}{E:}{}{1}{}{0}{}
-{57}{Volete forse distruggere la mia pregiata merce? Fuori dalla mia bottega, mago!}{Volete forse distruggere la mia pregiata merce? Fuori dalla mia bottega, mago!}{}{}{}{}
+{57}{Volete forse distruggere la mia pregiata merce? Fuori dalla mia bottega, mago!}{Volete forse distruggere la mia pregiata merce? Fuori dalla mia bottega, maga!}{}{}{}{}
 {58}{I:}{}{1}{}{0}{re -3}
 {59}{F:}{}{1}{}{0}{re -1}
 {60}{E:}{}{1}{}{0}{}

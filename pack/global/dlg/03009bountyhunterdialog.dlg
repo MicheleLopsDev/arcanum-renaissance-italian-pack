@@ -1,4 +1,4 @@
-{1}{Beh, guarda chi si vede, il lurido leccapiedi traditore! Hai fatto un errore a metterti contro Bates, "amico".}{Beh, guarda chi si vede, il lurido leccapiedi traditore! Hai fatto un errore a metterti contro Bates, "amico".}{}{}{}{}
+{1}{Beh, guarda chi si vede, il lurido leccapiedi traditore! Hai fatto un errore a metterti contro Bates, "amico".}{Beh, guarda chi si vede, la lurida leccapiedi traditrice! Hai fatto un errore a metterti contro Bates, "amica".}{}{}{}{}
 {2}{Non so di cosa stiate parlando.}{}{5}{ps9}{30}{}
 {3}{Cosa?! Io, ehm, non sono la persona che stai cercando.}{}{5}{ps-8}{40}{}
 {4}{Non fatemi ridere. Quel maiale borghese ha avuto ciò che si meritava!}{}{5}{}{0}{fl 60 ,co}
@@ -7,7 +7,7 @@
 {8}{Tu no mio amico! Io uccide te!!}{}{-4}{}{0}{fl 60 ,co}
 {9}{Io non essere tizio che tu vuoi.}{}{-4}{ps-8}{40}{}
 {19}{}{}{}{}{}{}
-{20}{Non credo proprio, "amico". Quando accetto un incarico, lo porto a termine. E poi dubito che tu possa offrire più dell'uomo più ricco di Tarant per i miei servigi. No, credo che sia giunta l'ora di pagare per il tuo tradimento!}{Non credo proprio, "amico". Quando accetto un incarico, lo porto a termine. E poi dubito che tu possa offrire più dell'uomo più ricco di Tarant per i miei servigi. No, credo che sia giunta l'ora di pagare per il tuo tradimento!}{}{}{}{}
+{20}{Non credo proprio, "amico". Quando accetto un incarico, lo porto a termine. E poi dubito che tu possa offrire più dell'uomo più ricco di Tarant per i miei servigi. No, credo che sia giunta l'ora di pagare per il tuo tradimento!}{Non credo proprio, "amica". Quando accetto un incarico, lo porto a termine. E poi dubito che tu possa offrire più dell'uomo più ricco di Tarant per i miei servigi. No, credo che sia giunta l'ora di pagare per il tuo tradimento!}{}{}{}{}
 {21}{Ti prego, no!}{}{5}{}{0}{fl 61 ,co}
 {22}{Credo sia giunto il momento per voi di strillare come un maiale sgozzato!}{}{5}{}{0}{fl 60 ,co}
 {30}{Oh, davvero? Strano, avrei giurato che fossi proprio il tipo che stavo cercando. Corrispondi alla descrizione e tutto il resto...}{Oh, davvero? Strano, avrei giurato che fossi proprio il tipo che stavo cercando. Corrispondi alla descrizione e tutto il resto...}{}{}{}{}
@@ -26,5 +26,5 @@
 {53}{Va bene! Ciao!}{}{-4}{}{0}{lf1 1}
 {54}{Io ammazzo te lo stesso!}{}{-4}{}{0}{fl 60 ,co}
 {59}{Prosegui pure per la tua strada, allora, eh?}{Prosegui pure per la tua strada, allora, eh?}{}{}{}{}
-{60}{Muori, sciocco!}{Muori, sciocco!}{}{}{}{}
-{61}{Morirai come il codardo che sei!}{Morirai come il codardo che sei!}{}{}{}{}
+{60}{Muori, sciocco!}{Muori, sciocca!}{}{}{}{}
+{61}{Morirai come il codardo che sei!}{Morirai come la codarda che sei!}{}{}{}{}

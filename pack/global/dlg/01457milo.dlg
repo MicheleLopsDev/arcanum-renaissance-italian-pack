@@ -55,7 +55,7 @@
 {111}{Come osi paragonarmi a uno di quegli sciocchi smidollati e smielati! Non amerei nulla di più che tagliarti la gola da un orecchio all'altro, ma odio il disastro che provoca. Vattene, testa di legno.}{Come osi paragonarmi a uno di quegli sciocchi smidollati e smielati! Non amerei nulla di più che tagliarti la gola da un orecchio all'altro, ma odio il disastro che provoca. Vattene, testa di legno.}{}{}{}{}
 {112}{Va bene, me ne vado.}{}{5}{}{0}{lf3 1}
 {113}{Non preoccuparti del disastro. Pulirò il tuo sangue con la tua faccia.}{}{5}{}{0}{fl 180 ,co}
-{121}{Oh, che splendida delizia! Un bruto zotico con l'intelligenza di un orco! Ho un lavoretto per te prima di lasciarti entrare.}{Oh, che splendida delizia! Un bruto zotico con l'intelligenza di un orco! Ho un lavoretto per te prima di lasciarti entrare.}{}{}{}{}
+{121}{Oh, che splendida delizia! Un bruto zotico con l'intelligenza di un orco! Ho un lavoretto per te prima di lasciarti entrare.}{Oh, che splendida delizia! Una bruta zotica con l'intelligenza di un orco! Ho un lavoretto per te prima di lasciarti entrare.}{}{}{}{}
 {122}{Che è quello?}{}{-4}{}{41}{}
 {130}{Sono decisamente infastidito dal tuo debole tentativo di umorismo. Ti suggerrisco di trattarmi con il dovuto rispetto o sarò costretto a schiaffeggiarti.}{Sono decisamente infastidito dal tuo debole tentativo di umorismo. Ti suggerrisco di trattarmi con il dovuto rispetto o sarò costretto a schiaffeggiarti.}{}{}{}{}
 {131}{Chiedo scusa. Ora, se potessi passare, ho affari all'interno.}{}{5}{}{21}{}
@@ -93,7 +93,7 @@
 {196}{Cosa io dovere fare per lavoro?}{}{-4}{lf2 1, qu1087 0}{41}{}
 {197}{Io parlo con Dumium Moog?}{}{-4}{lf1 1}{31}{}
 {198}{Io vado dentro.}{}{-4}{qb1084 2}{91}{}
-{210}{Torna il prode combattente! Dimmi, sei qui per portarmi la testa di Treat sul proverbiale piatto d'argento, mmm?}{Torna il prode combattente! Dimmi, sei qui per portarmi la testa di Treat sul proverbiale piatto d'argento, mmm?}{}{}{}{}
+{210}{Torna il prode combattente! Dimmi, sei qui per portarmi la testa di Treat sul proverbiale piatto d'argento, mmm?}{Torna la prode combattente! Dimmi, sei qui per portarmi la testa di Treat sul proverbiale piatto d'argento, mmm?}{}{}{}{}
 {211}{È morto.}{}{5}{gf2184 1, lf5 0}{181}{}
 {212}{Hai convenientemente dimenticato di menzionare che poteva cambiare forma!}{}{5}{gf2184 1, lf4 0}{235}{lf4 1}
 {213}{No, non è ancora morto.}{}{5}{gf2184 0}{225}{}

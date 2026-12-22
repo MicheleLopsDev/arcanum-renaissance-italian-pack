@@ -7,12 +7,12 @@
 {7}{Speravo in una conferenza tra ladri.}{}{5}{}{15}{}
 {8}{Sembra che abbia qualcosa che mi serve.}{}{5}{}{20}{}
 {9}{Sono stato mandato dal sindaco di Radice Nera.}{}{5}{}{23}{}
-{10}{Qui non troverai conversazioni cortesi, amico mio. Siamo ladri, e pochi parlano la nostra lingua.}{Qui non troverai conversazioni cortesi, amico mio. Siamo ladri, e pochi parlano la nostra lingua.}{}{}{}{}
+{10}{Qui non troverai conversazioni cortesi, amico mio. Siamo ladri, e pochi parlano la nostra lingua.}{Qui non troverai conversazioni cortesi, amica mia. Siamo ladri, e pochi parlano la nostra lingua.}{}{}{}{}
 {11}{Scusa, vi avevo scambiati per degli idioti farneticanti.}{}{5}{}{117}{re -10}
 {12}{Sì, so chi siete. Cerco D'ak Taan.}{}{5}{qu1005 2}{6}{}
 {13}{Sì, so chi siete. Cerco D'ak Taan.}{}{5}{qu1005 1}{6}{}
 {14}{E:}{}{5}{}{0}{}
-{15}{Capisco. Quindi vi considerate un ladro, eh?}{Capisco. Quindi vi considerate un ladro, eh?}{}{}{}{}
+{15}{Capisco. Quindi vi considerate un ladro, eh?}{Capisco. Quindi vi considerate una ladra, eh?}{}{}{}{}
 {16}{È già tanto che ti sia rimasto qualcosa in tasca.}{}{5}{ch 15}{26}{}
 {17}{È già tanto che ti sia rimasto qualcosa in tasca.}{}{5}{ch-14}{30}{re -5}
 {18}{Sì, ma potrei imparare molto da D'ak Taan.}{}{5}{}{34}{}
@@ -20,7 +20,7 @@
 {20}{Davvero. Ebbene, io sono D'ak Taan, e ho molte cose. Cosa cerchi esattamente?}{Davvero. Ebbene, io sono D'ak Taan, e ho molte cose. Cosa cerchi esattamente?}{}{}{}{}
 {21}{Un pugnale molto speciale.}{}{5}{}{38}{}
 {22}{Che cosa sarebbe disponibile?}{}{5}{}{41}{}
-{23}{Il sindaco? Ah! Un mio carissimo amico personale. Sono D'ak Taan, e spero per il tuo bene, amico mio, che tu non sia qui per difendere l'onore del sindaco.}{Il sindaco? Ah! Un mio carissimo amico personale. Sono D'ak Taan, e spero per il tuo bene, amico mio, che tu non sia qui per difendere l'onore del sindaco.}{}{}{}{}
+{23}{Il sindaco? Ah! Un mio carissimo amico personale. Sono D'ak Taan, e spero per il tuo bene, amico mio, che tu non sia qui per difendere l'onore del sindaco.}{Il sindaco? Ah! Un mio carissimo amico personale. Sono D'ak Taan, e spero per il tuo bene, amica mia, che tu non sia qui per difendere l'onore del sindaco.}{}{}{}{}
 {24}{Manco per sogno. Sono qui unicamente per sbarazzarmi di voi.}{}{5}{}{}{co, fl 126}
 {25}{Sono qui solo per recuperare la sua proprietà.}{}{5}{}{45}{}
 {26}{Bravura! Una nobile qualità per gente come noi. Piacere di conoscervi! Io sono D'ak Taan. Come posso esservi utile?}{Bravura! Una nobile qualità per gente come noi. Piacere di conoscervi! Io sono D'ak Taan. Come posso esservi utile?}{}{}{}{}
@@ -104,7 +104,7 @@
 {114}{Parliamo di altre opzioni. Quel pugnale mi serve davvero.}{}{5}{lf7 0, lf8 0}{45}{}
 {115}{E:}{}{5}{}{0}{}
 {116}{}{}{}{}{}{}
-{117}{Una lingua svelta vi farà tagliare la gola qui fuori, straniero. La prossima volta sarà la vostra vita.}{Una lingua svelta vi farà tagliare la gola qui fuori, straniero. La prossima volta sarà la vostra vita.}{}{}{}{}
+{117}{Una lingua svelta vi farà tagliare la gola qui fuori, straniero. La prossima volta sarà la vostra vita.}{Una lingua svelta vi farà tagliare la gola qui fuori, straniera. La prossima volta sarà la vostra vita.}{}{}{}{}
 {118}{Ti prego di perdonare la mia sfacciataggine.}{}{5}{}{121}{}
 {119}{Di certo avresti bisogno di più amici per aiutarti.}{}{5}{}{}{co, fl 126}
 {120}{E:}{}{5}{}{0}{}
@@ -113,9 +113,9 @@
 {123}{Cerco solo un po' di lavoro.}{}{5}{}{49}{}
 {124}{A quanto pare non riesco proprio a prenderti sul serio, spaccone.}{}{5}{}{}{co, fl 126}
 {125}{E:}{}{5}{}{0}{}
-{126}{Sciocco. D'ak Taan è l'uomo sbagliato da mettere alla prova. Vi siete assicurato la morte da solo.}{Sciocco. D'ak Taan è l'uomo sbagliato da mettere alla prova. Vi siete assicurato la morte da solo.}{}{}{}{}
+{126}{Sciocco. D'ak Taan è l'uomo sbagliato da mettere alla prova. Vi siete assicurato la morte da solo.}{Sciocca. D'ak Taan è l'uomo sbagliato da mettere alla prova. Vi siete assicurata la morte da sola.}{}{}{}{}
 {127}{}{}{}{}{}{}
-{128}{Ah... siete tornato. Che cosa avete per me?}{Ah... siete tornato. Che cosa avete per me?}{}{}{}{}
+{128}{Ah... siete tornato. Che cosa avete per me?}{Ah... siete tornata. Che cosa avete per me?}{}{}{}{}
 {129}{Ecco la bottiglia di veleno. Vorrei il mio compenso.}{}{5}{in 3611, lf6 1}{147}{in 3611, qu1007 4}
 {130}{Ecco la statua del mago da strapazzo. Pagatemi.}{}{5}{in 5604, lf5 1}{147}{in 5604, qu1006 4}
 {131}{Ho fallito nella mia impresa. Il veleno non è più disponibile.}{}{5}{qu1007 6}{}{fl 180}

@@ -174,7 +174,7 @@
 {244}{Io deve trovare Klan del Fero! [Le raccontate la storia.]}{}{-4}{}{252}{}
 {245}{K:}{}{1}{}{20}{}
 {246}{E:}{}{1}{}{0}{}
-{252}{Mmmh. Una ricerca interessante, amico mio. Forse potrei essere interessata a venderlo, dopotutto. Vi interessa comprarlo?}{Mmmh. Una ricerca interessante, amico mio. Forse potrei essere interessata a venderlo, dopotutto. Vi interessa comprarlo?}{}{}{}{}
+{252}{Mmmh. Una ricerca interessante, amico mio. Forse potrei essere interessata a venderlo, dopotutto. Vi interessa comprarlo?}{Mmmh. Una ricerca interessante, amica mia. Forse potrei essere interessata a venderlo, dopotutto. Vi interessa comprarlo?}{}{}{}{}
 {253}{Certamente. A che prezzo stava pensando?}{}{5}{}{258}{}
 {254}{Sì! Quanto costa?}{}{-4}{}{258}{}
 {255}{Comprare? Signora! Questo è un cimelio culturale! Non avete alcun pudore?}{}{5}{}{278}{}
@@ -194,14 +194,14 @@
 {269}{Non credo che questo prezzo mi piaccia affatto, signora...}{}{5}{}{278}{}
 {270}{A me no piace!}{}{-4}{}{278}{}
 {271}{E:}{}{1}{}{0}{}
-{278}{[Ti lancia uno sguardo calcolatore.] Gli affari sono affari, amico mio. E non pensare di ottenere il libro con altri mezzi... quella bacheca ha un meccanismo di chiusura alquanto sgradevole. Quindi, prende il libro o no? Ora il prezzo per lei è 2000, prendere o lasciare.}{[Ti lancia uno sguardo calcolatore.] Gli affari sono affari, amico mio. E non pensare di ottenere il libro con altri mezzi... quella bacheca ha un meccanismo di chiusura alquanto sgradevole. Quindi, prende il libro o no? Ora il prezzo per lei è 2000, prendere o lasciare.}{}{}{}{lf8 1}
+{278}{[Ti lancia uno sguardo calcolatore.] Gli affari sono affari, amico mio. E non pensare di ottenere il libro con altri mezzi... quella bacheca ha un meccanismo di chiusura alquanto sgradevole. Quindi, prende il libro o no? Ora il prezzo per lei è 2000, prendere o lasciare.}{[Ti lancia uno sguardo calcolatore.] Gli affari sono affari, amica mia. E non pensare di ottenere il libro con altri mezzi... quella bacheca ha un meccanismo di chiusura alquanto sgradevole. Quindi, prende il libro o no? Ora il prezzo per lei è 2000, prendere o lasciare.}{}{}{}{lf8 1}
 {279}{Affare fatto. [Le date il denaro.]}{}{5}{$$2000}{298}{$$-2000}
 {280}{Fatto.}{}{5}{$$-1999}{288}{}
 {281}{Va bene! [Dalle il denaro.]}{}{-4}{$$2000}{298}{$$-2000}
 {282}{Capito!}{}{-4}{$$-1999}{288}{lf13 1}
 {283}{K:}{}{1}{}{20}{}
 {284}{E:}{}{1}{}{0}{}
-{288}{Vedo che non sembrate avere il denaro, amico mio. Tornate quando lo avrete...}{Vedo che non sembrate avere il denaro, amico mio. Tornate quando lo avrete...}{}{}{}{}
+{288}{Vedo che non sembrate avere il denaro, amico mio. Tornate quando lo avrete...}{Vedo che non sembrate avere il denaro, amica mia. Tornate quando lo avrete...}{}{}{}{}
 {289}{K:}{}{1}{}{20}{}
 {290}{E:}{}{1}{}{0}{}
 {298}{La ringrazio. Ecco la chiave della bacheca. Prenda pure il libro con comodo.}{La ringrazio. Ecco la chiave della bacheca. Prenda pure il libro con comodo.}{}{}{}{in -4422, lf14 1}

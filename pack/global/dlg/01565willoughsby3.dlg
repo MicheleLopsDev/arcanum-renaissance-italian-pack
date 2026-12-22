@@ -13,7 +13,7 @@
 {19}{Non mi interessa quello che ti piace o non ti piace, signore! E se continui a parlarmi così, farò sì che Lorham qui presente si sbarazzi di te!}{Non mi interessa quello che ti piace o non ti piace, signora! E se continui a parlarmi così, farò sì che Lorham qui presente si sbarazzi di te!}{}{}{}{}
 {20}{Ne ho abbastanza di te. Sei uno gnomo morto, Willoughsby...}{}{5}{}{}{co, fl 23}
 {21}{Va bene. Buona giornata, allora.}{}{5}{}{0}{lf2 1}
-{23}{Lorham... sbarazzati di questo cretino!}{Lorham... sbarazzati di questo cretino!}{}{}{}{}
+{23}{Lorham... sbarazzati di questo cretino!}{Lorham... sbarazzati di questa cretina!}{}{}{}{}
 {25}{La vostra condotta è stata una vergogna, ai limiti del tradimento! Via di qui!}{La vostra condotta è stata una vergogna, ai limiti del tradimento! Via di qui!}{}{}{}{}
 {30}{Oh... questo è davvero deludente. Ero fiducioso che foste in grado di negoziare condizioni migliori di queste! Sia Tarant che il Regno Unificato hanno perso molto in questa vicenda. [Aggrotta la fronte guardandovi e socchiude gli occhi.] Forse qualcuno vi ha... influenzato... prima delle trattative? Mmm?}{Oh... questo è davvero deludente. Ero fiducioso che foste in grado di negoziare condizioni migliori di queste! Sia Tarant che il Regno Unificato hanno perso molto in questa vicenda. [Aggrotta la fronte guardandovi e socchiude gli occhi.] Forse qualcuno vi ha... influenzato... prima delle trattative? Mmm?}{}{}{}{}
 {31}{Ho fatto quello che ritenevo fosse meglio, signor Willoughsby...}{}{5}{}{35}{}
@@ -24,7 +24,7 @@
 {39}{Davvero? Ebbene, mi spiace che abbiate preso offesa, ma l'incompetenza che avete dimostrato qui ha offeso me e ha messo il Regno Unificato in una brutta posizione. NON riceverete l'addestramento da Maestro in Persuasione, avrete 3.000 monete d'oro per il disturbo e non voglio più sentir parlare delle vostre minacce...}{Davvero? Ebbene, mi spiace che abbiate preso offesa, ma l'incompetenza che avete dimostrato qui ha offeso me e ha messo il Regno Unificato in una brutta posizione. NON riceverete l'addestramento da Maestro in Persuasione, avrete 3.000 monete d'oro per il disturbo e non voglio più sentir parlare delle vostre minacce...}{}{}{}{}
 {40}{Preferirei versare il tuo sangue piuttosto che accettare un'offerta così misera...}{}{5}{}{}{co, fl 43}
 {41}{Va bene. Buona giornata, allora.}{}{5}{}{0}{$$3000, lf3 1}
-{43}{Mi dispiace che la pensi così. Lorham, uccidi questo ruffiano...}{Mi dispiace che la pensi così. Lorham, uccidi questo ruffiano...}{}{}{}{}
+{43}{Mi dispiace che la pensi così. Lorham, uccidi questo ruffiano...}{Mi dispiace che la pensi così. Lorham, uccidi questa ruffiana...}{}{}{}{}
 {45}{La vostra prestazione è stata tutt'altro che adeguata, signore. Buona giornata.}{La vostra prestazione è stata tutt'altro che adeguata, signora. Buona giornata.}{}{}{}{}
 {50}{Hmmm. Interessante. Devo dire che hai fatto davvero un ottimo lavoro, qui. Non perfetto, ma quando mai si ottiene TUTTO ciò che si vuole? [Ride, dandoti una pacca sulla spalla.] Sono molto impressionato dal tuo lavoro qui, signore. Ti pagherò 7000 pezzi d'oro per la tua abile negoziazione...}{Hmmm. Interessante. Devo dire che hai fatto davvero un ottimo lavoro, qui. Non perfetto, ma quando mai si ottiene TUTTO ciò che si vuole? [Ride, dandoti una pacca sulla spalla.] Sono molto impressionato dal tuo lavoro qui, signora. Ti pagherò 7000 pezzi d'oro per la tua abile negoziazione...}{}{}{}{$$7000, qu1098 4}
 {51}{E mi addestrerai a diventare un maestro nella persuasione anche tu, signore?}{}{5}{}{80}{}

@@ -19,11 +19,11 @@
 {22}{Sono @pcname@.}{}{5}{gf1046 1}{31}{re+15 }
 {23}{Sono @pcname@.}{}{5}{gf1039 1, gf1046 0}{41}{re+10 }
 {24}{Sono @pcname@.}{}{5}{gf1046 0, gf1039 0}{51}{ }
-{31}{Sì, ho sentito il vostro nome. Siete il viaggiatore che ha riportato indietro Thorvald. Vi dobbiamo un debito di gratitudine, come sono certo sappiate.}{Sì, ho sentito il vostro nome. Siete il viaggiatore che ha riportato indietro Thorvald. Vi dobbiamo un debito di gratitudine, come sono certo sappiate.}{}{}{}{ }
+{31}{Sì, ho sentito il vostro nome. Siete il viaggiatore che ha riportato indietro Thorvald. Vi dobbiamo un debito di gratitudine, come sono certo sappiate.}{Sì, ho sentito il vostro nome. Siete la viaggiatrice che ha riportato indietro Thorvald. Vi dobbiamo un debito di gratitudine, come sono certo sappiate.}{}{}{}{ }
 {32}{Stando così le cose, posso farvi qualche domanda?}{}{5}{}{81}{ }
 {33}{Potete addestrarmi a diventare esperto nell'innescare e disinnescare le trappole?}{}{5}{tr15 -1}{81}{et15 430 }
 {40}{Vi ringrazio per le vostre lodi, ma devo mettermi in cammino.}{}{5}{}{131}{ }
-{41}{Sì, ho sentito il vostro nome. Siete il viaggiatore che ci ha portato notizia della sorte di Thorvald. Vi dobbiamo un debito di gratitudine, come sono certo sappiate.}{Sì, ho sentito il vostro nome. Siete il viaggiatore che ci ha portato notizia della sorte di Thorvald. Vi dobbiamo un debito di gratitudine, come sono certo sappiate.}{}{}{}{ }
+{41}{Sì, ho sentito il vostro nome. Siete il viaggiatore che ci ha portato notizia della sorte di Thorvald. Vi dobbiamo un debito di gratitudine, come sono certo sappiate.}{Sì, ho sentito il vostro nome. Siete la viaggiatrice che ci ha portato notizia della sorte di Thorvald. Vi dobbiamo un debito di gratitudine, come sono certo sappiate.}{}{}{}{ }
 {42}{Stando così le cose, posso farvi qualche domanda?}{}{5}{}{81}{ }
 {50}{Vi ringrazio per le vostre lodi, ma devo mettermi in cammino.}{}{5}{}{131}{ }
 {51}{Ebbene, @pcname@, cosa vi porta al nostro clan? Non riceviamo molti visitatori in questi nuovi tempi.}{Ebbene, @pcname@, cosa vi porta al nostro clan? Non riceviamo molti visitatori in questi nuovi tempi.}{}{}{}{ }
@@ -59,7 +59,7 @@
 {102}{K:}{}{5}{}{81}{ }
 {109}{Devo andare. Buona giornata.}{}{5}{qa1091 1}{0}{ }
 {110}{Devo andare. Buona giornata.}{}{5}{qu1091 0}{131}{ }
-{111}{[Sembra arrabbiarsi molto per un momento, poi si calma.] Questa non è una cosa da chiedere mai a un nano! Sei fortunato che io sia una persona indulgente; qualcuno ti avrebbe steso sul posto solo per aver nominato una simile cosa.}{[Sembra arrabbiarsi molto per un momento, poi si calma.] Questa non è una cosa da chiedere mai a un nano! Sei fortunato che io sia una persona indulgente; qualcuno ti avrebbe steso sul posto solo per aver nominato una simile cosa.}{}{}{}{lf2 1 }
+{111}{[Sembra arrabbiarsi molto per un momento, poi si calma.] Questa non è una cosa da chiedere mai a un nano! Sei fortunato che io sia una persona indulgente; qualcuno ti avrebbe steso sul posto solo per aver nominato una simile cosa.}{[Sembra arrabbiarsi molto per un momento, poi si calma.] Questa non è una cosa da chiedere mai a un nano! Sei fortunata che io sia una persona indulgente; qualcuno ti avrebbe steso sul posto solo per aver nominato una simile cosa.}{}{}{}{lf2 1 }
 {112}{K:}{}{5}{}{81}{ }
 {113}{Non è forse vero che restano nascoste perché sono barbute e brutte?}{}{5}{}{0}{fl 340 ,co}
 {119}{Resterei volentieri a parlare, ma devo proseguire per la mia strada.}{}{5}{qa1091 1}{0}{ }
@@ -90,7 +90,7 @@
 {181}{Non sono privo di senso dell'umorismo, benché non apprezzi molto il vostro gusto. Accetto le vostre scuse.}{Non sono privo di senso dell'umorismo, benché non apprezzi molto il vostro gusto. Accetto le vostre scuse.}{}{}{}{ }
 {182}{Se mai dovessi tornarci, consegnerò il vostro messaggio.}{}{5}{lf5 0}{0}{qu1091 2, re+5 }
 {190}{Giusto così. Buona giornata.}{}{5}{}{0}{ }
-{191}{Hai diritto alle tue opinioni, umano, anche se potrebbero essere errate. Non ti colpevolizzo personalmente; a dire il vero, ho conosciuto molti ottimi umani. Ma come razza, vi manca la maturità.}{Hai diritto alle tue opinioni, umano, anche se potrebbero essere errate. Non ti colpevolizzo personalmente; a dire il vero, ho conosciuto molti ottimi umani. Ma come razza, vi manca la maturità.}{}{}{}{ }
+{191}{Hai diritto alle tue opinioni, umano, anche se potrebbero essere errate. Non ti colpevolizzo personalmente; a dire il vero, ho conosciuto molti ottimi umani. Ma come razza, vi manca la maturità.}{Hai diritto alle tue opinioni, umana, anche se potrebbero essere errate. Non ti colpevolizzo personalmente; a dire il vero, ho conosciuto molti ottimi umani. Ma come razza, vi manca la maturità.}{}{}{}{ }
 {192}{Suppongo di non poter ribattere a questo. Posso chiedervi una cosa?}{}{5}{}{81}{ }
 {193}{Come individuo, ben presto vi mancherà la testa.}{}{5}{}{0}{fl 340 ,co}
 {201}{Ma guarda un po', figlio di un cane senza madre! Nessuno mi parla in questo modo! Difenditi!}{Ma guarda un po', sgualdrina buona a nulla! Nessuno mi parla in questo modo! Difenditi!}{}{}{}{ }
@@ -121,15 +121,15 @@
 {281}{Suppongo che non abbiate tutti i torti. Avrebbe potuto ucciderli tutti con la sua sconsideratezza.}{Suppongo che non abbiate tutti i torti. Avrebbe potuto ucciderli tutti con la sua sconsideratezza.}{}{}{}{ }
 {282}{Esatto. Posso chiedervi una cosa?}{}{5}{}{81}{ }
 {289}{E:}{}{5}{qa1091 1}{0}{ }
-{291}{Ah! Avete ragione, non dovrei rivolgermi così a un compagno d'armi! Mi faccio chiamare Thrayne Cuor di Ferro. Ditemi, qual è il vostro nome, avventuriero?}{Ah! Avete ragione, non dovrei rivolgermi così a un compagno d'armi! Mi faccio chiamare Thrayne Cuor di Ferro. Ditemi, qual è il vostro nome, avventuriero?}{}{}{}{ }
+{291}{Ah! Avete ragione, non dovrei rivolgermi così a un compagno d'armi! Mi faccio chiamare Thrayne Cuor di Ferro. Ditemi, qual è il vostro nome, avventuriero?}{Ah! Avete ragione, non dovrei rivolgermi così a un compagno d'armi! Mi faccio chiamare Thrayne Cuor di Ferro. Ditemi, qual è il vostro nome, avventuriera?}{}{}{}{ }
 {292}{Sono @pcname@.}{}{5}{gf1046 1}{31}{re+15 }
 {293}{Sono @pcname@.}{}{5}{gf1039 1, gf1046 0}{41}{re+10 }
 {294}{Sono @pcname@.}{}{5}{gf1046 0, gf1039 0}{51}{ }
-{301}{Dovete scusare il mio tono brusco. Non mi ero reso conto che foste una persona importante. Rispondo al nome di Thrayne Cuor di Ferro. Ditemi, qual è il vostro nome, avventuriero?}{Dovete scusare il mio tono brusco. Non mi ero reso conto che foste una persona importante. Rispondo al nome di Thrayne Cuor di Ferro. Ditemi, qual è il vostro nome, avventuriero?}{}{}{}{ }
+{301}{Dovete scusare il mio tono brusco. Non mi ero reso conto che foste una persona importante. Rispondo al nome di Thrayne Cuor di Ferro. Ditemi, qual è il vostro nome, avventuriero?}{Dovete scusare il mio tono brusco. Non mi ero reso conto che foste una persona importante. Rispondo al nome di Thrayne Cuor di Ferro. Ditemi, qual è il vostro nome, avventuriera?}{}{}{}{ }
 {302}{Sono @pcname@.}{}{5}{gf1046 1}{31}{re+15 }
 {303}{Sono @pcname@.}{}{5}{gf1039 1, gf1046 0}{41}{re+10 }
 {304}{Sono @pcname@.}{}{5}{gf1046 0, gf1039 0}{51}{ }
-{311}{Perdonatemi, non vi avevo riconosciuto, amico. Cosa posso fare per voi?}{Perdonatemi, non vi avevo riconosciuto, amico. Cosa posso fare per voi?}{}{}{}{ }
+{311}{Perdonatemi, non vi avevo riconosciuto, amico. Cosa posso fare per voi?}{Perdonatemi, non vi avevo riconosciuto, amica. Cosa posso fare per voi?}{}{}{}{ }
 {312}{K:}{}{5}{}{81}{ }
 {313}{Mi dispiace, ma vostro fratello è morto.}{}{5}{gf2193 1, lf3 0, lf1 1}{221}{lf3 1 }
 {314}{Ho deciso di cercare vostro fratello.}{}{5}{qu1091 1}{320}{qu1091 2 }
@@ -180,7 +180,7 @@
 {433}{Al momento non ce l'ho. Posso farvi qualche domanda?}{}{5}{$$-500}{81}{ }
 {438}{Non credo, devo proprio andare.}{}{5}{qa1091 1}{0}{ }
 {439}{Non credo, devo proprio andare.}{}{5}{qu1091 0}{131}{ }
-{440}{Eccellente! Ora siete esperto nell'innescare e disinnescare le trappole! C'è qualcos'altro in cui possa aiutarvi?}{Eccellente! Ora siete esperto nell'innescare e disinnescare le trappole! C'è qualcos'altro in cui possa aiutarvi?}{}{}{}{ }
+{440}{Eccellente! Ora siete esperto nell'innescare e disinnescare le trappole! C'è qualcos'altro in cui possa aiutarvi?}{Eccellente! Ora siete esperta nell'innescare e disinnescare le trappole! C'è qualcos'altro in cui possa aiutarvi?}{}{}{}{ }
 {441}{Potete dirmi dove si trova il maestro delle trappole?}{}{5}{}{445}{ }
 {445}{Molto probabilmente si trova nella sua casa a Caladon, suppongo. Si fa chiamare Daniel McPherson.}{Molto probabilmente si trova nella sua casa a Caladon, suppongo. Si fa chiamare Daniel McPherson.}{}{}{}{ru2174 }
 {446}{W:}{}{1}{lf1 0}{21}{lf1 1 }

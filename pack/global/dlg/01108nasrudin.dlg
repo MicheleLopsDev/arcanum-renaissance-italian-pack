@@ -38,7 +38,7 @@
 {71}{Perché?}{}{5}{}{76}{ }
 {76}{Era l'arma definitiva. Una volta che qualcosa veniva bandito da questo piano d'esistenza, non avrebbe mai più potuto farvi ritorno. Con il potere assoluto giunge la responsabilità assoluta, e la corruzione assoluta. Fummo fin troppo pronti a usarla contro minacce sempre nuove e più terribili. Il Flagello di Kree. Kraka-Tur. Gorgoth. Kerghan.}{Era l'arma definitiva. Una volta che qualcosa veniva bandito da questo piano d'esistenza, non avrebbe mai più potuto farvi ritorno. Con il potere assoluto giunge la responsabilità assoluta, e la corruzione assoluta. Fummo fin troppo pronti a usarla contro minacce sempre nuove e più terribili. Il Flagello di Kree. Kraka-Tur. Gorgoth. Kerghan.}{}{14}{}{ }
 {77}{E quindi cosa c'entrava Arronax con tutto questo?}{}{5}{}{83}{ }
-{83}{A un certo punto, nel mezzo di tutta quella carneficina eroica, mio figlio raggiunse la maggiore età. Mi affrettai a introdurlo nel consiglio, tra le proteste di alcuni altri per la sua giovane età e inesperienza. E poi tutto mi crollò addosso. [Fa una pausa.] Senti, sei certo di voler davvero ascoltare tutte queste lagne autocommiseranti?}{A un certo punto, nel mezzo di tutta quella carneficina eroica, mio figlio raggiunse la maggiore età. Mi affrettai a introdurlo nel consiglio, tra le proteste di alcuni altri per la sua giovane età e inesperienza. E poi tutto mi crollò addosso. [Fa una pausa.] Senti, sei certo di voler davvero ascoltare tutte queste lagne autocommiseranti?}{}{15}{}{ }
+{83}{A un certo punto, nel mezzo di tutta quella carneficina eroica, mio figlio raggiunse la maggiore età. Mi affrettai a introdurlo nel consiglio, tra le proteste di alcuni altri per la sua giovane età e inesperienza. E poi tutto mi crollò addosso. [Fa una pausa.] Senti, sei certo di voler davvero ascoltare tutte queste lagne autocommiseranti?}{A un certo punto, nel mezzo di tutta quella carneficina eroica, mio figlio raggiunse la maggiore età. Mi affrettai a introdurlo nel consiglio, tra le proteste di alcuni altri per la sua giovane età e inesperienza. E poi tutto mi crollò addosso. [Fa una pausa.] Senti, sei certa di voler davvero ascoltare tutte queste lagne autocommiseranti?}{}{15}{}{ }
 {84}{Certamente. Quindi cos'ha fatto esattamente Arronax di tanto terribile?}{}{5}{}{1505}{}
 {90}{Avevo recuperato appena abbastanza energia da sigillarmi in un guscio rigenerativo. Rimasi così per mille anni. Nessuno era mai rimasto in un guscio per un periodo neanche lontanamente simile. In qualche modo, la mia "ibernazione magica" ha prolungato la mia vita ben oltre quella dei maghi elfici più potenti.}{Avevo recuperato appena abbastanza energia da sigillarmi in un guscio rigenerativo. Rimasi così per mille anni. Nessuno era mai rimasto in un guscio per un periodo neanche lontanamente simile. In qualche modo, la mia "ibernazione magica" ha prolungato la mia vita ben oltre quella dei maghi elfici più potenti.}{}{16}{}{gf2063 1, qu1024 4 }
 {91}{Perché vi siete nascosto qui per un millennio?}{}{5}{}{136}{lf8 1 }
@@ -249,7 +249,7 @@
 {474}{È quantomeno increscioso, a dir poco. Immagino che ora non resti altro che bandirti nel Vuoto. Con un po' di fortuna, riuscirai a trovare un altro mezzo per sconfiggerlo dall'altra parte.}{È quantomeno increscioso, a dir poco. Immagino che ora non resti altro che bandirti nel Vuoto. Con un po' di fortuna, riuscirai a trovare un altro mezzo per sconfiggerlo dall'altra parte.}{}{57}{}{ }
 {475}{Aspetta un momento: hai intenzione di bandirmi?}{}{5}{}{282}{lf11 1 }
 {476}{Tu bandisci me?}{}{-4}{}{685}{ }
-{479}{Dal racconto che hai fatto, sei coinvolto nei miei "problemi di famiglia" tu lo voglia o no.}{Dal racconto che hai fatto, sei coinvolto nei miei "problemi di famiglia" tu lo voglia o no.}{}{58}{}{ }
+{479}{Dal racconto che hai fatto, sei coinvolto nei miei "problemi di famiglia" tu lo voglia o no.}{Dal racconto che hai fatto, sei coinvolta nei miei "problemi di famiglia" tu lo voglia o no.}{}{58}{}{ }
 {480}{Potreste anche avere ragione, ma perché non potete fare nulla al riguardo?}{}{5}{}{202}{ }
 {484}{Così volteresti le spalle alle tue responsabilità al primo accenno di pericolo?}{Così volteresti le spalle alle tue responsabilità al primo accenno di pericolo?}{}{59}{}{ }
 {485}{Non sono mie responsabilità.}{}{5}{}{489}{re -5 }
@@ -290,7 +290,7 @@
 {529}{Badate a voi, signore! Questa è un'occasione per redimervi! Non dovrei sorprendermi che qualcuno della vostra risma sghignazzi di fronte a una simile opportunità.}{Badate a voi, madama! Questa è un'occasione per redimervi! Non dovrei sorprendermi che qualcuno della vostra risma sghignazzi di fronte a una simile opportunità.}{}{68}{}{ }
 {530}{Avete ragione. Dove si trovano le voragini?}{}{5}{}{524}{qu1053 2 }
 {531}{Tuttavia, non posso lasciar fuggire l'occasione di sventrarti.}{}{5}{}{0}{fl 557 ,co}
-{535}{Sei pronto a redimerti, o creatura malvagia?}{Sei pronto a redimerti, o creatura malvagia?}{}{69}{}{ }
+{535}{Sei pronto a redimerti, o creatura malvagia?}{Sei pronta a redimerti, o creatura malvagia?}{}{69}{}{ }
 {536}{Sì. Cosa vorreste che facessi?}{}{5}{}{509}{qu1053 2 }
 {537}{Preferisco il rituale del sangue purificatore. Il tuo sangue, intendo.}{}{5}{}{0}{fl 557 ,co}
 {540}{Devo forse presumere che tu abbia liberato questo mondo dal male di Bogaroth?}{Devo forse presumere che tu abbia liberato questo mondo dal male di Bogaroth?}{}{70}{}{ }
@@ -322,7 +322,7 @@
 {571}{Tu dici brutta cosa su me?}{}{-4}{}{574}{ }
 {572}{Ehm, nessun motivo. Stavi chiedendo di Arronax. [Ti squadra di nuovo da capo a piedi.] Arronax era mio figlio, capisci? Ho guidato io il Consiglio Elfico nel bandirlo nel Vuoto.}{Ehm, nessun motivo. Stavi chiedendo di Arronax. [Ti squadra di nuovo da capo a piedi.] Arronax era mio figlio, capisci? Ho guidato io il Consiglio Elfico nel bandirlo nel Vuoto.}{}{79}{}{ru2111 }
 {573}{Perché Arronax così cattivo che tu bandito lui?}{}{-4}{}{1505}{ }
-{574}{Certamente no, mio tardo amico. [Alza gli occhi al cielo.] Stavi chiedendo di Arronax. Era mio figlio, capisci? Ho guidato io il Consiglio Elfico nel bandirlo nel Vuoto.}{Certamente no, mio tardo amico. [Alza gli occhi al cielo.] Stavi chiedendo di Arronax. Era mio figlio, capisci? Ho guidato io il Consiglio Elfico nel bandirlo nel Vuoto.}{}{80}{}{ }
+{574}{Certamente no, mio tardo amico. [Alza gli occhi al cielo.] Stavi chiedendo di Arronax. Era mio figlio, capisci? Ho guidato io il Consiglio Elfico nel bandirlo nel Vuoto.}{Certamente no, mia tarda amica. [Alza gli occhi al cielo.] Stavi chiedendo di Arronax. Era mio figlio, capisci? Ho guidato io il Consiglio Elfico nel bandirlo nel Vuoto.}{}{80}{}{ }
 {575}{Perché Arronax così cattivo che tu bandito lui?}{}{-4}{}{1505}{ }
 {576}{Sono troppo vecchio. Non posso fare nulla, un po' come la tua mente.}{Sono troppo vecchio. Non posso fare nulla, un po' come la tua mente.}{}{81}{}{ }
 {577}{Tu devi aiuta me.}{}{-4}{}{222}{ }
@@ -385,17 +385,17 @@
 {656}{K:}{}{-4}{}{596}{ }
 {657}{Kan Ua amazzato Mannox.}{}{-4}{gf2020 1, lf5 0}{620}{ }
 {658}{E:}{}{-4}{}{0}{ }
-{666}{Siete tornato per compiere il vostro destino?}{Siete tornato per compiere il vostro destino?}{}{97}{}{ }
+{666}{Siete tornato per compiere il vostro destino?}{Siete tornata per compiere il vostro destino?}{}{97}{}{ }
 {667}{Cosa?}{}{-4}{}{669}{ }
 {668}{E:}{}{-4}{}{0}{ }
-{669}{SIETE TORNATO PER SAPERE COSA FARE?}{SIETE TORNATO PER SAPERE COSA FARE?}{}{98}{}{ }
+{669}{SIETE TORNATO PER SAPERE COSA FARE?}{SIETE TORNATA PER SAPERE COSA FARE?}{}{98}{}{ }
 {670}{Io scopro cosa tu fare.}{}{-4}{na 799}{576}{ }
 {671}{Io scopro cosa tu fare.}{}{-4}{na -800}{579}{ }
 {672}{E:}{}{-4}{}{0}{ }
-{675}{Sei tornato per scoprire cosa devi fare, sempliciotto?}{Sei tornato per scoprire cosa devi fare, sempliciotto?}{}{99}{}{ }
+{675}{Sei tornato per scoprire cosa devi fare, sempliciotto?}{Sei tornata per scoprire cosa devi fare, sempliciotto?}{}{99}{}{ }
 {676}{A che serve coso lì?}{}{-4}{}{582}{ }
 {677}{Dove trovo coso aggeggio?}{}{-4}{}{585}{ }
-{680}{Non puoi sfuggire al tuo destino. Mi incontrerai all'Anello di Brodgar, che tu ci creda o no. Mettiti in cammino, sciocco.}{Non puoi sfuggire al tuo destino. Mi incontrerai all'Anello di Brodgar, che tu ci creda o no. Mettiti in cammino, sciocco.}{}{100}{}{ }
+{680}{Non puoi sfuggire al tuo destino. Mi incontrerai all'Anello di Brodgar, che tu ci creda o no. Mettiti in cammino, sciocco.}{Non puoi sfuggire al tuo destino. Mi incontrerai all'Anello di Brodgar, che tu ci creda o no. Mettiti in cammino, sciocca.}{}{100}{}{ }
 {681}{Certamente. Dovrai quindi raggiungermi all'Anello di Brodgar. Da lì ti bandirò nel Vuoto. Oh, e assicurati di portare quanti più alleati possibile: persino con il dispositivo non sarà impresa semplice sconfiggere Arronax.}{Certamente. Dovrai quindi raggiungermi all'Anello di Brodgar. Da lì ti bandirò nel Vuoto. Oh, e assicurati di portare quanti più alleati possibile: persino con il dispositivo non sarà impresa semplice sconfiggere Arronax.}{}{101}{}{ }
 {682}{Io non volere essere bandito.}{}{-4}{}{591}{ }
 {683}{Tu no bandire me. Arrivedorci.}{}{-4}{}{0}{qu1051 2, gf2089 1, fl 680}

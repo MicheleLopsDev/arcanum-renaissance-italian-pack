@@ -193,7 +193,7 @@
 {193}{}{}{}{}{}{}
 {194}{}{}{}{}{}{}
 {195}{}{}{}{}{}{}
-{196}{Avete perso, amico mio.}{Avete perso, amico mio.}{}{}{}{}
+{196}{Avete perso, amico mio.}{Avete perso, amica mia.}{}{}{}{}
 {197}{[lancia ancora]}{}{1}{gv1019 500, $$ 1000}{-59}{$$ -500}
 {198}{[lancia ancora]}{}{1}{gv1019 1000, $$ 2000}{-59}{$$ -1000}
 {199}{[lancia ancora]}{}{1}{gv1019 1500, $$ 3000}{-59}{$$ -1500}
@@ -264,11 +264,11 @@
 {294}{Forse tornerò più tardi. Buona giornata.}{}{5}{}{0}{lf19 1, lf22 1}
 {295}{La vostra spavalderia mi colpisce, signore. Lanciate per stabilire il vostro punteggio, se vi aggrada. [Ti porge i dadi.]}{La vostra spavalderia mi colpisce, madama. Lanciate per stabilire il vostro punteggio, se vi aggrada. [Ti porge i dadi.]}{}{}{}{}
 {296}{[Lancia i dadi.]}{}{5}{}{300}{}
-{300}{Per gli dei! Non può essere! Un sette! Non è possibile con quei da... cioè, è stato davvero un lancio molto fortunato. [Digrigna i denti.] Plaudo alla vostra abilità, signore. Ecco l'atto di proprietà dell'Ombra della Zingara.}{Per gli dei! Non può essere! Un sette! Non è possibile con quei da... cioè, è stato davvero un lancio molto fortunato. [Digrigna i denti.] Plaudo alla vostra abilità, signore. Ecco l'atto di proprietà dell'Ombra della Zingara.}{}{}{}{in-5681, gf2473 1, re-15}
+{300}{Per gli dei! Non può essere! Un sette! Non è possibile con quei da... cioè, è stato davvero un lancio molto fortunato. [Digrigna i denti.] Plaudo alla vostra abilità, signore. Ecco l'atto di proprietà dell'Ombra della Zingara.}{Per gli dei! Non può essere! Un sette! Non è possibile con quei da... cioè, è stato davvero un lancio molto fortunato. [Digrigna i denti.] Plaudo alla vostra abilità, signora. Ecco l'atto di proprietà dell'Ombra della Zingara.}{}{}{}{in-5681, gf2473 1, re-15}
 {301}{È stato un piacere. Magari possiamo giocare ancora?}{}{5}{}{310}{}
 {310}{Direi proprio di no. So riconoscere quando sono stato battuto. Addio, signore.}{Direi proprio di no. So riconoscere quando sono stato battuto. Addio, madama.}{}{}{}{}
 {311}{E:}{}{5}{}{0}{}
-{315}{Per una posta tanto alta, giocherei solo con maestri del gioco d'azzardo. Direi che siete ancora un po' lontano da quel livello.}{Per una posta tanto alta, giocherei solo con maestri del gioco d'azzardo. Direi che siete ancora un po' lontano da quel livello.}{}{}{}{lf20 1, lf22 1}
+{315}{Per una posta tanto alta, giocherei solo con maestri del gioco d'azzardo. Direi che siete ancora un po' lontano da quel livello.}{Per una posta tanto alta, giocherei solo con maestri del gioco d'azzardo. Direi che siete ancora un po' lontana da quel livello.}{}{}{}{lf20 1, lf22 1}
 {316}{E con una posta normale, allora?}{}{5}{}{1}{}
 {319}{Capisco. Allora mi congedo.}{}{5}{}{0}{}
 {320}{Ebbene, se mai vi capitasse di entrare in possesso di una simile somma, sarà un piacere portarvela via.}{Ebbene, se mai vi capitasse di entrare in possesso di una simile somma, sarà un piacere portarvela via.}{}{}{}{}

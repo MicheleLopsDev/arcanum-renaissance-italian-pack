@@ -13,7 +13,7 @@
 {26}{Sì, sì... Conosco questo gioco. Qual è la posta?}{}{5}{}{235}{ }
 {27}{che tu detto?}{}{-4}{}{30}{ }
 {28}{sì sì sì.}{}{-4}{}{235}{ }
-{30}{Puoi VINCERE al primo lancio. Se i punti sui dadi sommano SETTE o UNDICI allora sei un VINCITORE al PRIMO LANCIO. Se escono gli occhi di serpente, un DUE, perdi. Se non hai vinto o perso al primo lancio, allora ricordi il numero, cosa nota come FISSARE il tuo SEGNO.}{Puoi VINCERE al primo lancio. Se i punti sui dadi sommano SETTE o UNDICI allora sei un VINCITORE al PRIMO LANCIO. Se escono gli occhi di serpente, un DUE, perdi. Se non hai vinto o perso al primo lancio, allora ricordi il numero, cosa nota come FISSARE il tuo SEGNO.}{}{}{}{ }
+{30}{Puoi VINCERE al primo lancio. Se i punti sui dadi sommano SETTE o UNDICI allora sei un VINCITORE al PRIMO LANCIO. Se escono gli occhi di serpente, un DUE, perdi. Se non hai vinto o perso al primo lancio, allora ricordi il numero, cosa nota come FISSARE il tuo SEGNO.}{Puoi VINCERE al primo lancio. Se i punti sui dadi sommano SETTE o UNDICI allora sei una VINCITRICE al PRIMO LANCIO. Se escono gli occhi di serpente, un DUE, perdi. Se non hai vinto o perso al primo lancio, allora ricordi il numero, cosa nota come FISSARE il tuo SEGNO.}{}{}{}{ }
 {31}{Sì}{}{5}{}{33}{ }
 {32}{ugh!}{}{-4}{}{33}{ }
 {33}{Dopo aver FISSATO il vostro SEGNO, dovete cercare di ottenere esattamente la somma del vostro SEGNO, ma se fate SETTE o gli occhi di serpente, un DUE, PRIMA di raggiungere il vostro SEGNO, perderete. Si gioca alla pari.}{Dopo aver FISSATO il vostro SEGNO, dovete cercare di ottenere esattamente la somma del vostro SEGNO, ma se fate SETTE o gli occhi di serpente, un DUE, PRIMA di raggiungere il vostro SEGNO, perderete. Si gioca alla pari.}{}{}{}{ }
@@ -165,12 +165,12 @@
 {179}{Maledetti dadi!}{}{5}{lf2 1}{-56}{ }
 {180}{ohhh nooooooo!}{}{-4}{lf2 0}{-56}{ }
 {181}{ohhh nooooooo!}{}{-4}{lf2 1}{-56}{ }
-{185}{Avete vinto, amico mio.}{Avete vinto, amico mio.}{}{}{}{ }
+{185}{Avete vinto, amico mio.}{Avete vinto, amica mia.}{}{}{}{ }
 {186}{Siete pronto a ricominciare?}{}{5}{gv1019 5}{-59}{$$ 5}
 {187}{Siete pronto a ricominciare?}{}{5}{gv1019 10}{-59}{$$ 10}
 {188}{un altr volta!}{}{-4}{gv1019 5}{-59}{$$ 5}
 {189}{un altr volta!}{}{-4}{gv1019 10}{-59}{$$ 10}
-{196}{Avete perso, amico mio.}{Avete perso, amico mio.}{}{}{}{ }
+{196}{Avete perso, amico mio.}{Avete perso, amica mia.}{}{}{}{ }
 {197}{Siete pronto a ricominciare?}{}{5}{gv1019 5, $$ 10}{-59}{$$ -5}
 {198}{Siete pronto a ricominciare?}{}{5}{gv1019 10, $$ 20}{-59}{$$ -10}
 {199}{Siete pronto a ricominciare?}{}{5}{gv1019 5, $$ -9}{231}{$$ -5}
@@ -265,7 +265,7 @@
 {325}{Scusate, non bevo. Ma grazie per l'offerta...}{}{5}{}{303}{}
 {326}{Sì! Io beve!}{}{-4}{}{-195}{}
 {327}{Uh... io no bevo...}{}{-4}{}{303}{}
-{329}{Mi sto solo godendo il mio drink, amico. Senza offesa, ma preferirei essere lasciato in pace...}{Mi sto solo godendo il mio drink, amico. Senza offesa, ma preferirei essere lasciato in pace...}{}{}{}{}
+{329}{Mi sto solo godendo il mio drink, amico. Senza offesa, ma preferirei essere lasciato in pace...}{Mi sto solo godendo il mio drink, amica. Senza offesa, ma preferirei essere lasciato in pace...}{}{}{}{}
 {330}{E:}{}{1}{}{0}{lf17 1}
 {332}{Buona giornata, amico...}{Buona giornata, signora...}{}{}{}{}
 {334}{[Mette mano alla borsa.] Ecco, vi prego di accettare questa piccola donazione. [Vi porge 15 monete.] Credo sia il minimo che possa fare...}{[Mette mano alla borsa.] Ecco, vi prego di accettare questa piccola donazione. [Vi porge 15 monete.] Credo sia il minimo che possa fare...}{}{}{}{$$15}
@@ -278,7 +278,7 @@
 {343}{In verità, speravo di ottenere anche il denaro... HO proprio bisogno...}{}{5}{ps -9}{348}{}
 {345}{Oh! Povero caro! Ma certo! [Estrae quindici monete e te le porge, con la mano che indugia sulla tua coscia. Sussurra al tuo orrecchio...] Ecco, prendile con i miei migliori auguri.}{Oh! Povero caro! Ma certo! [Estrae quindici monete e te le porge, con la mano che indugia sulla tua coscia. Sussurra al tuo orrecchio...] Ecco, prendile con i miei migliori auguri.}{}{}{}{}
 {346}{Grazie, signora. Buona giornata...}{}{5}{}{0}{lf17 1}
-{348}{Davvero? [Inarca un sopracciglio.] Non mi sembra di credervi, signore. Non sono una donzella lamentosa di cui farsi beffe. Mi dispiace di avervi mai baciato. Buona giornata.}{Davvero? [Inarca un sopracciglio.] Non mi sembra di credervi, signore. Non sono una donzella lamentosa di cui farsi beffe. Mi dispiace di avervi mai baciato. Buona giornata.}{}{}{}{}
+{348}{Davvero? [Inarca un sopracciglio.] Non mi sembra di credervi, signore. Non sono una donzella lamentosa di cui farsi beffe. Mi dispiace di avervi mai baciato. Buona giornata.}{Davvero? [Inarca un sopracciglio.] Non mi sembra di credervi, signora. Non sono una donzella lamentosa di cui farsi beffe. Mi dispiace di avervi mai baciato. Buona giornata.}{}{}{}{}
 {349}{E:}{}{5}{}{0}{lf17 1}
 {350}{Sì, un vero peccato davvero... Vi dirò una cosa... non è propriamente conveniente, ma vi offrirò da bere e brinderemo al signor Bates. Vi unite a me, signore?}{Sì, un vero peccato davvero... Vi dirò una cosa... non è propriamente conveniente, ma siamo entrambe signore quindi che male c'è? Vi offrirò da bere e brinderemo al signor Bates. Vi unite a me, Signora?}{}{}{}{}
 {351}{Certo, berrò con te...}{}{5}{}{-195}{}

@@ -25,7 +25,7 @@
 {30}{Mi spiace disturbare, ma potresti dirmi cosa sta succedendo qui?}{}{5}{}{456}{gf2664 1}
 {31}{Conosco la tua vita su Arcanum, Kerghan. Che cosa vuoi TU?}{}{5}{}{78}{gf2664 1}
 {32}{Io ancora confuso... spiega...}{}{-4}{}{456}{}
-{33}{Non direi proprio, sebbene sappia che probabilmente conosci gran parte della mia storia, anima malvagia. E pare che tu sia stato all'altezza di ogni mia aspettativa... hai sconfitto e ucciso Arronax. Magnifico. Sapevo che eri forte, era un nemico potente. Mi congratulo con te...}{Non direi proprio, sebbene sappia che probabilmente conosci gran parte della mia storia, anima malvagia. E pare che tu sia stato all'altezza di ogni mia aspettativa... hai sconfitto e ucciso Arronax. Magnifico. Sapevo che eri forte, era un nemico potente. Mi congratulo con te...}{}{4}{}{}
+{33}{Non direi proprio, sebbene sappia che probabilmente conosci gran parte della mia storia, anima malvagia. E pare che tu sia stato all'altezza di ogni mia aspettativa... hai sconfitto e ucciso Arronax. Magnifico. Sapevo che eri forte, era un nemico potente. Mi congratulo con te...}{Non direi proprio, sebbene sappia che probabilmente conosci gran parte della mia storia, anima malvagia. E pare che tu sia stata all'altezza di ogni mia aspettativa... hai sconfitto e ucciso Arronax. Magnifico. Sapevo che eri forte, era un nemico potente. Mi congratulo con te...}{}{4}{}{}
 {34}{Grazie. Sarai il mio prossimo trofeo...}{}{5}{}{69}{gf2663 1}
 {35}{Non era niente. Mi interessa sentire il resto della tua storia...}{}{5}{}{78}{gf2664 1}
 {36}{Mi spiace disturbare, ma potresti dirmi cosa sta succedendo qui?}{}{5}{}{456}{gf2663 1}
@@ -103,7 +103,7 @@
 {114}{[altro...]}{}{1}{}{115}{}
 {115}{Hai mai parlato con i morti? Li hai mai invocati da questa parte, strappati al loro silenzioso riposo? Sai cosa provano? Dolore. Dolore, quando vengono trascinati in questa veglia, in questo ricordo del caos da cui erano fuggiti. Dolore, nel dover vivere. Non ci sarà più dolore. Non ci sarà più caos.}{Hai mai parlato con i morti? Li hai mai invocati da questa parte, strappati al loro silenzioso riposo? Sai cosa provano? Dolore. Dolore, quando vengono trascinati in questa veglia, in questo ricordo del caos da cui erano fuggiti. Dolore, nel dover vivere. Non ci sarà più dolore. Non ci sarà più caos.}{}{25}{}{}
 {116}{[altro...]}{}{1}{}{117}{}
-{117}{Vedo la tua anima, viaggiatore. Urla, lacera e stremata. Ne senti il richiamo? Ne odi il lamento? È in mio potere placare queste acque, ed è ciò che farò.}{Vedo la tua anima, viaggiatore. Urla, lacera e stremata. Ne senti il richiamo? Ne odi il lamento? È in mio potere placare queste acque, ed è ciò che farò.}{}{26}{}{}
+{117}{Vedo la tua anima, viaggiatore. Urla, lacera e stremata. Ne senti il richiamo? Ne odi il lamento? È in mio potere placare queste acque, ed è ciò che farò.}{Vedo la tua anima, viaggiatrice. Urla, lacera e stremata. Ne senti il richiamo? Ne odi il lamento? È in mio potere placare queste acque, ed è ciò che farò.}{}{26}{}{}
 {118}{Cosa intendi con 'calmare queste acque'?}{}{5}{pa -6616, pa-6409}{129}{}
 {119}{Eh? Di che parli tu?}{}{-4}{pa -6616, pa-6409}{129}{}
 {120}{Suppongo sia un modo diverso di vedere le cose...}{}{5}{pa 6577, pa -6616, pa-6409}{-41}{}
@@ -181,7 +181,7 @@
 {198}{La tua offerta è allettante. Sì, mi unirò a te...}{}{5}{pa -6436}{-53}{gf2632 1, rp 1068, fp}
 {199}{Non tornerò sui miei passi ora. Stai per morire, Kerghan...}{}{5}{}{-72}{}
 {200}{[Ti guarda, quasi con tristezza.] Molto bene. Ti manderò in quel grande mare morto, e allora capirai. Addio...}{[Ti guarda, quasi con tristezza.] Molto bene. Ti manderò in quel grande mare morto, e allora capirai. Addio...}{}{40}{}{}
-{324}{Molto bene. Sei davvero divenuto potente, e sarai un grande alleato nella lotta che verrà. Ma ho ancora un compito da affidarti. Riesci nell'impresa, e varcheremo la soglia insieme, portando la morte e la sua verità in tutta Arcanum...}{Molto bene. Sei davvero divenuto potente, e sarai un grande alleato nella lotta che verrà. Ma ho ancora un compito da affidarti. Riesci nell'impresa, e varcheremo la soglia insieme, portando la morte e la sua verità in tutta Arcanum...}{}{41}{}{}
+{324}{Molto bene. Sei davvero divenuto potente, e sarai un grande alleato nella lotta che verrà. Ma ho ancora un compito da affidarti. Riesci nell'impresa, e varcheremo la soglia insieme, portando la morte e la sua verità in tutta Arcanum...}{Molto bene. Sei davvero divenuta potente, e sarai un grande alleato nella lotta che verrà. Ma ho ancora un compito da affidarti. Riesci nell'impresa, e varcheremo la soglia insieme, portando la morte e la sua verità in tutta Arcanum...}{}{41}{}{}
 {325}{Certamente. Cosa vorresti che facessi?}{}{5}{gf2660 1}{336}{}
 {326}{Non credo proprio. Credo di aver cambiato idea...}{}{5}{gf2660 1}{420}{}
 {327}{Certamente. Cosa vorresti che facessi?}{}{5}{gf2661 1}{336}{}
@@ -247,12 +247,12 @@
 {405}{Ehm... no...}{}{-4}{gf2043 0, gf2048 1}{}{fl 410}
 {406}{Scusa Kerghan, ma credo che ammazzerò TE invece...}{}{5}{}{420}{}
 {410}{Allora fallo e torna.}{Allora fallo e torna.}{}{50}{}{}
-{414}{Magnifico. Allora sei davvero pronto a camminare al mio fianco in questo viaggio. Resta solo da attraversare il ponte... sei pronto?}{Magnifico. Allora sei davvero pronto a camminare al mio fianco in questo viaggio. Resta solo da attraversare il ponte... sei pronto?}{}{51}{}{qu1031 4}
+{414}{Magnifico. Allora sei davvero pronto a camminare al mio fianco in questo viaggio. Resta solo da attraversare il ponte... sei pronto?}{Magnifico. Allora sei davvero pronta a camminare al mio fianco in questo viaggio. Resta solo da attraversare il ponte... sei pronta?}{}{51}{}{qu1031 4}
 {415}{Sì... andiamo e portiamo tutto a compimento insieme...}{}{5}{}{-98}{}
 {416}{Non credo proprio. Credo di aver cambiato idea...}{}{5}{}{429}{}
 {417}{Uh, va bene!}{}{-4}{}{-98}{}
 {418}{Questo non piace più a me... penso che picchia TE invece!}{}{-4}{}{429}{}
-{420}{Cosa? Ma pensavo ti fossi unito a me perché avevi visto la verità, perché condividevi la mia causa di liberare il mondo dalla vita e dai suoi abomini...}{Cosa? Ma pensavo ti fossi unito a me perché avevi visto la verità, perché condividevi la mia causa di liberare il mondo dalla vita e dai suoi abomini...}{}{52}{}{}
+{420}{Cosa? Ma pensavo ti fossi unito a me perché avevi visto la verità, perché condividevi la mia causa di liberare il mondo dalla vita e dai suoi abomini...}{Cosa? Ma pensavo ti fossi unita a me perché avevi visto la verità, perché condividevi la mia causa di liberare il mondo dalla vita e dai suoi abomini...}{}{52}{}{}
 {421}{E lo farò, ma non ho più bisogno di TE per riuscirci, Kerghan...}{}{5}{}{435}{gf2050 1}
 {422}{Ho ancora possibilità di scegliere, e scelgo il sentiero dei giusti...}{}{5}{}{438}{gf2051 1}
 {423}{Arcanum non avrà alcun pantheon. Ne sarò il solo dio...}{}{5}{}{441}{}
@@ -260,7 +260,7 @@
 {425}{Perdona la distrazione. Ora, cos'è che dovevo fare?}{}{5}{gf2660 1, gf2666 0, gf2667 0}{336}{}
 {426}{Perdona la distrazione. Ora, cos'è che dovevo fare?}{}{5}{gf2661 1, gf2666 0, gf2667 0}{336}{}
 {427}{Perdona la distrazione. Ora, cos'è che dovevo fare?}{}{5}{gf2662 1, gf2666 0, gf2667 0}{336}{}
-{429}{[Kerghan si raddrizza di fronte a te, stringendo i pugni; puoi avvertire l'immenso potere che comanda.] Non ho più tempo per i tuoi giochi, viaggiatore. Devi scegliere, e adesso. Cammini con me, e con la morte? O devo mandarti in quel grande mare morto proprio ora...?}{[Kerghan si raddrizza di fronte a te, stringendo i pugni; puoi avvertire l'immenso potere che comanda.] Non ho più tempo per i tuoi giochi, viaggiatore. Devi scegliere, e adesso. Cammini con me, e con la morte? O devo mandarti in quel grande mare morto proprio ora...?}{}{53}{}{}
+{429}{[Kerghan si raddrizza di fronte a te, stringendo i pugni; puoi avvertire l'immenso potere che comanda.] Non ho più tempo per i tuoi giochi, viaggiatore. Devi scegliere, e adesso. Cammini con me, e con la morte? O devo mandarti in quel grande mare morto proprio ora...?}{[Kerghan si raddrizza di fronte a te, stringendo i pugni; puoi avvertire l'immenso potere che comanda.] Non ho più tempo per i tuoi giochi, viaggiatrice. Devi scegliere, e adesso. Cammini con me, e con la morte? O devo mandarti in quel grande mare morto proprio ora...?}{}{53}{}{}
 {430}{Camminerò insieme alla morte. Sarò il suo campione DA SOLO...}{}{5}{}{435}{gf2050 1}
 {431}{Ho ancora possibilità di scegliere, e scelgo il sentiero dei giusti...}{}{5}{}{438}{gf2051 1}
 {432}{Né tu né la morte sarete dio. Soltanto io regnerò come meglio credo.}{}{5}{}{441}{}
@@ -313,7 +313,7 @@
 {485}{Sì... per lo stesso crimine su scala ben più vasta. E quando ci incontrammo qui nel Vuoto, io ero divenuto assai più potente di lui, ed egli temette di nuovo le mie parole e mi mosse guerra. E ora giace in catene, e questo Vuoto è davvero divenuto la sua prigione. Non così per me...}{Sì... per lo stesso crimine su scala ben più vasta. E quando ci incontrammo qui nel Vuoto, io ero divenuto assai più potente di lui, ed egli temette di nuovo le mie parole e mi mosse guerra. E ora giace in catene, e questo Vuoto è davvero divenuto la sua prigione. Non così per me...}{}{68}{}{}
 {486}{Che intendi?}{}{5}{}{88}{}
 {487}{Perché non per te?}{}{-4}{}{88}{}
-{489}{Cosa? Arronax...? [Kerghan trema dalla furia.] Devo supporre che tu non l'abbia condotto qui come sacrificio, viaggiatore? Hai scelto la tua fazione una volta per tutte...?}{Cosa? Arronax...? [Kerghan trema dalla furia.] Devo supporre che tu non l'abbia condotto qui come sacrificio, viaggiatore? Hai scelto la tua fazione una volta per tutte...?}{}{69}{}{}
+{489}{Cosa? Arronax...? [Kerghan trema dalla furia.] Devo supporre che tu non l'abbia condotto qui come sacrificio, viaggiatore? Hai scelto la tua fazione una volta per tutte...?}{Cosa? Arronax...? [Kerghan trema dalla furia.] Devo supporre che tu non l'abbia condotto qui come sacrificio, viaggiatrice? Hai scelto la tua fazione una volta per tutte...?}{}{69}{}{}
 {490}{Si potrebbe dire che ho visto la luce, Kerghan...}{}{5}{}{492}{}
 {491}{Uh... tu non piace più a me... adesso tu muore...}{}{-4}{}{492}{}
 {492}{E sia, dunque. Finiamola una volta per tutte... e la morte sarà il nostro giudice supremo. E forse è meglio così, forse questo è l'unico modo in cui posso mostrarti la verità delle mie parole. Ti manderò in quel grande mare morto, e allora capirai. Addio, a tutti e due...}{E sia, dunque. Finiamola una volta per tutte... e la morte sarà il nostro giudice supremo. E forse è meglio così, forse questo è l'unico modo in cui posso mostrarti la verità delle mie parole. Ti manderò in quel grande mare morto, e allora capirai. Addio, a tutti e due...}{}{70}{}{}
@@ -370,7 +370,7 @@
 {555}{Capisco. Ancora qualche domanda...}{}{5}{}{528}{}
 {557}{Magnifico. Ho trascorso gli ultimi duemila anni a sviluppare la mia filosofia, ma sono sempre impaziente di ascoltare i pensieri altrui. Ti prego, procedi...}{Magnifico. Ho trascorso gli ultimi duemila anni a sviluppare la mia filosofia, ma sono sempre impaziente di ascoltare i pensieri altrui. Ti prego, procedi...}{}{83}{}{}
 {558}{Ebbene. Parliamo della natura della vita e della morte...}{}{5}{}{564}{re 5}
-{564}{Sì... parliamone pure. È mia opinione che la natura della vita sia accidentale, che questa realtà che sperimentiamo non sia altro che una distorsione della morte. Che ne dici, viaggiatore?}{Sì... parliamone pure. È mia opinione che la natura della vita sia accidentale, che questa realtà che sperimentiamo non sia altro che una distorsione della morte. Che ne dici, viaggiatore?}{}{84}{}{}
+{564}{Sì... parliamone pure. È mia opinione che la natura della vita sia accidentale, che questa realtà che sperimentiamo non sia altro che una distorsione della morte. Che ne dici, viaggiatore?}{Sì... parliamone pure. È mia opinione che la natura della vita sia accidentale, che questa realtà che sperimentiamo non sia altro che una distorsione della morte. Che ne dici, viaggiatrice?}{}{84}{}{}
 {565}{Come hai detto tu, posso basarmi soltanto sulla mia esperienza...}{}{5}{gf2668 1}{570}{lc1 0}
 {566}{Penso che tu stia facendo delle generalizzazioni... apri gli occhi...}{}{5}{gf2668 1}{640}{}
 {567}{Come hai detto tu, posso basarmi soltanto sulla mia esperienza...}{}{5}{gf2669 1}{570}{}
@@ -413,7 +413,7 @@
 {625}{Lascia che ponga fine al tuo viaggio, Kerghan. Va' a riposare.}{}{5}{}{630}{}
 {630}{Sì. Ti ringrazio... e mi dispiace. Davvero, immensamente. Forse alcune anime nascono già nella morte... non hanno mai saputo come vivere...}{Sì. Ti ringrazio... e mi dispiace. Davvero, immensamente. Forse alcune anime nascono già nella morte... non hanno mai saputo come vivere...}{}{96}{}{}
 {631}{Sì, credo che tu possa avere ragione...}{}{5}{}{636}{}
-{636}{Addio, viaggiatore. La mia strada finisce qui... ti auguro buona fortuna per la tua...}{Addio, viaggiatore. La mia strada finisce qui... ti auguro buona fortuna per la tua...}{}{97}{}{rp1073}
+{636}{Addio, viaggiatore. La mia strada finisce qui... ti auguro buona fortuna per la tua...}{Addio, viaggiatrice. La mia strada finisce qui... ti auguro buona fortuna per la tua...}{}{97}{}{rp1073}
 {637}{Addio, Kerghan...}{}{5}{}{-80}{}
 {640}{Generalizzazioni? Dubiti che io conosca intimamente ciò di cui stiamo parlando? Forse non sei l'uomo che credevo...}{Generalizzazioni? Dubiti che io conosca intimamente ciò di cui stiamo parlando? Forse non sei la donna che credevo...}{}{98}{}{}
 {641}{Naturalmente no. Ma posso attingere solo alla mia esperienza...}{}{5}{gf2668 1}{570}{lc1 1}
@@ -424,7 +424,7 @@
 {649}{Sono stanco di tutto questo. Il tempo delle parole è passato da un pezzo...}{}{5}{gf2668 1}{-71}{}
 {650}{Sì... ma le tue decisioni si basano sulla TUA esperienza...}{}{5}{gf2669 1}{692}{}
 {651}{Sono stanco di tutto questo. Il tempo delle parole è passato da un pezzo...}{}{5}{gf2669 1}{-71}{}
-{652}{Stai dicendo che non posso fidarmi di ciò che hanno visto i miei stessi occhi? Presumi troppo, viaggiatore... non hai ALCUNA idea di ciò che ho sopportato... di ciò che sopportano TUTTE le anime dei morti per via dell'incuria dei vivi...}{Stai dicendo che non posso fidarmi di ciò che hanno visto i miei stessi occhi? Presumi troppo, viaggiatore... non hai ALCUNA idea di ciò che ho sopportato... di ciò che sopportano TUTTE le anime dei morti per via dell'incuria dei vivi...}{}{100}{}{}
+{652}{Stai dicendo che non posso fidarmi di ciò che hanno visto i miei stessi occhi? Presumi troppo, viaggiatore... non hai ALCUNA idea di ciò che ho sopportato... di ciò che sopportano TUTTE le anime dei morti per via dell'incuria dei vivi...}{Stai dicendo che non posso fidarmi di ciò che hanno visto i miei stessi occhi? Presumi troppo, viaggiatrice... non hai ALCUNA idea di ciò che ho sopportato... di ciò che sopportano TUTTE le anime dei morti per via dell'incuria dei vivi...}{}{100}{}{}
 {653}{Sì, ma forse è proprio quella la natura di quelle particolari anime...}{}{5}{lc1 0}{582}{lc1 1}
 {654}{Sì, ma forse è proprio quella la natura di quelle particolari anime...}{}{5}{lc1 1}{680}{}
 {655}{Combattiamo e facciamola finita...}{}{5}{}{-71}{}
@@ -447,10 +447,10 @@
 {681}{Scelgo la morte. Sarò al tuo fianco...}{}{5}{}{-53}{gf2632 1, rp 1068, fp}
 {683}{Scelgo la vita. Ti distruggerò.}{}{5}{}{-71}{}
 {685}{Allora è giunto il momento. Preparati...}{Allora è giunto il momento. Preparati...}{}{106}{}{}
-{688}{Che ne dici, viaggiatore? Cogli la verità nelle mie parole?}{Che ne dici, viaggiatore? Cogli la verità nelle mie parole?}{}{107}{}{}
+{688}{Che ne dici, viaggiatore? Cogli la verità nelle mie parole?}{Che ne dici, viaggiatrice? Cogli la verità nelle mie parole?}{}{107}{}{}
 {689}{È possibile. Forse potremmo parlarne ulteriormente?}{}{5}{ch 20, ps 20}{557}{gf2668 1}
 {690}{È possibile. Forse potremmo parlarne ulteriormente?}{}{5}{}{557}{gf2669 1}
-{692}{Basta! Le tue argomentazioni non sono affatto convincenti. È giunto il momento, viaggiatore! Devi scegliere! O scorgi la verità nelle mie parole, oppure no. Dimmi da che parte scegli di stare... la vita o la morte...}{Basta! Le tue argomentazioni non sono affatto convincenti. È giunto il momento, viaggiatore! Devi scegliere! O scorgi la verità nelle mie parole, oppure no. Dimmi da che parte scegli di stare... la vita o la morte...}{}{108}{}{}
+{692}{Basta! Le tue argomentazioni non sono affatto convincenti. È giunto il momento, viaggiatore! Devi scegliere! O scorgi la verità nelle mie parole, oppure no. Dimmi da che parte scegli di stare... la vita o la morte...}{Basta! Le tue argomentazioni non sono affatto convincenti. È giunto il momento, viaggiatrice! Devi scegliere! O scorgi la verità nelle mie parole, oppure no. Dimmi da che parte scegli di stare... la vita o la morte...}{}{108}{}{}
 {693}{Scelgo la morte. Sarò al tuo fianco...}{}{5}{}{-53}{gf2632 1, rp 1068, fp}
 {695}{Scelgo la vita. Ti distruggerò.}{}{5}{}{-71}{}
 {700}{[Kerghan tace, in attesa che tu risolva le tue questioni personali.]}{[Kerghan tace, in attesa che tu risolva le tue questioni personali.]}{}{}{}{}

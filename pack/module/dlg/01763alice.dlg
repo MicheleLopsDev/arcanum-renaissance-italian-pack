@@ -38,7 +38,7 @@
 {38}{Uh... um... cosa?}{}{-4}{}{77}{}
 {39}{Forse, Aliss...}{}{-4}{}{77}{}
 {40}{E:}{}{1}{}{0}{}
-{41}{Sono Alice. Sei stato un elfo monello?}{Sono Alice. Sei stato un elfo monello?}{}{}{}{}
+{41}{Sono Alice. Sei stato un elfo monello?}{Sono Alice. Sei stata un'elfa monella?}{}{}{}{}
 {42}{Uh... um... monello?}{}{5}{}{77}{}
 {43}{Forse sono stato monello, Alice...}{}{5}{}{77}{}
 {44}{Uh... um... Monello?}{}{-4}{}{77}{}
@@ -104,7 +104,7 @@
 {104}{Tu fa male me?}{1}{-4}{ra8, lf6 0}{270}{}
 {105}{Uh... Forse più tardi...}{}{-4}{}{0}{}
 {106}{T:11}{}{1}{}{107}{}
-{107}{Ti darò ciò di cui hai bisogno... Sei pronto a sentire il mio dolore?}{Ti darò ciò di cui hai bisogno... Sei pronto a sentire il mio dolore?}{}{}{}{lf2 1}
+{107}{Ti darò ciò di cui hai bisogno... Sei pronto a sentire il mio dolore?}{Ti darò ciò di cui hai bisogno... Sei pronta a sentire il mio dolore?}{}{}{}{lf2 1}
 {108}{Oh sì! ...ti prego.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
 {109}{Oh sì! ...ti prego.}{}{5}{gf2335 1}{217}{}
 {110}{Oh sì! ...ti prego.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
@@ -134,7 +134,7 @@
 {134}{Tu fa male me?}{1}{-4}{ra8, lf6 0}{270}{}
 {135}{Uh... Forse più tardi...}{}{-4}{}{0}{}
 {136}{T:11}{}{1}{}{107}{}
-{137}{Oh @pcname@... Sei stato molto monello, vero? ...Ho pregustato il pensiero della tua punizione. Sei preparato?}{Oh @pcname@... Sei stato molto monello, vero? ...Ho pregustato il pensiero della tua punizione. Sei preparato?}{}{}{}{lf3 1}
+{137}{Oh @pcname@... Sei stato molto monello, vero? ...Ho pregustato il pensiero della tua punizione. Sei preparato?}{Oh @pcname@... Sei stata molto monella, vero? ...Ho pregustato il pensiero della tua punizione. Sei preparata?}{}{}{}{lf3 1}
 {138}{Oh sì! ...ti prego.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
 {139}{Oh sì! ...ti prego.}{}{5}{gf2335 1}{217}{}
 {140}{Oh sì! ...ti prego.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
@@ -164,7 +164,7 @@
 {164}{Tu fa male me?}{1}{-4}{ra8, lf6 0}{270}{}
 {165}{Uh... Forse più tardi...}{}{-4}{}{0}{}
 {166}{T:11}{}{1}{}{107}{}
-{167}{Era ora che tornassi @pcname@... Temo che tu abbia nuovamente bisogno di correzione... Forza... Sei pronto per le tue sculacciate?}{Era ora che tornassi @pcname@... Temo che tu abbia nuovamente bisogno di correzione... Forza... Sei pronto per le tue sculacciate?}{}{}{}{lf4 1}
+{167}{Era ora che tornassi @pcname@... Temo che tu abbia nuovamente bisogno di correzione... Forza... Sei pronto per le tue sculacciate?}{Era ora che tornassi @pcname@... Temo che tu abbia nuovamente bisogno di correzione... Forza... Sei pronta per le tue sculacciate?}{}{}{}{lf4 1}
 {168}{Oh sì! ...ti prego.}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
 {169}{Oh sì! ...ti prego.}{}{5}{gf2335 1}{217}{}
 {170}{Oh sì! ...ti prego.}{}{5}{gf2334 1}{-2}{lf2 1, lf13 1, gf2445 1}
@@ -272,7 +272,7 @@
 {272}{Uh... Va bene!}{}{-4}{}{107}{}
 {273}{F:}{}{1}{}{0}{}
 {274}{}{}{}{}{}{}
-{275}{In ginocchio! Sottomettiti! Sei stato molto, molto cattivo!}{In ginocchio! Sottomettiti! Sei stato molto, molto cattivo!}{}{}{}{lf13 0, gf2347 0, gv1040 0, gf2445 0, gf 2338 0}
+{275}{In ginocchio! Sottomettiti! Sei stato molto, molto cattivo!}{In ginocchio! Sottomettiti! Sei stata molto, molto cattiva!}{}{}{}{lf13 0, gf2347 0, gv1040 0, gf2445 0, gf 2338 0}
 {276}{Ahh... un'altra buona scossa. Ho bisogno di una pausa!}{Ahh... un'altra buona scossa. Ho bisogno di una pausa!}{}{}{}{lf13 0 }
 {277}{Cattivo ragazzo! Ti punirò molto presto!}{Cattiva ragazza! Ti punirò molto presto!}{}{}{}{}
 {278}{Non fare tardi al tuo appuntamento, monello!}{Non fare tardi al tuo appuntamento, monella!}{}{}{}{}

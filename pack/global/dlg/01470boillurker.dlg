@@ -26,7 +26,7 @@
 {33}{Dovete parlare con Muggs laggiù, allora. [Indica un nano ben vestito che si trova lì vicino.] Ha sempre un lavoro per chi spera di dimostrare il proprio valore al Clan Maug.}{Dovete parlare con Muggs laggiù, allora. [Indica un nano ben vestito che si trova lì vicino.] Ha sempre un lavoro per chi spera di dimostrare il proprio valore al Clan Maug.}{}{}{}{gf2169 1, ru2136}
 {34}{Farò così. Addio.}{}{5}{}{0}{}
 {35}{Hurgh.}{}{-4}{}{0}{}
-{43}{Immagino non ci possiate fare nulla, visto che siete un idiota e tutto il resto.}{Immagino non ci possiate fare nulla, visto che siete un idiota e tutto il resto.}{}{}{}{}
+{43}{Immagino non ci possiate fare nulla, visto che siete un idiota e tutto il resto.}{Immagino non ci possiate fare nulla, visto che siete un'idiota e tutto il resto.}{}{}{}{}
 {44}{Va bene. Tu avere lavoro?}{}{-4}{}{14}{}
 {45}{Ergh.}{}{-4}{}{0}{}
 {53}{Perché dovrei?}{Perché dovrei?}{}{}{}{}
@@ -36,11 +36,11 @@
 {57}{Perché ho ucciso uomini per molto meno.}{}{5}{sk13 -14, sk2 -14}{70}{re-10}
 {58}{Perché ho ucciso uomini per molto meno.}{}{5}{sk13 -14, sk2 15}{60}{}
 {59}{Mi dispiace che la pensiate così. Buona giornata.}{}{5}{}{0}{}
-{60}{Va bene, va bene, non voglio mettermi contro uno come voi. Era solo un piccolo scherzo, ecco tutto.}{Va bene, va bene, non voglio mettermi contro uno come voi. Era solo un piccolo scherzo, ecco tutto.}{}{}{}{}
+{60}{Va bene, va bene, non voglio mettermi contro uno come voi. Era solo un piccolo scherzo, ecco tutto.}{Va bene, va bene, non voglio mettermi contro una come voi. Era solo un piccolo scherzo, ecco tutto.}{}{}{}{}
 {61}{Cosa potete dirmi sul Budello?}{}{5}{lf1 0}{14}{lf1 1}
 {62}{È troppo tardi per questo. Preparatevi a un dolore immenso, seguito dalla morte.}{}{5}{}{0}{fl 109 ,co}
 {63}{Ho deciso di unirmi al Clan Maug.}{}{5}{lf1 1}{33}{}
-{70}{Fuori dai piedi prima che vi tagli le orecchie e vi costringa a mangiarle, sciocco.}{Fuori dai piedi prima che vi tagli le orecchie e vi costringa a mangiarle, sciocco.}{}{}{}{}
+{70}{Fuori dai piedi prima che vi tagli le orecchie e vi costringa a mangiarle, sciocco.}{Fuori dai piedi prima che vi tagli le orecchie e vi costringa a mangiarle, sciocca.}{}{}{}{}
 {71}{Stavo semplicemente mettendo alla prova la vostra risolutezza. Vi chiedo perdono.}{}{5}{ch13}{90}{re+10}
 {72}{Vi prego di perdonarmi. So di non essere nulla in confronto a voi.}{}{5}{}{80}{re+5}
 {73}{Chiedo scusa se ho sporcato di sangue le vostre scarpe, ma la morte è disordinata.}{}{5}{}{0}{fl 109 ,co}

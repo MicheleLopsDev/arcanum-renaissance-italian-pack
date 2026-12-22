@@ -1,7 +1,7 @@
 {1}{[La creatura davanti a te è ricoperta di scaglie, con un'ampia bocca piena di denti affilati e occhi dell'argento più freddo. Vari tatuaggi le ricoprono gran parte del corpo.] Traditore sangue-caldo. Assassino di prole. Cosa ti porta qui? Quale morte porti? Quali menzogne racconterai? Kan Kerai sta davanti a te. Il mio potere è superiore al tuo...}{[La creatura davanti a te è ricoperta di scaglie, con un'ampia bocca piena di denti affilati e occhi dell'argento più freddo. Vari tatuaggi le ricoprono gran parte del corpo.] Traditore sangue-caldo. Assassino di prole. Cosa ti porta qui? Quale morte porti? Quali menzogne racconterai? Kan Kerai sta davanti a te. Il mio potere è superiore al tuo...}{}{}{}{ru2130}
 {2}{Chiedo scusa? Ci siamo già incontrati prima? Non ho mai visto uno della tua specie...}{}{5}{}{9}{}
 {3}{Non so bene chi o cosa tu sia, ma non mi piace il tuo tono...}{}{5}{}{82}{re -5, lc1 1}
-{9}{Ti conosco, traditore. Conosco TUTTI i vostri volti, sangue-caldo. Tutti uguali. Tutti bugiardi e assassini. Tutti portatori di morte...}{Ti conosco, traditore. Conosco TUTTI i vostri volti, sangue-caldo. Tutti uguali. Tutti bugiardi e assassini. Tutti portatori di morte...}{}{}{}{}
+{9}{Ti conosco, traditore. Conosco TUTTI i vostri volti, sangue-caldo. Tutti uguali. Tutti bugiardi e assassini. Tutti portatori di morte...}{Ti conosco, traditrice. Conosco TUTTI i vostri volti, sangue-caldo. Tutti uguali. Tutti bugiardi e assassini. Tutti portatori di morte...}{}{}{}{}
 {10}{Ascolta... forse dovresti spiegarmi cosa sta succedendo qui...}{}{5}{}{20}{}
 {11}{Che intendi dire col fatto che conosci TUTTI i nostri volti...?}{}{5}{}{26}{}
 {12}{Tu non sai chi sono. È presuntuoso da parte tua dirlo...}{}{5}{}{90}{re -5, lc1 2}
@@ -55,7 +55,7 @@
 {77}{D'accordo. Mi chiamo @PCNAME@.}{}{5}{}{100}{re +10}
 {78}{Hai ragione. Ti consiglio di ricordartelo e di fare come dico...}{}{5}{}{}{co, fl 80}
 {80}{Conosco le vostre usanze, sangue-caldo. Tutto ciò che capite è la morte...}{Conosco le vostre usanze, sangue-caldo. Tutto ciò che capite è la morte...}{}{}{}{}
-{82}{Le tue parole sono oscure, straniero, come il tuo cuore da sangue-caldo. Vuoi mettere alla prova la mia pazienza...?}{Le tue parole sono oscure, straniero, come il tuo cuore da sangue-caldo. Vuoi mettere alla prova la mia pazienza...?}{}{}{}{}
+{82}{Le tue parole sono oscure, straniero, come il tuo cuore da sangue-caldo. Vuoi mettere alla prova la mia pazienza...?}{Le tue parole sono oscure, straniera, come il tuo cuore da sangue-caldo. Vuoi mettere alla prova la mia pazienza...?}{}{}{}{}
 {83}{No. Ma non capisco perché ce l'abbie con me...}{}{5}{lc1 1}{9}{}
 {84}{Non voglio combattere. Parliamo del prigioniero elfo...}{}{5}{lc1 5}{49}{}
 {85}{No! Ma cosa ti ho fatto? Non siamo tutti uguali!}{}{5}{lc1 7}{60}{}
@@ -68,7 +68,7 @@
 {94}{Ti prego, siamo civili! Quindi gli elfi stavano cacciando i Bedokaan?}{}{5}{lc1 8}{49}{}
 {95}{In che modo gli elfi hanno portato rovina ai Bedokaan?}{}{5}{lc1 10}{67}{}
 {96}{Metto fine alle tue farneticazioni, mostro...}{}{5}{}{}{co, fl 80}
-{100}{[China il capo, rigidamente.] E io sono Kan Kerai, capotribù dei Bedokaan. Cosa ti porta al nostro villaggio, sangue-caldo? Sei venuto in difesa di questo... e-elfo?}{[China il capo, rigidamente.] E io sono Kan Kerai, capotribù dei Bedokaan. Cosa ti porta al nostro villaggio, sangue-caldo? Sei venuto in difesa di questo... e-elfo?}{}{}{}{}
+{100}{[China il capo, rigidamente.] E io sono Kan Kerai, capotribù dei Bedokaan. Cosa ti porta al nostro villaggio, sangue-caldo? Sei venuto in difesa di questo... e-elfo?}{[China il capo, rigidamente.] E io sono Kan Kerai, capotribù dei Bedokaan. Cosa ti porta al nostro villaggio, sangue-caldo? Sei venuta in difesa di questo... e-elfo?}{}{}{}{}
 {101}{Sì. Credo che tu lo stia imprigionando ingiustamente...}{}{5}{}{107}{re -10}
 {102}{Forse. Devo sapere cosa è successo qui...}{}{5}{}{111}{re +5}
 {103}{Parliamo di questo più tardi...}{}{5}{}{}{lf5 1, lc3 1, fl 105}
@@ -81,7 +81,7 @@
 {114}{Sì. Quattro inverni fa, i sangue-caldo sono venuti nelle nostre paludi, hanno piazzato cose di morte, ci hanno sparato con le loro armi e hanno raccolto i corpi dei morti...}{Sì. Quattro inverni fa, i sangue-caldo sono venuti nelle nostre paludi, hanno piazzato cose di morte, ci hanno sparato con le loro armi e hanno raccolto i corpi dei morti...}{}{}{}{}
 {115}{Chi erano questi sangue-caldo? Hai detto che non erano elfi...}{}{5}{ra 1}{118}{}
 {116}{Chi erano questi sangue-caldo? Hai detto che non erano elfi...}{}{5}{ra -1}{123}{}
-{118}{No, non gli elfi. [Ti guarda, poi annusa l'aria davanti a te.] So che non sei stato tu, @PCNAME@, ma erano della tua specie. Ed erano in molti, e cavalcavano strane creature fatte di legno...}{No, non gli elfi. [Ti guarda, poi annusa l'aria davanti a te.] So che non sei stato tu, @PCNAME@, ma erano della tua specie. Ed erano in molti, e cavalcavano strane creature fatte di legno...}{}{}{}{}
+{118}{No, non gli elfi. [Ti guarda, poi annusa l'aria davanti a te.] So che non sei stato tu, @PCNAME@, ma erano della tua specie. Ed erano in molti, e cavalcavano strane creature fatte di legno...}{No, non gli elfi. [Ti guarda, poi annusa l'aria davanti a te.] So che non sei stata tu, @PCNAME@, ma erano della tua specie. Ed erano in molti, e cavalcavano strane creature fatte di legno...}{}{}{}{}
 {119}{Capisco. Uomini sui carri. Da dove venivano?}{}{5}{}{133}{}
 {120}{Cosa hai detto che questi uomini hanno fatto con i corpi della vostra gente?}{}{5}{}{128}{}
 {121}{Parliamone più tardi...}{}{5}{}{}{lf5 1, lc3 2, fl 105}
@@ -175,7 +175,7 @@
 {237}{E l'elfo? Sarà lasciato libero?}{}{5}{}{242}{}
 {242}{Sì. È libero di tornare a casa... assicurati di parlargli prima di te ne vada e digli che può andare. Farò ammenda io stesso e manderò doni agli elfi nella foresta. Hai fatto la pace tra di noi, @PCNAME@...}{Sì. È libero di tornare a casa... assicurati di parlargli prima di te ne vada e digli che può andare. Farò ammenda io stesso e manderò doni agli elfi nella foresta. Hai fatto la pace tra di noi, @PCNAME@...}{}{}{}{gf2146 1, gf2692 1}
 {243}{È stato un piacere rendermi utile...}{}{5}{}{248}{}
-{248}{Dimmi, @PCNAME@. Perché sei venuto in queste terre straniere? Non sei degli elfi dei boschi, né vieni dalle Paludi Tenebrose. Cosa ti spinge da noi?}{Dimmi, @PCNAME@. Perché sei venuto in queste terre straniere? Non sei degli elfi dei boschi, né vieni dalle Paludi Tenebrose. Cosa ti spinge da noi?}{}{}{}{}
+{248}{Dimmi, @PCNAME@. Perché sei venuto in queste terre straniere? Non sei degli elfi dei boschi, né vieni dalle Paludi Tenebrose. Cosa ti spinge da noi?}{Dimmi, @PCNAME@. Perché sei venuta in queste terre straniere? Non sei degli elfi dei boschi, né vieni dalle Paludi Tenebrose. Cosa ti spinge da noi?}{}{}{}{}
 {249}{Mi dispiace Kan Kerai, ma è un fardello che spetta soltanto a me portare...}{}{5}{}{252}{}
 {250}{È una lunga storia... [Racconta a Kan Kerai tutto ciò che è accaduto.]}{}{5}{}{255}{}
 {252}{Certamente. Ognuno deve sognare il proprio sogno. Addio a te, @PCNAME@. Ti auguro fortuna, ovunque tu vada...}{Certamente. Ognuno deve sognare il proprio sogno. Addio a te, @PCNAME@. Ti auguro fortuna, ovunque tu vada...}{}{}{}{}

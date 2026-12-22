@@ -48,7 +48,7 @@
 {131}{Sì, lo stavo facendo, ma non credo che mi piaccia più molto.}{}{5}{}{140}{re+10 }
 {132}{Non ho ancora deciso per chi lavoro. Cosa potete offrirmi in cambio?}{}{5}{}{170}{ }
 {139}{Ha ragione. Me ne vado subito.}{}{5}{}{0}{lf2 0 }
-{140}{Ah! Benvenuto nel club. Sapete, sto iniziando a simpatizzare per voi. [Sospira.] Non posso pagarvi per il vostro aiuto, sapete.}{Ah! Benvenuto nel club. Sapete, sto iniziando a simpatizzare per voi. [Sospira.] Non posso pagarvi per il vostro aiuto, sapete.}{}{}{}{ }
+{140}{Ah! Benvenuto nel club. Sapete, sto iniziando a simpatizzare per voi. [Sospira.] Non posso pagarvi per il vostro aiuto, sapete.}{Ah! Benvenuta nel club. Sapete, sto iniziando a simpatizzare per voi. [Sospira.] Non posso pagarvi per il vostro aiuto, sapete.}{}{}{}{ }
 {141}{Non c'è problema. Voglio aiutarla.}{}{5}{}{160}{gf2584 1, qu1163 2 }
 {142}{Vorrei aiutarla, ma mi farebbe comodo il denaro che ha offerto suo fratello.}{}{5}{}{150}{re-5 }
 {143}{Beh, allora non avrà alcun aiuto da me. Lavoro solo per denaro.}{}{5}{}{180}{re-10 }
@@ -100,7 +100,7 @@
 {264}{Ho recuperato l'atto di proprietà per vostro fratello.}{}{5}{lf1 1, qu1152 4}{0}{lf4 1, re-10, fl 485}
 {265}{È troppo tardi per questo, sgualdrina! Preparati a morire!}{}{5}{}{0}{co }
 {269}{E:}{}{1}{}{0}{ }
-{270}{[Ti sfiora una guancia.] Oh, mi dispiace tanto, ma oggi non ho nulla da darti, mio imbecille amico.}{[Ti sfiora una guancia.] Oh, mi dispiace tanto, ma oggi non ho nulla da darti, mio imbecille amico.}{}{}{}{ }
+{270}{[Ti sfiora una guancia.] Oh, mi dispiace tanto, ma oggi non ho nulla da darti, mio imbecille amico.}{[Ti sfiora una guancia.] Oh, mi dispiace tanto, ma oggi non ho nulla da darti, mia imbecille amica.}{}{}{}{ }
 {271}{E:}{}{1}{}{0}{ }
 {280}{Sì, l'avevo sentito dire... Non so perché. Credo si sia resa conto che ero l'unica persona di cui potesse fidarsi. Forse vorrebbe essere venuta con me... o... [trattiene le lacrime]... o sente che l'ho abbandonata quando aveva bisogno di me... Semplicemente non potevo sopportare di vederle strappare via la vita.}{Sì, l'avevo sentito dire... Non so perché. Credo si sia resa conto che ero l'unica persona di cui potesse fidarsi. Forse vorrebbe essere venuta con me... o... [trattiene le lacrime]... o sente che l'ho abbandonata quando aveva bisogno di me... Semplicemente non potevo sopportare di vederle strappare via la vita.}{}{}{}{ }
 {282}{K:}{}{5}{}{120}{ }

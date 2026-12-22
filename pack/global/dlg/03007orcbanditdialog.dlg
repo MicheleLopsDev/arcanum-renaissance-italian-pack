@@ -1,4 +1,4 @@
-{1}{Fermo, elfo! Se tu vuole vivere, tu dare a noi monete! 200!}{Fermo, elfo! Se tu vuole vivere, tu dare a noi monete! 200!}{}{}{}{ }
+{1}{Fermo, elfo! Se tu vuole vivere, tu dare a noi monete! 200!}{Fermo, elfa! Se tu vuole vivere, tu dare a noi monete! 200!}{}{}{}{ }
 {2}{E se non pagassi?}{}{5}{}{145}{re-10 }
 {3}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$200}{0}{$$-200, fl 140 , lf1 1}
 {4}{Ma io no vuole dare mie monete.}{}{-4}{}{145}{re-10 }
@@ -53,7 +53,7 @@
 {91}{Io andare via adesso.}{}{-4}{}{145}{ }
 {92}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co}
 {93}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co}
-{100}{Fermo, uma... [si ferma per guardarti meglio.] Ah ah! Io pensava tu umano! Ma tu uno di noi! Tu può andare, amico!}{Fermo, uma... [si ferma per guardarti meglio.] Ah ah! Io pensava tu umano! Ma tu uno di noi! Tu può andare, amico!}{}{}{}{ }
+{100}{Fermo, uma... [si ferma per guardarti meglio.] Ah ah! Io pensava tu umano! Ma tu uno di noi! Tu può andare, amico!}{Fermo, uma... [si ferma per guardarti meglio.] Ah ah! Io pensava tu umano! Ma tu una di noi! Tu può andare, amica!}{}{}{}{ }
 {101}{Aspettate... Non approvo tutto questo! Ci state facendo una pessima reputazione!}{}{5}{}{110}{re-10 }
 {102}{Addio.}{}{5}{}{0}{lf1 1 }
 {103}{Otei.}{}{-4}{}{0}{lf1 1 }
@@ -73,7 +73,7 @@
 {132}{Preferirei guardare la vita scorrere via dal vostro ripugnante cadavere!}{}{5}{}{0}{fl 119 ,co}
 {133}{Io uccide te adesso. Va bene?}{}{-4}{}{0}{fl 119 ,co}
 {139}{Pagherai col sangue, allora!}{Pagherai col sangue, allora!}{}{}{}{ }
-{140}{Vattene via di qui, stolto!}{Vattene via di qui, stolto!}{}{}{}{ }
+{140}{Vattene via di qui, stolto!}{Vattene via di qui, stolta!}{}{}{}{ }
 {145}{Dacci le monete o muori!!!}{Dacci le monete o muori!!!}{}{}{}{ }
 {146}{D'accordo, ecco a voi. [Gli consegni le monete.]}{}{5}{$$200}{0}{$$-200, fl 140 lf1 1}
 {147}{Va bene, va bene. [Gli porgi le monete.]}{}{-4}{$$200}{0}{$$-200, fl 140 lf1 1}

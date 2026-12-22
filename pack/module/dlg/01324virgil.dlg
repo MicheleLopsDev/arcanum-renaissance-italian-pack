@@ -71,7 +71,7 @@
 {81}{Ascolta, capisco che tutto questo sembri ridicolo, specialmente essendo tu uno gnomo, ma lasciami almeno accompagnarti giù per la montagna fino alle Tristi Colline. Posso presentarti al mio mentore, l'Anziano Joachim. Può spiegare tutto questo molto meglio di quanto possa fare io. Io stesso sono piuttosto nuovo a questa storia dei Panarii.}{Ascolta, capisco che tutto questo sembri ridicolo, specialmente essendo tu uno gnomo, ma lasciami almeno accompagnarti giù per la montagna fino alle Tristi Colline. Posso presentarti al mio mentore, l'Anziano Joachim. Può spiegare tutto questo molto meglio di quanto possa fare io. Io stesso sono piuttosto nuovo a questa storia dei Panarii.}{}{14}{}{mm1, mm2}
 {82}{"Il mio essere uno gnomo"? Cosa c'è di male nell'essere uno gnomo?}{}{5}{}{84}{}
 {83}{I Panarii? Che cos'è?}{}{5}{}{113}{}
-{84}{Niente, è solo che il Vivente è la reincarnazione di un potente mago elfo... non riesco, ehm, a ricordare il suo nome, ma credo sia inciso laggiù su quell'altare... [Indica verso sud-est.] Avrei pensato che foste un elfo, o forse un mezzelfo...}{Niente, è solo che il Vivente è la reincarnazione di un potente mago elfo... non riesco, ehm, a ricordare il suo nome, ma credo sia inciso laggiù su quell'altare... [Indica verso sud-est.] Avrei pensato che foste un elfo, o forse un mezzelfo...}{}{15}{}{}
+{84}{Niente, è solo che il Vivente è la reincarnazione di un potente mago elfo... non riesco, ehm, a ricordare il suo nome, ma credo sia inciso laggiù su quell'altare... [Indica verso sud-est.] Avrei pensato che foste un elfo, o forse un mezzelfo...}{Niente, è solo che il Vivente è la reincarnazione di un potente mago elfo... non riesco, ehm, a ricordare il suo nome, ma credo sia inciso laggiù su quell'altare... [Indica verso sud-est.] Avrei pensato che foste un'elfa, o forse una mezzelfa...}{}{15}{}{}
 {85}{Come osi paragonarmi a un elfo! Da nano, lo trovo offensivo!}{}{5}{ra2}{160}{}
 {86}{Beh, questo lo dimostra, allora. Non sono questo Vivente che stai cercando.}{}{5}{}{160}{}
 {87}{Chi era questo elfo?}{}{5}{}{170}{}
@@ -109,7 +109,7 @@
 {167}{È semplicemente ridicolo. Ne ho sentito abbastanza...}{}{5}{}{120}{}
 {170}{Vediamo... lui era, eh, il capo del... del... Consiglio degli elfi durante l'Era delle Leggende, o almeno credo si chiamasse così. Era l'essere più grande mai esistito, a sentire l'Anziano Joachim.}{Vediamo... lui era, eh, il capo del... del... Consiglio degli elfi durante l'Era delle Leggende, o almeno credo si chiamasse così. Era l'essere più grande mai esistito, a sentire l'Anziano Joachim.}{}{26}{}{}
 {171}{Sembra che tu non sia convinto. Che ne pensi?}{}{5}{}{175}{}
-{175}{Dopo quello che ho appena visto, non so più a cosa credere. Credimi, non sono uno stinco di santo, amico. Una settimana fa mi sarei fatto una bella risata su tutta questa faccenda. Ma adesso non lo so più...}{Dopo quello che ho appena visto, non so più a cosa credere. Credimi, non sono uno stinco di santo, amico. Una settimana fa mi sarei fatto una bella risata su tutta questa faccenda. Ma adesso non lo so più...}{}{27}{}{}
+{175}{Dopo quello che ho appena visto, non so più a cosa credere. Credimi, non sono uno stinco di santo, amico. Una settimana fa mi sarei fatto una bella risata su tutta questa faccenda. Ma adesso non lo so più...}{Dopo quello che ho appena visto, non so più a cosa credere. Credimi, non sono uno stinco di santo, amica. Una settimana fa mi sarei fatto una bella risata su tutta questa faccenda. Ma adesso non lo so più...}{}{27}{}{}
 {176}{Immagino che non possa far male parlare con questo "Joachim" di cui hai parlato.}{}{5}{}{0}{jo 0 74}
 {177}{Beh, non credo a una sola parola di tutto questo. Buona giornata.}{}{5}{}{120}{}
 {180}{[Virgil ti lancia un'occhiata astuta.] Senti, SIGNORE. Sarò anche nuovo ai Panarii, ma questo non significa che stamattina sia stata la mia prima alba, siamo intesi? Vedo che sei confuso su tutto questo quanto lo sono io, e non apprezzo essere preso in giro. Se continui così, ti dirò dove puoi ficcare quella sciocchezza dell'Essere Vivente. Uh, signore...}{[Virgil ti lancia un'occhiata astuta.] Senti, SIGNORA. Sarò anche nuovo ai Panarii, ma questo non significa che stamattina sia stata la mia prima alba, siamo intesi? Vedo che sei confusa su tutto questo quanto lo sono io, e non apprezzo essere preso in giro. Se continui così, ti dirò dove puoi ficcare quella sciocchezza dell'Essere Vivente. Uh, signora...}{}{28}{}{ru2126}
@@ -127,7 +127,7 @@
 {192}{Mi congratulo per la tua recente conversione. Me ne vado.}{}{5}{ra 7}{105}{}
 {193}{Mi congratulo per la tua recente conversione. Me ne vado.}{}{5}{ra 8}{109}{}
 {194}{Ascolta, dimmi chiaramente e senza mezzi termini che cosa sta succedendo qui.}{}{5}{}{24}{}
-{200}{Sei tornato per distruggere il male, o uh, in realtà, credo ci sia qualcuno che sei destinato a combattere.}{Sei tornato per distruggere il male, o uh, in realtà, credo ci sia qualcuno che sei destinato a combattere.}{}{30}{}{}
+{200}{Sei tornato per distruggere il male, o uh, in realtà, credo ci sia qualcuno che sei destinato a combattere.}{Sei tornata per distruggere il male, o uh, in realtà, credo ci sia qualcuno che sei destinata a combattere.}{}{30}{}{}
 {201}{Chi dovrei combattere?}{}{5}{}{217}{}
 {202}{Sei piuttosto inutile come fonte di informazioni.}{}{5}{}{205}{}
 {203}{Ne ho abbastanza di questa follia. Me ne vado.}{}{5}{}{120}{}
@@ -146,7 +146,7 @@
 {221}{Cosa?}{}{-4}{}{222}{}
 {222}{VOI SIETE LA REINCARNAZIONE DI... EHM... BEH, non sono esattamente sicuro di chi fosse, ma, ehm... SIETE QUI PER SALVARCI.}{VOI SIETE LA REINCARNAZIONE DI... EHM... BEH, non sono esattamente sicuro di chi fosse, ma, ehm... SIETE QUI PER SALVARCI.}{}{36}{}{}
 {223}{Chi? Salva te?}{}{-4}{}{225}{}
-{225}{SÌ! SIETE RINATO! SIETE UN POTENTE ELFO! VOI, ehm... oh, dannazione! È ridicolo! Perché gli dèi hanno restituito il vostro spirito in questo guscio difettoso? Se solo non fossi così nuovo alla religione dei Panarii... Seguitemi, idiota, cioè, oh Vivente... devo portarvi giù dalla montagna fino a Tristi Colline per incontrare l'Anziano Joachim. Lui saprà cosa fare di voi.}{SÌ! SIETE RINATO! SIETE UN POTENTE ELFO! VOI, ehm... oh, dannazione! È ridicolo! Perché gli dèi hanno restituito il vostro spirito in questo guscio difettoso? Se solo non fossi così nuovo alla religione dei Panarii... Seguitemi, idiota, cioè, oh Vivente... devo portarvi giù dalla montagna fino a Tristi Colline per incontrare l'Anziano Joachim. Lui saprà cosa fare di voi.}{}{37}{}{mm1, mm2}
+{225}{SÌ! SIETE RINATO! SIETE UN POTENTE ELFO! VOI, ehm... oh, dannazione! È ridicolo! Perché gli dèi hanno restituito il vostro spirito in questo guscio difettoso? Se solo non fossi così nuovo alla religione dei Panarii... Seguitemi, idiota, cioè, oh Vivente... devo portarvi giù dalla montagna fino a Tristi Colline per incontrare l'Anziano Joachim. Lui saprà cosa fare di voi.}{SÌ! SIETE RINATA! SIETE UNA POTENTE ELFA! VOI, ehm... oh, dannazione! È ridicolo! Perché gli dèi hanno restituito il vostro spirito in questo guscio difettoso? Se solo non fossi così nuovo alla religione dei Panarii... Seguitemi, idiota, cioè, oh Vivente... devo portarvi giù dalla montagna fino a Tristi Colline per incontrare l'Anziano Joachim. Lui saprà cosa fare di voi.}{}{37}{}{mm1, mm2}
 {226}{Otei.}{}{-4}{}{0}{jo 0 74}
 {227}{Io no scemo. Tu serio. Ti spacco.}{}{-4}{}{228}{}
 {228}{Chiedo scusa per l'offesa, o Vivente [alza gli occhi al cielo.] Per favore, accompagnami alle Tristi Colline.}{Chiedo scusa per l'offesa, o Vivente [alza gli occhi al cielo.] Per favore, accompagnami alle Tristi Colline.}{}{38}{}{}
@@ -278,7 +278,7 @@
 {516}{[Indietro]}{}{1}{}{385}{}
 {518}{Sono pronto a partire quando lo sei tu...}{Sono pronto a partire quando lo sei tu...}{}{52}{}{}
 {519}{E:}{}{1}{}{0}{}
-{521}{Non mi va di lasciarti solo, ma aspetterò qui finché non tornerai.}{Non mi va di lasciarti solo, ma aspetterò qui finché non tornerai.}{}{53}{}{}
+{521}{Non mi va di lasciarti solo, ma aspetterò qui finché non tornerai.}{Non mi va di lasciarti sola, ma aspetterò qui finché non tornerai.}{}{53}{}{}
 {522}{E:}{}{1}{}{0}{}
 {524}{No! Posso aiutare! Tu devi...! [Ha un'aria irritata per un istante, poi si rassegna.] Capisco... io... beh, aspetterò qui, meditando sulle sacre scritture finché non tornerai.}{No! Posso aiutare! Tu devi...! [Ha un'aria irritata per un istante, poi si rassegna.] Capisco... io... beh, aspetterò qui, meditando sulle sacre scritture finché non tornerai.}{}{54}{}{lf31 1}
 {525}{E:}{}{1}{}{0}{}

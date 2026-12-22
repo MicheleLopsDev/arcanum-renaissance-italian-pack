@@ -70,7 +70,7 @@
 {71}{La vostra insolenza mi offende! Sparite, cretino.}{La vostra insolenza mi offende! Sparite, sgualdrina.}{}{}{}{}
 {72}{Sia così.}{}{5}{}{0}{}
 {73}{Come posso rimediare al mio passo falso?}{}{5}{}{37}{}
-{74}{Non intendo parlare di tecnologia con uno come voi! Sparite, forestiero!}{Non intendo parlare di tecnologia con uno come voi! Sparite, forestiero!}{}{}{}{}
+{74}{Non intendo parlare di tecnologia con uno come voi! Sparite, forestiero!}{Non intendo parlare di tecnologia con una come voi! Sparite, forestiera!}{}{}{}{}
 {75}{Come posso rimediare al mio passo falso?}{}{5}{}{37}{}
 {76}{Ne avete parlato per primo, maestà.}{}{5}{ch 15}{32}{re +10}
 {77}{Sia così.}{}{5}{}{0}{}
@@ -85,11 +85,11 @@
 {86}{Che cos'è meno di niente?}{}{5}{ch 15 }{32}{}
 {87}{Che cos'è meno di niente?}{}{5}{ch -14}{71}{re -10 }
 {88}{E:}{}{5}{}{0}{}
-{89}{Vi dobbiamo dei ringraziamenti, amico. La nostra economia mostra segni di ripresa da quando Xavier Silonus è arrivato da Tulla.}{Vi dobbiamo dei ringraziamenti, amico. La nostra economia mostra segni di ripresa da quando Xavier Silonus è arrivato da Tulla.}{}{}{}{}
+{89}{Vi dobbiamo dei ringraziamenti, amico. La nostra economia mostra segni di ripresa da quando Xavier Silonus è arrivato da Tulla.}{Vi dobbiamo dei ringraziamenti, amica. La nostra economia mostra segni di ripresa da quando Xavier Silonus è arrivato da Tulla.}{}{}{}{}
 {90}{Non c'è di che.}{}{5}{}{91}{}
 {91}{Considerate le arti magiche di Xavier a vostra disposizione; sarò io a pagare il compenso.}{Considerate le arti magiche di Xavier a vostra disposizione; sarò io a pagare il compenso.}{}{}{}{}
 {92}{Grazie.}{}{5}{}{0}{}
-{93}{Ah! Ecco che fa ritorno lo straniero!}{Ah! Ecco che fa ritorno lo straniero!}{}{}{}{}
+{93}{Ah! Ecco che fa ritorno lo straniero!}{Ah! Ecco che fa ritorno la straniera!}{}{}{}{}
 {94}{Q:1000}{}{1}{}{1}{}
 {95}{Vostro fratello vi manda i suoi saluti.}{}{5}{gf2282 1}{330}{}
 {108}{Scusatemi.}{}{5}{}{0}{}
@@ -146,18 +146,18 @@
 {162}{E:}{}{5}{}{0}{}
 {163}{Via di qui, voi e le vostre empie mostruosità!}{Via di qui, voi e le vostre empie mostruosità!}{}{}{}{}
 {164}{I contadini dovrebbero sorvegliare meglio le loro pecore.}{I contadini dovrebbero sorvegliare meglio le loro pecore.}{}{}{}{}
-{165}{Portate i vostri trucchetti da strapazzo altrove, mago.}{Portate i vostri trucchetti da strapazzo altrove, mago.}{}{}{}{}
+{165}{Portate i vostri trucchetti da strapazzo altrove, mago.}{Portate i vostri trucchetti da strapazzo altrove, maga.}{}{}{}{}
 {166}{Come osate rivolgervi al re in un simile stato!}{Come osate rivolgervi al re in un simile stato!}{}{}{}{}
 {167}{Come osate voltare le spalle al re!}{Come osate voltare le spalle al re!}{}{}{}{}
 {168}{Molte grazie per il vostro aiuto.}{Molte grazie per il vostro aiuto.}{}{}{}{}
-{169}{È un piacere vedervi, amico.}{È un piacere vedervi, amico.}{}{}{}{}
+{169}{È un piacere vedervi, amico.}{È un piacere vedervi, amica.}{}{}{}{}
 {170}{Beh, può anche darsi, ma avrei bisogno di qualcuno della vostra... natura per aiutarmi adesso.}{Beh, può anche darsi, ma avrei bisogno di qualcuno della vostra... natura per aiutarmi adesso.}{}{}{}{}
 {171}{Al vostro servizio, Vostra Maestà.}{}{5}{}{37}{}
 {172}{E:}{}{5}{}{0}{}
 {173}{Guardie!!}{Guardie!!}{}{}{}{}
 {174}{Uscite di qui prima che chiami le mie guardie.}{Uscite di qui prima che chiami le mie guardie.}{}{}{}{}
 {175}{Come osate attaccare i miei sudditi! Guardie!}{Come osate attaccare i miei sudditi! Guardie!}{}{}{}{}
-{176}{Cane bugiardo! Guardie!}{Cane bugiardo! Guardie!}{}{}{}{}
+{176}{Cane bugiardo! Guardie!}{Cane bugiarda! Guardie!}{}{}{}{}
 {177}{Fate presto, vi prego, sono ansioso di risolvere questa faccenda.}{Fate presto, vi prego, sono ansioso di risolvere questa faccenda.}{}{}{}{}
 {178}{E:}{}{5}{}{0}{}
 {179}{Fate presto, vi prego, sono ansioso di risolvere questa faccenda.}{Fate presto, vi prego, sono ansioso di risolvere questa faccenda.}{}{}{}{}
@@ -200,7 +200,7 @@
 {217}{Che cosa porta uno straniero nelle mie stanze?}{Ah, una fanciulla giunta da oltre le mura cittadine. Che cosa posso fare per voi, mia signora?}{}{}{}{}
 {218}{uhhh...}{}{1}{}{220}{}
 {219}{ciao.}{}{1}{}{0}{}
-{220}{Mio stolto amico, potrei avere un incarico per uno che possiede le vostre limitate capacità.}{Mio stolto amico, potrei avere un incarico per uno che possiede le vostre limitate capacità.}{}{}{}{}
+{220}{Mio stolto amico, potrei avere un incarico per uno che possiede le vostre limitate capacità.}{Mia stolta amica, potrei avere un incarico per uno che possiede le vostre limitate capacità.}{}{}{}{}
 {221}{Eh?}{}{1}{}{223}{}
 {222}{Buon... giorno?}{}{1}{}{0}{}
 {223}{Sì, capisco. Lavorate dunque per me?}{Sì, capisco. Lavorate dunque per me?}{}{}{}{}
@@ -210,7 +210,7 @@
 {227}{Dove radice?}{}{1}{}{0}{qu1000 2, mm 3, fl 229}
 {228}{No, signora.}{}{1}{}{0}{}
 {229}{Ecco, ho segnato la vostra mappa. Addio.}{Ecco, ho segnato la vostra mappa. Addio.}{}{}{}{}
-{230}{Ah, l'idiota è tornato!}{Ah, l'idiota è tornato!}{}{}{}{}
+{230}{Ah, l'idiota è tornato!}{Ah, l'idiota è tornata!}{}{}{}{}
 {231}{D'oh.}{}{1}{qu 1000 0}{220}{}
 {232}{D'oh.}{}{1}{qu 1000 1}{223}{}
 {233}{Umpf.}{}{1}{qu 1000 2}{0}{fl 243}
@@ -222,7 +222,7 @@
 {239}{Ecco tasse.}{}{1}{in 5601}{0}{qu 1000 4, in 5601, fl 241}
 {240}{L'ho dimenticato.}{}{1}{}{0}{}
 {241}{Ecco 100 monete per il disturbo. Addio.}{Ecco 100 monete per il disturbo. Addio.}{}{}{}{}
-{242}{Zotico stupido! Fuori di qui.}{Zotico stupido! Fuori di qui.}{}{}{}{}
+{242}{Zotico stupido! Fuori di qui.}{Zotica stupida! Fuori di qui.}{}{}{}{}
 {243}{Non ho più tempo per le vostre idiozie. Addio.}{Non ho più tempo per le vostre idiozie. Addio.}{}{}{}{}
 {244}{Come osa una persona della vostra... della vostra risma rivolgersi a un mio pari.}{Come osa una persona della vostra... della vostra risma rivolgersi a un mio pari.}{}{}{}{}
 {245}{Chiedo perdono, desidero soltanto servire.}{}{5}{}{248}{}
@@ -249,7 +249,7 @@
 {271}{Altro, Vostra Maestà?}{}{5}{}{410}{}
 {272}{100 monete! Per chi mi avete preso?}{}{5}{}{0}{fl 188, co}
 {273}{A:}{}{5}{}{0}{}
-{274}{Va bene, contadino. Sbrigatevi.}{Va bene, contadino. Sbrigatevi.}{}{}{}{}
+{274}{Va bene, contadino. Sbrigatevi.}{Va bene, contadina. Sbrigatevi.}{}{}{}{}
 {275}{E:}{}{5}{}{0}{}
 {276}{Non per gente come voi. Sparite prima che faccia cacciare via dalle guardie.}{Non per gente come voi. Sparite prima che faccia cacciare via dalle guardie.}{}{}{}{}
 {277}{Mi trascineranno via dal vostro cadavere senza vita, sciocco.}{}{5}{}{0}{fl 173, co}
@@ -258,7 +258,7 @@
 {280}{Che cos'è successo alle vostre terre?}{}{5}{}{11}{}
 {281}{Potrei esservi utile?}{}{5}{}{37}{}
 {282}{E:}{}{5}{}{0}{}
-{283}{Splendido! Siete tornato!}{Splendido! Siete tornato!}{}{}{}{}
+{283}{Splendido! Siete tornato!}{Splendido! Siete tornata!}{}{}{}{}
 {284}{Q:1000}{}{5}{}{0}{}
 {285}{Pare che non abbiate il denaro per le tasse. Un errore in buona fede, ne sono certo.}{Pare che non abbiate il denaro per le tasse. Un errore in buona fede, ne sono certo.}{}{}{}{}
 {286}{Com'è potuto accadere? Tornerò.}{}{5}{}{0}{}

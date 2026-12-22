@@ -37,7 +37,7 @@
 {46}{No, voglio dire... ascolta, idiota, sai mantenere un segreto?}{No, voglio dire... ascolta, sciocca ragazza, sai mantenere un segreto?}{}{}{}{ }
 {47}{Io tiene segreti bene. Chi sei tu?}{}{-4}{}{40}{ }
 {48}{Io no tonto. Tu tonta. E brutta.}{}{-4}{}{0}{fl 25}
-{50}{[Funge il naso all'insù con quanto più disprezzo riesca a raccogliere.] Avrei dovuto aspettarmelo dalla vostra specie, lavoratore. Siete probabilmente un agitatore sindacale, non è vero? Per favore, lasciate la mia casa prima che sia costretta a chiamare la polizia.}{[Funge il naso all'insù con quanto più disprezzo riesca a raccogliere.] Avrei dovuto aspettarmelo dalla vostra specie, lavoratore. Siete probabilmente un agitatore sindacale, non è vero? Per favore, lasciate la mia casa prima che sia costretta a chiamare la polizia.}{}{}{}{ }
+{50}{[Funge il naso all'insù con quanto più disprezzo riesca a raccogliere.] Avrei dovuto aspettarmelo dalla vostra specie, lavoratore. Siete probabilmente un agitatore sindacale, non è vero? Per favore, lasciate la mia casa prima che sia costretta a chiamare la polizia.}{[Funge il naso all'insù con quanto più disprezzo riesca a raccogliere.] Avrei dovuto aspettarmelo dalla vostra specie, lavoratrice. Siete probabilmente un agitatore sindacale, non è vero? Per favore, lasciate la mia casa prima che sia costretta a chiamare la polizia.}{}{}{}{ }
 {51}{Va bene, me ne vado, snob.}{}{5}{}{-29}{ }
 {52}{Non credo sia ancora il momento di andarmene.}{}{5}{}{-18}{ }
 {54}{Polizia! Polizia!}{Polizia! Polizia!}{}{}{}{ }
@@ -163,7 +163,7 @@
 {222}{Va bene.}{}{-4}{}{227}{in5626 }
 {223}{Siete pazza, e non riceverete nulla da me!}{}{5}{}{55}{ }
 {224}{Tu stupida donna. Io tengo pietra.}{}{-4}{}{55}{ }
-{227}{Non siete così ottuso come sembrate. Ecco il vostro denaro, ora uscite da casa mia.}{Non siete così ottuso come sembrate. Ecco il vostro denaro, ora uscite da casa mia.}{}{}{}{$$200, qu1062 4 }
+{227}{Non siete così ottuso come sembrate. Ecco il vostro denaro, ora uscite da casa mia.}{Non siete così ottusa come sembrate. Ecco il vostro denaro, ora uscite da casa mia.}{}{}{}{$$200, qu1062 4 }
 {228}{È stato un piacere. Buona giornata.}{}{5}{}{0}{ }
 {229}{E:}{}{-4}{}{0}{ }
 {235}{Per favore, tornate presto col mio tesoro, non vedo l'ora di vedere la faccia della signora Willoughsby diventare verde dall'invidia!}{Per favore, tornate presto col mio tesoro, non vedo l'ora di vedere la faccia della signora Willoughsby diventare verde dall'invidia!}{}{}{}{ }
@@ -223,7 +223,7 @@
 {320}{[Arrossisce.] Oh, vi prego di perdonarmi, buon signore. Non avevo compreso... uhm... il vostro rango, vi ho scambiato per uno delle classi inferiori.}{[Arrossisce.] Oh, vi prego di perdonarmi, buona signora. Non avevo compreso... uhm... il vostro rango, vi ho scambiata per una delle classi inferiori.}{}{}{}{ }
 {321}{Non preoccupatevi. Mi stavate offrendo un lavoro?}{}{5}{}{310}{ }
 {322}{Stammi a sentire, grottesca megera. Non voglio saperne delle tue sciocchezze.}{}{5}{}{283}{re -10 }
-{330}{Oh, cielo. Non mi ero resa conto che foste un imbecille. Beh, forse potreste comunque aiutare.}{Oh, cielo. Non mi ero resa conto che foste un imbecille. Beh, forse potreste comunque aiutare.}{}{}{}{ }
+{330}{Oh, cielo. Non mi ero resa conto che foste un imbecille. Beh, forse potreste comunque aiutare.}{Oh, cielo. Non mi ero resa conto che foste un'imbecille. Beh, forse potreste comunque aiutare.}{}{}{}{ }
 {331}{Io aiuta! Io aiuta!}{}{-4}{}{310}{ }
 {332}{Io no imbecille. Tu imbecille.}{}{-4}{}{283}{re-10 }
 {340}{[Vi guarda, forse un po' nervosamente.] Naturalmente, le mie scuse. Dimentico me stessa... le buone maniere sono ciò che ci separa dalle bestie dei campi, non è vero?}{[Vi guarda, forse un po' nervosamente.] Naturalmente, le mie scuse. Dimentico me stessa... le buone maniere sono ciò che ci separa dalle bestie dei campi, non è vero?}{}{}{}{ }

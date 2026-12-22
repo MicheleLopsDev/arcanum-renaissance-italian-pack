@@ -103,7 +103,7 @@
 {104}{Non sono il solo... Quel bruto pomposo non gode della stima di molti. [guardandosi intorno circospetto] Naturalmente, non lo avete saputo da me...}{Non sono il solo... Quel bruto pomposo non gode della stima di molti. [guardandosi intorno circospetto] Naturalmente, non lo avete saputo da me...}{}{}{}{lf3 1}
 {105}{K:}{}{1}{}{69}{}
 {106}{E:}{}{1}{}{0}{}
-{107}{Salve, cittadino!}{Salve, cittadino!}{}{}{}{}
+{107}{Salve, cittadino!}{Salve, cittadina!}{}{}{}{}
 {108}{Buongiorno, signore. Posso porvi qualche domanda?}{}{5}{re 41, lf1 0}{117}{}
 {109}{Salute, signore. Posso farvi qualche domanda?}{}{5}{re 41, lf1 1}{144}{}
 {110}{Ehm... Potrei farvi qualche domanda, "signore"?}{}{5}{re -40, lf1 0}{117}{}
@@ -113,7 +113,7 @@
 {114}{Uh... Io chiede cosa?}{}{-4}{re -40, lf1 0}{117}{}
 {115}{Uh... Io chiede ancora quacosa?}{}{-4}{re -40, lf1 1}{144}{}
 {116}{E:}{}{1}{}{0}{}
-{117}{Farò del mio meglio per esservi d'aiuto, straniero.}{Farò del mio meglio per esservi d'aiuto, straniero.}{}{}{}{lf1 1}
+{117}{Farò del mio meglio per esservi d'aiuto, straniero.}{Farò del mio meglio per esservi d'aiuto, straniera.}{}{}{}{lf1 1}
 {118}{T:1, 2, 3, 7}{}{1}{}{131}{}
 {119}{Potete indicarmi la casa di Victor Misk?}{}{5}{ss2, ss-13, lf4 0}{158}{}
 {120}{Io cerca casa Misk?}{}{-4}{ss2, ss-13, lf4 0}{158}{}
@@ -186,7 +186,7 @@
 {192}{Posso farvi una domanda?}{}{5}{lf1 1}{33}{}
 {193}{Puoi morire di una morte lenta e straziante, porco borghese!}{}{5}{}{0}{re-10, fl 210}
 {199}{Ho cambiato idea. Arrivederci.}{}{5}{}{0}{}
-{200}{Oh, un idiota. Che cosa volete?}{Oh, un idiota. Che cosa volete?}{}{}{}{lf1 1}
+{200}{Oh, un idiota. Che cosa volete?}{Oh, un'idiota. Che cosa volete?}{}{}{}{lf1 1}
 {201}{T:1, 2, 3, 7}{}{1}{}{22}{}
 {202}{Dove sta quel omo più esperto schiva?}{}{-4}{tr1 1, tr1 -1, ru-2178}{161}{}
 {203}{Dove sta quel omo più esperto di muschia, ehm mischia, ehm, mena forte?}{}{-4}{tr2 1, tr2 -1, ru-2179}{165}{}

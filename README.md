@@ -26,9 +26,9 @@ Altri crediti:
 
 ## Installazione
 
-1. Scarica `arcanum-it-1.0.2.zip` dalla pagina [Releases](../../releases) e confronta lo SHA-256 con quello pubblicato.
+1. Scarica `arcanum-it-1.0.3.zip` dalla pagina [Releases](../../releases) e confronta lo SHA-256 con quello pubblicato.
 2. Copia lo ZIP, senza estrarlo, in `modern-ui/language-packs/` dentro la cartella del gioco.
-3. Nel launcher apri **Languages**, trova lo ZIP con le frecce, scegli **Import** e seleziona l'italiano.
+3. Nel launcher apri **Languages** (dalla 2.6.5: **Game language**, poi **Manage languages…**), trova lo ZIP con le frecce, scegli **Import** e seleziona l'italiano.
 
 Scegliendo **Disabled** si torna ai testi inglesi. Le voci restano in lingua originale.
 
@@ -40,7 +40,8 @@ Scegliendo **Disabled** si torna ai testi inglesi. Le voci restano in lingua ori
 
 ## Limiti noti
 
-- In circa 2.150 battute dei personaggi non giocanti il testo per una protagonista femminile è uguale a quello maschile. In circa 600 di queste compare una parola al maschile, come "amico".
+- Dalla 1.0.3 i personaggi si rivolgono al femminile a una protagonista donna in 1.259 battute che prima erano al maschile. Può restare qualche caso isolato: le segnalazioni sono benvenute.
+- Le razze che il gioco riserva ai soli uomini (nani, gnomi, halfling e mezzogre) restano al maschile.
 - Il filtro testuale `text_filter_sleep.mes` non è tradotto e resta quello del gioco.
 - Le voci non sono doppiate.
 

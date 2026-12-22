@@ -571,7 +571,7 @@
 {572}{Capisco il tuo punto di vista. Posso prenotare un passaggio con te?}{}{5}{}{27}{}
 {573}{E:}{}{1}{}{0}{}
 {574}{Sì... Io salire su barca?}{}{-4}{}{608}{}
-{575}{Vedo che sei uno che apprezza le cose raffinate che la vita ha da offrire...}{Vedo che sei uno che apprezza le cose raffinate che la vita ha da offrire...}{}{}{}{}
+{575}{Vedo che sei uno che apprezza le cose raffinate che la vita ha da offrire...}{Vedo che sei una che apprezza le cose raffinate che la vita ha da offrire...}{}{}{}{}
 {576}{Proprio così... Posso prenotare un passaggio a bordo della tua nave?}{}{5}{}{27}{}
 {577}{E:}{}{1}{}{0}{}
 {578}{Ashbury... È un posto piuttosto tranquillo. Probabilmente il luogo più interessante dell'intera zona è il castello infestato.}{Ashbury... È un posto piuttosto tranquillo. Probabilmente il luogo più interessante dell'intera zona è il castello infestato.}{}{}{}{}
@@ -643,7 +643,7 @@
 {644}{Se non puoi permetterti la tariffa, beh, allora io non posso permettermi di portarti. Torna quando avrai le monete... Stammi bene.}{Se non puoi permetterti la tariffa, beh, allora io non posso permettermi di portarti. Torna quando avrai le monete... Stammi bene.}{}{}{}{}
 {645}{io pagare io pagare!}{}{-4}{}{608}{}
 {646}{E:}{}{1}{}{0}{}
-{647}{Dovete essere proprio svitato! Beh... provate a cercare ad Ashbury. Magari troverete un altro matto quanto voi. Argh... E adesso smettetela di farmi perdere tempo!}{Dovete essere proprio svitato! Beh... provate a cercare ad Ashbury. Magari troverete un altro matto quanto voi. Argh... E adesso smettetela di farmi perdere tempo!}{}{}{}{}
+{647}{Dovete essere proprio svitato! Beh... provate a cercare ad Ashbury. Magari troverete un altro matto quanto voi. Argh... E adesso smettetela di farmi perdere tempo!}{Dovete essere proprio svitata! Beh... provate a cercare ad Ashbury. Magari troverete un altro matto quanto voi. Argh... E adesso smettetela di farmi perdere tempo!}{}{}{}{}
 {648}{Posso avere un passaggio per Ashbury?}{}{5}{}{520}{}
 {649}{Uh... Tu porta me Ashb'ry?}{}{-4}{}{651}{}
 {650}{E:}{}{1}{}{0}{}
@@ -701,7 +701,7 @@
 {702}{E:}{}{1}{}{0}{}
 {703}{Eccola lì. [Indica un punto sulla tua mappa.]}{Eccola lì. [Indica un punto sulla tua mappa.]}{}{}{}{mm 3}
 {704}{E:}{}{1}{}{0}{}
-{705}{Argh... La marea è propizia. Sei pronto a salpare?}{Argh... La marea è propizia. Sei pronto a salpare?}{}{}{}{}
+{705}{Argh... La marea è propizia. Sei pronto a salpare?}{Argh... La marea è propizia. Sei pronta a salpare?}{}{}{}{}
 {706}{Sì, sono pronto.}{}{5}{lf6 1}{-26}{}
 {707}{Sì, sono pronto.}{}{5}{lf15 1}{-22}{}
 {708}{Uh... Sì. Noi va ora.}{}{-4}{lf6 1}{-26}{}

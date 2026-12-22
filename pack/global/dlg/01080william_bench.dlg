@@ -9,7 +9,7 @@
 {9}{Io adesso andare via.}{}{-4}{}{0}{}
 {12}{Sono William Bench, esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{Sono William Bench, esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{}{}{}{}
 {13}{Sono @PCNAME@. Piacere. Posso parlarvi...?}{}{5}{}{22}{}
-{17}{Sono William Bench, mio semplice amico! Esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{Sono William Bench, mio semplice amico! Esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{}{}{}{}
+{17}{Sono William Bench, mio semplice amico! Esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{Sono William Bench, mia semplice amica! Esploratore e naturalista, e capo di questa brigata che vedete qui. E voi chi sareste?}{}{}{}{}
 {18}{Io @PCNAME@! Io fare domanda a te?}{}{-4}{}{22}{}
 {22}{Certamente...}{Certamente...}{}{}{}{}
 {23}{Che cosa ci fate qui...?}{}{5}{}{32}{}
@@ -24,19 +24,19 @@
 {40}{Nessuno che io possa vedere. Vi lascio...}{}{5}{}{0}{gf1071 1}
 {41}{Tu non deve stare qui...}{}{-4}{}{44}{}
 {42}{Io adesso andare via.}{}{-4}{}{0}{gf1071 1}
-{44}{Non vedo alcun problema qui, straniero. Anzi, credo che dovrò chiedervi di andarvene... questa è proprietà privata e state violando la proprietà. [Fa un cenno ad alcuni dei suoi scagnozzi, che vi squadrano con sospetto.]}{Non vedo alcun problema qui, straniero. Anzi, credo che dovrò chiedervi di andarvene... questa è proprietà privata e state violando la proprietà. [Fa un cenno ad alcuni dei suoi scagnozzi, che vi squadrano con sospetto.]}{}{}{}{}
+{44}{Non vedo alcun problema qui, straniero. Anzi, credo che dovrò chiedervi di andarvene... questa è proprietà privata e state violando la proprietà. [Fa un cenno ad alcuni dei suoi scagnozzi, che vi squadrano con sospetto.]}{Non vedo alcun problema qui, straniera. Anzi, credo che dovrò chiedervi di andarvene... questa è proprietà privata e state violando la proprietà. [Fa un cenno ad alcuni dei suoi scagnozzi, che vi squadrano con sospetto.]}{}{}{}{}
 {45}{Credo che riuscirò a persuadervi del contrario...}{}{5}{ps 8}{61}{}
 {46}{Credo che riuscirò a persuadervi del contrario...}{}{5}{ps -7}{52}{}
 {47}{Questa è terra sacra agli elfi. La vostra presenza qui è uno scempio.}{}{5}{}{175}{}
 {48}{Ha senz'altro ragione. La lascio al suo lavoro...}{}{5}{}{0}{gf1071 1}
 {49}{Questa terra speciale di elfi! Tu via!}{}{-4}{}{175}{}
 {50}{Ciao-ciao!}{}{-4}{}{0}{gf1071 1}
-{52}{Non credo proprio, amico. Faresti meglio a trovare qualcun altro da scocciare. Ho del lavoro da fare e mi stai intralciando...}{Non credo proprio, amico. Faresti meglio a trovare qualcun altro da scocciare. Ho del lavoro da fare e mi stai intralciando...}{}{}{}{}
+{52}{Non credo proprio, amico. Faresti meglio a trovare qualcun altro da scocciare. Ho del lavoro da fare e mi stai intralciando...}{Non credo proprio, amica. Faresti meglio a trovare qualcun altro da scocciare. Ho del lavoro da fare e mi stai intralciando...}{}{}{}{}
 {53}{Questa è terra sacra agli elfi. La vostra presenza qui è uno scempio.}{}{5}{}{175}{}
 {54}{Ha senz'altro ragione. La lascio al suo lavoro...}{}{5}{}{0}{}
 {56}{[Ride fragorosamente.] Intendi Gilbert Bates? È morto... o non l'avevi sentito? Non credo che il signor Gilbert Bates abbia molto interesse per queste cose, di questi tempi...}{[Ride fragorosamente.] Intendi Gilbert Bates? È morto... o non l'avevi sentito? Non credo che il signor Gilbert Bates abbia molto interesse per queste cose, di questi tempi...}{}{}{}{}
 {57}{Lasciate stare. Questa è terra santa elfica, e ve ne andrete...}{}{5}{}{175}{}
-{61}{Davvero? Senti, amico. Io sono qui per fare un lavoro... William Bench è un uomo di parola e la Torringsdale si aspetta un rapporto sulla sua scrivania entro una settimana. Non credo ci sia molto che tu possa dire per dissuadermi dal fare ciò per cui sono qui...}{Davvero? Senti, amico. Io sono qui per fare un lavoro... William Bench è un uomo di parola e la Torringsdale si aspetta un rapporto sulla sua scrivania entro una settimana. Non credo ci sia molto che tu possa dire per dissuadermi dal fare ciò per cui sono qui...}{}{}{}{}
+{61}{Davvero? Senti, amico. Io sono qui per fare un lavoro... William Bench è un uomo di parola e la Torringsdale si aspetta un rapporto sulla sua scrivania entro una settimana. Non credo ci sia molto che tu possa dire per dissuadermi dal fare ciò per cui sono qui...}{Davvero? Senti, amica. Io sono qui per fare un lavoro... William Bench è un uomo di parola e la Torringsdale si aspetta un rapporto sulla sua scrivania entro una settimana. Non credo ci sia molto che tu possa dire per dissuadermi dal fare ciò per cui sono qui...}{}{}{}{}
 {62}{Ehm... potrebbe pensarla diversamente se sapesse chi rappresento...}{}{5}{}{67}{lc1 0}
 {63}{Questi alberi... sono... ehm... inadatti per il legname...}{}{5}{}{139}{}
 {64}{Veniamo al punto. Questo è un terreno sacro elfico...}{}{5}{}{175}{}
@@ -71,13 +71,13 @@
 {106}{Vi consiglio semplicemente di sparire, signor Bench...}{}{5}{}{167}{}
 {107}{Forse potrei metter una buona parola per voi...}{}{5}{}{111}{}
 {108}{E:}{}{5}{}{0}{gf1071 1}
-{111}{[Fa l'occhiolino.] Questo, amico mio, sarebbe davvero molto apprezzato. Credo che la nostra piccola spedizione qui potrebbe essere incappata in qualche difficoltà... sai, i rischi del mestiere... magari una violenta tempesta? E visto che avremmo perso tutte le provviste...}{[Fa l'occhiolino.] Questo, amico mio, sarebbe davvero molto apprezzato. Credo che la nostra piccola spedizione qui potrebbe essere incappata in qualche difficoltà... sai, i rischi del mestiere... magari una violenta tempesta? E visto che avremmo perso tutte le provviste...}{}{}{}{}
+{111}{[Fa l'occhiolino.] Questo, amico mio, sarebbe davvero molto apprezzato. Credo che la nostra piccola spedizione qui potrebbe essere incappata in qualche difficoltà... sai, i rischi del mestiere... magari una violenta tempesta? E visto che avremmo perso tutte le provviste...}{[Fa l'occhiolino.] Questo, amica mia, sarebbe davvero molto apprezzato. Credo che la nostra piccola spedizione qui potrebbe essere incappata in qualche difficoltà... sai, i rischi del mestiere... magari una violenta tempesta? E visto che avremmo perso tutte le provviste...}{}{}{}{}
 {112}{... dovevate tornare in anticipo. Davvero carino, William.}{}{5}{}{117}{}
 {117}{Grazie, @PCNAME@. Sono sempre stato un buon narratore. E ti assicurerai di fare il mio nome al signor Bates? Avrà bisogno anche di agrimensori...}{Grazie, @PCNAME@. Sono sempre stato un buon narratore. E ti assicurerai di fare il mio nome al signor Bates? Avrà bisogno anche di agrimensori...}{}{}{}{gf1070 1, lf1 1, gf2705 1}
 {118}{Direi che si può sempre mentire... cioè AFFIDARSI al signor Bench.}{}{5}{}{}{fl 120}
 {120}{Giusto! Faremo subito i bagagli e ce ne andremo. Non vedo l'ora di avere vostre notizie presto...}{Giusto! Faremo subito i bagagli e ce ne andremo. Non vedo l'ora di avere vostre notizie presto...}{}{}{}{qu1019 4}
 {121}{[Fa l'occhiolino.] Assicurati di porgere i miei migliori saluti al signor Bates!}{[Fa l'occhiolino.] Assicurati di porgere i miei migliori saluti al signor Bates!}{}{}{}{}
-{139}{Non buono per il legname? Siete pazzo? Questa è una delle migliori foreste da legname che abbia mai visto! Ovviamente non avete la più pallida idea di quello che state dicendo...}{Non buono per il legname? Siete pazzo? Questa è una delle migliori foreste da legname che abbia mai visto! Ovviamente non avete la più pallida idea di quello che state dicendo...}{}{}{}{}
+{139}{Non buono per il legname? Siete pazzo? Questa è una delle migliori foreste da legname che abbia mai visto! Ovviamente non avete la più pallida idea di quello che state dicendo...}{Non buono per il legname? Siete pazza? Questa è una delle migliori foreste da legname che abbia mai visto! Ovviamente non avete la più pallida idea di quello che state dicendo...}{}{}{}{}
 {140}{Non ha importanza. Ha una qualche idea di chi io rappresenti?}{}{5}{}{67}{lc1 1}
 {141}{Lasciate stare. Questo è un terreno sacro elfico e ve ne state andando...}{}{5}{}{175}{}
 {142}{E:}{}{5}{}{0}{gf1071 1}
@@ -107,8 +107,8 @@
 {175}{[Si guarda intorno, sogghignando.] Non vedo nessun cartello qui che lo indichi come tale. Maledetti elfi dal cuore tenero... sempre a cercare di salvare le foreste. Noi siamo qui con solide basi legali... se gli elfi hanno un problema, possono portare le loro lamentele in tribunale. Questi sono tempi nuovi, e la gente dovrà semplicemente farsene una ragione...}{[Si guarda intorno, sogghignando.] Non vedo nessun cartello qui che lo indichi come tale. Maledetti elfi dal cuore tenero... sempre a cercare di salvare le foreste. Noi siamo qui con solide basi legali... se gli elfi hanno un problema, possono portare le loro lamentele in tribunale. Questi sono tempi nuovi, e la gente dovrà semplicemente farsene una ragione...}{}{}{}{}
 {176}{Non credo che abbiate capito...}{}{5}{}{}{fl 180}
 {177}{Uhm... spetta... tu no capisce... bell'elfo detto...}{}{-4}{}{}{fl 180}
-{180}{No, amico, TU non capisci. Vattene, o potrei essere costretto ad agire. Ora lasciaci in pace...}{No, amico, TU non capisci. Vattene, o potrei essere costretto ad agire. Ora lasciaci in pace...}{}{}{}{lc1 1, gf1071 1}
-{185}{Ascolta, amico. Non ho intenzione di parlarne ancora... voglio che te ne vada di qui adesso!}{Ascolta, amico. Non ho intenzione di parlarne ancora... voglio che te ne vada di qui adesso!}{}{}{}{}
+{180}{No, amico, TU non capisci. Vattene, o potrei essere costretto ad agire. Ora lasciaci in pace...}{No, amica, TU non capisci. Vattene, o potrei essere costretto ad agire. Ora lasciaci in pace...}{}{}{}{lc1 1, gf1071 1}
+{185}{Ascolta, amico. Non ho intenzione di parlarne ancora... voglio che te ne vada di qui adesso!}{Ascolta, amica. Non ho intenzione di parlarne ancora... voglio che te ne vada di qui adesso!}{}{}{}{}
 {186}{Senti, voglio solo parlarne in modo razionale...}{}{5}{}{}{gf1071 1, lc1 2, fl 204}
 {187}{Ha! Come se volessi prendere ordini da un bastardo come te!}{}{5}{}{209}{}
 {188}{Ascolta! Tu dovere andare, perché...}{}{-4}{}{}{gf1071 1, lc1 2, fl 204}
@@ -134,14 +134,14 @@
 {217}{Ascoltate solo quello che ho da dire! C'è molto in gioco qui...}{}{5}{}{}{gf1071 1, fl 204}
 {218}{AH AH AH AH AH! Che tu fare, scemo stupido? AH!}{}{-4}{}{221}{}
 {219}{Va bene... ma ascolta me! Tu dovere ascoltare!}{}{-4}{}{}{gf1071 1, fl 204}
-{221}{Tu... terrei a freno la lingua se fossi in te, straniero! C'è un limite agli insulti che un uomo può sopportare...}{Tu... terrei a freno la lingua se fossi in te, straniero! C'è un limite agli insulti che un uomo può sopportare...}{}{}{}{}
+{221}{Tu... terrei a freno la lingua se fossi in te, straniero! C'è un limite agli insulti che un uomo può sopportare...}{Tu... terrei a freno la lingua se fossi in te, straniera! C'è un limite agli insulti che un uomo può sopportare...}{}{}{}{}
 {222}{Quindi non avete nulla di cui preoccuparmi, stando così le cose...}{}{5}{}{225}{}
 {223}{Faccia da scemo stupido che diventa rossa! Credo che lui piangere! AH AH!}{}{-4}{}{225}{}
 {225}{Zitto! Zitto! Non mi riterrò responsabile delle mie azioni se la cosa continua...!}{Zitto! Zitto! Non mi riterrò responsabile delle mie azioni se la cosa continua...!}{}{}{}{}
 {226}{Ho visto barista più toste! Avanti! Ti sfido a colpirmi!}{}{5}{}{-12}{}
 {227}{AH AH! Avanti scemo stupido! Colpiscimi! AHAhahahahaHAH!!!}{}{-4}{}{-12}{}
 {229}{Adesso basta! Te la sei cercata! Addosso a lui, uomini!}{Adesso basta! Te la sei cercata! Addosso a lei, uomini!}{}{}{}{}
-{232}{Ti consiglio di andartene di qui, amico... la tua stessa presenza mi ha messo di pessimo umore...}{Ti consiglio di andartene di qui, amico... la tua stessa presenza mi ha messo di pessimo umore...}{}{}{}{}
+{232}{Ti consiglio di andartene di qui, amico... la tua stessa presenza mi ha messo di pessimo umore...}{Ti consiglio di andartene di qui, amica... la tua stessa presenza mi ha messo di pessimo umore...}{}{}{}{}
 {233}{Senti, non voglio offendere nessuno. Parliamo di questa faccenda...}{}{5}{}{237}{re +10}
 {234}{Ho una soluzione permanente per quell'umore, amico...}{}{5}{}{}{re -10, co, fl 248}
 {235}{Immagino che abbiate deciso. Addio.}{}{5}{}{0}{}

@@ -6,7 +6,7 @@
 {7}{Uh... chi tu?}{}{-4}{}{35}{}
 {8}{Ciao! Io faccio qualche domanda a te?}{}{-4}{}{40}{}
 {9}{E:}{}{1}{}{0}{}
-{11}{Oserei dire... mi stai proprio entrando sotto la pelle! Non ho mai visto niente del genere! Perché non ci fai un favore a entrambi, amico mio, e te ne vai il più lontano possibile da me...!}{Oserei dire... mi stai proprio entrando sotto la pelle! Non ho mai visto niente del genere! Perché non ci fai un favore a entrambi, amico mio, e te ne vai il più lontano possibile da me...!}{}{2}{}{}
+{11}{Oserei dire... mi stai proprio entrando sotto la pelle! Non ho mai visto niente del genere! Perché non ci fai un favore a entrambi, amico mio, e te ne vai il più lontano possibile da me...!}{Oserei dire... mi stai proprio entrando sotto la pelle! Non ho mai visto niente del genere! Perché non ci fai un favore a entrambi, amica mia, e te ne vai il più lontano possibile da me...!}{}{2}{}{}
 {12}{Signore, siete così sicuro della vostra valutazione su di me...?}{}{5}{ch 15}{30}{re +15}
 {13}{Ma ci siamo appena incontrati! Non è così che si comportano i gentiluomini...}{}{5}{lf1 0}{25}{re +10}
 {14}{Signor Payne! Non riusciamo a trovare un punto d'incontro...?}{}{5}{lf1 1}{25}{re +10}
@@ -65,12 +65,12 @@
 {79}{Sì. È ESATTAMENTE quello che ho detto...}{}{5}{}{}{co, fl 23}
 {80}{K:}{}{1}{}{40}{}
 {81}{E:}{}{1}{}{0}{}
-{83}{Forse per uno come te! Ma è solo un altro giorno nella vita dell'avventuriero! Vivi alla giornata, avanti e in alto e tutte queste sciocchezze! Voglio dire, è davvero un'avventura se non è un po' improbabile? Ha! Giusto, allora!}{Forse per uno come te! Ma è solo un altro giorno nella vita dell'avventuriero! Vivi alla giornata, avanti e in alto e tutte queste sciocchezze! Voglio dire, è davvero un'avventura se non è un po' improbabile? Ha! Giusto, allora!}{}{14}{}{}
+{83}{Forse per uno come te! Ma è solo un altro giorno nella vita dell'avventuriero! Vivi alla giornata, avanti e in alto e tutte queste sciocchezze! Voglio dire, è davvero un'avventura se non è un po' improbabile? Ha! Giusto, allora!}{Forse per una come te! Ma è solo un altro giorno nella vita dell'avventuriero! Vivi alla giornata, avanti e in alto e tutte queste sciocchezze! Voglio dire, è davvero un'avventura se non è un po' improbabile? Ha! Giusto, allora!}{}{14}{}{}
 {84}{Capisco il tuo punto di vista. Perché ti fermi qui per fare provviste?}{}{5}{}{89}{}
 {85}{Sei decisamente un fanfarone chiacchierone. Su questo non ci piove...}{}{5}{}{}{co, fl 23}
 {86}{K:}{}{1}{}{40}{}
 {87}{E:}{}{1}{}{0}{}
-{89}{Be', per qualsiasi sarà la prossima avventura, caro amico! Non si è mai troppo preparati, sai! Il mio regno per una bussola, e tutto il resto! Ah! Partiamo alle prime luci dell'alba! O era dopodomani...? Comunque sia! È un grande mondo là fuori, pieno di misteri e pericoli... non c'è tempo da perdere!}{Be', per qualsiasi sarà la prossima avventura, caro amico! Non si è mai troppo preparati, sai! Il mio regno per una bussola, e tutto il resto! Ah! Partiamo alle prime luci dell'alba! O era dopodomani...? Comunque sia! È un grande mondo là fuori, pieno di misteri e pericoli... non c'è tempo da perdere!}{}{15}{}{}
+{89}{Be', per qualsiasi sarà la prossima avventura, caro amico! Non si è mai troppo preparati, sai! Il mio regno per una bussola, e tutto il resto! Ah! Partiamo alle prime luci dell'alba! O era dopodomani...? Comunque sia! È un grande mondo là fuori, pieno di misteri e pericoli... non c'è tempo da perdere!}{Be', per qualsiasi sarà la prossima avventura, cara amica! Non si è mai troppo preparati, sai! Il mio regno per una bussola, e tutto il resto! Ah! Partiamo alle prime luci dell'alba! O era dopodomani...? Comunque sia! È un grande mondo là fuori, pieno di misteri e pericoli... non c'è tempo da perdere!}{}{15}{}{}
 {90}{K:}{}{1}{}{40}{}
 {91}{E:}{}{1}{}{0}{}
 {93}{Avventure? Le mie? Oh, non c'è davvero molto da raccontare. Quei maledetti giornali montano sempre queste storie in modo spropositato! A sentir loro, non avrebbero mai sentito parlare di un uomo che combatte una coppia di giganti del fuoco a mani nude! Roba normale, insomma... niente che vi interesserebbe granché...}{Avventure? Le mie? Oh, non c'è davvero molto da raccontare. Quei maledetti giornali montano sempre queste storie in modo spropositato! A sentir loro, non avrebbero mai sentito parlare di un uomo che combatte una coppia di giganti del fuoco a mani nude! Roba normale, insomma... niente che vi interesserebbe granché...}{}{16}{}{}
@@ -168,11 +168,11 @@
 {199}{Be', io no... ma TU hai qualche prova?}{}{5}{qb1043 4}{208}{}
 {200}{È una lunga storia...[Gli racconti della tua ricerca del gigante.]}{}{5}{qu1043  4}{203}{}
 {201}{E:}{}{5}{}{0}{}
-{203}{Quindi! Solo perché TU non sei riuscito a trovarlo, devi non credere a quello che ti sto dicendo? Sembra piuttosto ingiusto, non ti pare...?}{Quindi! Solo perché TU non sei riuscito a trovarlo, devi non credere a quello che ti sto dicendo? Sembra piuttosto ingiusto, non ti pare...?}{}{37}{}{}
+{203}{Quindi! Solo perché TU non sei riuscito a trovarlo, devi non credere a quello che ti sto dicendo? Sembra piuttosto ingiusto, non ti pare...?}{Quindi! Solo perché TU non sei riuscita a trovarlo, devi non credere a quello che ti sto dicendo? Sembra piuttosto ingiusto, non ti pare...?}{}{37}{}{}
 {204}{Forse hai ragione. Ti credo, Franklin...}{}{5}{}{219}{re +10}
 {205}{Be', hai qualche prova?}{}{5}{}{208}{}
 {206}{E:}{}{5}{}{0}{}
-{208}{[Gli brillano gli occhi.] Ci sarebbe davvero gusto se avessi le prove, caro amico? Dovrai semplicemente fidarti della mia parola...}{[Gli brillano gli occhi.] Ci sarebbe davvero gusto se avessi le prove, caro amico? Dovrai semplicemente fidarti della mia parola...}{}{38}{}{}
+{208}{[Gli brillano gli occhi.] Ci sarebbe davvero gusto se avessi le prove, caro amico? Dovrai semplicemente fidarti della mia parola...}{[Gli brillano gli occhi.] Ci sarebbe davvero gusto se avessi le prove, cara amica? Dovrai semplicemente fidarti della mia parola...}{}{38}{}{}
 {209}{Va bene, ti credo...}{}{5}{}{219}{re +10}
 {210}{Hai dimostrato ciò che dicevo. La storia è inventata...}{}{5}{}{213}{re -10}
 {211}{E:}{}{5}{}{0}{}
@@ -202,7 +202,7 @@
 {241}{Be', il tuo aiuto potrebbe comunque servirmi...}{}{5}{}{245}{}
 {242}{Non mi piace particolarmente essere chiamato sciocco...}{}{5}{}{250}{re -5}
 {243}{E:}{}{5}{}{0}{}
-{245}{Scusa, vecchio amico. Thanatos non è un posto in cui andare con qualcuno che non riesce a sbrigare i propri affari. Ti auguro buona fortuna, ma andrai senza di me...}{Scusa, vecchio amico. Thanatos non è un posto in cui andare con qualcuno che non riesce a sbrigare i propri affari. Ti auguro buona fortuna, ma andrai senza di me...}{}{45}{}{}
+{245}{Scusa, vecchio amico. Thanatos non è un posto in cui andare con qualcuno che non riesce a sbrigare i propri affari. Ti auguro buona fortuna, ma andrai senza di me...}{Scusa, vecchia amica. Thanatos non è un posto in cui andare con qualcuno che non riesce a sbrigare i propri affari. Ti auguro buona fortuna, ma andrai senza di me...}{}{45}{}{}
 {246}{Non credo che mi piaccia il modo in cui ti riferisci a me...}{}{5}{}{250}{}
 {247}{K:}{}{5}{}{40}{}
 {248}{E:}{}{5}{}{0}{}
@@ -294,7 +294,7 @@
 {410}{E:}{}{1}{}{0}{}
 {412}{Certamente! Sono sempre dell'umore giusto per una bella avventura, e tu sembri sapere come trovarle dannatamente bene! Bene allora! Allora leviamo le ancore, che ne dici?}{Certamente! Sono sempre dell'umore giusto per una bella avventura, e tu sembri sapere come trovarle dannatamente bene! Bene allora! Allora leviamo le ancore, che ne dici?}{}{58}{}{lf31 0}
 {413}{E:}{}{1}{}{0}{}
-{415}{Be', eccoti finalmente! Che diavolo ti ha trattenuto così a lungo! Credevo che fossi andato a ingrassare i cavoli! Ah! È un bene vedere che respiri ancora!}{Be', eccoti finalmente! Che diavolo ti ha trattenuto così a lungo! Credevo che fossi andato a ingrassare i cavoli! Ah! È un bene vedere che respiri ancora!}{}{59}{}{}
+{415}{Be', eccoti finalmente! Che diavolo ti ha trattenuto così a lungo! Credevo che fossi andato a ingrassare i cavoli! Ah! È un bene vedere che respiri ancora!}{Be', eccoti finalmente! Che diavolo ti ha trattenuto così a lungo! Credevo che fossi andata a ingrassare i cavoli! Ah! È un bene vedere che respiri ancora!}{}{59}{}{}
 {416}{Ti unisci a me?}{}{1}{}{409}{jo 0 420}
 {417}{Sembri arrabbiato con me, Franklin! C'è qualcosa che posso fare per te?}{}{5}{re -20}{360}{}
 {418}{Frankie! Ce l'hai con me! Forse posso fare qualcosa per te?}{}{-4}{re -20}{360}{}

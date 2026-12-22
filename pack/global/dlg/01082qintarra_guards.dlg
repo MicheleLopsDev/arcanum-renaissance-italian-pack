@@ -1,4 +1,4 @@
-{1}{Salute, forestiero. Benvenuto nella città elfica di Qintarra...}{Salute, forestiero. Benvenuto nella città elfica di Qintarra...}{}{}{}{qu1018 4}
+{1}{Salute, forestiero. Benvenuto nella città elfica di Qintarra...}{Salute, forestiera. Benvenuta nella città elfica di Qintarra...}{}{}{}{qu1018 4}
 {2}{Salute a voi...}{}{5}{lf1 0, ra 1, pa -6613, gf2002 0}{21}{}
 {3}{Salute a voi...}{}{5}{lf1 0, ra 2, pa -6613, gf2002 0}{23}{}
 {4}{Salute a voi...}{}{5}{lf1 0, ra 3, pa -6613, gf2002 0}{25}{}
@@ -18,13 +18,13 @@
 {18}{Salute a voi...}{}{5}{pa 6613, gf2002 0}{62}{}
 {19}{Ciao! Io non tanto sveglio!}{}{-4}{pa 6613, gf2002 0}{62}{}
 {20}{E:}{}{1}{}{0}{}
-{21}{Non lo ripeterò una seconda volta, umano. Sei libero di percorrere la città sugli alberi, ma se causerai qualsiasi problema qui, verrai punito con tutto il rigore della legge elfica. [La mano della guardia corre all'elsa della spada.] La tua razza ci ha già tolto fin troppo. Puoi passare...}{Non lo ripeterò una seconda volta, umano. Sei libero di percorrere la città sugli alberi, ma se causerai qualsiasi problema qui, verrai punito con tutto il rigore della legge elfica. [La mano della guardia corre all'elsa della spada.] La tua razza ci ha già tolto fin troppo. Puoi passare...}{}{}{}{}
+{21}{Non lo ripeterò una seconda volta, umano. Sei libero di percorrere la città sugli alberi, ma se causerai qualsiasi problema qui, verrai punito con tutto il rigore della legge elfica. [La mano della guardia corre all'elsa della spada.] La tua razza ci ha già tolto fin troppo. Puoi passare...}{Non lo ripeterò una seconda volta, umana. Sei libera di percorrere la città sugli alberi, ma se causerai qualsiasi problema qui, verrai punita con tutto il rigore della legge elfica. [La mano della guardia corre all'elsa della spada.] La tua razza ci ha già tolto fin troppo. Puoi passare...}{}{}{}{}
 {22}{Buona giornata...}{}{5}{}{-7}{}
 {23}{Ascolta, nano... [La guardia elfica maschera a stento il proprio disgusto.] ...tutti sono i benvenuti in questo luogo. Persino tu. Ma se osi turbare anche una sola foglia della sacra città sugli alberi, ti getterò giù dalle sue mura con le mie stesse mani. Siamo intesi? Bene. Puoi passare...}{Ascolta, nano... [La guardia elfica maschera a stento il proprio disgusto.] ...tutti sono i benvenuti in questo luogo. Persino tu. Ma se osi turbare anche una sola foglia della sacra città sugli alberi, ti getterò giù dalle sue mura con le mie stesse mani. Siamo intesi? Bene. Puoi passare...}{}{}{}{}
 {24}{Buona giornata...}{}{5}{}{-7}{}
 {25}{Benvenuto, fratello elfo. È bello vedere qualcuno della nostra stirpe visitare la sacra città sugli alberi. Sentiti libero di percorrere i suoi sentieri e di goderne la bellezza. Puoi passare...}{Benvenuta, sorella elfa. È bello vedere qualcuno della nostra stirpe visitare la sacra città sugli alberi. Sentiti libera di percorrere i suoi sentieri e di goderne la bellezza. Puoi passare...}{}{}{}{}
 {26}{Buona giornata...}{}{5}{}{-7}{}
-{27}{[La guardia ti porge la mano, ma appare un po' distante.] Benvenuto, consanguineo. Qui tutti sono i benvenuti, persino i nostri... cugini più lontani. Puoi passare...}{[La guardia ti porge la mano, ma appare un po' distante.] Benvenuto, consanguineo. Qui tutti sono i benvenuti, persino i nostri... cugini più lontani. Puoi passare...}{}{}{}{}
+{27}{[La guardia ti porge la mano, ma appare un po' distante.] Benvenuto, consanguineo. Qui tutti sono i benvenuti, persino i nostri... cugini più lontani. Puoi passare...}{[La guardia ti porge la mano, ma appare un po' distante.] Benvenuta, consanguineo. Qui tutti sono i benvenuti, persino i nostri... cugini più lontani. Puoi passare...}{}{}{}{}
 {28}{Buona giornata...}{}{5}{}{-7}{}
 {29}{È sempre un piacere vedere gli gnomi camminare tra noi nella città sugli alberi. Siamo entrambi creature dell'antica magia. Puoi passare...}{È sempre un piacere vedere gli gnomi camminare tra noi nella città sugli alberi. Siamo entrambi creature dell'antica magia. Puoi passare...}{}{}{}{}
 {30}{Buona giornata...}{}{5}{}{-7}{}
@@ -40,7 +40,7 @@
 {40}{Buona giornata...}{}{5}{}{-7}{}
 {41}{[La guardia si china verso di te, con la mano sull'elsa della spada.] Fosse per me, orco, non ti sarebbe permesso entrare nella sacra città sugli alberi. Ma la legge elfica consente persino alla tua razza di accedere a Qintarra. [Sussurra con tono minaccioso...] Spero sinceramente che tu mi dia un pretesto per cacciarti via. Puoi passare...}{[La guardia si china verso di te, con la mano sull'elsa della spada.] Fosse per me, orco, non ti sarebbe permesso entrare nella sacra città sugli alberi. Ma la legge elfica consente persino alla tua razza di accedere a Qintarra. [Sussurra con tono minaccioso...] Spero sinceramente che tu mi dia un pretesto per cacciarti via. Puoi passare...}{}{}{}{}
 {42}{Buona giornata...}{}{5}{}{-7}{}
-{43}{[La guardia nota le tue carenze mentali.] Senza offesa, amico, ma non vado matto per i sempliciottoni che vagano per la città sugli alberi. Sei il benvenuto qui, ma comportati bene. Puoi passare...}{[La guardia nota le tue carenze mentali.] Senza offesa, amico, ma non vado matto per i sempliciottoni che vagano per la città sugli alberi. Sei il benvenuto qui, ma comportati bene. Puoi passare...}{}{}{}{}
+{43}{[La guardia nota le tue carenze mentali.] Senza offesa, amico, ma non vado matto per i sempliciottoni che vagano per la città sugli alberi. Sei il benvenuto qui, ma comportati bene. Puoi passare...}{[La guardia nota le tue carenze mentali.] Senza offesa, amica, ma non vado matto per i sempliciottoni che vagano per la città sugli alberi. Sei la benvenuta qui, ma comportati bene. Puoi passare...}{}{}{}{}
 {44}{Grazie!}{}{1}{}{-7}{}
 {45}{Puoi passare...}{Puoi passare...}{}{}{}{}
 {46}{Buona giornata...}{}{5}{}{-7}{}

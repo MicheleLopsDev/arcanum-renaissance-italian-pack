@@ -29,7 +29,7 @@
 {30}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
 {31}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
 {32}{Ehi! Cap'tano! Avere domande!}{}{-4}{me 1}{370}{}
-{33}{Mille diavoli marini! Mettiti addosso dei vestiti! Nessun marinaio che si rispetti vuole farsi vedere con un terricolo seminudo! Che posso fare per te?}{Mille diavoli marini! Mettiti addosso dei vestiti! Nessun marinaio che si rispetti vuole farsi vedere con un terricolo seminudo! Che posso fare per te?}{}{}{}{}
+{33}{Mille diavoli marini! Mettiti addosso dei vestiti! Nessun marinaio che si rispetti vuole farsi vedere con un terricolo seminudo! Che posso fare per te?}{Mille diavoli marini! Mettiti addosso dei vestiti! Nessun marinaio che si rispetti vuole farsi vedere con una terricola seminuda! Che posso fare per te?}{}{}{}{}
 {34}{Mi dispiace, non credo che ci siamo mai visti...}{}{5}{me 0}{51}{}
 {35}{È un piacere rivedervi, Capitano Teach. Avete un momento...?}{}{5}{me 1}{61}{}
 {36}{Duh... ehm, ki sei?}{}{-4}{me 0}{366}{}
@@ -77,7 +77,7 @@
 {91}{Gilbert Bates? Qual è il vostro legame con lui, Capitano?}{}{5}{}{95}{}
 {92}{Dove posso trovare il signor Bates?}{}{5}{}{99}{}
 {93}{Lo farò. Vi ringrazio per il vostro tempo, Capitano...}{}{5}{}{0}{}
-{95}{Non parlerò del mio legame con il signor Bates, amico. Diciamo solo che gli devo qualche favore, e finisce qui...}{Non parlerò del mio legame con il signor Bates, amico. Diciamo solo che gli devo qualche favore, e finisce qui...}{}{}{}{}
+{95}{Non parlerò del mio legame con il signor Bates, amico. Diciamo solo che gli devo qualche favore, e finisce qui...}{Non parlerò del mio legame con il signor Bates, amica. Diciamo solo che gli devo qualche favore, e finisce qui...}{}{}{}{}
 {96}{Comprendo. E dove posso trovarlo?}{}{5}{}{99}{}
 {97}{Certamente. Tornerò non appena gli avrò parlato.}{}{5}{}{0}{}
 {99}{Immagino si trovi a casa sua a Tarant, se non altrove. Non è tipo da grandi avventure, almeno di questi tempi...}{Immagino si trovi a casa sua a Tarant, se non altrove. Non è tipo da grandi avventure, almeno di questi tempi...}{}{}{}{}
@@ -105,7 +105,7 @@
 {133}{Comprendo. Mettiamoci in viaggio...}{}{5}{}{-15}{ss 6, mm19}
 {137}{Ho appena ricevuto notizie dal signor Bates sul tuo conto... diceva di portarti ovunque tu voglia andare. E così farò, sulla mia solenne parola data al signor Bates. Ma ho anche sentito certe strane voci arrivare da Tarant sul signor Bates... la gente dice che qualche diavolo stia spargendo menzogne sul suo conto.}{Ho appena ricevuto notizie dal signor Bates sul tuo conto... diceva di portarti ovunque tu voglia andare. E così farò, sulla mia solenne parola data al signor Bates. Ma ho anche sentito certe strane voci arrivare da Tarant sul signor Bates... la gente dice che qualche diavolo stia spargendo menzogne sul suo conto.}{}{}{}{}
 {138}{Uh... ho sentito qualcosa al riguardo... uno scandalo o qualcosa del genere...?}{}{5}{}{140}{}
-{140}{Scandalo, sangue e acqua di sentina! Se solo mettessi le mani su quel bastardo traditore che ha tradito il signor Bates... beh, ci vorrebbe la mano dello stesso Kerghan per impedirmi di fargli passare la voglia. Beh, immagino non ci sia altra scelta... sei pronto a salpare?}{Scandalo, sangue e acqua di sentina! Se solo mettessi le mani su quel bastardo traditore che ha tradito il signor Bates... beh, ci vorrebbe la mano dello stesso Kerghan per impedirmi di fargli passare la voglia. Beh, immagino non ci sia altra scelta... sei pronto a salpare?}{}{}{}{}
+{140}{Scandalo, sangue e acqua di sentina! Se solo mettessi le mani su quel bastardo traditore che ha tradito il signor Bates... beh, ci vorrebbe la mano dello stesso Kerghan per impedirmi di fargli passare la voglia. Beh, immagino non ci sia altra scelta... sei pronto a salpare?}{Scandalo, sangue e acqua di sentina! Se solo mettessi le mani su quel bastardo traditore che ha tradito il signor Bates... beh, ci vorrebbe la mano dello stesso Kerghan per impedirmi di fargli passare la voglia. Beh, immagino non ci sia altra scelta... sei pronta a salpare?}{}{}{}{}
 {141}{Quando vuoi, Capitano...}{}{5}{}{144}{}
 {142}{Tornerò a breve...}{}{5}{}{0}{lf6 1}
 {144}{Questo è il momento buono quanto un altro. Ma ti avverto... non tollererò alcuna sciocchezza né da te né da nessun altro a bordo dell'Ombra della Zingara, intesi? Ti scuierei vivo piuttosto che farti fare guai sui miei ponti...}{Questo è il momento buono quanto un altro. Ma ti avverto... non tollererò alcuna sciocchezza né da te né da nessun altro a bordo dell'Ombra della Zingara, intesi? Ti scuierei vivo piuttosto che farti fare guai sui miei ponti...}{}{}{}{gf1029 1}
@@ -142,7 +142,7 @@
 {190}{D'accordo. Ecco il vostro oro.}{}{5}{$$ 500}{196}{$$ -500}
 {191}{D'accordo. Tornerò quando avrò abbastanza oro.}{}{5}{$$ -499}{0}{}
 {192}{Direi proprio di no. Buona giornata, signore.}{}{5}{}{0}{}
-{196}{Ora che il prezzo è sistemato, possiamo salpare quando sei pronto.}{Ora che il prezzo è sistemato, possiamo salpare quando sei pronto.}{}{}{}{}
+{196}{Ora che il prezzo è sistemato, possiamo salpare quando sei pronto.}{Ora che il prezzo è sistemato, possiamo salpare quando sei pronta.}{}{}{}{}
 {197}{Partiamo il prima possibile...}{}{5}{}{200}{}
 {198}{Tornerò più tardi.}{}{5}{}{0}{lf6 1}
 {200}{Direi che un momento vale l'altro. Il vento è forte e il mare non è troppo mosso. Tutto pronto?}{Direi che un momento vale l'altro. Il vento è forte e il mare non è troppo mosso. Tutto pronto?}{}{}{}{gf1029 1}
@@ -310,7 +310,7 @@
 {451}{Sì... ho ricevuto notizie dal signor Bates che mi avvisavano di aspettarti. Proprio prima che scomparisse... una sorta di scandalo cittadino, gente che diceva bugie su di lui... Sai qualcosa a riguardo, giovanotto?}{Sì... ho ricevuto notizie dal signor Bates che mi avvisavano di aspettarti. Proprio prima che scomparisse... una sorta di scandalo cittadino, gente che diceva bugie su di lui... Sai qualcosa a riguardo, signorina?}{}{}{}{}
 {452}{Uh... no. Io so niente...}{}{-4}{}{455}{}
 {453}{Meglio che io vada.}{}{-4}{}{0}{}
-{455}{[Ti guarda con diffidenza.] Beh, che Dio aiuti l'uomo che ha tradito il signor Bates se lo metto tra le mani. Sei pronto a salpare, allora?}{[Ti guarda con diffidenza.] Beh, che Dio aiuti l'uomo che ha tradito il signor Bates se lo metto tra le mani. Sei pronto a salpare, allora?}{}{}{}{}
+{455}{[Ti guarda con diffidenza.] Beh, che Dio aiuti l'uomo che ha tradito il signor Bates se lo metto tra le mani. Sei pronto a salpare, allora?}{[Ti guarda con diffidenza.] Beh, che Dio aiuti l'uomo che ha tradito il signor Bates se lo metto tra le mani. Sei pronta a salpare, allora?}{}{}{}{}
 {456}{Sì! Voglio andare!}{}{-4}{}{459}{}
 {457}{Torno dopo...}{}{-4}{}{0}{}
 {459}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{Va bene... ma ti avverto. Niente guai sul ponte della mia nave, o ti getterò in pasto agli squali. Intesi?}{}{}{}{}

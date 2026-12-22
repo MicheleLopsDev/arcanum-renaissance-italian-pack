@@ -95,11 +95,11 @@
 {131}{Osi deridere Lukan Senzaspirito? Farai una morte escrucibilitante! All'attacco!}{Osi deridere Lukan Senzaspirito? Farai una morte escrucibilitante! All'attacco!}{}{}{}{}
 {133}{Non vedo l'ora di rivedervi allora...}{Non vedo l'ora di rivedervi allora...}{}{}{}{}
 {135}{Allora? Smettila di farmi perdere tempo e fallo! Se il conestabile ti vede gironzolare diventerà sospetticoso! Sbrigati!}{Allora? Smettila di farmi perdere tempo e fallo! Se il conestabile ti vede gironzolare diventerà sospetticoso! Sbrigati!}{}{}{}{}
-{137}{Hai commesso un errore inedibile, amico mio. Ti abbandono al tuo destino. All'attacco!}{Hai commesso un errore inedibile, amico mio. Ti abbandono al tuo destino. All'attacco!}{}{}{}{}
-{139}{Grazie. Hai fatto una scelta intelligibile, amico mio... hai via libera. Ecco, prendi questa chiave... [Ti porge una chiave.]}{Grazie. Hai fatto una scelta intelligibile, amico mio... hai via libera. Ecco, prendi questa chiave... [Ti porge una chiave.]}{}{}{}{lf2 1, in -4402}
+{137}{Hai commesso un errore inedibile, amico mio. Ti abbandono al tuo destino. All'attacco!}{Hai commesso un errore inedibile, amica mia. Ti abbandono al tuo destino. All'attacco!}{}{}{}{}
+{139}{Grazie. Hai fatto una scelta intelligibile, amico mio... hai via libera. Ecco, prendi questa chiave... [Ti porge una chiave.]}{Grazie. Hai fatto una scelta intelligibile, amica mia... hai via libera. Ecco, prendi questa chiave... [Ti porge una chiave.]}{}{}{}{lf2 1, in -4402}
 {140}{È stato un piacere fare affari con voi...}{}{5}{}{0}{}
 {142}{Ah sì... sentitevi libero di attraversare quando volete...}{Ah sì... sentitevi libero di attraversare quando volete...}{}{}{}{}
-{144}{Ne dubito fortemente, amico mio.}{Ne dubito fortemente, amico mio.}{}{}{}{}
+{144}{Ne dubito fortemente, amico mio.}{Ne dubito fortemente, amica mia.}{}{}{}{}
 {145}{Immagino di no. Forse pagherò semplicemente la tassa. Quanto è?}{}{5}{}{96}{}
 {146}{C'è un modo per aggirare questa tassa?}{}{5}{qu1032 2}{127}{}
 {147}{C'è un modo per aggirare questa tassa?}{}{5}{qb1032 1}{107}{}
@@ -109,13 +109,13 @@
 {152}{Ehhh... anch'io sono un ladro. Condividiamo lo stesso legame.}{}{5}{}{156}{}
 {153}{Vediamo... se non vi fate da parte, smetterete di respirare.}{}{5}{}{}{co, fl 137}
 {154}{E:}{}{5}{}{0}{}
-{156}{È un dato di fatto? Non mi sembrate granché come ladro. Vi farei passare per un turista, o per un aristocratico. Niente a che vedere con i degenerati in cui mi accompagno di solito... forse fareste meglio a sganciare il pedaggio.}{È un dato di fatto? Non mi sembrate granché come ladro. Vi farei passare per un turista, o per un aristocratico. Niente a che vedere con i degenerati in cui mi accompagno di solito... forse fareste meglio a sganciare il pedaggio.}{}{}{}{}
+{156}{È un dato di fatto? Non mi sembrate granché come ladro. Vi farei passare per un turista, o per un aristocratico. Niente a che vedere con i degenerati in cui mi accompagno di solito... forse fareste meglio a sganciare il pedaggio.}{È un dato di fatto? Non mi sembrate granché come ladra. Vi farei passare per un turista, o per un aristocratico. Niente a che vedere con i degenerati in cui mi accompagno di solito... forse fareste meglio a sganciare il pedaggio.}{}{}{}{}
 {157}{Questo è il mio travestimento. Mi fingo uno straniero...}{}{5}{}{162}{lc1 0}
 {158}{Forse non vedete un VERO ladro da bel pezzo.}{}{5}{}{232}{}
 {159}{Forse avete ragione. Quanto era quella cifra?}{}{5}{}{290}{}
 {160}{Mi dispiace... pare che abbia sopravvalutato le vostre facoltà percettive.}{}{5}{}{286}{}
 {161}{E:}{}{5}{}{0}{}
-{162}{Immagino sia possibile... Il vostro abbigliamento sembra alquanto dimesso. Hmmm. Se siete un ladro, cosa ci fate QUI?}{Immagino sia possibile... Il vostro abbigliamento sembra alquanto dimesso. Hmmm. Se siete un ladro, cosa ci fate QUI?}{}{}{}{}
+{162}{Immagino sia possibile... Il vostro abbigliamento sembra alquanto dimesso. Hmmm. Se siete un ladro, cosa ci fate QUI?}{Immagino sia possibile... Il vostro abbigliamento sembra alquanto dimesso. Hmmm. Se siete una ladra, cosa ci fate QUI?}{}{}{}{}
 {163}{Potrei chiedervi la stessa cosa, mio amico fin troppo curioso.}{}{5}{}{238}{}
 {164}{La voce gira... sai com'è...}{}{5}{}{168}{}
 {165}{Beh, non è che ci siano dei ladri qui intorno in questo momento.}{}{5}{}{280}{}
@@ -164,7 +164,7 @@
 {234}{Va bene. Quant'era, avete detto?}{}{5}{}{290}{}
 {235}{Pare proprio che abbia gravemente sopravvalutato le vostre capacità.}{}{5}{}{280}{}
 {236}{E:}{}{5}{}{0}{}
-{238}{Le inquisizioni qui attorno le faccio io, amico mio! La vostra attitudine potrebbe giustificare un pedaggio persino più pesante...}{Le inquisizioni qui attorno le faccio io, amico mio! La vostra attitudine potrebbe giustificare un pedaggio persino più pesante...}{}{}{}{}
+{238}{Le inquisizioni qui attorno le faccio io, amico mio! La vostra attitudine potrebbe giustificare un pedaggio persino più pesante...}{Le inquisizioni qui attorno le faccio io, amica mia! La vostra attitudine potrebbe giustificare un pedaggio persino più pesante...}{}{}{}{}
 {239}{No, aspettate! Si spargono voci... avevo, ehm, sentito che eravate qui...}{}{5}{lc1 0}{168}{lc1 1}
 {240}{No, aspettate! Si spargono voci... avevo, ehm, sentito che eravate qui...}{}{5}{lc1 1}{280}{}
 {241}{Va bene. Quant'era, avete detto?}{}{5}{}{290}{}
@@ -190,20 +190,20 @@
 {266}{Beh, è nuova... ma questo non cambia ciò che avete fatto qui.}{}{5}{lc1 0}{204}{lc1 1}
 {267}{Beh, è nuova... ma questo non cambia ciò che avete fatto qui.}{}{5}{lc1 1}{280}{}
 {268}{E:}{}{5}{}{0}{}
-{270}{Consiglio? Siete impazzito? La Malavita non ha alcuna autorità centrale! Va contro tutto ciò che rappresentano... chi siete esattamente?}{Consiglio? Siete impazzito? La Malavita non ha alcuna autorità centrale! Va contro tutto ciò che rappresentano... chi siete esattamente?}{}{}{}{}
+{270}{Consiglio? Siete impazzito? La Malavita non ha alcuna autorità centrale! Va contro tutto ciò che rappresentano... chi siete esattamente?}{Consiglio? Siete impazzita? La Malavita non ha alcuna autorità centrale! Va contro tutto ciò che rappresentano... chi siete esattamente?}{}{}{}{}
 {271}{Silenzio, buffone! Avete commesso un errore e la pagherete!}{}{5}{lc1 0}{210}{lc1 1}
 {272}{Silenzio, buffone! Avete commesso un errore e la pagherete!}{}{5}{lc1 1}{280}{}
 {273}{E:}{}{5}{}{0}{}
-{275}{Un voto? E chi dovrebbe votare? Che io sappia, la Malavita non si CONVOLVE nemmeno. Potreste essere soltanto un impostore...}{Un voto? E chi dovrebbe votare? Che io sappia, la Malavita non si CONVOLVE nemmeno. Potreste essere soltanto un impostore...}{}{}{}{}
+{275}{Un voto? E chi dovrebbe votare? Che io sappia, la Malavita non si CONVOLVE nemmeno. Potreste essere soltanto un impostore...}{Un voto? E chi dovrebbe votare? Che io sappia, la Malavita non si CONVOLVE nemmeno. Potreste essere soltanto un'impostora...}{}{}{}{}
 {276}{La parola è SI RIUNISCE, idiota. Va bene. Il prezzo è 200 monete.}{}{5}{lc1 0}{216}{lc1 1}
 {277}{La parola è SI RIUNISCE, idiota. Va bene. Il prezzo è 200 monete.}{}{5}{lc1 1}{280}{}
 {278}{E:}{}{5}{}{0}{}
-{280}{Mi spiace, amico mio. Non sono più convinto che voi siate chi dite di essere. Anzi, visto che avete deciso di tentar di ingannarmi con le vostre parole flatulenti, il vostro pedaggio è salito a 1100 monete.}{Mi spiace, amico mio. Non sono più convinto che voi siate chi dite di essere. Anzi, visto che avete deciso di tentar di ingannarmi con le vostre parole flatulenti, il vostro pedaggio è salito a 1100 monete.}{}{}{}{lf3 1, lf4 0}
+{280}{Mi spiace, amico mio. Non sono più convinto che voi siate chi dite di essere. Anzi, visto che avete deciso di tentar di ingannarmi con le vostre parole flatulenti, il vostro pedaggio è salito a 1100 monete.}{Mi spiace, amica mia. Non sono più convinto che voi siate chi dite di essere. Anzi, visto che avete deciso di tentar di ingannarmi con le vostre parole flatulenti, il vostro pedaggio è salito a 1100 monete.}{}{}{}{lf3 1, lf4 0}
 {281}{Va bene. Lo pagherò e la chiuderemo qui. Ecco i soldi.}{}{5}{$$1100}{139}{$$ -1100}
 {282}{FRAUDOLENTO, razza di idiota pasticcione e zuccone!}{}{5}{$$-1099}{}{co, fl 131}
 {283}{Va bene. Tornerò quando avrò i fondi.}{}{5}{}{}{}
 {284}{E:}{}{5}{}{}{}
-{286}{Il vostro tono non mi garba, straniero. Forse faremmo meglio a parlare del pedaggio che DOVETE pagare.}{Il vostro tono non mi garba, straniero. Forse faremmo meglio a parlare del pedaggio che DOVETE pagare.}{}{}{}{}
+{286}{Il vostro tono non mi garba, straniero. Forse faremmo meglio a parlare del pedaggio che DOVETE pagare.}{Il vostro tono non mi garba, straniera. Forse faremmo meglio a parlare del pedaggio che DOVETE pagare.}{}{}{}{}
 {287}{Va bene. Lo pagherò e la chiuderemo qui. Quanto era di nuovo?}{}{5}{}{290}{}
 {288}{Non credo proprio. Invece farò spandere il vostro sangue...}{}{5}{}{}{co, fl 131}
 {290}{Il prezzo è di 1000 monete. Né una di più, né una di meno.}{Il prezzo è di 1000 monete. Né una di più, né una di meno.}{}{}{}{lf4 1, lf3 0}
@@ -265,10 +265,10 @@
 {364}{Va bene! Ciao ciao!}{}{-4}{}{0}{}
 {366}{Va bene... attenderò il vostro ritorno...}{Va bene... attenderò il vostro ritorno...}{}{}{}{}
 {368}{Lukan il Senzajuonno non accetta simili parole da nessun uomo! Soprattutto da un buffet imbecillico come voi! Difendetevi, sciocco!}{Lukan il Senzajuonno non accetta simili parole da nessuna donna! Soprattutto da un buffet imbecillico come voi! Difendetevi, sciocca!}{}{}{}{}
-{370}{Grazie per la contricezione, mio ottuso compatrono! Puoi passare quando vuoi! [Ti porge una chiave.]}{Grazie per la contricezione, mio ottuso compatrono! Puoi passare quando vuoi! [Ti porge una chiave.]}{}{}{}{in -4402}
+{370}{Grazie per la contricezione, mio ottuso compatrono! Puoi passare quando vuoi! [Ti porge una chiave.]}{Grazie per la contricezione, mia ottusa compatrona! Puoi passare quando vuoi! [Ti porge una chiave.]}{}{}{}{in -4402}
 {371}{Va bene! Ciao ciao!}{}{-4}{}{0}{}
 {373}{Allora perché sei qui? Vattene, prima che quel conestabile erroneoso si faccia vivo a fare domande! Non tornare finché non li avrai distrutti!}{Allora perché sei qui? Vattene, prima che quel conestabile erroneoso si faccia vivo a fare domande! Non tornare finché non li avrai distrutti!}{}{}{}{}
-{375}{No, amico mio. Siamo dolorosamente consapevoli della vostra consociazione con il connestabile. Vi consiglio di pagare il pedaggio o di andarvene... altrimenti potrei essere costretto a scatenare i miei amici qui contro di voi...}{No, amico mio. Siamo dolorosamente consapevoli della vostra consociazione con il connestabile. Vi consiglio di pagare il pedaggio o di andarvene... altrimenti potrei essere costretto a scatenare i miei amici qui contro di voi...}{}{}{}{}
+{375}{No, amico mio. Siamo dolorosamente consapevoli della vostra consociazione con il connestabile. Vi consiglio di pagare il pedaggio o di andarvene... altrimenti potrei essere costretto a scatenare i miei amici qui contro di voi...}{No, amica mia. Siamo dolorosamente consapevoli della vostra consociazione con il connestabile. Vi consiglio di pagare il pedaggio o di andarvene... altrimenti potrei essere costretto a scatenare i miei amici qui contro di voi...}{}{}{}{}
 {376}{Ehh... scusa... quanto costa pedaggio?}{}{-4}{}{349}{}
 {377}{Mh. Stanco di tue parole. Io schiaccia tua testa.}{}{-4}{}{}{co, fl 368}
 {383}{Lukan il Senzajuonno, mastro ladro, non è noto per la sua pazienza. E voi! Come potrei mai parlare con uno dal vostro evidente contegno inferocito?}{Lukan il Senzajuonno, mastro ladro, non è noto per la sua pazienza. E voi! Come potrei mai parlare con uno dal vostro evidente contegno inferocito?}{}{}{}{}

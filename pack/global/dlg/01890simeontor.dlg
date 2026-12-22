@@ -93,7 +93,7 @@
 {222}{D'accordo... allora potete dirmi dove posso parlare con Pelojian?}{}{5}{}{20}{}
 {230}{È intrigante, ve lo concedo. Ma posso solo presumere che abbia le sue ragioni per essere rimasto nascosto per tutti questi anni. Chi sarei io per mettere in dubbio le intenzioni del grande Nasrudin? Se è riuscito a mantenersi in vita per duemila anni, io non sono che un moscerino al suo confronto. Tuttavia, se lo desiderate... apprezzerei molto se voleste condividere con me il vostro racconto.}{È intrigante, ve lo concedo. Ma posso solo presumere che abbia le sue ragioni per essere rimasto nascosto per tutti questi anni. Chi sarei io per mettere in dubbio le intenzioni del grande Nasrudin? Se è riuscito a mantenersi in vita per duemila anni, io non sono che un moscerino al suo confronto. Tuttavia, se lo desiderate... apprezzerei molto se voleste condividere con me il vostro racconto.}{}{25}{}{}
 {231}{[Raccontategli la vostra storia.]}{}{5}{}{362}{}
-{240}{Pelojia... un momento, voi siete un idiota. Com'è possibile? Come potete essere un idiota?}{Pelojia... un momento, voi siete un idiota. Com'è possibile? Come potete essere un idiota?}{}{26}{}{}
+{240}{Pelojia... un momento, voi siete un idiota. Com'è possibile? Come potete essere un idiota?}{Pelojia... un momento, voi siete un'idiota. Com'è possibile? Come potete essere un'idiota?}{}{26}{}{}
 {241}{Io non idiota.}{}{-4}{}{250}{}
 {250}{Certo che non lo siete... ma non ho la più pallida idea di come potrete risolvere il mistero della vasca di Pelojian.}{Certo che non lo siete... ma non ho la più pallida idea di come potrete risolvere il mistero della vasca di Pelojian.}{}{27}{}{}
 {251}{Peloojian chi di cosa adesso?}{}{-4}{}{290}{}
@@ -123,7 +123,7 @@
 {315}{Cosa sono queste finestre? Sono quadri?}{}{5}{}{420}{}
 {318}{E:}{}{5}{lf10 0}{370}{lf3 1, ru2156}
 {319}{E:}{}{5}{lf10 1}{0}{}
-{320}{Ah. Siete tornato per udire di Pelojian?}{Ah. Siete tornato per udire di Pelojian?}{}{33}{}{}
+{320}{Ah. Siete tornato per udire di Pelojian?}{Ah. Siete tornata per udire di Pelojian?}{}{33}{}{}
 {321}{Sì. Cosa potete dirmi di lui?}{}{5}{}{50}{}
 {322}{No, sono qui per sfogare la mia frustrazione uccidendovi.}{}{5}{}{0}{fl 209 ,co}
 {329}{No, devo proprio andare.}{}{5}{}{0}{}

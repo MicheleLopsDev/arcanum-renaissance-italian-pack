@@ -61,7 +61,7 @@
 {107}{Ti suggerisco di togliere il disturbo prima che ti faccia arrestare. Non ho alcuna pazienza per Appleby o quelli della sua risma.}{Ti suggerisco di togliere il disturbo prima che ti faccia arrestare. Non ho alcuna pazienza per Appleby o quelli della sua risma.}{}{}{}{ }
 {115}{Siete forse minorato? Sto cercando di avvertirvi!}{}{5}{}{180}{re-5 }
 {116}{E:}{}{1}{}{0}{ }
-{117}{Be', visto che sei un così grande amico di Appleby, non dovrebbe essere un problema per te eliminare il fastidio dei nostri sabotatori. Se ci riuscirai, il signor Bates vorrà ringraziarti di persona.}{Be', visto che sei un così grande amico di Appleby, non dovrebbe essere un problema per te eliminare il fastidio dei nostri sabotatori. Se ci riuscirai, il signor Bates vorrà ringraziarti di persona.}{}{}{}{ }
+{117}{Be', visto che sei un così grande amico di Appleby, non dovrebbe essere un problema per te eliminare il fastidio dei nostri sabotatori. Se ci riuscirai, il signor Bates vorrà ringraziarti di persona.}{Be', visto che sei una così grande amica di Appleby, non dovrebbe essere un problema per te eliminare il fastidio dei nostri sabotatori. Se ci riuscirai, il signor Bates vorrà ringraziarti di persona.}{}{}{}{ }
 {118}{Se è l'unico modo per entrare, così sia. Che dettagli puoi darmi?}{}{5}{}{47}{ }
 {119}{In realtà, ho un messaggio da parte di Appleby: crepa, porco fascista!}{}{5}{}{0}{fl 193 ,co}
 {126}{F:}{}{5}{}{0}{ }
@@ -98,7 +98,7 @@
 {175}{Te l'ho già detto: uccidi uomini cattivi, poi entra.}{Te l'ho già detto: uccidi uomini cattivi, poi entra.}{}{}{}{ }
 {176}{Va bene. Io uccide.}{}{-4}{qb1040 1}{171}{qu1040 2 }
 {177}{urf.}{}{-4}{}{0}{ }
-{179}{Congratulazioni, mio stupido amico. Grazie per averci aiutato. Prego, entrate pure, sono certo che il signor Bates vorrà ringraziarvi personalmente.}{Congratulazioni, mio stupido amico. Grazie per averci aiutato. Prego, entrate pure, sono certo che il signor Bates vorrà ringraziarvi personalmente.}{}{}{}{gf1024 1 }
+{179}{Congratulazioni, mio stupido amico. Grazie per averci aiutato. Prego, entrate pure, sono certo che il signor Bates vorrà ringraziarvi personalmente.}{Congratulazioni, mia stupida amica. Grazie per averci aiutato. Prego, entrate pure, sono certo che il signor Bates vorrà ringraziarvi personalmente.}{}{}{}{gf1024 1 }
 {180}{La prego di portare i suoi insulti altrove. Ho un lavoro da svolgere qui.}{La prego di portare i suoi insulti altrove. Ho un lavoro da svolgere qui.}{}{}{}{ }
 {182}{E:}{}{5}{}{0}{ }
 {183}{C'è qualcos'altro in cui posso esserle utile?}{C'è qualcos'altro in cui posso esserle utile?}{}{}{}{ }
@@ -116,14 +116,14 @@
 {196}{Sono un suo vecchio amico dell'università.}{}{5}{}{267}{lf4 1 }
 {197}{Credo che si arrabbierà quando avrò ucciso le sue guardie. Muori!!!}{}{5}{}{0}{fl 193 ,co}
 {198}{E:}{}{5}{}{0}{ }
-{200}{Che cosa intende dire con "vecchio amico"?}{Che cosa intende dire con "vecchio amico"?}{}{}{}{ }
+{200}{Che cosa intende dire con "vecchio amico"?}{Che cosa intende dire con "vecchia amica"?}{}{}{}{ }
 {201}{Le nostre madri sono amiche intime fin da quando eravamo bambini.}{}{5}{lf4 0}{271}{lf4 1 }
 {202}{Le nostre madri sono amiche intime fin da quando eravamo bambini.}{}{5}{lf4 1}{258}{ }
 {204}{Lo conosco da sempre. Al posto tuo, non mi lascerei fuori.}{}{5}{}{212}{ }
 {205}{Venticinque anni fa gli ho prestato un'ingente somma di denaro.}{}{5}{lf4 1}{258}{ }
 {206}{Venticinque anni fa gli ho prestato un'ingente somma di denaro.}{}{5}{lf4 0}{278}{lf4 1 }
 {211}{E:}{}{5}{}{0}{ }
-{212}{Ehm... Se è davvero un suo amico... uhm... avrebbe dovuto inviare un telegramma in anticipo al signor Bates, così che potesse avvisarci del suo arrivo.}{Ehm... Se è davvero un suo amico... uhm... avrebbe dovuto inviare un telegramma in anticipo al signor Bates, così che potesse avvisarci del suo arrivo.}{}{}{}{ }
+{212}{Ehm... Se è davvero un suo amico... uhm... avrebbe dovuto inviare un telegramma in anticipo al signor Bates, così che potesse avvisarci del suo arrivo.}{Ehm... Se è davvero una sua amica... uhm... avrebbe dovuto inviare un telegramma in anticipo al signor Bates, così che potesse avvisarci del suo arrivo.}{}{}{}{ }
 {213}{Avevo mandato un telegramma in anticipo. Non è stato recapitato?}{}{5}{lf4 1}{258}{ }
 {214}{Avevo mandato un telegramma in anticipo. Non è stato recapitato?}{}{5}{lf4 0}{282}{lf4 1 }
 {215}{Gli telegraferò per informarlo della tua sgarbatezza verso uno dei suoi più vecchi amici.}{}{5}{}{218}{ }
@@ -145,7 +145,7 @@
 {232}{Ma devo comunque parlargli.}{}{5}{qu1040 0, qb1041 1}{37}{ }
 {233}{Be', allora che cosa puoi dirmi dei vostri sabotatori?}{}{5}{qu1040 1, qb1041 1}{47}{ }
 {234}{E:}{}{5}{}{0}{ }
-{235}{Forse non sarà saggio, ma se è davvero suo amico comprenderà la nostra necessità di sicurezza. Il signor Bates è un uomo molto noto, con tanti nemici quanti ammiratori.}{Forse non sarà saggio, ma se è davvero suo amico comprenderà la nostra necessità di sicurezza. Il signor Bates è un uomo molto noto, con tanti nemici quanti ammiratori.}{}{}{}{ }
+{235}{Forse non sarà saggio, ma se è davvero suo amico comprenderà la nostra necessità di sicurezza. Il signor Bates è un uomo molto noto, con tanti nemici quanti ammiratori.}{Forse non sarà saggio, ma se è davvero sua amica comprenderà la nostra necessità di sicurezza. Il signor Bates è un uomo molto noto, con tanti nemici quanti ammiratori.}{}{}{}{ }
 {236}{Non mancherò di riferirgli dell'egregio lavoro che stai svolgendo.}{}{5}{}{240}{ }
 {237}{Sì, una volta mi sono preso una pallottola destinata al vecchio Gilbert.}{}{5}{}{258}{lf5 1 }
 {238}{E:}{}{5}{}{0}{ }
@@ -157,7 +157,7 @@
 {245}{Mi perdoni se l'ho trattenuta, signore, è evidente dal suo contegno che mi sta dicendo la verità. Capirà quanto sia necessario essere certi di queste cose. Prego, entri pure.}{Mi perdoni se l'ho trattenuta, signora, è evidente dal suo contegno che mi sta dicendo la verità. Capirà quanto sia necessario essere certi di queste cose. Prego, entri pure.}{}{}{}{gf1024 1, xp 8 }
 {246}{Certamente. Buona giornata.}{}{5}{qu1040 0}{-62}{ }
 {247}{Certamente. Buona giornata.}{}{5}{qa1040 1}{-62}{qu1040 6 }
-{258}{Evidentemente non sai nulla del signor Bates, "vecchio amico".}{Evidentemente non sai nulla del signor Bates, "vecchio amico".}{}{}{}{ }
+{258}{Evidentemente non sai nulla del signor Bates, "vecchio amico".}{Evidentemente non sai nulla del signor Bates, "vecchia amica".}{}{}{}{ }
 {259}{Ma devo comunque parlargli.}{}{5}{qu1040 0, qb1041 1}{37}{ }
 {260}{Ma devo comunque parlargli.}{}{5}{qa1041 2}{450}{re-5 }
 {261}{Be', allora che cosa puoi dirmi dei vostri sabotatori?}{}{5}{qu1040 1}{47}{ }
@@ -231,7 +231,7 @@
 {342}{Ne sono ben al corrente, dato che sono io ad averlo ucciso.}{}{5}{}{345}{re -15, gf1102 1 }
 {343}{Questo essere un peccato. Ciao.}{}{-4}{}{0}{gf1102 1 }
 {344}{Io ukkiso lui.}{}{-4}{}{345}{re -15, gf1102 1 }
-{345}{[Vi fissa accigliato.] Non c'è da scherzare su questo. Se pensassi che sia vero, sareste morto sul colpo.}{[Vi fissa accigliato.] Non c'è da scherzare su questo. Se pensassi che sia vero, sareste morto sul colpo.}{}{}{}{ }
+{345}{[Vi fissa accigliato.] Non c'è da scherzare su questo. Se pensassi che sia vero, sareste morto sul colpo.}{[Vi fissa accigliato.] Non c'è da scherzare su questo. Se pensassi che sia vero, sareste morta sul colpo.}{}{}{}{ }
 {346}{Chiedo scusa, allora. Buona giornata.}{}{5}{}{0}{ }
 {347}{Ho riso mentre lo guardavo morire. È stato piuttosto divertente.}{}{5}{}{0}{fl 193 ,co}
 {348}{Io ridevo mentre lui sanguina. Ora io uccide te.}{}{-4}{}{0}{fl 193 ,co}
@@ -292,14 +292,14 @@
 {442}{A:}{}{5}{qa1040 1}{-48}{qu1040 6 }
 {443}{A:}{}{-4}{qu1040 0}{-48}{ }
 {444}{A:}{}{-4}{qa1040 1}{-48}{qu1040 6 }
-{450}{Be', c'è qualcosa che dovresti sapere, "amico". Abbiamo uomini che tengono d'occhio Appleby, e si dà il caso che io sappia che sei invischiato con lui. Mi stavo semplicemente prendendo gioco di te... ora ti consiglio di levare le tende da qui, e alla svelta.}{Be', c'è qualcosa che dovresti sapere, "amico". Abbiamo uomini che tengono d'occhio Appleby, e si dà il caso che io sappia che sei invischiato con lui. Mi stavo semplicemente prendendo gioco di te... ora ti consiglio di levare le tende da qui, e alla svelta.}{}{}{}{ }
+{450}{Be', c'è qualcosa che dovresti sapere, "amico". Abbiamo uomini che tengono d'occhio Appleby, e si dà il caso che io sappia che sei invischiato con lui. Mi stavo semplicemente prendendo gioco di te... ora ti consiglio di levare le tende da qui, e alla svelta.}{Be', c'è qualcosa che dovresti sapere, "amico". Abbiamo uomini che tengono d'occhio Appleby, e si dà il caso che io sappia che sei invischiata con lui. Mi stavo semplicemente prendendo gioco di te... ora ti consiglio di levare le tende da qui, e alla svelta.}{}{}{}{ }
 {451}{Appleby? Ha cercato di assoldarmi per fare un sabotaggio, ma ho rifiutato!}{}{5}{ch10, qb1041 2}{87}{qu1041 6 }
 {452}{Appleby? Ha cercato di assoldarmi per fare un sabotaggio, ma ho rifiutato!}{}{5}{ch-9, qb1041 2}{107}{ }
 {453}{Io, ehm, non so di che cosa stai parlando!}{}{5}{qu1041 4}{107}{ }
 {455}{Lui dice che vuole che io rompe makkina di Batz, ma io dice no!}{}{-4}{qb1041 2}{107}{qu1041 6 }
 {456}{Io, uh, non sa di che cosa tu parla...}{}{-4}{qu1041 4}{107}{ }
 {459}{E:}{}{1}{}{0}{ }
-{460}{Ne sono certo, "amico", ma c'è qualcosa che dovreste sapere. Abbiamo degli uomini che tengono d'occhio Appleby, e so per certo che avete legami con lui.}{Ne sono certo, "amico", ma c'è qualcosa che dovreste sapere. Abbiamo degli uomini che tengono d'occhio Appleby, e so per certo che avete legami con lui.}{}{}{}{ }
+{460}{Ne sono certo, "amico", ma c'è qualcosa che dovreste sapere. Abbiamo degli uomini che tengono d'occhio Appleby, e so per certo che avete legami con lui.}{Ne sono certo, "amica", ma c'è qualcosa che dovreste sapere. Abbiamo degli uomini che tengono d'occhio Appleby, e so per certo che avete legami con lui.}{}{}{}{ }
 {461}{Appleby? Ha cercato di assoldarmi per fare un sabotaggio, ma ho rifiutato!}{}{5}{ch10, qb1041 2}{87}{qu1041 6 }
 {462}{Appleby? Ha cercato di assoldarmi per fare un sabotaggio, ma ho rifiutato!}{}{5}{ch-9, qb1041 2}{97}{ }
 {463}{Io, ehm, non so di che cosa stai parlando!}{}{5}{qu1041 4}{107}{ }

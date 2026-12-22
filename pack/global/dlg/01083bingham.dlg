@@ -15,7 +15,7 @@
 {17}{Buggum Sgabellofest!}{}{-4}{}{19}{}
 {19}{No, no... Bingham! BING-UM! Capito?}{No, no... Bingham! BING-UM! Capito?}{}{}{}{}
 {20}{Buggum! Buggum!}{}{-4}{}{22}{}
-{22}{[Sospiro.] Immagino che per voi non ci sia rimedio, amico mio. [Ride.] Come posso aiutarvi?}{[Sospiro.] Immagino che per voi non ci sia rimedio, amico mio. [Ride.] Come posso aiutarvi?}{}{}{}{}
+{22}{[Sospiro.] Immagino che per voi non ci sia rimedio, amico mio. [Ride.] Come posso aiutarvi?}{[Sospiro.] Immagino che per voi non ci sia rimedio, amica mia. [Ride.] Come posso aiutarvi?}{}{}{}{}
 {23}{Ho domande, Buggum!}{}{-4}{}{198}{}
 {25}{Non è... vedi, sono cresciuto a Caladon, e sebbene abbia un vero nome nanico, alla mia famiglia non importa affatto dell'antica storia nanica... siamo nani di città, e ne andiamo fieri! È un mondo nuovo, e alla maggior parte dei nani da queste parti piace che sia così... naturalmente, c'è il ragazzo del mio vicino... oh, come si chiamava? Malcolm Schulefest, mi pare... che si inventa sempre cose sul suo antico clan e via dicendo... ehi! Un momento! Eccolo lì!}{Non è... vedi, sono cresciuto a Caladon, e sebbene abbia un vero nome nanico, alla mia famiglia non importa affatto dell'antica storia nanica... siamo nani di città, e ne andiamo fieri! È un mondo nuovo, e alla maggior parte dei nani da queste parti piace che sia così... naturalmente, c'è il ragazzo del mio vicino... oh, come si chiamava? Malcolm Schulefest, mi pare... che si inventa sempre cose sul suo antico clan e via dicendo... ehi! Un momento! Eccolo lì!}{}{}{}{}
 {26}{Che c'è, Bingham?}{}{5}{}{30}{}
@@ -38,7 +38,7 @@
 {63}{Sono tornato con le 400 monete d'oro... eccole qui...}{}{5}{lf6 0, lf5 1}{190}{$$-400}
 {64}{Cosa sai di Roseborough o del suo negozio di souvenir?}{}{5}{ru2002, lf7 0}{193}{lf7 1}
 {65}{E:}{}{5}{}{0}{}
-{68}{Non c'è molto da dire, amico. È solo il luogo in cui Caladon porta i suoi morti. Lavoro qui dentro da ottant'anni e ho visto passare un bel po' di corpi. Le storie che potrei raccontare...}{Non c'è molto da dire, amico. È solo il luogo in cui Caladon porta i suoi morti. Lavoro qui dentro da ottant'anni e ho visto passare un bel po' di corpi. Le storie che potrei raccontare...}{}{}{}{}
+{68}{Non c'è molto da dire, amico. È solo il luogo in cui Caladon porta i suoi morti. Lavoro qui dentro da ottant'anni e ho visto passare un bel po' di corpi. Le storie che potrei raccontare...}{Non c'è molto da dire, amica. È solo il luogo in cui Caladon porta i suoi morti. Lavoro qui dentro da ottant'anni e ho visto passare un bel po' di corpi. Le storie che potrei raccontare...}{}{}{}{}
 {69}{Ne sono sicuro. Potrei fare qualche altra domanda?}{}{5}{}{53}{}
 {73}{La Tenuta Misk? Si trova [proprio a sud di qui... giù per la strada a poca distanza.] È una casa piuttosto grande, quindi non dovresti avere problemi a trovarla...}{La Tenuta Misk? Si trova [proprio a sud di qui... giù per la strada a poca distanza.] È una casa piuttosto grande, quindi non dovresti avere problemi a trovarla...}{}{}{}{}
 {74}{Grazie, Bingham. Solo un altro paio di cose...}{}{5}{}{53}{}
@@ -86,7 +86,7 @@
 {136}{Va bene, ma non posso dirti perché devo dissotterrare la tomba...}{}{5}{}{143}{}
 {137}{Forse potrei offrirvi del denaro per il disturbo...}{}{5}{}{166}{}
 {138}{E:}{}{5}{}{0}{}
-{143}{Mi dispiace, amico, ma qui stiamo parlando del mio lavoro. Che succede? Perché devi dissotterrare Victor Misk?}{Mi dispiace, amico, ma qui stiamo parlando del mio lavoro. Che succede? Perché devi dissotterrare Victor Misk?}{}{}{}{}
+{143}{Mi dispiace, amico, ma qui stiamo parlando del mio lavoro. Che succede? Perché devi dissotterrare Victor Misk?}{Mi dispiace, amica, ma qui stiamo parlando del mio lavoro. Che succede? Perché devi dissotterrare Victor Misk?}{}{}{}{}
 {144}{È una lunga storia, Bingham. [Gliela racconti...]}{}{5}{}{147}{}
 {145}{Non sono affari tuoi. Forse possiamo trattare...?}{}{5}{}{166}{}
 {147}{Capisco. Quindi devi trovare questo libro per poter trovare degli Elfi Oscuri? È una bella storia. E tutto perché ti è capitato di sopravvivere a quel disastro di dirigibile di cui ho letto?}{Capisco. Quindi devi trovare questo libro per poter trovare degli Elfi Oscuri? È una bella storia. E tutto perché ti è capitato di sopravvivere a quel disastro di dirigibile di cui ho letto?}{}{}{}{}
@@ -125,7 +125,7 @@
 {194}{Grazie, Bingham... potrei farti qualche altra domanda?}{}{5}{}{53}{}
 {195}{E:}{}{5}{}{0}{}
 {196}{Okey-dokey, Buggum! Ciao ciao!}{}{-4}{}{0}{}
-{198}{Certamente, mio ottuso amico!}{Certamente, mio ottuso amico!}{}{}{}{}
+{198}{Certamente, mio ottuso amico!}{Certamente, mia ottusa amica!}{}{}{}{}
 {199}{Bisogna trovare Tenuta M-m-mis-sk...?}{}{-4}{lf14 0, qu1048 2}{73}{}
 {200}{Io parlato con signora di Misk...}{}{-4}{lf14 0, gf2005 0, gf2006 1}{255}{}
 {201}{Ho visto lapide di Misk!}{}{-4}{lf14 0, gf2005 1, gf2006 0}{263}{}
@@ -150,7 +150,7 @@
 {223}{Tu fare 550?}{}{-4}{ha 15}{227}{lf9 1}
 {224}{525! Non di più!}{}{-4}{ha 16}{227}{lf10 1}
 {225}{500 buon prezzo!}{}{-4}{ha 17}{227}{lf11 1}
-{227}{Per Alberich, per essere un mezzo scemo sapete contrattare duro! Affare fatto! Avete l'oro?}{Per Alberich, per essere un mezzo scemo sapete contrattare duro! Affare fatto! Avete l'oro?}{}{}{}{}
+{227}{Per Alberich, per essere un mezzo scemo sapete contrattare duro! Affare fatto! Avete l'oro?}{Per Alberich, per essere una mezza scema sapete contrattare duro! Affare fatto! Avete l'oro?}{}{}{}{}
 {228}{Sì! Ecco Buggum!}{}{-4}{lf8 1, $$575}{237}{$$-575}
 {229}{No, ma lo porto presto indietro!}{}{-4}{lf8 1, $$-574}{0}{}
 {230}{Sì! Ecco Buggum!}{}{-4}{lf9 1, $$550}{237}{$$-550}
@@ -159,7 +159,7 @@
 {233}{No, ma lo porto presto indietro!}{}{-4}{lf10 1, $$-524}{0}{}
 {234}{Sì! Ecco Buggum!}{}{-4}{lf11 1, $$500}{237}{$$-500}
 {235}{No, ma lo porto presto indietro!}{}{-4}{lf11 1, $$-499}{0}{}
-{237}{È stato un piacere fare affari con voi, amico mio!}{È stato un piacere fare affari con voi, amico mio!}{}{}{}{lf14 1}
+{237}{È stato un piacere fare affari con voi, amico mio!}{È stato un piacere fare affari con voi, amica mia!}{}{}{}{lf14 1}
 {238}{E ora tu aiuta me a scavare Misk?}{}{-4}{}{240}{}
 {240}{Naturalmente. Prima di tutto, prendi questa pala...}{Naturalmente. Prima di tutto, prendi questa pala...}{}{}{}{in -5614}
 {241}{Pala-a-la?}{}{-4}{}{243}{}
@@ -183,7 +183,7 @@
 {267}{Va bene, Buggum! Grazie!}{}{-4}{}{}{fl 270}
 {268}{Aspetta! Altre domande!}{}{-4}{}{198}{}
 {270}{Va bene! Non perderti! Se hai bisogno di qualcosa, torna pure a chiedere al vecchio Bingham!}{Va bene! Non perderti! Se hai bisogno di qualcosa, torna pure a chiedere al vecchio Bingham!}{}{}{}{}
-{274}{Mph. Te lo dico io, amico... Sono un nano piuttosto tollerante, ma non sopporto di vederti. Perché non te ne vai e basta...?}{Mph. Te lo dico io, amico... Sono un nano piuttosto tollerante, ma non sopporto di vederti. Perché non te ne vai e basta...?}{}{}{}{}
+{274}{Mph. Te lo dico io, amico... Sono un nano piuttosto tollerante, ma non sopporto di vederti. Perché non te ne vai e basta...?}{Mph. Te lo dico io, amica... Sono un nano piuttosto tollerante, ma non sopporto di vederti. Perché non te ne vai e basta...?}{}{}{}{}
 {275}{Un momento. Parliamo della cosa razionalmente...}{}{5}{}{283}{re +10}
 {276}{Il vostro cuore tollererà ancor meno la mia lama...}{}{5}{}{}{re -10, co, fl 293}
 {277}{So di non essere molto intelligente, ma cerco di essere gentile! Posso chiederti delle cose?}{}{-4}{}{198}{re +20}
@@ -194,7 +194,7 @@
 {284}{Farò tutto il necessario per farti cambiare idea...}{}{5}{}{288}{re +10}
 {285}{Sarà facile dimenticarsene una volta che ti sarai fatto decapitare...}{}{5}{}{}{re -10, co, fl 293}
 {286}{Mi spiace che veda le cose in questo modo. Tolgo il disturbo.}{}{5}{}{0}{}
-{288}{Va bene, amico. Vedo che stai facendo un tentativo onesto per convincermi. Ti vengo incontro a metà strada...}{Va bene, amico. Vedo che stai facendo un tentativo onesto per convincermi. Ti vengo incontro a metà strada...}{}{}{}{}
+{288}{Va bene, amico. Vedo che stai facendo un tentativo onesto per convincermi. Ti vengo incontro a metà strada...}{Va bene, amica. Vedo che stai facendo un tentativo onesto per convincermi. Ti vengo incontro a metà strada...}{}{}{}{}
 {289}{Ne sono davvero felice. Posso chiedervi il vostro nome?}{}{5}{lf16 0}{14}{lf16 1}
 {290}{Meraviglioso, Bingham. Posso farti qualche domanda?}{}{5}{lf16 1}{53}{}
 {291}{E:}{}{5}{}{0}{}

@@ -5,7 +5,7 @@
 {5}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
 {6}{C:}{}{1}{}{25}{}
 {7}{E:}{}{1}{}{0}{}
-{8}{La tua magia sembra potente. Sei il benvenuto nel mio negozio, mago. Come posso esserti utile?}{La tua magia sembra potente. Sei il benvenuto nel mio negozio, mago. Come posso esserti utile?}{}{}{}{}
+{8}{La tua magia sembra potente. Sei il benvenuto nel mio negozio, mago. Come posso esserti utile?}{La tua magia sembra potente. Sei la benvenuta nel mio negozio, maga. Come posso esserti utile?}{}{}{}{}
 {9}{T:9}{}{1}{}{25}{}
 {10}{Che genere di merce trattate qui?}{}{5}{}{30}{}
 {11}{Uh... Che c'hai 'qui?}{}{-4}{}{30}{}
@@ -37,7 +37,7 @@
 {37}{B:}{}{1}{}{25}{}
 {38}{C:}{}{1}{}{25}{}
 {39}{E:}{}{1}{}{0}{}
-{40}{Perché sei tornato? Non permetterò che la natura magica del mio lavoro venga rovinata da uno come te. Lascia subito il mio negozio!}{Perché sei tornato? Non permetterò che la natura magica del mio lavoro venga rovinata da uno come te. Lascia subito il mio negozio!}{}{}{}{lf2 1}
+{40}{Perché sei tornato? Non permetterò che la natura magica del mio lavoro venga rovinata da uno come te. Lascia subito il mio negozio!}{Perché sei tornata? Non permetterò che la natura magica del mio lavoro venga rovinata da una come te. Lascia subito il mio negozio!}{}{}{}{lf2 1}
 {41}{I:}{}{1}{}{0}{re -3}
 {42}{F:}{}{1}{}{0}{re -1}
 {43}{E:}{}{1}{}{0}{}

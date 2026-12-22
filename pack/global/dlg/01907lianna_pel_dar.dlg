@@ -11,7 +11,7 @@
 {16}{Signora! Vi prego! Non possiamo trattarci con maggiore civiltà?}{}{5}{}{27}{re +10}
 {17}{Siete pericolosamente vicina a buscarle, ragazza...}{}{5}{}{20}{re -5}
 {18}{E:}{}{5}{}{0}{}
-{20}{Oh, davvero? Dernholm sarà anche un regno morente, ma i suoi figli sono ancora guerrieri. Volete mettermi alla prova, straniero?}{Oh, davvero? Dernholm sarà anche un regno morente, ma i suoi figli sono ancora guerrieri. Volete mettermi alla prova, straniero?}{}{}{}{}
+{20}{Oh, davvero? Dernholm sarà anche un regno morente, ma i suoi figli sono ancora guerrieri. Volete mettermi alla prova, straniero?}{Oh, davvero? Dernholm sarà anche un regno morente, ma i suoi figli sono ancora guerrieri. Volete mettermi alla prova, straniera?}{}{}{}{}
 {21}{Forse no. Accettate le mie scuse. Ma potremmo parlare, signora?}{}{5}{}{27}{re +15}
 {22}{Questo regno è patetico. E ancor di più perché ci siete voi...}{}{5}{}{}{co, fl 25}
 {23}{E:}{}{5}{lf1 1}{0}{}
@@ -97,9 +97,9 @@
 {124}{[I suoi occhi si spalancano, increduli.] Oh mio dio. Maximillian...? Non avremmo mai sognato che fosse ancora vivo. Dove? Dov'è...?}{[I suoi occhi si spalancano, increduli.] Oh mio dio. Maximillian...? Non avremmo mai sognato che fosse ancora vivo. Dove? Dov'è...?}{}{}{}{}
 {125}{Si trova sull'Isola della Disperazione... [Raccontale la storia.]}{}{5}{qa1072 1, qb1072 3}{127}{}
 {126}{Si trova sull'Isola della Disperazione... [Raccontale la storia.]}{}{5}{qa1164 1, qb1164 3}{160}{}
-{127}{Capisco. [C'è determinazione nei suoi occhi. E speranza.] Grazie, amico mio. Mio padre sarebbe stato così felice... parlava incessantemente di Maximillian, dicendo quanto la Cumbria sarebbe stata ancora più grande se avesse preso il suo legittimo posto sul trono. [Guarda a est.] Forse questo potrebbe ancora avverarsi. Me ne andrò, e tornerò con il vero Re...}{Capisco. [C'è determinazione nei suoi occhi. E speranza.] Grazie, amico mio. Mio padre sarebbe stato così felice... parlava incessantemente di Maximillian, dicendo quanto la Cumbria sarebbe stata ancora più grande se avesse preso il suo legittimo posto sul trono. [Guarda a est.] Forse questo potrebbe ancora avverarsi. Me ne andrò, e tornerò con il vero Re...}{}{}{}{qu1072 4, lf7 1}
+{127}{Capisco. [C'è determinazione nei suoi occhi. E speranza.] Grazie, amico mio. Mio padre sarebbe stato così felice... parlava incessantemente di Maximillian, dicendo quanto la Cumbria sarebbe stata ancora più grande se avesse preso il suo legittimo posto sul trono. [Guarda a est.] Forse questo potrebbe ancora avverarsi. Me ne andrò, e tornerò con il vero Re...}{Capisco. [C'è determinazione nei suoi occhi. E speranza.] Grazie, amica mia. Mio padre sarebbe stato così felice... parlava incessantemente di Maximillian, dicendo quanto la Cumbria sarebbe stata ancora più grande se avesse preso il suo legittimo posto sul trono. [Guarda a est.] Forse questo potrebbe ancora avverarsi. Me ne andrò, e tornerò con il vero Re...}{}{}{}{qu1072 4, lf7 1}
 {128}{Spero proprio di sì. Addio, Lianna...}{}{5}{}{-2}{}
-{132}{Sì, certamente. Sono sempre lieta di addestrare un compagno d'armi. Sapete che per tradizione devo chiedervi 500 monete d'oro...}{Sì, certamente. Sono sempre lieta di addestrare un compagno d'armi. Sapete che per tradizione devo chiedervi 500 monete d'oro...}{}{}{}{}
+{132}{Sì, certamente. Sono sempre lieta di addestrare un compagno d'armi. Sapete che per tradizione devo chiedervi 500 monete d'oro...}{Sì, certamente. Sono sempre lieta di addestrare una compagna d'armi. Sapete che per tradizione devo chiedervi 500 monete d'oro...}{}{}{}{}
 {133}{Certamente. Ecco il denaro... [Glielo date.]}{}{5}{$$500}{146}{$$-500}
 {134}{Capisco. Forse tornerò più tardi. Ma ancora qualche domanda...}{}{5}{$$500}{48}{}
 {135}{Non ho i soldi al momento...}{}{5}{$$-499}{155}{}
@@ -120,7 +120,7 @@
 {155}{Mhm. Beh, puoi benissimo tornare qui quando avrai i soldi...}{Mhm. Beh, puoi benissimo tornare qui quando avrai i soldi...}{}{}{}{}
 {156}{K:}{}{1}{}{48}{}
 {157}{E:}{}{1}{}{0}{}
-{160}{Capisco. [C'è determinazione nei suoi occhi. E speranza.] Grazie, amico mio. Mio padre sarebbe stato così felice... parlava incessantemente di Maximillian, dicendo quanto la Cumbria sarebbe stata ancora più grande se avesse preso il suo legittimo posto sul trono. [Guarda a est.] Forse questo potrebbe ancora avverarsi. Me ne andrò, e tornerò con il vero Re...}{Capisco. [C'è determinazione nei suoi occhi. E speranza.] Grazie, amico mio. Mio padre sarebbe stato così felice... parlava incessantemente di Maximillian, dicendo quanto la Cumbria sarebbe stata ancora più grande se avesse preso il suo legittimo posto sul trono. [Guarda a est.] Forse questo potrebbe ancora avverarsi. Me ne andrò, e tornerò con il vero Re...}{}{}{}{qu1164 4, lf7 1}
+{160}{Capisco. [C'è determinazione nei suoi occhi. E speranza.] Grazie, amico mio. Mio padre sarebbe stato così felice... parlava incessantemente di Maximillian, dicendo quanto la Cumbria sarebbe stata ancora più grande se avesse preso il suo legittimo posto sul trono. [Guarda a est.] Forse questo potrebbe ancora avverarsi. Me ne andrò, e tornerò con il vero Re...}{Capisco. [C'è determinazione nei suoi occhi. E speranza.] Grazie, amica mia. Mio padre sarebbe stato così felice... parlava incessantemente di Maximillian, dicendo quanto la Cumbria sarebbe stata ancora più grande se avesse preso il suo legittimo posto sul trono. [Guarda a est.] Forse questo potrebbe ancora avverarsi. Me ne andrò, e tornerò con il vero Re...}{}{}{}{qu1164 4, lf7 1}
 {161}{Spero proprio di sì. Addio, Lianna...}{}{5}{}{-2}{}
 {165}{Vi serviva qualcos'altro?}{Vi serviva qualcos'altro?}{}{}{}{}
 {166}{K:}{}{1}{}{48}{}

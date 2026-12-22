@@ -68,7 +68,7 @@
 {78}{Ehm... Chi Simmeun Tore?}{}{-4}{}{105}{}
 {79}{Io ave' altre domande!}{}{-4}{}{45}{}
 {80}{E:}{}{1}{}{0}{}
-{82}{Tulla? Spiacente, amico mio, sono vincolato da un giuramento a non rivelare mai tale segreto...}{Tulla? Spiacente, amico mio, sono vincolato da un giuramento a non rivelare mai tale segreto...}{}{14}{}{}
+{82}{Tulla? Spiacente, amico mio, sono vincolato da un giuramento a non rivelare mai tale segreto...}{Tulla? Spiacente, amica mia, sono vincolato da un giuramento a non rivelare mai tale segreto...}{}{14}{}{}
 {83}{Capisco. Perché ve ne siete andato da lì?}{}{5}{}{89}{lf3 1}
 {84}{Ancora qualche domanda generale...}{}{5}{}{45}{}
 {85}{Capisco. Perché tu lasciato Toola?}{}{-4}{}{89}{lf3 1}
@@ -94,7 +94,7 @@
 {108}{Ehm... come è Toola, Perry?}{}{-4}{}{67}{lf2 1}
 {109}{Io ave' altre domande!}{}{-4}{}{45}{}
 {110}{E:}{}{1}{}{0}{}
-{112}{Mh. Una proposta interessante. Sembrate davvero un viaggiatore esperto, amico mio... ma cosa fate VOI in giro per il mondo? Cosa vi spinge fin laggiù a Tarant?}{Mh. Una proposta interessante. Sembrate davvero un viaggiatore esperto, amico mio... ma cosa fate VOI in giro per il mondo? Cosa vi spinge fin laggiù a Tarant?}{}{18}{}{}
+{112}{Mh. Una proposta interessante. Sembrate davvero un viaggiatore esperto, amico mio... ma cosa fate VOI in giro per il mondo? Cosa vi spinge fin laggiù a Tarant?}{Mh. Una proposta interessante. Sembrate davvero una viaggiatrice esperta, amica mia... ma cosa fate VOI in giro per il mondo? Cosa vi spinge fin laggiù a Tarant?}{}{18}{}{}
 {113}{È una storia molto lunga, Perriman... [Raccontagli tutto.]}{}{5}{}{119}{}
 {114}{Sono solo in viaggio, proprio come te, vecchio mio...}{}{5}{}{143}{}
 {115}{Quella storia LUNGA, Perry... [Raccontagli tutto.]}{}{-4}{}{119}{}
@@ -127,7 +127,7 @@
 {149}{E:}{}{1}{}{0}{}
 {150}{Non credo. Non sono un esperto in materia, ma penso che i compagni di viaggio debbano condividere una fiducia reciproca. Forse dovremmo prendere strade separate...}{Non credo. Non sono un esperto in materia, ma penso che i compagni di viaggio debbano condividere una fiducia reciproca. Forse dovremmo prendere strade separate...}{}{24}{}{}
 {151}{E:}{}{1}{}{0}{}
-{153}{Beh, uh... non ne sono così sicuro. Sei sicuro di essere stato completamente onesto con me riguardo ai tuoi piani? Cosa ti spinge a Tarant?}{Beh, uh... non ne sono così sicuro. Sei sicuro di essere stato completamente onesto con me riguardo ai tuoi piani? Cosa ti spinge a Tarant?}{}{25}{}{}
+{153}{Beh, uh... non ne sono così sicuro. Sei sicuro di essere stato completamente onesto con me riguardo ai tuoi piani? Cosa ti spinge a Tarant?}{Beh, uh... non ne sono così sicuro. Sei sicura di essere stata completamente onesta con me riguardo ai tuoi piani? Cosa ti spinge a Tarant?}{}{25}{}{}
 {154}{È una storia molto lunga, Perriman... [Raccontagli tutto.]}{}{5}{}{126}{}
 {155}{Come ho detto, sto solo viaggiando, come voi, vecchio mio...}{}{5}{}{143}{}
 {156}{Va bene... è storia LUNGA, Perriman! [Raccontagli tutto.]}{}{-4}{}{126}{}
@@ -138,7 +138,7 @@
 {162}{Sì, ma forse un'altra volta. Qualche altra domanda...}{}{5}{$$500}{45}{}
 {163}{No... riparleremo di questo più tardi. Ancora qualche domanda...}{}{5}{$$-499}{45}{}
 {164}{E:}{}{5}{}{0}{}
-{166}{Molto bene, allora! Lascia che ti mostri un paio di cose... [Lo fa.] ...ed ecco fatto! Sei Esperto in Guarigione! Complimenti! Se mai desiderassi diventare Maestro guaritore, dovresti cercare Fawn a Qintarra.}{Molto bene, allora! Lascia che ti mostri un paio di cose... [Lo fa.] ...ed ecco fatto! Sei Esperto in Guarigione! Complimenti! Se mai desiderassi diventare Maestro guaritore, dovresti cercare Fawn a Qintarra.}{}{27}{}{$$-500, tr 10 2, ru2170}
+{166}{Molto bene, allora! Lascia che ti mostri un paio di cose... [Lo fa.] ...ed ecco fatto! Sei Esperto in Guarigione! Complimenti! Se mai desiderassi diventare Maestro guaritore, dovresti cercare Fawn a Qintarra.}{Molto bene, allora! Lascia che ti mostri un paio di cose... [Lo fa.] ...ed ecco fatto! Sei Esperta in Guarigione! Complimenti! Se mai desiderassi diventare Maestro guaritore, dovresti cercare Fawn a Qintarra.}{}{27}{}{$$-500, tr 10 2, ru2170}
 {167}{Vi ringrazio. Ancora qualche domanda...}{}{5}{}{45}{}
 {168}{E:}{}{5}{}{0}{}
 {170}{Eh... scusate, ma conosco questo signore. Il signor Tarrelond-Ashe era uno studente a Tulla mentre c'ero anch'io. Ha lasciato gli studi prima di finirli... Immagino che questo vi dica abbastanza sul tipo di individuo che è. Non mi fido per niente di lui, e fareste bene a non farlo neanche voi.}{Eh... scusate, ma conosco questo signore. Il signor Tarrelond-Ashe era uno studente a Tulla mentre c'ero anch'io. Ha lasciato gli studi prima di finirli... Immagino che questo vi dica abbastanza sul tipo di individuo che è. Non mi fido per niente di lui, e fareste bene a non farlo neanche voi.}{}{28}{}{}
@@ -250,9 +250,9 @@
 {304}{E:}{}{1}{}{0}{}
 {306}{Sì, naturalmente. Aspetterò proprio qui. Cerca di non farmi aspettare troppo, però. Non si sa mai cosa può succedere...}{Sì, naturalmente. Aspetterò proprio qui. Cerca di non farmi aspettare troppo, però. Non si sa mai cosa può succedere...}{}{33}{}{}
 {307}{E:}{}{1}{}{0}{}
-{309}{Beh, cielo! Questo è piuttosto inatteso. Non posso dire di essere felice di vederti andare, amico! Stavo apprezzando il tempo trascorso insieme. Chissà... forse le nostre strade si incroceranno di nuovo. Buona giornata...}{Beh, cielo! Questo è piuttosto inatteso. Non posso dire di essere felice di vederti andare, amico! Stavo apprezzando il tempo trascorso insieme. Chissà... forse le nostre strade si incroceranno di nuovo. Buona giornata...}{}{34}{}{lf31 1}
+{309}{Beh, cielo! Questo è piuttosto inatteso. Non posso dire di essere felice di vederti andare, amico! Stavo apprezzando il tempo trascorso insieme. Chissà... forse le nostre strade si incroceranno di nuovo. Buona giornata...}{Beh, cielo! Questo è piuttosto inatteso. Non posso dire di essere felice di vederti andare, amica! Stavo apprezzando il tempo trascorso insieme. Chissà... forse le nostre strade si incroceranno di nuovo. Buona giornata...}{}{34}{}{lf31 1}
 {310}{E:}{}{1}{}{0}{}
-{312}{Salve! Che piacere rivedervi, amico mio! Cosa vi riporta da queste parti?}{Salve! Che piacere rivedervi, amico mio! Cosa vi riporta da queste parti?}{}{35}{}{}
+{312}{Salve! Che piacere rivedervi, amico mio! Cosa vi riporta da queste parti?}{Salve! Che piacere rivedervi, amica mia! Cosa vi riporta da queste parti?}{}{35}{}{}
 {313}{Ti unisci a me?}{}{1}{pa -6577}{332}{jo 0 335}
 {314}{Ti unisci a me?}{}{1}{pa 6577}{318}{}
 {315}{Sembri arrabbiato con me, Perriman. C'è qualcosa che posso fare?}{}{5}{re -20}{268}{}
@@ -268,7 +268,7 @@
 {325}{E:}{}{1}{lf5 1}{0}{}
 {326}{[Perriman sembra combattuto, ma annuisce.] Sì... immagino tu abbia ragione. Ma sappi che avevo detto che era una pessima idea! Tarrelond-Ashe non è amico di nessuno!}{[Perriman sembra combattuto, ma annuisce.] Sì... immagino tu abbia ragione. Ma sappi che avevo detto che era una pessima idea! Tarrelond-Ashe non è amico di nessuno!}{}{37}{}{}
 {327}{Ti unisci a me?}{}{1}{}{318}{jo 0 335}
-{328}{Sì, sono sicuro che ti abbia convinto di essere un bravo ragazzo. Ma il fatto è che non è altro che malvagio... un oscuro negromante fino al midollo. E in più, non ha avuto la spina dorsale per finire i suoi studi a Tulla. Imperdonabile, per i miei standard. No, temo che dovrai semplicemente scegliere tra di noi...}{Sì, sono sicuro che ti abbia convinto di essere un bravo ragazzo. Ma il fatto è che non è altro che malvagio... un oscuro negromante fino al midollo. E in più, non ha avuto la spina dorsale per finire i suoi studi a Tulla. Imperdonabile, per i miei standard. No, temo che dovrai semplicemente scegliere tra di noi...}{}{38}{}{}
+{328}{Sì, sono sicuro che ti abbia convinto di essere un bravo ragazzo. Ma il fatto è che non è altro che malvagio... un oscuro negromante fino al midollo. E in più, non ha avuto la spina dorsale per finire i suoi studi a Tulla. Imperdonabile, per i miei standard. No, temo che dovrai semplicemente scegliere tra di noi...}{Sì, sono sicuro che ti abbia convinto di essere una brava ragazza. Ma il fatto è che non è altro che malvagio... un oscuro negromante fino al midollo. E in più, non ha avuto la spina dorsale per finire i suoi studi a Tulla. Imperdonabile, per i miei standard. No, temo che dovrai semplicemente scegliere tra di noi...}{}{38}{}{}
 {329}{Ma Perriman...}{}{5}{}{-15}{}
 {330}{Ehm... Perry...}{}{-4}{}{-15}{}
 {332}{C'è altro?}{C'è altro?}{}{39}{}{}
@@ -276,7 +276,7 @@
 {334}{E:}{}{1}{}{0}{}
 {335}{Ma certo! La vita non è affatto eccitante quando non ci sei. Partiamo!}{Ma certo! La vita non è affatto eccitante quando non ci sei. Partiamo!}{}{40}{}{lf31 0}
 {336}{E:}{}{1}{}{0}{}
-{338}{Oh, eccoti! Pensavo che te ne fossi andato per sempre! Non so dirti quanto sia felice di vedere che sei tornato, e sano e salvo. C'era qualcosa di cui avevi bisogno?}{Oh, eccoti! Pensavo che te ne fossi andato per sempre! Non so dirti quanto sia felice di vedere che sei tornato, e sano e salvo. C'era qualcosa di cui avevi bisogno?}{}{41}{}{}
+{338}{Oh, eccoti! Pensavo che te ne fossi andato per sempre! Non so dirti quanto sia felice di vedere che sei tornato, e sano e salvo. C'era qualcosa di cui avevi bisogno?}{Oh, eccoti! Pensavo che te ne fossi andata per sempre! Non so dirti quanto sia felice di vedere che sei tornata, e sana e salva. C'era qualcosa di cui avevi bisogno?}{}{41}{}{}
 {339}{Speravo che potessi unirti di nuovo a me, Perriman}{}{1}{pa -6577}{332}{jo 0 344}
 {340}{Speravo che potessi unirti di nuovo a me, Perriman}{}{1}{pa 6577}{318}{}
 {341}{E:}{}{1}{}{0}{}
@@ -285,7 +285,7 @@
 {352}{Non ci sono mai stato, ma possiedo alcuni testi che descrivono questo luogo. Tristi Colline, credo si chiami così. Legato a quella profezia dei Panarii, se non erro... e pare che vi si trovi anche uno splendido tempio Panarii. Mi sembra di ricordare d'aver letto che era caduto in disuso...}{Non ci sono mai stato, ma possiedo alcuni testi che descrivono questo luogo. Tristi Colline, credo si chiami così. Legato a quella profezia dei Panarii, se non erro... e pare che vi si trovi anche uno splendido tempio Panarii. Mi sembra di ricordare d'aver letto che era caduto in disuso...}{}{43}{}{}
 {353}{K:}{}{1}{}{195}{}
 {354}{E:}{}{1}{}{0}{}
-{356}{Questa è Tarant, amico mio! Una delle più grandi città nella storia di Arcanum! Una vasta popolazione umana, fortemente influenzata dalle tecnologie più recenti e apparentemente avversa alle vie della magia. Beh, nessun posto è perfetto. Ho sempre desiderato vedere l'Università di Tarant...}{Questa è Tarant, amico mio! Una delle più grandi città nella storia di Arcanum! Una vasta popolazione umana, fortemente influenzata dalle tecnologie più recenti e apparentemente avversa alle vie della magia. Beh, nessun posto è perfetto. Ho sempre desiderato vedere l'Università di Tarant...}{}{44}{}{}
+{356}{Questa è Tarant, amico mio! Una delle più grandi città nella storia di Arcanum! Una vasta popolazione umana, fortemente influenzata dalle tecnologie più recenti e apparentemente avversa alle vie della magia. Beh, nessun posto è perfetto. Ho sempre desiderato vedere l'Università di Tarant...}{Questa è Tarant, amica mia! Una delle più grandi città nella storia di Arcanum! Una vasta popolazione umana, fortemente influenzata dalle tecnologie più recenti e apparentemente avversa alle vie della magia. Beh, nessun posto è perfetto. Ho sempre desiderato vedere l'Università di Tarant...}{}{44}{}{}
 {357}{K:}{}{1}{}{195}{}
 {358}{E:}{}{1}{}{0}{}
 {360}{Credo che questa sia Radice Nera. Piccolo villaggio di pescatori e porto. C'è stata una guerra hier, molti anni fa... Re Praetor di Cumbria attaccò la città e la diede alle fiamme. Ci sono voluti molti anni, ma a quanto pare il luogo si è ripreso piuttosto bene...}{Credo che questa sia Radice Nera. Piccolo villaggio di pescatori e porto. C'è stata una guerra hier, molti anni fa... Re Praetor di Cumbria attaccò la città e la diede alle fiamme. Ci sono voluti molti anni, ma a quanto pare il luogo si è ripreso piuttosto bene...}{}{45}{}{}
@@ -306,7 +306,7 @@
 {380}{Questa sembra essere la leggendaria T'sen-Ang! Dimora degli Elfi Oscuri! Non avrei mai pensato che esistesse davvero, figurarsi trovarmi proprio nel bel mezzo di essa! [Si guarda intorno con circospezione.] Certo, non so se essere poi così felice di trovarmi qui. Dovremmo fare molta attenzione a con chi parliamo...}{Questa sembra essere la leggendaria T'sen-Ang! Dimora degli Elfi Oscuri! Non avrei mai pensato che esistesse davvero, figurarsi trovarmi proprio nel bel mezzo di essa! [Si guarda intorno con circospezione.] Certo, non so se essere poi così felice di trovarmi qui. Dovremmo fare molta attenzione a con chi parliamo...}{}{50}{}{}
 {381}{K:}{}{1}{}{195}{}
 {382}{E:}{}{1}{}{0}{}
-{534}{Non posso dire di saperne molto sulla compagnia, amico mio. Non ho trascorso molto tempo fuori da Tulla. Però ci sono passato davanti l'altro giorno... c'è un simbolo sul loro stemma che non riesco a collocare... qualcosa di antico e non del tutto piacevole...}{Non posso dire di saperne molto sulla compagnia, amico mio. Non ho trascorso molto tempo fuori da Tulla. Però ci sono passato davanti l'altro giorno... c'è un simbolo sul loro stemma che non riesco a collocare... qualcosa di antico e non del tutto piacevole...}{}{51}{}{}
+{534}{Non posso dire di saperne molto sulla compagnia, amico mio. Non ho trascorso molto tempo fuori da Tulla. Però ci sono passato davanti l'altro giorno... c'è un simbolo sul loro stemma che non riesco a collocare... qualcosa di antico e non del tutto piacevole...}{Non posso dire di saperne molto sulla compagnia, amica mia. Non ho trascorso molto tempo fuori da Tulla. Però ci sono passato davanti l'altro giorno... c'è un simbolo sul loro stemma che non riesco a collocare... qualcosa di antico e non del tutto piacevole...}{}{51}{}{}
 {535}{K:}{}{1}{}{195}{}
 {536}{E:}{}{1}{}{0}{}
 {538}{Gilbert Bates? C'entra qualcosa con quella maledetta tecnologia, vero? Non avrei nulla a che fare con gente simile se potessi evitarlo...}{Gilbert Bates? C'entra qualcosa con quella maledetta tecnologia, vero? Non avrei nulla a che fare con gente simile se potessi evitarlo...}{}{52}{}{}
@@ -365,6 +365,6 @@
 {612}{Sì, ma forse un'altra volta. Solo un'altra cosa...}{}{5}{$$500}{174}{}
 {613}{No... riparleremo di questo più tardi. Solo un'altra cosa...}{}{5}{$$-499}{174}{}
 {614}{E:}{}{5}{}{0}{}
-{615}{Molto bene, allora! Lascia che ti mostri un paio di cose... [Lo fa.] ...ed ecco fatto! Sei Esperto in Guarigione! Complimenti!}{Molto bene, allora! Lascia che ti mostri un paio di cose... [Lo fa.] ...ed ecco fatto! Sei Esperto in Guarigione! Complimenti!}{}{75}{}{$$-500, tr 10 2}
+{615}{Molto bene, allora! Lascia che ti mostri un paio di cose... [Lo fa.] ...ed ecco fatto! Sei Esperto in Guarigione! Complimenti!}{Molto bene, allora! Lascia che ti mostri un paio di cose... [Lo fa.] ...ed ecco fatto! Sei Esperta in Guarigione! Complimenti!}{}{75}{}{$$-500, tr 10 2}
 {616}{Grazie. Solo un'altra cosa...}{}{5}{}{174}{}
 {617}{E:}{}{5}{}{0}{}

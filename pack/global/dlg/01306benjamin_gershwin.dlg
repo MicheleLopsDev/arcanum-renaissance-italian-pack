@@ -13,7 +13,7 @@
 {13}{Signore... cerchiamo di trovare un punto d'incontro...}{}{5}{}{24}{re41}
 {14}{Vi irriterete ancora di più se continuate a cianciare...}{}{5}{}{16}{re -5}
 {15}{E:}{}{5}{}{0}{}
-{16}{Ah, davvero? Non sono sicuro di apprezzare le vostre minacce, straniero. Non sono certo un giovanotto, ma so ancora difendermi quando se ne presenta il bisogno...}{Ah, davvero? Non sono sicuro di apprezzare le vostre minacce, straniero. Non sono certo un giovanotto, ma so ancora difendermi quando se ne presenta il bisogno...}{}{}{}{}
+{16}{Ah, davvero? Non sono sicuro di apprezzare le vostre minacce, straniero. Non sono certo un giovanotto, ma so ancora difendermi quando se ne presenta il bisogno...}{Ah, davvero? Non sono sicuro di apprezzare le vostre minacce, straniera. Non sono certo un giovanotto, ma so ancora difendermi quando se ne presenta il bisogno...}{}{}{}{}
 {17}{Non sono qui per creare problemi. Forse possiamo fare pace...?}{}{5}{}{24}{re +15}
 {18}{Scopriamolo, vecchio mio...}{}{5}{}{}{co, fl 23}
 {19}{E:}{}{5}{}{0}{}
@@ -77,16 +77,16 @@
 {92}{[Fallo.]}{}{1}{ra 6}{116}{}
 {93}{[Fallo.]}{}{1}{ra 7}{120}{}
 {94}{[Fallo.]}{}{1}{ra 8}{124}{}
-{96}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un umano!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un umano!}{}{}{}{}
+{96}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un umano!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un'umana!}{}{}{}{}
 {97}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
 {98}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
 {100}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un nano!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un nano!}{}{}{}{}
 {101}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
 {102}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
-{104}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un elfo!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un elfo!}{}{}{}{}
+{104}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un elfo!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un'elfa!}{}{}{}{}
 {105}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
 {106}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
-{108}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzelfo!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzelfo!}{}{}{}{}
+{108}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzelfo!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero una mezzelfa!}{}{}{}{}
 {109}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
 {110}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
 {112}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero uno gnomo!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero uno gnomo!}{}{}{}{}
@@ -95,10 +95,10 @@
 {116}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un halfling!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un halfling!}{}{}{}{}
 {117}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
 {118}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
-{120}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzorco!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzorco!}{}{}{}{}
+{120}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzorco!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero una mezzorca!}{}{}{}{}
 {121}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
 {122}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
-{124}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzorco!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzorco!}{}{}{}{}
+{124}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzogre!}{Ah... oh! Molto interessante! Sarei pronto a scommettere, senza dubbio, che siete davvero un mezzogre!}{}{}{}{}
 {125}{I vostri poteri mi stupiscono, Benjamin...}{}{5}{}{128}{}
 {126}{Ehm... sì! Tu ragione! Tu furbo!}{}{-4}{}{128}{}
 {128}{Sì, sì, lo so. Ma ricordate, non sono io, è la scienza! E la frenologia è la scienza del futuro...!}{Sì, sì, lo so. Ma ricordate, non sono io, è la scienza! E la frenologia è la scienza del futuro...!}{}{}{}{}
@@ -134,7 +134,7 @@
 {210}{300 monete! Devo averli!}{300 monete! Devo averli!}{}{}{}{}
 {211}{Affare fatto! [Dagli i teschi.]}{}{5}{}{80}{$$200, lf4 1, in 5629}
 {212}{Mi dispiace, ma no. Buona giornata.}{}{5}{}{0}{lf5 1}
-{220}{Siete tornato per vendermi i teschi?}{Siete tornato per vendermi i teschi?}{}{}{}{}
+{220}{Siete tornato per vendermi i teschi?}{Siete tornata per vendermi i teschi?}{}{}{}{}
 {221}{Sì, li ho. Il prezzo è di 400 monete.}{}{5}{in 5629}{230}{}
 {222}{No, non l'ho fatto.}{}{5}{}{0}{fl 229}
 {229}{Ebbene, allora vi prego di non continuare a venire qui a tormentarmi.}{Ebbene, allora vi prego di non continuare a venire qui a tormentarmi.}{}{}{}{}

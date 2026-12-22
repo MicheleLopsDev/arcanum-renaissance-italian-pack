@@ -165,12 +165,12 @@
 {179}{Maledetti dadi!}{}{5}{lf2 1}{-56}{ }
 {180}{ohhh nooooooo!}{}{-4}{lf2 0}{-56}{ }
 {181}{ohhh nooooooo!}{}{-4}{lf2 1}{-56}{ }
-{185}{Avete vinto, amico mio.}{Avete vinto, amico mio.}{}{}{}{ }
+{185}{Avete vinto, amico mio.}{Avete vinto, amica mia.}{}{}{}{ }
 {186}{Siete pronto a ricominciare?}{}{5}{gv1019 5}{-59}{$$ 5}
 {187}{Siete pronto a ricominciare?}{}{5}{gv1019 10}{-59}{$$ 10}
 {188}{un altr volta!}{}{-4}{gv1019 5}{-59}{$$ 5}
 {189}{un altr volta!}{}{-4}{gv1019 10}{-59}{$$ 10}
-{196}{Avete perso, amico mio.}{Avete perso, amico mio.}{}{}{}{ }
+{196}{Avete perso, amico mio.}{Avete perso, amica mia.}{}{}{}{ }
 {197}{Siete pronto a ricominciare?}{}{5}{gv1019 5, $$ 10}{-59}{$$ -5}
 {198}{Siete pronto a ricominciare?}{}{5}{gv1019 10, $$ 20}{-59}{$$ -10}
 {199}{Siete pronto a ricominciare?}{}{5}{gv1019 5, $$ -9}{231}{$$ -5}
@@ -221,7 +221,7 @@
 {251}{Giochi a dadi con me?}{}{-4}{$$10, lf 16 0}{1}{}
 {252}{E:}{}{1}{}{-214}{lf 17 1}
 {253}{T: 8, 11}{}{1}{}{338}{}
-{257}{Oh, niente di che. Davvero un peccato per lo schianto della IFS Zephyr, non trovi? Ne sai qualcosa, amico?}{Oh, niente di che. Davvero un peccato per lo schianto della IFS Zephyr, non trovi? Ne sai qualcosa, amico?}{}{}{}{}
+{257}{Oh, niente di che. Davvero un peccato per lo schianto della IFS Zephyr, non trovi? Ne sai qualcosa, amico?}{Oh, niente di che. Davvero un peccato per lo schianto della IFS Zephyr, non trovi? Ne sai qualcosa, amica?}{}{}{}{}
 {258}{Certo. Sono sopravvissuto solo io... [Racconti la storia.]}{}{5}{}{-198}{}
 {259}{No. Non direi...}{}{5}{}{263}{}
 {260}{Uh, sì! Io era su dirigibile! [Racconti la storia.]}{}{-4}{}{-198}{}
@@ -239,7 +239,7 @@
 {288}{E:}{}{1}{}{-214}{lf 17 1}
 {290}{No, ne sono certo. E non mi va affatto di essere preso in giro, signore. Vi prego, occupatevi dei fatti vostri e lasciatemi in pace...}{No, ne sono certo. E non mi va affatto di essere preso in giro, signora. Vi prego, occupatevi dei fatti vostri e lasciatemi in pace...}{}{}{}{}
 {291}{E:}{}{1}{}{-214}{lf 17 1}
-{297}{È assolutamente fantastico! Un miracolo! Congratulazioni, amico mio! Posso offrirvi da bere?}{È assolutamente fantastico! Un miracolo! Congratulazioni, amico mio! Posso offrirvi da bere?}{}{}{}{}
+{297}{È assolutamente fantastico! Un miracolo! Congratulazioni, amico mio! Posso offrirvi da bere?}{È assolutamente fantastico! Un miracolo! Congratulazioni, amica mia! Posso offrirvi da bere?}{}{}{}{}
 {298}{Certo! [Lo beve.]}{}{5}{}{-195}{}
 {299}{Scusate, non bevo. Ma grazie per l'offerta...}{}{5}{}{303}{}
 {300}{Sì! Io bevo! [Lo beve.]}{}{-4}{}{-195}{}
@@ -259,12 +259,12 @@
 {319}{Sì, un vero peccato...}{}{5}{}{333}{}
 {320}{Io sa gnente di che tu parli...}{}{-4}{}{323}{}
 {321}{Uh, sì, quello triste...}{}{-4}{}{333}{}
-{323}{Be', sia come sia. Alla salute di Mr. Bates! Posso offrirvi un drink, amico, per fare un brindisi con me?}{Be', sia come sia. Alla salute di Mr. Bates! Posso offrirvi un drink, amico, per fare un brindisi con me?}{}{}{}{}
+{323}{Be', sia come sia. Alla salute di Mr. Bates! Posso offrirvi un drink, amico, per fare un brindisi con me?}{Be', sia come sia. Alla salute di Mr. Bates! Posso offrirvi un drink, amica, per fare un brindisi con me?}{}{}{}{}
 {324}{Certo, berrò con voi. [Lo beve.]}{}{5}{}{-195}{}
 {325}{Scusate, non bevo. Ma grazie per l'offerta...}{}{5}{}{303}{}
 {326}{Sì! Io bevo! [Lo beve.]}{}{-4}{}{-195}{}
 {327}{Uh... io no bevo...}{}{-4}{}{303}{}
-{329}{Mi sto solo godendo il mio drink, amico. Senza offesa, ma preferirei essere lasciato in pace...}{Mi sto solo godendo il mio drink, amico. Senza offesa, ma preferirei essere lasciato in pace...}{}{}{}{}
+{329}{Mi sto solo godendo il mio drink, amico. Senza offesa, ma preferirei essere lasciato in pace...}{Mi sto solo godendo il mio drink, amica. Senza offesa, ma preferirei essere lasciato in pace...}{}{}{}{}
 {330}{E:}{}{1}{}{0}{lf 17 1}
 {332}{Buona giornata, amico...}{Buona giornata, signora...}{}{}{}{}
 {333}{Sì, una vera vergogna davvero... Vi dirò... vi offro da bere e brinderemo a Mr. Bates. Vi unite a me, signore?}{Sì, una vera vergogna davvero. Vi dirò... non è proprio il massimo della convenienza, ma vi offro da bere e brinderemo a Mr. Bates. Vi unite a me, signora?}{}{}{}{}
@@ -272,7 +272,7 @@
 {335}{Scusate, non bevo. Ma grazie per l'offerta...}{}{5}{}{303}{}
 {336}{Sì! Io bevo! [Lo beve.]}{}{-4}{}{-195}{}
 {337}{Uh... io no bevo...}{}{-4}{}{303}{}
-{338}{Interessato a una disfida d'ingegno? Scommetto 500 monete che non conoscete la risposta a una domanda che ho in mente. Che ne dite?}{Interessato a una disfida d'ingegno? Scommetto 500 monete che non conoscete la risposta a una domanda che ho in mente. Che ne dite?}{}{}{}{}
+{338}{Interessato a una disfida d'ingegno? Scommetto 500 monete che non conoscete la risposta a una domanda che ho in mente. Che ne dite?}{Interessata a una disfida d'ingegno? Scommetto 500 monete che non conoscete la risposta a una domanda che ho in mente. Che ne dite?}{}{}{}{}
 {339}{Certo...}{}{5}{$$500}{-208}{lf 17 1}
 {340}{Non ho 500 monete. Forse preferite giocare a dadi?}{}{5}{$$-499, lf 16 0}{1}{}
 {341}{Preferirei di gran lunga giocare a dadi...}{}{5}{$$10, lf 16 0}{1}{}

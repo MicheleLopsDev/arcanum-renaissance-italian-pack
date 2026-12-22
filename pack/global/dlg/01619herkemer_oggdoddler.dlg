@@ -51,7 +51,7 @@
 {57}{C:}{}{-4}{lf 8 0}{47}{lf 8 1}
 {58}{R:$0,1175 - 1184}{}{-4}{lf 7 0}{47}{lf 7 1}
 {59}{E:}{}{-4}{}{0}{}
-{60}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Credo però che vi serva un po' più di esperienza prima che io prenda i vostri soldi. Tornate quando sarete pronto.}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Credo però che vi serva un po' più di esperienza prima che io prenda i vostri soldi. Tornate quando sarete pronto.}{}{}{}{}
+{60}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Credo però che vi serva un po' più di esperienza prima che io prenda i vostri soldi. Tornate quando sarete pronto.}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronta a imparare. Credo però che vi serva un po' più di esperienza prima che io prenda i vostri soldi. Tornate quando sarete pronta.}{}{}{}{}
 {61}{K:}{}{1}{}{47}{}
 {62}{E:}{}{1}{}{0}{}
 {68}{Sono un semplice soldato... un veterano delle guerre con Tarant e Dernholm. [esitando un poco] Ora sono in pensione, vivo qui a Radice Nera. A volte offro insegnamento nelle arti marziali a coloro che ne hanno i requisiti e un genuino interesse nell'imparare. Sono soldi onesti, e mi piace la compagnia.}{Sono un semplice soldato... un veterano delle guerre con Tarant e Dernholm. [esitando un poco] Ora sono in pensione, vivo qui a Radice Nera. A volte offro insegnamento nelle arti marziali a coloro che ne hanno i requisiti e un genuino interesse nell'imparare. Sono soldi onesti, e mi piace la compagnia.}{}{}{}{}
@@ -105,7 +105,7 @@
 {128}{Io piace storia!}{}{-4}{}{131}{}
 {129}{Io dico Tarant è meglio.!}{}{-4}{}{193}{re -25}
 {130}{Mi dispiace per te.}{}{-4}{}{131}{}
-{131}{Avete dimostrato grande pazienza... il segno di un buon allievo. Se mai aveste bisogno di addestramento in Mischia, Schivare, Individuare Trappole o Armi da Fuoco, vi accetterò tra i miei discepoli.}{Avete dimostrato grande pazienza... il segno di un buon allievo. Se mai aveste bisogno di addestramento in Mischia, Schivare, Individuare Trappole o Armi da Fuoco, vi accetterò tra i miei discepoli.}{}{}{}{lf 13 1, re +25}
+{131}{Avete dimostrato grande pazienza... il segno di un buon allievo. Se mai aveste bisogno di addestramento in Mischia, Schivare, Individuare Trappole o Armi da Fuoco, vi accetterò tra i miei discepoli.}{Avete dimostrato grande pazienza... il segno di una buona allieva. Se mai aveste bisogno di addestramento in Mischia, Schivare, Individuare Trappole o Armi da Fuoco, vi accetterò tra i miei discepoli.}{}{}{}{lf 13 1, re +25}
 {132}{Siete davvero molto gentile.}{}{5}{}{47}{}
 {133}{A:}{}{5}{}{47}{}
 {134}{Che cosa state proponendo esattamente?}{}{5}{}{138}{}
@@ -117,7 +117,7 @@
 {140}{K:}{}{5}{}{47}{}
 {141}{Io voglio sapere di più.}{}{-4}{}{144}{}
 {142}{K:}{}{-4}{}{47}{}
-{144}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Ovvero, se avete avuto un addestramento di base e possedete abbastanza abilità per diventare un esperto.}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Ovvero, se avete avuto un addestramento di base e possedete abbastanza abilità per diventare un esperto.}{}{}{}{}
+{144}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronto a imparare. Ovvero, se avete avuto un addestramento di base e possedete abbastanza abilità per diventare un esperto.}{Non pretendo nulla di stravagante, solo 500 monete, e dovete essere pronta a imparare. Ovvero, se avete avuto un addestramento di base e possedete abbastanza abilità per diventare un esperto.}{}{}{}{}
 {146}{Una politica quanto mai ragionevole.}{}{5}{}{47}{}
 {147}{Credo di voler essere addestrato, adesso.}{}{5}{}{155}{}
 {150}{Hurgh.}{}{-4}{}{47}{}
@@ -160,7 +160,7 @@
 {189}{Io imparo Armi da fuoco adesso.}{}{-4}{tr 13 1, tr 13 -1, sk 13 9,  $$ 300}{244}{tr 13 2, $$ -300, rq2182}
 {190}{F:}{}{1}{}{47}{}
 {191}{E:}{}{1}{}{0}{}
-{193}{Voi, signore, mi avete dato motivo di offendermi! Ritirate quell'affermazione o esigerò soddisfazione. Scegliete le parole con cura...}{Voi, signore, mi avete dato motivo di offendermi! Ritirate quell'affermazione o esigerò soddisfazione. Scegliete le parole con cura...}{}{}{}{}
+{193}{Voi, signore, mi avete dato motivo di offendermi! Ritirate quell'affermazione o esigerò soddisfazione. Scegliete le parole con cura...}{Voi, signora, mi avete dato motivo di offendermi! Ritirate quell'affermazione o esigerò soddisfazione. Scegliete le parole con cura...}{}{}{}{}
 {194}{Chiedo scusa, e ritratto la mia affermazione.}{}{5}{}{47}{}
 {195}{Tarant ha vinto la Guerra, essi sono superiori. Non ritratto nulla.}{}{5}{}{0}{lf 5 1,co , fl 254}
 {196}{Mi dispiace tanto.}{}{-4}{}{47}{}

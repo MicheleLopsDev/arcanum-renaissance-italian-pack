@@ -38,17 +38,17 @@
 {62}{[Ascolta.]}{}{5}{}{-85}{}
 {64}{Lorek! Come osi pronunciare quel nome qui! È una bestemmia! Il suo tradimento della Pietra nanica è stato persino un crimine più grave di quello della tua gente!}{Lorek! Come osi pronunciare quel nome qui! È una bestemmia! Il suo tradimento della Pietra nanica è stato persino un crimine più grave di quello della tua gente!}{}{17}{}{}
 {65}{[Ascolta.]}{}{5}{}{-93}{}
-{67}{Non mi farò interrogare da quelli della vostra razza, elfo! Questo non ha nulla a che vedere con ciò di cui è responsabile la VOSTRA gente...!}{Non mi farò interrogare da quelli della vostra razza, elfo! Questo non ha nulla a che vedere con ciò di cui è responsabile la VOSTRA gente...!}{}{18}{}{}
+{67}{Non mi farò interrogare da quelli della vostra razza, elfo! Questo non ha nulla a che vedere con ciò di cui è responsabile la VOSTRA gente...!}{Non mi farò interrogare da quelli della vostra razza, elfa! Questo non ha nulla a che vedere con ciò di cui è responsabile la VOSTRA gente...!}{}{18}{}{}
 {68}{[Ascolta.]}{}{5}{}{-101}{}
-{70}{[Loghaire rimane in silenzio per un momento, poi sospira pesantemente.] Sì, hai ragione. Sono vecchio, e a volte per un vecchio è difficile vedere nuove verità. Perdonami, Z'an Al'urin... se i tuoi compagni si fidano di te, allora lo faccio anch'io. Sei il benvenuto nel Clan della Ruota. [Si gira verso di te.] E ora è tempo che anch'io giochi la mia parte in tutto questo...}{[Loghaire rimane in silenzio per un momento, poi sospira pesantemente.] Sì, hai ragione. Sono vecchio, e a volte per un vecchio è difficile vedere nuove verità. Perdonami, Z'an Al'urin... se i tuoi compagni si fidano di te, allora lo faccio anch'io. Sei il benvenuto nel Clan della Ruota. [Si gira verso di te.] E ora è tempo che anch'io giochi la mia parte in tutto questo...}{}{19}{}{}
+{70}{[Loghaire rimane in silenzio per un momento, poi sospira pesantemente.] Sì, hai ragione. Sono vecchio, e a volte per un vecchio è difficile vedere nuove verità. Perdonami, Z'an Al'urin... se i tuoi compagni si fidano di te, allora lo faccio anch'io. Sei il benvenuto nel Clan della Ruota. [Si gira verso di te.] E ora è tempo che anch'io giochi la mia parte in tutto questo...}{[Loghaire rimane in silenzio per un momento, poi sospira pesantemente.] Sì, hai ragione. Sono vecchio, e a volte per un vecchio è difficile vedere nuove verità. Perdonami, Z'an Al'urin... se i tuoi compagni si fidano di te, allora lo faccio anch'io. Sei la benvenuta nel Clan della Ruota. [Si gira verso di te.] E ora è tempo che anch'io giochi la mia parte in tutto questo...}{}{19}{}{}
 {71}{Che stai dicendo, Loghaire?}{}{5}{}{37}{}
-{73}{Sì... penso che saresti un ottimo compagno. Ho già fatto i preparativi... dovremmo partire adesso?}{Sì... penso che saresti un ottimo compagno. Ho già fatto i preparativi... dovremmo partire adesso?}{}{20}{}{}
+{73}{Sì... penso che saresti un ottimo compagno. Ho già fatto i preparativi... dovremmo partire adesso?}{Sì... penso che saresti un'ottima compagna. Ho già fatto i preparativi... dovremmo partire adesso?}{}{20}{}{}
 {74}{Non c'è tempo come il presente... andiamo...}{}{5}{}{77}{}
 {77}{Sì... verso qualunque cosa ci attenda...}{Sì... verso qualunque cosa ci attenda...}{}{21}{}{}
 {78}{E:}{}{5}{}{0}{}
 {81}{Vi occorreva qualcos'altro?}{Vi occorreva qualcos'altro?}{}{22}{}{lf1 1}
 {82}{E:}{}{5}{}{0}{}
-{85}{Salute, amico mio... come posso aiutarvi?}{Salute, amico mio... come posso aiutarvi?}{}{23}{}{}
+{85}{Salute, amico mio... come posso aiutarvi?}{Salute, amica mia... come posso aiutarvi?}{}{23}{}{}
 {86}{Potresti riconsiderare la mia offerta di unirti a noi? Avremmo bisogno di te...}{}{5}{}{81}{jo 0 73}
 {116}{Di cosa hai bisogno?}{Di cosa hai bisogno?}{}{24}{}{}
 {117}{B:}{}{5}{wa 0}{}{}
@@ -81,7 +81,7 @@
 {214}{Beh, odierei incoraggiare un vizio così basso. Andiamo...}{}{5}{}{}{re -5, fl 226}
 {217}{[Un guizzo di rabbia attraversa gli occhi di Loghaire, ma questi si arrende alla tua forte personalità.] Sì, beh... suppongo che persino un re possa sbagliarsi di tanto in tanto. Dimentichiamoci di averne mai parlato...}{[Un guizzo di rabbia attraversa gli occhi di Loghaire, ma questi si arrende alla tua forte personalità.] Sì, beh... suppongo che persino un re possa sbagliarsi di tanto in tanto. Dimentichiamoci di averne mai parlato...}{}{49}{}{}
 {218}{D'accordo, Vostra Altezza. Andiamo...}{}{5}{}{0}{}
-{220}{[Loghaire prende il tabacco da fiuto da te, prendendone una grande presa.] Sniff... ah! Che ottimo tabacco da fiuto, amico mio! Sono un nuovo nano! Continuiamo...}{[Loghaire prende il tabacco da fiuto da te, prendendone una grande presa.] Sniff... ah! Che ottimo tabacco da fiuto, amico mio! Sono un nuovo nano! Continuiamo...}{}{50}{}{}
+{220}{[Loghaire prende il tabacco da fiuto da te, prendendone una grande presa.] Sniff... ah! Che ottimo tabacco da fiuto, amico mio! Sono un nuovo nano! Continuiamo...}{[Loghaire prende il tabacco da fiuto da te, prendendone una grande presa.] Sniff... ah! Che ottimo tabacco da fiuto, amica mia! Sono un nuovo nano! Continuiamo...}{}{50}{}{}
 {221}{Mi fa piacere, Loghaire. Vorreste unirvi a me?}{}{5}{pa 6557}{259}{jo 0 270}
 {222}{Mi fa piacere che vi sia piaciuto, Loghaire. Andiamo...?}{}{5}{pa -6557}{0}{}
 {223}{Bene, bene. Non so per quanto ancora riuscirò a tollerare la situazione attuale...}{Bene, bene. Non so per quanto ancora riuscirò a tollerare la situazione attuale...}{}{51}{}{}
@@ -98,9 +98,9 @@
 {246}{E:}{}{1}{}{0}{}
 {248}{Vi aspetterò qui, ma non fatevi attendere troppo. I nani non sono noti per la loro pazienza...}{Vi aspetterò qui, ma non fatevi attendere troppo. I nani non sono noti per la loro pazienza...}{}{28}{}{}
 {249}{E:}{}{1}{}{0}{}
-{251}{Non sono certo che sia una decisione così saggia, amico mio. La saggezza e la forza dei nani tornano sempre utili. Ma immagino che dobbiate compiere le vostre scelte. Addio...}{Non sono certo che sia una decisione così saggia, amico mio. La saggezza e la forza dei nani tornano sempre utili. Ma immagino che dobbiate compiere le vostre scelte. Addio...}{}{29}{}{lf31 1}
+{251}{Non sono certo che sia una decisione così saggia, amico mio. La saggezza e la forza dei nani tornano sempre utili. Ma immagino che dobbiate compiere le vostre scelte. Addio...}{Non sono certo che sia una decisione così saggia, amica mia. La saggezza e la forza dei nani tornano sempre utili. Ma immagino che dobbiate compiere le vostre scelte. Addio...}{}{29}{}{lf31 1}
 {252}{E:}{}{1}{}{0}{}
-{254}{Salute, amico mio. Ci avete ripensato riguardo al portarmi con voi...?}{Salute, amico mio. Ci avete ripensato riguardo al portarmi con voi...?}{}{30}{}{}
+{254}{Salute, amico mio. Ci avete ripensato riguardo al portarmi con voi...?}{Salute, amica mia. Ci avete ripensato riguardo al portarmi con voi...?}{}{30}{}{}
 {255}{Sì... vorresti unirti di nuovo a me, Loghaire?}{}{5}{}{259}{jo 0 262}
 {256}{Loghaire, sembri arrabbiato con me. C'è qualcosa che posso fare?}{}{5}{re -20}{210}{}
 {257}{E:}{}{5}{}{0}{}

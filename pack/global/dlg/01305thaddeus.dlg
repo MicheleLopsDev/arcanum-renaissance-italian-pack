@@ -28,7 +28,7 @@
 {49}{Che ne diresti del mio stivale in faccia, teppista?}{}{5}{}{0}{fl 85 ,co}
 {50}{Tu muore. Adesso.}{}{-4}{}{0}{fl 85 ,co}
 {51}{E:}{}{1}{}{0}{ }
-{52}{Immagino di non dover essere così duro con te. Non è colpa tua se sei nato così, eh? Per rispondere alla tua domanda iniziale, non ho alcun lavoro al... ehm, non ho alcun lavoro. Buona giornata.}{Immagino di non dover essere così duro con te. Non è colpa tua se sei nato così, eh? Per rispondere alla tua domanda iniziale, non ho alcun lavoro al... ehm, non ho alcun lavoro. Buona giornata.}{}{}{}{ }
+{52}{Immagino di non dover essere così duro con te. Non è colpa tua se sei nato così, eh? Per rispondere alla tua domanda iniziale, non ho alcun lavoro al... ehm, non ho alcun lavoro. Buona giornata.}{Immagino di non dover essere così duro con te. Non è colpa tua se sei nata così, eh? Per rispondere alla tua domanda iniziale, non ho alcun lavoro al... ehm, non ho alcun lavoro. Buona giornata.}{}{}{}{ }
 {53}{Grazie. Buona giornata.}{}{5}{}{0}{lf1 1 }
 {54}{E:}{}{-4}{}{0}{lf1 1 }
 {55}{Ne ho abbastanza dei vostri insulti. Adesso vi punirò severamente.}{}{5}{}{0}{fl 85 ,co}
@@ -115,10 +115,10 @@
 {218}{Intendi questi progetti? [Gli mostri le mappe delle fogne.]}{}{5}{in5222, qb1039 2}{286}{ }
 {219}{Io ho piani. [Mostragli le mappe delle fogne.]}{}{-4}{in5222, qu1039 4}{286}{ }
 {220}{Io ho piani. [Mostragli le mappe delle fogne.]}{}{-4}{in5222, qb1039 2}{286}{ }
-{221}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{}{}{}{ }
+{221}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{Per gli dèi, SEI una completa idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{}{}{}{ }
 {222}{Io non vuole.}{}{-4}{}{250}{lf10 1 }
 {223}{Okay?}{}{-4}{}{0}{qu1067 2 }
-{224}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{}{}{}{ }
+{224}{Per gli dèi, SEI un completo idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{Per gli dèi, SEI una completa idiota! Avevo i miei dubbi sul funzionamento del tuo cervello, ma questo è peggio di quanto pensassi. Beh, pazienza. PRENDI I PIANTEGGI DAL MUNICIPIO! E NON FARTI PRENDERE!}{}{}{}{ }
 {225}{Io non vuole.}{}{-4}{}{250}{lf10 1 }
 {226}{Okay?}{}{-4}{}{0}{qu1067 2 }
 {227}{Si trovano al Dipartimento delle Acque, in Municipio, all'87 di East End Ave., subito dopo la villa di Bates. Quando riporterai i progetti, ti darò 300 monete. Buona fortuna.}{Si trovano al Dipartimento delle Acque, in Municipio, all'87 di East End Ave., subito dopo la villa di Bates. Quando riporterai i progetti, ti darò 300 monete. Buona fortuna.}{}{}{}{lf11 1 }
@@ -343,7 +343,7 @@
 {528}{Il ricettatore potrebbe essere interessato a questo dipinto?}{}{5}{rp1001, in5627, lf25 0}{255}{ }
 {529}{Ricettatore vuole quadro?}{}{-4}{rp1001, in5627, lf25 0}{255}{ }
 {539}{E:}{}{1}{}{0}{ }
-{540}{Sempre, amico mio, il prezzo è sempre quello giusto quando si ha a che fare con Thaddeus. 1000 monete dovrebbero bastare allo scopo, non credi?}{Sempre, amico mio, il prezzo è sempre quello giusto quando si ha a che fare con Thaddeus. 1000 monete dovrebbero bastare allo scopo, non credi?}{}{}{}{ }
+{540}{Sempre, amico mio, il prezzo è sempre quello giusto quando si ha a che fare con Thaddeus. 1000 monete dovrebbero bastare allo scopo, non credi?}{Sempre, amica mia, il prezzo è sempre quello giusto quando si ha a che fare con Thaddeus. 1000 monete dovrebbero bastare allo scopo, non credi?}{}{}{}{ }
 {541}{È un compenso accettabile.}{}{5}{ha-16}{590}{lf20 1 }
 {542}{Okay?}{}{-4}{ha-16}{590}{lf20 1 }
 {543}{1500 sarebbe un prezzo più accettabile.}{}{5}{ha17, ha-17}{560}{lf21 1 }
@@ -354,13 +354,13 @@
 {548}{1750 voglio io.}{}{-4}{ha18, ha-18}{570}{lf22 1 }
 {549}{2000 voglio io.}{}{-4}{ha19}{580}{lf23 1 }
 {550}{No. Io va.}{}{-4}{}{0}{ }
-{560}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1500, allora.}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1500, allora.}{}{}{}{ }
+{560}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1500, allora.}{Ah, dimenticavo di avere a che fare con un'abile negoziatrice. Vada per 1500, allora.}{}{}{}{ }
 {561}{Di che lavoro si tratta?}{}{5}{}{590}{ }
 {562}{Cosa essere lavoro?}{}{-4}{}{590}{ }
-{570}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1750, allora.}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1750, allora.}{}{}{}{ }
+{570}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 1750, allora.}{Ah, dimenticavo di avere a che fare con un'abile negoziatrice. Vada per 1750, allora.}{}{}{}{ }
 {571}{Di che lavoro si tratta?}{}{5}{}{590}{ }
 {572}{Cosa essere lavoro?}{}{-4}{}{590}{ }
-{580}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 2000, allora.}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 2000, allora.}{}{}{}{ }
+{580}{Ah, dimenticavo di avere a che fare con un abile negoziatore. Vada per 2000, allora.}{Ah, dimenticavo di avere a che fare con un'abile negoziatrice. Vada per 2000, allora.}{}{}{}{ }
 {581}{Di che lavoro si tratta?}{}{5}{}{590}{ }
 {582}{Cosa essere lavoro?}{}{-4}{}{590}{ }
 {590}{Come ho detto, è un lavoro pericoloso. Avete mai sentito parlare dei Barbari di Kree?}{Come ho detto, è un lavoro pericoloso. Avete mai sentito parlare dei Barbari di Kree?}{}{}{}{lf19 0 }

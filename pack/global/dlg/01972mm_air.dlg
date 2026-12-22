@@ -71,7 +71,7 @@
 {75}{Grazie, signore. Potete spiegarmi un po' meglio l'aria?}{}{5}{lf2 0}{57}{}
 {76}{Grazie, maestra.}{}{5}{}{0}{}
 {77}{E:}{}{1}{}{0}{}
-{78}{Vedo che sei diventato abile in tutti i rami dell'aria. Ti faccio le mie congratulazioni. Sono sicuro che sei piuttosto fiero del potere al tuo comando. Hai trovato difficile acquisire competenza nell'evocare un elementale dell'aria?}{Vedo che sei diventato abile in tutti i rami dell'aria. Ti faccio le mie congratulazioni. Sono sicuro che sei piuttosto fiero del potere al tuo comando. Hai trovato difficile acquisire competenza nell'evocare un elementale dell'aria?}{}{}{}{lf5 1}
+{78}{Vedo che sei diventato abile in tutti i rami dell'aria. Ti faccio le mie congratulazioni. Sono sicuro che sei piuttosto fiero del potere al tuo comando. Hai trovato difficile acquisire competenza nell'evocare un elementale dell'aria?}{Vedo che sei diventata abile in tutti i rami dell'aria. Ti faccio le mie congratulazioni. Sono sicuro che sei piuttosto fiera del potere al tuo comando. Hai trovato difficile acquisire competenza nell'evocare un elementale dell'aria?}{}{}{}{lf5 1}
 {79}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma 30}{95}{}
 {80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
 {81}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 0, ma 30}{95}{}
@@ -82,13 +82,13 @@
 {86}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{46}{}
 {87}{Assolutamente sì, signore. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 1}{46}{}
 {88}{E:}{}{1}{}{0}{}
-{89}{Hai avuto successo in tutti gli aspetti dell'aria, eppure la tua aura di magia appare debole. Temo tu sia stato contaminato dalla tecnologia. Un vero peccato... se mai dovessi aumentare le tue capacità magiche, torna da me. Potrei avere un'offerta da proporti.}{Hai avuto successo in tutti gli aspetti dell'aria, eppure la tua aura di magia appare debole. Temo tu sia stato contaminato dalla tecnologia. Un vero peccato... se mai dovessi aumentare le tue capacità magiche, torna da me. Potrei avere un'offerta da proporti.}{}{}{}{lf8 1}
+{89}{Hai avuto successo in tutti gli aspetti dell'aria, eppure la tua aura di magia appare debole. Temo tu sia stato contaminato dalla tecnologia. Un vero peccato... se mai dovessi aumentare le tue capacità magiche, torna da me. Potrei avere un'offerta da proporti.}{Hai avuto successo in tutti gli aspetti dell'aria, eppure la tua aura di magia appare debole. Temo tu sia stata contaminata dalla tecnologia. Un vero peccato... se mai dovessi aumentare le tue capacità magiche, torna da me. Potrei avere un'offerta da proporti.}{}{}{}{lf8 1}
 {90}{Ti senti minacciata dall'avanzamento della tecnologia?}{}{5}{lf3 0}{65}{}
 {91}{Preferisco percorrere una strada equilibrata tra le due.}{}{5}{}{46}{re-2}
 {92}{Penso che la tecnologia diventerà la norma, col tempo.}{}{5}{}{46}{re-5}
 {93}{Sto lavorando per migliorare le mie capacità magiche, signore.}{}{5}{}{46}{re+5}
 {94}{E:}{}{1}{}{0}{}
-{95}{Hmm... hai davvero una forte aura di magia attorno a te... mi chiedevo se potessi essere interessato a diventare un maestro dell'aria...}{Hmm... hai davvero una forte aura di magia attorno a te... mi chiedevo se potessi essere interessato a diventare un maestro dell'aria...}{}{}{}{lf61}
+{95}{Hmm... hai davvero una forte aura di magia attorno a te... mi chiedevo se potessi essere interessato a diventare un maestro dell'aria...}{Hmm... hai davvero una forte aura di magia attorno a te... mi chiedevo se potessi essere interessata a diventare un maestro dell'aria...}{}{}{}{lf61}
 {96}{Un maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{101}{}
 {97}{Cosa devo fare?}{}{5}{}{101}{}
 {98}{Per il momento no, grazie.}{}{5}{}{46}{}
@@ -103,7 +103,7 @@
 {108}{Ci rifletterò.}{}{5}{}{46}{}
 {109}{Per il momento no, grazie.}{}{5}{}{46}{}
 {110}{E:}{}{1}{}{0}{}
-{111}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2834, lf7 1, gf2411 1}
+{111}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronta ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2834, lf7 1, gf2411 1}
 {112}{Grazie.}{}{5}{}{0}{}
 {113}{A:}{}{5}{}{0}{}
 {114}{E:}{}{5}{}{0}{}

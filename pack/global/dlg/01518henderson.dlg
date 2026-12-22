@@ -17,7 +17,7 @@
 {18}{Perché potrei ucciderti prima che qualunque guardia riesca ad aiutarti.}{}{5}{sk2 -14}{65}{re-10 }
 {19}{Ho parlato con lo spirito di una delle vittime.}{}{5}{gf2536 1}{440}{ }
 {24}{E:}{}{1}{}{0}{lf1 0 }
-{25}{Spettacolare! Lo straniero ci darà una mano! Beh, qui non ho nulla da perdere, tutti questi imbecilli che lavorano per me non sembrano capaci di cavare un ragno dal buco. Il primo luogo del delitto è al numero 1 di Whytechurch Landing, tra Grey Wolf Terrace e Temple Road, e il secondo è al 21 di Dragon Turnabout, una traversa di Temple Road. Vada a esaminarli in cerca di indizi e mi lasci in pace.}{Spettacolare! Lo straniero ci darà una mano! Beh, qui non ho nulla da perdere, tutti questi imbecilli che lavorano per me non sembrano capaci di cavare un ragno dal buco. Il primo luogo del delitto è al numero 1 di Whytechurch Landing, tra Grey Wolf Terrace e Temple Road, e il secondo è al 21 di Dragon Turnabout, una traversa di Temple Road. Vada a esaminarli in cerca di indizi e mi lasci in pace.}{}{}{}{qu1100 1, ru2205 }
+{25}{Spettacolare! Lo straniero ci darà una mano! Beh, qui non ho nulla da perdere, tutti questi imbecilli che lavorano per me non sembrano capaci di cavare un ragno dal buco. Il primo luogo del delitto è al numero 1 di Whytechurch Landing, tra Grey Wolf Terrace e Temple Road, e il secondo è al 21 di Dragon Turnabout, una traversa di Temple Road. Vada a esaminarli in cerca di indizi e mi lasci in pace.}{Spettacolare! La straniera ci darà una mano! Beh, qui non ho nulla da perdere, tutti questi imbecilli che lavorano per me non sembrano capaci di cavare un ragno dal buco. Il primo luogo del delitto è al numero 1 di Whytechurch Landing, tra Grey Wolf Terrace e Temple Road, e il secondo è al 21 di Dragon Turnabout, una traversa di Temple Road. Vada a esaminarli in cerca di indizi e mi lasci in pace.}{}{}{}{qu1100 1, ru2205 }
 {26}{È a conoscenza di qualche indizio che potrebbe aiutarmi?}{}{5}{}{35}{ }
 {27}{Grazie. Buona giornata.}{}{5}{}{0}{qu1100 2, gf2211 1 }
 {34}{A pensarci meglio, non credo di volermi immischiare.}{}{5}{}{0}{ }
@@ -39,7 +39,7 @@
 {65}{Porta la tua stupidità altrove, imbecille.}{Porta la tua stupidità altrove, imbecille.}{}{}{}{ }
 {66}{La prego, non intendevo offendere. Imploro il suo perdono.}{}{5}{}{75}{re+5 }
 {67}{Credo sia giunta la tua ora.}{}{5}{}{0}{fl 252 ,co}
-{75}{Prima mi insulti e poi implori il mio perdono? Non solo sei un idiota, sei anche un perfetto codardo.}{Prima mi insulti e poi implori il mio perdono? Non solo sei un idiota, sei anche un perfetto codardo.}{}{}{}{ }
+{75}{Prima mi insulti e poi implori il mio perdono? Non solo sei un idiota, sei anche un perfetto codardo.}{Prima mi insulti e poi implori il mio perdono? Non solo sei un idiota, sei anche una perfetta codarda.}{}{}{}{ }
 {76}{Non direi proprio un perfetto codardo.}{}{10}{ch10, re-41}{85}{re41 }
 {77}{Siete assolutamente defunto.}{}{5}{}{0}{fl 252 ,co}
 {78}{Avete perfettamente ragione, signore. Sono un codardo.}{}{5}{ch-9}{0}{re-10, fl 280}
@@ -64,7 +64,7 @@
 {118}{C'è qualche indagine in cui potrei dare una mano?}{}{5}{gf2210 0, gf2252 0}{420}{ }
 {119}{Ho parlato con lo spirito di una delle vittime degli omicidi.}{}{5}{gf2536 1, qu1100 1, lf10 0}{440}{ }
 {124}{E:}{}{5}{}{0}{ }
-{125}{La prego di scusare il mio insulto, signore. Le mie giornate trascorrono per lo più avendo a che fare con dei degenerati della peggior specie, e a volte perdo il controllo.}{La prego di scusare il mio insulto, signore. Le mie giornate trascorrono per lo più avendo a che fare con dei degenerati della peggior specie, e a volte perdo il controllo.}{}{}{}{ }
+{125}{La prego di scusare il mio insulto, signore. Le mie giornate trascorrono per lo più avendo a che fare con dei degenerati della peggior specie, e a volte perdo il controllo.}{La prego di scusare il mio insulto, signora. Le mie giornate trascorrono per lo più avendo a che fare con dei degenerati della peggior specie, e a volte perdo il controllo.}{}{}{}{ }
 {126}{Sono qui per offrirle il mio aiuto nel risolvere gli omicidi.}{}{5}{gf2210 1}{260}{ }
 {127}{Sono qui per offrirle il mio aiuto nel risolvere gli omicidi.}{}{5}{gf2210 0, gf2252 1}{260}{ }
 {128}{C'è qualche indagine in cui potrei dare una mano?}{}{5}{gf2210 0, gf2252 0}{430}{ }

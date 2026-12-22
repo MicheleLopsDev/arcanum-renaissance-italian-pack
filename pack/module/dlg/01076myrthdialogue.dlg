@@ -8,10 +8,10 @@
 {8}{Scusate. Vi lascio alla vostra compagnia.}{}{5}{}{0}{fl 89}
 {9}{Ugh.}{}{-4}{}{0}{fl 89}
 {10}{Dove gente elfa vive??}{}{-4}{ss 8,ss-8}{237}{re 20}
-{11}{Nessuna intrusione, amico mio! Mi avete solo spaventato. Che cosa posso fare per voi?}{Nessuna intrusione, amico mio! Mi avete solo spaventato. Che cosa posso fare per voi?}{}{}{}{}
+{11}{Nessuna intrusione, amico mio! Mi avete solo spaventato. Che cosa posso fare per voi?}{Nessuna intrusione, amica mia! Mi avete solo spaventato. Che cosa posso fare per voi?}{}{}{}{}
 {12}{K:}{}{5}{}{91}{}
 {13}{E:}{}{5}{}{0}{}
-{14}{Il problema della vostra statura non è qualcosa che possa risolvere io, amico mio!}{Il problema della vostra statura non è qualcosa che possa risolvere io, amico mio!}{}{}{}{}
+{14}{Il problema della vostra statura non è qualcosa che possa risolvere io, amico mio!}{Il problema della vostra statura non è qualcosa che possa risolvere io, amica mia!}{}{}{}{}
 {15}{[Con sarcasmo.] Davvero MOLTO divertente.}{}{5}{}{18}{}
 {16}{Non accetterò certo simili sciocchezze da un elfo!}{}{5}{}{21}{}
 {17}{Ne ho abbastanza di voi e della vostra bocca. Addio.}{}{5}{}{21}{}
@@ -78,12 +78,12 @@
 {78}{[Incredulo.] Cosa!? Davvero una bufala?}{[Incredulo.] Cosa!? Davvero una bufala?}{}{}{}{}
 {79}{Sì, è proprio quel che ha detto.}{}{5}{}{81}{}
 {80}{Ne ho abbastanza dei vostri giochi! [Attaccatelo.]}{}{5}{}{0}{co}
-{81}{Ha! Certo che era una fandonia, testa di rapa! Stavo solo cercando di sbarazzarmi di voi! Ecco, datemi la vostra mappa... non solo siete irritante, ma siete anche incredibilmente ottuso...}{Ha! Certo che era una fandonia, testa di rapa! Stavo solo cercando di sbarazzarmi di voi! Ecco, datemi la vostra mappa... non solo siete irritante, ma siete anche incredibilmente ottuso...}{}{}{}{}
+{81}{Ha! Certo che era una fandonia, testa di rapa! Stavo solo cercando di sbarazzarmi di voi! Ecco, datemi la vostra mappa... non solo siete irritante, ma siete anche incredibilmente ottuso...}{Ha! Certo che era una fandonia, testa di rapa! Stavo solo cercando di sbarazzarmi di voi! Ecco, datemi la vostra mappa... non solo siete irritante, ma siete anche incredibilmente ottusa...}{}{}{}{}
 {82}{[Porgigli la tua mappa]}{}{5}{}{84}{}
 {83}{Proverei molta più soddisfazione ad uccidervi.}{}{5}{}{0}{co}
 {84}{Proprio lì. E questo è il passo che dovrete attraversare per arrivarci. [Indica un punto sulla mappa, poi ve la lancia indietro.] Ora fuori di qui! Non voglio mai più vedervi!}{Proprio lì. E questo è il passo che dovrete attraversare per arrivarci. [Indica un punto sulla mappa, poi ve la lancia indietro.] Ora fuori di qui! Non voglio mai più vedervi!}{}{}{}{mm 17, mm 6, qu1018 4, ss 9, gf2681 1}
 {85}{E:}{}{5}{}{0}{}
-{86}{Consideratevi perdonato. Che cosa posso fare per voi?}{Consideratevi perdonato. Che cosa posso fare per voi?}{}{}{}{re 50}
+{86}{Consideratevi perdonato. Che cosa posso fare per voi?}{Consideratevi perdonata. Che cosa posso fare per voi?}{}{}{}{re 50}
 {87}{K:}{}{5}{}{91}{}
 {88}{E:}{}{5}{}{0}{}
 {89}{Vi consiglio di andarvene il più rapidamente possibile.}{Vi consiglio di andarvene il più rapidamente possibile.}{}{}{}{}
@@ -109,10 +109,10 @@
 {109}{No. Come ho già detto, dovete portarmi la pelle. Consideratelo una sorta di... "rito di passaggio". [Sorride.]}{No. Come ho già detto, dovete portarmi la pelle. Consideratelo una sorta di... "rito di passaggio". [Sorride.]}{}{}{}{}
 {110}{Potreste darmi qualche indizio su dove trovarla?}{}{5}{}{112}{}
 {111}{E:}{}{5}{}{0}{}
-{112}{Mi dispiace, ma siete solo voi e voi stesso.}{Mi dispiace, ma siete solo voi e voi stesso.}{}{}{}{}
+{112}{Mi dispiace, ma siete solo voi e voi stesso.}{Mi dispiace, ma siete solo voi e voi stessa.}{}{}{}{}
 {113}{K:}{}{5}{}{91}{}
 {114}{E:}{}{5}{}{0}{}
-{115}{La speranza è una cosa meravigliosa. Ma cosa vi fa pensare che aiuterei mai uno come voi?}{La speranza è una cosa meravigliosa. Ma cosa vi fa pensare che aiuterei mai uno come voi?}{}{}{}{}
+{115}{La speranza è una cosa meravigliosa. Ma cosa vi fa pensare che aiuterei mai uno come voi?}{La speranza è una cosa meravigliosa. Ma cosa vi fa pensare che aiuterei mai una come voi?}{}{}{}{}
 {116}{Forse potrei aiutarvi...}{}{5}{}{119}{}
 {117}{Potrei persuadervi a rispondere a una sola domanda?}{}{5}{ps 13}{141}{}
 {118}{Non importa. Vi lascio alla vostra compagnia...}{}{5}{}{0}{fl 89}
@@ -214,12 +214,12 @@
 {215}{Oh, sì! Certamente! Le vostre imprese vi hanno fatto guadagnare questo diritto. Qintarra è proprio lì, e questo è il passo montano che dovrete attraversare per raggiungerla. [Indica un punto sulla vostra mappa]}{Oh, sì! Certamente! Le vostre imprese vi hanno fatto guadagnare questo diritto. Qintarra è proprio lì, e questo è il passo montano che dovrete attraversare per raggiungerla. [Indica un punto sulla vostra mappa]}{}{}{}{mm17, re +5,mm 6,qu1018 4,ss 9, gf2681 1}
 {216}{K:}{}{5}{re 50}{91}{}
 {217}{E:}{}{5}{}{0}{}
-{218}{Impossibile, imbecille! Il Gigante di Acquachiara è solo una leggenda, una favola per bambini! Vi ho mandato a cercarlo solo perché pensavo che non sareste mai più tornato! Eravate una seccatura ed era il modo più semplice per liberarmi di voi...}{Impossibile, imbecille! Il Gigante di Acquachiara è solo una leggenda, una favola per bambini! Vi ho mandato a cercarlo solo perché pensavo che non sareste mai più tornato! Eravate una seccatura ed era il modo più semplice per liberarmi di voi...}{}{}{}{lf16 1,qu1043 4}
+{218}{Impossibile, imbecille! Il Gigante di Acquachiara è solo una leggenda, una favola per bambini! Vi ho mandato a cercarlo solo perché pensavo che non sareste mai più tornato! Eravate una seccatura ed era il modo più semplice per liberarmi di voi...}{Impossibile, imbecille! Il Gigante di Acquachiara è solo una leggenda, una favola per bambini! Vi ho mandato a cercarlo solo perché pensavo che non sareste mai più tornata! Eravate una seccatura ed era il modo più semplice per liberarmi di voi...}{}{}{}{lf16 1,qu1043 4}
 {219}{Va bene. Datemi solo la posizione di Qintarra e liberatevi di me...}{}{5}{}{221}{}
 {220}{Capisco. Forse vi strapperò le informazioni con le cattive.}{}{5}{}{0}{co}
 {221}{Ottimo! Datemi la vostra mappa!}{Ottimo! Datemi la vostra mappa!}{}{}{}{gf2681 1}
 {222}{[Porgigli la tua mappa]}{}{5}{}{84}{}
-{223}{Ha! Ottimo! Siete un tipo furbo e anche uno sportivo! Vi siete guadagnato la posizione di Qintarra. Ecco, lasciate che ve la mostri sulla mappa... [vi mostra due luoghi sulla mappa]... ed ecco il passo di montagna che dovrete prendere per arrivarci.}{Ha! Ottimo! Siete un tipo furbo e anche uno sportivo! Vi siete guadagnato la posizione di Qintarra. Ecco, lasciate che ve la mostri sulla mappa... [vi mostra due luoghi sulla mappa]... ed ecco il passo di montagna che dovrete prendere per arrivarci.}{}{}{}{qu1043 4, qu1018 4,lf16 1, mm17, mm6, ss9, gf2702 1, gf2681 1}
+{223}{Ha! Ottimo! Siete un tipo furbo e anche uno sportivo! Vi siete guadagnato la posizione di Qintarra. Ecco, lasciate che ve la mostri sulla mappa... [vi mostra due luoghi sulla mappa]... ed ecco il passo di montagna che dovrete prendere per arrivarci.}{Ha! Ottimo! Siete una tipa furba e anche una sportiva! Vi siete guadagnata la posizione di Qintarra. Ecco, lasciate che ve la mostri sulla mappa... [vi mostra due luoghi sulla mappa]... ed ecco il passo di montagna che dovrete prendere per arrivarci.}{}{}{}{qu1043 4, qu1018 4,lf16 1, mm17, mm6, ss9, gf2702 1, gf2681 1}
 {224}{A:}{}{5}{}{0}{}
 {225}{K:}{}{5}{re 21}{91}{}
 {226}{Vi consiglio di parlare con Stanley Xavier Hippington... è l'esperto locale del Gigante di Acquachiara.}{Vi consiglio di parlare con Stanley Xavier Hippington... è l'esperto locale del Gigante di Acquachiara.}{}{}{}{}
@@ -253,7 +253,7 @@
 {254}{[Si piega in due, ridendo in modo incontrollabile.]}{[Si piega in due, ridendo in modo incontrollabile.]}{}{}{}{}
 {255}{Di cosa tu ridi???}{}{-4}{}{257}{}
 {256}{Tu non ridi di me!! [Attaccalo.]}{}{-4}{}{0}{co}
-{257}{Siete proprio un bel tipo, mio ingenuo amico. [Continua a ridere.] Ve la siete cavata benissimo, @PCNAME@.}{Siete proprio un bel tipo, mio ingenuo amico. [Continua a ridere.] Ve la siete cavata benissimo, @PCNAME@.}{}{}{}{}
+{257}{Siete proprio un bel tipo, mio ingenuo amico. [Continua a ridere.] Ve la siete cavata benissimo, @PCNAME@.}{Siete proprio un bel tipo, mia ingenua amica. [Continua a ridere.] Ve la siete cavata benissimo, @PCNAME@.}{}{}{}{}
 {258}{Tu dice a me dov'è Kinn.. Tar.. A.}{}{-4}{}{259}{}
 {259}{Certo. Certo... È proprio lì. E questo è il passo montano che dovrete prendere per arrivarci. [Indica un punto sulla vostra mappa.] Buona fortuna. Forse non siete così incapace come pensavo...}{Certo. Certo... È proprio lì. E questo è il passo montano che dovrete prendere per arrivarci. [Indica un punto sulla vostra mappa.] Buona fortuna. Forse non siete così incapace come pensavo...}{}{}{}{mm 6,qu1018 4,ss 9, mm17,qu1043 4, gf2681 1}
 {260}{Ciau ciau.}{}{-4}{}{0}{}
@@ -262,7 +262,7 @@
 {263}{E non voglio nemmeno che torniate qui con la pelle di un coniglio blu...}{E non voglio nemmeno che torniate qui con la pelle di un coniglio blu...}{}{}{}{}
 {264}{Tornate domani...}{Tornate domani...}{}{}{}{}
 {265}{Vi ho già detto cosa dovete fare. Portatemi la pelliccia e vi darò la posizione di Qintarra.}{Vi ho già detto cosa dovete fare. Portatemi la pelliccia e vi darò la posizione di Qintarra.}{}{}{}{}
-{267}{Qintarra? Ma siete un elfo! Avete perso il senno?}{Qintarra? Ma siete un elfo! Avete perso il senno?}{}{}{}{}
+{267}{Qintarra? Ma siete un elfo! Avete perso il senno?}{Qintarra? Ma siete un'elfa! Avete perso il senno?}{}{}{}{}
 {268}{No che non lo sono! È solo che non vengo da queste parti.}{}{5}{}{272}{}
 {269}{Niente affatto, Myrth. Vedete, non vengo da questo continente.}{1}{5}{re 60, ch 19}{279}{}
 {270}{[Sbattendo le ciglia] No, non sono di queste parti, Myrth.}{0}{5}{re 60, ch 10, lf8 0}{279}{}
@@ -321,8 +321,8 @@
 {413}{Ciao Merf!}{}{-4}{qu1043 4}{0}{fl 418}
 {414}{Tu no vuole pelliccia di gigante.}{}{-4}{qu1043 4,in 5612}{422}{}
 {415}{Tu fa scherzi a me. Tu no piace a me.}{}{-4}{qu1043 4}{0}{re -10, fl 421}
-{418}{Spero non ci siano rancori, mio semplice amico. Siete stato uno sportivo.}{Spero non ci siano rancori, mio semplice amico. Siete stato uno sportivo.}{}{}{}{}
-{421}{Immagino siate troppo tonto per capire uno scherzo. Speriamo che non siate troppo tonto per uscire... Ora filate.}{Immagino siate troppo tonto per capire uno scherzo. Speriamo che non siate troppo tonto per uscire... Ora filate.}{}{}{}{}
+{418}{Spero non ci siano rancori, mio semplice amico. Siete stato uno sportivo.}{Spero non ci siano rancori, mia semplice amica. Siete stata una sportiva.}{}{}{}{}
+{421}{Immagino siate troppo tonto per capire uno scherzo. Speriamo che non siate troppo tonto per uscire... Ora filate.}{Immagino siate troppo tonta per capire uno scherzo. Speriamo che non siate troppo tonta per uscire... Ora filate.}{}{}{}{}
 {422}{No, no. Va bene così, potete tenerlo.}{No, no. Va bene così, potete tenerlo.}{}{}{}{}
 {423}{Ehm...? Ok ciao.}{}{-4}{}{0}{}
 {424}{Tu non sei buono, tu inganna me! Tu no piace a me.}{}{-4}{}{0}{re -10, fl 421}

@@ -11,7 +11,7 @@
 {26}{Sì, sì... conosco questo gioco. Qual è la posta?}{}{5}{}{235}{ }
 {27}{Cosa? Io non capisce.}{}{-4}{}{30}{ }
 {28}{Sì sì sì!}{}{-4}{}{235}{ }
-{30}{Puoi VINCERE al primo lancio. Se i punti sui dadi sommano SETTE o UNDICI, la fortuna ti assiste e sei VINCITORE al PRIMO TIRO. Se fai gli occhi del serpente, cioè DUE, perdi. Se al primo tiro non hai né vinto né perso, allora ti ricordi il numero: questo si chiama STABILIRE il PUNTO.}{Puoi VINCERE al primo lancio. Se i punti sui dadi sommano SETTE o UNDICI, la fortuna ti assiste e sei VINCITORE al PRIMO TIRO. Se fai gli occhi del serpente, cioè DUE, perdi. Se al primo tiro non hai né vinto né perso, allora ti ricordi il numero: questo si chiama STABILIRE il PUNTO.}{}{}{}{ }
+{30}{Puoi VINCERE al primo lancio. Se i punti sui dadi sommano SETTE o UNDICI, la fortuna ti assiste e sei VINCITORE al PRIMO TIRO. Se fai gli occhi del serpente, cioè DUE, perdi. Se al primo tiro non hai né vinto né perso, allora ti ricordi il numero: questo si chiama STABILIRE il PUNTO.}{Puoi VINCERE al primo lancio. Se i punti sui dadi sommano SETTE o UNDICI, la fortuna ti assiste e sei VINCITRICE al PRIMO TIRO. Se fai gli occhi del serpente, cioè DUE, perdi. Se al primo tiro non hai né vinto né perso, allora ti ricordi il numero: questo si chiama STABILIRE il PUNTO.}{}{}{}{ }
 {31}{Capisco.}{}{5}{}{33}{ }
 {32}{Urgh.}{}{-4}{}{33}{ }
 {33}{Dopo aver FISSATO il vostro SEGNO, cercate di tirare esattamente la somma del vostro SEGNO, ma se fate un SETTE o gli occhi di serpente, un DUE, PRIMA di raggiungere il vostro SEGNO, perdete. Si gioca alla pari.}{Dopo aver FISSATO il vostro SEGNO, cercate di tirare esattamente la somma del vostro SEGNO, ma se fate un SETTE o gli occhi di serpente, un DUE, PRIMA di raggiungere il vostro SEGNO, perdete. Si gioca alla pari.}{}{}{}{ }
@@ -163,12 +163,12 @@
 {179}{Maledetti dadi!}{}{5}{lf2 1}{-56}{re +1}
 {180}{Ohhh nooooooo!}{}{-4}{lf2 0}{-56}{re +1}
 {181}{Ohhh nooooooo!}{}{-4}{lf2 1}{-56}{re +1}
-{185}{Avete vinto, amico mio.}{Avete vinto, amico mio.}{}{}{}{ }
+{185}{Avete vinto, amico mio.}{Avete vinto, amica mia.}{}{}{}{ }
 {186}{È pronto a ricominciare?}{}{5}{gv1019 25}{-59}{$$ 25}
 {187}{È pronto a ricominciare?}{}{5}{gv1019 50}{-59}{$$ 50}
 {188}{Noi gioca ancora!!!!}{}{-4}{gv1019 25}{-59}{$$ 25}
 {189}{Noi gioca ancora!!!!}{}{-4}{gv1019 50}{-59}{$$ 50}
-{196}{Avete perso, amico mio.}{Avete perso, amico mio.}{}{}{}{ }
+{196}{Avete perso, amico mio.}{Avete perso, amica mia.}{}{}{}{ }
 {197}{È pronto a ricominciare?}{}{5}{gv1019 25, $$ 50}{-59}{$$ -25}
 {198}{È pronto a ricominciare?}{}{5}{gv1019 50, $$ 100}{-59}{$$ -50}
 {199}{È pronto a ricominciare?}{}{5}{gv1019 25, $$ -49}{231}{$$ -25}
@@ -208,7 +208,7 @@
 {238}{Io non c'ha monete!}{}{-4}{$$ -24}{229}{ }
 {239}{Io c'ha monete!}{}{-4}{$$ 25}{209}{ }
 {240}{E:}{}{1}{}{0}{ }
-{241}{Ahoy, straniero.}{Ahoy, straniero.}{}{}{}{}
+{241}{Ahoy, straniero.}{Ahoy, straniera.}{}{}{}{}
 {242}{Salve. Come faccio a prenotare un passaggio a bordo di una nave?}{1}{5}{re 41}{261}{}
 {243}{Salve, signore. Può aiutarmi a prenotare un passaggio a bordo di una nave?}{0}{5}{re 41}{277}{}
 {244}{Come io sale su barca?}{1}{-4}{re 41}{261}{}

@@ -30,7 +30,7 @@
 {35}{Cosa?! Di che si tratta? Ha notizie di lei?}{Cosa?! Di che si tratta? Ha notizie di lei?}{}{}{}{lf5 0 }
 {36}{Mi dispiace. È morta.}{}{5}{}{30}{qu1132 4 }
 {37}{L'ha lasciata per un uomo che ha conosciuto sullo zeppelin.}{}{5}{na-200}{80}{al-50, qu1132 4, lf10 1 }
-{40}{Ignorerò questa provocazione, stolto. Circola, prima che ti costringa a dimostrare le tue parole.}{Ignorerò questa provocazione, stolto. Circola, prima che ti costringa a dimostrare le tue parole.}{}{}{}{ }
+{40}{Ignorerò questa provocazione, stolto. Circola, prima che ti costringa a dimostrare le tue parole.}{Ignorerò questa provocazione, stolta. Circola, prima che ti costringa a dimostrare le tue parole.}{}{}{}{ }
 {41}{Non so cosa mi abbia preso. Le chiedo perdono.}{}{5}{}{45}{re+5 }
 {42}{Ti consiglio di dire addio ai tuoi cari prima, cane.}{}{5}{}{0}{fl 240 ,co}
 {44}{Non ho bisogno di tutto questo. Me ne vado.}{}{5}{}{0}{ }

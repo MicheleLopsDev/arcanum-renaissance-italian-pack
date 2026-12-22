@@ -36,7 +36,7 @@
 {39}{Sembra che la fortuna non vi sorrida, "amico".}{}{5}{sk 5 10, lf4 0, lf 11 1}{43}{}
 {40}{K:}{}{1}{}{32}{}
 {41}{E:}{}{1}{}{0}{}
-{43}{Ho visto giorni migliori, questo è certo. Come vi chiamate, signore?}{Ho visto giorni migliori, questo è certo. Come vi chiamate, signore?}{}{}{}{lf4 1}
+{43}{Ho visto giorni migliori, questo è certo. Come vi chiamate, signore?}{Ho visto giorni migliori, questo è certo. Come vi chiamate, signora?}{}{}{}{lf4 1}
 {44}{Mi chiamo @pcname@.}{}{5}{re -49}{60}{}
 {45}{Mi chiamo @pcname@.}{}{5}{re 50}{47}{}
 {46}{Il mio nome non ha importanza.}{}{5}{}{60}{}
@@ -93,7 +93,7 @@
 {102}{Beh, per esempio, accetto solo lavoretti a basso rischio. Come lavorare tra la folla a Tarant, o in queste patetiche assemblee cittadine qui ad Ashbury. La gente è distratta e non bada alle proprie tasche. Eh! Anche con queste mani riesco ancora a sfilare una borsa o due. Basta non essere troppo avidi e assicurarsi di filarsela prima che l'assemblea finisca!}{Beh, per esempio, accetto solo lavoretti a basso rischio. Come lavorare tra la folla a Tarant, o in queste patetiche assemblee cittadine qui ad Ashbury. La gente è distratta e non bada alle proprie tasche. Eh! Anche con queste mani riesco ancora a sfilare una borsa o due. Basta non essere troppo avidi e assicurarsi di filarsela prima che l'assemblea finisca!}{}{}{}{lf0 1}
 {103}{Molto interessante.}{}{5}{}{106}{}
 {104}{E:}{}{1}{}{0}{}
-{106}{Vedete, quando la gente ha l'attenzione fissa altrove è una preda facile, amico mio! Bisogna soltanto essere svelti e non restare nei paraggi a vedere cosa succede.}{Vedete, quando la gente ha l'attenzione fissa altrove è una preda facile, amico mio! Bisogna soltanto essere svelti e non restare nei paraggi a vedere cosa succede.}{}{}{}{}
+{106}{Vedete, quando la gente ha l'attenzione fissa altrove è una preda facile, amico mio! Bisogna soltanto essere svelti e non restare nei paraggi a vedere cosa succede.}{Vedete, quando la gente ha l'attenzione fissa altrove è una preda facile, amica mia! Bisogna soltanto essere svelti e non restare nei paraggi a vedere cosa succede.}{}{}{}{}
 {107}{Grazie della lezione, Phineas.}{}{5}{}{117}{}
 {108}{Cosa potete dirmi della prossima assemblea?}{}{5}{}{124}{}
 {109}{E:}{}{1}{}{}{}

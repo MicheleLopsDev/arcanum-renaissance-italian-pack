@@ -6,7 +6,7 @@
 {7}{Ciao! Tu chi essere?}{}{-4}{me 0}{27}{}
 {8}{Ehi Erick! Tu parla con me...?}{}{-4}{me 1}{104}{}
 {9}{E:}{}{1}{}{0}{}
-{11}{[Il nano davanti a voi non mostra alcuna emozione, eppure le sue parole suonano cupe, sinistre. I suoi occhi sono quasi neri.] Vi consiglio di andarvene da qui, amico. Non ho alcun desiderio di parlare con gente della vostra risma.}{[Il nano davanti a voi non mostra alcuna emozione, eppure le sue parole suonano cupe, sinistre. I suoi occhi sono quasi neri.] Vi consiglio di andarvene da qui, amico. Non ho alcun desiderio di parlare con gente della vostra risma.}{}{}{}{}
+{11}{[Il nano davanti a voi non mostra alcuna emozione, eppure le sue parole suonano cupe, sinistre. I suoi occhi sono quasi neri.] Vi consiglio di andarvene da qui, amico. Non ho alcun desiderio di parlare con gente della vostra risma.}{[Il nano davanti a voi non mostra alcuna emozione, eppure le sue parole suonano cupe, sinistre. I suoi occhi sono quasi neri.] Vi consiglio di andarvene da qui, amica. Non ho alcun desiderio di parlare con gente della vostra risma.}{}{}{}{}
 {12}{Mi sbagliavo dunque? Ho sempre presunto che i nani fossero pazienti e saggi...}{}{5}{me 0}{23}{re +10}
 {13}{Erick... cosa dobbiamo fare per appianare le divergenze tra noi?}{}{5}{me 1}{23}{re +10}
 {14}{Parlare non sarà più un vostro problema. I nani morti non parlano...}{}{5}{}{16}{re -5}
@@ -54,11 +54,11 @@
 {73}{Capisco. E perché non siete andato a cercare il Clan del Ferro?}{}{5}{qb1093 1}{84}{}
 {74}{K:}{}{5}{lf3 1}{104}{}
 {75}{E:}{}{5}{}{0}{}
-{78}{Mi spiace, amico mio, ma la Forma e la Pietra appartengono all'animo nanico. Non spetta a me rivelarvi tali cose...}{Mi spiace, amico mio, ma la Forma e la Pietra appartengono all'animo nanico. Non spetta a me rivelarvi tali cose...}{}{}{}{}
+{78}{Mi spiace, amico mio, ma la Forma e la Pietra appartengono all'animo nanico. Non spetta a me rivelarvi tali cose...}{Mi spiace, amica mia, ma la Forma e la Pietra appartengono all'animo nanico. Non spetta a me rivelarvi tali cose...}{}{}{}{}
 {79}{Capisco. E perché non siete andato a cercare il Clan del Ferro?}{}{5}{qb1093 1}{84}{}
 {80}{K:}{}{5}{lf3 1}{104}{}
 {81}{E:}{}{5}{}{0}{}
-{84}{[Per un attimo, Erick sembra quasi triste.] Non ne ho il tempo, amico. C'è così tanto qui che è reale e noto, che non posso inseguire fantasmi per tutta Arcanum. Forse un giorno troverò il tempo di forgiare questa chiave e vedere dove mi conduce...}{[Per un attimo, Erick sembra quasi triste.] Non ne ho il tempo, amico. C'è così tanto qui che è reale e noto, che non posso inseguire fantasmi per tutta Arcanum. Forse un giorno troverò il tempo di forgiare questa chiave e vedere dove mi conduce...}{}{}{}{lf4 1}
+{84}{[Per un attimo, Erick sembra quasi triste.] Non ne ho il tempo, amico. C'è così tanto qui che è reale e noto, che non posso inseguire fantasmi per tutta Arcanum. Forse un giorno troverò il tempo di forgiare questa chiave e vedere dove mi conduce...}{[Per un attimo, Erick sembra quasi triste.] Non ne ho il tempo, amica. C'è così tanto qui che è reale e noto, che non posso inseguire fantasmi per tutta Arcanum. Forse un giorno troverò il tempo di forgiare questa chiave e vedere dove mi conduce...}{}{}{}{lf4 1}
 {85}{Cosa intendevate con 'la Forma e la Pietra'?}{}{5}{ra 2}{72}{}
 {86}{Cosa intendevate con 'la Forma e la Pietra'?}{}{5}{ra -2}{78}{}
 {87}{Forse potrei provare a cercarli per voi...}{}{5}{}{94}{}
@@ -90,7 +90,7 @@
 {122}{E:}{}{1}{}{0}{}
 {125}{Davvero?! Santo cielo! Non avrei mai sognato... voglio dire, erano reali... la Pietra... è meravigliosa. [Rimane in silenzio a lungo, rigirandosi la pietra tra le mani.] E che mi dite del Clan del Ferro? Cosa avete visto?}{Davvero?! Santo cielo! Non avrei mai sognato... voglio dire, erano reali... la Pietra... è meravigliosa. [Rimane in silenzio a lungo, rigirandosi la pietra tra le mani.] E che mi dite del Clan del Ferro? Cosa avete visto?}{}{}{}{qu1093 4}
 {126}{[Diglielo.]}{}{1}{}{128}{}
-{128}{È più di quanto abbia mai sperato o sognato. Sembra che fossero davvero progrediti, ben oltre ciò che chiunque avrebbe potuto immaginare. Non vedo l'ora di visitare le caverne del Clan del Ferro e di apprendere le loro usanze. Grazie, amico mio. Non avete idea del dono che avete elargito a tutti noi...}{È più di quanto abbia mai sperato o sognato. Sembra che fossero davvero progrediti, ben oltre ciò che chiunque avrebbe potuto immaginare. Non vedo l'ora di visitare le caverne del Clan del Ferro e di apprendere le loro usanze. Grazie, amico mio. Non avete idea del dono che avete elargito a tutti noi...}{}{}{}{}
+{128}{È più di quanto abbia mai sperato o sognato. Sembra che fossero davvero progrediti, ben oltre ciò che chiunque avrebbe potuto immaginare. Non vedo l'ora di visitare le caverne del Clan del Ferro e di apprendere le loro usanze. Grazie, amico mio. Non avete idea del dono che avete elargito a tutti noi...}{È più di quanto abbia mai sperato o sognato. Sembra che fossero davvero progrediti, ben oltre ciò che chiunque avrebbe potuto immaginare. Non vedo l'ora di visitare le caverne del Clan del Ferro e di apprendere le loro usanze. Grazie, amica mia. Non avete idea del dono che avete elargito a tutti noi...}{}{}{}{}
 {129}{E:}{}{1}{}{0}{lf5 1}
 {132}{Il Clan del Ferro? Erano una stirpe di nani vissuta migliaia di anni fa... alcuni nani li ritengono soltanto un mito. Si dice che la loro civiltà fosse molto avanzata, capace di creare oggetti meravigliosi per bellezza e potere. Purtroppo non abbiamo prove della loro esistenza, quindi ogni notizia che li riguarda è pura speculazione...}{Il Clan del Ferro? Erano una stirpe di nani vissuta migliaia di anni fa... alcuni nani li ritengono soltanto un mito. Si dice che la loro civiltà fosse molto avanzata, capace di creare oggetti meravigliosi per bellezza e potere. Purtroppo non abbiamo prove della loro esistenza, quindi ogni notizia che li riguarda è pura speculazione...}{}{}{}{}
 {133}{Esistono davvero? E avevate detto di aver trovato qualcosa...}{}{5}{lf1 1, lf3 0, qb1093 1}{54}{}
@@ -106,4 +106,4 @@
 {146}{Cosa intendevate con 'la Forma e la Pietra'?}{}{5}{ra -2}{78}{}
 {147}{K:}{}{1}{}{104}{}
 {148}{E:}{}{1}{}{0}{}
-{152}{Grazie ancora, amico. Vi saremo per sempre debitori...}{Grazie ancora, amico. Vi saremo per sempre debitori...}{}{}{}{}
+{152}{Grazie ancora, amico. Vi saremo per sempre debitori...}{Grazie ancora, amica. Vi saremo per sempre debitori...}{}{}{}{}

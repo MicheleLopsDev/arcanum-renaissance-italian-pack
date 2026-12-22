@@ -19,7 +19,7 @@
 {19}{E saresti tu l'esempio che tutti dovremmo aspirare a imitare?}{}{5}{}{22}{}
 {20}{I:}{}{5}{}{25}{}
 {21}{E:}{}{5}{}{0}{}
-{22}{Ohhh, che rapidità nel giudicare, poi! Ahhh, che vergogna! Pretenzioso, saccente, ottuso e testa di rapa!}{Ohhh, che rapidità nel giudicare, poi! Ahhh, che vergogna! Pretenzioso, saccente, ottuso e testa di rapa!}{}{}{}{}
+{22}{Ohhh, che rapidità nel giudicare, poi! Ahhh, che vergogna! Pretenzioso, saccente, ottuso e testa di rapa!}{Ohhh, che rapidità nel giudicare, poi! Ahhh, che vergogna! Pretenziosa, saccente, ottusa e testa di rapa!}{}{}{}{}
 {23}{I:}{}{5}{}{25}{}
 {24}{E:}{}{5}{}{0}{}
 {25}{I:}{I:}{}{}{}{re 40}
@@ -71,10 +71,10 @@
 {71}{Io @pcname@.}{}{-4}{}{80}{}
 {72}{Io non dire a te mio nome.}{}{-4}{sk 5 18, lf6 0}{74}{lf6 1}
 {73}{Io non dire a te mio nome.}{}{-4}{sk 5 -17, lf6 0}{77}{lf6 1}
-{74}{Capisco perfettamente, amico mio. Nel nostro mestiere bisogna essere prudenti.}{Capisco perfettamente, amico mio. Nel nostro mestiere bisogna essere prudenti.}{}{}{}{}
+{74}{Capisco perfettamente, amico mio. Nel nostro mestiere bisogna essere prudenti.}{Capisco perfettamente, amica mia. Nel nostro mestiere bisogna essere prudenti.}{}{}{}{}
 {75}{Sì, naturalmente.}{}{5}{}{80}{}
 {76}{Sì.}{}{-4}{}{80}{}
-{77}{Capisco perfettamente, amico mio.}{Capisco perfettamente, amico mio.}{}{}{}{}
+{77}{Capisco perfettamente, amico mio.}{Capisco perfettamente, amica mia.}{}{}{}{}
 {78}{È un bene.}{}{5}{}{80}{}
 {79}{Questo essere buono!}{}{-4}{}{80}{}
 {80}{[Sbadiglia.] Mi annoio di questa conversazione. Che cosa volete?}{[Sbadiglia.] Mi annoio di questa conversazione. Che cosa volete?}{}{}{}{}
@@ -137,10 +137,10 @@
 {137}{Io essere un esperto.}{}{-4}{tr 5 2, tr 5 -2, sk 5 -17}{143}{}
 {138}{Io essere un esperto.}{}{-4}{tr 5 2, tr 5 -2, sk 5 18}{147}{}
 {139}{E:}{}{1}{}{0}{re 50}
-{140}{Beh, come ho detto. Io non tratto con i dilettanti. Tornate dopo che sarete diventato un esperto e avrete abbastanza abilità per tentare di diventare un Maestro. Ne riparleremo allora.}{Beh, come ho detto. Io non tratto con i dilettanti. Tornate dopo che sarete diventato un esperto e avrete abbastanza abilità per tentare di diventare un Maestro. Ne riparleremo allora.}{}{}{}{lf11 1}
+{140}{Beh, come ho detto. Io non tratto con i dilettanti. Tornate dopo che sarete diventato un esperto e avrete abbastanza abilità per tentare di diventare un Maestro. Ne riparleremo allora.}{Beh, come ho detto. Io non tratto con i dilettanti. Tornate dopo che sarete diventata un'esperta e avrete abbastanza abilità per tentare di diventare un Maestro. Ne riparleremo allora.}{}{}{}{lf11 1}
 {141}{A:}{}{1}{}{80}{}
 {142}{}{}{}{}{}{}
-{143}{Siete un esperto, ma dovete affinare ancora un po' le vostre abilità prima che io perda tempo con voi. Procuratevi altra esperienza e forse potremo combinare qualcosa.}{Siete un esperto, ma dovete affinare ancora un po' le vostre abilità prima che io perda tempo con voi. Procuratevi altra esperienza e forse potremo combinare qualcosa.}{}{}{}{lf11 1}
+{143}{Siete un esperto, ma dovete affinare ancora un po' le vostre abilità prima che io perda tempo con voi. Procuratevi altra esperienza e forse potremo combinare qualcosa.}{Siete un'esperta, ma dovete affinare ancora un po' le vostre abilità prima che io perda tempo con voi. Procuratevi altra esperienza e forse potremo combinare qualcosa.}{}{}{}{lf11 1}
 {144}{A:}{}{1}{}{80}{}
 {145}{E:}{}{1}{}{0}{re 50}
 {146}{}{}{}{}{}{}
@@ -162,13 +162,13 @@
 {162}{Io dire no! io non essere quel tipo di uomo.}{1}{-4}{}{165}{}
 {163}{Io dire no! io non essere quel tipo di ragazza.}{0}{-4}{}{165}{}
 {164}{Forse, Io tornare dopo.}{}{-4}{}{177}{}
-{165}{Ascoltate, amico, o volete l'addestramento oppure no. Questo è il mio prezzo. O lo prendete o lo lasciate.}{Ascoltate, amico, o volete l'addestramento oppure no. Questo è il mio prezzo. O lo prendete o lo lasciate.}{}{}{}{}
+{165}{Ascoltate, amico, o volete l'addestramento oppure no. Questo è il mio prezzo. O lo prendete o lo lasciate.}{Ascoltate, amica, o volete l'addestramento oppure no. Questo è il mio prezzo. O lo prendete o lo lasciate.}{}{}{}{}
 {166}{Niente vale una simile umiliazione. Lasciate stare, non lo farò.}{}{5}{}{177}{}
 {167}{Non mi lasciate altra scelta. Accetterò la vostra proposta.}{}{5}{}{171}{}
 {168}{Io dire no! io non essere quel tipo di uomo.}{1}{-4}{}{177}{}
 {169}{Io dire no! io non essere quel tipo di ragazza.}{0}{-4}{}{177}{}
 {170}{Io non piacere questo. Io pensare guai, ma io fare quello che tu volere.}{}{-4}{}{171}{}
-{171}{Queste sono le regole. Deve esserci luce. Dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte, e quando avrete finito tornate da me e vi addestrerò.}{Queste sono le regole. Deve esserci luce. Dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte, e quando avrete finito tornate da me e vi addestrerò.}{}{}{}{}
+{171}{Queste sono le regole. Deve esserci luce. Dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte, e quando avrete finito tornate da me e vi addestrerò.}{Queste sono le regole. Deve esserci luce. Dovete essere nuda... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte, e quando avrete finito tornate da me e vi addestrerò.}{}{}{}{}
 {172}{Va bene, sono d'accordo.}{}{5}{}{0}{qu 1094 2 , re 50}
 {173}{Ripensandoci, non credo proprio.}{}{5}{}{177}{}
 {174}{Va bene, Io fare quello che tu dire.}{}{-4}{}{0}{qu 1094 2 , re 50}
@@ -178,7 +178,7 @@
 {178}{Non posso accettare una simile proposta.}{}{5}{}{0}{}
 {179}{E:}{}{1}{}{0}{}
 {180}{}{}{}{}{}{}
-{181}{[Ride istericamente di voi.] Cccosa?! Non avete ancora finito! Neanche per sogno! State davvero dando spettacolo! Sono ancora molto divertito e non sono affatto pronto per farvi finire. Sammie dice di andare a farlo ancora un po'. [Vi fa cenno di allontanarvi con la mano.] Ah ah ah! Avanti... non siate timido.}{[Ride istericamente di voi.] Cccosa?! Non avete ancora finito! Neanche per sogno! State davvero dando spettacolo! Sono ancora molto divertito e non sono affatto pronto per farvi finire. Sammie dice di andare a farlo ancora un po'. [Vi fa cenno di allontanarvi con la mano.] Ah ah ah! Avanti... non siate timido.}{}{}{}{}
+{181}{[Ride istericamente di voi.] Cccosa?! Non avete ancora finito! Neanche per sogno! State davvero dando spettacolo! Sono ancora molto divertito e non sono affatto pronto per farvi finire. Sammie dice di andare a farlo ancora un po'. [Vi fa cenno di allontanarvi con la mano.] Ah ah ah! Avanti... non siate timido.}{[Ride istericamente di voi.] Cccosa?! Non avete ancora finito! Neanche per sogno! State davvero dando spettacolo! Sono ancora molto divertito e non sono affatto pronto per farvi finire. Sammie dice di andare a farlo ancora un po'. [Vi fa cenno di allontanarvi con la mano.] Ah ah ah! Avanti... non siate timida.}{}{}{}{}
 {182}{E:}{}{1}{}{0}{re 50}
 {183}{}{}{}{}{}{}
 {184}{}{}{}{}{}{}
@@ -217,14 +217,14 @@
 {217}{}{}{}{}{}{}
 {218}{Prego. Tornate pure per un amichevole scambio di battute in qualsiasi momento! Buona giornata.}{Prego. Tornate pure per un amichevole scambio di battute in qualsiasi momento! Buona giornata.}{}{}{}{}
 {219}{}{}{}{}{}{}
-{220}{Mio caro fanciullo, non avete neanche incominciato! Volete che vi spieghi di nuovo le regole del nostro piccino gioco, troglodita mezzo scemo?}{Mio caro fanciullo, non avete neanche incominciato! Volete che vi spieghi di nuovo le regole del nostro piccino gioco, troglodita mezzo scemo?}{}{}{}{}
+{220}{Mio caro fanciullo, non avete neanche incominciato! Volete che vi spieghi di nuovo le regole del nostro piccino gioco, troglodita mezzo scemo?}{Mia cara fanciulla, non avete neanche incominciato! Volete che vi spieghi di nuovo le regole del nostro piccino gioco, troglodita mezza scema?}{}{}{}{}
 {221}{I:}{}{1}{}{0}{re 50}
 {222}{F:}{}{1}{}{0}{re 50}
 {223}{Quali erano le regole, ricordatemelo?}{}{5}{}{227}{}
 {224}{Per favore dire a me le regole di nuovo piccoletto.}{}{-4}{}{227}{}
 {225}{E:}{}{1}{}{0}{re 50}
 {226}{}{}{}{}{}{}
-{227}{Queste sono le regole. Deve esserci luce, dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte. Quando avrete finito tornate da me, e vi addestrerò.}{Queste sono le regole. Deve esserci luce, dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte. Quando avrete finito tornate da me, e vi addestrerò.}{}{}{}{}
+{227}{Queste sono le regole. Deve esserci luce, dovete essere nudo... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte. Quando avrete finito tornate da me, e vi addestrerò.}{Queste sono le regole. Deve esserci luce, dovete essere nuda... e dovete correre su e giù per Kensington Broadway e intorno a questa piazza un paio di volte. Quando avrete finito tornate da me, e vi addestrerò.}{}{}{}{}
 {228}{Naturalmente, come ho potuto dimenticarlo?}{}{5}{}{0}{re 50}
 {229}{Io dire grazie piccoletto.}{}{-4}{}{0}{re 50}
 {230}{E:}{}{1}{}{0}{re 50}

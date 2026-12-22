@@ -6,7 +6,7 @@
 {6}{Potete riparare qualcosa per me?}{}{5}{}{0}{ri}
 {7}{Ehm... tu ripara cose?}{}{-4}{}{0}{ri}
 {8}{E:}{}{1}{}{0}{}
-{9}{[Vi osserva attentamente.] Fermi lì, mago! Avete un grande potere, lo vedo subito. Non ammetto quelli della vostra risma qui dentro: ho lavorato troppo duramente per lasciar distruggere la mia pregiata mercanzia dalla vostra aura imprevedibile.}{[Vi osserva attentamente.] Fermi lì, mago! Avete un grande potere, lo vedo subito. Non ammetto quelli della vostra risma qui dentro: ho lavorato troppo duramente per lasciar distruggere la mia pregiata mercanzia dalla vostra aura imprevedibile.}{}{}{}{lf1 1}
+{9}{[Vi osserva attentamente.] Fermi lì, mago! Avete un grande potere, lo vedo subito. Non ammetto quelli della vostra risma qui dentro: ho lavorato troppo duramente per lasciar distruggere la mia pregiata mercanzia dalla vostra aura imprevedibile.}{[Vi osserva attentamente.] Fermi lì, maga! Avete un grande potere, lo vedo subito. Non ammetto quelli della vostra risma qui dentro: ho lavorato troppo duramente per lasciar distruggere la mia pregiata mercanzia dalla vostra aura imprevedibile.}{}{}{}{lf1 1}
 {10}{I:}{}{1}{}{0}{re -3}
 {11}{F:}{}{1}{}{0}{re -1}
 {12}{E:}{}{1}{}{0}{}
@@ -54,7 +54,7 @@
 {54}{I:}{}{1}{}{0}{re -3}
 {55}{F:}{}{1}{}{0}{re -1}
 {56}{E:}{}{1}{}{0}{}
-{57}{Volete rovinarmi? Fuori dalla mia bottega, mago!}{Volete rovinarmi? Fuori dalla mia bottega, mago!}{}{}{}{}
+{57}{Volete rovinarmi? Fuori dalla mia bottega, mago!}{Volete rovinarmi? Fuori dalla mia bottega, maga!}{}{}{}{}
 {58}{I:}{}{1}{}{0}{re -3}
 {59}{F:}{}{1}{}{0}{re -1}
 {60}{E:}{}{1}{}{0}{}

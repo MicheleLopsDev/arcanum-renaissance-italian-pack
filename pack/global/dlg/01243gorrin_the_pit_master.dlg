@@ -8,10 +8,10 @@
 {15}{[Ride di te.] No, non puoi. Le tue maniere da damigella non ti porteranno nulla qui intorno, pappamolle. Ti consiglio di trovare un altro posto dove fare la figura dello sciocco. [Ti volta le spalle.]}{[Ride di te.] No, non puoi. Le tue maniere da damigella non ti porteranno nulla qui intorno, pappamolle. Ti consiglio di trovare un altro posto dove fare la figura dello sciocco. [Ti volta le spalle.]}{}{}{}{}
 {16}{La mia pazienza sta per finire, vecchio. Voglio sapere chi sei.}{}{5}{}{10}{lf2 1}
 {17}{Vi chiedo scusa. Prendo congedo da voi...}{}{5}{}{}{lf1 1, fl 25}
-{20}{Sangue e cenere! Uno scemo! Nemmeno il vecchio Gorrin ha il cuore di sputarti in un occhio. Cosa vuoi?}{Sangue e cenere! Uno scemo! Nemmeno il vecchio Gorrin ha il cuore di sputarti in un occhio. Cosa vuoi?}{}{}{}{}
+{20}{Sangue e cenere! Uno scemo! Nemmeno il vecchio Gorrin ha il cuore di sputarti in un occhio. Cosa vuoi?}{Sangue e cenere! Una scema! Nemmeno il vecchio Gorrin ha il cuore di sputarti in un occhio. Cosa vuoi?}{}{}{}{}
 {21}{Cosa questo posto, Gorun?}{}{-4}{}{39}{}
 {22}{E:}{}{-4}{}{0}{}
-{25}{Fallo pure. E non tornare da queste parti finché non avrai le palle di smetterla di comportarti come un nobile spocchioso.}{Fallo pure. E non tornare da queste parti finché non avrai le palle di smetterla di comportarti come un nobile spocchioso.}{}{}{}{}
+{25}{Fallo pure. E non tornare da queste parti finché non avrai le palle di smetterla di comportarti come un nobile spocchioso.}{Fallo pure. E non tornare da queste parti finché non avrai le palle di smetterla di comportarti come una nobile spocchiosa.}{}{}{}{}
 {27}{Ah! Ma guarda chi c'è, il pappamolle smidollato. Non ti avevo detto di non farti più vedere da queste parti, ragazzo? Rischi di scompigliarti i bei capelli...}{Ah! Ma guarda chi c'è, la pappamolle smidollata. Non ti avevo detto di non farti più vedere da queste parti, ragazza? Rischi di scompigliarti i bei capelli...}{}{}{}{}
 {28}{Le vostre provocazioni mi stancano, vecchio. Vi suggerisco di smetterla. Subito.}{}{5}{}{10}{lf2 1, lf1 0}
 {29}{Ancora... perdonami. Tolgo il disturbo...}{}{-4}{}{}{lf1 1, fl 328}
@@ -73,7 +73,7 @@
 {110}{Certamente... se avete dei combattenti disposti a sfidarmi...}{}{5}{}{105}{}
 {112}{Sì! Combattere! Combattere!}{}{-4}{}{105}{}
 {113}{E:}{}{1}{}{}{lf4 1, fl 103}
-{114}{Non ho mai visto niente del genere! Sei un cane rabbioso, un folle! La fossa non ha mai visto un combattente più temibile!}{Non ho mai visto niente del genere! Sei un cane rabbioso, un folle! La fossa non ha mai visto un combattente più temibile!}{}{}{}{}
+{114}{Non ho mai visto niente del genere! Sei un cane rabbioso, un folle! La fossa non ha mai visto un combattente più temibile!}{Non ho mai visto niente del genere! Sei un cane rabbioso, una folle! La fossa non ha mai visto un combattente più temibile!}{}{}{}{}
 {115}{Chi è il prossimo, Gorrin?}{}{5}{}{119}{}
 {116}{Altra lotta! Altra lotta!}{}{-4}{}{119}{}
 {119}{Nessuno sarebbe così folle da affrontarti, ragazzo. Hai battuto tutti i nostri migliori. Direi che questo fa di te il campione. Credo proprio che gli uomini qui fuori si terranno alla larga dalla tua strada...}{Nessuno sarebbe così folle da affrontarti, ragazza. Hai battuto tutti i nostri migliori. Direi che questo fa di te la campionessa. Credo proprio che gli uomini qui fuori si terranno alla larga dalla tua strada...}{}{}{}{rp 1042}
@@ -104,7 +104,7 @@
 {147}{Beh, non diventerai nessun esperto finché non porti quei soldi, ragazzo...}{Beh, non diventerai nessuna esperta finché non porti quei soldi, ragazza...}{}{}{}{}
 {148}{K:}{}{1}{}{44}{}
 {149}{E:}{}{1}{}{0}{}
-{150}{[Gorrin guarda dietro di te.] Oh... non te l'avevo detto. Nella Fossa ci vai da solo, ragazzo... non puoi portarti i tuoi amici là sotto. Dovranno aspettare finché non avrai finito di combattere. Torna quando sei pronto...}{[Gorrin guarda dietro di te.] Oh... non te l'avevo detto. Nella Fossa ci vai da solo, ragazzo... non puoi portarti i tuoi amici là sotto. Dovranno aspettare finché non avrai finito di combattere. Torna quando sei pronto...}{}{}{}{}
+{150}{[Gorrin guarda dietro di te.] Oh... non te l'avevo detto. Nella Fossa ci vai da solo, ragazzo... non puoi portarti i tuoi amici là sotto. Dovranno aspettare finché non avrai finito di combattere. Torna quando sei pronto...}{[Gorrin guarda dietro di te.] Oh... non te l'avevo detto. Nella Fossa ci vai da sola, ragazza... non puoi portarti i tuoi amici là sotto. Dovranno aspettare finché non avrai finito di combattere. Torna quando sei pronta...}{}{}{}{}
 {151}{E:}{}{1}{}{0}{}
-{155}{Ti serviva qualcos'altro, ragazzo?}{Ti serviva qualcos'altro, ragazzo?}{}{}{}{}
+{155}{Ti serviva qualcos'altro, ragazzo?}{Ti serviva qualcos'altro, ragazza?}{}{}{}{}
 {156}{E:}{}{1}{}{0}{}

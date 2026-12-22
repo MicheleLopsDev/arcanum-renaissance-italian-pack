@@ -36,14 +36,14 @@
 {36}{Scusa. Io stato cattivo. Io chiama @pcname@.}{}{-4}{}{57}{re+5, lf2 1}
 {37}{Nessun bisogno... Tu stare per morire...}{}{-4}{}{}{co, fl 46}
 {38}{E:}{}{-4}{}{0}{}
-{39}{Se non riuscite nemmeno ad affrontare questo, cosa ci fate in giro lontano da casa, sciocco? Ora esponete i vostri affari o lasciate la mia casa!}{Se non riuscite nemmeno ad affrontare questo, cosa ci fate in giro lontano da casa, sciocco? Ora esponete i vostri affari o lasciate la mia casa!}{}{}{}{}
+{39}{Se non riuscite nemmeno ad affrontare questo, cosa ci fate in giro lontano da casa, sciocco? Ora esponete i vostri affari o lasciate la mia casa!}{Se non riuscite nemmeno ad affrontare questo, cosa ci fate in giro lontano da casa, sciocca? Ora esponete i vostri affari o lasciate la mia casa!}{}{}{}{}
 {40}{Bene. Posso chiedervi il vostro nome?}{}{5}{}{25}{}
 {41}{Basta così! Mi avete insultato abbastanza! Difendetevi!}{}{5}{}{}{co, fl 46}
 {42}{E:}{}{5}{}{0}{}
 {43}{Ehm, va bene. Come tu chiamare?}{}{-4}{}{25}{}
 {44}{Tu essere molto cattivo! Bisognare morire!}{}{-4}{}{}{co, fl 46}
 {45}{E:}{}{-4}{}{0}{}
-{46}{Non sapete nemmeno con chi avete a che fare, sciocco...}{Non sapete nemmeno con chi avete a che fare, sciocco...}{}{}{}{}
+{46}{Non sapete nemmeno con chi avete a che fare, sciocco...}{Non sapete nemmeno con chi avete a che fare, sciocca...}{}{}{}{}
 {47}{Vedo che siete ancora facilmente irritabile. Cosa volete @pcname@?}{Vedo che siete ancora facilmente irritabile. Cosa volete @pcname@?}{}{}{}{}
 {48}{Ehm... Ho una domanda.}{}{5}{}{57}{}
 {49}{Vedo che siete ancora un omiciattolo scortese... Ho una domanda...}{}{5}{}{57}{re-5}
@@ -97,7 +97,7 @@
 {97}{E:}{}{5}{}{0}{}
 {98}{Uh uh...}{}{-4}{}{100}{}
 {99}{E:}{}{-4}{}{0}{}
-{100}{All'interno del baule, con nostro dispiacere, trovammo solo poche monete, svariati gingilli interessanti e un libro. Poiché ero l'unico membro alfabetizzato, mi fu dato il compito di esaminarlo. Ecco, ho ancora il libro con me, perché non lo leggi tu stesso? Dimmi quando hai finito e continuerò.}{All'interno del baule, con nostro dispiacere, trovammo solo poche monete, svariati gingilli interessanti e un libro. Poiché ero l'unico membro alfabetizzato, mi fu dato il compito di esaminarlo. Ecco, ho ancora il libro con me, perché non lo leggi tu stesso? Dimmi quando hai finito e continuerò.}{}{}{}{in -5232, lf3 1}
+{100}{All'interno del baule, con nostro dispiacere, trovammo solo poche monete, svariati gingilli interessanti e un libro. Poiché ero l'unico membro alfabetizzato, mi fu dato il compito di esaminarlo. Ecco, ho ancora il libro con me, perché non lo leggi tu stesso? Dimmi quando hai finito e continuerò.}{All'interno del baule, con nostro dispiacere, trovammo solo poche monete, svariati gingilli interessanti e un libro. Poiché ero l'unico membro alfabetizzato, mi fu dato il compito di esaminarlo. Ecco, ho ancora il libro con me, perché non lo leggi tu stessa? Dimmi quando hai finito e continuerò.}{}{}{}{in -5232, lf3 1}
 {101}{Lo farò, grazie.}{}{5}{}{0}{re +5}
 {102}{E:}{}{5}{}{0}{}
 {103}{Oh, ok. Grazie.}{}{-4}{}{0}{re +5}
@@ -174,7 +174,7 @@
 {174}{E:}{}{5}{}{0}{}
 {175}{Ehm, scusa. Parlare ancora...}{}{-4}{}{95}{re +5}
 {176}{E:}{}{-4}{}{0}{}
-{177}{Uhm! Vi aspettate davvero che mi ricordi dove ero rimasto? Ora dovrò ricominciare da capo. State attento stavolta!}{Uhm! Vi aspettate davvero che mi ricordi dove ero rimasto? Ora dovrò ricominciare da capo. State attento stavolta!}{}{}{}{}
+{177}{Uhm! Vi aspettate davvero che mi ricordi dove ero rimasto? Ora dovrò ricominciare da capo. State attento stavolta!}{Uhm! Vi aspettate davvero che mi ricordi dove ero rimasto? Ora dovrò ricominciare da capo. State attenta stavolta!}{}{}{}{}
 {178}{Certamente lo farò.}{}{5}{}{78}{}
 {179}{Non ho pazienza! Lasciate che vi uccida e facciamola finita!}{}{5}{}{}{co, fl 46}
 {180}{E:}{}{5}{}{0}{}
@@ -191,7 +191,7 @@
 {191}{E:}{}{5}{}{0}{}
 {192}{Mmm... Preso. Io abbastanza bravo!}{}{-4}{}{151}{}
 {193}{E:}{}{-4}{}{0}{}
-{194}{Oh! È esattamente come lo ricordavo! Siete davvero un'anima coraggiosa. [si prende un momento per contemplare il bellissimo monile] Oh, già. Perdonate la mia distrazione... Siete davvero un grande avventuriero! Ecco... Ecco le 1500 monete che vi avevo promesso. Grazie. Grazie, @pcname@. Che gli dei vi proteggano nel vostro viaggio.}{Oh! È esattamente come lo ricordavo! Siete davvero un'anima coraggiosa. [si prende un momento per contemplare il bellissimo monile] Oh, già. Perdonate la mia distrazione... Siete davvero un grande avventuriero! Ecco... Ecco le 1500 monete che vi avevo promesso. Grazie. Grazie, @pcname@. Che gli dei vi proteggano nel vostro viaggio.}{}{}{}{qu1109 4, $$1500}
+{194}{Oh! È esattamente come lo ricordavo! Siete davvero un'anima coraggiosa. [si prende un momento per contemplare il bellissimo monile] Oh, già. Perdonate la mia distrazione... Siete davvero un grande avventuriero! Ecco... Ecco le 1500 monete che vi avevo promesso. Grazie. Grazie, @pcname@. Che gli dei vi proteggano nel vostro viaggio.}{Oh! È esattamente come lo ricordavo! Siete davvero un'anima coraggiosa. [si prende un momento per contemplare il bellissimo monile] Oh, già. Perdonate la mia distrazione... Siete davvero una grande avventuriera! Ecco... Ecco le 1500 monete che vi avevo promesso. Grazie. Grazie, @pcname@. Che gli dei vi proteggano nel vostro viaggio.}{}{}{}{qu1109 4, $$1500}
 {195}{Grazie, Gildor. Vi auguro buon viaggio.}{}{5}{}{0}{}
 {196}{Grazie, Gildor. Posso farvi una domanda?}{}{5}{}{57}{}
 {197}{Mmm... Forse mi riprenderò quel rubino adesso...}{}{5}{}{}{co, fl 46}

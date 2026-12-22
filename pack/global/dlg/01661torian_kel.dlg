@@ -13,7 +13,7 @@
 {16}{In realtà ne ho parecchie. Hai qualche momento?}{}{5}{}{25}{}
 {18}{Ho un sacco di domande!}{}{-4}{}{25}{}
 {19}{E:}{}{1}{}{0}{}
-{21}{Sì? Che cosa volete, straniero?}{Sì? Che cosa volete, straniero?}{}{5}{}{}
+{21}{Sì? Che cosa volete, straniero?}{Sì? Che cosa volete, straniera?}{}{5}{}{}
 {22}{K:}{}{1}{}{25}{}
 {23}{E:}{}{1}{}{0}{}
 {25}{Naturalmente...}{Naturalmente...}{}{6}{}{}
@@ -43,7 +43,7 @@
 {52}{Perché era così segreto? Cosa stavano facendo?}{}{5}{pa 6577, lf5 1}{56}{lf5 1}
 {53}{Perché era così segreto? Cosa stavano facendo?}{}{5}{pa -6577, lf5 1}{60}{}
 {54}{Perché tanta segretezza? Facevano cose cattive?}{}{-4}{}{60}{}
-{56}{[Guarda Geoffrey, inchinandosi leggermente.] Forse dovreste chiederlo al vostro compagno. È dei Derian-Ka... posso percepirlo. I miei saluti, signore...}{[Guarda Geoffrey, inchinandosi leggermente.] Forse dovreste chiederlo al vostro compagno. È dei Derian-Ka... posso percepirlo. I miei saluti, signore...}{}{9}{}{}
+{56}{[Guarda Geoffrey, inchinandosi leggermente.] Forse dovreste chiederlo al vostro compagno. È dei Derian-Ka... posso percepirlo. I miei saluti, signore...}{[Guarda Geoffrey, inchinandosi leggermente.] Forse dovreste chiederlo al vostro compagno. È dei Derian-Ka... posso percepirlo. I miei saluti, signora...}{}{9}{}{}
 {57}{Ehm... Geoffrey? Di che sta parlando...?}{}{5}{}{-13}{}
 {60}{Forse le cose sono diverse ora, ma la pratica delle arti oscure della negromanzia è stata proibita per molti anni. I Derian-Ka hanno vissuto tra le ombre per secoli, brandendo le loro magie oscure dietro porte chiuse, scoprendo i segreti dei mondi spirituali... veleni dell'anima, la rianimazione dei non-morti [Indica se stesso], il parlare con gli spiriti oltre la tomba...}{Forse le cose sono diverse ora, ma la pratica delle arti oscure della negromanzia è stata proibita per molti anni. I Derian-Ka hanno vissuto tra le ombre per secoli, brandendo le loro magie oscure dietro porte chiuse, scoprendo i segreti dei mondi spirituali... veleni dell'anima, la rianimazione dei non-morti [Indica se stesso], il parlare con gli spiriti oltre la tomba...}{}{10}{}{}
 {61}{Che ne è stato di loro?}{}{5}{}{64}{}
@@ -64,7 +64,7 @@
 {80}{[Torian Kel sembra perso nei suoi pensieri, lo sguardo rivolto lontano.] Eravamo in diecimila, impavidi e uniti in un solo intento. Ritti su quel campo di battaglia, con il cielo oscurato riflesso sulle nostre nere e brunite Armature del Terrore... la cavalleria scalpitante sugli Stalloni d'Ombra dietro le file interminabili di picchieri dal volto di pietra. Faceva freddo, ma non avevamo respiro... l'aria era così immobile...}{[Torian Kel sembra perso nei suoi pensieri, lo sguardo rivolto lontano.] Eravamo in diecimila, impavidi e uniti in un solo intento. Ritti su quel campo di battaglia, con il cielo oscurato riflesso sulle nostre nere e brunite Armature del Terrore... la cavalleria scalpitante sugli Stalloni d'Ombra dietro le file interminabili di picchieri dal volto di pietra. Faceva freddo, ma non avevamo respiro... l'aria era così immobile...}{}{14}{}{}
 {81}{E la Mano?}{}{5}{}{84}{}
 {82}{Che mi dici di M-o-l-o-c-h-e-a M-a-n-n-o?}{}{-4}{}{84}{}
-{84}{La Mano? Sì, la Mano... [Uno sguardo di dolore, rimpianto.] La Mano era composta dai più grandi guerrieri del loro tempo. Rapidi, letali, precisi. Si ergevano di fronte a noi, sulla cresta opposta. Leggermente armati, volti mascherati... i loro arcieri armati di Grandi Archi Elfici, alti quasi quanto loro. [La sua voce è un sussurro.] E fuoco, straniero, così tanto fuoco...}{La Mano? Sì, la Mano... [Uno sguardo di dolore, rimpianto.] La Mano era composta dai più grandi guerrieri del loro tempo. Rapidi, letali, precisi. Si ergevano di fronte a noi, sulla cresta opposta. Leggermente armati, volti mascherati... i loro arcieri armati di Grandi Archi Elfici, alti quasi quanto loro. [La sua voce è un sussurro.] E fuoco, straniero, così tanto fuoco...}{}{15}{}{}
+{84}{La Mano? Sì, la Mano... [Uno sguardo di dolore, rimpianto.] La Mano era composta dai più grandi guerrieri del loro tempo. Rapidi, letali, precisi. Si ergevano di fronte a noi, sulla cresta opposta. Leggermente armati, volti mascherati... i loro arcieri armati di Grandi Archi Elfici, alti quasi quanto loro. [La sua voce è un sussurro.] E fuoco, straniero, così tanto fuoco...}{La Mano? Sì, la Mano... [Uno sguardo di dolore, rimpianto.] La Mano era composta dai più grandi guerrieri del loro tempo. Rapidi, letali, precisi. Si ergevano di fronte a noi, sulla cresta opposta. Leggermente armati, volti mascherati... i loro arcieri armati di Grandi Archi Elfici, alti quasi quanto loro. [La sua voce è un sussurro.] E fuoco, straniera, così tanto fuoco...}{}{15}{}{}
 {85}{E ci fu una battaglia?}{}{5}{}{88}{}
 {86}{Hai combattuto loro?}{}{-4}{}{88}{}
 {88}{Oh sì... c'è stata una battaglia come l'Arcanum non ne aveva mai viste prima, e forse non ne vedrà mai più. La Mano si è scagliata contro di noi, noi senza morte, volta dopo volta. Hanno reciso il braccio che reggeva la spada, bruciato il corpo che reggeva il braccio, distrutto le anime dentro quei corpi... la Mano, vedi, non era inesperta nelle arti della magia...}{Oh sì... c'è stata una battaglia come l'Arcanum non ne aveva mai viste prima, e forse non ne vedrà mai più. La Mano si è scagliata contro di noi, noi senza morte, volta dopo volta. Hanno reciso il braccio che reggeva la spada, bruciato il corpo che reggeva il braccio, distrutto le anime dentro quei corpi... la Mano, vedi, non era inesperta nelle arti della magia...}{}{16}{}{}
@@ -95,7 +95,7 @@
 {119}{Ti auguro fortuna, Torian Kel. Buona giornata...}{}{5}{}{0}{}
 {120}{Ehm... forse tu vuoi stare con me...?}{}{-4}{}{123}{}
 {121}{Okay! Ciao-ciao...}{}{-4}{}{0}{}
-{123}{Venire con te? Ma perché? Apparteniamo a mondi diversi, straniero. Sono un guerriero immortale, risuscitato per spargere sangue in difesa di un ordine morto da tempo. Tutto ciò che mi è rimasto sono i miei ricordi e la mia disperata ricerca...}{Venire con te? Ma perché? Apparteniamo a mondi diversi, straniero. Sono un guerriero immortale, risuscitato per spargere sangue in difesa di un ordine morto da tempo. Tutto ciò che mi è rimasto sono i miei ricordi e la mia disperata ricerca...}{}{23}{}{lf2 1}
+{123}{Venire con te? Ma perché? Apparteniamo a mondi diversi, straniero. Sono un guerriero immortale, risuscitato per spargere sangue in difesa di un ordine morto da tempo. Tutto ciò che mi è rimasto sono i miei ricordi e la mia disperata ricerca...}{Venire con te? Ma perché? Apparteniamo a mondi diversi, straniera. Sono un guerriero immortale, risuscitato per spargere sangue in difesa di un ordine morto da tempo. Tutto ciò che mi è rimasto sono i miei ricordi e la mia disperata ricerca...}{}{23}{}{lf2 1}
 {124}{Anch'io cerco qualcosa. Forse potremmo trovare risposte insieme.}{}{5}{}{129}{}
 {125}{Hai ragione. Buona giornata...}{}{5}{}{0}{}
 {126}{Ehm... forse troviamo cose insieme!}{}{-4}{}{129}{}
@@ -103,7 +103,7 @@
 {129}{[Rimane in silenzio per un po', riflettendo.] Forse avete ragione...}{[Rimane in silenzio per un po', riflettendo.] Forse avete ragione...}{}{24}{}{}
 {130}{Quindi... ti unirai a me?}{}{5}{}{140}{jo 0 133}
 {131}{Quindi... tu vuoi venire con me?}{}{-4}{}{140}{jo 0 133}
-{133}{Sì. Potremmo trovare le nostre risposte nello stesso luogo. Verrò con voi e combatterò al vostro fianco. Qual è il vostro nome, straniero?}{Sì. Potremmo trovare le nostre risposte nello stesso luogo. Verrò con voi e combatterò al vostro fianco. Qual è il vostro nome, straniero?}{}{25}{}{}
+{133}{Sì. Potremmo trovare le nostre risposte nello stesso luogo. Verrò con voi e combatterò al vostro fianco. Qual è il vostro nome, straniero?}{Sì. Potremmo trovare le nostre risposte nello stesso luogo. Verrò con voi e combatterò al vostro fianco. Qual è il vostro nome, straniera?}{}{25}{}{}
 {134}{Io sono @PCNAME@.}{}{5}{}{137}{}
 {135}{Ho chiamato @PCNAME@.}{}{-4}{}{137}{}
 {137}{Poiché sono in debito con te, @PCNAME@, giuro di combattere al tuo fianco finché... beh, finché non potrò più farlo...}{Poiché sono in debito con te, @PCNAME@, giuro di combattere al tuo fianco finché... beh, finché non potrò più farlo...}{}{26}{}{}
@@ -164,7 +164,7 @@
 {287}{E:}{}{1}{}{0}{}
 {289}{Sì, credo sia bene continuare insieme. La mia lama è di nuovo al vostro servizio...}{Sì, credo sia bene continuare insieme. La mia lama è di nuovo al vostro servizio...}{}{36}{}{lf31 0}
 {290}{E:}{}{1}{}{0}{}
-{292}{Ho aspettato a lungo, @PCNAME@. Pensavo che fossi caduto senza la mia protezione.}{Ho aspettato a lungo, @PCNAME@. Pensavo che fossi caduto senza la mia protezione.}{}{37}{}{}
+{292}{Ho aspettato a lungo, @PCNAME@. Pensavo che fossi caduto senza la mia protezione.}{Ho aspettato a lungo, @PCNAME@. Pensavo che fossi caduta senza la mia protezione.}{}{37}{}{}
 {293}{Ti unirai a me...?}{}{1}{pa -6411}{286}{jo 0 297}
 {294}{Ti unirai a me...?}{}{1}{pa 6411}{-25}{}
 {295}{Sei arrabbiato con me...?}{}{1}{re-20}{340}{}

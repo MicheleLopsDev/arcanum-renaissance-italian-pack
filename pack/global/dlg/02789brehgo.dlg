@@ -57,7 +57,7 @@
 {93}{Ho ancora dei dubbi... perché dovrei aiutarti?}{}{5}{}{72}{ }
 {94}{D'accordo, allora, cosa vorresti che facessi?}{}{5}{}{32}{ }
 {101}{Non ti credo e non mi interessa questa tua folle impresa.}{}{5}{}{0}{ }
-{102}{Concordo con te, saggio elfo... la mia razza è inferiore... è per questo che ho scelto una vita di devozione... e spiritualità...}{Concordo con te, saggio elfo... la mia razza è inferiore... è per questo che ho scelto una vita di devozione... e spiritualità...}{}{}{}{ }
+{102}{Concordo con te, saggio elfo... la mia razza è inferiore... è per questo che ho scelto una vita di devozione... e spiritualità...}{Concordo con te, saggia elfa... la mia razza è inferiore... è per questo che ho scelto una vita di devozione... e spiritualità...}{}{}{}{ }
 {103}{Ho ancora dei dubbi... perché dovrei aiutarti?}{}{5}{}{72}{ }
 {104}{D'accordo, allora, cosa vorresti che facessi?}{}{5}{}{32}{ }
 {111}{Non ti credo e non mi interessa questa tua folle impresa.}{}{5}{}{0}{lf2 1 }
@@ -71,7 +71,7 @@
 {124}{Tu tipo cattivo e scemo. Tu no piace a me.}{}{-4}{}{-11}{ }
 {125}{Al contrario, anch'io provo piacere nell'uccidere gli innocenti.}{}{5}{}{-11}{al-100 }
 {126}{Cosa vuole dire? Uccidere divertente! A me no importa chi!}{}{-4}{}{-11}{al-100 }
-{132}{Non c'è nessun tesoro, stolto... mi hai liberato... e hai compiuto la mia vendetta dall'oltretomba... voglio... che tu sappia... che ridevo mentre sventravo la famiglia di Arbalah... imploravano pietà... ora sei complice... del massacro di innocenti... addio, cane ignorante...}{Non c'è nessun tesoro, stolto... mi hai liberato... e hai compiuto la mia vendetta dall'oltretomba... voglio... che tu sappia... che ridevo mentre sventravo la famiglia di Arbalah... imploravano pietà... ora sei complice... del massacro di innocenti... addio, cane ignorante...}{}{}{}{gf2645 1 }
+{132}{Non c'è nessun tesoro, stolto... mi hai liberato... e hai compiuto la mia vendetta dall'oltretomba... voglio... che tu sappia... che ridevo mentre sventravo la famiglia di Arbalah... imploravano pietà... ora sei complice... del massacro di innocenti... addio, cane ignorante...}{Non c'è nessun tesoro, stolta... mi hai liberato... e hai compiuto la mia vendetta dall'oltretomba... voglio... che tu sappia... che ridevo mentre sventravo la famiglia di Arbalah... imploravano pietà... ora sei complice... del massacro di innocenti... addio, cane ignorante...}{}{}{}{gf2645 1 }
 {133}{Bastardo! Troverò il modo di tormentarti, cane!}{}{5}{}{-11}{ }
 {134}{Tu tipo cattivo e scemo. Tu no piace a me.}{}{-4}{}{-11}{ }
 {135}{Al contrario, anch'io provo piacere nell'uccidere gli innocenti.}{}{5}{}{-11}{al-100 }
@@ -95,7 +95,7 @@
 {185}{Grazie. A proposito, ho mentito... continuerai a marcire qui per sempre!}{}{5}{}{0}{qu1158 6, lf5 1, fl 189}
 {186}{Ah ah! Tu stupido! Io detto bugia! Tu resta qui per sempri!}{}{-4}{}{0}{qu1158 6, lf5 1, fl 189}
 {189}{Aaaaaaaaaagh! No... non può essere!... Il dolore!... Ti prego... ti perseguiterò... maledirò... i tuoi cari... ti prego... liberami...}{Aaaaaaaaaagh! No... non può essere!... Il dolore!... Ti prego... ti perseguiterò... maledirò... i tuoi cari... ti prego... liberami...}{}{}{}{ }
-{190}{Ahahahaaaagh... il dolore... [si ricompone.] Così, hai parlato con Arbalah... invece... di ucciderlo... bravo... amico mio. Ti faccio i miei complimenti...}{Ahahahaaaagh... il dolore... [si ricompone.] Così, hai parlato con Arbalah... invece... di ucciderlo... bravo... amico mio. Ti faccio i miei complimenti...}{}{}{}{ }
+{190}{Ahahahaaaagh... il dolore... [si ricompone.] Così, hai parlato con Arbalah... invece... di ucciderlo... bravo... amico mio. Ti faccio i miei complimenti...}{Ahahahaaaagh... il dolore... [si ricompone.] Così, hai parlato con Arbalah... invece... di ucciderlo... bravo... amica mia. Ti faccio i miei complimenti...}{}{}{}{ }
 {191}{Dimmi dov'è Fahrkus!}{}{5}{}{152}{ }
 {192}{Io vuole sapere dove sta Farkhimus!}{}{-4}{}{152}{ }
 {200}{Quindi... sto per essere liberato... allora?}{Quindi... sto per essere liberato... allora?}{}{}{}{ }
@@ -112,13 +112,13 @@
 {232}{Volevo solo che sapessi che posso riportarti indietro in qualsiasi momento...}{}{5}{}{0}{fl 240}
 {239}{Nulla. Sei libero.}{}{5}{}{0}{ }
 {240}{Nooooooooo! Ti prego... il dolore... il dolore...}{Nooooooooo! Ti prego... il dolore... il dolore...}{}{}{}{ }
-{245}{Sei uno stolto ad avermi riportato a questa vita! Ti mostrerò la mia gratitudine uccidendoti lentamente!}{Sei uno stolto ad avermi riportato a questa vita! Ti mostrerò la mia gratitudine uccidendoti lentamente!}{}{}{}{ }
-{250}{Sei tornato per... schernirmi... ancora...}{Sei tornato per... schernirmi... ancora...}{}{}{}{ }
+{245}{Sei uno stolto ad avermi riportato a questa vita! Ti mostrerò la mia gratitudine uccidendoti lentamente!}{Sei una stolta ad avermi riportato a questa vita! Ti mostrerò la mia gratitudine uccidendoti lentamente!}{}{}{}{ }
+{250}{Sei tornato per... schernirmi... ancora...}{Sei tornata per... schernirmi... ancora...}{}{}{}{ }
 {251}{Sì, mi conforta sapere che sei ancora qui, a contorcerti dal dolore.}{}{5}{}{0}{fl 240}
 {252}{Sì! Tu buffo!}{}{-4}{}{0}{fl 240}
 {253}{A dire il vero, sono qui per liberarti. Arbalah è morto.}{}{5}{gf2643 1}{260}{qu1158 4, al-50 }
 {254}{No! Tu sei libero! Aboolah è morto!}{}{-4}{gf2643 1}{260}{qu1158 4, al-50 }
 {255}{Volevo assicurarmi che stessi ancora pagando per i tuoi crimini...}{}{5}{}{0}{fl 240}
-{260}{Sìììììì! Sono libero! Libero dal dolore!!!! Ahhahahahahahaha! Immagino che tu voglia un ringraziamento, sciocco?! Non ne avrai nessuno da me! Hahahahahaha!!!!}{Sìììììì! Sono libero! Libero dal dolore!!!! Ahhahahahahahaha! Immagino che tu voglia un ringraziamento, sciocco?! Non ne avrai nessuno da me! Hahahahahaha!!!!}{}{}{}{gf2645 1 }
+{260}{Sìììììì! Sono libero! Libero dal dolore!!!! Ahhahahahahahaha! Immagino che tu voglia un ringraziamento, sciocco?! Non ne avrai nessuno da me! Hahahahahaha!!!!}{Sìììììì! Sono libero! Libero dal dolore!!!! Ahhahahahahahaha! Immagino che tu voglia un ringraziamento, sciocca?! Non ne avrai nessuno da me! Hahahahahaha!!!!}{}{}{}{gf2645 1 }
 {261}{Mi annoi. Me ne vado.}{}{5}{}{-11}{ }
 {262}{Tu sei tipo scemo. Io va via.}{}{-4}{}{-11}{ }

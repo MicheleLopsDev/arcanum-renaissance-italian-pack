@@ -14,7 +14,7 @@
 {18}{[Sembra un po' distratta e alquanto turbata.] Sì... dove ho la testa? Sono la signora Evelyn Garringsburg. Ti prego, mettiti comodo. Scusami... come hai detto che ti chiami?}{[Sembra un po' distratta e alquanto turbata.] Sì... dove ho la testa? Sono la signora Evelyn Garringsburg. Ti prego, mettiti comodo. Scusami... come hai detto che ti chiami?}{}{}{}{lf1 1}
 {19}{Non l'ho detto, signora.}{}{5}{}{27}{re -5}
 {20}{Il mio nome è @PCNAME@. È un piacere conoscerla, signora.}{}{5}{}{33}{re +5}
-{23}{[Sembra un po' distratta e alquanto turbata.] Cielo! Mi sembri un po' rimbambito! Ma le buone maniere impongono di essere civili con tutti i ceti sociali. Hai un nome?}{[Sembra un po' distratta e alquanto turbata.] Cielo! Mi sembri un po' rimbambito! Ma le buone maniere impongono di essere civili con tutti i ceti sociali. Hai un nome?}{}{}{}{lf1 1}
+{23}{[Sembra un po' distratta e alquanto turbata.] Cielo! Mi sembri un po' rimbambito! Ma le buone maniere impongono di essere civili con tutti i ceti sociali. Hai un nome?}{[Sembra un po' distratta e alquanto turbata.] Cielo! Mi sembri un po' rimbambita! Ma le buone maniere impongono di essere civili con tutti i ceti sociali. Hai un nome?}{}{}{}{lf1 1}
 {24}{Ehm... io non dice mio nome a tutti...}{}{-4}{}{27}{re -5}
 {25}{Ehi... sì! Io @PCNAME@! Piacere conoscerti!}{}{-4}{}{33}{re +5}
 {27}{Davvero? Oh, questo non va affatto bene, temo. Un uomo che non vuole dire il proprio nome di solito nasconde qualcosa. Forse fareste meglio ad andarvene...}{Davvero? Oh, questo non va affatto bene, temo. Una donna che non vuole dire il proprio nome di solito nasconde qualcosa. Forse fareste meglio ad andarvene...}{}{}{}{}
@@ -74,7 +74,7 @@
 {92}{Io ancora cerca quadro...!}{}{-4}{qu1063 2, ni 5627}{96}{}
 {93}{Io trova quadro! Eccolo qui!}{}{-4}{in 5627, qu1063 2}{102}{in 5627}
 {94}{E:}{}{1}{}{0}{}
-{96}{Spero che lo troviate presto, amico mio... c'era qualcos'altro?}{Spero che lo troviate presto, amico mio... c'era qualcos'altro?}{}{}{}{}
+{96}{Spero che lo troviate presto, amico mio... c'era qualcos'altro?}{Spero che lo troviate presto, amica mia... c'era qualcos'altro?}{}{}{}{}
 {97}{Ancora qualche domanda generale...}{}{5}{}{83}{}
 {98}{E:}{}{5}{}{0}{}
 {99}{Ehi... altre domande!}{}{-4}{}{83}{}
@@ -107,22 +107,22 @@
 {131}{Ehm... io no ruba! Io preso per sbaglio...}{}{-4}{}{145}{re -5}
 {132}{Io stanco di questo. Prendi stupido quadro e io va via...}{}{-4}{}{156}{in 5627, re +10}
 {133}{Bene... io porta quadro da altra parte... ciao-ciao!}{}{-4}{}{-15}{re -5, lf3 1, fl 135}
-{135}{Sì! Fa' pure! Chiamerò subito le autorità! Ladro! Ladro! Oh... mi sento svenire... [Sviene.]}{Sì! Fa' pure! Chiamerò subito le autorità! Ladro! Ladro! Oh... mi sento svenire... [Sviene.]}{}{}{}{}
-{137}{Non avrai niente da me, ladro! Vedo chiaramente attraverso il tuo tranello, cretino! Vi denuncerò subito alle autorità!}{Non avrai niente da me, ladro! Vedo chiaramente attraverso il tuo tranello, cretino! Vi denuncerò subito alle autorità!}{}{}{}{}
+{135}{Sì! Fa' pure! Chiamerò subito le autorità! Ladro! Ladro! Oh... mi sento svenire... [Sviene.]}{Sì! Fa' pure! Chiamerò subito le autorità! Ladra! Ladra! Oh... mi sento svenire... [Sviene.]}{}{}{}{}
+{137}{Non avrai niente da me, ladro! Vedo chiaramente attraverso il tuo tranello, cretino! Vi denuncerò subito alle autorità!}{Non avrai niente da me, ladra! Vedo chiaramente attraverso il tuo tranello, cretina! Vi denuncerò subito alle autorità!}{}{}{}{}
 {138}{Non credo di apprezzare il suo tono, donna.}{}{5}{}{163}{re -5}
 {139}{Nessuna ricompensa vale questa pena. Si prenda questa maledetta tela.}{}{5}{}{156}{in 5627, re +10}
 {140}{Forse potrei trovare un altro acquirente... le auguro buona giornata.}{}{5}{}{-15}{re -5, lf3 1, fl 135}
 {141}{A me non piace nomi che tu chiama me. Forse io fa stare zitta te...}{}{-4}{}{163}{}
 {142}{Ehi... basta piangere! Prendi quadro e stai zitto!}{}{-4}{}{156}{in 5627, re +10}
 {143}{Io va via adesso... trova qualcun altro che lo vuole...}{}{-4}{}{-15}{re -5, lf3 1, fl 135}
-{145}{Ah! Bella storia! Come se potessi credere a un tale cumulo di menzogne! Credo che il ladro siate proprio voi... e che stiate cercando di estorcermi denaro!}{Ah! Bella storia! Come se potessi credere a un tale cumulo di menzogne! Credo che il ladro siate proprio voi... e che stiate cercando di estorcermi denaro!}{}{}{}{}
+{145}{Ah! Bella storia! Come se potessi credere a un tale cumulo di menzogne! Credo che il ladro siate proprio voi... e che stiate cercando di estorcermi denaro!}{Ah! Bella storia! Come se potessi credere a un tale cumulo di menzogne! Credo che la ladra siate proprio voi... e che stiate cercando di estorcermi denaro!}{}{}{}{}
 {146}{Non credo di apprezzare il suo tono, donna.}{}{5}{}{163}{re -5}
 {147}{Nessuna ricompensa vale questa pena. Si prenda questa maledetta tela.}{}{5}{}{156}{in 5627, re +10}
 {148}{Forse potrei trovare un altro acquirente... le auguro buona giornata.}{}{5}{}{-15}{re -5, lf3 1, fl 135}
 {149}{A me non piace nomi che tu chiama me. Forse io fa stare zitta te...}{}{-4}{}{163}{}
 {150}{Ehi... basta piangere! Prendi quadro e stai zitto!}{}{-4}{}{156}{in 5627, re +10}
 {151}{Io va via adesso... trova qualcuno che lo vuole...}{}{-4}{}{-15}{re -5, lf3 1, fl 135}
-{153}{[Rimane sorpresa.] Grazie! Devo ammettere... pensavo che forse tu fossi il ladro, e fossi qui per estorcermi la taglia. Mi fai vergognare con la tua generosità, straniero. Ti prego, prendi questo... [Ti porge del denaro.] È il doppio della ricompensa affissa...}{[Rimane sorpresa.] Grazie! Devo ammettere... pensavo che forse tu fossi il ladro, e fossi qui per estorcermi la taglia. Mi fai vergognare con la tua generosità, straniero. Ti prego, prendi questo... [Ti porge del denaro.] È il doppio della ricompensa affissa...}{}{}{}{$$600, lf2 1, qu1063 4, in 5627}
+{153}{[Rimane sorpresa.] Grazie! Devo ammettere... pensavo che forse tu fossi il ladro, e fossi qui per estorcermi la taglia. Mi fai vergognare con la tua generosità, straniero. Ti prego, prendi questo... [Ti porge del denaro.] È il doppio della ricompensa affissa...}{[Rimane sorpresa.] Grazie! Devo ammettere... pensavo che forse tu fossi la ladra, e fossi qui per estorcermi la taglia. Mi fai vergognare con la tua generosità, straniera. Ti prego, prendi questo... [Ti porge del denaro.] È il doppio della ricompensa affissa...}{}{}{}{$$600, lf2 1, qu1063 4, in 5627}
 {154}{Grazie, signora. Buona giornata.}{}{5}{}{106}{}
 {156}{[Prende il quadro, incredula. Abbassa lo sguardo.] Mi dispiace moltissimo, buon signore. Il mio sfogo è stato imperdonabile. Mi hai fatto vergognare con la tua bravura, pazienza e generosità. Grazie. [Apre una piccola borsa.] Ecco, raddoppierò la ricompensa affissa... ti prego di perdonarmi.}{[Prende il quadro, incredula. Abbassa lo sguardo.] Mi dispiace moltissimo, signora. Il mio sfogo è stato imperdonabile. Mi hai fatto vergognare con la tua bravura, pazienza e generosità. Grazie. [Apre una piccola borsa.] Ecco, raddoppierò la ricompensa affissa... vi prego di perdonarmi.}{}{}{}{$$600, lf2 1, qu1063 4, in 5627}
 {157}{Certamente, signora. La ringrazio, e buona giornata.}{}{5}{}{106}{}
@@ -136,4 +136,4 @@
 {167}{I tuoi suoni stupidi mi fanno stancare. Vado via ora...}{}{-4}{}{}{re -5, lf3 1, fl 135}
 {169}{Grazie ancora per il vostro aiuto in questa faccenda. Siete un vero gentiluomo...}{Grazie ancora per il vostro aiuto in questa faccenda. Siete davvero una dama degna della massima stima...}{}{}{}{}
 {171}{Al ladro! Al ladro! Polgram... aiutami!... Sto svenendo... [Sviene di nuovo.]}{Al ladro! Al ladro! Polgram... aiutami!... Sto svenendo... [Sviene di nuovo.]}{}{}{}{}
-{172}{Che vero peccato. Polgram... sbarazzati di questo degenerato...}{Che vero peccato. Polgram... sbarazzati di questo degenerato...}{}{}{}{}
+{172}{Che vero peccato. Polgram... sbarazzati di questo degenerato...}{Che vero peccato. Polgram... sbarazzati di questa degenerata...}{}{}{}{}

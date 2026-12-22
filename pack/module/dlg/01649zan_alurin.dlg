@@ -15,7 +15,7 @@
 {19}{[L'elfa davanti a te, vedendo il tuo stato mentale, sembra provare una ripugnanza quasi fisica.] Ugh. Lasciami in pace. Non ho nulla da dire a uno come te.}{[L'elfa davanti a te, vedendo il tuo stato mentale, sembra provare una ripugnanza quasi fisica.] Ugh. Lasciami in pace, donna. Non ho nulla da dire a una come te.}{}{3}{}{}
 {20}{Uh... me no piace tue parole. Penso che uccido stupida donna elfica...!}{}{-4}{}{}{co, fl 35}
 {21}{E:}{}{-4}{}{0}{}
-{23}{Creatura pietosa! Perché stai sprecando il mio tempo con le tue sciocchezze! Ovviamente non sei degno di parlare con me... sparisci!}{Creatura pietosa! Perché stai sprecando il mio tempo con le tue sciocchezze! Ovviamente non sei degno di parlare con me... sparisci!}{}{4}{}{}
+{23}{Creatura pietosa! Perché stai sprecando il mio tempo con le tue sciocchezze! Ovviamente non sei degno di parlare con me... sparisci!}{Creatura pietosa! Perché stai sprecando il mio tempo con le tue sciocchezze! Ovviamente non sei degna di parlare con me... sparisci!}{}{4}{}{}
 {24}{Credo, forse, che tu abbia tratto una valutazione affrettata, signora...}{}{5}{ch 15}{42}{re +15}
 {25}{Signora! Ci deve pur essere qualcosa che posso fare per colpirvi...?}{}{5}{me 0}{37}{re +15}
 {26}{Z'an Al'urin! Credevo ci fossimo lasciati alle spalle certe cose...}{}{5}{me 1}{37}{re +15}
@@ -25,7 +25,7 @@
 {31}{Forse ho passato un po' il segno. Le porgo le mie scuse...}{}{5}{}{37}{re +15}
 {32}{I preparativi per la tua sepoltura saranno meno problematici così vicino a casa...}{}{5}{}{}{co, fl 35}
 {33}{E:}{}{5}{me 1}{0}{}
-{35}{Sciocco. Non hai idea dei guai in cui ti sei cacciato...}{Sciocco. Non hai idea dei guai in cui ti sei cacciato...}{}{6}{}{}
+{35}{Sciocco. Non hai idea dei guai in cui ti sei cacciato...}{Sciocca. Non hai idea dei guai in cui ti sei cacciata...}{}{6}{}{}
 {37}{[Ti guarda con alterigia.] Forse mi degnerò di rivolgerti la parola per un momento o due. Ritieniti una persona fortunata...}{[Ti guarda con alterigia.] Forse mi degnerò di rivolgerti la parola per un momento o due. Ritieniti una persona fortunata...}{}{7}{}{}
 {38}{Grazie infinite? Posso chiedere chi sei?}{}{5}{me 0}{47}{re +5}
 {39}{Te ne sono davvero grata, Z'an Al'urin. Hai un momento?}{}{5}{me 1}{12}{}
@@ -34,7 +34,7 @@
 {43}{Ne sono davvero felice. Posso chiedervi il vostro nome?}{}{5}{me 0}{47}{}
 {44}{Bene, Z'an Al'urin. Potremmo scambiare due parole?}{}{5}{me 1}{12}{}
 {45}{E:}{}{5}{me 1}{0}{}
-{47}{Io sono Z'an Al'urin, guerriera-sacerdotessa degli Elfi Oscuri. [Ti rivolge uno sguardo incerto, di calcolo.] E tu chi sei, straniero? Di certo non hai mai visto prima gli alberi di T'sen-Ang... di questo sono sicura...}{Io sono Z'an Al'urin, guerriera-sacerdotessa degli Elfi Oscuri. [Ti rivolge uno sguardo incerto, di calcolo.] E tu chi sei, straniero? Di certo non hai mai visto prima gli alberi di T'sen-Ang... di questo sono sicura...}{}{9}{}{}
+{47}{Io sono Z'an Al'urin, guerriera-sacerdotessa degli Elfi Oscuri. [Ti rivolge uno sguardo incerto, di calcolo.] E tu chi sei, straniero? Di certo non hai mai visto prima gli alberi di T'sen-Ang... di questo sono sicura...}{Io sono Z'an Al'urin, guerriera-sacerdotessa degli Elfi Oscuri. [Ti rivolge uno sguardo incerto, di calcolo.] E tu chi sei, straniera? Di certo non hai mai visto prima gli alberi di T'sen-Ang... di questo sono sicura...}{}{9}{}{}
 {48}{Io sono @PCNAME@.}{}{5}{}{52}{re +5}
 {49}{Il nome di una persona è raramente importante, signora...}{}{5}{}{77}{}
 {50}{Chi sono e perché mi trovo qui sono affari MIEI...}{}{5}{}{92}{}
@@ -63,7 +63,7 @@
 {87}{E perché mai diresti una cosa del genere, Z'an Al'urin?}{}{5}{}{115}{}
 {88}{Sono stanca di questo e di te. Addio, Elfo Oscuro.}{}{5}{}{0}{lf6 1}
 {90}{Non abbiamo più nulla da dirci l'uno l'altra...}{Non abbiamo più nulla da dirci l'uno l'altra...}{}{17}{}{}
-{92}{La prudenza è il mantello dei saggi...[Ride. Sembra una musica lenta e cupa.]...e di chi respira. Posso rispettare un uomo che tiene ciò che gli è caro vicino al cuore. E credo che tu abbia molto da custodire, straniero. Molti pensieri e molti segreti...}{La prudenza è il mantello dei saggi...[Ride. Sembra una musica lenta e cupa.]...e di chi respira. Posso rispettare un uomo che tiene ciò che gli è caro vicino al cuore. E credo che tu abbia molto da custodire, straniero. Molti pensieri e molti segreti...}{}{18}{}{}
+{92}{La prudenza è il mantello dei saggi...[Ride. Sembra una musica lenta e cupa.]...e di chi respira. Posso rispettare un uomo che tiene ciò che gli è caro vicino al cuore. E credo che tu abbia molto da custodire, straniero. Molti pensieri e molti segreti...}{La prudenza è il mantello dei saggi...[Ride. Sembra una musica lenta e cupa.]...e di chi respira. Posso rispettare un uomo che tiene ciò che gli è caro vicino al cuore. E credo che tu abbia molto da custodire, straniera. Molti pensieri e molti segreti...}{}{18}{}{}
 {94}{Non ho nulla da nascondere. Io sono @PCNAME@.}{}{5}{}{52}{}
 {95}{Sembri non essere estranea a mantelli e segreti, madama...}{}{5}{}{99}{}
 {96}{Non fingere di capire chi sono. Non ne hai la minima idea...}{}{5}{}{111}{}
@@ -81,7 +81,7 @@
 {122}{Esatto. Perché stai per morire...}{}{5}{}{}{co, fl 35}
 {124}{[Ti lancia uno sguardo lungo e severo.] Questo resta ancora da vedere, @PCNAME@. Ma, a differenza di molti miei fratelli e sorelle qui presenti, io cerco risposte a domande difficili. La devozione cieca a una causa è la via più facile da imboccare, e la più stolta. Desidero far luce sul cammino che ci attende e scegliere la strada migliore da percorrere. Quelle risposte, credo, iniziano proprio da te...}{[Ti lancia uno sguardo lungo e severo.] Questo resta ancora da vedere, @PCNAME@. Ma, a differenza di molti miei fratelli e sorelle qui presenti, io cerco risposte a domande difficili. La devozione cieca a una causa è la via più facile da imboccare, e la più stolta. Desidero far luce sul cammino che ci attende e scegliere la strada migliore da percorrere. Quelle risposte, credo, iniziano proprio da te...}{}{23}{}{}
 {125}{Davvero? E perché mai penseresti una cosa del genere, Z'an Al'urin...?}{}{5}{}{127}{}
-{127}{Io... io vedo cose. Quando sei entrato a T'sen-Ang, ho visto qualcosa attorno a te... un grande reticolo di legno e ferro, che portava un grande peso che non pesava assolutamente nulla. Queste sono le visioni che vedo, @PCNAME@. Cosa significhino non sempre lo so, ma so per certo che TU sei in qualche modo importante per me...}{Io... io vedo cose. Quando sei entrato a T'sen-Ang, ho visto qualcosa attorno a te... un grande reticolo di legno e ferro, che portava un grande peso che non pesava assolutamente nulla. Queste sono le visioni che vedo, @PCNAME@. Cosa significhino non sempre lo so, ma so per certo che TU sei in qualche modo importante per me...}{}{24}{}{}
+{127}{Io... io vedo cose. Quando sei entrato a T'sen-Ang, ho visto qualcosa attorno a te... un grande reticolo di legno e ferro, che portava un grande peso che non pesava assolutamente nulla. Queste sono le visioni che vedo, @PCNAME@. Cosa significhino non sempre lo so, ma so per certo che TU sei in qualche modo importante per me...}{Io... io vedo cose. Quando sei entrata a T'sen-Ang, ho visto qualcosa attorno a te... un grande reticolo di legno e ferro, che portava un grande peso che non pesava assolutamente nulla. Queste sono le visioni che vedo, @PCNAME@. Cosa significhino non sempre lo so, ma so per certo che TU sei in qualche modo importante per me...}{}{24}{}{}
 {128}{Perché? Quali risposte stai cercando TU, Z'an Al'urin...?}{}{5}{}{133}{}
 {133}{[Tace per qualche istante, studiandoti con i suoi occhi scuri. Poi...] Cosa sai degli Elfi Oscuri, @PCNAME@? Conosci le differenze tra noi e i nostri cugini di Qintarra?}{[Tace per qualche istante, studiandoti con i suoi occhi scuri. Poi...] Cosa sai degli Elfi Oscuri, @PCNAME@? Conosci le differenze tra noi e i nostri cugini di Qintarra?}{}{25}{}{}
 {134}{Sì, sono al corrente delle divergenze filosofiche...}{}{5}{}{156}{}
@@ -155,7 +155,7 @@
 {252}{Cosa sai di questo posto? [Thanatos.]}{}{1}{ia 23, gf2374 0}{407}{}
 {253}{Z'an Al'urin, sembri adirata con me. C'è qualcosa che posso fare?}{}{1}{re -20}{300}{}
 {254}{E:}{}{1}{}{0}{}
-{300}{Sei sorpresa che io sia arrabbiata dopo il modo in cui ti sei comportato? Come puoi essere così incredibilmente ottuso? A volte penso che tu sia un caso perso. Suppongo che se mi trovassi dell'Acqua di Sorgente Elfica pura, potrei perdonare le tue manchevolezze...}{Sei sorpresa che io sia arrabbiata dopo il modo in cui ti sei comportato? Come puoi essere così incredibilmente ottuso? A volte penso che tu sia un caso perso. Suppongo che se mi trovassi dell'Acqua di Sorgente Elfica pura, potrei perdonare le tue manchevolezze...}{}{68}{}{}
+{300}{Sei sorpresa che io sia arrabbiata dopo il modo in cui ti sei comportato? Come puoi essere così incredibilmente ottuso? A volte penso che tu sia un caso perso. Suppongo che se mi trovassi dell'Acqua di Sorgente Elfica pura, potrei perdonare le tue manchevolezze...}{Sei sorpresa che io sia arrabbiata dopo il modo in cui ti sei comportata? Come puoi essere così incredibilmente ottusa? A volte penso che tu sia un caso perso. Suppongo che se mi trovassi dell'Acqua di Sorgente Elfica pura, potrei perdonare le tue manchevolezze...}{}{68}{}{}
 {301}{Carissima Z'an Al'urin... sei davvero COSÌ sconvolta?}{}{1}{ch 20}{307}{re +20}
 {302}{Ah! Ne ho giusto qui un po'! Ti prego, accetta questo piccolo dono...}{}{1}{in 3615, ch -19}{-39}{re +20}
 {303}{Farò del mio meglio per procurartene un po'...}{}{1}{ni 3615, ch -19}{317}{}
@@ -166,7 +166,7 @@
 {311}{Mi chiedevo se potessi unirti nuovamente a me, Z'an Al'urin?}{}{1}{pa -6426, pa -6613}{345}{jo 0 348}
 {312}{Mi chiedevo se potessi unirti nuovamente a me, Z'an Al'urin?}{}{1}{pa 6426, pa -6613}{-16}{}
 {313}{Sì. Mettiamoci in cammino...}{}{1}{}{0}{}
-{317}{Credo che sarebbe nel tuo migliore interesse, amico mio.}{Credo che sarebbe nel tuo migliore interesse, amico mio.}{}{71}{}{}
+{317}{Credo che sarebbe nel tuo migliore interesse, amico mio.}{Credo che sarebbe nel tuo migliore interesse, amica mia.}{}{71}{}{}
 {318}{Capisco. Andiamo...}{}{1}{}{0}{}
 {320}{[Ribollendo di rabbia.] Ti stai prendendo gioco della donna sbagliata, credimi. Non tollererò a lungo una simile mancanza di riguardo...}{[Ribollendo di rabbia.] Ti stai prendendo gioco della donna sbagliata, credimi. Non tollererò a lungo una simile mancanza di riguardo...}{}{72}{}{}
 {323}{Cosa volevi che facessi?}{Cosa volevi che facessi?}{}{42}{}{}

@@ -1,4 +1,4 @@
-{1}{[Questa vecchia figura rugosa non reagisce al tuo avvicinarsi. Non puoi essere certo che ti abbia nemmeno visto.]}{[Questa vecchia figura rugosa non reagisce al tuo avvicinarsi. Non puoi essere certo che ti abbia nemmeno visto.]}{}{}{}{ }
+{1}{[Questa vecchia figura rugosa non reagisce al tuo avvicinarsi. Non puoi essere certo che ti abbia nemmeno visto.]}{[Questa vecchia figura rugosa non reagisce al tuo avvicinarsi. Non puoi essere certa che ti abbia nemmeno visto.]}{}{}{}{ }
 {2}{Ehm, scusa?}{}{5}{}{10}{lf1 1 }
 {3}{Ehmghuh?}{}{-4}{}{10}{lf1 1 }
 {10}{Ah, è il viandante. Sei qui per parlare con Simeon Tor.}{Ah, è il viandante. Sei qui per parlare con Simeon Tor.}{}{}{}{ }
@@ -29,7 +29,7 @@
 {82}{Sono stanco di queste sciocchezze mistiche! Lasciami entrare o morirai!}{}{5}{}{110}{ }
 {88}{Ma ho già contemplato il murale.}{}{5}{gf2375 1}{0}{gf2375 0, fl 170}
 {89}{Io guarda pittura già.}{}{-4}{gf2375 1}{0}{gf2375 0, fl 170}
-{90}{[La figura vecchia e rugosa appare spaventata.] Sei un imbecille! Questo non era previsto!}{[La figura vecchia e rugosa appare spaventata.] Sei un imbecille! Questo non era previsto!}{}{}{}{ }
+{90}{[La figura vecchia e rugosa appare spaventata.] Sei un imbecille! Questo non era previsto!}{[La figura vecchia e rugosa appare spaventata.] Sei un'imbecille! Questo non era previsto!}{}{}{}{ }
 {92}{Io no scemo.}{}{-4}{}{70}{ }
 {100}{Mi diverti. [Non sembra affatto divertito.] Devi andare ad ammirare il murale nella sala principale. È vicino a un cerchio luminoso sul pavimento; sono certo che tu debba averlo superato entrando qui dentro. E solo allora potrai entrare a vedere Simeon Tor.}{Mi diverti. [Non sembra affatto divertito.] Devi andare ad ammirare il murale nella sala principale. È vicino a un cerchio luminoso sul pavimento; sono certo che tu debba averlo superato entrando qui dentro. E solo allora potrai entrare a vedere Simeon Tor.}{}{}{}{ru2155 }
 {101}{Tutto qui? Andare a guardare un murale? Ma perché?}{}{5}{}{80}{ }

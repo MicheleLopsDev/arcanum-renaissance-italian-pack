@@ -32,7 +32,7 @@
 {32}{Uh, cosa?}{}{-4}{}{35}{re -5}
 {33}{Io fa male a gnomo cattivo!}{}{-4}{}{}{co, fl 38}
 {34}{E:}{}{1}{}{0}{}
-{35}{O persino una conversazione civile... Togliti dalla mia vista, sempliciotto!}{O persino una conversazione civile... Togliti dalla mia vista, sempliciotto!}{}{}{}{}
+{35}{O persino una conversazione civile... Togliti dalla mia vista, sempliciotto!}{O persino una conversazione civile... Togliti dalla mia vista, sempliciotta!}{}{}{}{}
 {36}{Cattivo! ...Tu muori adesso!}{}{-4}{}{}{co, fl 38}
 {37}{E:}{}{1}{}{0}{}
 {38}{Ahh... La morte giunge rapida per coloro la cui esistenza è priva di merito.}{Ahh... La morte giunge rapida per coloro la cui esistenza è priva di merito.}{}{}{}{}
@@ -40,7 +40,7 @@
 {40}{La ringrazio. Posso chiederle il suo nome?}{}{5}{lf1 0}{43}{re +5}
 {41}{Grazzie. Come tu chiama, signore?}{}{-4}{lf1 0}{43}{re +5}
 {42}{E:}{}{1}{}{0}{}
-{43}{Ahhh... Dovete essere giunto da poco a Tarant, per non sapere chi sono. Permettetemi di presentarmi. Sono Frederick T. Fitzgerald. Forse avete udito parlare di me? In certi ambienti, sono leggendario.}{Ahhh... Dovete essere giunto da poco a Tarant, per non sapere chi sono. Permettetemi di presentarmi. Sono Frederick T. Fitzgerald. Forse avete udito parlare di me? In certi ambienti, sono leggendario.}{}{}{}{lf1 1}
+{43}{Ahhh... Dovete essere giunto da poco a Tarant, per non sapere chi sono. Permettetemi di presentarmi. Sono Frederick T. Fitzgerald. Forse avete udito parlare di me? In certi ambienti, sono leggendario.}{Ahhh... Dovete essere giunta da poco a Tarant, per non sapere chi sono. Permettetemi di presentarmi. Sono Frederick T. Fitzgerald. Forse avete udito parlare di me? In certi ambienti, sono leggendario.}{}{}{}{lf1 1}
 {44}{Ah, sì. La vostra prodezza come ladro acrobata di Tarant è leggendaria.}{}{5}{sk7 18, tr7 2, tr7 -2}{50}{re +10}
 {45}{Ricordo qualcosa riguardo a un tale F. Fitzgerald... un ladro, forse?}{}{5}{tr7 1, tr7 -1}{50}{re +5}
 {46}{Ehm..... spiacente, ma no. Di cosa vi occupate qui?}{}{5}{sk7 -4, tr7 -1}{68}{}
@@ -87,7 +87,7 @@
 {87}{Anch'io vorrei diventare un Maestro nell'individuare trappole.}{}{5}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
 {88}{Io vole esse Mastro vede trappole.}{}{-4}{tr7 1, tr 7 -2, qb 1101 1}{70}{}
 {89}{E:}{}{1}{}{0}{}
-{90}{Avevo evidentemente ragione nel giudicarvi. Non siete pronto per diventare Maestro. Non importunatemi più a meno che non riusciate nell'impresa che vi ho affidato.}{Avevo evidentemente ragione nel giudicarvi. Non siete pronto per diventare Maestro. Non importunatemi più a meno che non riusciate nell'impresa che vi ho affidato.}{}{}{}{}
+{90}{Avevo evidentemente ragione nel giudicarvi. Non siete pronto per diventare Maestro. Non importunatemi più a meno che non riusciate nell'impresa che vi ho affidato.}{Avevo evidentemente ragione nel giudicarvi. Non siete pronta per diventare Maestro. Non importunatemi più a meno che non riusciate nell'impresa che vi ho affidato.}{}{}{}{}
 {91}{La sua valutazione è errata. Tornerò con il bastone!}{}{5}{}{0}{re +5}
 {92}{Vi mostrerò esattamente quanto sono pronto!}{}{5}{}{}{co, fl 100}
 {93}{Tu sbaglia! Io PRENDE bastone! Io fa vede a te!}{}{-4}{}{0}{re +5}
@@ -97,7 +97,7 @@
 {97}{Diverse generazioni fa viveva un grande mago elfico di nome K'an T'au. Egli creò un bastone di immenso potere. Narra la leggenda che chiunque impugnasse il bastone potesse percepire ogni cosa celata. Inoltre, si diceva che il bastone fosse in grado di trasportare istantaneamente il suo portatore da un luogo all'altro. Molti furono i nemici che tentarono di impossessarsene, ma tutti fallirono.}{Diverse generazioni fa viveva un grande mago elfico di nome K'an T'au. Egli creò un bastone di immenso potere. Narra la leggenda che chiunque impugnasse il bastone potesse percepire ogni cosa celata. Inoltre, si diceva che il bastone fosse in grado di trasportare istantaneamente il suo portatore da un luogo all'altro. Molti furono i nemici che tentarono di impossessarsene, ma tutti fallirono.}{}{}{}{}
 {98}{La prego, continui.}{}{5}{}{101}{}
 {99}{Uh uh...}{}{-4}{}{101}{}
-{100}{Se è la morte che desiderate, sia così.... Stolto.}{Se è la morte che desiderate, sia così.... Stolto.}{}{}{}{}
+{100}{Se è la morte che desiderate, sia così.... Stolto.}{Se è la morte che desiderate, sia così.... Stolta.}{}{}{}{}
 {101}{Con il passare degli anni, la mente di K'an T'au iniziò a vacillare. Egli si ritirò nel suo grande castello, S'nel N'fa. Mentre la sua salute peggiorava, il grande mago disseminò strati su strati di trappole dentro e intorno ai suoi possedimenti per proteggere la sua creazione. Si vocifera che esista un solo percorso sicuro attraverso il castello e che soltanto K'an T'au possedesse la conoscenza necessaria per attraversare quel sentiero insidioso.}{Con il passare degli anni, la mente di K'an T'au iniziò a vacillare. Egli si ritirò nel suo grande castello, S'nel N'fa. Mentre la sua salute peggiorava, il grande mago disseminò strati su strati di trappole dentro e intorno ai suoi possedimenti per proteggere la sua creazione. Si vocifera che esista un solo percorso sicuro attraverso il castello e che soltanto K'an T'au possedesse la conoscenza necessaria per attraversare quel sentiero insidioso.}{}{}{}{}
 {102}{Sì, capisco bene perché il bastone possa interessarle.}{}{5}{}{106}{re +5}
 {103}{E rimane celato ancor oggi? Devono essere trappole mortali!}{}{5}{}{106}{}
@@ -117,7 +117,7 @@
 {117}{Oh, non si preoccupi... Tornerò a riscuotere il mio addestramento.}{}{5}{}{0}{}
 {118}{Io torna presto!}{}{-4}{}{0}{}
 {119}{E:}{}{1}{}{0}{}
-{120}{... @pcname@! Siete tornato da S'nel N'fa!?! [è visibilmente scosso] ....ehem... ehm... Vi prego di perdonare la mia mancanza di maniere. Non avevo previsto di incontrarvi nuovamente.... ehm... così presto. Avete recuperato il bastone di K'an T'au?}{... @pcname@! Siete tornato da S'nel N'fa!?! [è visibilmente scosso] ....ehem... ehm... Vi prego di perdonare la mia mancanza di maniere. Non avevo previsto di incontrarvi nuovamente.... ehm... così presto. Avete recuperato il bastone di K'an T'au?}{}{}{}{qu1101 4}
+{120}{... @pcname@! Siete tornato da S'nel N'fa!?! [è visibilmente scosso] ....ehem... ehm... Vi prego di perdonare la mia mancanza di maniere. Non avevo previsto di incontrarvi nuovamente.... ehm... così presto. Avete recuperato il bastone di K'an T'au?}{... @pcname@! Siete tornata da S'nel N'fa!?! [è visibilmente scosso] ....ehem... ehm... Vi prego di perdonare la mia mancanza di maniere. Non avevo previsto di incontrarvi nuovamente.... ehm... così presto. Avete recuperato il bastone di K'an T'au?}{}{}{}{qu1101 4}
 {121}{Ho superato la sfida. Ora desidero l'addestramento da Maestro.}{}{5}{}{127}{}
 {122}{Ah! Vecchio stolto! Avete dubitato di me, vero? Sono tornato!}{}{5}{}{127}{}
 {123}{Ho recuperato il bastone.... e sono venuto a distruggervi!}{}{5}{}{}{co, fl 100}

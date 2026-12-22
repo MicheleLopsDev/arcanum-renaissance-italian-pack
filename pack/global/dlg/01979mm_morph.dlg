@@ -90,13 +90,13 @@
 {92}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 1}{50}{}
 {93}{Assolutamente sì, signora. Tuttavia la mia perseveranza è stata ripagata.}{}{5}{gf2411 1}{50}{}
 {94}{E:}{}{1}{}{0}{}
-{95}{Hmm... È alquanto bizzarro che vi siate dimostrato un potente mago attraverso le vostre capacità di metamorfosi, eppure avverto una debole aura magica attorno a voi...}{Hmm... È alquanto bizzarro che vi siate dimostrato un potente mago attraverso le vostre capacità di metamorfosi, eppure avverto una debole aura magica attorno a voi...}{}{}{}{lf14 1}
+{95}{Hmm... È alquanto bizzarro che vi siate dimostrato un potente mago attraverso le vostre capacità di metamorfosi, eppure avverto una debole aura magica attorno a voi...}{Hmm... È alquanto bizzarro che vi siate dimostrata una potente maga attraverso le vostre capacità di metamorfosi, eppure avverto una debole aura magica attorno a voi...}{}{}{}{lf14 1}
 {96}{Avete sentito molto parlare di tecnologia?}{}{5}{lf3 0}{71}{}
 {97}{Ho studiato sia la magia che la tecnologia, madam.}{}{5}{}{50}{re-2}
 {98}{Ora perseguo la tecnologia come mia principale fonte di studio, madam.}{}{5}{}{50}{re-5}
 {99}{Sto lavorando per migliorare le mie capacità magiche, signora.}{}{5}{}{50}{re+5}
 {100}{E:}{}{1}{}{0}{}
-{101}{Hmm... Sembrate un mago molto potente... Mi chiedo se potreste essere interessato a far progredire le vostre abilità diventando maestro di metamorfosi?}{Hmm... Sembrate un mago molto potente... Mi chiedo se potreste essere interessato a far progredire le vostre abilità diventando maestro di metamorfosi?}{}{}{}{lf6 1}
+{101}{Hmm... Sembrate un mago molto potente... Mi chiedo se potreste essere interessato a far progredire le vostre abilità diventando maestro di metamorfosi?}{Hmm... Sembrate una maga molto potente... Mi chiedo se potreste essere interessata a far progredire le vostre abilità diventando maestro di metamorfosi?}{}{}{}{lf6 1}
 {102}{Un maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{107}{}
 {103}{Cosa devo fare?}{}{5}{}{107}{}
 {104}{Per il momento no, grazie.}{}{5}{}{50}{}
@@ -106,12 +106,12 @@
 {109}{Sì.}{}{5}{}{112}{}
 {110}{Per il momento no, grazie.}{}{5}{}{50}{}
 {111}{E:}{}{1}{}{0}{}
-{112}{Devo però avvertirvi... Potete ottenere la maestria in un solo collegio di magia. Siete sicuro che vogliate che la Metamorfosi sia quel collegio?}{Devo però avvertirvi... Potete ottenere la maestria in un solo collegio di magia. Siete sicuro che vogliate che la Metamorfosi sia quel collegio?}{}{}{}{}
+{112}{Devo però avvertirvi... Potete ottenere la maestria in un solo collegio di magia. Siete sicuro che vogliate che la Metamorfosi sia quel collegio?}{Devo però avvertirvi... Potete ottenere la maestria in un solo collegio di magia. Siete sicura che vogliate che la Metamorfosi sia quel collegio?}{}{}{}{}
 {113}{Sì, lo vorrei.}{}{5}{}{117}{}
 {114}{Ci rifletterò.}{}{5}{}{50}{}
 {115}{Per il momento no, grazie.}{}{5}{}{50}{}
 {116}{E:}{}{1}{}{0}{}
-{117}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2841, lf7 1, gf2411 1}
+{117}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronta ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2841, lf7 1, gf2411 1}
 {118}{Grazie.}{}{5}{}{0}{}
 {119}{A:}{}{5}{}{0}{}
 {120}{E:}{}{5}{}{0}{}

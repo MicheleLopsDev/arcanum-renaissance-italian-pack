@@ -5,7 +5,7 @@
 {6}{Scusami, non intendevo offenderti.}{}{5}{re-40, ch-13}{150}{re+10 }
 {7}{Come prego?}{}{5}{re-40, ch14}{130}{re+15 }
 {9}{E:}{}{1}{}{0}{ }
-{10}{Mi chiamo Swyft. Tu sei un avventuriero, non è vero?}{Mi chiamo Swyft. Tu sei un avventuriero, non è vero?}{}{}{}{ }
+{10}{Mi chiamo Swyft. Tu sei un avventuriero, non è vero?}{Mi chiamo Swyft. Tu sei un'avventuriera, non è vero?}{}{}{}{ }
 {13}{Sì, in effetti lo sono. Perché lo chiedi?}{}{5}{}{20}{ }
 {14}{No, non lo sono.}{}{5}{}{0}{fl 180}
 {19}{E:}{}{1}{}{0}{ }
@@ -56,12 +56,12 @@
 {123}{Lo farò per 400.}{}{5}{ha13, ha-13}{80}{lf5 1, qu1078 2 }
 {124}{Lo farò per 450.}{}{5}{ha14}{80}{lf6 1, qu1078 2 }
 {129}{Non mi interessa. Mi spiace.}{}{5}{}{60}{ }
-{130}{Oh, sei un avventuriero, vero? Pensavo fossi solo un altro noioso viaggiatore. Scusami se sono stata scortese.}{Oh, sei un avventuriero, vero? Pensavo fossi solo un altro noioso viaggiatore. Scusami se sono stata scortese.}{}{}{}{ }
+{130}{Oh, sei un avventuriero, vero? Pensavo fossi solo un altro noioso viaggiatore. Scusami se sono stata scortese.}{Oh, sei un'avventuriera, vero? Pensavo fossi solo un altro noioso viaggiatore. Scusami se sono stata scortese.}{}{}{}{ }
 {131}{Non importa affatto. Tu chi saresti?}{}{5}{}{140}{lf1 1 }
 {132}{Che coincidenza! Anch'io pensavo fossi solo un'altra noiosa elfa.}{}{5}{ra-3}{0}{lf8 1, re-10, fl 200}
 {133}{Che coincidenza! Anch'io pensavo fossi solo un'altra noiosa oca.}{}{5}{ra3}{0}{lf8 1, re-10, fl 200}
 {139}{E:}{}{5}{}{0}{ }
-{140}{Mi chiamo Swyft. Sei un avventuriero, non è vero?}{Mi chiamo Swyft. Sei un avventuriero, non è vero?}{}{}{}{ }
+{140}{Mi chiamo Swyft. Sei un avventuriero, non è vero?}{Mi chiamo Swyft. Sei un'avventuriera, non è vero?}{}{}{}{ }
 {141}{Sì, in effetti lo sono. Perché lo chiedi?}{}{5}{}{20}{ }
 {142}{No, non lo sono.}{}{5}{}{0}{fl 180}
 {147}{E:}{}{1}{}{0}{ }

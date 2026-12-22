@@ -6,7 +6,7 @@
 {7}{Ciao! Chi essere tu?}{}{-4}{me 0}{28}{}
 {8}{Ehi Veeg-arrd! Tu parla con me...?}{}{-4}{me 1}{91}{}
 {9}{E:}{}{1}{}{0}{}
-{11}{Mmmph. Maledetto forestiero. Non so nemmeno perché mi prenda la briga. Sparite dalla mia vista...}{Mmmph. Maledetto forestiero. Non so nemmeno perché mi prenda la briga. Sparite dalla mia vista...}{}{}{}{}
+{11}{Mmmph. Maledetto forestiero. Non so nemmeno perché mi prenda la briga. Sparite dalla mia vista...}{Mmmph. Maledetta forestiera. Non so nemmeno perché mi prenda la briga. Sparite dalla mia vista...}{}{}{}{}
 {12}{So che i nani sono stoici, ma sono anche irragionevoli?}{}{5}{me 0}{24}{re +10}
 {13}{Vegard... ci deve essere un modo per superare questo ostacolo...}{}{5}{me 1}{24}{re +10}
 {14}{Sei pericolosamente vicino a una dura lezione, nano...}{}{5}{}{17}{re -5}
@@ -24,7 +24,7 @@
 {29}{Salve, Vegard. Sono @PCNAME@...}{}{5}{}{34}{}
 {31}{Io chiamare @PCNAME@!}{}{-4}{}{34}{}
 {32}{E:}{}{-4}{}{0}{}
-{34}{Ben incontrato, @PCNAME@. Benvenuto nel Clan della Ruota. C'è qualcosa in cui posso aiutarti?}{Ben incontrato, @PCNAME@. Benvenuto nel Clan della Ruota. C'è qualcosa in cui posso aiutarti?}{}{}{}{}
+{34}{Ben incontrato, @PCNAME@. Benvenuto nel Clan della Ruota. C'è qualcosa in cui posso aiutarti?}{Ben incontrato, @PCNAME@. Benvenuta nel Clan della Ruota. C'è qualcosa in cui posso aiutarti?}{}{}{}{}
 {35}{A dire il vero, ho qualche domanda...}{}{5}{}{91}{}
 {36}{Veramente no. Stavo giusto uscendo...}{}{5}{}{0}{}
 {37}{Uh... ho domande!}{}{-4}{}{91}{}
@@ -73,7 +73,7 @@
 {104}{Uh... ancora non trovo cimelio...}{}{-4}{qu1092 2, ni 5648, lf2 0}{111}{}
 {105}{Io trovato ci-melo! Io trovato ci-melo!}{}{-4}{qa1092 1, qb1092 3,  in 5648, lf2 0}{116}{in 5648}
 {106}{E:}{}{1}{}{0}{}
-{107}{C'è dell'altro, amico?}{C'è dell'altro, amico?}{}{}{}{}
+{107}{C'è dell'altro, amico?}{C'è dell'altro, amica?}{}{}{}{}
 {108}{K:}{}{1}{}{91}{}
 {109}{E:}{}{1}{}{0}{}
 {111}{Spero che vi lascino andare a cercare, ragazzo. Buona fortuna...}{Spero che vi lascino andare a cercare, ragazza. Buona fortuna...}{}{}{}{}
@@ -96,11 +96,11 @@
 {137}{Uh... forse prendo cimelio per te?}{}{-4}{}{81}{}
 {138}{Io c'ha domande!}{}{-4}{}{91}{}
 {139}{E:}{}{1}{}{0}{}
-{140}{Mi hai reso un grande servizio, amico mio! Ti ringrazio dal profondo del mio cuore di pietra!}{Mi hai reso un grande servizio, amico mio! Ti ringrazio dal profondo del mio cuore di pietra!}{}{}{}{}
+{140}{Mi hai reso un grande servizio, amico mio! Ti ringrazio dal profondo del mio cuore di pietra!}{Mi hai reso un grande servizio, amica mia! Ti ringrazio dal profondo del mio cuore di pietra!}{}{}{}{}
 {141}{[Ride.] Sì, suppongo che avrei potuto dirti cosa stavi cercando. Questo carro è nella mia famiglia da 1000 anni... la leggenda narra che sia stata la prima cosa creata da mio bisnonno, quando era solo un bambino.}{[Ride.] Sì, suppongo che avrei potuto dirti cosa stavi cercando. Questo carro è nella mia famiglia da 1000 anni... la leggenda narra che sia stata la prima cosa creata da mio bisnonno, quando era solo un bambino.}{}{}{}{}
 {142}{Sì, ma tutto questo pericolo... e hai aspettato così a lungo... per un giocattolo...}{}{5}{}{145}{}
 {143}{Sì... ma tanta roba brutta per treno di legno!}{}{-4}{}{145}{}
-{145}{[Sorride calorosamente.] È così difficile da crederci? Ti aspettavi qualche antico artefatto nanico, magari qualche tecnologia perduta? [Ride.] In questo mondo di magia e mito, è impossibile che qualcosa di semplice come un carro giocattolo possa avere valore? Una preziosa lezione, amico... spesso si trova il potere nelle cose più insignificanti. Buona giornata...}{[Sorride calorosamente.] È così difficile da crederci? Ti aspettavi qualche antico artefatto nanico, magari qualche tecnologia perduta? [Ride.] In questo mondo di magia e mito, è impossibile che qualcosa di semplice come un carro giocattolo possa avere valore? Una preziosa lezione, amico... spesso si trova il potere nelle cose più insignificanti. Buona giornata...}{}{}{}{}
+{145}{[Sorride calorosamente.] È così difficile da crederci? Ti aspettavi qualche antico artefatto nanico, magari qualche tecnologia perduta? [Ride.] In questo mondo di magia e mito, è impossibile che qualcosa di semplice come un carro giocattolo possa avere valore? Una preziosa lezione, amico... spesso si trova il potere nelle cose più insignificanti. Buona giornata...}{[Sorride calorosamente.] È così difficile da crederci? Ti aspettavi qualche antico artefatto nanico, magari qualche tecnologia perduta? [Ride.] In questo mondo di magia e mito, è impossibile che qualcosa di semplice come un carro giocattolo possa avere valore? Una preziosa lezione, amica... spesso si trova il potere nelle cose più insignificanti. Buona giornata...}{}{}{}{}
 {146}{E:}{}{5}{}{0}{lf2 1}
 {148}{Il Clan della Ruota è il più antico di tutti i Clan. Loghaire Pietra del Tuono è il nostro capo clan e anche Re di tutti i Nani. Ha regnato per più di 600 anni, finché... beh...}{Il Clan della Ruota è il più antico di tutti i Clan. Loghaire Pietra del Tuono è il nostro capo clan e anche Re di tutti i Nani. Ha regnato per più di 600 anni, finché... beh...}{}{}{}{}
 {149}{Cosa? Cosa è successo a Loghaire?}{}{5}{ra 2}{182}{}

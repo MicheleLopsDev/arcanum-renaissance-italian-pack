@@ -164,7 +164,7 @@
 {244}{Ehm... sì. Ecco monete. [gli porgi le monete]}{}{-4}{$$500}{247}{}
 {245}{Io no avere monete. Io tornare.}{}{-4}{$$-499}{0}{}
 {246}{F:}{}{1}{}{0}{}
-{247}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto nello Scarto di Tasche. Se desiderate diventare un Maestro in questo mestiere, dovrete cercare Sammie White. Si trova qui a Tarant e di solito lo si può trovare vicino a Kensington Park. ...Che le vostre nuove abilità vi portino molte monete.}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto nello Scarto di Tasche. Se desiderate diventare un Maestro in questo mestiere, dovrete cercare Sammie White. Si trova qui a Tarant e di solito lo si può trovare vicino a Kensington Park. ...Che le vostre nuove abilità vi portino molte monete.}{}{}{}{$$-500, tr5 2, ru2160}
+{247}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto nello Scarto di Tasche. Se desiderate diventare un Maestro in questo mestiere, dovrete cercare Sammie White. Si trova qui a Tarant e di solito lo si può trovare vicino a Kensington Park. ...Che le vostre nuove abilità vi portino molte monete.}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un'Esperta nello Scarto di Tasche. Se desiderate diventare un Maestro in questo mestiere, dovrete cercare Sammie White. Si trova qui a Tarant e di solito lo si può trovare vicino a Kensington Park. ...Che le vostre nuove abilità vi portino molte monete.}{}{}{}{$$-500, tr5 2, ru2160}
 {248}{Grazie. Arrivederci.}{}{5}{}{0}{}
 {249}{Grazie. Ho qualcosa che potrebbe interessarle.}{}{5}{}{38}{}
 {250}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
@@ -176,13 +176,13 @@
 {256}{Ehm... sì. Ecco monete. [gli porgi le monete]}{}{-4}{$$500}{259}{}
 {257}{Io no avere monete. Io tornare.}{}{-4}{$$-499}{0}{}
 {258}{F:}{}{1}{}{0}{}
-{259}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{}{}{}{$$-500, tr6 2, ru2161, in-5233, qu1110 1}
+{259}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un Esperto di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{Grazie @pcname@. [Si prende qualche istante per esaminare le vostre abilità e mostrarvi alcune nuove tecniche] Ora siete un'Esperta di furtività. Ecco, prendete questo biglietto. Se mai vorrete diventare un Maestro della furtività, dovrete seguire gli indizi nel biglietto per individuare il Maestro istruttore. Buona fortuna, @pcname@. Sono sicuro che le vostre nuove abilità impressioneranno la Malavita.}{}{}{}{$$-500, tr6 2, ru2161, in-5233, qu1110 1}
 {260}{Grazie. Arrivederci.}{}{5}{}{0}{}
 {261}{Grazie. Ho qualcosa che potrebbe interessarle.}{}{5}{}{38}{}
 {262}{Grazie. Ciao ciao.}{}{-4}{}{0}{}
 {263}{Grazie. Io forse avere qualcosa tu volere.}{}{-4}{}{38}{}
 {264}{E:}{}{1}{}{0}{}
-{265}{Assassino! Morirai per quello che hai fatto al signor Razzia!}{Assassino! Morirai per quello che hai fatto al signor Razzia!}{}{}{}{}
+{265}{Assassino! Morirai per quello che hai fatto al signor Razzia!}{Assassina! Morirai per quello che hai fatto al signor Razzia!}{}{}{}{}
 {266}{Sì. Posso impartirti un addestramento da Esperto nel pugnalare alle spalle. La tariffa è di 500 monete. Ti interessa?}{Sì. Posso impartirti un addestramento da Esperto nel pugnalare alle spalle. La tariffa è di 500 monete. Ti interessa?}{}{}{}{}
 {267}{Sì. Ecco le monete. [gli porgi le monete]}{}{5}{$$500}{272}{}
 {268}{Devo mettere insieme qualche moneta prima. Tornerò.}{}{5}{$$-499}{0}{}

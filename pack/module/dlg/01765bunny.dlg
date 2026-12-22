@@ -74,7 +74,7 @@
 {74}{Uh... Mm... Che tu fare, Coniglietta?}{}{-4}{}{77}{}
 {75}{Uh... A cosa tu volere giocare, Coniglietta?}{}{-4}{}{77}{}
 {76}{E:}{}{1}{}{0}{}
-{77}{Dimmi cosa vuoi... Farò qualsiasi cosa. Sono insaziabile. Non crederai alle cose che posso farti... Hai portato degli amici con te? Possono guardare... se ti va. Forza... sei pronto per un bel passatempo?}{Dimmi cosa vuoi... Farò qualsiasi cosa. Sono insaziabile. Non crederai alle cose che posso farti... Hai portato degli amici con te? Possono guardare... se ti va. Forza... sei pronto per un bel passatempo?}{}{}{}{lf1 1}
+{77}{Dimmi cosa vuoi... Farò qualsiasi cosa. Sono insaziabile. Non crederai alle cose che posso farti... Hai portato degli amici con te? Possono guardare... se ti va. Forza... sei pronto per un bel passatempo?}{Dimmi cosa vuoi... Farò qualsiasi cosa. Sono insaziabile. Non crederai alle cose che posso farti... Hai portato degli amici con te? Possono guardare... se ti va. Forza... sei pronta per un bel passatempo?}{}{}{}{lf1 1}
 {78}{Oh, sì! Andiamo!}{}{5}{gf2334 0, gf2336 0, gf2335 0}{214}{}
 {79}{Oh, sì! Andiamo!}{}{5}{gf2335 1}{218}{}
 {80}{Oh, sì! Andiamo!}{}{5}{gf2334 1}{-2}{lf13 1, lf2 1, gf 2445 1}
@@ -240,7 +240,7 @@
 {240}{Oh, sì! Andiamo!}{}{5}{}{-2}{lf13 1, lf2 1, gf 2445 1}
 {241}{Uh... Sì! Noi va!}{}{-4}{}{-2}{lf13 1, lf2 1, gf 2445 1}
 {242}{}{}{}{}{}{}
-{243}{Non hai idea, umano... Vuoi vedere quanto sono all'altezza del mio nome?}{Non hai idea, umano... Vuoi vedere quanto sono all'altezza del mio nome?}{}{}{}{lf6 1}
+{243}{Non hai idea, umano... Vuoi vedere quanto sono all'altezza del mio nome?}{Non hai idea, umana... Vuoi vedere quanto sono all'altezza del mio nome?}{}{}{}{lf6 1}
 {244}{Oh, sì... Credo proprio di sì.}{}{5}{}{107}{}
 {245}{Uh... Sì!}{}{-4}{}{107}{}
 {246}{F:}{}{1}{}{0}{}
@@ -248,11 +248,11 @@
 {248}{Penso proprio che accetterò l'offerta, donna.}{}{5}{}{107}{}
 {249}{Uh... Va bene!}{}{-4}{}{107}{}
 {250}{F:}{}{1}{}{0}{}
-{251}{Non hai idea, elfo... Inondami della tua magia... e ti mostrerò quanto sono all'altezza del mio nome.}{Non hai idea, elfo... Inondami della tua magia... e ti mostrerò quanto sono all'altezza del mio nome.}{}{}{}{lf6 1}
+{251}{Non hai idea, elfo... Inondami della tua magia... e ti mostrerò quanto sono all'altezza del mio nome.}{Non hai idea, elfa... Inondami della tua magia... e ti mostrerò quanto sono all'altezza del mio nome.}{}{}{}{lf6 1}
 {252}{Mmm... potresti essere proprio ciò di cui ho bisogno.}{}{5}{}{107}{}
 {253}{Uh... Va bene!}{}{-4}{}{107}{}
 {254}{F:}{}{1}{}{0}{}
-{255}{Non hai ancora visto nulla, tesoro... Vieni con me, ti mostrerò un po' di vera magia, mezzelfo.}{Non hai ancora visto nulla, tesoro... Vieni con me, ti mostrerò un po' di vera magia, mezzelfo.}{}{}{}{lf6 1}
+{255}{Non hai ancora visto nulla, tesoro... Vieni con me, ti mostrerò un po' di vera magia, mezzelfo.}{Non hai ancora visto nulla, tesoro... Vieni con me, ti mostrerò un po' di vera magia, mezzelfa.}{}{}{}{lf6 1}
 {256}{Sono a tua completa disposizione, bellezza.}{}{5}{}{107}{}
 {257}{Uh... Sì! Io andare!}{}{-4}{}{107}{}
 {258}{F:}{}{1}{}{0}{}
@@ -273,6 +273,6 @@
 {273}{Uh... Va bene!}{}{-4}{}{107}{}
 {274}{F:}{}{1}{}{0}{}
 {275}{Dai, tesoro... Mettiamoci a saltellare!}{Dai, tesoro... Mettiamoci a saltellare!}{}{}{}{lf13 0, gf2347 0, gv 1040 0, gf 2445 0, gf 2338 0}
-{276}{Un altro cliente soddisfatto!}{Un altro cliente soddisfatto!}{}{}{}{lf13 0 }
+{276}{Un altro cliente soddisfatto!}{Un'altra cliente soddisfatta!}{}{}{}{lf13 0 }
 {277}{Abbi pazienza, tesoro! Bunny si prenderà cura di te.}{Abbi pazienza, tesoro! Bunny si prenderà cura di te.}{}{}{}{}
 {278}{Faresti meglio a sbrigarti! Il divertimento sta per cominciare senza di te!}{Faresti meglio a sbrigarti! Il divertimento sta per cominciare senza di te!}{}{}{}{}

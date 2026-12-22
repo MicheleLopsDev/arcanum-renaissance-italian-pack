@@ -10,9 +10,9 @@
 {10}{Vorrei salire a bordo del treno.}{}{5}{}{-12}{}
 {11}{Io va su treno}{}{-4}{}{-12}{}
 {12}{E:}{}{1}{}{-1}{}
-{13}{Sei proprio nel posto giusto. Sei libero di salire sul treno, ma resta nel vagone di coda.}{Sei proprio nel posto giusto. Sei libero di salire sul treno, ma resta nel vagone di coda.}{}{}{}{}
+{13}{Sei proprio nel posto giusto. Sei libero di salire sul treno, ma resta nel vagone di coda.}{Sei proprio nel posto giusto. Sei libera di salire sul treno, ma resta nel vagone di coda.}{}{}{}{}
 {14}{[Sali sul treno]}{}{1}{}{-10}{gf2327 0, gv 1037 0}
-{15}{Sei libero di salire sul treno.}{Sei libero di salire sul treno.}{}{}{}{}
+{15}{Sei libero di salire sul treno.}{Sei libera di salire sul treno.}{}{}{}{}
 {16}{[Sali sul treno]}{}{1}{}{-10}{gf2327 0, gv 1037 0}
 {17}{}{}{}{}{}{}
 {18}{}{}{}{}{}{}

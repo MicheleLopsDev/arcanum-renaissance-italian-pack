@@ -91,7 +91,7 @@
 {260}{Sono V'ed Eckes, il maestro di idromanzia qui a Tulla.}{Sono V'ed Eckes, il maestro di idromanzia qui a Tulla.}{}{}{}{ }
 {261}{Idromanzia? Anch'io studio le vie dell'acqua.}{}{5}{ma-29}{270}{ }
 {262}{Idromanzia? Anch'io studio le vie dell'acqua.}{}{5}{ma30}{330}{ }
-{270}{Hai eccelso in tutti gli aspetti dell'acqua, eppure percepisco che la tua aura magica è debole. Temo che tu sia stato contaminato dalla frivola nozione della tecnologia. Un vero peccato. ...se mai dovessi accrescere le tue abilità magiche, torna da me. Ci sono ulteriori studi che posso offrirti.}{Hai eccelso in tutti gli aspetti dell'acqua, eppure percepisco che la tua aura magica è debole. Temo che tu sia stato contaminato dalla frivola nozione della tecnologia. Un vero peccato. ...se mai dovessi accrescere le tue abilità magiche, torna da me. Ci sono ulteriori studi che posso offrirti.}{}{}{}{ }
+{270}{Hai eccelso in tutti gli aspetti dell'acqua, eppure percepisco che la tua aura magica è debole. Temo che tu sia stato contaminato dalla frivola nozione della tecnologia. Un vero peccato. ...se mai dovessi accrescere le tue abilità magiche, torna da me. Ci sono ulteriori studi che posso offrirti.}{Hai eccelso in tutti gli aspetti dell'acqua, eppure percepisco che la tua aura magica è debole. Temo che tu sia stata contaminata dalla frivola nozione della tecnologia. Un vero peccato. ...se mai dovessi accrescere le tue abilità magiche, torna da me. Ci sono ulteriori studi che posso offrirti.}{}{}{}{ }
 {271}{Preferisco percorrere una strada equilibrata tra le due.}{}{5}{}{280}{re-2 }
 {272}{Penso che la tecnologia diventerà la norma, col tempo.}{}{5}{}{320}{re-5 }
 {273}{Sto lavorando per migliorare le mie capacità magiche, signore.}{}{5}{}{310}{re+5 }
@@ -100,7 +100,7 @@
 {281}{Cosa mi darà la maestria?}{}{5}{}{290}{ }
 {290}{Per diventare maestro, devi prima superare una prova difficile e pericolosa. Coloro che ci riescono vengono ricompensati con un grande dono... lo sforzo richiesto per lanciare ogni incantesimo nel collegio della maestà è notevolmente ridotto!}{Per diventare maestro, devi prima superare una prova difficile e pericolosa. Coloro che ci riescono vengono ricompensati con un grande dono... lo sforzo richiesto per lanciare ogni incantesimo nel collegio della maestà è notevolmente ridotto!}{}{}{}{lf3 1 }
 {291}{Capisco.}{}{5}{}{300}{ }
-{300}{[Ti osserva un istante.] Voi siete il viaggiatore, non è vero?}{[Ti osserva un istante.] Voi siete il viaggiatore, non è vero?}{}{}{}{ }
+{300}{[Ti osserva un istante.] Voi siete il viaggiatore, non è vero?}{[Ti osserva un istante.] Voi siete la viaggiatrice, non è vero?}{}{}{}{ }
 {301}{Come faceva a saperlo?}{}{5}{}{25}{ }
 {310}{È davvero una coincidenza fortunata. Se riuscirà a liberarsi dalla contaminazione della tecnologia, potrà ancora raggiungere la maestria nell'arte dell'idromanzia.}{È davvero una coincidenza fortunata. Se riuscirà a liberarsi dalla contaminazione della tecnologia, potrà ancora raggiungere la maestria nell'arte dell'idromanzia.}{}{}{}{ }
 {311}{Cosa mi darà la maestria?}{}{5}{}{290}{ }
@@ -140,7 +140,7 @@
 {426}{Sì, lo sono.}{}{5}{}{360}{ }
 {428}{Non al momento.}{}{5}{qu1142 0}{390}{ }
 {429}{Non al momento.}{}{5}{qa1142 1, qb1142 4}{400}{ }
-{435}{Hai eccelso in tutti gli aspetti dell'acqua, eppure percepisco che la tua aura magica è debole. Temo che tu sia stato contaminato dalla frivola nozione della tecnologia. Un vero peccato. ...se mai dovessi accrescere le tue abilità magiche, torna da me.}{Hai eccelso in tutti gli aspetti dell'acqua, eppure percepisco che la tua aura magica è debole. Temo che tu sia stato contaminato dalla frivola nozione della tecnologia. Un vero peccato. ...se mai dovessi accrescere le tue abilità magiche, torna da me.}{}{}{}{ }
+{435}{Hai eccelso in tutti gli aspetti dell'acqua, eppure percepisco che la tua aura magica è debole. Temo che tu sia stato contaminato dalla frivola nozione della tecnologia. Un vero peccato. ...se mai dovessi accrescere le tue abilità magiche, torna da me.}{Hai eccelso in tutti gli aspetti dell'acqua, eppure percepisco che la tua aura magica è debole. Temo che tu sia stata contaminata dalla frivola nozione della tecnologia. Un vero peccato. ...se mai dovessi accrescere le tue abilità magiche, torna da me.}{}{}{}{ }
 {436}{Va bene.}{}{5}{qu1142 0}{390}{ }
 {437}{Va bene.}{}{5}{qa1142 1, qb1142 4}{400}{ }
 {445}{Per ottenere la maestria, dovete prima superare una prova difficile e pericolosa. Chi vi riesce viene ricompensato con un grande dono... lo sforzo necessario per lanciare ogni incantesimo del collegio padroneggiato diminuisce grandemente! ...Vi interesserebbe tentare la prova?}{Per ottenere la maestria, dovete prima superare una prova difficile e pericolosa. Chi vi riesce viene ricompensato con un grande dono... lo sforzo necessario per lanciare ogni incantesimo del collegio padroneggiato diminuisce grandemente! ...Vi interesserebbe tentare la prova?}{}{}{}{ }

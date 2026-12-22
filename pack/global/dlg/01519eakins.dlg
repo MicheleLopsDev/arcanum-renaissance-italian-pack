@@ -7,12 +7,12 @@
 {7}{Io non sapere perché io stare qui.}{}{-4}{}{250}{ }
 {8}{Mi stavate parlando di L'anamelach.}{}{5}{lf2 1}{90}{ }
 {9}{E:}{}{1}{}{0}{lf0 1 }
-{10}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{10}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, una mezzorca! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
 {11}{La mia testa? Suppongo non possa far male.}{}{5}{lf3 0}{30}{lf3 1 }
 {12}{Non ho tempo per questo. Ho bisogno di informazioni.}{}{5}{lf3 0}{50}{ }
 {13}{Ne abbiamo già parlato, e ho bisogno di alcune informazioni.}{}{5}{lf3 1}{50}{ }
 {14}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
-{15}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{15}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un'elfa! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
 {16}{La mia testa? Suppongo non possa far male.}{}{5}{lf3 0}{30}{lf3 1 }
 {17}{Non ho tempo per questo. Ho bisogno di informazioni.}{}{5}{lf3 0}{50}{ }
 {18}{Ne abbiamo già parlato, e ho bisogno di alcune informazioni.}{}{5}{lf3 1}{50}{ }
@@ -89,7 +89,7 @@
 {260}{Come me, come me. La fame di conoscenza è una spinta potente. Vedo che condividete il mio amore per i tomi del sapere. Filosofia, Arti Magiche e persino meraviglie Scientifiche sono tutte racchiuse in questi libri [fa un gesto indicando tutti i libri intorno a lui].}{Come me, come me. La fame di conoscenza è una spinta potente. Vedo che condividete il mio amore per i tomi del sapere. Filosofia, Arti Magiche e persino meraviglie Scientifiche sono tutte racchiuse in questi libri [fa un gesto indicando tutti i libri intorno a lui].}{}{}{}{ }
 {261}{Libri difficili da leggere. Io no intelligente.}{}{-4}{}{270}{ }
 {262}{Io deve andare.}{}{-4}{}{0}{ }
-{270}{Sebbene sia vero che alcune di queste opere risultino un po' ostiche da affrontare, non dovete sottovalutare il vostro intelletto. A tutti noi capita di sentirci poco brillanti, a volte, amico mio.}{Sebbene sia vero che alcune di queste opere risultino un po' ostiche da affrontare, non dovete sottovalutare il vostro intelletto. A tutti noi capita di sentirci poco brillanti, a volte, amico mio.}{}{}{}{ }
+{270}{Sebbene sia vero che alcune di queste opere risultino un po' ostiche da affrontare, non dovete sottovalutare il vostro intelletto. A tutti noi capita di sentirci poco brillanti, a volte, amico mio.}{Sebbene sia vero che alcune di queste opere risultino un po' ostiche da affrontare, non dovete sottovalutare il vostro intelletto. A tutti noi capita di sentirci poco brillanti, a volte, amica mia.}{}{}{}{ }
 {271}{No, io davvero stupido.}{}{-4}{}{280}{ }
 {272}{Tu tipo intelligente.}{}{-4}{}{290}{ }
 {273}{Io deve andare.}{}{-4}{}{0}{ }
@@ -108,10 +108,10 @@
 {318}{Io non sapere perché io stare qui.}{}{-4}{}{250}{ }
 {319}{K:}{}{5}{lf1 1}{430}{ }
 {329}{E:}{}{1}{}{0}{lf0 1 }
-{330}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{330}{[Sembra felicissimo di vedervi] Oh, un mezzorco! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, una mezzorca! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
 {331}{La mia testa? Suppongo non possa far male.}{}{5}{}{30}{lf3 1 }
 {339}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
-{340}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
+{340}{[Sembra felicissimo di vedervi] Oh, un elfo! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un'elfa! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }
 {341}{La mia testa? Suppongo non possa far male.}{}{5}{}{30}{lf3 1 }
 {349}{Non ho bisogno di queste stranezze.}{}{5}{}{0}{lf1 0 }
 {350}{[Sembra felicissimo di vedervi] Oh, un nano! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{[Sembra felicissimo di vedervi] Oh, un nano! Ho così poche occasioni di studiare quelli della vostra razza. Posso esaminarvi la testa?}{}{}{}{ }

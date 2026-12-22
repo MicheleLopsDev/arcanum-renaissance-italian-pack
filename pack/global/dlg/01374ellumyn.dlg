@@ -16,8 +16,8 @@
 {18}{Spero proprio che sappiate volare, elfo...}{}{5}{ra -3}{}{co, fl 21}
 {19}{Spero proprio che sappiate volare, "fratello" elfico...}{}{5}{ra 3}{}{co, fl 21}
 {20}{E:}{}{5}{}{0}{}
-{21}{Qintarra possiede bellezza, ma anche morte. Addio, sciocco...}{Qintarra possiede bellezza, ma anche morte. Addio, sciocco...}{}{}{}{}
-{23}{[L'elfo riflette sulle vostre parole, poi sorride.] Sì, la ragione è sempre la via migliore da seguire. Perdonate le mie parole, amico. Perfino noi elfi abbiamo i nostri momenti di debolezza...}{[L'elfo riflette sulle vostre parole, poi sorride.] Sì, la ragione è sempre la via migliore da seguire. Perdonate le mie parole, amico. Perfino noi elfi abbiamo i nostri momenti di debolezza...}{}{}{}{}
+{21}{Qintarra possiede bellezza, ma anche morte. Addio, sciocco...}{Qintarra possiede bellezza, ma anche morte. Addio, sciocca...}{}{}{}{}
+{23}{[L'elfo riflette sulle vostre parole, poi sorride.] Sì, la ragione è sempre la via migliore da seguire. Perdonate le mie parole, amico. Perfino noi elfi abbiamo i nostri momenti di debolezza...}{[L'elfo riflette sulle vostre parole, poi sorride.] Sì, la ragione è sempre la via migliore da seguire. Perdonate le mie parole, amica. Perfino noi elfi abbiamo i nostri momenti di debolezza...}{}{}{}{}
 {24}{Naturalmente. Tutto perdonato. Posso chiedere chi siete?}{}{5}{me 0}{27}{re +5}
 {25}{Non c'è bisogno di scuse, Ellumyn. Avete un momento?}{}{5}{me 1}{70}{}
 {26}{E:}{}{5}{}{0}{}
@@ -68,7 +68,7 @@
 {85}{Apprezzerei molto se ne trovassi un po' il prima possibile...}{Apprezzerei molto se ne trovassi un po' il prima possibile...}{}{}{}{}
 {86}{K:}{}{1}{}{70}{}
 {87}{E:}{}{1}{}{0}{}
-{90}{È notevole, amico mio. I nani del Clan della Ruota sono a dir poco solitari... dovete essere davvero una persona eccezionale per aver guadagnato la loro fiducia. Ecco, prendete questo arco come pagamento. Siete il benvenuto nella mia bottega in qualsiasi momento...}{È notevole, amico mio. I nani del Clan della Ruota sono a dir poco solitari... dovete essere davvero una persona eccezionale per aver guadagnato la loro fiducia. Ecco, prendete questo arco come pagamento. Siete il benvenuto nella mia bottega in qualsiasi momento...}{}{}{}{qu1077 4, in -2014}
+{90}{È notevole, amico mio. I nani del Clan della Ruota sono a dir poco solitari... dovete essere davvero una persona eccezionale per aver guadagnato la loro fiducia. Ecco, prendete questo arco come pagamento. Siete il benvenuto nella mia bottega in qualsiasi momento...}{È notevole, amica mia. I nani del Clan della Ruota sono a dir poco solitari... dovete essere davvero una persona eccezionale per aver guadagnato la loro fiducia. Ecco, prendete questo arco come pagamento. Siete la benvenuta nella mia bottega in qualsiasi momento...}{}{}{}{qu1077 4, in -2014}
 {91}{K:}{}{1}{}{70}{}
 {92}{E:}{}{1}{}{0}{}
 {97}{Se lo sapevo, non credi che ne avrei già comprato un po'? [L'elfo ride melodiosamente.] Ora vedi la mia situazione, signore. Non solo ho bisogno di mithril, ma devo anche scoprire dove trovarlo...}{Se lo sapevo, non credi che ne avrei già comprato un po'? [L'elfo ride melodiosamente.] Ora vedi la mia situazione, signora. Non solo ho bisogno di mithril, ma devo anche scoprire dove trovarlo...}{}{}{}{}
@@ -76,7 +76,7 @@
 {101}{Forse io trovo te un po' di mi-t-t-ril!}{}{-4}{}{60}{re +5}
 {102}{K:}{}{1}{}{70}{}
 {103}{E:}{}{1}{}{0}{}
-{105}{Davvero? L'unico posto che conosco per procurarmi del mithril sono le grotte del Clan della Ruota. Ben fatto. Offro in cambio un arco magico, se siete disposto a privarvene...}{Davvero? L'unico posto che conosco per procurarmi del mithril sono le grotte del Clan della Ruota. Ben fatto. Offro in cambio un arco magico, se siete disposto a privarvene...}{}{}{}{qu1077 1}
+{105}{Davvero? L'unico posto che conosco per procurarmi del mithril sono le grotte del Clan della Ruota. Ben fatto. Offro in cambio un arco magico, se siete disposto a privarvene...}{Davvero? L'unico posto che conosco per procurarmi del mithril sono le grotte del Clan della Ruota. Ben fatto. Offro in cambio un arco magico, se siete disposta a privarvene...}{}{}{}{qu1077 1}
 {106}{Certamente... ecco a voi...}{}{5}{}{90}{qu1077 2, in 5638}
 {107}{Forse... ne parleremo più tardi. Ho qualche altra domanda...}{}{5}{}{70}{}
 {108}{Sì! Scambio per arco!}{}{-4}{}{90}{qu1077 2, in 5638}

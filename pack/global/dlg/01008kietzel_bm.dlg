@@ -30,7 +30,7 @@
 {31}{Me serve più monete prima che Keeyesul insegna a me.}{}{-4}{lf5 1, $$-1999, lf9 1}{0}{}
 {32}{Me più megghiu coll'arco mo' Keeyesul...}{}{-4}{lf6 1}{184}{}
 {34}{E:}{}{1}{}{0}{}
-{35}{Non ho tempo da perdere con gente come "te", straniero.}{Non ho tempo da perdere con gente come "te", straniero.}{}{}{}{}
+{35}{Non ho tempo da perdere con gente come "te", straniero.}{Non ho tempo da perdere con gente come "te", straniera.}{}{}{}{}
 {36}{Non intendevo offendervi, signore. Sono semplicemente un viaggiatore in questa grande terra.}{}{5}{}{46}{re +5}
 {37}{Uh... me dispiace. Me cammina lontano. Me non vuole fare arrabbiare.}{}{-4}{}{46}{re +5}
 {39}{F:}{}{1}{}{0}{re -2}
@@ -40,11 +40,11 @@
 {43}{Me cammina lontano. Me solamente chiede cose a certa gente.}{}{-4}{}{46}{}
 {44}{F:}{}{1}{}{0}{re-2}
 {45}{E:}{}{1}{}{0}{}
-{46}{Un viaggiatore, eh? ...e quali grandi meraviglie della nostra terra hai contemplato?}{Un viaggiatore, eh? ...e quali grandi meraviglie della nostra terra hai contemplato?}{}{}{}{}
+{46}{Un viaggiatore, eh? ...e quali grandi meraviglie della nostra terra hai contemplato?}{Una viaggiatrice, eh? ...e quali grandi meraviglie della nostra terra hai contemplato?}{}{}{}{}
 {47}{Molti panorami. Dalle pittoresche Tristi Colline alla grande città di Tarant.}{}{5}{}{51}{}
 {48}{Me vede colline che incappucciate e grande, grande posto di Tarant pure.}{}{-4}{}{51}{}
 {50}{E:}{}{1}{}{0}{}
-{51}{Mio, hai viaggiato molto. È bello incontrare un compagno avventuriero. Temo che stiamo diventando una razza rara. Troppi preferiscono le comodità dei luoghi familiari e delle grandi città alla libertà della natura selvaggia. Permettimi di presentarmi, sono Kietzel Pierce.}{Mio, hai viaggiato molto. È bello incontrare un compagno avventuriero. Temo che stiamo diventando una razza rara. Troppi preferiscono le comodità dei luoghi familiari e delle grandi città alla libertà della natura selvaggia. Permettimi di presentarmi, sono Kietzel Pierce.}{}{}{}{lf1 1}
+{51}{Mio, hai viaggiato molto. È bello incontrare un compagno avventuriero. Temo che stiamo diventando una razza rara. Troppi preferiscono le comodità dei luoghi familiari e delle grandi città alla libertà della natura selvaggia. Permettimi di presentarmi, sono Kietzel Pierce.}{Mio, hai viaggiato molto. È bello incontrare una compagna avventuriera. Temo che stiamo diventando una razza rara. Troppi preferiscono le comodità dei luoghi familiari e delle grandi città alla libertà della natura selvaggia. Permettimi di presentarmi, sono Kietzel Pierce.}{}{}{}{lf1 1}
 {52}{Che piacere. Io sono @pcname@.}{}{5}{}{58}{re +2}
 {53}{Io sono @pcname@.}{}{5}{}{58}{}
 {54}{Me contento no Keeyesul. Me @pcname@.}{}{-4}{}{58}{re +2}
@@ -156,7 +156,7 @@
 {172}{2.000! Troppo!}{}{-4}{}{175}{re-5}
 {173}{Uh... sì. [Gli porgi le 2000 monete.]}{}{-4}{$$2000}{181}{}
 {174}{Uh... Me piglia più monete. Me torna indietro.}{}{-4}{$$-1999}{0}{lf5 1}
-{175}{Questi sono i miei compensi, @pcname@. La mia conoscenza ha un prezzo. Pensavo saresti stato grato di ottenerli a prezzo scontato!}{Questi sono i miei compensi, @pcname@. La mia conoscenza ha un prezzo. Pensavo saresti stato grato di ottenerli a prezzo scontato!}{}{}{}{}
+{175}{Questi sono i miei compensi, @pcname@. La mia conoscenza ha un prezzo. Pensavo saresti stato grato di ottenerli a prezzo scontato!}{Questi sono i miei compensi, @pcname@. La mia conoscenza ha un prezzo. Pensavo saresti stata grata di ottenerli a prezzo scontato!}{}{}{}{}
 {176}{Molto bene. Ecco a voi. [Gli porgi le 2000 monete.]}{}{5}{$$2000}{181}{}
 {177}{Dovrò tornare più tardi, con più denaro.}{}{5}{$$-1999}{0}{lf5 1}
 {178}{Uh... sì. [Gli porgi le 2000 monete.]}{}{-4}{$$2000}{181}{}
@@ -168,7 +168,7 @@
 {184}{Molto bene, @pcname@. Vi prego, mostratemi ancora una volta la vostra posizione con l'arco.}{Molto bene, @pcname@. Vi prego, mostratemi ancora una volta la vostra posizione con l'arco.}{}{}{}{}
 {185}{[Impugni il tuo arco, come per mirare a un bersaglio dall'altra parte della stanza.]}{}{1}{sk0 18}{159}{}
 {186}{[Impugni il tuo arco, come per mirare a un bersaglio dall'altra parte della stanza.]}{}{1}{sk0 -17}{}{fl 187}
-{187}{Temo che tu debba fare un po' più di pratica, @pcname@. Non sei ancora pronto.}{Temo che tu debba fare un po' più di pratica, @pcname@. Non sei ancora pronto.}{}{}{}{}
+{187}{Temo che tu debba fare un po' più di pratica, @pcname@. Non sei ancora pronto.}{Temo che tu debba fare un po' più di pratica, @pcname@. Non sei ancora pronta.}{}{}{}{}
 {188}{Ti raggiungerò a Caladon @pcname@. Addio.}{Ti raggiungerò a Caladon @pcname@. Addio.}{}{}{}{}
 {189}{[Kietzel apporta alcune correzioni alla tua postura, mostrandoti come regolare la mira. Poi ti dà dimostrazione di diverse nuove tecniche, accrescendo la tua maestria con l'arco.] Il vostro addestramento è completo, @pcname@. Vi ringrazio per questo magnifico arco. Vi auguro buona fortuna per il vostro viaggio. Addio.}{[Kietzel apporta alcune correzioni alla tua postura, mostrandoti come regolare la mira. Poi ti dà dimostrazione di diverse nuove tecniche, accrescendo la tua maestria con l'arco.] Il vostro addestramento è completo, @pcname@. Vi ringrazio per questo magnifico arco. Vi auguro buona fortuna per il vostro viaggio. Addio.}{}{}{}{tr0 3, rq2162, rp1012}
 {190}{Grazie Kietzel. Addio.}{}{5}{}{0}{}

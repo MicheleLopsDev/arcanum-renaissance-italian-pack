@@ -100,13 +100,13 @@
 {116}{Vorrei chiedere informazioni sul marchio di P. Schuyler & Figli...}{}{5}{lf11 0}{202}{}
 {117}{Quanto pensate che valga?}{}{5}{lf4 0, lf14 0}{164}{lf4 1}
 {118}{E:}{}{5}{}{0}{}
-{119}{G.B.? Nessuno che io conosca. In più, è IMPOSSIBILE che qualcuno a Tristi Colline possieda un gioiello di così alta qualità. Più probabilmente lo fonderebbero per farne chiodi... oh, il solo pensiero! Come ha languito Ristezze qui, amico mio...}{G.B.? Nessuno che io conosca. In più, è IMPOSSIBILE che qualcuno a Tristi Colline possieda un gioiello di così alta qualità. Più probabilmente lo fonderebbero per farne chiodi... oh, il solo pensiero! Come ha languito Ristezze qui, amico mio...}{}{}{}{}
+{119}{G.B.? Nessuno che io conosca. In più, è IMPOSSIBILE che qualcuno a Tristi Colline possieda un gioiello di così alta qualità. Più probabilmente lo fonderebbero per farne chiodi... oh, il solo pensiero! Come ha languito Ristezze qui, amico mio...}{G.B.? Nessuno che io conosca. In più, è IMPOSSIBILE che qualcuno a Tristi Colline possieda un gioiello di così alta qualità. Più probabilmente lo fonderebbero per farne chiodi... oh, il solo pensiero! Come ha languito Ristezze qui, amica mia...}{}{}{}{}
 {120}{Qualcun altro in città potrebbe sapere a chi appartiene?}{}{5}{lf6 0}{125}{lf6 1}
 {121}{Torniamo al punto. Di che cosa è fatto?}{}{5}{lf9 0, lf14 0}{108}{}
 {122}{Vorrei chiedere informazioni sul marchio di P. Schuyler & Figli...}{}{5}{lf11 0}{202}{lf10 1}
 {123}{Quanto pensate che valga qualcosa del genere?}{}{5}{lf4 0, lf14 0}{164}{lf4 1}
 {124}{E:}{}{5}{}{0}{}
-{125}{Un momento soltanto, amico. Forse Ristezze ha qualche domanda per voi? Ad esempio, dove mai qualcuno come voi si procura un pezzo simile?}{Un momento soltanto, amico. Forse Ristezze ha qualche domanda per voi? Ad esempio, dove mai qualcuno come voi si procura un pezzo simile?}{}{}{}{}
+{125}{Un momento soltanto, amico. Forse Ristezze ha qualche domanda per voi? Ad esempio, dove mai qualcuno come voi si procura un pezzo simile?}{Un momento soltanto, amica. Forse Ristezze ha qualche domanda per voi? Ad esempio, dove mai qualcuno come voi si procura un pezzo simile?}{}{}{}{}
 {126}{Mi è stato dato da una vittima dello schianto del dirigibile.}{}{5}{lf5 0}{130}{lf5 1}
 {127}{Cosa state insinuando, Ristezze?}{}{5}{lf5 0}{142}{lf5 1}
 {128}{Non sono affari vostri, amico mio.}{}{5}{lf5 0}{151}{lf5 1}
@@ -145,7 +145,7 @@
 {161}{Vorrei chiedere informazioni sul marchio di P. Schuyler & Figli...}{}{5}{lf11 0}{202}{lf10 1}
 {162}{Quanto pensate che valga qualcosa del genere?}{}{5}{lf4 0, lf14 0}{164}{lf4 1}
 {163}{E:}{}{5}{}{0}{}
-{164}{Mhm. Qualcosa del genere... non so. È un po' rischioso... non potrei offrirti più di 150 monete d'oro. Ed è un regalo, amico mio! Con la mia fortuna, sarà probabilmente un falso o è rubato...! Ma 150 monete d'oro siano!}{Mhm. Qualcosa del genere... non so. È un po' rischioso... non potrei offrirti più di 150 monete d'oro. Ed è un regalo, amico mio! Con la mia fortuna, sarà probabilmente un falso o è rubato...! Ma 150 monete d'oro siano!}{}{}{}{}
+{164}{Mhm. Qualcosa del genere... non so. È un po' rischioso... non potrei offrirti più di 150 monete d'oro. Ed è un regalo, amico mio! Con la mia fortuna, sarà probabilmente un falso o è rubato...! Ma 150 monete d'oro siano!}{Mhm. Qualcosa del genere... non so. È un po' rischioso... non potrei offrirti più di 150 monete d'oro. Ed è un regalo, amica mia! Con la mia fortuna, sarà probabilmente un falso o è rubato...! Ma 150 monete d'oro siano!}{}{}{}{}
 {165}{Affare fatto!}{}{5}{}{189}{}
 {166}{Credo che valga un po' di più...}{}{5}{ha 3}{169}{}
 {167}{Lascia stare. Qualche altra domanda...}{}{5}{}{192}{}
@@ -157,7 +157,7 @@
 {177}{Mhm. È un anello bellissimo. Affare fatto!}{Mhm. È un anello bellissimo. Affare fatto!}{}{}{}{in 2804, $$ 160}
 {178}{La ringrazio. Solo un'ultima cosa...}{}{5}{}{192}{}
 {179}{E:}{}{5}{}{0}{}
-{180}{Sei proprio un uomo d'affari! Ristezze ha avuto la meglio! Fatto!}{Sei proprio un uomo d'affari! Ristezze ha avuto la meglio! Fatto!}{}{}{}{in 2804, $$ 170}
+{180}{Sei proprio un uomo d'affari! Ristezze ha avuto la meglio! Fatto!}{Sei proprio una donna d'affari! Ristezze ha avuto la meglio! Fatto!}{}{}{}{in 2804, $$ 170}
 {181}{La ringrazio. Solo un'ultima cosa...}{}{5}{}{192}{}
 {182}{E:}{}{5}{}{0}{}
 {183}{Incredibile!  Ristezze è senza parole... e sconfitto.  Affare fatto!}{Incredibile!  Ristezze è senza parole... e sconfitto.  Affare fatto!}{}{}{}{in 2804, $$ 180}
@@ -174,13 +174,13 @@
 {194}{Vorrei chiedere informazioni sul marchio di P. Schuyler & Figli...}{}{5}{lf11 0}{202}{lf10 1}
 {195}{Sai a chi appartengono le iniziali G.B.?}{}{5}{}{119}{}
 {196}{E:}{}{5}{}{0}{}
-{202}{P. Schuyler & Figli? Un tassello molto importante di questo enigma, eh, amico mio? Ristezze è stato molto prodigo di informazioni, non è vero? Cosa avete da offrire a Ristezze?}{P. Schuyler & Figli? Un tassello molto importante di questo enigma, eh, amico mio? Ristezze è stato molto prodigo di informazioni, non è vero? Cosa avete da offrire a Ristezze?}{}{}{}{}
+{202}{P. Schuyler & Figli? Un tassello molto importante di questo enigma, eh, amico mio? Ristezze è stato molto prodigo di informazioni, non è vero? Cosa avete da offrire a Ristezze?}{P. Schuyler & Figli? Un tassello molto importante di questo enigma, eh, amica mia? Ristezze è stato molto prodigo di informazioni, non è vero? Cosa avete da offrire a Ristezze?}{}{}{}{}
 {203}{Non hai fatto altro che aiutarmi... e sei MOLTO informato!}{}{5}{ps 4, lf17 0}{209}{re +5}
 {204}{Non hai fatto altro che aiutarmi... e sei MOLTO informato!}{}{5}{ps -3, lf17 0}{345}{}
 {205}{Cosa volete in cambio?}{}{5}{qb1037 1}{353}{}
 {206}{Ahhh.  Forse non ne sai quanto pensavo.}{}{5}{}{333}{re -5}
 {207}{E:}{}{5}{}{0}{}
-{209}{Ah, sì.  L'adulazione ti porterà OVUNQUE con Ristezze.  Ma Ristezze non si lascia abbindolare tanto facilmente, mio loquace amico.  Ora, riguardo a ciò di cui Ristezze potrebbe aver bisogno in cambio...}{Ah, sì.  L'adulazione ti porterà OVUNQUE con Ristezze.  Ma Ristezze non si lascia abbindolare tanto facilmente, mio loquace amico.  Ora, riguardo a ciò di cui Ristezze potrebbe aver bisogno in cambio...}{}{}{}{}
+{209}{Ah, sì.  L'adulazione ti porterà OVUNQUE con Ristezze.  Ma Ristezze non si lascia abbindolare tanto facilmente, mio loquace amico.  Ora, riguardo a ciò di cui Ristezze potrebbe aver bisogno in cambio...}{Ah, sì.  L'adulazione ti porterà OVUNQUE con Ristezze.  Ma Ristezze non si lascia abbindolare tanto facilmente, mia loquace amica.  Ora, riguardo a ciò di cui Ristezze potrebbe aver bisogno in cambio...}{}{}{}{}
 {210}{Dimentichiamo gli affari per un po'. Parliamo di te...}{}{5}{}{215}{lc1 0}
 {211}{Cosa sono i favori tra amici? A proposito di P. Schuyler & Figli...}{}{5}{}{285}{}
 {212}{D'accordo... cosa volete esattamente?}{}{5}{qb1037 1}{353}{}
@@ -191,7 +191,7 @@
 {217}{Che tipo di meraviglie avete contemplato? E dove?}{}{5}{}{221}{                  }
 {218}{Com'è possibile che uno grandioso come te lavori in una catapecchia simile?}{}{5}{}{333}{}
 {219}{E:}{}{5}{}{0}{}
-{221}{Oh, le meraviglie che Ristezze ha visto, amico mio! Le più profonde tra le antiche caverne naniche, dove i diamanti pendono come grandi lampadari e l'oro scorre in vene larghe come fiumi...}{Oh, le meraviglie che Ristezze ha visto, amico mio! Le più profonde tra le antiche caverne naniche, dove i diamanti pendono come grandi lampadari e l'oro scorre in vene larghe come fiumi...}{}{}{}{}
+{221}{Oh, le meraviglie che Ristezze ha visto, amico mio! Le più profonde tra le antiche caverne naniche, dove i diamanti pendono come grandi lampadari e l'oro scorre in vene larghe come fiumi...}{Oh, le meraviglie che Ristezze ha visto, amica mia! Le più profonde tra le antiche caverne naniche, dove i diamanti pendono come grandi lampadari e l'oro scorre in vene larghe come fiumi...}{}{}{}{}
 {222}{Strano... di solito i nani non ammettono gli umani nelle loro dimore...}{}{5}{}{297}{}
 {223}{Se le parole vuote fossero il tuo prodotto, saresti ricco!}{}{5}{}{333}{}
 {224}{Assolutamente affascinante... le vostre descrizioni sono incantevoli...}{}{5}{}{227}{}
@@ -201,7 +201,7 @@
 {229}{Dammi un momento... sono sopraffatto...}{}{5}{}{233}{}
 {230}{È stato detto che NESSUN uomo ha mai visto le città elfiche...}{}{5}{}{303}{}
 {231}{E:}{}{5}{}{0}{}
-{233}{E le città, amico mio!  Le città degli uomini!  La vecchia Caladon, dove l'antico e austero tempio di Panarii è un testamento di marmo alla riverenza umana, i vecchi moli di pietra che hanno resistito alla furia dell'oceano per mille anni...}{E le città, amico mio!  Le città degli uomini!  La vecchia Caladon, dove l'antico e austero tempio di Panarii è un testamento di marmo alla riverenza umana, i vecchi moli di pietra che hanno resistito alla furia dell'oceano per mille anni...}{}{}{}{}
+{233}{E le città, amico mio!  Le città degli uomini!  La vecchia Caladon, dove l'antico e austero tempio di Panarii è un testamento di marmo alla riverenza umana, i vecchi moli di pietra che hanno resistito alla furia dell'oceano per mille anni...}{E le città, amica mia!  Le città degli uomini!  La vecchia Caladon, dove l'antico e austero tempio di Panarii è un testamento di marmo alla riverenza umana, i vecchi moli di pietra che hanno resistito alla furia dell'oceano per mille anni...}{}{}{}{}
 {234}{E tu, Ristezze!  Devono conoscerti in queste città!}{}{5}{}{239}{}
 {235}{I moli erano in riparazione, stando alle ultime voci che ho sentito...}{}{5}{}{308}{}
 {236}{E:}{}{5}{}{0}{}
@@ -228,9 +228,9 @@
 {270}{Sembra davvero affascinante. Mi piacerebbe molto viaggiare fino a Tarant...}{}{5}{}{275}{}
 {275}{Oh, dovete farlo. Anche solo una volta, per ammirare i suoi fiumi e i suoi ponti, le sue fabbriche, i suoi cieli adorni di macchine volanti e il suo grembo solcato dai binari di treni ruggenti...}{Oh, dovete farlo. Anche solo una volta, per ammirare i suoi fiumi e i suoi ponti, le sue fabbriche, i suoi cieli adorni di macchine volanti e il suo grembo solcato dai binari di treni ruggenti...}{}{}{}{}
 {276}{Non sono sicuro di dove sia Tarant... potresti segnarlo sulla mia mappa?}{}{5}{}{281}{}
-{281}{Certamente. Se la vedi, dalle i saluti da parte di Ristezze! Stammi bene, amico mio!}{Certamente. Se la vedi, dalle i saluti da parte di Ristezze! Stammi bene, amico mio!}{}{}{}{mm 21, ss 1, xp 3, ru 2031, gf2697 1, qu1011 2}
+{281}{Certamente. Se la vedi, dalle i saluti da parte di Ristezze! Stammi bene, amico mio!}{Certamente. Se la vedi, dalle i saluti da parte di Ristezze! Stammi bene, amica mia!}{}{}{}{mm 21, ss 1, xp 3, ru 2031, gf2697 1, qu1011 2}
 {282}{E anche a te, Ristezze.}{}{5}{}{}{lf11 1}
-{285}{Non mescoliamo affari e piaceri, amico mio. Atteniamoci al compito in corso... ciò di cui avrò bisogno da te in cambio di informazioni...}{Non mescoliamo affari e piaceri, amico mio. Atteniamoci al compito in corso... ciò di cui avrò bisogno da te in cambio di informazioni...}{}{}{}{}
+{285}{Non mescoliamo affari e piaceri, amico mio. Atteniamoci al compito in corso... ciò di cui avrò bisogno da te in cambio di informazioni...}{Non mescoliamo affari e piaceri, amica mia. Atteniamoci al compito in corso... ciò di cui avrò bisogno da te in cambio di informazioni...}{}{}{}{}
 {286}{Mi sono distratto. Perché non parliamo di te, piuttosto...}{}{5}{}{215}{lc1 1}
 {287}{Certamente. Di cosa hai bisogno esattamente?}{}{5}{qb1037 1}{353}{}
 {288}{Le tue maniere lasciano a desiderare...}{}{5}{}{333}{}
@@ -273,11 +273,11 @@
 {334}{Bene. Che cosa stai cercando?}{}{5}{qb1037 1}{353}{}
 {335}{Non tollererò battutine da parte di un buffone finito.}{}{5}{}{338}{re -10}
 {336}{Forse ho oltrepassato il limite. Buona giornata...}{}{5}{}{0}{}
-{338}{Come! Tenete a freno la lingua, straniero! Sono passati molti anni da quando Ristezze impugnava lo stocco, ma le sue abilità, Ristezze ve lo assicura, sono formidabili...}{Come! Tenete a freno la lingua, straniero! Sono passati molti anni da quando Ristezze impugnava lo stocco, ma le sue abilità, Ristezze ve lo assicura, sono formidabili...}{}{}{}{}
+{338}{Come! Tenete a freno la lingua, straniero! Sono passati molti anni da quando Ristezze impugnava lo stocco, ma le sue abilità, Ristezze ve lo assicura, sono formidabili...}{Come! Tenete a freno la lingua, straniera! Sono passati molti anni da quando Ristezze impugnava lo stocco, ma le sue abilità, Ristezze ve lo assicura, sono formidabili...}{}{}{}{}
 {339}{Perdonami. Ti prego, dimmi cosa vorresti...}{}{5}{qb1037 1}{353}{}
 {340}{Ma per favore. Fareste fatica persino a trattenere il respiro.}{}{5}{}{}{re -10,co, fl 343}
 {341}{Vi saluto.}{}{5}{}{0}{}
-{343}{In guardia, stolto! Assaggiate la lama di Ristezze!}{In guardia, stolto! Assaggiate la lama di Ristezze!}{}{}{}{}
+{343}{In guardia, stolto! Assaggiate la lama di Ristezze!}{In guardia, stolta! Assaggiate la lama di Ristezze!}{}{}{}{}
 {345}{Ristezze vede bene attraverso il vostro malcelato tentativo di piegarlo con le lusinghe. Non sono nuovo agli inganni degli uomini dalla lingua sciolta. Veniamo al dunque... Ristezze ha informazioni che vi servono. E Ristezze ha bisogno di qualcosa in cambio.}{Ristezze vede bene attraverso il vostro malcelato tentativo di piegarlo con le lusinghe. Non sono nuovo agli inganni delle donne dalla lingua sciolta. Veniamo al dunque... Ristezze ha informazioni che vi servono. E Ristezze ha bisogno di qualcosa in cambio.}{}{}{}{}
 {346}{Bene. Che cosa stai cercando?}{}{5}{qb1037 1}{353}{}
 {347}{Non tollererò battutine da parte di un buffone finito.}{}{5}{}{338}{re -10}
@@ -293,11 +293,11 @@
 {362}{In realtà ho qualcosa che apparteneva a Bessie Toone. Facciamo uno scambio...}{}{5}{in 5606, ni 5607}{-16}{in 5606}
 {363}{Fortunatamente, ho entrambi.}{}{5}{in 5606, in 5607}{374}{}
 {364}{E:}{}{5}{}{0}{}
-{367}{Meraviglioso! Allora Ristezze vi dirà ciò che volete sapere. P. Schuyler & Figli è una gioielleria molto stimata a Tarant. Una famiglia strana, ma fanno SEMPRE ottimi affari. Ed ecco... Ristezze segnerà anche Tarant sulla vostra mappa. Il loro indirizzo in città è 44 Devonshire Way. Buona fortuna, amico mio!}{Meraviglioso! Allora Ristezze vi dirà ciò che volete sapere. P. Schuyler & Figli è una gioielleria molto stimata a Tarant. Una famiglia strana, ma fanno SEMPRE ottimi affari. Ed ecco... Ristezze segnerà anche Tarant sulla vostra mappa. Il loro indirizzo in città è 44 Devonshire Way. Buona fortuna, amico mio!}{}{}{}{mm 21, qu1037 4, lf11 1, ss 1, ru 2031, qu1011 2}
+{367}{Meraviglioso! Allora Ristezze vi dirà ciò che volete sapere. P. Schuyler & Figli è una gioielleria molto stimata a Tarant. Una famiglia strana, ma fanno SEMPRE ottimi affari. Ed ecco... Ristezze segnerà anche Tarant sulla vostra mappa. Il loro indirizzo in città è 44 Devonshire Way. Buona fortuna, amico mio!}{Meraviglioso! Allora Ristezze vi dirà ciò che volete sapere. P. Schuyler & Figli è una gioielleria molto stimata a Tarant. Una famiglia strana, ma fanno SEMPRE ottimi affari. Ed ecco... Ristezze segnerà anche Tarant sulla vostra mappa. Il loro indirizzo in città è 44 Devonshire Way. Buona fortuna, amica mia!}{}{}{}{mm 21, qu1037 4, lf11 1, ss 1, ru 2031, qu1011 2}
 {368}{Grazie, Ristezze. Buona giornata...}{}{5}{}{0}{}
-{370}{Meraviglioso! Allora Ristezze vi dirà ciò che volete sapere. P. Schuyler & Figli è una gioielleria molto stimata a Tarant. Una famiglia strana, ma fanno SEMPRE ottimi affari. Ed ecco... Ristezze segnerà anche Tarant sulla vostra mappa. Il loro indirizzo in città è 44 Devonshire Way. Buona fortuna, amico mio!}{Meraviglioso! Allora Ristezze vi dirà ciò che volete sapere. P. Schuyler & Figli è una gioielleria molto stimata a Tarant. Una famiglia strana, ma fanno SEMPRE ottimi affari. Ed ecco... Ristezze segnerà anche Tarant sulla vostra mappa. Il loro indirizzo in città è 44 Devonshire Way. Buona fortuna, amico mio!}{}{}{}{mm 21, qu1037 4, lf11 1, ss 1, ru 2031, qu1011 2}
+{370}{Meraviglioso! Allora Ristezze vi dirà ciò che volete sapere. P. Schuyler & Figli è una gioielleria molto stimata a Tarant. Una famiglia strana, ma fanno SEMPRE ottimi affari. Ed ecco... Ristezze segnerà anche Tarant sulla vostra mappa. Il loro indirizzo in città è 44 Devonshire Way. Buona fortuna, amico mio!}{Meraviglioso! Allora Ristezze vi dirà ciò che volete sapere. P. Schuyler & Figli è una gioielleria molto stimata a Tarant. Una famiglia strana, ma fanno SEMPRE ottimi affari. Ed ecco... Ristezze segnerà anche Tarant sulla vostra mappa. Il loro indirizzo in città è 44 Devonshire Way. Buona fortuna, amica mia!}{}{}{}{mm 21, qu1037 4, lf11 1, ss 1, ru 2031, qu1011 2}
 {371}{Grazie, Ristezze. Buona giornata...}{}{5}{}{0}{}
-{374}{Eccellente, mio caro amico. E quale di essi vorresti scambiare per avere informazioni su P. Schuyler & Figli?}{Eccellente, mio caro amico. E quale di essi vorresti scambiare per avere informazioni su P. Schuyler & Figli?}{}{}{}{}
+{374}{Eccellente, mio caro amico. E quale di essi vorresti scambiare per avere informazioni su P. Schuyler & Figli?}{Eccellente, mia cara amica. E quale di essi vorresti scambiare per avere informazioni su P. Schuyler & Figli?}{}{}{}{}
 {375}{La macchina fotografica, credo. Ecco a voi...}{}{5}{}{-8}{in 5607}
 {376}{Lo stivale di Bessie Toone è lo scambio più equo tra i due... ecco...}{}{5}{}{-16}{in 5606}
 {378}{Bessie Toone era la proprietaria della vecchia miniera appena a nord della città.  Si dice che un giorno salì alla miniera, licenziò tutti i lavoratori e scomparve nelle grotte.  Non fu mai più vista...}{Bessie Toone era la proprietaria della vecchia miniera appena a nord della città.  Si dice che un giorno salì alla miniera, licenziò tutti i lavoratori e scomparve nelle grotte.  Non fu mai più vista...}{}{}{}{}
@@ -318,7 +318,7 @@
 {398}{Va bene. Tornerò quando avrò trovato uno, o entrambi, gli oggetti.}{}{5}{}{0}{lf18 1, qu1037 2}
 {399}{E chi era Bessie Toone?}{}{5}{}{378}{}
 {400}{Ci rifletterò e tornerò...}{}{5}{}{0}{}
-{407}{Buon dio! Un imbecille! Lontano da Ristezze... via! Non ho tempo né affari da sbrigare con sempliciotti ottusi!}{Buon dio! Un imbecille! Lontano da Ristezze... via! Non ho tempo né affari da sbrigare con sempliciotti ottusi!}{}{}{}{}
+{407}{Buon dio! Un imbecille! Lontano da Ristezze... via! Non ho tempo né affari da sbrigare con sempliciotti ottusi!}{Buon dio! Un'imbecille! Lontana da Ristezze... via! Non ho tempo né affari da sbrigare con sempliciotti ottusi!}{}{}{}{}
 {408}{Io voglio essere amico! Mi piace signore elegante!}{}{-4}{}{417}{}
 {409}{[Sniff.] Io dispiaciuto. Lasciare in pace uomo elegante...}{}{-4}{}{0}{}
 {417}{Oh, va bene... Ristezze non è senza cuore... di cosa hai bisogno?}{Oh, va bene... Ristezze non è senza cuore... di cosa hai bisogno?}{}{}{}{}

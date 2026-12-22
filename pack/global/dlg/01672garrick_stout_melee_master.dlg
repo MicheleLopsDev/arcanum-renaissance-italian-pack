@@ -6,7 +6,7 @@
 {6}{E:}{}{1}{}{0}{}
 {7}{}{}{}{}{}{}
 {8}{}{}{}{}{}{}
-{10}{Fermo là, cittadino! Avete nuovamente l'onore della mia compagnia... senz'altro vi ricordate di me, Sir Garrick Stout, Maestro di Mischia?! Che ne dite?}{Fermo là, cittadino! Avete nuovamente l'onore della mia compagnia... senz'altro vi ricordate di me, Sir Garrick Stout, Maestro di Mischia?! Che ne dite?}{}{}{}{}
+{10}{Fermo là, cittadino! Avete nuovamente l'onore della mia compagnia... senz'altro vi ricordate di me, Sir Garrick Stout, Maestro di Mischia?! Che ne dite?}{Fermo là, cittadina! Avete nuovamente l'onore della mia compagnia... senz'altro vi ricordate di me, Sir Garrick Stout, Maestro di Mischia?! Che ne dite?}{}{}{}{}
 {11}{Sir Garrick, avrei una domanda...}{}{5}{}{37}{}
 {12}{Devo consegnarvi un messaggio da parte di Adkin Chambers.}{}{5}{qu 1105 2}{252}{}
 {13}{Devo consegnarvi un messaggio da parte di Adkin Chambers.}{}{5}{qu 1116 2}{252}{}
@@ -162,10 +162,10 @@
 {175}{Eccellente. Tenete, lasciate che ve lo mostri sulla mappa. Ora andate e portatemela. Non vedo l'ora di averla tutta per me...}{Eccellente. Tenete, lasciate che ve lo mostri sulla mappa. Ora andate e portatemela. Non vedo l'ora di averla tutta per me...}{}{}{}{MM 41}
 {176}{Tornerò presto con Lady Druella.}{}{5}{}{0}{}
 {177}{Io porta lei indietro. Tu sta pronto a insegnare!}{}{-4}{}{0}{}
-{180}{Devo possedere quella donna! Sbrigatevi, idiota buono a nulla!}{Devo possedere quella donna! Sbrigatevi, idiota buono a nulla!}{}{}{}{}
+{180}{Devo possedere quella donna! Sbrigatevi, idiota buono a nulla!}{Devo possedere quella donna! Sbrigatevi, idiota buona a nulla!}{}{}{}{}
 {181}{Sto incontrando qualche difficoltà. Ma non temete, la prenderò.}{}{5}{}{0}{}
 {182}{Va bene. Io prende lei per te.}{}{-4}{}{0}{}
-{183}{Sapevo fin dall'inizio che eravate un fallimento, verme di bassa stirpe! Non siete nemmeno stato capace di badare a una debole donna! Sparite! Non avrete alcun addestramento da me!}{Sapevo fin dall'inizio che eravate un fallimento, verme di bassa stirpe! Non siete nemmeno stato capace di badare a una debole donna! Sparite! Non avrete alcun addestramento da me!}{}{}{}{}
+{183}{Sapevo fin dall'inizio che eravate un fallimento, verme di bassa stirpe! Non siete nemmeno stato capace di badare a una debole donna! Sparite! Non avrete alcun addestramento da me!}{Sapevo fin dall'inizio che eravate un fallimento, verme di bassa stirpe! Non siete nemmeno stata capace di badare a una debole donna! Sparite! Non avrete alcun addestramento da me!}{}{}{}{}
 {185}{Ne ho abbastanza dei vostri insulti! Difendetevi, "maestro"!}{}{5}{}{}{co, fl 87}
 {186}{Tu no piace a me. Io uccide te.}{}{-4}{}{}{co, fl 87}
 {187}{E:}{}{1}{}{0}{}
@@ -212,7 +212,7 @@
 {231}{Va bene! Io va a prendere bella dama...}{}{-4}{}{175}{qu1114 2, lf 7 1}
 {232}{Io no dice bugie. Brutto per gente dire bugie.}{}{-4}{}{235}{}
 {233}{Tu cattivo uomo. Io spiaccica testa tua!}{}{-4}{}{0}{co, fl 87}
-{234}{Fatevi da parte, cittadino! Largo al Maestro di Mischia!}{Fatevi da parte, cittadino! Largo al Maestro di Mischia!}{}{}{}{}
+{234}{Fatevi da parte, cittadino! Largo al Maestro di Mischia!}{Fatevi da parte, cittadina! Largo al Maestro di Mischia!}{}{}{}{}
 {235}{Vedo che professate l'antiquata, cosiddetta "virtù" dell'onestà! Il concetto di onestà non ha alcun senso per una mente tattica. Esistono soltanto vantaggio e svantaggio. Non perderò altro tempo con voi su questo argomento. La vostra inettitudine mi ha inoltre convinto che addestrarvi a diventare un Maestro di Mischia sarebbe altrettanto una perdita di tempo. Devo badare ai miei doveri.}{Vedo che professate l'antiquata, cosiddetta "virtù" dell'onestà! Il concetto di onestà non ha alcun senso per una mente tattica. Esistono soltanto vantaggio e svantaggio. Non perderò altro tempo con voi su questo argomento. La vostra inettitudine mi ha inoltre convinto che addestrarvi a diventare una Maestra di Mischia sarebbe altrettanto una perdita di tempo. Devo badare ai miei doveri.}{}{}{}{qu 1114 6 }
 {236}{La tua arroganza ti è costata la vita!}{}{5}{}{0}{co, fl  87}
 {237}{Io spacca tua testa! Muori!}{}{-4}{}{0}{co, fl 87}

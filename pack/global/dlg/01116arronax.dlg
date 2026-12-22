@@ -6,7 +6,7 @@
 {6}{K'an Hua mi ha mandato qui per unirmi a voi.}{}{5}{qa1029 1}{920}{qu1029 4 }
 {7}{Io mandato per aiutare te! Da Kun Hu Ha!}{}{-4}{qa1029 1}{920}{qu1029 4 }
 {14}{E:}{}{1}{}{0}{ }
-{15}{Sei il benvenuto a provare. [Estende le braccia, indicando il guscio magico che lo racchiude.] Questo guscio è impermeabile a qualsiasi danno tu possa infliggergli.}{Sei il benvenuto a provare. [Estende le braccia, indicando il guscio magico che lo racchiude.] Questo guscio è impermeabile a qualsiasi danno tu possa infliggergli.}{}{2}{}{lf2 1 }
+{15}{Sei il benvenuto a provare. [Estende le braccia, indicando il guscio magico che lo racchiude.] Questo guscio è impermeabile a qualsiasi danno tu possa infliggergli.}{Sei la benvenuta a provare. [Estende le braccia, indicando il guscio magico che lo racchiude.] Questo guscio è impermeabile a qualsiasi danno tu possa infliggergli.}{}{2}{}{lf2 1 }
 {16}{Questo lo vedremo. Preparati a morire.}{}{5}{}{0}{lf3 1 }
 {17}{Può attendere. Voglio solo che tu sappia che sono qui per fermarti.}{}{5}{}{45}{ }
 {18}{Allora non perderò tempo con le tue sciocchezze. Buona giornata.}{}{5}{}{0}{ }
@@ -58,13 +58,13 @@
 {109}{Dov'era la tua nuova coscienza quando minacciavi la mia vita?}{}{5}{lf5 0, pa -6613, lf6 0}{165}{lf5 1, lf6 1 }
 {110}{Mi scuserai se non credo che tu sia sopraffatto dai sensi di colpa.}{}{5}{lf5 0, lf6 1}{115}{lf5 1 }
 {111}{Dov'era la tua nuova coscienza quando minacciavi la mia vita?}{}{5}{lf6 1}{165}{ }
-{112}{Una visione interessante, giovane. Speriamo che siate tanto chiaroveggente quanto schietto. [Poi, rivolgendosi a voi.] Ora, amico mio. Come stavo dicendo. Ho avuto ben più che un po' di tempo per comprendere l'errore delle mie vie. Due millenni in isolamento tendono a rendere introspettivi, a dir poco...}{Una visione interessante, giovane. Speriamo che siate tanto chiaroveggente quanto schietto. [Poi, rivolgendosi a voi.] Ora, amico mio. Come stavo dicendo. Ho avuto ben più che un po' di tempo per comprendere l'errore delle mie vie. Due millenni in isolamento tendono a rendere introspettivi, a dir poco...}{}{12}{}{ }
+{112}{Una visione interessante, giovane. Speriamo che siate tanto chiaroveggente quanto schietto. [Poi, rivolgendosi a voi.] Ora, amico mio. Come stavo dicendo. Ho avuto ben più che un po' di tempo per comprendere l'errore delle mie vie. Due millenni in isolamento tendono a rendere introspettivi, a dir poco...}{Una visione interessante, giovane. Speriamo che siate tanto chiaroveggente quanto schietto. [Poi, rivolgendosi a voi.] Ora, amica mia. Come stavo dicendo. Ho avuto ben più che un po' di tempo per comprendere l'errore delle mie vie. Due millenni in isolamento tendono a rendere introspettivi, a dir poco...}{}{12}{}{ }
 {113}{Perdonatemi se non credo necessariamente a questo cambiamento d'animo...}{}{5}{}{115}{ }
 {114}{Un bel cambiamento rispetto al giorno in cui mi hai ucciso...}{}{5}{lf5 0}{165}{lf5 1 }
-{115}{Ciò che tu creda o meno non è affar mio, amico mio.}{Ciò che tu creda o meno non è affar mio, amico mio.}{}{13}{}{ }
+{115}{Ciò che tu creda o meno non è affar mio, amico mio.}{Ciò che tu creda o meno non è affar mio, amica mia.}{}{13}{}{ }
 {116}{Uscite dal vostro guscio e sistemiamo la faccenda proprio ora, "amico".}{}{5}{}{125}{ }
 {117}{Se siete così pentito, perché state cercando di tornare per vendicarvi?}{}{5}{}{175}{ }
-{125}{[La sua risata riempie la grande sala.] Sciocco! Pensi che questa sia la mia protezione? Questa è la mia prigione! Sono intrappolato dentro questo guscio da quasi duemila anni!}{[La sua risata riempie la grande sala.] Sciocco! Pensi che questa sia la mia protezione? Questa è la mia prigione! Sono intrappolato dentro questo guscio da quasi duemila anni!}{}{14}{}{lf7 1 }
+{125}{[La sua risata riempie la grande sala.] Sciocco! Pensi che questa sia la mia protezione? Questa è la mia prigione! Sono intrappolato dentro questo guscio da quasi duemila anni!}{[La sua risata riempie la grande sala.] Sciocca! Pensi che questa sia la mia protezione? Questa è la mia prigione! Sono intrappolato dentro questo guscio da quasi duemila anni!}{}{14}{}{lf7 1 }
 {126}{Cosa? È impossibile! Deve trattarsi di qualche sorta di trucco.}{}{5}{}{823}{ }
 {127}{Mi prendi in giro. Cerchi di fregarmi perché non sono furbo.}{}{-4}{}{823}{ }
 {135}{Questo è opera di Kerghan. Quando arrivai qui e realizzai cosa stava diventando, tentai di fermarlo. La nostra battaglia fu intensa, ma breve. Come puoi vedere, non ne sono uscito vincitore.}{Questo è opera di Kerghan. Quando arrivai qui e realizzai cosa stava diventando, tentai di fermarlo. La nostra battaglia fu intensa, ma breve. Come puoi vedere, non ne sono uscito vincitore.}{}{15}{}{lf4 1, ru2119 }
@@ -141,9 +141,9 @@
 {321}{Ha trovato un modo per rigenerarsi per mille anni.}{}{5}{gf2063 1}{330}{ }
 {322}{Non so come fosse ancora vivo, ma ho posto rimedio alla cosa.}{}{5}{gf2063 0}{330}{ }
 {323}{Perché dovrebbe importartene? Ho semplicemente finito ciò che avevi iniziato.}{}{5}{}{360}{ }
-{330}{[Lo shock delle tue parole gli fa affluire il sangue via dal viso.] Era ancora vivo? E tu l'hai ucciso?! [Le sue urla sono assordanti.] Bastardo! Ti scuoierò la pelle dalle ossa e ti donnerò in pasto agli avvoltoi! [Si scaglia violentemente contro le pareti del suo guscio, e realizzi che è intrappolato al suo interno.] Kerghan ti ha mandato qui per torturarmi!}{[Lo shock delle tue parole gli fa affluire il sangue via dal viso.] Era ancora vivo? E tu l'hai ucciso?! [Le sue urla sono assordanti.] Bastardo! Ti scuoierò la pelle dalle ossa e ti donnerò in pasto agli avvoltoi! [Si scaglia violentemente contro le pareti del suo guscio, e realizzi che è intrappolato al suo interno.] Kerghan ti ha mandato qui per torturarmi!}{}{35}{}{ }
+{330}{[Lo shock delle tue parole gli fa affluire il sangue via dal viso.] Era ancora vivo? E tu l'hai ucciso?! [Le sue urla sono assordanti.] Bastardo! Ti scuoierò la pelle dalle ossa e ti donnerò in pasto agli avvoltoi! [Si scaglia violentemente contro le pareti del suo guscio, e realizzi che è intrappolato al suo interno.] Kerghan ti ha mandato qui per torturarmi!}{[Lo shock delle tue parole gli fa affluire il sangue via dal viso.] Era ancora vivo? E tu l'hai ucciso?! [Le sue urla sono assordanti.] Bastarda! Ti scuoierò la pelle dalle ossa e ti donnerò in pasto agli avvoltoi! [Si scaglia violentemente contro le pareti del suo guscio, e realizzi che è intrappolato al suo interno.] Kerghan ti ha mandato qui per torturarmi!}{}{35}{}{ }
 {331}{Kerghan vi ha intrappolato lì dentro?}{}{5}{}{340}{ }
-{340}{[Le sue parole escono concitate, senza fiato. Si è sfinito nei suoi tentativi di rompere il guscio nel tentativo di strapparti la vita.] Di' a Kerghan che è morto. Sei morto, @pcname@.}{[Le sue parole escono concitate, senza fiato. Si è sfinito nei suoi tentativi di rompere il guscio nel tentativo di strapparti la vita.] Di' a Kerghan che è morto. Sei morto, @pcname@.}{}{36}{}{gf2067 1 }
+{340}{[Le sue parole escono concitate, senza fiato. Si è sfinito nei suoi tentativi di rompere il guscio nel tentativo di strapparti la vita.] Di' a Kerghan che è morto. Sei morto, @pcname@.}{[Le sue parole escono concitate, senza fiato. Si è sfinito nei suoi tentativi di rompere il guscio nel tentativo di strapparti la vita.] Di' a Kerghan che è morto. Sei morta, @pcname@.}{}{36}{}{gf2067 1 }
 {341}{Quando ti ha intrappolato Kerghan? Dopo che hai fatto bandire il Clan della Montagna Nera?}{}{5}{}{350}{ }
 {350}{[Ti dà le spalle. È ovvio che non ti parlerà più.]}{[Ti dà le spalle. È ovvio che non ti parlerà più.]}{}{37}{}{ }
 {351}{Suppongo che andrò a cercare Kerghan, allora.}{}{5}{}{0}{ }
@@ -156,7 +156,7 @@
 {376}{La sua delusione nei vostri confronti era comprensibile, non credete?}{}{5}{}{95}{ }
 {377}{Non ditemi che vi sentite in colpa per le vostre azioni?}{}{5}{}{105}{ }
 {378}{Stavo scherzando, in tutta sincerità. L'ho ucciso con le mie mani.}{}{5}{gf2061 1}{320}{ }
-{380}{[La sua risata riempie la grande sala.] Sciocco! Pensi che questa sia la mia protezione? Questa è la mia prigione! Sono intrappolato dentro questo guscio da quasi duemila anni! Se fossi in grado di liberarmi da questa trappola, tu saresti già morto.}{[La sua risata riempie la grande sala.] Sciocco! Pensi che questa sia la mia protezione? Questa è la mia prigione! Sono intrappolato dentro questo guscio da quasi duemila anni! Se fossi in grado di liberarmi da questa trappola, tu saresti già morto.}{}{41}{}{ }
+{380}{[La sua risata riempie la grande sala.] Sciocco! Pensi che questa sia la mia protezione? Questa è la mia prigione! Sono intrappolato dentro questo guscio da quasi duemila anni! Se fossi in grado di liberarmi da questa trappola, tu saresti già morto.}{[La sua risata riempie la grande sala.] Sciocca! Pensi che questa sia la mia protezione? Questa è la mia prigione! Sono intrappolato dentro questo guscio da quasi duemila anni! Se fossi in grado di liberarmi da questa trappola, tu saresti già morta.}{}{41}{}{ }
 {381}{Vi schiaccerei proprio come ho fatto con il vostro patetico padre.}{}{5}{}{330}{ }
 {385}{Non lo so. C'è un portale nella stanza dietro di me, forse potete usarlo per viaggiare verso le altre zone del Vuoto...}{Non lo so. C'è un portale nella stanza dietro di me, forse potete usarlo per viaggiare verso le altre zone del Vuoto...}{}{42}{}{ }
 {386}{Ci sono ancora cose a cui mi occorrono risposte.}{}{5}{}{290}{lf10 1 }
@@ -389,7 +389,7 @@
 {784}{Vuole tornare a viaggiare con me?}{}{1}{wa 1}{0}{uw1 854}
 {785}{Penso che sia giunto il momento di porre fine alla nostra collaborazione.}{}{1}{wa 0}{0}{lf19 1, lv, fl  800}
 {786}{[Indietro]}{}{1}{}{770}{ }
-{790}{È piuttosto ovvio, stolto ottenebrato. Per cosa sei qui?}{È piuttosto ovvio, stolto ottenebrato. Per cosa sei qui?}{}{91}{}{ }
+{790}{È piuttosto ovvio, stolto ottenebrato. Per cosa sei qui?}{È piuttosto ovvio, stolta ottenebrata. Per cosa sei qui?}{}{91}{}{ }
 {791}{Fermarti?}{}{-4}{}{45}{ }
 {792}{Perché cerchi di ammazzarmi?}{}{-4}{}{720}{ }
 {793}{Io uccide te.}{}{-4}{}{15}{ }
@@ -402,7 +402,7 @@
 {812}{K:}{}{1}{}{626}{ }
 {813}{[Impartisci istruzioni.]}{}{1}{}{780}{ }
 {814}{E:}{}{1}{}{0}{ }
-{815}{Sei così sicuro di te! Deve essere confortante essere privi di dubbi.}{Sei così sicuro di te! Deve essere confortante essere privi di dubbi.}{}{96}{}{ }
+{815}{Sei così sicuro di te! Deve essere confortante essere privi di dubbi.}{Sei così sicura di te! Deve essere confortante essere privi di dubbi.}{}{96}{}{ }
 {816}{Non resto certo con le mani in mano a compiangere il mio destino, se è questo che intendete.}{}{5}{}{818}{ }
 {818}{Non ho avuto modo di fare molto altro... il destino sembra giocare in modo sleale con alcuni di noi, non trovate?}{Non ho avuto modo di fare molto altro... il destino sembra giocare in modo sleale con alcuni di noi, non trovate?}{}{97}{}{ }
 {819}{Sei qui a causa delle tue azioni, non per qualche crudele scherzo del destino.}{}{5}{}{85}{ }
@@ -443,7 +443,7 @@
 {887}{Che facciamo adesso?}{}{5}{}{650}{ }
 {888}{Morte certa? Non è che mi stiano così simpatici questi.}{}{-4}{}{880}{ }
 {889}{Che fare ora?}{}{-4}{}{650}{ }
-{900}{E quale sarebbe, mio ottuso amico?}{E quale sarebbe, mio ottuso amico?}{}{109}{}{ }
+{900}{E quale sarebbe, mio ottuso amico?}{E quale sarebbe, mia ottusa amica?}{}{109}{}{ }
 {901}{Sei troppo vicino. Allontanati.}{}{1}{wa 0}{0}{so }
 {902}{Sei troppo lontano. Avvicinati.}{}{1}{wa 0}{0}{sc }
 {903}{Tu. Aspetta. Qui.}{}{1}{wa 0}{805}{wa }
@@ -458,7 +458,7 @@
 {930}{Beh, se devo "esigere la mia vendetta su Arcanum" devo prima essere liberato da questo guscio, non trovi?}{Beh, se devo "esigere la mia vendetta su Arcanum" devo prima essere liberato da questo guscio, non trovi?}{}{112}{}{ }
 {931}{Liberato? Di cosa stai parlando?}{}{5}{}{940}{ }
 {932}{Urgh?!}{}{-4}{}{940}{ }
-{940}{Questo guscio, sciocco. Sono intrappolato qui da poco dopo il mio arrivo in questo vuoto dimenticato dagli dèi.}{Questo guscio, sciocco. Sono intrappolato qui da poco dopo il mio arrivo in questo vuoto dimenticato dagli dèi.}{}{113}{}{ }
+{940}{Questo guscio, sciocco. Sono intrappolato qui da poco dopo il mio arrivo in questo vuoto dimenticato dagli dèi.}{Questo guscio, sciocca. Sono intrappolato qui da poco dopo il mio arrivo in questo vuoto dimenticato dagli dèi.}{}{113}{}{ }
 {941}{Intrappolato? Da chi?}{}{5}{}{135}{ }
 {942}{Chi ti avrebbe mai intrappolato? Tu grande cattivo potente...}{}{-4}{}{135}{ }
 {950}{Se è così che desiderate morire, suppongo sia una vostra scelta.}{Se è così che desiderate morire, suppongo sia una vostra scelta.}{}{114}{}{ }
@@ -473,7 +473,7 @@
 {980}{Mi hai liberato dalla mia prigione. [Vede che non comprendi.] Kerghan mi ha intrappolato in questo guscio poco dopo il mio arrivo qui.}{Mi hai liberato dalla mia prigione. [Vede che non comprendi.] Kerghan mi ha intrappolato in questo guscio poco dopo il mio arrivo qui.}{}{116}{}{ }
 {981}{Che mi dici della tua vendetta su Arcanum?}{}{5}{}{990}{ }
 {982}{Che mi dici della tua vendetta su Arcanuminum?}{}{-4}{}{990}{ }
-{990}{Vendetta? Non credo proprio, amico mio. Ho avuto duemila anni in cui i miei gravi errori di giudizio si sono ripetuti nella mia mente. Si tende a sviluppare un minimo di coscienza in tutto questo tempo.}{Vendetta? Non credo proprio, amico mio. Ho avuto duemila anni in cui i miei gravi errori di giudizio si sono ripetuti nella mia mente. Si tende a sviluppare un minimo di coscienza in tutto questo tempo.}{}{117}{}{ }
+{990}{Vendetta? Non credo proprio, amico mio. Ho avuto duemila anni in cui i miei gravi errori di giudizio si sono ripetuti nella mia mente. Si tende a sviluppare un minimo di coscienza in tutto questo tempo.}{Vendetta? Non credo proprio, amica mia. Ho avuto duemila anni in cui i miei gravi errori di giudizio si sono ripetuti nella mia mente. Si tende a sviluppare un minimo di coscienza in tutto questo tempo.}{}{117}{}{ }
 {991}{Quindi non sei tu dietro a tutto quanto? [Raccontagli la tua storia.]}{}{5}{}{1000}{ }
 {992}{Quindi non sei tu il tizio che dovrei incontrare? [Raccontagli la tua storia.]}{}{-4}{}{1000}{ }
 {1000}{Sembra che questi elfi oscuri che avete menzionato si siano modellati sulla filosofia traviata della mia giovinezza. A quanto pare, si stanno rivelando potenti alleati nella sua impresa per tornare ad Arcanum. Dubito che sarebbero disposti ad aiutare Kerghan il Terribile a tornare per compiere la sua vendetta.}{Sembra che questi elfi oscuri che avete menzionato si siano modellati sulla filosofia traviata della mia giovinezza. A quanto pare, si stanno rivelando potenti alleati nella sua impresa per tornare ad Arcanum. Dubito che sarebbero disposti ad aiutare Kerghan il Terribile a tornare per compiere la sua vendetta.}{}{24}{}{ss22 }

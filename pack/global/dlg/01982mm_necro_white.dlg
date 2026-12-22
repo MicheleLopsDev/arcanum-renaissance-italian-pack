@@ -71,7 +71,7 @@
 {75}{Grazie, signore. Potreste spiegarmi meglio la Necromanzia Bianca?}{}{5}{lf2 0}{57}{}
 {76}{Grazie, Maestro Gavin.}{}{5}{}{0}{}
 {77}{E:}{}{1}{}{0}{}
-{78}{Sono lieto di vedere che padroneggiate tutti gli incantesimi di Necromanzia Bianca. Mi congratulo con voi per un simile traguardo. Il vostro potere come guaritore deve essere molto richiesto. Se posso chiedere, avete trovato difficile imparare l'incantesimo Resurrezione?}{Sono lieto di vedere che padroneggiate tutti gli incantesimi di Necromanzia Bianca. Mi congratulo con voi per un simile traguardo. Il vostro potere come guaritore deve essere molto richiesto. Se posso chiedere, avete trovato difficile imparare l'incantesimo Resurrezione?}{}{}{}{lf5 1}
+{78}{Sono lieto di vedere che padroneggiate tutti gli incantesimi di Necromanzia Bianca. Mi congratulo con voi per un simile traguardo. Il vostro potere come guaritore deve essere molto richiesto. Se posso chiedere, avete trovato difficile imparare l'incantesimo Resurrezione?}{Sono lieto di vedere che padroneggiate tutti gli incantesimi di Necromanzia Bianca. Mi congratulo con voi per un simile traguardo. Il vostro potere come guaritrice deve essere molto richiesta. Se posso chiedere, avete trovato difficile imparare l'incantesimo Resurrezione?}{}{}{}{lf5 1}
 {79}{È stato naturale per me, signore.}{}{5}{gf2411 0, ma 30}{95}{}
 {80}{Ci è voluto un po' di tempo, ma ne è valsa la pena.}{}{5}{gf2411 0, ma 30}{95}{}
 {81}{Estremamente difficile, signore. Tuttavia, credo che i miei sforzi siano stati ripagati.}{}{5}{gf2411 0, ma 30}{95}{}
@@ -88,7 +88,7 @@
 {92}{Signore, col tempo la tecnologia diventerà la via principale, ne sono convinto.}{}{5}{}{46}{re-5}
 {93}{Sto lavorando per migliorare le mie capacità magiche, signore.}{}{5}{}{46}{re+5}
 {94}{E:}{}{1}{}{0}{}
-{95}{Vedo che la vostra magia è forte, @pcname@... Mi chiedo se potreste essere interessato a diventare un Maestro di Necromanzia Bianca.}{Vedo che la vostra magia è forte, @pcname@... Mi chiedo se potreste essere interessato a diventare un Maestro di Necromanzia Bianca.}{}{}{}{lf6 1}
+{95}{Vedo che la vostra magia è forte, @pcname@... Mi chiedo se potreste essere interessato a diventare un Maestro di Necromanzia Bianca.}{Vedo che la vostra magia è forte, @pcname@... Mi chiedo se potreste essere interessata a diventare un Maestro di Necromanzia Bianca.}{}{}{}{lf6 1}
 {96}{Un Maestro? Cosa comporta il raggiungimento di un tale titolo?}{}{5}{}{101}{}
 {97}{Cosa devo fare?}{}{5}{}{101}{}
 {98}{Non mi sento pronto, Maestro Gavin.}{}{5}{}{46}{}
@@ -104,7 +104,7 @@
 {108}{Ci devo pensare, signore.}{}{5}{}{46}{}
 {109}{No, grazie, signore.}{}{5}{}{46}{}
 {110}{E:}{}{1}{}{0}{}
-{111}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2844, lf7 1, gf2411 1}
+{111}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronto ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{Una scelta eccellente. Ecco. [Si sfila il medaglione dal collo.] Prendi questo medaglione. Quando sarai pronta ad affrontare la tua prova, indossalo e procedi sul portale situato al centro di questa sala. Questo darà inizio alla tua prova. Ti auguro il meglio, @pcname@.}{}{}{}{in-2844, lf7 1, gf2411 1}
 {112}{Mille grazie, Maestro Gavin.}{}{5}{}{0}{}
 {113}{A:}{}{5}{}{0}{}
 {114}{E:}{}{5}{}{0}{}

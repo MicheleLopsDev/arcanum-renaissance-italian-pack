@@ -18,7 +18,7 @@
 {21}{Ti prego. Sono MOLTO dispiaciuto. Non possiamo trovare un accordo migliore?}{}{5}{}{12}{re +10}
 {22}{E:}{}{5}{}{0}{}
 {24}{Cosa? Non mi farò minacciare a casa mia! Difenditi!}{Cosa? Non mi farò minacciare a casa mia! Difenditi!}{}{}{}{}
-{26}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. Mi hai preso in un momento poco opportuno, amico. Forse potremmo parlare più tardi...}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. Mi hai preso in un momento poco opportuno, amico. Forse potremmo parlare più tardi...}{}{}{}{}
+{26}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. Mi hai preso in un momento poco opportuno, amico. Forse potremmo parlare più tardi...}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. Mi hai preso in un momento poco opportuno, amica. Forse potremmo parlare più tardi...}{}{}{}{}
 {27}{È un piacere conoscerti. Posso esserti d'aiuto?}{}{5}{}{36}{}
 {28}{Uh... Salve! Ti serve aiuto, Jingle?}{}{-4}{}{36}{}
 {30}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. È sempre un piacere vedere un compagno halfling da queste parti, ma temo che tu mi abbia preso in un momento poco opportuno, fratello. Forse potremmo parlare più tardi...}{Sono Jongle Dunne, dotto mago e alchimista. Se hai un problema di natura magica a Tristi Colline, sono la persona giusta a cui rivolgerti. È sempre un piacere vedere una compagna halfling da queste parti, ma temo che tu mi abbia preso in un momento poco opportuno, sorella. Forse potremmo parlare più tardi...}{}{}{}{}
@@ -89,7 +89,7 @@
 {126}{E quell'ingrediente sarebbe?}{}{5}{}{128}{}
 {128}{Ah... mi spiace davvero, ma temo siano affari miei. Purtroppo non ne ho accesso qui a Tristi Colline, e l'unico uomo che lo vende si trova a Dernholm, a est. Ecco, ve lo segno sulla mappa. [Lo fa.] L'uomo si chiama Charles Dolan e possiede un negozio a Dernholm.}{Ah... mi spiace davvero, ma temo siano affari miei. Purtroppo non ne ho accesso qui a Tristi Colline, e l'unico uomo che lo vende si trova a Dernholm, a est. Ecco, ve lo segno sulla mappa. [Lo fa.] L'uomo si chiama Charles Dolan e possiede un negozio a Dernholm.}{}{}{}{mm 5}
 {129}{Cosa devo fare?}{}{5}{}{132}{}
-{132}{Devi solo parlare con Mr. Dolan e dirgli che sei venuto a ritirare un pacco per Jongle Dunne. Avviserò prima lui per fargli sapere che ti aspetta. Per i tuoi servigi ti pagherò 70 monete d'oro. Che ne dici?}{Devi solo parlare con Mr. Dolan e dirgli che sei venuto a ritirare un pacco per Jongle Dunne. Avviserò prima lui per fargli sapere che ti aspetta. Per i tuoi servigi ti pagherò 70 monete d'oro. Che ne dici?}{}{}{}{qu1058 1}
+{132}{Devi solo parlare con Mr. Dolan e dirgli che sei venuto a ritirare un pacco per Jongle Dunne. Avviserò prima lui per fargli sapere che ti aspetta. Per i tuoi servigi ti pagherò 70 monete d'oro. Che ne dici?}{Devi solo parlare con Mr. Dolan e dirgli che sei venuta a ritirare un pacco per Jongle Dunne. Avviserò prima lui per fargli sapere che ti aspetta. Per i tuoi servigi ti pagherò 70 monete d'oro. Che ne dici?}{}{}{}{qu1058 1}
 {133}{Mi sembra ottimo. Lo farò.}{}{5}{}{136}{qu1058 2}
 {134}{Forse. Tornerò più tardi.}{}{5}{}{0}{}
 {136}{Splendido! Telegraferò a Mr. Dolan per dirgli di aspettarti... e ci vedremo al tuo ritorno.}{Splendido! Telegraferò a Mr. Dolan per dirgli di aspettarti... e ci vedremo al tuo ritorno.}{}{}{}{}
@@ -108,13 +108,13 @@
 {154}{Io già spaccato motore!}{}{-4}{gf1017 1}{158}{qu1034 2}
 {155}{Uh... no. Me ne vado ora.}{}{-4}{}{0}{}
 {156}{Splendido! Torna quando avrai fatto!}{Splendido! Torna quando avrai fatto!}{}{}{}{}
-{158}{Molto bene, mio ottuso amico! Ecco la tua pozione. Grazie mille per il tuo aiuto...}{Molto bene, mio ottuso amico! Ecco la tua pozione. Grazie mille per il tuo aiuto...}{}{}{}{in -3601, qu1034 4, lf3 1}
+{158}{Molto bene, mio ottuso amico! Ecco la tua pozione. Grazie mille per il tuo aiuto...}{Molto bene, mia ottusa amica! Ecco la tua pozione. Grazie mille per il tuo aiuto...}{}{}{}{in -3601, qu1034 4, lf3 1}
 {159}{Ciao-ciao, Jingle!}{}{-4}{}{0}{}
 {161}{Tu! Hai la faccia tosta di tornare qui dopo quello che hai detto a quel vile conestabile! Faresti meglio ad andartene prima che sia costretto a scatenare i miei considerevoli poteri!}{Tu! Hai la faccia tosta di tornare qui dopo quello che hai detto a quel vile conestabile! Faresti meglio ad andartene prima che sia costretto a scatenare i miei considerevoli poteri!}{}{}{}{qu1034 6}
 {162}{Mi dispiace, Jongle. Non avevo altra scelta se non quella di agire nobilmente in questa faccenda...}{}{5}{}{}{lf4 1, fl 166}
 {163}{Non m'importa davvero quel che pensate, Jongle...}{}{5}{}{}{lf4 1, fl 166}
 {164}{Se mi parli di nuovo in quel modo, sei un uomo morto...}{}{5}{}{}{co, fl 24}
-{166}{Non voglio più ascoltarti, traditore! Vattene da casa mia!}{Non voglio più ascoltarti, traditore! Vattene da casa mia!}{}{}{}{}
-{170}{[I suoi occhi si stringono. È evidentemente molto arrabbiato con te.] Mi risulta che tu sia andato ad aiutare il conestabile a riparare il suo motore a vapore. Temo che io e te non abbiamo più nulla da dirci, amico. Buona giornata.}{[I suoi occhi si stringono. È evidentemente molto arrabbiato con te.] Mi risulta che tu sia andato ad aiutare il conestabile a riparare il suo motore a vapore. Temo che io e te non abbiamo più nulla da dirci, amico. Buona giornata.}{}{}{}{lf6 1, qu1058 6, qu1034 6 }
+{166}{Non voglio più ascoltarti, traditore! Vattene da casa mia!}{Non voglio più ascoltarti, traditrice! Vattene da casa mia!}{}{}{}{}
+{170}{[I suoi occhi si stringono. È evidentemente molto arrabbiato con te.] Mi risulta che tu sia andato ad aiutare il conestabile a riparare il suo motore a vapore. Temo che io e te non abbiamo più nulla da dirci, amico. Buona giornata.}{[I suoi occhi si stringono. È evidentemente molto arrabbiato con te.] Mi risulta che tu sia andata ad aiutare il conestabile a riparare il suo motore a vapore. Temo che io e te non abbiamo più nulla da dirci, amica. Buona giornata.}{}{}{}{lf6 1, qu1058 6, qu1034 6 }
 {171}{E:}{}{1}{}{0}{}
 {175}{Preferirei che mi lasciassi in pace.}{Preferirei che mi lasciassi in pace.}{}{}{}{}

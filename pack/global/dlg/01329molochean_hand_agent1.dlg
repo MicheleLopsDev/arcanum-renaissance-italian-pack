@@ -81,10 +81,10 @@
 {101}{Grazie. [Riacquista la calma quasi all'istante.] Immagino che si fermerà qui a Tristi Colline? Sono certo che ci incontreremo di nuovo...}{Grazie. [Riacquista la calma quasi all'istante.] Immagino che si fermerà qui a Tristi Colline? Sono certo che ci incontreremo di nuovo...}{}{}{}{}
 {102}{Forse. Ti auguro una buona giornata...}{}{5}{}{0}{lf2 1, gf2132 1}
 {103}{Ehm, forse. Ciao-ciao.}{}{-4}{}{0}{lf2 1, gf2132 1}
-{106}{[Fa un altro passo verso di te, poi torna indietro, come se ci ripensasse.] Va bene, forestiero. A modo tuo. Stai facendo un grosso errore. Avrò quell'anello in un modo o nell'altro...}{[Fa un altro passo verso di te, poi torna indietro, come se ci ripensasse.] Va bene, forestiero. A modo tuo. Stai facendo un grosso errore. Avrò quell'anello in un modo o nell'altro...}{}{}{}{}
+{106}{[Fa un altro passo verso di te, poi torna indietro, come se ci ripensasse.] Va bene, forestiero. A modo tuo. Stai facendo un grosso errore. Avrò quell'anello in un modo o nell'altro...}{[Fa un altro passo verso di te, poi torna indietro, come se ci ripensasse.] Va bene, forestiera. A modo tuo. Stai facendo un grosso errore. Avrò quell'anello in un modo o nell'altro...}{}{}{}{}
 {107}{Forse. Le auguro buona giornata.}{}{5}{}{0}{lf2 1, gf2132 1}
 {108}{E:}{}{-4}{}{0}{lf2 1, gf2132 1}
-{111}{[Lo gnomo ti guarda per un momento, sembrando considerare le tue parole. Poi sorride, tristemente.] Beh, grazie forestiero. Mi dispiace, come hai detto che ti chiami...?}{[Lo gnomo ti guarda per un momento, sembrando considerare le tue parole. Poi sorride, tristemente.] Beh, grazie forestiero. Mi dispiace, come hai detto che ti chiami...?}{}{}{}{}
+{111}{[Lo gnomo ti guarda per un momento, sembrando considerare le tue parole. Poi sorride, tristemente.] Beh, grazie forestiero. Mi dispiace, come hai detto che ti chiami...?}{[Lo gnomo ti guarda per un momento, sembrando considerare le tue parole. Poi sorride, tristemente.] Beh, grazie forestiera. Mi dispiace, come hai detto che ti chiami...?}{}{}{}{}
 {112}{Non l'ho detto, gnomo.}{}{5}{}{}{lf2 1, gf2132 1, re -5, fl 116}
 {113}{Mi scusi... mi chiamo @PCNAME@.}{}{5}{}{119}{re +5}
 {114}{Io chiamare @PCNAME@!}{}{-4}{}{119}{re +5}

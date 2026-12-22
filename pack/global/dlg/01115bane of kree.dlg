@@ -1,8 +1,8 @@
 {1}{G: 1 10, 2 10, 3 10, 5 10, 6 10, 7 2, 8 2, 9 2}{G: 1 10, 2 10, 3 10, 5 10, 6 10, 7 2, 8 2, 9 2}{}{}{}{ }
-{2}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo.}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo.}{}{}{}{ }
+{2}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo.}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Una nuova arrivata, eh? Hai ancora addosso l'odore del mondo.}{}{}{}{ }
 {3}{W:}{}{1}{}{20}{ }
 {4}{E:}{}{1}{}{0}{ }
-{10}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo, utilizzatore di magia. Sei venuto a sfidarmi?}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo, utilizzatore di magia. Sei venuto a sfidarmi?}{}{}{}{ }
+{10}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo, utilizzatore di magia. Sei venuto a sfidarmi?}{[Quest'uomo ha l'aspetto di un fiero guerriero. Il suo corpo massiccio è coperto di cicatrici e tatuaggi. Anusa l'aria mentre ti avvicini.] Un nuovo arrivato, eh? Hai ancora addosso l'odore del mondo, utilizzatore di magia. Sei venuta a sfidarmi?}{}{}{}{ }
 {11}{No. Chi sei?}{}{5}{}{20}{ }
 {12}{No. Tu chi essere?}{}{-4}{}{20}{ }
 {13}{Sì. Sono qui per scuoiarti e usare la tua pelle come trofeo.}{}{5}{}{0}{fl 229 ,co}
@@ -43,7 +43,7 @@
 {62}{L'ho distrutta.}{}{5}{qu1056 4, ni2007}{0}{fl 430 ,co}
 {63}{Ho bisogno di aiuto per uccidere Arronax.}{}{5}{gf2060 0, pa-6436}{120}{ }
 {64}{Ho bisogno di aiuto per uccidere Kerghan.}{}{5}{gf2060 1}{161}{ }
-{70}{[ ghigna.] Cosa potrebbe volere da me uno come te?}{[ ghigna.] Cosa potrebbe volere da me uno come te?}{}{}{}{ }
+{70}{[ ghigna.] Cosa potrebbe volere da me uno come te?}{[ ghigna.] Cosa potrebbe volere da me una come te?}{}{}{}{ }
 {71}{Ho bisogno di aiuto per uccidere Arronax.}{}{5}{gf2060 0, pa-6436}{120}{ }
 {72}{Ho bisogno di aiuto per uccidere Kerghan.}{}{5}{gf2060 1}{161}{ }
 {73}{Io deve ammazzare Ronax.}{}{-4}{gf2060 0, pa-6436}{120}{ }
@@ -75,7 +75,7 @@
 {114}{No. Tu sei tizio cattivo che fa male alla gente.}{}{-4}{}{0}{fl 431 ,co}
 {115}{Non credo di potermi fidare di te. Per ora la terrò io.}{}{5}{sk2 -17}{440}{ }
 {119}{È troppo tempo che non impugno il flagello! Grida di voler essere nutrito con il sangue dei miei nemici! Tu potresti avere l'onore di essere il primo a sentirne il morso!}{È troppo tempo che non impugno il flagello! Grida di voler essere nutrito con il sangue dei miei nemici! Tu potresti avere l'onore di essere il primo a sentirne il morso!}{}{}{}{ }
-{120}{Ahhh... la battaglia! È passato fin troppo tempo dall'ultima volta che ho affrontato un avversario degno! Dimmi, questo... Arronax è un nemico degno?}{Ahhh... la battaglia! È passato fin troppo tempo dall'ultima volta che ho affrontato un avversario degno! Dimmi, questo... Arronax è un nemico degno?}{}{}{}{ }
+{120}{Ahhh... la battaglia! È passato fin troppo tempo dall'ultima volta che ho affrontato un avversario degno! Dimmi, questo... Arronax è un nemico degno?}{Ahhh... la battaglia! È passato fin troppo tempo dall'ultima volta che ho affrontato un'avversaria degna! Dimmi, questo... Arronax è un nemico degno?}{}{}{}{ }
 {121}{È uno dei maghi più potenti che Arcanum abbia mai visto.}{}{5}{}{125}{ }
 {122}{Lui grosso cattivo uomo magia.}{}{-4}{}{125}{ }
 {125}{Sarebbe un giorno glorioso se potessi affilare ancora la mia lama su un utilizzatore di magia...}{Sarebbe un giorno glorioso se potessi affilare ancora la mia lama su un utilizzatore di magia...}{}{}{}{ }
@@ -108,7 +108,7 @@
 {191}{Lo farò! Berremo il sangue di questo Kerghan nella vittoria, eh?}{Lo farò! Berremo il sangue di questo Kerghan nella vittoria, eh?}{}{}{}{ }
 {192}{Ehm... sembra fantastico. Andiamo.}{}{5}{}{0}{ }
 {193}{Va bene!}{}{-4}{}{0}{ }
-{200}{Ah! Un utilizzatore di magia con dello spirito! Questa sì che è una cosa rara! Potrei persino cominciare ad apprezzarti, mago!}{Ah! Un utilizzatore di magia con dello spirito! Questa sì che è una cosa rara! Potrei persino cominciare ad apprezzarti, mago!}{}{}{}{ }
+{200}{Ah! Un utilizzatore di magia con dello spirito! Questa sì che è una cosa rara! Potrei persino cominciare ad apprezzarti, mago!}{Ah! Un'utilizzatrice di magia con dello spirito! Questa sì che è una cosa rara! Potrei persino cominciare ad apprezzarti, maga!}{}{}{}{ }
 {201}{Allora ti unirai a me, dunque?}{}{5}{}{260}{ }
 {210}{Ah! Vedo che sei un grande stratega militare, vero? Un attacco frontale potrebbe funzionare, ma il prezzo sarebbe alto senza qualcosa che faccia pendere l'ago della bilancia a nostro favore. [Fa una pausa e abbassa la voce.] So dell'esistenza di un'arma, qui. Nel mio vagare per questa terra maledetta, sono venuto a conoscenza di un'arma straordinaria che potrebbe essere usata in uno scontro contro un potente mago.}{Ah! Vedo che sei un grande stratega militare, vero? Un attacco frontale potrebbe funzionare, ma il prezzo sarebbe alto senza qualcosa che faccia pendere l'ago della bilancia a nostro favore. [Fa una pausa e abbassa la voce.] So dell'esistenza di un'arma, qui. Nel mio vagare per questa terra maledetta, sono venuto a conoscenza di un'arma straordinaria che potrebbe essere usata in uno scontro contro un potente mago.}{}{}{}{ }
 {211}{Cos'è quest'arma?}{}{5}{}{220}{ }
@@ -174,7 +174,7 @@
 {312}{Non hai capito. Ti sventrerò.}{}{5}{}{0}{fl 229 ,co}
 {313}{Bene. [Gli dai l'arma.]}{}{-4}{}{141}{in2008, jo 0 300}
 {314}{No! Ti ammazzo!}{}{-4}{}{0}{fl 229 ,co}
-{320}{Che c'è adesso, contadino?}{Che c'è adesso, contadino?}{}{}{}{ }
+{320}{Che c'è adesso, contadino?}{Che c'è adesso, contadina?}{}{}{}{ }
 {321}{Torno a chiederti di unirti di nuovo a me.}{}{5}{lf2 1}{330}{ }
 {322}{Volevo parlarti di quell'arma che hai menzionato.}{}{5}{lf3 1, lf2 0}{400}{ }
 {323}{Torno a chiederti di unirti di nuovo a me.}{}{5}{lf4 1, lf2 0}{370}{ }
@@ -223,12 +223,12 @@
 {412}{Sono abbastanza forte da infliggerti un dolore atroce, miserabile!}{}{5}{}{0}{fl 229 ,co}
 {419}{Grazie per l'informazione. Buona giornata.}{}{5}{}{0}{ }
 {430}{Nooooo! Non il mio amato flagello!! Muori, verme!}{Nooooo! Non il mio amato flagello!! Muori, verme!}{}{}{}{ }
-{431}{La strapperò dalle tue avide mani, stolto!!!!}{La strapperò dalle tue avide mani, stolto!!!!}{}{}{}{ }
-{432}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{}{}{}{lf5 1 }
+{431}{La strapperò dalle tue avide mani, stolto!!!!}{La strapperò dalle tue avide mani, stolta!!!!}{}{}{}{ }
+{432}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a una guerriera come te.}{}{}{}{lf5 1 }
 {433}{Saggia decisione. Ora, mi aiuterai ad uccidere Arronax?}{}{5}{gf2060 0, pa-6436}{120}{ }
 {434}{Saggia decisione. Ora, mi aiuterai ad uccidere Kerghan?}{}{5}{gf2060 1}{161}{ }
 {435}{Sei abbastanza stolto da farmi sapere cosa pensavi. Muori, stolto!}{}{5}{}{0}{ }
-{440}{Non sei affatto un avversario formidabile per me. Dammi il flagello o muori!}{Non sei affatto un avversario formidabile per me. Dammi il flagello o muori!}{}{}{}{ }
+{440}{Non sei affatto un avversario formidabile per me. Dammi il flagello o muori!}{Non sei affatto un'avversaria formidabile per me. Dammi il flagello o muori!}{}{}{}{ }
 {441}{D'accordo, eccolo qui.}{}{5}{}{0}{in2007, fl 119 ,co}
 {442}{La penserai diversamente con il flagello conficcato nelle viscere!}{}{5}{}{0}{fl 431 ,co}
 {450}{Dammi l'arma! Un'arma simile esige di essere impugnata da un guerriero del mio potere!}{Dammi l'arma! Un'arma simile esige di essere impugnata da un guerriero del mio potere!}{}{}{}{ }
@@ -241,13 +241,13 @@
 {457}{Va bene.}{}{-4}{}{480}{in2008 }
 {458}{N:}{}{-4}{sk2 -17}{475}{ }
 {459}{Io stufo di te. Tu muore ora.}{}{-4}{}{0}{fl 229 ,co}
-{460}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{}{}{}{lf5 1 }
+{460}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a un guerriero come te.}{[Ti guarda con circospezione.] Non sono così stolto da provare a sottrarlo a una guerriera come te.}{}{}{}{lf5 1 }
 {461}{Sei più saggio di quanto sembri. Lasciamo questo posto, adesso.}{}{5}{}{0}{ }
 {462}{Tu non sei stupido. Andiamo.}{}{-4}{}{0}{ }
 {470}{[L'odio brucia nei suoi occhi.] Sia così.}{[L'odio brucia nei suoi occhi.] Sia così.}{}{}{}{ }
 {471}{Partiamo.}{}{5}{}{0}{ }
 {472}{Ne ho abbastanza della tua petulanza, sembri una ragazzina.}{}{5}{}{0}{fl 229 ,co}
-{475}{Non sei affatto un avversario formidabile per me. Dammi l'arma o muori!}{Non sei affatto un avversario formidabile per me. Dammi l'arma o muori!}{}{}{}{ }
+{475}{Non sei affatto un avversario formidabile per me. Dammi l'arma o muori!}{Non sei affatto un'avversaria formidabile per me. Dammi l'arma o muori!}{}{}{}{ }
 {476}{D'accordo, eccolo qui.}{}{5}{}{480}{in2008 }
 {477}{La penserai diversamente con la lama conficcata nelle viscere!}{}{5}{}{0}{fl 229 ,co}
 {478}{Va bene.}{}{-4}{}{480}{in2008 }

@@ -186,12 +186,12 @@
 {343}{Il Dr. Fenwick ha detto che era un coniglio, e che il gigante stesso è una bufala.}{}{5}{ gf1054 1, lf9 0}{301}{lf9 1 }
 {344}{Hai l'aria di chi sta per morire!}{}{5}{}{0}{fl 330, co}
 {345}{E:}{}{5}{}{0}{ }
-{346}{Credo di essermi spiegato, signore. A meno che non siate sordo oltre che rimbambito.}{Credo di essermi spiegato, signore. A meno che non siate sordo oltre che rimbambito.}{}{}{}{ }
+{346}{Credo di essermi spiegato, signore. A meno che non siate sordo oltre che rimbambito.}{Credo di essermi spiegato, signora. A meno che non siate sorda oltre che rimbambita.}{}{}{}{ }
 {347}{Nessuna delle due, anche se sono pronto a rimbambirvi io, sciocco.}{}{5}{sk2 8}{313}{re45 }
 {348}{Perdonate la mia impertinenza. Devo farvi qualche domanda.}{}{5}{}{326}{re41 }
 {349}{Nessuna delle due, anche se sono pronto a rimbambirvi io, sciocco.}{}{5}{sk2 -7}{0}{fl 330, co}
 {350}{E:}{}{5}{}{0}{ }
-{351}{Oh, capisco, un idiota. Che triste. Beh, io sono Sci - en - ziato. Io cerca Gigante di Acquachiara.}{Oh, capisco, un idiota. Che triste. Beh, io sono Sci - en - ziato. Io cerca Gigante di Acquachiara.}{}{}{}{ }
+{351}{Oh, capisco, un idiota. Che triste. Beh, io sono Sci - en - ziato. Io cerca Gigante di Acquachiara.}{Oh, capisco, un'idiota. Che triste. Beh, io sono Sci - en - ziato. Io cerca Gigante di Acquachiara.}{}{}{}{ }
 {352}{Gigante?}{}{-4}{}{355}{ }
 {353}{Io cerca gigante pure.}{}{-4}{qa1043, 1lf3 0}{359}{ }
 {354}{bongiono.}{}{-4}{}{0}{ }
@@ -206,10 +206,10 @@
 {364}{Sì.}{}{-4}{}{0}{ }
 {365}{Eccellente. Dovete portarlo dal Dr. Fenwick della società zoologica, ehm, il posto dove studiano gli animali, a Tarant. Lui verificherà che si tratta del gigante.}{Eccellente. Dovete portarlo dal Dr. Fenwick della società zoologica, ehm, il posto dove studiano gli animali, a Tarant. Lui verificherà che si tratta del gigante.}{}{}{}{gf2125 1, ru2029 }
 {366}{o chei.}{}{-4}{}{0}{ }
-{367}{Questo elfo di cui parlate si sta palesemente prendendo gioco di voi a causa delle vostre limitate risorse mentali. Sta ridendo di voi perché siete stupido, capito?}{Questo elfo di cui parlate si sta palesemente prendendo gioco di voi a causa delle vostre limitate risorse mentali. Sta ridendo di voi perché siete stupido, capito?}{}{}{}{ }
+{367}{Questo elfo di cui parlate si sta palesemente prendendo gioco di voi a causa delle vostre limitate risorse mentali. Sta ridendo di voi perché siete stupido, capito?}{Questo elfo di cui parlate si sta palesemente prendendo gioco di voi a causa delle vostre limitate risorse mentali. Sta ridendo di voi perché siete stupida, capito?}{}{}{}{ }
 {368}{stupido elfo.}{}{-4}{}{0}{ }
 {375}{... è tutto così ovvio: il Dr. Fenwick ha dipinto il coniglio di blu, poi mi ha detto... no, un momento, lo ha fatto mutare forma e lo ha mandato ad attaccarmi o ad accoppiarsi con me... Hmmm... e gli elfi cosa c'entrano con tutto questo... dev'essere una prova del mio ingegno architettata da Fenwick...}{... è tutto così ovvio: il Dr. Fenwick ha dipinto il coniglio di blu, poi mi ha detto... no, un momento, lo ha fatto mutare forma e lo ha mandato ad attaccarmi o ad accoppiarsi con me... Hmmm... e gli elfi cosa c'entrano con tutto questo... dev'essere una prova del mio ingegno architettata da Fenwick...}{}{}{}{ }
-{378}{Chiedo scusa, avevo dimenticato di star parlando a un profano. Irsuto significa semplicemente che possiede una quantità smodata di pelo. Ora vi è chiaro?}{Chiedo scusa, avevo dimenticato di star parlando a un profano. Irsuto significa semplicemente che possiede una quantità smodata di pelo. Ora vi è chiaro?}{}{}{}{ }
+{378}{Chiedo scusa, avevo dimenticato di star parlando a un profano. Irsuto significa semplicemente che possiede una quantità smodata di pelo. Ora vi è chiaro?}{Chiedo scusa, avevo dimenticato di star parlando a una profana. Irsuto significa semplicemente che possiede una quantità smodata di pelo. Ora vi è chiaro?}{}{}{}{ }
 {379}{Sì, grazie per la spiegazione. Devo catturarlo.}{}{5}{qa 1043 1}{143}{ }
 {380}{Il vostro tono mi offende, signore.}{}{5}{}{384}{ }
 {381}{Grazie per le informazioni. Devo andare.}{}{5}{}{0}{ }
@@ -227,7 +227,7 @@
 {400}{Il gigante è un mutaforma. Quando viene lasciato in pace assomigli a un coniglio blu. Toglietevi l'armatura prima di avvicinarvi e usate questo odore. [Vi porge una boccetta dall'odore sgradevole.]}{Il gigante è un mutaforma. Quando viene lasciato in pace assomigli a un coniglio blu. Toglietevi l'armatura prima di avvicinarvi e usate questo odore. [Vi porge una boccetta dall'odore sgradevole.]}{}{}{}{in -3610, ru2028 }
 {401}{Perché dovrei togliermi l'armatura e usare quel profumo maleodorante?}{}{5}{}{405}{ }
 {402}{Vi libero da questo mondo. Addio.}{}{5}{}{0}{ }
-{405}{L'odore maschererà la vostra presenza e la mancanza di armatura vi permetterà di essere più silenzioso. Se la bestia dovesse vedervi, potrebbe non considerarvi ostili senza armatura. Se dovesse notarvi, correte prima che abbia la possibilità di trasformarsi, o morirete.}{L'odore maschererà la vostra presenza e la mancanza di armatura vi permetterà di essere più silenzioso. Se la bestia dovesse vedervi, potrebbe non considerarvi ostili senza armatura. Se dovesse notarvi, correte prima che abbia la possibilità di trasformarsi, o morirete.}{}{}{}{ }
+{405}{L'odore maschererà la vostra presenza e la mancanza di armatura vi permetterà di essere più silenzioso. Se la bestia dovesse vedervi, potrebbe non considerarvi ostili senza armatura. Se dovesse notarvi, correte prima che abbia la possibilità di trasformarsi, o morirete.}{L'odore maschererà la vostra presenza e la mancanza di armatura vi permetterà di essere più silenziosa. Se la bestia dovesse vedervi, potrebbe non considerarvi ostili senza armatura. Se dovesse notarvi, correte prima che abbia la possibilità di trasformarsi, o morirete.}{}{}{}{ }
 {406}{Ora può andare. Addio.}{}{5}{}{0}{ }
 {415}{Hai fatto cosa?! Il lavoro di tutta la mia vita, distrutto!}{Hai fatto cosa?! Il lavoro di tutta la mia vita, distrutto!}{}{}{}{ }
 {416}{E adesso che faccio? Devo ancora procurarmi una pelliccia.}{}{5}{}{0}{lf20 1, fl 420}

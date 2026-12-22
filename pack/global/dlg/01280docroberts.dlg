@@ -73,7 +73,7 @@
 {82}{Mi farebbe comodo qualcuno che mi guardi le spalle, e in questa città non c'è nessuno che valga il pane che mangia.}{Mi farebbe comodo qualcuno che mi guardi le spalle, e in questa città non c'è nessuno che valga il pane che mangia.}{}{}{}{ }
 {83}{Sembra intrigante. Quanto pagherete per il mio aiuto?}{}{5}{}{90}{ }
 {84}{Vuoi che ti procuro del sale?}{}{-4}{}{127}{ }
-{90}{Beh, tutto dipende, @pcname@. Vi considerate un mago o uno scienziato?}{Beh, tutto dipende, @pcname@. Vi considerate un mago o uno scienziato?}{}{}{}{ }
+{90}{Beh, tutto dipende, @pcname@. Vi considerate un mago o uno scienziato?}{Beh, tutto dipende, @pcname@. Vi considerate una maga o una scienziata?}{}{}{}{ }
 {91}{Mi diletto talvolta nelle arti magiche.}{}{5}{}{97}{ }
 {92}{Prediligo le vie della tecnologia.}{}{5}{}{102}{ }
 {93}{Cerco di mantenere una via di mezzo, per così dire.}{}{5}{}{107}{ }
@@ -123,7 +123,7 @@
 {146}{Perché serve me?}{}{-4}{}{82}{ }
 {147}{Dipende. Qual è la paga?}{}{5}{}{90}{ }
 {148}{Quanti soldi tu dà a me?}{}{-4}{}{90}{ }
-{152}{Eccovi. Siete pronto a unirvi a me? Non ho ancora visto i ragazzi arrivare in città, ma questo non significa che non siano già qui.}{Eccovi. Siete pronto a unirvi a me? Non ho ancora visto i ragazzi arrivare in città, ma questo non significa che non siano già qui.}{}{}{}{ }
+{152}{Eccovi. Siete pronto a unirvi a me? Non ho ancora visto i ragazzi arrivare in città, ma questo non significa che non siano già qui.}{Eccovi. Siete pronta a unirvi a me? Non ho ancora visto i ragazzi arrivare in città, ma questo non significa che non siano già qui.}{}{}{}{ }
 {153}{Sono pronto.}{}{5}{}{-16}{gf2127 1 }
 {154}{Io tira.}{}{-4}{}{-16}{gf2127 1 }
 {155}{Non credo proprio.}{}{5}{}{157}{ }
@@ -155,7 +155,7 @@
 {191}{Beh, ci si vede in giro, forse. Buona fortuna.}{Beh, ci si vede in giro, forse. Buona fortuna.}{}{}{}{gf2108 1, re +10 }
 {192}{E:}{}{1}{}{-22}{ }
 {193}{Ti avevo detto di incontrarmi fuori dalla banca.}{Ti avevo detto di incontrarmi fuori dalla banca.}{}{}{}{ }
-{194}{Salve, amico, cosa posso fare per te?}{Salve, amico, cosa posso fare per te?}{}{}{}{ }
+{194}{Salve, amico, cosa posso fare per te?}{Salve, amica, cosa posso fare per te?}{}{}{}{ }
 {195}{H:}{}{1}{}{46}{ }
 {196}{T:10,13}{}{1}{}{46}{ }
 {197}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1}{46}{et13 310 }
@@ -272,7 +272,7 @@
 {387}{Io vuole diventare epperto con le pistole!}{}{-4}{tr13 -1}{46}{et13 310 }
 {389}{E:}{}{1}{}{0}{ }
 {390}{D'accordo allora. Vi vedrò fuori dalla banca domani.}{D'accordo allora. Vi vedrò fuori dalla banca domani.}{}{}{}{ }
-{400}{Salve, amico, cosa posso fare per te?}{Salve, amico, cosa posso fare per te?}{}{}{}{ }
+{400}{Salve, amico, cosa posso fare per te?}{Salve, amica, cosa posso fare per te?}{}{}{}{ }
 {401}{H:}{}{1}{}{46}{ }
 {402}{T:10,13}{}{1}{}{46}{ }
 {403}{Può addestrarmi a diventare un esperto nelle armi da fuoco, signore?}{}{5}{tr13 -1, re41}{46}{et13 310 }

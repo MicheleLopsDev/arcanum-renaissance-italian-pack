@@ -33,7 +33,7 @@
 {33}{Tu donna cattiva! Io prende te, tu no gentile...}{}{-4}{}{}{co, fl 36}
 {34}{Scusa se fatto arrabbiare bella signora. Posso prova' ancora? Per favore?}{}{-4}{}{37}{}
 {35}{E:}{}{-4}{}{0}{}
-{36}{Preparati a morire, stolto insolente...}{Preparati a morire, stolto insolente...}{}{}{}{}
+{36}{Preparati a morire, stolto insolente...}{Preparati a morire, stolta insolente...}{}{}{}{}
 {37}{A quanto pare avete un po' di cervello dopo tutto... Perché mi avete interrotta?}{A quanto pare avete un po' di cervello dopo tutto... Perché mi avete interrotta?}{}{}{}{}
 {38}{Siete molto cortese. Posso chiedervi il vostro nome?}{}{5}{lf1 0}{43}{re +2}
 {39}{Grazie Clarissa. Avrei una o due domande, se me lo permettete.}{}{5}{lf1 1}{101}{}
@@ -131,7 +131,7 @@
 {131}{Io fo tutto!}{}{-4}{}{69}{re +2}
 {132}{Cosa vuoi che faccio?}{}{-4}{}{69}{}
 {133}{E:}{}{1}{}{0}{}
-{134}{Se è la morte che desiderate, sia così.... Stolto.}{Se è la morte che desiderate, sia così.... Stolto.}{}{}{}{}
+{134}{Se è la morte che desiderate, sia così.... Stolto.}{Se è la morte che desiderate, sia così.... Stolta.}{}{}{}{}
 {135}{Il vostro atteggiamento necessita di una bella regolata. Fareste meglio a tenere a freno la lingua, o ne pagherete le conseguenze!}{Il vostro atteggiamento necessita di una bella regolata. Fareste meglio a tenere a freno la lingua, o ne pagherete le conseguenze!}{}{}{}{}
 {136}{Chiedo scusa. Ho oltrepassato il limite. Vi prego di perdonarmi.}{}{5}{}{101}{re +3}
 {137}{Affronta queste conseguenze!}{}{-4}{}{}{co, fl 134}

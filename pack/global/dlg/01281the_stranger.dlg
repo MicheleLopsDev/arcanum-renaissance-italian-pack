@@ -16,15 +16,15 @@
 {23}{Come se lavorassi per un maledetto degenerato come te...}{}{5}{lf4 0}{55}{re -5, lf4 1}
 {24}{Ehm... certo! Io serve soldi!}{}{-4}{}{27}{}
 {25}{E:}{}{-4}{}{0}{}
-{27}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Mi sembri un po' lento, ma non credere che non ti tagli la gola se mandi tutto all'aria. Non ho pazienza per i fallimenti...}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Mi sembri un po' lento, ma non credere che non ti tagli la gola se mandi tutto all'aria. Non ho pazienza per i fallimenti...}{}{}{}{}
+{27}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Mi sembri un po' lento, ma non credere che non ti tagli la gola se mandi tutto all'aria. Non ho pazienza per i fallimenti...}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amica mia. Mi sembri un po' lenta, ma non credere che non ti tagli la gola se mandi tutto all'aria. Non ho pazienza per i fallimenti...}{}{}{}{}
 {28}{Io capisce! Cosa io deve fare?}{}{-4}{}{40}{}
 {29}{Ehm... a me non piace questo. Meglio andare...}{}{-4}{}{35}{lf1 1}
-{30}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Il lavoro non è difficile, ma il prezzo per il fallimento è la morte. Ci intendiamo?}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Il lavoro non è difficile, ma il prezzo per il fallimento è la morte. Ci intendiamo?}{}{}{}{}
+{30}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amico mio. Il lavoro non è difficile, ma il prezzo per il fallimento è la morte. Ci intendiamo?}{[Si avvicina, con i tratti che si induriscono.] Questa non è una scampagnata da borseggiatori, amica mia. Il lavoro non è difficile, ma il prezzo per il fallimento è la morte. Ci intendiamo?}{}{}{}{}
 {31}{Chiaro... cosa devo fare?}{}{5}{}{40}{}
 {32}{Forse non sono la persona giusta per questo incarico...}{}{5}{}{35}{lf1 1}
-{35}{[L'uomo sorride appena.] Forse è meglio così, straniero. Questo non è un lavoro da prendere alla leggera. Ma, se cambi idea, io sarò in giro...}{[L'uomo sorride appena.] Forse è meglio così, straniero. Questo non è un lavoro da prendere alla leggera. Ma, se cambi idea, io sarò in giro...}{}{}{}{}
+{35}{[L'uomo sorride appena.] Forse è meglio così, straniero. Questo non è un lavoro da prendere alla leggera. Ma, se cambi idea, io sarò in giro...}{[L'uomo sorride appena.] Forse è meglio così, straniera. Questo non è un lavoro da prendere alla leggera. Ma, se cambi idea, io sarò in giro...}{}{}{}{}
 {36}{E:}{}{1}{}{0}{}
-{40}{Ecco i patti, amico. Ho in mano un biglietto sigillato. Devi portarlo da qui direttamente all'indirizzo che ti indicherò. Non devi aprirlo né leggerlo. Sapremo se lo avrai fatto, e sarebbe davvero spiacevole. Riceverai 100 monete d'oro per il disturbo. Niente domande.}{Ecco i patti, amico. Ho in mano un biglietto sigillato. Devi portarlo da qui direttamente all'indirizzo che ti indicherò. Non devi aprirlo né leggerlo. Sapremo se lo avrai fatto, e sarebbe davvero spiacevole. Riceverai 100 monete d'oro per il disturbo. Niente domande.}{}{}{}{qu1061 1}
+{40}{Ecco i patti, amico. Ho in mano un biglietto sigillato. Devi portarlo da qui direttamente all'indirizzo che ti indicherò. Non devi aprirlo né leggerlo. Sapremo se lo avrai fatto, e sarebbe davvero spiacevole. Riceverai 100 monete d'oro per il disturbo. Niente domande.}{Ecco i patti, amica. Ho in mano un biglietto sigillato. Devi portarlo da qui direttamente all'indirizzo che ti indicherò. Non devi aprirlo né leggerlo. Sapremo se lo avrai fatto, e sarebbe davvero spiacevole. Riceverai 100 monete d'oro per il disturbo. Niente domande.}{}{}{}{qu1061 1}
 {41}{Sono l'uomo che fa per te.}{1}{5}{}{48}{qu1061 2}
 {42}{Sono la donna giusta per questo lavoro.}{0}{5}{}{48}{qu1061 2}
 {43}{Preferirei non immischiarmi in questa faccenda. Buona giornata...}{}{5}{}{35}{lf1 1}
@@ -51,7 +51,7 @@
 {74}{Credo di sì. Vediamo i dettagli.}{}{5}{}{40}{}
 {76}{Ehm... qual era lavoro?}{}{-4}{}{40}{}
 {77}{E:}{}{1}{}{0}{}
-{79}{Non abbiamo più nulla da dirci, amico. Per quanto ti riguarda, non ci siamo mai visti.}{Non abbiamo più nulla da dirci, amico. Per quanto ti riguarda, non ci siamo mai visti.}{}{}{}{}
+{79}{Non abbiamo più nulla da dirci, amico. Per quanto ti riguarda, non ci siamo mai visti.}{Non abbiamo più nulla da dirci, amica. Per quanto ti riguarda, non ci siamo mai visti.}{}{}{}{}
 {81}{Sì?}{Sì?}{}{}{}{}
 {82}{Pensavo che forse potremmo continuare la nostra conversazione...}{}{5}{}{20}{}
 {84}{Ehm... forse noi parla ancora?}{}{-4}{}{20}{}

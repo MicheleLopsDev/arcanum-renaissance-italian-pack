@@ -62,11 +62,11 @@
 {199}{Al momento non dispongo dei fondi necessari, ma tornerò.}{}{5}{}{0}{lf5 1 }
 {200}{È stato un piacere fare affari con lei.}{È stato un piacere fare affari con lei.}{}{}{}{ }
 {201}{D'accordo. Buona giornata, signore.}{}{5}{}{0}{lf6 1, gf2587 1 }
-{209}{Ehi, ecco il nuovo proprietario della miniera!}{Ehi, ecco il nuovo proprietario della miniera!}{}{}{}{ }
+{209}{Ehi, ecco il nuovo proprietario della miniera!}{Ehi, ecco la nuova proprietaria della miniera!}{}{}{}{ }
 {210}{[Ti punzecchia con il mozzicone di un sigaro mezzo fumato.] Senti qua, cane. Parlami di nuovo così e farò sì che Og qui ti strappi la lingua!}{[Ti punzecchia con il mozzicone di un sigaro mezzo fumato.] Senti qua, donnaccia. Parlami di nuovo così e farò sì che Og qui ti strappi la lingua!}{}{}{}{ }
 {211}{Certamente, signore, le porgo le mie più sentite scuse e imploro il suo perdono.}{}{5}{}{220}{re41 }
 {212}{Vorrei proprio vederlo provare.}{}{5}{}{0}{fl 215 ,co}
-{215}{Og! Uccidi questo stolto.}{Og! Uccidi questo stolto.}{}{}{}{ }
+{215}{Og! Uccidi questo stolto.}{Og! Uccidi questa stolta.}{}{}{}{ }
 {220}{Così va meglio. Ora, cosa posso fare per lei?}{Così va meglio. Ora, cosa posso fare per lei?}{}{}{}{ }
 {221}{W:}{}{5}{lf1 0, re41}{20}{lf1 1 }
 {222}{Pare vi siano delle... "irregolarità" riguardo alla sua proprietà della miniera.}{}{5}{lf3 1, lf4 0, ps4}{70}{ }

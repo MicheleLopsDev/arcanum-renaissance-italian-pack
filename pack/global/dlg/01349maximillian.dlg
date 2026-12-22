@@ -27,7 +27,7 @@
 {32}{Che fare tu qui fuori, Max?}{}{-4}{}{49}{}
 {33}{Io portato te brocca di acquavite!}{}{-4}{qu1070 2, in 3602}{37}{lf6 1, in 3602, re +5}
 {34}{E:}{}{1}{}{0}{}
-{37}{Davvero? Vedo che Norian non ha avuto il fegato di consegnarlo di persona? (Maximillian ride.) Non che possa biasimarlo... le terre selvagge non sono un posto in cui rischiare l'osso del collo per una brocca di vino di patate. Lo apprezzo, straniero. Sono certo che voglia una ricevuta? Certamente... ecco a voi. [Vi porge un biglietto.]}{Davvero? Vedo che Norian non ha avuto il fegato di consegnarlo di persona? (Maximillian ride.) Non che possa biasimarlo... le terre selvagge non sono un posto in cui rischiare l'osso del collo per una brocca di vino di patate. Lo apprezzo, straniero. Sono certo che voglia una ricevuta? Certamente... ecco a voi. [Vi porge un biglietto.]}{}{}{}{in -5223, lf5 1}
+{37}{Davvero? Vedo che Norian non ha avuto il fegato di consegnarlo di persona? (Maximillian ride.) Non che possa biasimarlo... le terre selvagge non sono un posto in cui rischiare l'osso del collo per una brocca di vino di patate. Lo apprezzo, straniero. Sono certo che voglia una ricevuta? Certamente... ecco a voi. [Vi porge un biglietto.]}{Davvero? Vedo che Norian non ha avuto il fegato di consegnarlo di persona? (Maximillian ride.) Non che possa biasimarlo... le terre selvagge non sono un posto in cui rischiare l'osso del collo per una brocca di vino di patate. Lo apprezzo, straniera. Sono certo che voglia una ricevuta? Certamente... ecco a voi. [Vi porge un biglietto.]}{}{}{}{in -5223, lf5 1}
 {38}{Grazie. Potrei farle alcune domande?}{}{5}{}{26}{}
 {40}{Grazie! Io fare te qualche domanda?}{}{-4}{}{26}{}
 {41}{E:}{}{1}{}{0}{}
@@ -42,7 +42,7 @@
 {52}{Non ho dubbi che abbiate molto da nascondere, signore...}{}{5}{}{67}{re -5}
 {54}{Uh... va bene. Io fare te altre domande...?}{}{-4}{}{26}{}
 {55}{E:}{}{1}{}{0}{}
-{57}{[Fa un passo avanti, incombendo su di voi.] Cosa? State forse insinuando che io sia un criminale? Non sapete nulla di me, amico. Vi suggerisco di riconsiderare le vostre parole... non sono un uomo che si lascia insultare...}{[Fa un passo avanti, incombendo su di voi.] Cosa? State forse insinuando che io sia un criminale? Non sapete nulla di me, amico. Vi suggerisco di riconsiderare le vostre parole... non sono un uomo che si lascia insultare...}{}{}{}{}
+{57}{[Fa un passo avanti, incombendo su di voi.] Cosa? State forse insinuando che io sia un criminale? Non sapete nulla di me, amico. Vi suggerisco di riconsiderare le vostre parole... non sono un uomo che si lascia insultare...}{[Fa un passo avanti, incombendo su di voi.] Cosa? State forse insinuando che io sia un criminale? Non sapete nulla di me, amica. Vi suggerisco di riconsiderare le vostre parole... non sono un uomo che si lascia insultare...}{}{}{}{}
 {58}{Non cerco guai. Se non siete un criminale, allora cosa siete?}{}{5}{}{62}{}
 {59}{Ho già avuto a che fare con feccia criminale come voi. Fatevi indietro.}{}{5}{}{}{co, fl 21}
 {60}{E:}{}{5}{}{0}{}
@@ -65,14 +65,14 @@
 {81}{Il vino invecchiato è vellutato, ma quello troppo vecchio diventa aspro...}{}{5}{}{}{re -5, fl 85}
 {82}{Basta con le vostre ciance, vecchio. Sto per porvi fine...}{}{5}{}{}{co, fl 21}
 {83}{E:}{}{5}{}{0}{}
-{85}{Questa conversazione è finita, amico. Fareste meglio ad andarvene, e subito. Non vi avvertirò una seconda volta...}{Questa conversazione è finita, amico. Fareste meglio ad andarvene, e subito. Non vi avvertirò una seconda volta...}{}{}{}{}
+{85}{Questa conversazione è finita, amico. Fareste meglio ad andarvene, e subito. Non vi avvertirò una seconda volta...}{Questa conversazione è finita, amica. Fareste meglio ad andarvene, e subito. Non vi avvertirò una seconda volta...}{}{}{}{}
 {89}{Forse questo è un buon momento per raccontare storie. Ma perdonatemi se sono un po' diffidente verso la compagnia. Ho trascorso molti anni qui fuori, nelle terre selvagge, tutto solo. Posso chiedervi di parlarmi di voi prima che io inizi?}{Forse questo è un buon momento per raccontare storie. Ma perdonatemi se sono un po' diffidente verso la compagnia. Ho trascorso molti anni qui fuori, nelle terre selvagge, tutto solo. Posso chiedervi di parlarmi di voi prima che io inizi?}{}{}{}{}
 {90}{Preferirei non parlare del mio passato, né delle ragioni per cui mi trovo qui...}{}{5}{}{}{lf2 1, re -5, fl 94}
 {91}{Certamente. Tutto ebbe inizio non molto tempo fa... [Gli raccontate la vostra storia.]}{}{5}{}{96}{re +5}
 {92}{Forse un'altra volta. Tornerò più tardi.}{}{5}{}{0}{lf1 1, lc1 1, fl 93}
 {93}{Sì... mi interesserebbe parlare ancora con voi... vi prego, tornate...}{Sì... mi interesserebbe parlare ancora con voi... vi prego, tornate...}{}{}{}{}
-{94}{È un peccato. Forse vi ho giudicato male, amico. Forse è meglio che non parliamo affatto, dopotutto. Vi auguro buona giornata...}{È un peccato. Forse vi ho giudicato male, amico. Forse è meglio che non parliamo affatto, dopotutto. Vi auguro buona giornata...}{}{}{}{}
-{95}{Credo che abbiamo parlato abbastanza, amico. Lasciatemi in pace...}{Credo che abbiamo parlato abbastanza, amico. Lasciatemi in pace...}{}{}{}{}
+{94}{È un peccato. Forse vi ho giudicato male, amico. Forse è meglio che non parliamo affatto, dopotutto. Vi auguro buona giornata...}{È un peccato. Forse vi ho giudicato male, amica. Forse è meglio che non parliamo affatto, dopotutto. Vi auguro buona giornata...}{}{}{}{}
+{95}{Credo che abbiamo parlato abbastanza, amico. Lasciatemi in pace...}{Credo che abbiamo parlato abbastanza, amica. Lasciatemi in pace...}{}{}{}{}
 {96}{[Rimane in silenzio a lungo. Poi...] Sembra che tempi gravi siano giunti su Arcanum. E in qualche modo vi siete ritrovato coinvolto nei suoi problemi. Siete un'anima coraggiosa, signore. Sono pochi coloro che farebbero ciò che avete fatto...}{[Rimane in silenzio a lungo. Poi...] Sembra che tempi gravi siano giunti su Arcanum. E in qualche modo vi siete ritrovata coinvolta nei suoi problemi. Siete un'anima coraggiosa, signora. Sono pochi coloro che farebbero ciò che avete fatto...}{}{}{}{}
 {97}{Voglio solo che la gente smetta di cercare di uccidermi...}{}{5}{}{101}{}
 {98}{Virtù e valore non mi consentono di agire in altro modo...}{}{5}{}{104}{re +5}
@@ -81,7 +81,7 @@
 {102}{Perché non mi raccontate la vostra storia, Maximillian...?}{}{5}{}{107}{}
 {104}{[Maximillian sorride.] Non avete idea di quanto sia rigenerante sentire qualcuno parlare in modo tanto nobile, signore. Per anni ho creduto che in questa terra non fossero rimasti uomini che sapessero cosa significassero quelle parole...}{[Maximillian sorride.] Non avete idea di quanto sia rigenerante sentire qualcuno parlare in modo tanto nobile, signora. Per anni ho creduto che in questa terra non fossero rimasti uomini che sapessero cosa significassero quelle parole...}{}{}{}{}
 {105}{Perché non mi raccontate la vostra storia, Maximillian...?}{}{5}{}{107}{}
-{107}{Sì... è ormai giunto il momento che qualcuno conosca la mia storia. Ditemi, amico... sapete nulla del regno di Cumbria? Della sua capitale Dernholm? Di Re Praetor Primo?}{Sì... è ormai giunto il momento che qualcuno conosca la mia storia. Ditemi, amico... sapete nulla del regno di Cumbria? Della sua capitale Dernholm? Di Re Praetor Primo?}{}{}{}{}
+{107}{Sì... è ormai giunto il momento che qualcuno conosca la mia storia. Ditemi, amico... sapete nulla del regno di Cumbria? Della sua capitale Dernholm? Di Re Praetor Primo?}{Sì... è ormai giunto il momento che qualcuno conosca la mia storia. Ditemi, amica... sapete nulla del regno di Cumbria? Della sua capitale Dernholm? Di Re Praetor Primo?}{}{}{}{}
 {108}{Ho sentito parlare di quel luogo, ma ne so ben poco...}{}{5}{}{112}{}
 {109}{Ci ho già messo piede in passato...}{}{5}{}{112}{}
 {110}{Non so nulla della Cumbria...}{}{5}{}{112}{}
@@ -111,27 +111,27 @@
 {144}{Grazie. Ma non era il figlio maggiore l'erede al trono?}{}{5}{}{146}{}
 {146}{Sì, ma gli uomini sono capaci di ogni nefandezza pur di conquistare il potere. Il consiglio dei maghi, che manovrava il figlio minore, mosse false accuse contro il primogenito, imputandogli il tradimento. Fu prelevato nella notte e mandato a marcire in prigione per il resto dei suoi giorni...}{Sì, ma gli uomini sono capaci di ogni nefandezza pur di conquistare il potere. Il consiglio dei maghi, che manovrava il figlio minore, mosse false accuse contro il primogenito, imputandogli il tradimento. Fu prelevato nella notte e mandato a marcire in prigione per il resto dei suoi giorni...}{}{}{}{}
 {147}{Il figlio maggiore... per gli dei...!}{}{5}{}{149}{}
-{149}{Sì, straniero. Il figlio maggiore ero io. Fui mandato qui dal mio stesso fratello, Re Praetor Primo di Cumbria. E da allora sono rimasto qui...}{Sì, straniero. Il figlio maggiore ero io. Fui mandato qui dal mio stesso fratello, Re Praetor Primo di Cumbria. E da allora sono rimasto qui...}{}{}{}{}
+{149}{Sì, straniero. Il figlio maggiore ero io. Fui mandato qui dal mio stesso fratello, Re Praetor Primo di Cumbria. E da allora sono rimasto qui...}{Sì, straniera. Il figlio maggiore ero io. Fui mandato qui dal mio stesso fratello, Re Praetor Primo di Cumbria. E da allora sono rimasto qui...}{}{}{}{}
 {150}{Non so cosa dire. Non ho parole...}{}{5}{}{154}{re +5}
 {151}{Tali sono i capricci della politica, Maximillian}{}{5}{}{158}{re -5}
 {152}{È un vero peccato, vecchio mio. Ebbene... devo andare...}{}{5}{}{161}{re -5}
-{154}{Non servono parole, amico. Avete già fatto abbastanza sedendovi qui ad ascoltare la mia storia. Ho fatto pace con il mio passato... la vita qui sull'Isola è dura, ma si impara a convivere con sé stessi, ad accettare ciò che la vita porta.}{Non servono parole, amico. Avete già fatto abbastanza sedendovi qui ad ascoltare la mia storia. Ho fatto pace con il mio passato... la vita qui sull'Isola è dura, ma si impara a convivere con sé stessi, ad accettare ciò che la vita porta.}{}{}{}{}
+{154}{Non servono parole, amico. Avete già fatto abbastanza sedendovi qui ad ascoltare la mia storia. Ho fatto pace con il mio passato... la vita qui sull'Isola è dura, ma si impara a convivere con sé stessi, ad accettare ciò che la vita porta.}{Non servono parole, amica. Avete già fatto abbastanza sedendovi qui ad ascoltare la mia storia. Ho fatto pace con il mio passato... la vita qui sull'Isola è dura, ma si impara a convivere con sé stessi, ad accettare ciò che la vita porta.}{}{}{}{}
 {155}{Ma è stato così ingiusto. Forse potrei riportarvi a casa...}{}{5}{}{164}{}
 {156}{Capisco. Devo andare, Maximillian...}{}{5}{}{161}{}
-{158}{Mi sembra una valutazione piuttosto superficiale della mia situazione, amico. Non ho più alcun interesse a parlarne...}{Mi sembra una valutazione piuttosto superficiale della mia situazione, amico. Non ho più alcun interesse a parlarne...}{}{}{}{}
+{158}{Mi sembra una valutazione piuttosto superficiale della mia situazione, amico. Non ho più alcun interesse a parlarne...}{Mi sembra una valutazione piuttosto superficiale della mia situazione, amica. Non ho più alcun interesse a parlarne...}{}{}{}{}
 {159}{Neppure io. Buona giornata.}{}{5}{}{}{lf2 1, fl 94}
 {160}{Aspettate... perdonate l'offesa. Forse potrei riportarvi a casa...}{}{5}{}{164}{}
-{161}{[Sembra leggermente deluso, ma non troppo.] Capisco. Ebbene, sono lieto di avervi avuto qui ad ascoltare la mia storia. Posso riposare sereno sapendo che il mio ricordo non morirà con me. Grazie, amico...}{[Sembra leggermente deluso, ma non troppo.] Capisco. Ebbene, sono lieto di avervi avuto qui ad ascoltare la mia storia. Posso riposare sereno sapendo che il mio ricordo non morirà con me. Grazie, amico...}{}{}{}{}
+{161}{[Sembra leggermente deluso, ma non troppo.] Capisco. Ebbene, sono lieto di avervi avuto qui ad ascoltare la mia storia. Posso riposare sereno sapendo che il mio ricordo non morirà con me. Grazie, amico...}{[Sembra leggermente deluso, ma non troppo.] Capisco. Ebbene, sono lieto di avervi avuto qui ad ascoltare la mia storia. Posso riposare sereno sapendo che il mio ricordo non morirà con me. Grazie, amica...}{}{}{}{}
 {162}{Buongiorno a voi, Maximillian...}{}{5}{}{0}{lf4 1}
 {164}{No. Il mio tempo in Cumbria è passato. Se mio fratello vive, sono certo che abbia pagato il prezzo che gli spettava. Era giovane e stolto... quando si è Re, la vita non perdona chi vive in quel modo...}{No. Il mio tempo in Cumbria è passato. Se mio fratello vive, sono certo che abbia pagato il prezzo che gli spettava. Era giovane e stolto... quando si è Re, la vita non perdona chi vive in quel modo...}{}{}{}{}
 {165}{Ma la Cumbria... forse il regno ha ancora bisogno di voi...}{}{5}{}{167}{}
 {167}{[Vi guarda, poi volge lo sguardo a ovest.] Riesco ancora a sentirla, sapete... le mura di pietra di Dernholm, le dolci colline e le valli, gli squilli di tromba dei Cavalieri del Drago in marcia verso la battaglia. A volte mi sveglio e dimentico dove mi trovo...}{[Vi guarda, poi volge lo sguardo a ovest.] Riesco ancora a sentirla, sapete... le mura di pietra di Dernholm, le dolci colline e le valli, gli squilli di tromba dei Cavalieri del Drago in marcia verso la battaglia. A volte mi sveglio e dimentico dove mi trovo...}{}{}{}{}
 {168}{Tornate con me, Maximillian. Non è troppo tardi...}{}{5}{}{170}{}
-{170}{[Torna a guardarvi.] Forse. Vi chiederò questo, amico. Il Capitano dei Cavalieri del Drago era un uomo di nome Warren Pel Dar. Era il mio unico vero amico. Se vive ancora, e se lo desidera, ditegli che sono qui e che gradirei ancora una volta il piacere della sua compagnia...}{[Torna a guardarvi.] Forse. Vi chiederò questo, amico. Il Capitano dei Cavalieri del Drago era un uomo di nome Warren Pel Dar. Era il mio unico vero amico. Se vive ancora, e se lo desidera, ditegli che sono qui e che gradirei ancora una volta il piacere della sua compagnia...}{}{}{}{}
+{170}{[Torna a guardarvi.] Forse. Vi chiederò questo, amico. Il Capitano dei Cavalieri del Drago era un uomo di nome Warren Pel Dar. Era il mio unico vero amico. Se vive ancora, e se lo desidera, ditegli che sono qui e che gradirei ancora una volta il piacere della sua compagnia...}{[Torna a guardarvi.] Forse. Vi chiederò questo, amica. Il Capitano dei Cavalieri del Drago era un uomo di nome Warren Pel Dar. Era il mio unico vero amico. Se vive ancora, e se lo desidera, ditegli che sono qui e che gradirei ancora una volta il piacere della sua compagnia...}{}{}{}{}
 {171}{So già di Warren Pel Dar... [Gli raccontate di Lianna.]}{}{5}{gf2750 1}{195}{}
 {172}{Lo farò, Maximillian. Ve lo giuro...}{}{5}{gf2750 0}{174}{qu1072 2, re +5}
 {173}{Se ne avrò l'occasione, indagherò sulla questione...}{}{5}{gf2750 0}{174}{qu1072 1}
-{174}{Vi ringrazio, amico mio. E se è morto, allora dimenticatevi di me. Non ho alcun desiderio di tornare in una Cumbria dove uomini della sua tempra non esistono più...}{Vi ringrazio, amico mio. E se è morto, allora dimenticatevi di me. Non ho alcun desiderio di tornare in una Cumbria dove uomini della sua tempra non esistono più...}{}{}{}{}
+{174}{Vi ringrazio, amico mio. E se è morto, allora dimenticatevi di me. Non ho alcun desiderio di tornare in una Cumbria dove uomini della sua tempra non esistono più...}{Vi ringrazio, amica mia. E se è morto, allora dimenticatevi di me. Non ho alcun desiderio di tornare in una Cumbria dove uomini della sua tempra non esistono più...}{}{}{}{}
 {175}{Capisco. Potrei farvi qualche altra domanda?}{}{5}{}{26}{lf3 1}
 {176}{E:}{}{5}{}{0}{lf3 1}
 {178}{Sì. Ho ancora molto da dirvi. Riparleremo più tardi...}{Sì. Ho ancora molto da dirvi. Riparleremo più tardi...}{}{}{}{}
@@ -146,7 +146,7 @@
 {188}{Perché presumete di conoscere me o la mia storia?}{}{5}{}{74}{re +5}
 {189}{Vedo che la prigionia vi ha reso amareggiato e cieco...}{}{5}{}{79}{re -5}
 {190}{Ne sono certo, avete ragione. Vi lascerò in pace...}{}{5}{}{0}{}
-{192}{Addio, amico mio. Forse un giorno ci incontreremo di nuovo...}{Addio, amico mio. Forse un giorno ci incontreremo di nuovo...}{}{}{}{}
+{192}{Addio, amico mio. Forse un giorno ci incontreremo di nuovo...}{Addio, amica mia. Forse un giorno ci incontreremo di nuovo...}{}{}{}{}
 {195}{[Un'ombra di dolore gli attraversa il volto.] Così... il mio vecchio amico è morto. Ci mancherà. Ma questa Lianna... sua figlia, dite? Ditemi... com'è?}{[Un'ombra di dolore gli attraversa il volto.] Così... il mio vecchio amico è morto. Ci mancherà. Ma questa Lianna... sua figlia, dite? Ditemi... com'è?}{}{}{}{}
 {196}{È una guerriera, proprio come suo padre...}{}{5}{gf2685 0}{200}{}
 {197}{Non vale nemmeno la pena nominarla, davvero. Ho già detto che l'ho uccisa?}{}{5}{gf2685 1}{}{co, fl 210}
@@ -154,6 +154,6 @@
 {200}{Capisco. [Sorride.] Forse il cuore della Cumbria arde ancora. Se lo desiderate, andate da Lianna Pel Dar e ditele che sono qui. Chissà cosa potrà nascere da tutto ciò...? [Vedete il suo volto indurirsi. Un'espressione fiera.]}{Capisco. [Sorride.] Forse il cuore della Cumbria arde ancora. Se lo desiderate, andate da Lianna Pel Dar e ditele che sono qui. Chissà cosa potrà nascere da tutto ciò...? [Vedete il suo volto indurirsi. Un'espressione fiera.]}{}{}{}{qu1164 1}
 {201}{Lo farò, Maximillian. Ve lo giuro...}{}{5}{}{205}{qu1164 2, re +5}
 {202}{Se ne avrò l'occasione, indagherò sulla questione...}{}{5}{}{205}{qu1164 1}
-{205}{Ve ne sarei molto grato, amico. Buona fortuna a voi, ovunque vi portino i vostri viaggi...}{Ve ne sarei molto grato, amico. Buona fortuna a voi, ovunque vi portino i vostri viaggi...}{}{}{}{}
+{205}{Ve ne sarei molto grato, amico. Buona fortuna a voi, ovunque vi portino i vostri viaggi...}{Ve ne sarei molto grato, amica. Buona fortuna a voi, ovunque vi portino i vostri viaggi...}{}{}{}{}
 {206}{Addio, Maximillian...}{}{5}{}{}{lf3 1, fl 192}
-{210}{Cosa?! Cane assassino! Ti sbudellerò proprio qui!}{Cosa?! Cane assassino! Ti sbudellerò proprio qui!}{}{}{}{}
+{210}{Cosa?! Cane assassino! Ti sbudellerò proprio qui!}{Cosa?! Cane assassina! Ti sbudellerò proprio qui!}{}{}{}{}

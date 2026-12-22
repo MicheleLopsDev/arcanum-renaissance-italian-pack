@@ -8,7 +8,7 @@
 {8}{Cosa orco fare?}{}{-4}{re 41, ra-3, ra-7}{59}{}
 {9}{Cosa orco fare?}{}{-4}{re -40, ra-3, ra-7}{35}{}
 {10}{E:}{}{1}{}{0}{}
-{11}{Cosa io fare? Io lavorare, stupido orecchio a punta. Cosa sembrare che io fare?}{Cosa io fare? Io lavorare, stupido orecchio a punta. Cosa sembrare che io fare?}{}{}{}{}
+{11}{Cosa io fare? Io lavorare, stupido orecchio a punta. Cosa sembrare che io fare?}{Cosa io fare? Io lavorare, stupida orecchio a punta. Cosa sembrare che io fare?}{}{}{}{}
 {12}{Scortese come il resto della tua razza, vedo...}{}{5}{}{17}{}
 {13}{Lavorare? Pagano davvero gli orchi?}{}{5}{}{21}{}
 {14}{Tu non gentile... proprio come tutti gli orchi.}{}{-4}{}{17}{}
@@ -24,15 +24,15 @@
 {24}{Ehi... quello buono. Non sprecare monete. Orchi pigri.}{}{-4}{}{}{re-2, fl 27}
 {25}{Loro non pagano bene per lavoro?}{}{-4}{}{29}{}
 {26}{E:}{}{1}{}{0}{}
-{27}{Elfo senza valore! Lasciare stare! Io lavoro.}{Elfo senza valore! Lasciare stare! Io lavoro.}{}{}{}{}
-{28}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{}{}{}{}
+{27}{Elfo senza valore! Lasciare stare! Io lavoro.}{Elfa senza valore! Lasciare stare! Io lavoro.}{}{}{}{}
+{28}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non volere pietà di elfa! Lasciare stare! Io lavorare adesso!}{}{}{}{}
 {29}{No. Non pagare bene. Trattare male. Come schiavo... non potere andare. [ringhio] È brutto posto.}{No. Non pagare bene. Trattare male. Come schiavo... non potere andare. [ringhio] È brutto posto.}{}{}{}{}
 {30}{È orribile! Ti meriti un trattamento equo. Mi dispiace così tanto.}{}{5}{}{}{re +3, fl 28}
 {31}{Bene. Questo è proprio il trattamento che gli orchi dovrebbero ricevere.}{}{5}{}{}{re-3, fl 27}
 {32}{Questo male! Loro dovere essere buoni con te. Io dispiaciuto.}{}{-4}{}{}{re +3, fl 28}
 {33}{Bene. Giusto modo di essere con orco.}{}{-4}{}{}{re-3, fl 27}
 {34}{E:}{}{1}{}{0}{}
-{35}{Cosa io fare? Io lavorare... Cosa sembrare che io fare? ...Tu stupido?}{Cosa io fare? Io lavorare... Cosa sembrare che io fare? ...Tu stupido?}{}{}{}{}
+{35}{Cosa io fare? Io lavorare... Cosa sembrare che io fare? ...Tu stupido?}{Cosa io fare? Io lavorare... Cosa sembrare che io fare? ...Tu stupida?}{}{}{}{}
 {36}{Sembra che tu stia lì a non fare niente, orco pigro.}{}{5}{}{41}{}
 {37}{Lavorare? Pagano davvero gli orchi?}{}{5}{}{45}{}
 {38}{Ehi... sembrare fare niente. Orco pigro.}{}{-4}{}{41}{}
@@ -104,11 +104,11 @@
 {104}{Tutti voi orchi siete scortesi.}{}{-4}{}{107}{}
 {105}{Lavorare? Che specie di lavoro orco fare?}{}{-4}{}{111}{}
 {106}{F:}{}{1}{}{0}{}
-{107}{[Ringhio!] Io non parlare con elfo!}{[Ringhio!] Io non parlare con elfo!}{}{}{}{}
+{107}{[Ringhio!] Io non parlare con elfo!}{[Ringhio!] Io non parlare con elfa!}{}{}{}{}
 {108}{I:}{}{5}{}{}{re-3, fl 110}
 {109}{E:}{}{1}{}{0}{}
-{110}{Elfo senza valore! Lasciare stare! Io lavoro.}{Elfo senza valore! Lasciare stare! Io lavoro.}{}{}{}{}
-{111}{Bah! Qualcosa che elfo mai fare! Troppo tech per stupido orecchio a punta!}{Bah! Qualcosa che elfo mai fare! Troppo tech per stupido orecchio a punta!}{}{}{}{}
+{110}{Elfo senza valore! Lasciare stare! Io lavoro.}{Elfa senza valore! Lasciare stare! Io lavoro.}{}{}{}{}
+{111}{Bah! Qualcosa che elfo mai fare! Troppo tech per stupido orecchio a punta!}{Bah! Qualcosa che elfa mai fare! Troppo tech per stupida orecchio a punta!}{}{}{}{}
 {112}{I:}{}{1}{}{}{re-3, fl 110}
 {113}{E:}{}{1}{}{0}{}
 {114}{Tu non potere vedere? Io lavorare.}{Tu non potere vedere? Io lavorare.}{}{}{}{}
@@ -150,7 +150,7 @@
 {150}{Tu non pagare bene? Quello non giusto.}{}{-4}{}{154}{}
 {151}{E:}{}{1}{}{0}{}
 {152}{[gunt] Forse quello buono. Un giorno... Tu intelligente. Buon sangue di orco in te. Io avere lavoro adesso. Ciao.}{[gunt] Forse quello buono. Un giorno... Tu intelligente. Buon sangue di orco in te. Io avere lavoro adesso. Ciao.}{}{}{}{}
-{153}{[Ruggito!] Lurido mezzosangue! Tu portare vergogna a sangue di orco! Vattene... tu senza valore.}{[Ruggito!] Lurido mezzosangue! Tu portare vergogna a sangue di orco! Vattene... tu senza valore.}{}{}{}{}
+{153}{[Ruggito!] Lurido mezzosangue! Tu portare vergogna a sangue di orco! Vattene... tu senza valore.}{[Ruggito!] Lurida mezzosangue! Tu portare vergogna a sangue di orco! Vattene... tu senza valore.}{}{}{}{}
 {154}{Sì. Loro cattivi con orchi. Orchi non felici.}{Sì. Loro cattivi con orchi. Orchi non felici.}{}{}{}{}
 {155}{Forse dovresti organizzare un sindacato o qualcosa del genere?}{}{5}{}{}{re +3, fl 152}
 {156}{Bene. Gli orchi non dovrebbero essere felici.}{}{5}{}{}{re-3, fl 153}
@@ -165,23 +165,23 @@
 {165}{Io chiedere qualcosa, orco?}{}{-4}{ra7}{204}{}
 {166}{Io chiedere qualcosa a orco scortese!}{}{-4}{ra-3, ra-7}{186}{}
 {167}{E:}{}{1}{}{0}{}
-{168}{No! Stupido elfo cacciare orco in guai! Vattene!}{No! Stupido elfo cacciare orco in guai! Vattene!}{}{}{}{}
+{168}{No! Stupido elfo cacciare orco in guai! Vattene!}{No! Stupida elfa cacciare orco in guai! Vattene!}{}{}{}{}
 {169}{Guai? Come posso cacciarti nei guai?}{}{5}{}{174}{}
 {170}{Potrebbe essere divertente cacciare un orco nei guai...}{}{5}{}{178}{}
 {171}{Guai? Come io cacciare orco in guai?}{}{-4}{}{174}{}
 {172}{Ha! Mi piace cacciare orco in guai...}{}{-4}{}{178}{}
 {173}{F:}{}{1}{}{0}{}
-{174}{Lasciami in pace, elfo malvagio!}{Lasciami in pace, elfo malvagio!}{}{}{}{}
+{174}{Lasciami in pace, elfo malvagio!}{Lasciami in pace, elfa malvagia!}{}{}{}{}
 {175}{Faw! In che tipo di guai potrei mai cacciarti?}{}{5}{}{178}{}
 {176}{Faw! Che guai io cacciare orco dentro?}{}{-4}{}{178}{}
 {177}{I:}{}{1}{}{}{re-2, fl 184}
-{178}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a elfo!}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a elfo!}{}{}{}{}
+{178}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a elfo!}{Caposquadra vedere niente lavoro... prendere brutti guai. Niente monete. Niente cibo. Forse botte. No... Orco non parlare a elfa!}{}{}{}{}
 {179}{Hmm... Sto iniziando a farmi piacere questo posto...}{}{5}{}{}{re-2, fl 184}
 {180}{È terribile! Non posso credere che possano trattarti in quel modo!}{}{5}{}{}{fl 185}
 {181}{Hmm... A me piacere questo posto...}{}{-4}{}{}{re-2, fl 184}
 {182}{Questo male! Loro non dovere essere così con orco!}{}{-4}{}{}{fl 185}
 {183}{E:}{}{1}{}{0}{}
-{184}{Vattene, elfo lurido! Io avere lavoro da fare!}{Vattene, elfo lurido! Io avere lavoro da fare!}{}{}{}{}
+{184}{Vattene, elfo lurido! Io avere lavoro da fare!}{Vattene, elfa lurida! Io avere lavoro da fare!}{}{}{}{}
 {185}{Questo è così. Lavoro qui... non vado via più. Bisogno monete. È brutto posto per orco. Ora va'! Caposquadra arrivare!}{Questo è così. Lavoro qui... non vado via più. Bisogno monete. È brutto posto per orco. Ora va'! Caposquadra arrivare!}{}{}{}{}
 {186}{No! Non parlare. Cacciare orco in guai! Vattene!}{No! Non parlare. Cacciare orco in guai! Vattene!}{}{}{}{}
 {187}{Guai? Come posso cacciarti nei guai?}{}{5}{}{192}{}
@@ -189,7 +189,7 @@
 {189}{Guai? Come io cacciare orco in guai?}{}{-4}{}{192}{}
 {190}{Ha! Mi piace cacciare orco in guai...}{}{-4}{}{196}{}
 {191}{F:}{}{1}{}{0}{}
-{192}{Lasciami in pace! Tu cattivo!}{Lasciami in pace! Tu cattivo!}{}{}{}{}
+{192}{Lasciami in pace! Tu cattivo!}{Lasciami in pace! Tu cattiva!}{}{}{}{}
 {193}{Faw! In che tipo di guai potrei mai cacciarti?}{}{5}{}{196}{}
 {194}{Faw! Che guai io cacciare orco dentro?}{}{-4}{}{196}{}
 {195}{I:}{}{1}{}{}{re-2, fl 202}
@@ -207,7 +207,7 @@
 {207}{Guai? Come io cacciare orco in guai?}{}{-4}{}{210}{}
 {208}{Ha! Mi piace cacciare orco in guai...}{}{-4}{}{214}{}
 {209}{F:}{}{1}{}{0}{}
-{210}{Lasciami in pace! Mezzosangue bastardo!}{Lasciami in pace! Mezzosangue bastardo!}{}{}{}{}
+{210}{Lasciami in pace! Mezzosangue bastardo!}{Lasciami in pace! Mezzosangue bastarda!}{}{}{}{}
 {211}{Faw! In che tipo di guai potrei mai cacciarti?}{}{5}{}{214}{}
 {212}{Faw! Che guai io cacciare orco dentro?}{}{-4}{}{214}{}
 {213}{I:}{}{1}{}{}{re-2, fl 220}
@@ -244,7 +244,7 @@
 {244}{Questo non buono.}{}{-4}{}{}{re-2, fl 247}
 {245}{E:}{}{1}{}{0}{}
 {246}{Bah! Parole taglienti... orecchie taglienti... ingegno ottuso. [ringhio] Vattene!}{Bah! Parole taglienti... orecchie taglienti... ingegno ottuso. [ringhio] Vattene!}{}{}{}{}
-{247}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{}{}{}{}
+{247}{[Ruggito] Non volere pietà di elfo! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non volere pietà di elfa! Lasciare stare! Io lavorare adesso!}{}{}{}{}
 {248}{[Ringhio] Vattene! Non parlare me. Dovere lavorare! Caposquadra arrabbiarsi se non lavoro!}{[Ringhio] Vattene! Non parlare me. Dovere lavorare! Caposquadra arrabbiarsi se non lavoro!}{}{}{}{}
 {249}{Non vi è concessa alcuna pausa?}{}{5}{}{254}{}
 {250}{Voi orchi pigri sarete sicuramente nei guai tutto il tempo!}{}{5}{}{}{re-2, fl 265}
@@ -280,4 +280,4 @@
 {280}{Questo non buono.}{}{-4}{}{}{re-3, fl 282}
 {281}{E:}{}{1}{}{0}{}
 {282}{[Ruggito] Non volere pietà da mezzosangue! Lasciare stare! Io lavorare adesso!}{[Ruggito] Non volere pietà da mezzosangue! Lasciare stare! Io lavorare adesso!}{}{}{}{}
-{283}{[Ruggito!] Sudicio mezzosangue! Tu vergogna me! Se noi non qui... tu essere morto! Allontanarti da me!}{[Ruggito!] Sudicio mezzosangue! Tu vergogna me! Se noi non qui... tu essere morto! Allontanarti da me!}{}{}{}{}
+{283}{[Ruggito!] Sudicio mezzosangue! Tu vergogna me! Se noi non qui... tu essere morto! Allontanarti da me!}{[Ruggito!] Sudicio mezzosangue! Tu vergogna me! Se noi non qui... tu essere morta! Allontanarti da me!}{}{}{}{}

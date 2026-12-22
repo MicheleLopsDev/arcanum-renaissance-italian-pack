@@ -1,4 +1,4 @@
-{1}{Benvenuto, viandante. Cosa desideri vedere oggi?}{Benvenuto, viandante. Cosa desideri vedere oggi?}{}{}{}{}
+{1}{Benvenuto, viandante. Cosa desideri vedere oggi?}{Benvenuta, viandante. Cosa desideri vedere oggi?}{}{}{}{}
 {2}{Hmmm. Forse vorresti prima dirmi chi sei...}{}{5}{me 0}{10}{}
 {3}{Saluti, Madame Toussaude. Avete un momento?}{}{5}{me 1}{15}{}
 {4}{E:}{}{5}{}{0}{}
@@ -30,7 +30,7 @@
 {36}{Sì... ho visto anche cose su questo. Cose strane e nascoste. Cosa vuoi sapere?}{Sì... ho visto anche cose su questo. Cose strane e nascoste. Cosa vuoi sapere?}{}{}{}{}
 {37}{Dov'è il dipinto?}{}{5}{}{40}{}
 {38}{Dove dipinto?}{}{-4}{}{40}{}
-{40}{Ah. Un'informazione molto importante, vero? C'è qualcosa di cui ho bisogno da TE, viaggiatore. Un dono, ho bisogno che tu lo consegni...}{Ah. Un'informazione molto importante, vero? C'è qualcosa di cui ho bisogno da TE, viaggiatore. Un dono, ho bisogno che tu lo consegni...}{}{}{}{}
+{40}{Ah. Un'informazione molto importante, vero? C'è qualcosa di cui ho bisogno da TE, viaggiatore. Un dono, ho bisogno che tu lo consegni...}{Ah. Un'informazione molto importante, vero? C'è qualcosa di cui ho bisogno da TE, viaggiatrice. Un dono, ho bisogno che tu lo consegni...}{}{}{}{}
 {41}{Certamente. Cosa desiderate che io faccia?}{}{5}{}{51}{}
 {42}{Preferirei di no. Qualche altra domanda?}{}{5}{}{15}{}
 {43}{Uh... Va bene! Cosa tu bisogno che io faccio?}{}{-4}{}{51}{}
@@ -91,14 +91,14 @@
 {107}{Lo scoprirai a suo tempo. Fidati, sarai felice quando lo scoprirai...}{Lo scoprirai a suo tempo. Fidati, sarai felice quando lo scoprirai...}{}{}{}{}
 {108}{Vi ringrazio quindi in anticipo. Buona giornata...}{}{5}{}{0}{}
 {109}{Va bene! Ciao ciao, signora!}{}{-4}{}{0}{}
-{113}{Salve. Vi stavo aspettando, viaggiatore.}{Salve. Vi stavo aspettando, viaggiatore.}{}{}{}{}
+{113}{Salve. Vi stavo aspettando, viaggiatore.}{Salve. Vi stavo aspettando, viaggiatrice.}{}{}{}{}
 {114}{Davvero? E perché mai?}{}{5}{}{123}{}
 {115}{Sono qui per la sfera di cristallo, Madame.}{}{5}{}{138}{}
 {116}{Forse farei meglio ad andarmene...}{}{5}{}{}{fl 121}
 {117}{Uh... pecché?}{}{-4}{}{123}{}
 {118}{Io voglio solo palla...}{}{-4}{}{138}{}
 {119}{Forse è meglio se vado...}{}{-4}{}{}{fl 121}
-{121}{Benissimo, viaggiatore. Ma dovremo parlare presto. MOLTO presto...}{Benissimo, viaggiatore. Ma dovremo parlare presto. MOLTO presto...}{}{}{}{}
+{121}{Benissimo, viaggiatore. Ma dovremo parlare presto. MOLTO presto...}{Benissimo, viaggiatrice. Ma dovremo parlare presto. MOLTO presto...}{}{}{}{}
 {123}{Penso che tu sappia il perché. [Ti guarda, con i suoi scuri occhi che brillano alla luce della candela.] Stai parlando con Delores Beston. Conosco il vero motivo per cui sei qui, ma non credo che TU lo sappia...}{Penso che tu sappia il perché. [Ti guarda, con i suoi scuri occhi che brillano alla luce della candela.] Stai parlando con Delores Beston. Conosco il vero motivo per cui sei qui, ma non credo che TU lo sappia...}{}{}{}{}
 {124}{Non credo che abbiate capito, Madame... Non ho preso alcuna decisione...}{}{5}{qu1064 1}{133}{}
 {125}{Tutto questo sarà molto semplice se vi limitate a darmi la sfera...}{}{5}{qu1064 2}{138}{}
@@ -128,7 +128,7 @@
 {155}{[Il fuoco nei suoi occhi si placa. Sussurra...] Ottimo. Credo che tu abbia scelto saggiamente, viandante. Puoi prendere la sfera di cristallo. Ti chiedo solo di portarla a Delores e dargliela...}{[Il fuoco nei suoi occhi si placa. Sussurra...] Ottimo. Credo che tu abbia scelto saggiamente, viandante. Puoi prendere la sfera di cristallo. Ti chiedo solo di portarla a Delores e dargliela...}{}{}{}{qu1065 1}
 {156}{Cosa? Ma pensavo...}{}{5}{}{161}{}
 {157}{EH? Ora sono davvero confuso...}{}{-4}{}{161}{}
-{161}{Le cose non sono sempre come sembrano, viaggiatore. Ti chiedo di farlo per me... lo farai?}{Le cose non sono sempre come sembrano, viaggiatore. Ti chiedo di farlo per me... lo farai?}{}{}{}{}
+{161}{Le cose non sono sempre come sembrano, viaggiatore. Ti chiedo di farlo per me... lo farai?}{Le cose non sono sempre come sembrano, viaggiatrice. Ti chiedo di farlo per me... lo farai?}{}{}{}{}
 {162}{Cosa ottengo in cambio?}{}{5}{qb1063 3}{170}{}
 {163}{Cosa ottengo in cambio?}{}{5}{qa1063 4}{187}{lf4 1}
 {164}{Che prendo se faccio?}{}{-4}{qb1063 3}{170}{}

@@ -10,8 +10,8 @@
 {10}{Io dico ciao!}{}{-4}{lf 13 0}{457}{lf 13 1}
 {11}{Io dico ciao!}{}{-4}{lf 13 1}{304}{ }
 {12}{E:}{}{1}{}{0}{}
-{13}{Aiuto! Guardie! C'è un pazzo nel club!}{Aiuto! Guardie! C'è un pazzo nel club!}{}{}{}{ }
-{14}{[Sembra ripensarci per un momento.] Hmmm... beh, signore, ritratto le mie osservazioni alla luce della vostra minaccia di violenza. Ebbene, che cosa volete? Ho tutta la vostra attenzione adesso. [Vi fissa con sarcasmo.] Su, su, parlate, cos'è questa faccenda così dannatamente importante?}{[Sembra ripensarci per un momento.] Hmmm... beh, signore, ritratto le mie osservazioni alla luce della vostra minaccia di violenza. Ebbene, che cosa volete? Ho tutta la vostra attenzione adesso. [Vi fissa con sarcasmo.] Su, su, parlate, cos'è questa faccenda così dannatamente importante?}{}{}{}{}
+{13}{Aiuto! Guardie! C'è un pazzo nel club!}{Aiuto! Guardie! C'è una pazza nel club!}{}{}{}{ }
+{14}{[Sembra ripensarci per un momento.] Hmmm... beh, signore, ritratto le mie osservazioni alla luce della vostra minaccia di violenza. Ebbene, che cosa volete? Ho tutta la vostra attenzione adesso. [Vi fissa con sarcasmo.] Su, su, parlate, cos'è questa faccenda così dannatamente importante?}{[Sembra ripensarci per un momento.] Hmmm... beh, signora, ritratto le mie osservazioni alla luce della vostra minaccia di violenza. Ebbene, che cosa volete? Ho tutta la vostra attenzione adesso. [Vi fissa con sarcasmo.] Su, su, parlate, cos'è questa faccenda così dannatamente importante?}{}{}{}{}
 {15}{La vostra mancanza di rispetto vi è costata la vita.}{}{5}{}{}{co, fl 13}
 {16}{Le rubo solo un momento del suo tempo.}{}{5}{}{27}{}
 {17}{F:}{}{5}{}{0}{ }
@@ -112,13 +112,13 @@
 {177}{Occhi di serpente! Hai tirato un UNO e un UNO.}{Hai tirato un UNO e un UNO.}{}{}{}{ }
 {178}{Maledetti dadi!}{}{1}{lf2 0}{-56}{ }
 {179}{Maledetti dadi!}{}{1}{lf2 1}{-56}{ }
-{185}{Avete vinto, amico mio.}{Avete vinto, amico mio.}{}{}{}{re 50}
+{185}{Avete vinto, amico mio.}{Avete vinto, amica mia.}{}{}{}{re 50}
 {186}{È pronto a ricominciare?}{}{1}{gv1019 5}{-59}{$$ 1 }
 {187}{È pronto a ricominciare?}{}{1}{gv1019 10}{-59}{$$ 10 }
 {188}{È pronto a ricominciare?}{}{1}{gv1019 100}{-59}{$$ 100 }
 {189}{È pronto a ricominciare?}{}{1}{gv1019 1000}{-59}{$$ 1000 }
 {190}{È pronto a ricominciare?}{}{1}{gv1019 2000}{-59}{$$ 2000 }
-{196}{Avete perso, amico mio.}{Avete perso, amico mio.}{}{}{}{lf 19 1, re 50}
+{196}{Avete perso, amico mio.}{Avete perso, amica mia.}{}{}{}{lf 19 1, re 50}
 {197}{È pronto a ricominciare?}{}{1}{gv1019 5, $$ 10}{-59}{$$ -5 }
 {198}{È pronto a ricominciare?}{}{1}{gv1019 10, $$ 20}{-59}{$$ -10 }
 {199}{È pronto a ricominciare?}{}{1}{gv1019 100, $$ 200}{-59}{$$ -100 }
@@ -147,7 +147,7 @@
 {231}{Sarò lieto di concederle un piccolo prestito.}{Sarò lieto di concederle un piccolo prestito.}{}{}{}{ }
 {232}{Davvero sportivo da parte sua, signore. Sono in debito con lei.}{}{5}{rp -1009}{209}{$$ 5000 , rp 1009}
 {233}{Preferirei non indebitarmi.}{}{5}{}{237}{ }
-{237}{È stato un piacere lanciare i dadi con lei, signore. Spero che potremo ripeterlo molto presto. Ha stile e una certa abilità, attendo con piacere le nostre prossime partite.}{È stato un piacere lanciare i dadi con lei, signore. Spero che potremo ripeterlo molto presto. Ha stile e una certa abilità, attendo con piacere le nostre prossime partite.}{}{}{}{ }
+{237}{È stato un piacere lanciare i dadi con lei, signore. Spero che potremo ripeterlo molto presto. Ha stile e una certa abilità, attendo con piacere le nostre prossime partite.}{È stato un piacere lanciare i dadi con lei, signora. Spero che potremo ripeterlo molto presto. Ha stile e una certa abilità, attendo con piacere le nostre prossime partite.}{}{}{}{ }
 {238}{Non ne dubito affatto.}{}{5}{}{321}{ }
 {243}{Sono un giocatore d'azzardo, giovane, e questo non si impara a scuola. Ti permetterò di frequentarmi qui al club. Lanceremo i dadi insieme. Con un po' di acume, potresti persino imparare a diventare al mio livello, anche se non ho ancora incontrato nessuno capace di farlo. Se quel giorno dovesse mai arrivare, avrai raggiunto il rango di maestro giocatore d'azzardo.}{Sono un giocatore d'azzardo, giovane, e questo non si impara a scuola. Ti permetterò di frequentarmi qui al club. Lanceremo i dadi insieme. Con un po' di acume, potresti persino imparare a diventare al mio livello, anche se non ho ancora incontrato nessuno capace di farlo. Se quel giorno dovesse mai arrivare, avrai raggiunto il rango di maestro giocatore d'azzardo.}{}{}{}{qu 1108 1 }
 {244}{Sarebbe un grande onore per me avere una simile opportunità.}{}{5}{}{250}{qu 1108 2 }
@@ -177,7 +177,7 @@
 {282}{Sì.}{}{5}{}{278}{ }
 {285}{Senza dubbio avrà sentito parlare di un gioco chiamato Dadi del Gentiluomo. È l'unico gioco che pratico.}{Senza dubbio avrà sentito parlare di un gioco chiamato Dadi del Gentiluomo. È l'unico gioco che pratico.}{}{}{}{ }
 {286}{Le regole variano così tanto... come si gioca qui a Tarant?}{}{5}{}{474}{ }
-{288}{Io gioco puntate alte, signore. Giocare per meno di 1000 monete a partita è una perdita di tempo. A tal fine, richiedo una somma iniziale non inferiore a 5000 monete. Spero che non mi farà perdere tempo, @pcname@. Oppure sono solo chiacchiere senza nulla a sostenerle?}{Io gioco puntate alte, signore. Giocare per meno di 1000 monete a partita è una perdita di tempo. A tal fine, richiedo una somma iniziale non inferiore a 5000 monete. Spero che non mi farà perdere tempo, @pcname@. Oppure sono solo chiacchiere senza nulla a sostenerle?}{}{}{}{lf 27 1}
+{288}{Io gioco puntate alte, signore. Giocare per meno di 1000 monete a partita è una perdita di tempo. A tal fine, richiedo una somma iniziale non inferiore a 5000 monete. Spero che non mi farà perdere tempo, @pcname@. Oppure sono solo chiacchiere senza nulla a sostenerle?}{Io gioco puntate alte, signora. Giocare per meno di 1000 monete a partita è una perdita di tempo. A tal fine, richiedo una somma iniziale non inferiore a 5000 monete. Spero che non mi farà perdere tempo, @pcname@. Oppure sono solo chiacchiere senza nulla a sostenerle?}{}{}{}{lf 27 1}
 {289}{Non porto con me tutto quel denaro contante.}{}{5}{$$ -4999}{387}{ }
 {290}{Tornerò. Arrivederci.}{}{5}{$$ -4999}{0}{ }
 {291}{Ho denaro a sufficienza per la sua partita, signore.}{}{5}{$$ 5000}{209}{ }
@@ -271,10 +271,10 @@
 {411}{Davvero, signore, se sceglie di comportarsi da insolvente, non posso fermarla. Non mi abbasso a risse o duelli. Credevo che lei fosse un uomo di parola, ma ormai è evidente che non lo è! Non mi interessa affatto ciò che fa, signore, poiché tutta questa faccenda comincia a irritarmi. Sto valutando di annullare del tutto il nostro accordo.}{Davvero, signora, se sceglie di comportarsi da insolvente, non posso fermarla. Non mi abbasso a risse o duelli. Credevo che lei fosse una donna di parola, ma ormai è evidente che non lo è! Non mi interessa affatto ciò che fa, signora, poiché tutta questa faccenda comincia a irritarmi. Sto valutando di annullare del tutto il nostro accordo.}{}{}{}{ }
 {412}{Cercherò di procurarmi i suoi soldi. Arrivederci.}{}{5}{}{0}{ }
 {413}{Ho la certezza che abbia barato. Non pagherò.}{}{5}{}{0}{rp 1010, re -10 }
-{418}{Basta così, signore! È sbalorditivo! Di questo passo mi manderà in rovina in un attimo. Ha prosciugato i miei fondi e oggi ammetto di aver trovato un mio pari. Lei è un maestro del gioco d'azzardo. Congratulazioni.}{Basta così, signore! È sbalorditivo! Di questo passo mi manderà in rovina in un attimo. Ha prosciugato i miei fondi e oggi ammetto di aver trovato un mio pari. Lei è un maestro del gioco d'azzardo. Congratulazioni.}{}{}{}{lc 2 0 }
+{418}{Basta così, signore! È sbalorditivo! Di questo passo mi manderà in rovina in un attimo. Ha prosciugato i miei fondi e oggi ammetto di aver trovato un mio pari. Lei è un maestro del gioco d'azzardo. Congratulazioni.}{Basta così, signora! È sbalorditivo! Di questo passo mi manderà in rovina in un attimo. Ha prosciugato i miei fondi e oggi ammetto di aver trovato un mio pari. Lei è un maestro del gioco d'azzardo. Congratulazioni.}{}{}{}{lc 2 0 }
 {419}{Sapevo che sarebbe arrivato questo giorno.}{}{5}{}{392}{ }
 {420}{I vostri fondi? Denaro che avete vinto da me! Esigo soddisfazione!}{}{5}{}{392}{ }
-{425}{Avete già esaurito il vostro credito, signore, ed è davvero spiacevole che non siate riuscito a recuperare le vostre perdite. Fareste meglio a sistemare le vostre finanze e tornare con il denaro.}{Avete già esaurito il vostro credito, signore, ed è davvero spiacevole che non siate riuscito a recuperare le vostre perdite. Fareste meglio a sistemare le vostre finanze e tornare con il denaro.}{}{}{}{ }
+{425}{Avete già esaurito il vostro credito, signore, ed è davvero spiacevole che non siate riuscito a recuperare le vostre perdite. Fareste meglio a sistemare le vostre finanze e tornare con il denaro.}{Avete già esaurito il vostro credito, signora, ed è davvero spiacevole che non siate riuscita a recuperare le vostre perdite. Fareste meglio a sistemare le vostre finanze e tornare con il denaro.}{}{}{}{ }
 {426}{Cercherò di procurarmi i suoi soldi. Arrivederci.}{}{5}{}{0}{ }
 {427}{Avete barato e non ho intenzione di pagare!}{}{5}{}{411}{ }
 {433}{Sono lieto di aver sistemato questa faccenda. Ora che il suo debito è stato saldato, vogliamo tentare di nuovo la sorte ai dadi?}{Sono lieto di aver sistemato questa faccenda. Ora che il suo debito è stato saldato, vogliamo tentare di nuovo la sorte ai dadi?}{}{}{}{ }
@@ -294,7 +294,7 @@
 {458}{Io volere sapere che posto è questo?}{}{-4}{}{344}{}
 {459}{Io volere sapere chi sei tu?}{}{-4}{}{350}{}
 {460}{E:}{}{1}{}{0}{}
-{463}{[Sembra ricordare qualcosa.] Siete voi @pcname@, il giocatore?}{[Sembra ricordare qualcosa.] Siete voi @pcname@, il giocatore?}{}{}{}{lf 15 1}
+{463}{[Sembra ricordare qualcosa.] Siete voi @pcname@, il giocatore?}{[Sembra ricordare qualcosa.] Siete voi @pcname@, la giocatrice?}{}{}{}{lf 15 1}
 {464}{Sì, sono io.}{}{5}{}{467}{ }
 {467}{Mi perdoni se sono stato sbrigativo. È un piacere fare la sua conoscenza, @pcname@! Ho sentito parlare bene di lei, si dice che abbia talento per le scommesse. Che cosa la porta al Club?}{Mi perdoni se sono stato sbrigativo. È un piacere fare la sua conoscenza, @pcname@! Ho sentito parlare bene di lei, si dice che abbia talento per le scommesse. Che cosa la porta al Club?}{}{}{}{re +20 }
 {468}{Voi siete il Maestro. Sono qui per imparare.}{}{5}{sk 8 20}{243}{re+ 5 }

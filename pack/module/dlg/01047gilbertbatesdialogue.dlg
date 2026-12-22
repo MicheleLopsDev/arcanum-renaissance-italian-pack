@@ -8,7 +8,7 @@
 {12}{Me lo ha dato un tizio dall'aspetto strano.}{}{5}{ra 5}{30}{ }
 {13}{Me lo ha dato uno gnomo dall'aspetto strano mentre stava morendo.}{}{5}{ra 2}{30}{ }
 {14}{Preferirei non dirlo.}{}{5}{}{1070}{ }
-{20}{Uno gnomo! Che razza di buffonata è questa? Sei sicuro che non fosse un nano?}{Uno gnomo! Che razza di buffonata è questa? Sei sicuro che non fosse un nano?}{}{3}{}{ }
+{20}{Uno gnomo! Che razza di buffonata è questa? Sei sicuro che non fosse un nano?}{Uno gnomo! Che razza di buffonata è questa? Sei sicura che non fosse un nano?}{}{3}{}{ }
 {21}{Certamente. Non ho mai visto un nano magro e senza barba.}{}{5}{}{60}{ }
 {22}{Perché mai un nano dovrebbe avere il vostro anello?}{}{5}{}{1090}{ }
 {30}{Strano? Che cosa intendete mai dire, di grazia?}{Strano? Che cosa intendete mai dire, di grazia?}{}{4}{}{ }
@@ -73,10 +73,10 @@
 {212}{Il vostro problema è che siete vissuto troppo a lungo. Lasciate che vi sistemi.}{}{5}{}{0}{fl  1050 ,co}
 {220}{Sì, avete ragione. Sembra proprio una somma ragionevole.}{Sì, avete ragione. Sembra proprio una somma ragionevole.}{}{18}{}{ }
 {221}{Ecco il vostro anello.}{}{5}{}{180}{in 2804, $$300 }
-{230}{Vi siete introdotto furtivamente in casa mia senza essere visto, eh? Mmm. Credo proprio di avere un incarico per un individuo come voi.}{Vi siete introdotto furtivamente in casa mia senza essere visto, eh? Mmm. Credo proprio di avere un incarico per un individuo come voi.}{}{19}{}{ }
+{230}{Vi siete introdotto furtivamente in casa mia senza essere visto, eh? Mmm. Credo proprio di avere un incarico per un individuo come voi.}{Vi siete introdotta furtivamente in casa mia senza essere visto, eh? Mmm. Credo proprio di avere un incarico per un individuo come voi.}{}{19}{}{ }
 {231}{E sarebbe a dire?}{}{5}{}{120}{ }
 {232}{Mi spiace, non mi interessa.}{}{5}{}{140}{re -10 }
-{240}{Non ti riconosco, sei nuovo da queste parti?}{Non ti riconosco, sei nuovo da queste parti?}{}{20}{}{ }
+{240}{Non ti riconosco, sei nuovo da queste parti?}{Non ti riconosco, sei nuova da queste parti?}{}{20}{}{ }
 {241}{In verità, non sono un servitore, ma è imperativo che io parli con te.}{}{5}{ni 2804}{250}{gf1024 1 }
 {242}{Non sono un servitore. Devo parlarvi di questo anello.}{}{5}{in 2804}{10}{gf1024 1 }
 {249}{Sì, signore. Perdonate l'interruzione, tolgo subito il disturbo.}{}{5}{}{0}{ }
@@ -87,7 +87,7 @@
 {254}{Il motivo per cui sono qui è ben più importante. Appleby sta cercando di rovinarvi.}{}{5}{qu1039 1, gf1006 0}{260}{gf1012 1 }
 {255}{Non ha importanza. Sono qui per parlare di questo anello. [Mostra l'anello.]}{}{5}{in 2804, lf13 0}{10}{lf3 1 }
 {256}{Il motivo per cui sono qui è ben più importante. Appleby sta cercando di rovinarvi.}{}{5}{ gf1006 1}{290}{gf1012 1 }
-{260}{E hai scelto di condividere questo con me a quale scopo? Forse sei stanco di vivere?}{E hai scelto di condividere questo con me a quale scopo? Forse sei stanco di vivere?}{}{22}{}{ }
+{260}{E hai scelto di condividere questo con me a quale scopo? Forse sei stanco di vivere?}{E hai scelto di condividere questo con me a quale scopo? Forse sei stanca di vivere?}{}{22}{}{ }
 {261}{Avevo bisogno di potervi parlare di questo anello.}{}{5}{in 2804, lf13 0}{10}{lf13 1 }
 {262}{Devo parlarvi di un anello. [Descrivi l'anello]}{}{5}{ni 2804, lf13 0}{10}{lf13 1 }
 {263}{Au contraire! Dovete essere voi a essere stanco della vita per parlarmi in questo modo!}{}{5}{ch 14}{270}{re -10 }
@@ -135,7 +135,7 @@
 {360}{Co... cosa avete detto? Io, ehm, non ho mai, cioè, non so nulla riguardo... riguardo a loro...}{Co... cosa avete detto? Io, ehm, non ho mai, cioè, non so nulla riguardo... riguardo a loro...}{}{32}{}{ }
 {361}{Sono stato in fondo alle loro miniere. So che c'eravate anche voi.}{}{5}{}{370}{ }
 {362}{Devo essermi sbagliato. Addio.}{}{5}{}{0}{ }
-{370}{Ci siete stato? Sapete cosa è successo loro?}{Ci siete stato? Sapete cosa è successo loro?}{}{33}{}{ }
+{370}{Ci siete stato? Sapete cosa è successo loro?}{Ci siete stata? Sapete cosa è successo loro?}{}{33}{}{ }
 {371}{Sono stati banditi sull'Isola della Disperazione, per colpa vostra.}{}{5}{}{1065}{ }
 {380}{E perché mai il villano del villaggio dovrebbe rivolgersi a me?}{E perché mai il villano del villaggio dovrebbe rivolgersi a me?}{}{34}{}{ }
 {381}{Io ammazza saba tores.}{}{-4}{gf1007 0, qu1040 4}{390}{ }
@@ -143,17 +143,17 @@
 {383}{Tu anello? [Mostra anello.]}{}{-4}{gf1007 0, qb1040 3, in 2804, lf13 0}{400}{lf13 1 }
 {384}{Io aveva anello. [Tenti goffamente di descrivere l'anello.]}{}{-4}{gf1007 0, qb1040 3, ni 2804, lf13 0}{400}{lf13 1 }
 {389}{Ugha?}{}{-4}{}{0}{ }
-{390}{Quando le mie guardie mi hanno riferito che dovevate parlarmi, hanno omesso di menzionare che eravate un perfetto idiota.}{Quando le mie guardie mi hanno riferito che dovevate parlarmi, hanno omesso di menzionare che eravate un perfetto idiota.}{}{35}{}{ }
+{390}{Quando le mie guardie mi hanno riferito che dovevate parlarmi, hanno omesso di menzionare che eravate un perfetto idiota.}{Quando le mie guardie mi hanno riferito che dovevate parlarmi, hanno omesso di menzionare che eravate una perfetta idiota.}{}{35}{}{ }
 {391}{Questo tuo anello?}{}{-4}{in 2804, lf13 0}{400}{lf13 1 }
 {392}{Io aveva anello. [Tenti goffamente di descrivere l'anello.]}{}{-4}{ni 2804, lf13 0}{400}{lf13 1 }
 {399}{Uhfgnmm.}{}{-4}{}{0}{ }
 {400}{Dove avete preso quell'anello? Ve l'ha dato un nano?}{Dove avete preso quell'anello? Ve l'ha dato un nano?}{}{36}{}{ }
 {401}{No. Stupido gnomo con la cicatrice dato. Poi morto.}{}{-4}{}{405}{ }
-{405}{Cicatrice? Dove si trovava questa cicatrice? Parlate forte, ignorante stolto!}{Cicatrice? Dove si trovava questa cicatrice? Parlate forte, ignorante stolto!}{}{37}{}{ }
+{405}{Cicatrice? Dove si trovava questa cicatrice? Parlate forte, ignorante stolto!}{Cicatrice? Dove si trovava questa cicatrice? Parlate forte, ignorante stolta!}{}{37}{}{ }
 {406}{Occhio.}{}{-4}{}{410}{ }
 {410}{Siano tutti maledetti all'inferno! Che cosa ti hanno fatto, Stennar?}{Siano tutti maledetti all'inferno! Che cosa ti hanno fatto, Stennar?}{}{38}{}{ }
 {411}{Io no Stennar.}{}{-4}{}{415}{ }
-{415}{So benissimo che non sei Stennar, idiota. Fa' finta di non essere un completo imbecille e ascolta. Ho bisogno di condividere questa storia con qualcuno e, guarda caso, non ne capirai comunque la metà.}{So benissimo che non sei Stennar, idiota. Fa' finta di non essere un completo imbecille e ascolta. Ho bisogno di condividere questa storia con qualcuno e, guarda caso, non ne capirai comunque la metà.}{}{39}{}{ }
+{415}{So benissimo che non sei Stennar, idiota. Fa' finta di non essere un completo imbecille e ascolta. Ho bisogno di condividere questa storia con qualcuno e, guarda caso, non ne capirai comunque la metà.}{So benissimo che non sei Stennar, idiota. Fa' finta di non essere una completa imbecille e ascolta. Ho bisogno di condividere questa storia con qualcuno e, guarda caso, non ne capirai comunque la metà.}{}{39}{}{ }
 {416}{D'accordo.}{}{-4}{}{-42}{ru2017 }
 {417}{Io rubato libro. Niente storia.}{}{-4}{qu1014 2}{420}{ }
 {420}{(Hmmm. Potrebbe essere abbastanza stupido da fare qualcosa per me.) TU VAI ALLE MINIERE DI MONTAGNA NERA E TROVI DOVE È ANDATO IL CLANO, OKAY?}{(Hmmm. Potrebbe essere abbastanza stupida da fare qualcosa per me.) TU VAI ALLE MINIERE DI MONTAGNA NERA E TROVI DOVE È ANDATO IL CLANO, OKAY?}{}{40}{}{ }
@@ -162,7 +162,7 @@
 {423}{No!}{}{-4}{}{430}{ }
 {425}{Segnerò la vostra mappa. E ora filate. Tornate quando avrete finito.}{Segnerò la vostra mappa. E ora filate. Tornate quando avrete finito.}{}{41}{}{mm 7, ss 4, gf1024 1 }
 {426}{Brutto ceffo.}{}{-4}{}{0}{ }
-{430}{Osate?! Vi consiglio di ricredervi, sciocco!}{Osate?! Vi consiglio di ricredervi, sciocco!}{}{42}{}{ }
+{430}{Osate?! Vi consiglio di ricredervi, sciocco!}{Osate?! Vi consiglio di ricredervi, sciocca!}{}{42}{}{ }
 {431}{Sì?}{}{-4}{qu1014 2}{425}{ }
 {432}{Sì?}{}{-4}{qb1014 1}{425}{qu1013 2 }
 {433}{No!}{}{-4}{}{0}{fl  1050 ,co}
@@ -185,7 +185,7 @@
 {473}{Tornerò con le informazioni che avete richiesto.}{}{5}{ni2804}{0}{ }
 {480}{Banditi? Dove?}{Banditi? Dove?}{}{47}{}{ }
 {481}{Isola dispa?}{}{-4}{}{-42}{ }
-{490}{Siete tornato! Ditemi, quali novità?}{Siete tornato! Ditemi, quali novità?}{}{48}{}{ }
+{490}{Siete tornato! Ditemi, quali novità?}{Siete tornata! Ditemi, quali novità?}{}{48}{}{ }
 {491}{I nani sono stati banditi sull'Isola della Disperazione perché, ehm...}{}{5}{gf1007 1, lf1 0}{500}{lf1 1  }
 {492}{Vi ho portato l'anello. [Dagli l'anello.]}{}{5}{lf2 1, in 2804}{620}{in 2804 }
 {493}{Ho deciso di recarmi all'Isola della Disperazione. Come ci si arriva?}{}{5}{qu1013 4, qu1015 1, gf2542 1}{530}{qu1015 2 }
@@ -286,7 +286,7 @@
 {740}{Cosa farete ora?}{Cosa farete ora?}{}{74}{}{ }
 {741}{Vado a parlare con gli elfi oscuri.}{}{5}{re 49}{720}{ }
 {742}{Vado a parlare con gli elfi oscuri.}{}{5}{re -48}{820}{ }
-{750}{Certo, amico mio, certo. Ma ditemi, quale scusa hanno accampato perché noi la bevessimo come scolari naif?}{Certo, amico mio, certo. Ma ditemi, quale scusa hanno accampato perché noi la bevessimo come scolari naif?}{}{75}{}{ }
+{750}{Certo, amico mio, certo. Ma ditemi, quale scusa hanno accampato perché noi la bevessimo come scolari naif?}{Certo, amica mia, certo. Ma ditemi, quale scusa hanno accampato perché noi la bevessimo come scolari naif?}{}{75}{}{ }
 {751}{Non ho ancora parlato con loro. Sto andando a parlarci proprio ora.}{}{5}{qb1018 2}{720}{ }
 {752}{Ne danno la colpa agli elfi oscuri.}{}{5}{qa1018 3}{730}{ }
 {760}{Che cosa, in nome di tutto ciò che è sacro, vi induce a degnarvi di rivolgermi la parola? Presumo abbiate qualche informazione pertinente da riferirmi.}{Che cosa, in nome di tutto ciò che è sacro, vi induce a degnarvi di rivolgermi la parola? Presumo abbiate qualche informazione pertinente da riferirmi.}{}{76}{}{ }
@@ -302,11 +302,11 @@
 {770}{Suppongo di esservi debitore di un ringraziamento per questo. Ecco un pegno della mia gratitudine. [Vi porge dell'oro.]}{Suppongo di esservi debitore di un ringraziamento per questo. Ecco un pegno della mia gratitudine. [Vi porge dell'oro.]}{}{77}{}{$$100 }
 {771}{A:}{}{5}{}{610}{ in2804 }
 {772}{Ma brutto spilorcio tirchio! 100 monete sono un insulto!}{}{5}{}{1020}{re -15 }
-{780}{Non sono affatto sicuro che dovrei assumervi come mio emissario. Non mi piacete, né mi piacciono i sentimenti che suscitereste nella gente rappresentando il nome dei Bates.}{Non sono affatto sicuro che dovrei assumervi come mio emissario. Non mi piacete, né mi piacciono i sentimenti che suscitereste nella gente rappresentando il nome dei Bates.}{}{78}{}{ }
+{780}{Non sono affatto sicuro che dovrei assumervi come mio emissario. Non mi piacete, né mi piacciono i sentimenti che suscitereste nella gente rappresentando il nome dei Bates.}{Non sono affatto sicuro che dovrei assumervi come mia emissaria. Non mi piacete, né mi piacciono i sentimenti che suscitereste nella gente rappresentando il nome dei Bates.}{}{78}{}{ }
 {781}{Vi prego di concedermi questa opportunità per dimostrarvi il mio valore.}{}{5}{ch 14}{800}{re +15 }
 {782}{Vi prego di concedermi questa opportunità per dimostrarvi il mio valore.}{}{5}{ch -14}{790}{ }
 {784}{Sono indeciso se sventrarvi o decapitarvi.}{}{5}{}{0}{fl  1050 ,co}
-{790}{Come desideri, bifolco. Ma bada al mio avvertimento: se getterai disonore sulla mia casata, ti farò braccare e uccidere come il cane che sei.}{Come desideri, bifolco. Ma bada al mio avvertimento: se getterai disonore sulla mia casata, ti farò braccare e uccidere come il cane che sei.}{}{79}{}{ }
+{790}{Come desideri, bifolco. Ma bada al mio avvertimento: se getterai disonore sulla mia casata, ti farò braccare e uccidere come il cane che sei.}{Come desideri, bifolca. Ma bada al mio avvertimento: se getterai disonore sulla mia casata, ti farò braccare e uccidere come il cane che sei.}{}{79}{}{ }
 {791}{Vi ringrazio per questa opportunità, signore.}{}{5}{qu1013 1}{810}{ }
 {792}{Vi ringrazio per questa opportunità, signore.}{}{5}{qu1013 4, qb1015 3, gf2542 1}{530}{ }
 {799}{Rifletterò sul vostro avvertimento mentre mi pulisco i denti con le vostre ossa.}{}{5}{}{0}{fl  1050 ,co}
@@ -425,7 +425,7 @@
 {1077}{Me lo ha dato un tizio dall'aspetto strano.}{}{5}{ra 5}{30}{ }
 {1078}{Me lo ha dato uno gnomo dall'aspetto strano mentre stava morendo.}{}{5}{ra 2}{30}{ }
 {1079}{Faresti bene a moderare i toni. Qui le domande le faccio io.}{}{5}{}{1082}{re -5 }
-{1082}{Ignorerò la vostra mancanza di rispetto per una volta, a patto che mi diciate come siete entrato in possesso di quell'anello.}{Ignorerò la vostra mancanza di rispetto per una volta, a patto che mi diciate come siete entrato in possesso di quell'anello.}{}{120}{}{ }
+{1082}{Ignorerò la vostra mancanza di rispetto per una volta, a patto che mi diciate come siete entrato in possesso di quell'anello.}{Ignorerò la vostra mancanza di rispetto per una volta, a patto che mi diciate come siete entrata in possesso di quell'anello.}{}{120}{}{ }
 {1083}{Me lo ha dato uno gnomo mentre stava morendo.}{}{5}{ra -5, ra -2}{20}{ }
 {1084}{Me lo ha dato un tizio dall'aspetto strano.}{}{5}{ra 5}{30}{ }
 {1085}{Me lo ha dato uno gnomo dall'aspetto strano mentre stava morendo.}{}{5}{ra 2}{30}{ }
@@ -571,7 +571,7 @@
 {1422}{Avete problemi con la manodopera nelle vostre fabbriche?}{}{5}{ra-7}{1460}{ }
 {1423}{K:}{}{5}{}{1290}{ }
 {1429}{E:}{}{5}{}{0}{ }
-{1430}{[Vi guarda con sospetto.] Perché lo chiedete, [fa una pausa a effetto]... mezzorco? Non sarete mica un simpatizzante dei lavoratori, vero? Un "sindacalista", forse? Vi posso assicurare che i miei operai sono felici di avere il lavoro che offro loro. Tratto la vostra gente meglio di qualsiasi altro proprietario di fabbrica, di questo posso assicurarvi.}{[Vi guarda con sospetto.] Perché lo chiedete, [fa una pausa a effetto]... mezzorco? Non sarete mica un simpatizzante dei lavoratori, vero? Un "sindacalista", forse? Vi posso assicurare che i miei operai sono felici di avere il lavoro che offro loro. Tratto la vostra gente meglio di qualsiasi altro proprietario di fabbrica, di questo posso assicurarvi.}{}{157}{}{ }
+{1430}{[Vi guarda con sospetto.] Perché lo chiedete, [fa una pausa a effetto]... mezzorco? Non sarete mica un simpatizzante dei lavoratori, vero? Un "sindacalista", forse? Vi posso assicurare che i miei operai sono felici di avere il lavoro che offro loro. Tratto la vostra gente meglio di qualsiasi altro proprietario di fabbrica, di questo posso assicurarvi.}{[Vi guarda con sospetto.] Perché lo chiedete, [fa una pausa a effetto]... mezzorca? Non sarete mica un simpatizzante dei lavoratori, vero? Un "sindacalista", forse? Vi posso assicurare che i miei operai sono felici di avere il lavoro che offro loro. Tratto la vostra gente meglio di qualsiasi altro proprietario di fabbrica, di questo posso assicurarvi.}{}{157}{}{ }
 {1431}{Non intendevo insinuare nulla, signore. Ero semplicemente curioso.}{}{5}{}{1440}{re+5 }
 {1432}{Sono certo che ci crediate davvero, razzista oppressore.}{}{5}{}{1450}{re-10 }
 {1433}{K:}{}{5}{}{1290}{ }

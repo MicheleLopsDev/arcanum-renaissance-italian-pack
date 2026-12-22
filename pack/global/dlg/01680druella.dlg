@@ -276,7 +276,7 @@
 {341}{Vi ho già avvertito una volta. Se non mi portate da Sir Garrick adesso per finalizzare il nostro accordo... me ne andrò!}{Vi ho già avvertito una volta. Se non mi portate da Sir Garrick adesso per finalizzare il nostro accordo... me ne andrò!}{}{}{}{re -5}
 {342}{Ancora una volta, mi scuso. Partiamo subito.}{}{5}{}{0}{}
 {343}{Io scusa ancora. Noi va da Sir Gareek ora. Io promette.}{}{-4}{}{0}{}
-{344}{Basta così! Mi avete ingannato ripetutamente e non mi avete condotta da Sir Garrick come avevate promesso. Siete un bugiardo e non ci si può fidare di voi! Addio!}{Basta così! Mi avete ingannato ripetutamente e non mi avete condotta da Sir Garrick come avevate promesso. Siete un bugiardo e non ci si può fidare di voi! Addio!}{}{}{}{re -5}
+{344}{Basta così! Mi avete ingannato ripetutamente e non mi avete condotta da Sir Garrick come avevate promesso. Siete un bugiardo e non ci si può fidare di voi! Addio!}{Basta così! Mi avete ingannato ripetutamente e non mi avete condotta da Sir Garrick come avevate promesso. Siete una bugiarda e non ci si può fidare di voi! Addio!}{}{}{}{re -5}
 {345}{Siamo ad Acquachiara! Mi state portando da Adkin... Non sopporto ancora di vederlo. Me ne vado a Dernholm! Addio!}{Siamo ad Acquachiara! Mi state portando da Adkin... Non sopporto ancora di vederlo. Me ne vado a Dernholm! Addio!}{}{}{}{re 20, lv, lf 6 1, qu 1114 6, rp -1074}
 {346}{Aspetta! Non te ne andare...}{}{5}{}{0}{fl 344}
 {347}{Mi avete importunato abbastanza, donna! Ora la pagherete...}{}{5}{}{}{co, fl 48}
@@ -295,7 +295,7 @@
 {362}{Eheh. Io vado via adesso. Ciao!}{}{-4}{}{365}{}
 {363}{Scusa dama. Io deve andare, non resta per tuo matrimonio. Ciao-ciao.}{}{-4}{}{365}{}
 {364}{Non essere triste... Io ricorda! Io uccide Sir Garrick ora!}{}{-4}{}{-27}{}
-{365}{Mentitore! Ingannatore! Distruggetelo subito! Non avete ALCUN onore?!?}{Mentitore! Ingannatore! Distruggetelo subito! Non avete ALCUN onore?!?}{}{}{}{}
+{365}{Mentitore! Ingannatore! Distruggetelo subito! Non avete ALCUN onore?!?}{Mentitrice! Ingannatrice! Distruggetela subito! Non avete ALCUN onore?!?}{}{}{}{}
 {366}{Non so di cosa stiate parlando. Addio.}{}{5}{}{0}{fl 372}
 {367}{Sir Garrick... forse dovreste tenere a bada la vostra promessa sposa?}{}{5}{}{0}{fl 372}
 {368}{Addio milady. Possa il vostro matrimonio essere colmo di beatitudine.}{}{5}{}{0}{fl 372}

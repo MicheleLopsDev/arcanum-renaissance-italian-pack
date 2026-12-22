@@ -7,7 +7,7 @@
 {12}{Ciao! Io non molto intelligente. Tu chi?}{}{-4}{me 0}{38}{}
 {13}{Ciao Leeky! Io ho domande!}{}{-4}{me 1}{43}{}
 {14}{E:}{}{-4}{}{0}{}
-{17}{Mi dispiace, ma sto iniziando a provare una certa antipatia per te. Forse sarebbe meglio se tornassi da dove sei venuto...}{Mi dispiace, ma sto iniziando a provare una certa antipatia per te. Forse sarebbe meglio se tornassi da dove sei venuto...}{}{}{}{}
+{17}{Mi dispiace, ma sto iniziando a provare una certa antipatia per te. Forse sarebbe meglio se tornassi da dove sei venuto...}{Mi dispiace, ma sto iniziando a provare una certa antipatia per te. Forse sarebbe meglio se tornassi da dove sei venuta...}{}{}{}{}
 {18}{Di certo uomini ragionevoli non hanno bisogno di parlare tra loro in questo modo...}{1}{5}{}{22}{re +10}
 {19}{Vi prego, buon signore, non potremmo parlare da pari a pari?}{0}{5}{}{22}{re +10}
 {20}{Le vostre maniere lasciano alquanto a desiderare. E così anche la mia pazienza...}{}{5}{}{29}{}
@@ -69,14 +69,14 @@
 {94}{Hai detto qualcosa a proposito del Gigante di Acquachiara...?}{}{5}{}{87}{}
 {95}{Cosa c'è di unico nelle armi fatte qui?}{}{5}{}{78}{}
 {96}{E:}{}{5}{}{0}{}
-{98}{[Un'espressione dura gli attraversa il volto.]  Stai forse mettendo in dubbio la mia abilità, figliolo?  Ti consiglierei di ripensare a quelle parole... sono bravo tanto a maneggiare le lame quanto a forgiarle...}{[Un'espressione dura gli attraversa il volto.]  Stai forse mettendo in dubbio la mia abilità, figliolo?  Ti consiglierei di ripensare a quelle parole... sono bravo tanto a maneggiare le lame quanto a forgiarle...}{}{}{}{}
+{98}{[Un'espressione dura gli attraversa il volto.]  Stai forse mettendo in dubbio la mia abilità, figliolo?  Ti consiglierei di ripensare a quelle parole... sono bravo tanto a maneggiare le lame quanto a forgiarle...}{[Un'espressione dura gli attraversa il volto.]  Stai forse mettendo in dubbio la mia abilità, figliola?  Ti consiglierei di ripensare a quelle parole... sono bravo tanto a maneggiare le lame quanto a forgiarle...}{}{}{}{}
 {99}{Perdonatemi. Incantate anche le armi?}{}{5}{lf3 0, qb1096 4}{119}{re +5}
 {100}{Perdonatemi. Incantate anche le armi?}{}{5}{lf3 1, qb1096 4}{113}{re +5}
 {101}{Ti prego, accetta le mie scuse. Che mi dici del Gigante di Acquachiara...?}{}{5}{}{87}{re +5}
 {102}{Mi scuso, signore. Cos'è il Culto di Geshtianna?}{}{5}{}{93}{re +5}
 {103}{La vostra abilità con la spada non può che essere pari al vostro lavoro scadente...}{}{5}{}{}{co, fl 34}
 {104}{E:}{}{5}{}{0}{}
-{106}{[Un'espressione dura gli attraversa il volto, ma poi si apre in un sorriso.]  Pochi uomini potrebbero dirmi una cosa del genere senza finire alle mani, ma tu sei di tutt'altra tempra... a volte un uomo ha proprio bisogno che gli si ricordi quando si sta montando un po' troppo la testa.  Grazie, amico...}{[Un'espressione dura gli attraversa il volto, ma poi si apre in un sorriso.]  Pochi uomini potrebbero dirmi una cosa del genere senza finire alle mani, ma tu sei di tutt'altra tempra... a volte un uomo ha proprio bisogno che gli si ricordi quando si sta montando un po' troppo la testa.  Grazie, amico...}{}{}{}{}
+{106}{[Un'espressione dura gli attraversa il volto, ma poi si apre in un sorriso.]  Pochi uomini potrebbero dirmi una cosa del genere senza finire alle mani, ma tu sei di tutt'altra tempra... a volte un uomo ha proprio bisogno che gli si ricordi quando si sta montando un po' troppo la testa.  Grazie, amico...}{[Un'espressione dura gli attraversa il volto, ma poi si apre in un sorriso.]  Pochi uomini potrebbero dirmi una cosa del genere senza finire alle mani, ma tu sei di tutt'altra tempra... a volte un uomo ha proprio bisogno che gli si ricordi quando si sta montando un po' troppo la testa.  Grazie, amica...}{}{}{}{}
 {107}{Incanti anche le armi?}{}{5}{lf3 0, qb1096 4}{119}{}
 {108}{Incanti anche le armi?}{}{5}{lf3 1, qb1096 4}{113}{}
 {109}{Hai detto qualcosa a proposito del Gigante di Acquachiara...?}{}{5}{}{87}{}
@@ -94,22 +94,22 @@
 {124}{Hai detto qualcosa a proposito del Gigante di Acquachiara...?}{}{5}{}{87}{}
 {125}{Cos'è il Culto di Geshtianna?}{}{5}{}{93}{}
 {126}{E:}{}{5}{}{0}{}
-{128}{Mh. Sì, sembri un tipo affidabile. Ti dispiacerebbe accertarti che non gli sia capitato nulla di male? E quando gli parlerai, digli che avrò bisogno dei suoi servigi il prima possibile... questa spedizione deve partire entro la fine della settimana. Se lo fai, credo di poter trovare una Lama di Acquachiara extra da darti. Che ne dici, amico?}{Mh. Sì, sembri un tipo affidabile. Ti dispiacerebbe accertarti che non gli sia capitato nulla di male? E quando gli parlerai, digli che avrò bisogno dei suoi servigi il prima possibile... questa spedizione deve partire entro la fine della settimana. Se lo fai, credo di poter trovare una Lama di Acquachiara extra da darti. Che ne dici, amico?}{}{}{}{qu1096 1}
+{128}{Mh. Sì, sembri un tipo affidabile. Ti dispiacerebbe accertarti che non gli sia capitato nulla di male? E quando gli parlerai, digli che avrò bisogno dei suoi servigi il prima possibile... questa spedizione deve partire entro la fine della settimana. Se lo fai, credo di poter trovare una Lama di Acquachiara extra da darti. Che ne dici, amico?}{Mh. Sì, sembri un tipo affidabile. Ti dispiacerebbe accertarti che non gli sia capitato nulla di male? E quando gli parlerai, digli che avrò bisogno dei suoi servigi il prima possibile... questa spedizione deve partire entro la fine della settimana. Se lo fai, credo di poter trovare una Lama di Acquachiara extra da darti. Che ne dici, amica?}{}{}{}{qu1096 1}
 {129}{Sembra un equo scambio. Lo farò...}{}{5}{}{135}{qu1096 2}
 {130}{Ci penserò. Qualche altra domanda...}{}{5}{}{43}{}
 {131}{L'ho già liberato... era stato catturato da un orco...}{}{5}{gf2198 1, gf2199 0}{146}{}
 {132}{L'ho trovato, ma è morto... [Raccontagli cosa è successo.]}{}{5}{gf2198 1, gf2199 1}{165}{}
 {133}{E:}{}{5}{}{0}{}
-{135}{I miei ringraziamenti, forestiero. La sua casa si trova appena a nord-ovest di qui... basta seguire il sentiero fuori città. Quando ti sarai assicurato che il vecchio mago stia bene, torna da me...}{I miei ringraziamenti, forestiero. La sua casa si trova appena a nord-ovest di qui... basta seguire il sentiero fuori città. Quando ti sarai assicurato che il vecchio mago stia bene, torna da me...}{}{}{}{}
+{135}{I miei ringraziamenti, forestiero. La sua casa si trova appena a nord-ovest di qui... basta seguire il sentiero fuori città. Quando ti sarai assicurato che il vecchio mago stia bene, torna da me...}{I miei ringraziamenti, forestiera. La sua casa si trova appena a nord-ovest di qui... basta seguire il sentiero fuori città. Quando ti sarai assicurata che il vecchio mago stia bene, torna da me...}{}{}{}{}
 {136}{K:}{}{1}{}{43}{}
 {137}{E:}{}{1}{}{0}{}
 {141}{Capisco. Spero che tu riesca a scoprire presto cosa gli è accaduto...}{Capisco. Spero che ne trovi presto...}{}{}{}{}
 {142}{K:}{}{1}{}{43}{}
 {143}{E:}{}{1}{}{0}{}
-{146}{Davvero? Ti riferisci al vecchio Drog Dente Nero... vive tra le colline da molto tempo, ma il più delle volte è tutto fumo e niente arrosto... a quanto pare questa volta lo stomaco ha avuto la meglio su di lui. Ben fatto, amico! Ecco la lama che ti avevo promesso. [Te la porge.] Buona giornata...}{Davvero? Ti riferisci al vecchio Drog Dente Nero... vive tra le colline da molto tempo, ma il più delle volte è tutto fumo e niente arrosto... a quanto pare questa volta lo stomaco ha avuto la meglio su di lui. Ben fatto, amico! Ecco la lama che ti avevo promesso. [Te la porge.] Buona giornata...}{}{}{}{qu1096 4, lf1 1, in -2018}
+{146}{Davvero? Ti riferisci al vecchio Drog Dente Nero... vive tra le colline da molto tempo, ma il più delle volte è tutto fumo e niente arrosto... a quanto pare questa volta lo stomaco ha avuto la meglio su di lui. Ben fatto, amico! Ecco la lama che ti avevo promesso. [Te la porge.] Buona giornata...}{Davvero? Ti riferisci al vecchio Drog Dente Nero... vive tra le colline da molto tempo, ma il più delle volte è tutto fumo e niente arrosto... a quanto pare questa volta lo stomaco ha avuto la meglio su di lui. Ben fatto, amica! Ecco la lama che ti avevo promesso. [Te la porge.] Buona giornata...}{}{}{}{qu1096 4, lf1 1, in -2018}
 {147}{K:}{}{1}{}{43}{}
 {148}{E:}{}{1}{}{0}{}
-{165}{[Sembra avvilito.]  Oh cielo.  Dev'essere stato il vecchio Drog Dente Nero.  Quell'ogre vive sulle colline da anni, ma non ha mai dato davvero fastidio a nessuno.  Immagino che lo stomaco abbia avuto la meglio su di lui.  Grazie per averci provato, amico.  Temo che la lama non sarà tua...}{[Sembra avvilito.]  Oh cielo.  Dev'essere stato il vecchio Drog Dente Nero.  Quell'ogre vive sulle colline da anni, ma non ha mai dato davvero fastidio a nessuno.  Immagino che lo stomaco abbia avuto la meglio su di lui.  Grazie per averci provato, amico.  Temo che la lama non sarà tua...}{}{}{}{qu1096 6, lf1 1}
+{165}{[Sembra avvilito.]  Oh cielo.  Dev'essere stato il vecchio Drog Dente Nero.  Quell'ogre vive sulle colline da anni, ma non ha mai dato davvero fastidio a nessuno.  Immagino che lo stomaco abbia avuto la meglio su di lui.  Grazie per averci provato, amico.  Temo che la lama non sarà tua...}{[Sembra avvilito.]  Oh cielo.  Dev'essere stato il vecchio Drog Dente Nero.  Quell'ogre vive sulle colline da anni, ma non ha mai dato davvero fastidio a nessuno.  Immagino che lo stomaco abbia avuto la meglio su di lui.  Grazie per averci provato, amica.  Temo che la lama non sarà tua...}{}{}{}{qu1096 6, lf1 1}
 {166}{K:}{}{1}{}{43}{}
 {167}{E:}{}{1}{}{0}{}
 {171}{Di quali servizi avevate bisogno?}{Di quali servizi avevate bisogno?}{}{}{}{}

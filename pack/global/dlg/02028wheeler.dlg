@@ -47,7 +47,7 @@
 {117}{Non dovrebbe essere troppo difficile. Ho affrontato di molto peggio.}{}{5}{rp1025}{125}{qu1144 1 }
 {118}{Scasserò la serratura sul retro, mi introdurrò di frodo e lo ucciderò di notte.}{}{5}{sk14 15}{155}{qu1144 1 }
 {119}{Potreste avere ragione... forse si potrebbe convincerlo ad arrendersi?}{}{5}{}{165}{lf4 0, lf3 0, qu1145 1 }
-{125}{Ah! Questa è grossa, io... [vi guarda attentamente per un momento] ...ehi! Siete il Macellaio di Acquachiara! [Nota il vostro disagio.] Oh, il vostro segreto è al sicuro con me. Quegli anarchici dell'amore libero si sono meritati quello che hanno avuto, sbandierandolo ai quattro venti e distruggendo le fondamenta della nostra società!}{Ah! Questa è grossa, io... [vi guarda attentamente per un momento] ...ehi! Siete il Macellaio di Acquachiara! [Nota il vostro disagio.] Oh, il vostro segreto è al sicuro con me. Quegli anarchici dell'amore libero si sono meritati quello che hanno avuto, sbandierandolo ai quattro venti e distruggendo le fondamenta della nostra società!}{}{}{}{ }
+{125}{Ah! Questa è grossa, io... [vi guarda attentamente per un momento] ...ehi! Siete il Macellaio di Acquachiara! [Nota il vostro disagio.] Oh, il vostro segreto è al sicuro con me. Quegli anarchici dell'amore libero si sono meritati quello che hanno avuto, sbandierandolo ai quattro venti e distruggendo le fondamenta della nostra società!}{Ah! Questa è grossa, io... [vi guarda attentamente per un momento] ...ehi! Siete la Macellaia di Acquachiara! [Nota il vostro disagio.] Oh, il vostro segreto è al sicuro con me. Quegli anarchici dell'amore libero si sono meritati quello che hanno avuto, sbandierandolo ai quattro venti e distruggendo le fondamenta della nostra società!}{}{}{}{ }
 {126}{Ehm... grazie?}{}{5}{}{135}{ }
 {135}{Be', allora non dovreste avere problemi con questo lavoretto, eh? Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Ecco, prendetela. Buona fortuna.}{Be', allora non dovreste avere problemi con questo lavoretto, eh? Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Ecco, prendetela. Buona fortuna.}{}{}{}{in-4418 }
 {136}{È praticamente un uomo morto.}{}{5}{}{0}{qu1144 2, lf 4 0, lf 3 0 }
@@ -69,7 +69,7 @@
 {194}{No. Devo congedarmi, signore.}{}{5}{}{0}{lf4 1, lf3 0 }
 {195}{Heh. Mi piace il vostro stile, signore. [Vi porge una chiave.] Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Buona fortuna.}{Heh. Mi piace il vostro stile, signora. [Vi porge una chiave.] Si sono barricati dentro, ma il proprietario ci ha dato la chiave della porta principale. Buona fortuna.}{}{}{}{in-4418 }
 {196}{È praticamente un uomo morto.}{}{5}{}{0}{ }
-{205}{Certamente, ma dubito che starà a sentire. Ecco perché continuiamo ad avere questi problemi, non vuole sentire ragioni. Qualcuno dovrebbe proprio piantargli un proiettile... ma sto divagando. Se siete disposto a provare a persuaderlo, potrebbe valerne la pena.}{Certamente, ma dubito che starà a sentire. Ecco perché continuiamo ad avere questi problemi, non vuole sentire ragioni. Qualcuno dovrebbe proprio piantargli un proiettile... ma sto divagando. Se siete disposto a provare a persuaderlo, potrebbe valerne la pena.}{}{}{}{ }
+{205}{Certamente, ma dubito che starà a sentire. Ecco perché continuiamo ad avere questi problemi, non vuole sentire ragioni. Qualcuno dovrebbe proprio piantargli un proiettile... ma sto divagando. Se siete disposto a provare a persuaderlo, potrebbe valerne la pena.}{Certamente, ma dubito che starà a sentire. Ecco perché continuiamo ad avere questi problemi, non vuole sentire ragioni. Qualcuno dovrebbe proprio piantargli un proiettile... ma sto divagando. Se siete disposta a provare a persuaderlo, potrebbe valerne la pena.}{}{}{}{ }
 {206}{Ci proverò, sapete dirmi qualcosa che possa aiutarmi a convincerlo?}{}{5}{}{215}{ }
 {215}{Non lo so... nutre diffidenza nei miei confronti a causa di un "incidente" avvenuto l'ultima volta che queste bestie si sono ribellate. Fummo costretti a crivellarle di colpi per proteggere i cittadini di Tarant. Mh. Forse se gli faceste sapere che i giornalisti sono qui fuori... sì, potrebbe parlare con loro quando si arrende. Questo potrebbe convincerlo...}{Non lo so... nutre diffidenza nei miei confronti a causa di un "incidente" avvenuto l'ultima volta che queste bestie si sono ribellate. Fummo costretti a crivellarle di colpi per proteggere i cittadini di Tarant. Mh. Forse se gli faceste sapere che i giornalisti sono qui fuori... sì, potrebbe parlare con loro quando si arrende. Questo potrebbe convincerlo...}{}{}{}{ }
 {216}{Ci sono membri della stampa qui fuori?}{}{5}{}{495}{ }
@@ -98,7 +98,7 @@
 {306}{Questa discussione è inutile, ma forse posso aiutarvi.}{}{5}{}{105}{ }
 {307}{Te ne importerà quando giacerai in una pozza del tuo stesso sangue, cane!}{}{5}{}{0}{fl 344 ,co}
 {314}{Allora me ne vado.}{}{5}{}{0}{lf4 1, lf3 0 }
-{315}{Guardatevi attorno, sciocco, ci sono guardie che costellano la strada. Dubito che persino qualcuno ottuso quanto voi mi attaccherebbe in queste condizioni. Ora, a meno che non abbiate qualcosa di utile da dirmi, levatevi di torno prima che faccia conciare le vostre feste dai miei uomini per mio diletto.}{Guardatevi attorno, sciocco, ci sono guardie che costellano la strada. Dubito che persino qualcuno ottuso quanto voi mi attaccherebbe in queste condizioni. Ora, a meno che non abbiate qualcosa di utile da dirmi, levatevi di torno prima che faccia conciare le vostre feste dai miei uomini per mio diletto.}{}{}{}{ }
+{315}{Guardatevi attorno, sciocco, ci sono guardie che costellano la strada. Dubito che persino qualcuno ottuso quanto voi mi attaccherebbe in queste condizioni. Ora, a meno che non abbiate qualcosa di utile da dirmi, levatevi di torno prima che faccia conciare le vostre feste dai miei uomini per mio diletto.}{Guardatevi attorno, sciocca, ci sono guardie che costellano la strada. Dubito che persino qualcuno ottuso quanto voi mi attaccherebbe in queste condizioni. Ora, a meno che non abbiate qualcosa di utile da dirmi, levatevi di torno prima che faccia conciare le vostre feste dai miei uomini per mio diletto.}{}{}{}{ }
 {316}{Vi chiedo scusa, signore. Il mio temperamento ha la meglio su di me.}{}{5}{}{325}{re+5 }
 {317}{Spero che i vostri uomini siano pronti a raschiarvi via dal marciapiede!}{}{5}{}{0}{fl 344 ,co}
 {324}{Buona giornata, allora.}{}{5}{}{0}{lf4 1, lf3 0 }
@@ -152,7 +152,7 @@
 {475}{Grazie per aver attirato qui fuori quel bastardo di Donn Throgg per noi! Avete reso un grande servigio alla città di Tarant!}{Grazie per aver attirato qui fuori quel bastardo di Donn Throgg per noi! Avete reso un grande servigio alla città di Tarant!}{}{}{}{ }
 {476}{Oh, non era niente, davvero.}{}{5}{}{0}{gf2432 1 }
 {477}{Cosa?! Siete voi il bastardo qui! Mi avete spinto in questa trappola con l'inganno!}{}{5}{}{485}{re-5 }
-{485}{Ah! Ci siete cascato davvero? Pensavo che ci intendessimo. Beh, non ha alcuna importanza, davvero. Che lo abbiate fatto apposta o meno, il lavoro è fatto. Ancora una volta, vi ringrazio.}{Ah! Ci siete cascato davvero? Pensavo che ci intendessimo. Beh, non ha alcuna importanza, davvero. Che lo abbiate fatto apposta o meno, il lavoro è fatto. Ancora una volta, vi ringrazio.}{}{}{}{ }
+{485}{Ah! Ci siete cascato davvero? Pensavo che ci intendessimo. Beh, non ha alcuna importanza, davvero. Che lo abbiate fatto apposta o meno, il lavoro è fatto. Ancora una volta, vi ringrazio.}{Ah! Ci siete cascata davvero? Pensavo che ci intendessimo. Beh, non ha alcuna importanza, davvero. Che lo abbiate fatto apposta o meno, il lavoro è fatto. Ancora una volta, vi ringrazio.}{}{}{}{ }
 {486}{Basta così, sei morto!}{}{5}{}{0}{fl 344 ,co}
 {487}{Prego, suppongo.}{}{5}{}{0}{gf2432 1 }
 {488}{Vi disprezzerò fino al giorno in cui morirò! Addio, SIGNORE!}{}{5}{}{0}{gf2432 1 }
@@ -165,4 +165,4 @@
 {516}{Gli conviene, dopo che ho rischiato la vita per loro.}{}{5}{}{195}{ }
 {525}{Grazie, da qui in poi ce ne occupiamo io e i miei ragazzi.}{Grazie, da qui in poi ce ne occupiamo io e i miei ragazzi.}{}{}{}{ }
 {526}{Non c'è di che.}{}{5}{}{0}{ }
-{530}{Saluti, cittadino!}{Saluti, cittadino!}{}{}{}{ }
+{530}{Saluti, cittadino!}{Saluti, cittadina!}{}{}{}{ }
