@@ -16,12 +16,12 @@
 {115}{back off}
 {116}{stop}
 {117}{follow}
-{500}{walk}
-{501}{attack}
-{502}{stay close}
-{503}{spread out}
-{504}{back off}
-{505}{move}
+{500}{#walk}
+{501}{#attack}
+{502}{#stay close}
+{503}{#spread out}
+{504}{#back off}
+{505}{#move}
 {1000}{Bee}
 {1500}{ummm}
 {1501}{ehhh}
