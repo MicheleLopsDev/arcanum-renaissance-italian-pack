@@ -17,6 +17,7 @@
 3x3 fire curtain for 10 sec., damages everyone [Crafting]	Cortina di fuoco 3x3 per 10 sec., danneggia tutti [Fabbricazione]
 3x3 smoke veil for 10 sec. stops ranged attacks [Crafting]	Velo di fumo 3x3 per 10 sec., ferma gli attacchi a distanza [Fabbricazione]
 5 to 10 min depending on your PC  ·  About 8 GB on disk	Da 5 a 10 min a seconda del PC  ·  Circa 8 GB su disco
+5 to 10 min depending on your PC  ·  About 8 GB on disk, plus temporary space	Da 5 a 10 min a seconda del PC  ·  Circa 8 GB su disco, più spazio temporaneo
 < Previous	< Precedente
 < Transfer all	< Trasferisci tutto
 @i43@:1-1 @i44@:1-3 @i28@ (free/occupied off hand):6/8 [Crafting]	@i43@:1-1 @i44@:1-3 @i28@ (mano sec. libera/occupata):6/8 [Fabbricazione]
@@ -484,6 +485,7 @@ Borderless fullscreen uses the desktop resolution.	Lo schermo intero senza bordi
 Both sectors are safe. Explore the island or return to the menu to replay the tutorial.	Entrambi i settori sono sicuri. Esplora l'isola o torna al menu per rigiocare il tutorial.
 Both sizes are converted to 256 colors, compatible with the classic game.	Entrambi i formati vengono convertiti a 256 colori, compatibili con il gioco classico.
 Button text	Testo dei pulsanti
+Button label size	Dimensione testo dei pulsanti
 By click	Per clic
 By coordinates	Per coordinate
 Camera mode	Modalità telecamera
@@ -641,6 +643,7 @@ Game rules	Regole di gioco
 Gamepad	Gamepad
 Gamepad support	Supporto gamepad
 Generate (about 8 GB)	Genera (circa 8 GB)
+Prepare (about 8 GB)	Prepara (circa 8 GB)
 Generate HD maps?	Generare le mappe HD?
 Generation stopped; you can resume here.	Generazione interrotta; puoi riprendere da qui.
 Go back [B] and choose Rest from the right bumper wheel to see how long you can rest.	Torna indietro [B] e scegli Riposa dalla ruota RB o R1 per vedere per quanto tempo puoi riposare.
@@ -650,6 +653,7 @@ Graphics	Grafica
 Grouped — click = to ungroup	Raggruppato — fai clic su = per separare
 Guard’s mission: the exits are open. Cross to the east and fight the three wolves in turn-based combat.	Missione della guardia: le uscite sono aperte. Attraversa verso est e combatti i tre lupi a turni.
 HD maps	Mappe HD
+Clearer local maps	Mappe locali più nitide
 HD maps are already ready.	Le mappe HD sono già pronte.
 HD maps are ready.	Le mappe HD sono pronte.
 Halves fatigue consumption for 180 sec. [Crafting]	Dimezza il consumo di fatica per 180 sec. [Fabbricazione]
@@ -741,6 +745,7 @@ Makes the target invisible to undead unless provoked.	Rende il bersaglio invisib
 Manage languages…	Gestisci lingue…
 Manual allies	Alleati manuali
 Maps are generated from your installed game files.	Le mappe vengono generate dai file del gioco installati.
+Maps of towns and dungeons are made from your installed game files.	Le mappe di città e sotterranei vengono create dai file del gioco installati.
 Menu / journal	Menu / diario
 Menu wheel (hold)	Ruota dei menu (tieni premuto)
 Menus	Menu
@@ -855,6 +860,7 @@ Restores up to 30pts of Fatigue, MA scaled.	Ripristina fino a 30 punti Fatica, i
 Restores up to 70pts of Fatigue, MA scaled.	Ripristina fino a 70 punti Fatica, in base all'attitudine magica.
 Resume	Riprendi
 Resume from Options > Graphics > HD maps.	Riprendi da Opzioni > Grafica > Mappe HD.
+Resume from Options > Graphics > Clearer local maps.	Riprendi da Opzioni > Grafica > Mappe locali più nitide.
 Return to All, then hover over an item. Read its card on the right and scroll through longer descriptions.	Torna a Tutti, poi passa su un oggetto. Leggi la sua scheda a destra e scorri le descrizioni più lunghe.
 Return to your inventory. Highlight the potion, open the quick slots [X] and confirm the first slot [A].	Torna all’inventario. Evidenzia la pozione, apri gli slot rapidi [X] e conferma il primo slot [A].
 Revert	Ripristina
