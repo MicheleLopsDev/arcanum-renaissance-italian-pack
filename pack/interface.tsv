@@ -709,6 +709,33 @@ Key bindings	Assegnazione tasti
 Keyboard / mouse	Tastiera / mouse
 Known to have died	Decesso accertato
 LB: quick slots · RB: menus · LT / RT: zoom · Start: pause	LB: slot rapidi · RB: menu · LT / RT: zoom · Start: pausa
+Welcome to Arcanum Renaissance. Move with [LS] and point with [RS]. Confirm with [A] and go back with [B]. Press [View] to skip optional lessons.	Benvenuto in Arcanum Renaissance. Muoviti con [LS] e punta con [RS]. Conferma con [A] e torna indietro con [B]. Premi [View] per saltare le lezioni facoltative.
+Face the guard and interact [A]. Choose a reply with [D-pad] and confirm [A] to invite him along.	Rivolgiti alla guardia e interagisci [A]. Scegli una risposta con [D-pad] e conferma [A] per reclutarla.
+Tilt [LS] to walk with the guard. Push it all the way to run. His portrait shows his health and fatigue.	Inclina [LS] per camminare con la guardia, spingila fino in fondo per correre. Il suo ritratto mostra la sua salute e fatica.
+Zoom in with [RT] and out with [LT].	Aumenta lo zoom con [RT] e riducilo con [LT].
+Press [Down] to open your inventory. Use [D-pad] to move between items.	Premi [Down] per aprire l’inventario. Usa [D-pad] per spostarti tra gli oggetti.
+Select the search box [A]. On Steam Deck, press [Steam] + [DeckX] together to type. Clear the search afterwards.	Seleziona la casella di ricerca [A]. Su Steam Deck, premi [Steam] + [DeckX] insieme per scrivere. Poi cancella la ricerca.
+Point at Weapons with [RS] and confirm [A] to filter your pack.	Punta su Armi con [RS] e conferma [A] per filtrare lo zaino.
+Select All [A], then point at an item with [RS] to read its details.	Seleziona Tutti [A], poi punta su un oggetto con [RS] per leggerne i dettagli.
+Close your pack [B]. Hold [LB], then squeeze [LT] to see the second set of quick slots.	Chiudi lo zaino [B]. Tieni premuto [LB], poi premi [LT] per vedere il secondo set di slot rapidi.
+Point at the small link on the guard’s portrait with [RS] and confirm [A] to detach him.	Punta sul piccolo collegamento sul ritratto della guardia con [RS] e conferma [A] per separarlo.
+Press L3 to switch to the guard, then move him towards the fireplace with [LS].	Premi L3 per passare alla guardia, poi spostala verso il camino con [LS].
+Press [Right] to open the island map.	Premi [Right] per aprire la mappa dell’isola.
+Use [LT] / [RT] to zoom on the map. Pan with [LS] and point with [RS].	Usa [LT] / [RT] per ingrandire la mappa. Spostala con [LS] e punta con [RS].
+Close the map [B]. Press [Up] to open the journal.	Chiudi la mappa [B]. Premi [Up] per aprire il diario.
+Open Quests [A]. Point at In progress with [RS] and confirm [A] to filter the list.	Apri Missioni [A]. Punta su In corso con [RS] e conferma [A] per filtrare l'elenco.
+Close the journal [B]. Press [Left] to open your character sheet. Switch sections with [LB] / [RB].	Chiudi il diario [B]. Premi [Left] per aprire la scheda personaggio. Cambia sezione con [LB] / [RB].
+Close your sheet [B]. Hold [RB], point at Magic and release. Highlight Agility of Fire, open quick slots [X], choose slot two and confirm [A].	Chiudi la scheda [B]. Tieni premuto [RB], punta su Magia e rilascia. Evidenzia Agilità del Fuoco, apri gli slot rapidi [X], scegli il secondo slot e conferma [A].
+Go back [B] and open Skills with [RB] wheel. Highlight Pick Pocket, open quick slots [X] and confirm slot three [A].	Torna indietro [B] e apri Abilità con la ruota [RB]. Evidenzia Borseggio, apri gli slot rapidi [X] e conferma lo slot 3 [A].
+Close the panel [B]. Hold [RB], point at Schematics and release to see crafting components.	Chiudi il pannello [B]. Tieni premuto [RB], punta su Schemi e rilascia per vedere i componenti di fabbricazione.
+Go back [B] and choose Rest from [RB] wheel to see how long you can rest.	Torna indietro [B] e scegli Riposa dalla ruota [RB] per vedere per quanto tempo puoi riposare.
+The exits are open. Press [Right]. Mark a route east with [RS] and confirm [A]. Select Follow the plotted route [A].	Le uscite sono aperte. Premi [Right]. Traccia un percorso verso est con [RS] e conferma [A]. Seleziona Segui il percorso tracciato [A].
+Move east with [LS] to find the three wolves. Use the top face button [Y] to enter combat. Stay in turn-based mode.	Spostati verso est con [LS] per trovare i tre lupi. Usa il pulsante superiore [Y] per entrare in combattimento. Resta in modalità a turni.
+Click [R3] to cycle targets. Attack [A], then click [L3] to end your turn.	Premi [R3] per scorrere i bersagli. Attacca [A], poi premi [L3] per terminare il turno.
+Point at the highlighted companion control with [RS] and confirm [A] to switch between manual and automatic turns.	Punta sul comando evidenziato del compagno con [RS] e conferma [A] per alternare tra turni manuali e automatici.
+Point at the combat log with [RS] and open it [A] to review attacks. Defeat all three wolves.	Punta sul registro di combattimento con [RS] e aprilo [A] per leggere gli attacchi. Sconfiggi tutti e tre i lupi.
+[LS]: pan · LT / RT: zoom	[LS]: sposta · LT / RT: zoom
+%s: quick slot. %s: use or transfer. L3: take all, end turn or switch member. R3: next target. Inventory: LT/RT filter. Map: [LS]. %s / %s / Start: skip a movie.	%s: slot rapido. %s: usa o trasferisci. L3: prendi tutto, termina turno o cambia membro. R3: bersaglio successivo. Inventario: LT/RT filtro. Mappa: [LS]. %s / %s / Start: salta filmato.
 Next character (Tab)	Personaggio successivo (Tab)
 LT + left (-) / right (+) · LB/RB (member) · RT (section)	LT + sinistra (-) / destra (+) · LB/RB (personaggio) · RT (sezione)
 LT + up/down: adjust points · LB/RB: switch sections	LT + su/giù: regola punti · LB/RB: cambia sezione
