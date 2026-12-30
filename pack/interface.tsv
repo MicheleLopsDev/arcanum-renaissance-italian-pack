@@ -1277,13 +1277,13 @@ Applying original textures…	Applicazione delle texture originali…
 Applying HD textures…	Applicazione delle texture HD…
 Using original textures while Improved graphics is off.	Texture originali in uso: Grafica migliorata è disattivata.
 Install a compatible texture pack to use HD.	Installa un pacchetto di texture compatibile per usare l’HD.
-This display mode does not support HD textures.	Questa modalità schermo non supporta le texture HD.
+This display mode does not support the HD world.	Questa modalità schermo non supporta il mondo HD.
 Using original textures: this scene does not support HD.	Texture originali in uso: questa scena non supporta l’HD.
 Using original textures: not enough memory for HD.	Texture originali in uso: memoria insufficiente per l’HD.
 Using original textures while the HD scene is prepared.	Texture originali in uso durante la preparazione della scena HD.
-Using original textures: HD textures are unavailable.	Texture originali in uso: le texture HD non sono disponibili.
+Using original textures: the HD world is unavailable.	Texture originali in uso: il mondo HD non è disponibile.
 HD rendering will resume after the display resets.	La modalità HD riprenderà dopo il ripristino dello schermo.
-HD textures are not available yet.	Le texture HD non sono ancora disponibili.
+The HD world is not available yet.	Il mondo HD non è ancora disponibile.
 Graphics: Classic / HD	Grafica: classica / HD
 Turn on Improved graphics in Options to switch world textures.	Attiva Grafica migliorata in Opzioni per cambiare le texture del mondo.
 Clearer portraits, item icons and movies replace the originals when they are installed.	Ritratti, icone degli oggetti e filmati più nitidi sostituiscono gli originali, se installati.
@@ -1296,7 +1296,7 @@ Everything is installed  ·  Free %s	Tutto installato  ·  Liberi: %s
 HD artwork	Illustrazioni HD
 HD textures	Texture HD
 HD movies	Filmati HD
-HD world textures	Texture HD del mondo
+HD world	Mondo HD
 Incomplete, %s	Incompleto: %s
 Installed, %s	Installato: %s
 Not available yet	Non ancora disponibile
