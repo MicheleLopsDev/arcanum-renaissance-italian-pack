@@ -1244,3 +1244,12 @@ Original edition	Edizione originale
 Selected	Selezionato
 Spanish (existing installation)	Spagnolo (installazione esistente)
 The installed pack is invalid or incompatible. See Manage languages.	Il pacchetto installato non è valido o non è compatibile. Vedi Gestisci lingue.
+Install and convert	Installa e converti
+Without UAP	Senza UAP
+We strongly recommend installing UAP and converting your saves.	Ti consigliamo vivamente di installare l’UAP e convertire i salvataggi.
+Future releases will require UAP with Race Mod and Hotfixes. Playing without them is discouraged.	Le prossime versioni richiederanno l’UAP con Race Mod e Hotfixes. Giocare senza è sconsigliato.
+Saves found. Conversion is experimental. You may encounter blocked quests or a different ending. Originals are kept. A new campaign is safest. Allow 2 GB plus room for copies. Rebuild HD maps afterwards.	Salvataggi trovati. La conversione è sperimentale. Alcune missioni potrebbero bloccarsi o il finale cambiare. Gli originali restano intatti. Una nuova campagna è più sicura. Servono 2 GB più le copie. Rigenera le mappe HD.
+Converting saved games	Conversione dei salvataggi
+Load a copy marked UAP. Your original saves are unchanged.	Carica una copia contrassegnata come UAP. I salvataggi originali sono intatti.
+Some saves need review or could not be converted. Check report.json in save-backups.	Alcuni salvataggi richiedono un controllo o non sono stati convertiti. Vedi report.json in save-backups.
+Installation or conversion failed. Keep your original saves and try again.	Installazione o conversione non riuscita. Conserva i salvataggi originali e riprova.
